@@ -1,73 +1,33 @@
 'use strict';
 const W=SunPoints,$=id=>document.getElementById(id), names={driving:'Sunlight Driving',languages:'Sunlight Languages'};
-const ru={wallet:'Мои SunPoints',notice:'Тестовые балансы. Денежной стоимости нет. Балансы действующих приложений пока не подключены.',exchange:'Конвертация',from:'Отдаёте',to:'Получаете',amount:'Количество',confirm:'Подтвердить обмен',chart:'История коэффициента',test:'Локальный тест (не защищённая администрация)',project:'Проект',adjust:'Изменение баланса (+ / −)',apply:'Изменить тестовый баланс',weight:'Коэффициент ценности одного SP',saveRate:'Сохранить коэффициент',history:'История операций',backup:'Резервная копия и восстановление',warning:'Храните копию вне браузера. Удаление данных сайта может уничтожить все балансы. Восстановление заменяет тестовый кошелёк и не защищено от подделки.',download:'Скачать копию',restore:'Восстановить копию',support:'Проекты и поддержка',future:'Другие проекты, награды и пополнение — в будущем. Без платежей и вывода денег.',contact:'Связаться с поддержкой',marketTitle:'Биржа Light of the Sun',marketSubtitle:'Демонстрационная рыночная панель для внутренней игровой монеты SunPoints.',badgeDemo:'Демо-рынок',badgeGame:'Игровая монета',badgeNoCash:'Без денежной стоимости',liquidity:'Ликвидность',buyPressure:'Покупка',sellPressure:'Продажа',dayChange:'Изменение за 24ч',legendBuy:'Зелёные свечи покупки',legendSell:'Красные свечи продажи',legendLiq:'Столбики ликвидности',marketDisclaimer:'Только визуальная концепция. Реальной торговли и настоящей цены нет.'};
+const ru={wallet:'Мои SunPoints',notice:'Тестовые балансы. Денежной стоимости нет. Балансы действующих приложений пока не подключены.',exchange:'Конвертация',from:'Отдаёте',to:'Получаете',amount:'Количество',confirm:'Подтвердить обмен',chart:'История коэффициента',test:'Локальный тест (не защищённая администрация)',project:'Проект',adjust:'Изменение баланса (+ / −)',apply:'Изменить тестовый баланс',weight:'Коэффициент ценности одного SP',saveRate:'Сохранить коэффициент',history:'История операций',backup:'Резервная копия и восстановление',warning:'Храните копию вне браузера. Удаление данных сайта может уничтожить все балансы. Восстановление заменяет тестовый кошелёк и не защищено от подделки.',download:'Скачать копию',restore:'Восстановить копию',support:'Проекты и поддержка',future:'Другие проекты, награды и пополнение — в будущем. Без платежей и вывода денег.',contact:'Связаться с поддержкой',marketTitle:'Биржа Light of the Sun',marketSubtitle:'Демонстрационная рыночная панель для внутренней игровой монеты SunPoints.',badgeDemo:'Демо-рынок',badgeGame:'Игровая монета',badgeNoCash:'Без денежной стоимости',liquidity:'Ликвидность',buyPressure:'Покупка',sellPressure:'Продажа',dayChange:'Изменение за период',legendBuy:'Зелёные свечи роста',legendSell:'Красные свечи снижения',legendLiq:'Объём',marketDisclaimer:'Только визуальная концепция. Реальной торговли и настоящей цены нет.'};
+Object.assign(ru,{walletShort:'Активы',marketShort:'Рынок',exchangeShort:'Обмен',supportShort:'Поддержка'});
 const en={};
 document.querySelectorAll('[data-t]').forEach(e=>en[e.dataset.t]=e.textContent);
-let lang='en';
-$('lang').onclick=()=>{lang=lang==='en'?'ru':'en';document.documentElement.lang=lang;$('lang').textContent=lang==='en'?'Русский':'English';document.querySelectorAll('[data-t]').forEach(e=>e.textContent=(lang==='ru'?ru:en)[e.dataset.t]);render()};
+let lang='en', period='15m';
+Object.assign(ru,{buyDemo:'Покупка SP (демо)',sellDemo:'Продажа SP (демо)'});
+const pl={wallet:'Moje SunPoints',notice:'Salda testowe. Bez wartości pieniężnej. Aplikacje nie są jeszcze połączone.',exchange:'Wymiana',from:'Oddajesz',to:'Otrzymujesz',amount:'Ilość',confirm:'Potwierdź wymianę',chart:'Historia kursu',test:'Lokalne ustawienia testowe',project:'Projekt',adjust:'Zmiana salda (+ / −)',apply:'Zmień saldo testowe',weight:'Waga przeliczeniowa',saveRate:'Zapisz wagę',history:'Historia operacji',backup:'Kopia i odzyskiwanie',warning:'Zachowaj kopię poza przeglądarką. Usunięcie danych może skasować saldo. Kopia nie jest zabezpieczona przed modyfikacją.',download:'Pobierz kopię',restore:'Przywróć kopię',support:'Projekty i wsparcie',future:'Nagrody i doładowania w przyszłości. Bez płatności i wypłat.',contact:'Kontakt ze wsparciem',marketTitle:'Giełda Light of the Sun',marketSubtitle:'Panel demonstracyjny wewnętrznych punktów gry.',badgeDemo:'Rynek demo',badgeGame:'Punkty gry',badgeNoCash:'Bez wartości pieniężnej',liquidity:'Płynność',buyPressure:'Kupno',sellPressure:'Sprzedaż',dayChange:'Zmiana w okresie',legendBuy:'Zielone świece',legendSell:'Czerwone świece',legendLiq:'Wolumen',marketDisclaimer:'Dane przykładowe. Bez prawdziwego handlu.',walletShort:'Aktywa',marketShort:'Rynek',exchangeShort:'Wymiana',supportShort:'Wsparcie',buyDemo:'Kup SP (demo)',sellDemo:'Sprzedaj SP (demo)'};
+const ar={wallet:'رصيد SunPoints',notice:'أرصدة تجريبية بلا قيمة نقدية. التطبيقات غير مرتبطة بعد.',exchange:'التحويل',from:'من',to:'إلى',amount:'الكمية',confirm:'تأكيد التحويل',chart:'سجل المعامل',test:'إعدادات الاختبار المحلية',project:'المشروع',adjust:'تعديل الرصيد (+ / −)',apply:'تعديل الرصيد التجريبي',weight:'وزن التحويل',saveRate:'حفظ الوزن',history:'سجل العمليات',backup:'النسخ الاحتياطي والاستعادة',warning:'احتفظ بنسخة خارج المتصفح. حذف بيانات الموقع قد يمحو الرصيد. النسخة غير محمية من التعديل.',download:'تنزيل النسخة',restore:'استعادة النسخة',support:'المشاريع والدعم',future:'المكافآت والشحن مستقبلاً. لا دفع ولا سحب نقدي.',contact:'اتصل بالدعم',marketTitle:'منصة Light of the Sun',marketSubtitle:'لوحة تجريبية لنقاط اللعبة الداخلية.',badgeDemo:'سوق تجريبي',badgeGame:'نقاط اللعبة',badgeNoCash:'بلا قيمة نقدية',liquidity:'السيولة',buyPressure:'شراء',sellPressure:'بيع',dayChange:'التغير خلال الفترة',legendBuy:'شموع خضراء',legendSell:'شموع حمراء',legendLiq:'الحجم',marketDisclaimer:'بيانات توضيحية فقط. لا تداول حقيقي.',walletShort:'الأرصدة',marketShort:'السوق',exchangeShort:'التحويل',supportShort:'الدعم',buyDemo:'شراء SP (تجريبي)',sellDemo:'بيع SP (تجريبي)'};
+const dict={en,ru,pl,ar};
+for(const [k,label] of Object.entries({en:'🇬🇧 🇺🇸 English',ru:'🇷🇺 Русский',pl:'🇵🇱 Polski',ar:'🌐 العربية'})){const o=document.createElement('option');o.value=k;o.textContent=label;$('lang').append(o)}
+function tr(){document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';document.querySelectorAll('[data-t]').forEach(e=>e.textContent=dict[lang][e.dataset.t]||en[e.dataset.t]);$('lang').value=lang;render()}
+$('lang').onchange=()=>{lang=$('lang').value;localStorage.setItem('sunpoints.center.language',lang);tr()};
+for(const e of document.querySelectorAll('[data-period]'))e.onclick=()=>{period=e.dataset.period;render()};
+$('buyDemo').onclick=()=>{ $('from').value='languages';$('to').value='driving';render();$('exchangeSection').scrollIntoView({behavior:'smooth'})};
+$('sellDemo').onclick=()=>{ $('from').value='driving';$('to').value='languages';render();$('exchangeSection').scrollIntoView({behavior:'smooth'})};
 for(const id of ['from','to','project'])for(const k of W.ids){const o=document.createElement('option');o.value=k;o.textContent=names[k];$(id).append(o)}
 $('to').value='languages';
 function fmtPct(n){return (n>0?'+':'')+n.toFixed(2)+'%'}
-function buildMarketSeries(s,a,b){
-  const base=s.weights[a]/s.weights[b];
-  const seed=Math.round(base*1000)+a.length*17+b.length*29;
-  let prev=base*100;
-  const out=[];
-  for(let i=0;i<24;i++){
-    const wave=Math.sin((i+seed/7)/2.6)*1.8 + Math.cos((i+seed/11)/3.9)*1.1;
-    const drift=(i-12)*0.08;
-    const open=prev;
-    const close=Math.max(5, open + wave + drift*0.15 + ((i%5)-2)*0.18);
-    const high=Math.max(open,close)+(0.8+(i%3)*0.45);
-    const low=Math.max(1, Math.min(open,close)-(0.9+((i+1)%4)*0.35));
-    const liquidity=Math.round(3500 + Math.abs(close-open)*420 + (Math.sin(i/1.7+seed)+1)*1800 + i*65);
-    out.push({open,close,high,low,liquidity});
-    prev=close;
-  }
-  return out;
-}
 function renderMarket(s,a,b){
-  const pair=`SP-${a==='driving'?'DRV':'LNG'} / SP-${b==='driving'?'DRV':'LNG'}`;
-  $('pairLabel').textContent=pair;
-  const data=buildMarketSeries(s,a,b);
-  const last=data.at(-1), first=data[0];
-  const change=(last.close-first.open)/first.open*100;
-  const buyCount=data.filter(x=>x.close>=x.open).length;
-  const sellCount=data.length-buyCount;
-  const buyPressure=Math.round(buyCount/data.length*100);
-  const sellPressure=100-buyPressure;
-  const liquidity=data.reduce((sum,x)=>sum+x.liquidity,0);
-  $('marketNow').textContent=`${lang==='ru'?'Пара':'Pair'}: ${pair}`;
-  $('liquidityValue').textContent=liquidity.toLocaleString()+' SP';
-  $('buyValue').textContent=buyPressure+'%';
-  $('sellValue').textContent=sellPressure+'%';
-  $('dayValue').textContent=fmtPct(change);
-  $('dayValue').className=change>=0?'up':'down';
-  const lows=data.map(x=>x.low), highs=data.map(x=>x.high), vols=data.map(x=>x.liquidity);
-  const min=Math.min(...lows), max=Math.max(...highs), maxVol=Math.max(...vols);
-  $('marketLow').textContent=(lang==='ru'?'Минимум':'Low')+': '+min.toFixed(2);
-  $('marketHigh').textContent=(lang==='ru'?'Максимум':'High')+': '+max.toFixed(2);
-  const w=640,h=280,left=42,right=10,top=15,bottom=28,volH=52,plotH=h-top-bottom-volH;
-  let svg=`<rect x="0" y="0" width="640" height="280" fill="transparent"/>`;
-  for(let i=0;i<5;i++){const y=top+i*(plotH/4);svg+=`<line x1="${left}" y1="${y}" x2="${w-right}" y2="${y}" stroke="#ffffff18"/>`;}
-  for(let i=0;i<8;i++){const x=left+i*((w-left-right)/7);svg+=`<line x1="${x}" y1="${top}" x2="${x}" y2="${h-bottom}" stroke="#ffffff10"/>`;}
-  const candleStep=(w-left-right)/data.length;
-  data.forEach((d,i)=>{
-    const x=left+i*candleStep+candleStep/2;
-    const y=v=> top + (max-v)/(max-min||1)*plotH;
-    const color=d.close>=d.open?'#3be477':'#ff6767';
-    const bodyTop=Math.min(y(d.open),y(d.close));
-    const bodyBottom=Math.max(y(d.open),y(d.close));
-    const bodyHeight=Math.max(3,bodyBottom-bodyTop);
-    const bodyWidth=Math.max(8,candleStep*0.55);
-    const volHeight=(d.liquidity/maxVol)*volH;
-    svg+=`<line x1="${x}" y1="${y(d.high)}" x2="${x}" y2="${y(d.low)}" stroke="${color}" stroke-width="2"/>`;
-    svg+=`<rect x="${x-bodyWidth/2}" y="${bodyTop}" width="${bodyWidth}" height="${bodyHeight}" rx="2" fill="${color}" opacity="0.95"/>`;
-    svg+=`<rect x="${x-bodyWidth/2}" y="${h-bottom-volHeight}" width="${bodyWidth}" height="${volHeight}" rx="1" fill="#ffdc78" opacity="0.7"/>`;
-  });
-  const lastLine=data.map((d,i)=>{const x=left+i*candleStep+candleStep/2;const y=top + (max-d.close)/(max-min||1)*plotH; return `${x},${y}`;}).join(' ');
-  svg+=`<polyline points="${lastLine}" fill="none" stroke="#ffecad55" stroke-width="1.5"/>`;
-  $('marketChart').innerHTML=svg;
+const pair=`SP-${a==='driving'?'DRV':'LNG'} / SP-${b==='driving'?'DRV':'LNG'}`; $('pairLabel').textContent=pair;
+const minutes={'5m':5,'15m':15,'1h':60,'4h':240,'1D':1440,'1W':10080}[period];
+const base=s.weights[a]/s.weights[b], data=[]; let prev=base;
+for(let i=0;i<140;i++){let open=prev,close=open*Math.exp(.009*Math.sin(i*1.7+Math.log(minutes))+.012*Math.sin(i*.23+Math.log(minutes))+.0005);data.push({open,close,high:Math.max(open,close)*1.005,low:Math.min(open,close)*.995,volume:Math.round(300+Math.abs(Math.sin(i*1.23))*3500)});prev=close}
+const visible=data.slice(-40),last=visible.at(-1),first=visible[0],change=(last.close/first.open-1)*100, total=visible.reduce((v,d)=>v+d.volume,0),buy=Math.round(100*visible.filter(d=>d.close>=d.open).reduce((v,d)=>v+d.volume,0)/total);
+$('marketNow').textContent=`DEMO · ${last.close.toPrecision(5)} · ${period}`;$('liquidityValue').textContent=total.toLocaleString()+' SP';$('buyValue').textContent=buy+'%';$('sellValue').textContent=(100-buy)+'%';$('dayValue').textContent=fmtPct(change);$('dayValue').className=change>=0?'up':'down';$('pressureBar').children[0].style.width=buy+'%';$('pressureBar').children[1].style.width=(100-buy)+'%';for(const e of document.querySelectorAll('[data-period]'))e.setAttribute('aria-pressed',String(e.dataset.period===period));
+const averages=[7,25,99].map(n=>visible.map((_,i)=>data.slice(100+i-n+1,101+i).reduce((v,d)=>v+d.close,0)/n));const min=Math.min(...visible.map(d=>d.low),...averages.flat()),max=Math.max(...visible.map(d=>d.high),...averages.flat()),y=v=>15+(max-v)/(max-min||1)*280,x=i=>12+i*13.6,maxV=Math.max(...visible.map(d=>d.volume));$('marketLow').textContent='L: '+min.toPrecision(5);$('marketHigh').textContent='H: '+max.toPrecision(5);
+let svg='';for(let i=0;i<=5;i++){let yy=15+i*56;svg+=`<path d="M0 ${yy}H550" stroke="#39414e"/><text x="558" y="${yy+4}" fill="#a3aab5" font-size="12">${(max-(max-min)*i/5).toPrecision(5)}</text>`}for(let i=0;i<6;i++)svg+=`<path d="M${i*110} 15V375" stroke="#39414e"/>`;
+visible.forEach((d,i)=>{let c=d.close>=d.open?'#2ebd85':'#f6465d',xx=x(i),h=d.volume/maxV*60;svg+=`<path d="M${xx} ${y(d.high)}V${y(d.low)}" stroke="${c}"/><rect x="${xx-4}" y="${Math.min(y(d.open),y(d.close))}" width="8" height="${Math.max(2,Math.abs(y(d.open)-y(d.close)))}" fill="${c}"/><rect x="${xx-4}" y="${375-h}" width="8" height="${h}" fill="${c}" opacity=".7"/>`});averages.forEach((a,i)=>svg+=`<polyline points="${a.map((v,j)=>x(j)+','+y(v)).join(' ')}" fill="none" stroke="${['#e7b94c','#d46ca8','#9a83d3'][i]}" stroke-width="1.4"/>`);svg+=`<path d="M0 ${y(last.close)}H550" stroke="#a3aab5" stroke-dasharray="4 4"/><rect x="550" y="${y(last.close)-10}" width="88" height="20" rx="3" fill="#414b58"/><text x="555" y="${y(last.close)+4}" fill="white" font-size="12">${last.close.toPrecision(5)}</text>`;for(let i=0;i<4;i++)svg+=`<text x="${i*145+5}" y="398" fill="#a3aab5" font-size="12">−${(39-i*10)*minutes}m</text>`;$('marketChart').setAttribute('viewBox','0 0 640 410');$('marketChart').innerHTML=svg;
 }
 function render(){
   let s=W.read();
@@ -93,5 +53,5 @@ $('backup').onclick=()=>{let u=URL.createObjectURL(new Blob([JSON.stringify(W.re
 $('restore').onclick=()=>$('file').click();
 $('file').onchange=async()=>{let f=$('file').files[0];if(f&&confirm('Replace current test wallet? / Заменить тестовый кошелёк?'))await act(async()=>W.restore(JSON.parse(await f.text())));$('file').value=''};
 addEventListener('storage',render);
-render();
-if('serviceWorker'in navigator)navigator.serviceWorker.register('./sw.js').catch(console.warn);
+lang=dict[localStorage.getItem('sunpoints.center.language')]?localStorage.getItem('sunpoints.center.language'):'en';tr();
+if('serviceWorker'in navigator)navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).catch(console.warn);
