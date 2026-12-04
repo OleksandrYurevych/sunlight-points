@@ -1,1 +1,30 @@
-{"name":"SunPoints Center","short_name":"SunPoints","start_url":"./","scope":"./","display":"standalone","background_color":"#103719","theme_color":"#103719","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml"}]}
+{
+  "name": "SunPoint Center — Financial Literacy",
+  "short_name": "SunPoint Center",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1e2329",
+  "theme_color": "#1e2329",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "id": "./",
+  "description": "SunPoint Center — an educational center for financial literacy and an encyclopedia of finance. Learn financial concepts and practice with virtual SunPoints. No real-money trading or cash withdrawals."
+}
