@@ -1,0 +1,18 @@
+{
+  "id": "./chat.html",
+  "name": "Sun Chat — Light of the Sun",
+  "short_name": "Sun Chat",
+  "start_url": "./chat.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#142846",
+  "theme_color": "#142846",
+  "icons": [
+    {
+      "src": "chat-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
