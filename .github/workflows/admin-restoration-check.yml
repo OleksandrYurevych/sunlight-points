@@ -1,0 +1,14 @@
+name: Admin restoration checks
+on:
+  push:
+    branches: [admin-reward-restoration]
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  syntax:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node scripts/check-admin-restoration.mjs
