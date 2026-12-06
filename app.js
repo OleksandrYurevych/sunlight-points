@@ -35,7 +35,7 @@ function render(){
   let a=$('from').value,b=$('to').value,n=Number($('amount').value),q=W.quote(s,a,b,n);
   $('rate').textContent='× '+(s.weights[a]/s.weights[b]).toFixed(4);
   $('result').textContent=q.toLocaleString()+' SP';
-  $('exchange').disabled=!q||n>s.balances[a];
+  $('exchange').disabled=true;
   $('history').replaceChildren(...s.history.slice(0,30).map(x=>{let e=document.createElement('li');e.textContent=new Date(x.date).toLocaleString()+' · '+x.text;return e}));
   let r=s.rates.map(x=>x.rate);if(!r.length)r=[s.weights.driving/s.weights.languages];
   let lo=Math.min(...r),hi=Math.max(...r),pts=r.map((v,i)=>`${r.length===1?160:10+300*i/(r.length-1)},${hi===lo?60:110-100*(v-lo)/(hi-lo)}`).join(' ');
@@ -45,9 +45,9 @@ function render(){
 }
 async function act(fn){try{await fn();$('status').textContent=lang==='ru'?'Операция выполнена':'Completed';render()}catch(e){$('status').textContent=e.message}}
 for(const id of ['from','to','amount'])$(id).oninput=render;
-$('exchange').onclick=()=>{let a=$('from').value,b=$('to').value,n=Number($('amount').value),q=W.quote(W.read(),a,b,n);if(confirm(`${names[a]} −${n} SP → ${names[b]} +${q} SP?`))act(()=>W.exchange(a,b,n,q))};
-$('apply').onclick=()=>act(()=>W.adjust($('project').value,Number($('adjust').value)));
-$('saveRate').onclick=()=>act(()=>W.weight($('project').value,Number($('weight').value)));
+$('exchange').onclick=()=>{};
+$('apply').onclick=()=>{};
+$('saveRate').onclick=()=>{};
 $('project').onchange=()=>{$('weight').value=W.read().weights[$('project').value]};
 $('backup').onclick=()=>{let u=URL.createObjectURL(new Blob([JSON.stringify(W.read(),null,2)],{type:'application/json'}));let a=document.createElement('a');a.href=u;a.download='sunpoints-test-backup.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)};
 $('restore').onclick=()=>$('file').click();
