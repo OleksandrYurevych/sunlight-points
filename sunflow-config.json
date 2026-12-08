@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "mode": "draft",
+  "currency": "SP",
+  "realMoney": false,
+  "claimIntervalSeconds": 86400,
+  "manualClaim": true,
+  "missedClaimsAccumulate": false,
+  "weeklyRestDay": "Sunday",
+  "earlyClosure": false,
+  "rewardSource": "central-budget",
+  "flows": [
+    {
+      "id": "fast",
+      "days": 30,
+      "returnBasisPoints": 10350,
+      "status": "proposed"
+    },
+    {
+      "id": "growing",
+      "days": 365,
+      "returnBasisPoints": 13600,
+      "status": "proposed"
+    },
+    {
+      "id": "young",
+      "days": null,
+      "returnBasisPoints": null,
+      "status": "mapping-unconfirmed"
+    },
+    {
+      "id": "classic",
+      "days": null,
+      "returnBasisPoints": null,
+      "status": "mapping-unconfirmed"
+    },
+    {
+      "id": "newbie",
+      "days": 30,
+      "returnBasisPoints": 10200,
+      "status": "proposed"
+    }
+  ],
+  "unmapped": [
+    {
+      "name": "Year Flow",
+      "days": 365,
+      "returnBasisPoints": 18000
+    },
+    {
+      "name": "Cumulative Flow",
+      "days": 180,
+      "returnBasisPoints": 11500
+    }
+  ],
+  "liveTransactionsEnabled": false
+}
