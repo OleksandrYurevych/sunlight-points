@@ -1,4 +1,4 @@
-const CACHE='sunpoints-center-v13-academy';
-self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(['./','./index.html','./app.js?v=13-academy','./manifest.json?v=6','./icon-192.png?v=6','./icon-512.png?v=6','./sunpoints-welcome.mp3?v=09'])).then(()=>self.skipWaiting())));
+const CACHE='sunpoints-center-v14-asset-markets';
+self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(['./','./index.html','./app.js?v=14-asset-markets','./manifest.json?v=6','./icon-192.png?v=6','./icon-512.png?v=6','./sunpoints-welcome.mp3?v=09'])).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith('sunpoints-center-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{const u=new URL(e.request.url),base=new URL('./',self.location.href);if(e.request.method!=='GET'||u.origin!==base.origin||!u.pathname.startsWith(base.pathname)||e.request.headers.has('authorization'))return;if(u.pathname===new URL('./sunpoints-welcome.mp3',base).pathname&&e.request.headers.has('range'))return;e.respondWith(fetch(e.request).catch(()=>caches.open(CACHE).then(c=>c.match(e.request)).then(r=>r||Response.error()))) });
