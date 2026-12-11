@@ -17,3 +17,42 @@ schedule(index>=queue.length?2300:900)}
 function restart(){cancel();if(!document.hidden&&!reduced.matches)schedule(1400)}
 document.addEventListener('visibilitychange',restart);if(reduced.addEventListener)reduced.addEventListener('change',restart);else reduced.addListener?.(restart);window.addEventListener('pagehide',cancel);window.addEventListener('pageshow',restart);if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',restart,{once:true});else restart();
 })();
+
+/* Shared Gold Titanium skin. Existing controls, visibility, events and data stay untouched. */
+(()=>{'use strict';if(window.slTitaniumPanelV1)return;window.slTitaniumPanelV1=true;
+const script=document.currentScript, configured=script?.dataset.panels||'header,.topbar,.topnav,.account-bar,.gem-toolbar,.account-controls,.header-actions';
+const style=document.createElement('style');style.id='sl-titanium-panel-v1';style.textContent=`
+.sl-titanium-panel{isolation:isolate;background:linear-gradient(145deg,#1b201e 0%,#081321 32%,#0a1219 78%,#202017 100%)!important;border:1px solid #92723b99!important;border-radius:14px!important;box-shadow:inset 0 0 12px #e7bb4f13,0 5px 16px #0005!important;box-sizing:border-box;max-width:100%}
+.sl-titanium-panel.sl-titanium-static{position:relative}
+.sl-titanium-panel>.sl-titanium-ecg{position:absolute;inset:0;z-index:-1;pointer-events:none;overflow:hidden;border-radius:inherit;max-width:none!important;min-width:0!important;margin:0!important;padding:0!important;background-repeat:repeat-x;background-size:136px 48px;background-position:0 center;opacity:.6;filter:drop-shadow(0 0 3px #ffd84dcc) drop-shadow(0 0 7px #ffd84d55);animation:slTitaniumEcg .48s linear infinite}
+.sl-titanium-panel :is(button,select,a[href],[role="button"]):not(.points):not(.logo):not(.sl-titanium-points):not([hidden]){border-radius:999px}
+.sl-titanium-panel :is(button,select,a[href],[role="button"]):focus-visible{outline:2px solid #ffe4a0;outline-offset:2px}
+.sl-titanium-points:not([hidden]),.sl-titanium-panel #walletOpen:not([hidden]){box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;gap:7px;border:1px solid #d9ac50!important;border-radius:999px!important;background:#171811!important;color:#efd28d!important;padding:5px 10px!important;min-height:42px;white-space:nowrap;vertical-align:middle}
+.sl-titanium-points[data-sl-sp-display]:not([hidden]){font-size:0!important;line-height:1!important}
+.sl-titanium-points[data-sl-sp-display]>*{font-size:0!important}
+.sl-titanium-points[data-sl-sp-display]::before{content:'☀';flex:0 0 30px;display:inline-grid;place-items:center;width:30px;height:30px;border:1px solid #eebd5a;border-radius:50%;background:radial-gradient(circle,#fff0a0,#d88b10);color:#fff9c2;box-shadow:0 0 10px #e6a63288;font:25px/1 system-ui,sans-serif;animation:slTitaniumCoin 7s linear infinite;pointer-events:none}
+.sl-titanium-points[data-sl-sp-display]::after{content:'Sunlight Points\\A ' attr(data-sl-sp-display);white-space:pre;text-align:center;color:#efd28d;font:700 12px/1.3 system-ui,sans-serif;pointer-events:none}
+.sl-titanium-panel #walletOpen .sunCoin{display:inline-grid;place-items:center;width:30px;height:30px;flex:0 0 30px;border:1px solid #eebd5a;border-radius:50%;background:radial-gradient(circle,#fff0a0,#d88b10);color:#fff9c2;box-shadow:0 0 10px #e6a63288;font-size:25px;animation:slTitaniumCoin 7s linear infinite}
+.sl-titanium-panel #walletOpen small{display:block;color:#eee;font:400 10px/1.2 system-ui,sans-serif}
+.sl-titanium-panel #walletOpen strong{display:block;color:#ffd36b;font:700 16px/1.2 system-ui,sans-serif}
+@keyframes slTitaniumEcg{from{background-position:0 center}to{background-position:136px center}}
+@keyframes slTitaniumCoin{to{transform:rotate(360deg)}}
+@media(max-width:820px),(max-width:1100px) and (pointer:coarse){.sl-titanium-panel{max-width:100%;min-width:0}.sl-titanium-panel>.sl-titanium-ecg{opacity:.32}.sl-titanium-points:not([hidden]),.sl-titanium-panel #walletOpen:not([hidden]){gap:5px;padding:4px 7px!important;min-height:38px}.sl-titanium-points[data-sl-sp-display]::before,.sl-titanium-panel #walletOpen .sunCoin{width:25px;height:25px;flex-basis:25px;font-size:20px}.sl-titanium-points[data-sl-sp-display]::after{font-size:10px}}
+@media(prefers-reduced-motion:reduce){.sl-titanium-panel>.sl-titanium-ecg,.sl-titanium-points[data-sl-sp-display]::before,.sl-titanium-panel #walletOpen .sunCoin{animation:none!important}}
+`;document.head.append(style);
+const d='M0 24 H12 Q18 14 24 24 H42 L47 27 53 4 59 36 65 22 72 24 H83 Q94 8 106 24 H136';
+const tile='<svg xmlns="http://www.w3.org/2000/svg" width="136" height="48" viewBox="0 0 136 48"><path d="'+d+'" fill="none" stroke="#ffd84d" stroke-opacity=".30" stroke-width="7" stroke-linejoin="round"/><path d="'+d+'" fill="none" stroke="#fff27a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></svg>';
+const image='url("data:image/svg+xml,'+encodeURIComponent(tile)+'")';
+function skin(root){if(!root||root.matches('a,button,select,span,svg')||root.closest('dialog,.promo,.hero-art')||root.classList.contains('sl-titanium-panel'))return;
+if(getComputedStyle(root).position==='static')root.classList.add('sl-titanium-static');root.classList.add('sl-titanium-panel');
+if(root.matches('.account-bar')&&(root.querySelector('.sport-adrenaline-ecg')||document.querySelector('script[src*="sport-adrenaline-ecg.js"]')))return;
+const line=document.createElement('div');line.className='sl-titanium-ecg';line.setAttribute('aria-hidden','true');line.style.backgroundImage=image;root.prepend(line)}
+function scan(){const panels=new Set();for(const e of document.querySelectorAll(configured)){if(e.matches('header')){const inner=e.querySelector('.account-controls,.header-actions,.gem-toolbar,.account-bar,.top');if(inner){panels.add(inner);continue}if(!e.querySelector('button,select,a[href]'))continue;if(e.querySelector('h1')&&!e.querySelector('select'))continue}if(e.matches('.sl-weather-brandline,[data-sl-weather-title],#sl-official-telegram'))continue;if(e.matches('header,.topbar,.topnav,.account-bar,.gem-toolbar,.account-controls,.header-actions,.top'))panels.add(e)}
+for(const e of document.querySelectorAll('.account-bar,.account-controls,.header-actions,.gem-toolbar,.topbar,.topnav'))if(![...panels].some(p=>p!==e&&p.contains(e)))panels.add(e);
+for(const e of panels)if(![...panels].some(p=>p!==e&&p.contains(e)))skin(e);
+for(const e of document.querySelectorAll('.lp-server-points,.sport-balance')){if(!e.closest('dialog')&&(e.closest('.sl-titanium-panel')||e.closest('#lp-shared-notice'))){const val=e.textContent.replace(/^[☀☼✦\s\uFE0F]+/u,'').trim();if(!val)continue;if(e.getAttribute('data-sl-sp-display')!==val)e.setAttribute('data-sl-sp-display',val);e.classList.add('sl-titanium-points')}}
+}
+let pending=false;function schedule(){if(pending)return;pending=true;requestAnimationFrame(()=>{pending=false;scan()})}
+function start(){scan();new MutationObserver(schedule).observe(document.body,{childList:true,subtree:true,characterData:true});}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start,{once:true});else start();
+})();
