@@ -19,7 +19,7 @@ check(JSON.stringify(api.lessons('fr'))===JSON.stringify(base),'English fallback
 check(api.checkAnswer('unknown',0,'en')===null,'unknown lesson');
 
 const risk=api.lessons('en','risk'),all=api.lessons('en','all');
-check(risk.length===10&&all.length===40&&new Set(all.map(l=>l.id)).size===40,'module counts');
+check(risk.length===10&&all.length===52&&new Set(all.map(l=>l.id)).size===52,'module counts');
 for(const lang of api.languages){const lessons=api.lessons(lang,'risk');check(lessons.map(l=>l.id).join(',')===risk.map(l=>l.id).join(','),'risk localization');
  for(const l of lessons){check(['title','theory','example','question','explanation'].every(k=>typeof l[k]==='string'&&l[k].length>0),'risk content');check(l.options.length===3&&new Set(l.options).size===3,'risk options');check(l.correct===risk.find(b=>b.id===l.id).correct,'translation answer');for(let i=0;i<3;i++)check(api.checkAnswer(l.id,i,lang).correct===(i===l.correct),'risk scoring');}}
 const sample={capital:10000,riskPercent:.5,entry:100,stop:95,target:110};
@@ -50,8 +50,25 @@ for(let i=0;i<=100;i++){const w=i,r=api.portfolioReturn([{weight:w,rate:10},{wei
 
 
 const psych=api.lessons('en','psychology');
-check(psych.length===10&&api.modules.join(',')==='foundations,risk,capital,psychology','psychology module');
+check(psych.length===10&&api.modules.includes('psychology'),'psychology module');
 for(const lang of api.languages){const ls=api.lessons(lang,'psychology');check(ls.map(l=>l.id).join(',')===psych.map(l=>l.id).join(','),'psychology localization');
  for(const l of ls){check(['title','theory','example','question','explanation'].every(k=>typeof l[k]==='string'&&l[k].length>0),'psychology content');check(l.options.length===3&&new Set(l.options).size===3,'psychology choices');check(l.correct===psych.find(b=>b.id===l.id).correct,'psychology translation answer');for(let i=0;i<3;i++)check(api.checkAnswer(l.id,i,lang).correct===(i===l.correct),'psychology scoring');}}
+
+
+const fund=api.lessons('en','fundamental');
+check(fund.length===12&&api.modules.includes('fundamental'),'fundamental module');
+for(const lang of api.languages){const ls=api.lessons(lang,'fundamental');check(ls.map(l=>l.id).join(',')===fund.map(l=>l.id).join(','),'fundamental localization');
+ for(const l of ls){check(['title','theory','example','question','explanation'].every(k=>typeof l[k]==='string'&&l[k].length>0),'fundamental content');check(l.options.length===3&&new Set(l.options).size===3,'fundamental choices');check(l.correct===fund.find(b=>b.id===l.id).correct,'fundamental translation answer');for(let i=0;i<3;i++)check(api.checkAnswer(l.id,i,lang).correct===(i===l.correct),'fundamental scoring');}}
+const equity=api.equityMetrics({price:20,shares:100,earnings:200,revenue:1000});
+check(equity.cap===2000&&equity.pe===10&&equity.margin===20,'equity example');
+check(api.equityMetrics({price:20,shares:100,earnings:-50,revenue:1000}).pe===null,'negative earnings');
+check(api.equityMetrics({price:20,shares:100,earnings:0,revenue:0}).margin===null,'zero revenue');
+check(api.equityMetrics({price:-1,shares:100,earnings:200,revenue:1000})===null,'invalid share price');
+const token=api.tokenMetrics({price:2,circulating:100,maximum:500});
+check(token.cap===200&&token.fdv===1000&&token.circulatingPercent===20,'token example');
+check(api.tokenMetrics({price:2,circulating:600,maximum:500})===null,'invalid supply');
+check(Math.abs(api.presentValue({payment:121,rate:10,periods:2})-100)<1e-8,'discount example');
+check(api.presentValue({payment:100,rate:-100,periods:1})===null,'invalid discount rate');
+for(let i=1;i<=100;i++){const p=api.tokenMetrics({price:i,circulating:100,maximum:500});check(p.fdv>=p.cap&&p.circulatingPercent===20,'supply relationship');const x=api.presentValue({payment:100,rate:i,periods:2});check(x>0&&x<100,'positive discount');}
 
 console.log('PASS: '+checks+' course checks');
