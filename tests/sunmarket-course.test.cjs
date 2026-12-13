@@ -17,4 +17,20 @@ for(const lang of api.languages){
 }
 check(JSON.stringify(api.lessons('fr'))===JSON.stringify(base),'English fallback');
 check(api.checkAnswer('unknown',0,'en')===null,'unknown lesson');
-console.log('PASS: '+checks+' foundations course checks');
+
+const risk=api.lessons('en','risk'),all=api.lessons('en','all');
+check(risk.length===10&&all.length===22&&new Set(all.map(l=>l.id)).size===22,'module counts');
+for(const lang of api.languages){const lessons=api.lessons(lang,'risk');check(lessons.map(l=>l.id).join(',')===risk.map(l=>l.id).join(','),'risk localization');
+ for(const l of lessons){check(['title','theory','example','question','explanation'].every(k=>typeof l[k]==='string'&&l[k].length>0),'risk content');check(l.options.length===3&&new Set(l.options).size===3,'risk options');check(l.correct===risk.find(b=>b.id===l.id).correct,'translation answer');for(let i=0;i<3;i++)check(api.checkAnswer(l.id,i,lang).correct===(i===l.correct),'risk scoring');}}
+const sample={capital:10000,riskPercent:.5,entry:100,stop:95,target:110};
+const calc=api.riskCalc(sample);check(calc.quantity===10&&calc.plannedLoss===50&&calc.potentialReward===100&&calc.ratio===2,'sample calculation');
+const costs=api.riskCalc({...sample,entryCost:1,exitCost:1});check(costs.quantity===7&&costs.plannedLoss===49&&costs.potentialReward===56&&costs.capitalUsed===707,'cost inclusion');
+check(api.riskCalc({...sample,riskPercent:100,stop:99}).quantity===100,'cash cap');
+check(api.riskCalc({...sample,stop:100})===null,'invalid stop');
+check(api.riskCalc({...sample,target:90})===null,'invalid target');
+check(api.riskCalc({...sample,entryCost:-1})===null,'negative cost');
+check(api.riskCalc({...sample,riskPercent:0})===null,'zero budget');
+check(api.recovery(20)===25&&api.recovery(50)===100&&api.recovery(100)===null,'recovery formula');
+for(let i=1;i<=300;i++){const capital=1000+i*53,entry=30+i*.4,stop=entry*.92,target=entry*1.2,riskPercent=.1+i/100,entryCost=.2,exitCost=.3;const v=api.riskCalc({capital,entry,stop,target,riskPercent,entryCost,exitCost});check(v.quantity>=0&&Number.isInteger(v.quantity)&&v.plannedLoss<=v.budget+1e-8&&v.capitalUsed<=capital+1e-8,'bounded position '+i);}
+
+console.log('PASS: '+checks+' course and risk checks');
