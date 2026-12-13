@@ -2298,9 +2298,451 @@ const fundamentalRaw=[
   ]
  ]
 ];
+const backtestRaw=[
+ [
+  "back-definition",
+  [
+   [
+    "Что такое бэктест",
+    "Бэктест применяет заранее заданные правила к прошлым данным с моделью исполнения и издержек. Он оценивает исторический результат, а не предсказывает будущий. Синтетические цены позволяют проверить логику, но не рыночную эффективность.",
+    "Правила входа и выхода фиксируют до запуска теста.",
+    "Что доказывает успешный бэктест?",
+    [
+     "Гарантированную прибыль",
+     "Результат на использованных данных и допущениях",
+     "Отсутствие риска"
+    ],
+    1,
+    "Результат зависит от данных и модели."
+   ],
+   [
+    "Що таке бектест",
+    "Бектест застосовує заздалегідь задані правила до минулих даних із моделлю виконання та витрат. Він оцінює історичний результат, а не прогнозує майбутнє. Синтетичні ціни перевіряють логіку, але не ринкову ефективність.",
+    "Правила входу й виходу фіксують до запуску тесту.",
+    "Що доводить успішний бектест?",
+    [
+     "Гарантований прибуток",
+     "Результат на використаних даних і припущеннях",
+     "Відсутність ризику"
+    ],
+    1,
+    "Результат залежить від даних і моделі."
+   ],
+   [
+    "What is backtesting?",
+    "A backtest applies predefined rules to past data using an execution and cost model. It evaluates historical outcomes, not future returns. Synthetic prices test logic, not market effectiveness.",
+    "Entry and exit rules are fixed before testing.",
+    "What does a successful backtest establish?",
+    [
+     "Guaranteed profit",
+     "An outcome under the data and assumptions used",
+     "Absence of risk"
+    ],
+    1,
+    "The result depends on the data and model."
+   ]
+  ]
+ ],
+ [
+  "back-rules",
+  [
+   [
+    "Правила стратегии",
+    "Формализуйте условия входа, выхода, размера позиции и прекращения теста. SMA — среднее последних n цен. Пересечение быстрой и медленной SMA служит примером проверяемого правила, а не готовой рекомендации.",
+    "Если сигнал появился на закрытии свечи, исполнение моделируют на следующем доступном наблюдении.",
+    "Когда можно использовать сигнал закрытия?",
+    [
+     "До закрытия",
+     "В любой момент прошлого",
+     "После появления цены закрытия"
+    ],
+    2,
+    "Сигнал не должен использовать неизвестную на тот момент цену."
+   ],
+   [
+    "Правила стратегії",
+    "Формалізуйте умови входу, виходу, розміру позиції та завершення тесту. SMA — середнє останніх n цін. Перетин швидкої та повільної SMA є прикладом правила, а не рекомендацією.",
+    "Сигнал після закриття свічки моделюють із виконанням на наступному доступному спостереженні.",
+    "Коли можна використовувати сигнал закриття?",
+    [
+     "До закриття",
+     "Будь-коли в минулому",
+     "Після появи ціни закриття"
+    ],
+    2,
+    "Сигнал не має використовувати невідому на той момент ціну."
+   ],
+   [
+    "Strategy rules",
+    "Formalize entry, exit, sizing and test termination. SMA averages the last n prices. A fast/slow SMA crossover illustrates a testable rule, not a recommendation.",
+    "A close-based signal is modeled as executing at the next available observation.",
+    "When can a close-based signal be used?",
+    [
+     "Before the close",
+     "At any past moment",
+     "After the closing price is known"
+    ],
+    2,
+    "A signal must not use prices that were unknown at the time."
+   ]
+  ]
+ ],
+ [
+  "back-cost",
+  [
+   [
+    "Комиссии и исполнение",
+    "Модель учитывает комиссии, спред, проскальзывание и доступность ликвидности. Игнорирование издержек завышает результат. Упрощённая модель исполнения не воспроизводит книгу заявок.",
+    "Валовая прибыль 30, суммарные издержки 8.",
+    "Какова чистая прибыль?",
+    [
+     "38",
+     "22",
+     "30"
+    ],
+    1,
+    "30 − 8 = 22."
+   ],
+   [
+    "Комісії та виконання",
+    "Модель враховує комісії, спред, прослизання та ліквідність. Ігнорування витрат завищує результат. Спрощене виконання не відтворює книгу заявок.",
+    "Валовий прибуток 30, сумарні витрати 8.",
+    "Який чистий прибуток?",
+    [
+     "38",
+     "22",
+     "30"
+    ],
+    1,
+    "30 − 8 = 22."
+   ],
+   [
+    "Costs and execution",
+    "The model accounts for fees, spreads, slippage and liquidity. Ignoring costs overstates performance. Simplified execution does not reproduce an order book.",
+    "Gross profit 30, total costs 8.",
+    "What is net profit?",
+    [
+     "38",
+     "22",
+     "30"
+    ],
+    1,
+    "30 − 8 = 22."
+   ]
+  ]
+ ],
+ [
+  "back-winrate",
+  [
+   [
+    "Win Rate — доля прибыльных сделок",
+    "Win Rate равен числу прибыльных закрытых сделок, делённому на все закрытые сделки. Нулевые результаты включаются в знаменатель. Высокий Win Rate не гарантирует положительную доходность.",
+    "6 прибыльных из 10 закрытых сделок.",
+    "Каков Win Rate?",
+    [
+     "60%",
+     "40%",
+     "6%"
+    ],
+    0,
+    "6 / 10 × 100 = 60%."
+   ],
+   [
+    "Win Rate — частка прибуткових угод",
+    "Win Rate дорівнює кількості прибуткових закритих угод, поділеній на всі закриті угоди. Нульові результати входять у знаменник. Високий Win Rate не гарантує прибутковості.",
+    "6 прибуткових із 10 закритих угод.",
+    "Який Win Rate?",
+    [
+     "60%",
+     "40%",
+     "6%"
+    ],
+    0,
+    "6 / 10 × 100 = 60%."
+   ],
+   [
+    "Win rate",
+    "Win rate equals profitable closed trades divided by all closed trades. Breakeven trades are included in the denominator. High win rate does not guarantee positive returns.",
+    "6 profitable trades out of 10 closed trades.",
+    "What is the win rate?",
+    [
+     "60%",
+     "40%",
+     "6%"
+    ],
+    0,
+    "6 / 10 × 100 = 60%."
+   ]
+  ]
+ ],
+ [
+  "back-factor",
+  [
+   [
+    "Profit Factor",
+    "Profit Factor — сумма положительных чистых результатов, делённая на абсолютную сумму отрицательных. При отсутствии убытков конечное значение не определено; малая выборка ненадёжна.",
+    "Положительные результаты 150, отрицательные −100.",
+    "Каков Profit Factor?",
+    [
+     "0,67",
+     "50",
+     "1,5"
+    ],
+    2,
+    "150 / 100 = 1,5."
+   ],
+   [
+    "Profit Factor",
+    "Profit Factor — сума додатних чистих результатів, поділена на абсолютну суму від’ємних. За відсутності збитків скінченне значення не визначено; мала вибірка ненадійна.",
+    "Додатні результати 150, від’ємні −100.",
+    "Який Profit Factor?",
+    [
+     "0,67",
+     "50",
+     "1,5"
+    ],
+    2,
+    "150 / 100 = 1,5."
+   ],
+   [
+    "Profit factor",
+    "Profit factor is the sum of positive net trade outcomes divided by the absolute sum of negative outcomes. With no losses, a finite value is undefined; small samples are unreliable.",
+    "Positive outcomes total 150, negative outcomes −100.",
+    "What is the profit factor?",
+    [
+     "0.67",
+     "50",
+     "1.5"
+    ],
+    2,
+    "150 / 100 = 1.5."
+   ]
+  ]
+ ],
+ [
+  "back-expectancy",
+  [
+   [
+    "Средний результат сделки",
+    "Историческое математическое ожидание оценивают как средний чистый результат закрытой сделки. Оно зависит от частоты выигрышей и величины выигрышей и потерь. Это оценка выборки, а не обещание будущих результатов.",
+    "Чистые результаты: +30, −10, −5.",
+    "Каков средний результат?",
+    [
+     "15",
+     "5",
+     "10"
+    ],
+    1,
+    "(30 − 10 − 5) / 3 = 5."
+   ],
+   [
+    "Середній результат угоди",
+    "Історичне математичне сподівання оцінюють як середній чистий результат закритої угоди. Воно залежить від частоти й величини виграшів та втрат. Це оцінка вибірки, а не обіцянка майбутнього результату.",
+    "Чисті результати: +30, −10, −5.",
+    "Який середній результат?",
+    [
+     "15",
+     "5",
+     "10"
+    ],
+    1,
+    "(30 − 10 − 5) / 3 = 5."
+   ],
+   [
+    "Average trade outcome",
+    "Historical expectancy is estimated as the mean net closed-trade outcome. It depends on win frequency and win/loss sizes. It is a sample estimate, not a promise of future outcomes.",
+    "Net outcomes: +30, −10, −5.",
+    "What is the mean outcome?",
+    [
+     "15",
+     "5",
+     "10"
+    ],
+    1,
+    "(30 − 10 − 5) / 3 = 5."
+   ]
+  ]
+ ],
+ [
+  "back-drawdown",
+  [
+   [
+    "Кривая капитала и максимальная просадка",
+    "Кривая капитала учитывает денежный остаток и текущую оценку открытых позиций. Максимальная просадка — наибольшее относительное падение от предыдущего максимума. По закрытым сделкам она может недооценивать внутрипозиционные потери.",
+    "Капитал вырос до 1 200, затем снизился до 900.",
+    "Какова просадка от максимума?",
+    [
+     "30%",
+     "20%",
+     "25%"
+    ],
+    2,
+    "(1 200 − 900) / 1 200 = 25%."
+   ],
+   [
+    "Крива капіталу та максимальне просідання",
+    "Крива капіталу враховує грошовий залишок і поточну оцінку відкритих позицій. Максимальне просідання — найбільше відносне падіння від попереднього максимуму. За закритими угодами воно може недооцінювати втрати всередині позицій.",
+    "Капітал зріс до 1 200, потім знизився до 900.",
+    "Яке просідання від максимуму?",
+    [
+     "30%",
+     "20%",
+     "25%"
+    ],
+    2,
+    "(1 200 − 900) / 1 200 = 25%."
+   ],
+   [
+    "Equity curve and maximum drawdown",
+    "An equity curve includes cash and marked-to-market open positions. Maximum drawdown is the largest proportional decline from a prior peak. Closed-trade-only equity can understate intratrade losses.",
+    "Equity rises to 1,200 then falls to 900.",
+    "What is the peak-to-trough drawdown?",
+    [
+     "30%",
+     "20%",
+     "25%"
+    ],
+    2,
+    "(1,200 − 900) / 1,200 = 25%."
+   ]
+  ]
+ ],
+ [
+  "back-bias",
+  [
+   [
+    "Заглядывание в будущее и качество данных",
+    "Look-ahead bias возникает при использовании информации, недоступной в момент решения. Survivorship bias появляется, когда исключают исчезнувшие активы. Пропуски, неверные цены и корпоративные события требуют проверки.",
+    "Выбор лучшего входа с использованием максимума следующего дня искажает тест.",
+    "Как называется использование будущих данных?",
+    [
+     "Look-ahead bias",
+     "Диверсификация",
+     "Спред"
+    ],
+    0,
+    "Будущие данные нельзя использовать для исторического решения."
+   ],
+   [
+    "Зазирання в майбутнє та якість даних",
+    "Look-ahead bias виникає при використанні інформації, недоступної в момент рішення. Survivorship bias виникає, коли виключають зниклі активи. Пропуски, хибні ціни та корпоративні події потребують перевірки.",
+    "Вибір найкращого входу за максимумом наступного дня спотворює тест.",
+    "Як називається використання майбутніх даних?",
+    [
+     "Look-ahead bias",
+     "Диверсифікація",
+     "Спред"
+    ],
+    0,
+    "Майбутні дані не можна використовувати для історичного рішення."
+   ],
+   [
+    "Look-ahead bias and data quality",
+    "Look-ahead bias uses information unavailable at decision time. Survivorship bias excludes assets that disappeared. Missing values, erroneous prices and corporate actions require review.",
+    "Selecting an entry using the next day's high distorts the test.",
+    "What is using future data called?",
+    [
+     "Look-ahead bias",
+     "Diversification",
+     "Spread"
+    ],
+    0,
+    "Future data cannot be used for a historical decision."
+   ]
+  ]
+ ],
+ [
+  "back-overfit",
+  [
+   [
+    "Переобучение и вневыборочная проверка",
+    "Подбор множества параметров под одну историю может обнаружить случайный шум вместо устойчивой закономерности. Данные разработки и проверки разделяют хронологически. Повторная настройка по проверочной выборке лишает её независимости.",
+    "Параметры выбраны на первых 70% истории, последние 30% оставлены для проверки.",
+    "Какую часть используют для независимой проверки?",
+    [
+     "Первые 70%",
+     "Последние 30%",
+     "Только лучшие сделки"
+    ],
+    1,
+    "Отложенный период не используют при подборе параметров."
+   ],
+   [
+    "Перенавчання та позавибіркова перевірка",
+    "Підбір багатьох параметрів під одну історію може виявити випадковий шум замість стійкої закономірності. Дані розробки та перевірки розділяють хронологічно. Повторне налаштування на перевірочній вибірці позбавляє її незалежності.",
+    "Параметри обрано на перших 70% історії, останні 30% залишено для перевірки.",
+    "Яку частину використовують для незалежної перевірки?",
+    [
+     "Перші 70%",
+     "Останні 30%",
+     "Лише найкращі угоди"
+    ],
+    1,
+    "Відкладений період не використовують для підбору параметрів."
+   ],
+   [
+    "Overfitting and out-of-sample testing",
+    "Tuning many parameters to one history can identify noise rather than a robust pattern. Development and test data are separated chronologically. Retuning on test data removes its independence.",
+    "Parameters are chosen on the first 70% of history; the final 30% is held out.",
+    "Which portion is used for independent evaluation?",
+    [
+     "First 70%",
+     "Final 30%",
+     "Only the best trades"
+    ],
+    1,
+    "Held-out data is not used for parameter selection."
+   ]
+  ]
+ ],
+ [
+  "back-robust",
+  [
+   [
+    "Устойчивость и форвард-тест",
+    "Проверяйте чувствительность к параметрам, издержкам и рыночным режимам. Форвард-тест наблюдает заранее определённые правила на новых данных без подгонки. Ни бэктест, ни деморезультаты не гарантируют доходность.",
+    "Стратегия прибыльна только при одной комбинации параметров, соседние варианты убыточны.",
+    "Что показывает такая чувствительность?",
+    [
+     "Гарантию устойчивости",
+     "Отсутствие издержек",
+     "Повод исследовать переобучение"
+    ],
+    2,
+    "Узкая область успешных параметров может быть признаком подгонки."
+   ],
+   [
+    "Стійкість і форвард-тест",
+    "Перевіряйте чутливість до параметрів, витрат і ринкових режимів. Форвард-тест спостерігає за заздалегідь визначеними правилами на нових даних без підгонки. Бектест і деморезультати не гарантують дохідності.",
+    "Стратегія прибуткова лише за однієї комбінації параметрів, сусідні варіанти збиткові.",
+    "Що показує така чутливість?",
+    [
+     "Гарантію стійкості",
+     "Відсутність витрат",
+     "Привід дослідити перенавчання"
+    ],
+    2,
+    "Вузька область успішних параметрів може бути ознакою підгонки."
+   ],
+   [
+    "Robustness and forward testing",
+    "Check sensitivity to parameters, costs and market regimes. Forward testing observes predefined rules on new data without retuning. Neither backtests nor demo outcomes guarantee returns.",
+    "A strategy profits at only one parameter combination; neighboring settings lose money.",
+    "What does this sensitivity suggest?",
+    [
+     "Guaranteed robustness",
+     "Absence of costs",
+     "A reason to investigate overfitting"
+    ],
+    2,
+    "A narrow region of successful parameters may indicate curve fitting."
+   ]
+  ]
+ ]
+];
 const languages=['ru','uk','en'];
-const modules=Object.freeze(['foundations','risk','capital','psychology','fundamental']);
-function lessons(lang,module='foundations'){const i=languages.includes(lang)?languages.indexOf(lang):2;return (module==='risk'?riskRaw:module==='capital'?capitalRaw:module==='psychology'?psychologyRaw:module==='fundamental'?fundamentalRaw:module==='all'?[...raw,...riskRaw,...capitalRaw,...psychologyRaw,...fundamentalRaw]:raw).map(([id,translations])=>{const [title,theory,example,question,options,correct,explanation]=translations[i];return {id,title,theory,example,question,options,correct,explanation};});}
+const modules=Object.freeze(['foundations','risk','capital','psychology','fundamental','backtest']);
+function lessons(lang,module='foundations'){const i=languages.includes(lang)?languages.indexOf(lang):2;return (module==='risk'?riskRaw:module==='capital'?capitalRaw:module==='psychology'?psychologyRaw:module==='fundamental'?fundamentalRaw:module==='backtest'?backtestRaw:module==='all'?[...raw,...riskRaw,...capitalRaw,...psychologyRaw,...fundamentalRaw,...backtestRaw]:raw).map(([id,translations])=>{const [title,theory,example,question,options,correct,explanation]=translations[i];return {id,title,theory,example,question,options,correct,explanation};});}
 function checkAnswer(id,choice,lang){const l=lessons(lang,'all').find(l=>l.id===id);return l&&Number.isInteger(choice)&&choice>=0&&choice<l.options.length?{correct:choice===l.correct,answer:l.correct,explanation:l.explanation}:null;}
 // Hypothetical cash-only long position, no leverage. Costs are estimated per unit.
 function riskCalc({capital,riskPercent,entry,stop,target,entryCost=0,exitCost=0}={}){
@@ -2317,5 +2759,24 @@ function portfolioReturn(assets){if(!Array.isArray(assets)||!assets.length||!ass
 function equityMetrics({price,shares,earnings,revenue}={}){if(![price,shares,earnings,revenue].every(Number.isFinite)||price<0||shares<=0||revenue<0)return null;const cap=price*shares,pe=earnings>0?cap/earnings:null,margin=revenue>0?100*earnings/revenue:null;return [cap,pe,margin].every(v=>v===null||Number.isFinite(v))?{cap,pe,margin}:null;}
 function tokenMetrics({price,circulating,maximum}={}){if(![price,circulating,maximum].every(Number.isFinite)||price<0||circulating<0||maximum<=0||circulating>maximum)return null;const cap=price*circulating,fdv=price*maximum;return [cap,fdv].every(Number.isFinite)?{cap,fdv,circulatingPercent:100*circulating/maximum}:null;}
 function presentValue({payment,rate,periods}={}){if(![payment,rate,periods].every(Number.isFinite)||payment<0||rate<=-100||!Number.isInteger(periods)||periods<0||periods>1000)return null;const v=payment/Math.pow(1+rate/100,periods);return Number.isFinite(v)?v:null;}
-const api=Object.freeze({lessons,checkAnswer,modules,riskCalc,recovery,compound,realReturn,portfolioReturn,equityMetrics,tokenMetrics,presentValue,languages:Object.freeze(languages)});if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.SunMarketCourse=api;
+// Educational SMA crossover: close signal at t, execution at t+1 close, fractional cash-only long, costs on both sides.
+function backtest({prices,capital=1000,fast=3,slow=6,costPercent=.1}={}){
+ if(!Array.isArray(prices)||prices.length>2000||!prices.every(p=>Number.isFinite(p)&&p>0)||!Number.isFinite(capital)||capital<=0||!Number.isInteger(fast)||!Number.isInteger(slow)||fast<2||slow<=fast||prices.length<slow+2||!Number.isFinite(costPercent)||costPercent<0||costPercent>=100)return null;
+ const fee=costPercent/100,curve=[capital],trades=[];let cash=capital,units=0,basis=0,entry=0,pending=null,prev=null;
+ const close=(price,i)=>{cash=units*price*(1-fee);trades.push({entry,exit:i,pnl:cash-basis});units=0;basis=0;};
+ for(let i=0;i<prices.length;i++){
+ const p=prices[i],last=i===prices.length-1;
+ if(pending==='sell'&&units>0)close(p,i);
+ if(pending==='buy'&&units===0&&!last){basis=cash;entry=i;units=cash/(p*(1+fee));cash=0;}
+ pending=null;
+ if(last&&units>0)close(p,i);
+ curve.push(cash+units*p);
+ if(i>=slow-1&&!last){const avg=n=>prices.slice(i-n+1,i+1).reduce((a,b)=>a+b,0)/n;const diff=avg(fast)-avg(slow);if(prev!==null){if(prev<=0&&diff>0&&units===0)pending='buy';else if(prev>=0&&diff<0&&units>0)pending='sell';}prev=diff;}
+ }
+ let peak=capital,maxDrawdown=0;for(const value of curve){peak=Math.max(peak,value);maxDrawdown=Math.max(maxDrawdown,100*(peak-value)/peak);}
+ const wins=trades.filter(t=>t.pnl>0),losses=trades.filter(t=>t.pnl<0),grossProfit=wins.reduce((a,t)=>a+t.pnl,0),grossLoss=-losses.reduce((a,t)=>a+t.pnl,0),n=trades.length;
+ const result={ending:cash,returnPercent:100*(cash/capital-1),maxDrawdown,winRate:n?100*wins.length/n:null,profitFactor:grossLoss>0?grossProfit/grossLoss:null,expectancy:n?(grossProfit-grossLoss)/n:null,tradeCount:n,curve,trades};
+ return curve.every(Number.isFinite)&&Object.entries(result).filter(([k])=>!['curve','trades'].includes(k)).every(([,v])=>v===null||Number.isFinite(v))?result:null;
+}
+const api=Object.freeze({lessons,checkAnswer,modules,riskCalc,recovery,compound,realReturn,portfolioReturn,equityMetrics,tokenMetrics,presentValue,backtest,languages:Object.freeze(languages)});if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.SunMarketCourse=api;
 })(typeof window!=='undefined'?window:globalThis);
