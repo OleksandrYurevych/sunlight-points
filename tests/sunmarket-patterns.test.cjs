@@ -187,4 +187,16 @@ for(const [series,id] of [[kick,'kickb'],[kickMirror,'kicks']]){
 console.log('Final score IDs exercised by gap fixtures and kicking cases: '+allSeen.size);
 console.log('Not exercised by these fixtures: '+Object.keys(engine.catalog).filter(id=>!allSeen.has(id)).join(', '));
 
+
+const feedBars=Array.from({length:8},(_,i)=>({time:i*ms}));
+const feedPatterns=[{id:'dt',start:1,end:6,kind:'chart',confirmed:true},{id:'doji',start:6,end:6,kind:'candle'},{id:'dt',start:1,end:6,kind:'chart',confirmed:false},{id:'hammer',start:7,end:7,kind:'candle'},{id:'db',start:0,end:3,kind:'chart'},{id:'engb',start:4,end:5,kind:'candle'}];
+const feed=engine.recentPatterns(feedPatterns,feedBars,ms,7*ms);
+check(feed.length===3,'current feed includes every distinct recent detection');
+check(feed[0].id==='dt'&&feed[0].confirmed,'confirmed pattern first on same candle');
+check(!feed.some(p=>p.end===7||p.end===3),'open and older candles excluded');
+check(engine.recentPatterns(feedPatterns,feedBars,ms,8*ms)[0].id==='hammer','new closed candle comes first');
+check(engine.recentPatterns(feedPatterns,feedBars,ms,7*ms,1).length===2,'one candle selection');
+check(engine.recentPatterns([],feedBars,ms,7*ms).length===0,'empty feed');
+check(engine.recentPatterns(feedPatterns,feedBars,0,7*ms).length===0,'invalid interval');
+
 console.log('PASS: '+checks+' scanner integrity checks');
