@@ -972,9 +972,363 @@ const riskRaw=[
   ]
  ]
 ];
+const capitalRaw=[
+ [
+  "capital-allocation",
+  [
+   [
+    "Распределение капитала",
+    "Капитал распределяют между активами, денежным резервом и другими целями. Вес позиции равен её стоимости, делённой на общую стоимость портфеля. Распределение зависит от горизонта, обязательств и способности переносить потери.",
+    "В учебном портфеле 10 000 единиц позиция стоимостью 2 000 занимает 20%.",
+    "Каков вес позиции?",
+    [
+     "2%",
+     "20%",
+     "50%"
+    ],
+    1,
+    "2 000 / 10 000 × 100 = 20%."
+   ],
+   [
+    "Розподіл капіталу",
+    "Капітал розподіляють між активами, грошовим резервом та іншими цілями. Вага позиції дорівнює її вартості, поділеній на загальну вартість портфеля. Розподіл залежить від горизонту, зобов’язань та здатності переносити втрати.",
+    "У навчальному портфелі 10 000 одиниць позиція вартістю 2 000 має вагу 20%.",
+    "Яка вага позиції?",
+    [
+     "2%",
+     "20%",
+     "50%"
+    ],
+    1,
+    "2 000 / 10 000 × 100 = 20%."
+   ],
+   [
+    "Capital allocation",
+    "Capital is allocated among assets, cash reserves and other goals. Position weight equals its value divided by total portfolio value. Allocation depends on horizon, obligations and loss capacity.",
+    "In a hypothetical 10,000-unit portfolio, a 2,000-unit position weighs 20%.",
+    "What is the position weight?",
+    [
+     "2%",
+     "20%",
+     "50%"
+    ],
+    1,
+    "2,000 / 10,000 × 100 = 20%."
+   ]
+  ]
+ ],
+ [
+  "capital-diversification",
+  [
+   [
+    "Диверсификация и концентрация",
+    "Диверсификация распределяет экспозицию между различными источниками риска. Множество активов одной отрасли не обязательно обеспечивает независимость. Концентрация усиливает влияние отдельной позиции; диверсификация не исключает убытков.",
+    "Портфель из пяти активов, каждый из которых зависит от одной компании, может оставаться концентрированным.",
+    "Что важно для диверсификации?",
+    [
+     "Только количество названий",
+     "Только цена активов",
+     "Различие источников риска"
+    ],
+    2,
+    "Разные названия не гарантируют независимых рисков."
+   ],
+   [
+    "Диверсифікація та концентрація",
+    "Диверсифікація розподіляє експозицію між різними джерелами ризику. Багато активів однієї галузі не обов’язково забезпечують незалежність. Концентрація посилює вплив окремої позиції; диверсифікація не усуває збитків.",
+    "П’ять активів, залежних від однієї компанії, можуть залишатися концентрованими.",
+    "Що важливо для диверсифікації?",
+    [
+     "Лише кількість назв",
+     "Лише ціна активів",
+     "Відмінність джерел ризику"
+    ],
+    2,
+    "Різні назви не гарантують незалежних ризиків."
+   ],
+   [
+    "Diversification and concentration",
+    "Diversification spreads exposure across different sources of risk. Many assets in one industry do not necessarily provide independence. Concentration increases the impact of one position; diversification cannot eliminate losses.",
+    "Five assets dependent on one company may remain concentrated.",
+    "What matters for diversification?",
+    [
+     "Only the number of names",
+     "Only asset prices",
+     "Different sources of risk"
+    ],
+    2,
+    "Different names do not guarantee independent risks."
+   ]
+  ]
+ ],
+ [
+  "capital-compound",
+  [
+   [
+    "Сложный процент",
+    "При реинвестировании результат периода меняет базу следующего периода. Для постоянной ставки r и n периодов итог C × (1+r)^n. Это математический сценарий, не прогноз доходности; реальные ставки меняются.",
+    "1 000 при условных 10% за период дважды превращаются в 1 210.",
+    "Каков итог?",
+    [
+     "1 200",
+     "1 210",
+     "2 000"
+    ],
+    1,
+    "1 000 × 1,1² = 1 210."
+   ],
+   [
+    "Складний відсоток",
+    "При реінвестуванні результат періоду змінює базу наступного. Для сталої ставки r і n періодів підсумок C × (1+r)^n. Це математичний сценарій, не прогноз дохідності; реальні ставки змінюються.",
+    "1 000 за умовних 10% за період двічі перетворюються на 1 210.",
+    "Який підсумок?",
+    [
+     "1 200",
+     "1 210",
+     "2 000"
+    ],
+    1,
+    "1 000 × 1,1² = 1 210."
+   ],
+   [
+    "Compounding",
+    "Reinvesting each period changes the base for the next. With a constant rate r over n periods, the result is C × (1+r)^n. This is a mathematical scenario, not a return forecast; actual rates vary.",
+    "1,000 at a hypothetical 10% per period for two periods becomes 1,210.",
+    "What is the ending value?",
+    [
+     "1,200",
+     "1,210",
+     "2,000"
+    ],
+    1,
+    "1,000 × 1.1² = 1,210."
+   ]
+  ]
+ ],
+ [
+  "capital-return",
+  [
+   [
+    "Доходность портфеля",
+    "Без внешних пополнений и выводов доходность портфеля за один период равна сумме начальных весов активов, умноженных на их доходности. При денежных потоках требуются другие методы измерения, например TWR или MWR.",
+    "60% портфеля выросли на 10%, 40% упали на 5%: результат 4%.",
+    "Какова доходность примера?",
+    [
+     "4%",
+     "5%",
+     "15%"
+    ],
+    0,
+    "0,6 × 10% + 0,4 × (−5%) = 4%."
+   ],
+   [
+    "Дохідність портфеля",
+    "Без зовнішніх внесків і вилучень дохідність за період дорівнює сумі початкових ваг активів, помножених на їхні дохідності. За грошових потоків потрібні інші методи, наприклад TWR або MWR.",
+    "60% портфеля зросли на 10%, 40% впали на 5%: результат 4%.",
+    "Яка дохідність прикладу?",
+    [
+     "4%",
+     "5%",
+     "15%"
+    ],
+    0,
+    "0,6 × 10% + 0,4 × (−5%) = 4%."
+   ],
+   [
+    "Portfolio return",
+    "Without external deposits or withdrawals, one-period portfolio return is the sum of initial asset weights multiplied by their returns. Cash flows require other measurement methods, such as TWR or MWR.",
+    "60% of the portfolio rises 10%, while 40% falls 5%: return is 4%.",
+    "What is the example return?",
+    [
+     "4%",
+     "5%",
+     "15%"
+    ],
+    0,
+    "0.6 × 10% + 0.4 × (−5%) = 4%."
+   ]
+  ]
+ ],
+ [
+  "capital-rebalance",
+  [
+   [
+    "Ребалансировка",
+    "Изменение цен изменяет веса портфеля. Ребалансировка возвращает их к выбранному распределению; она может потребовать сделок, комиссий и налоговых расходов. Выбор весов и частоты не универсален.",
+    "Из 100 единиц в активе A находится 70, а целевой вес равен 60%. Без издержек для восстановления веса нужно перераспределить 10 единиц.",
+    "Что означает ребалансировка?",
+    [
+     "Гарантию прибыли",
+     "Удвоение каждой позиции",
+     "Возврат к заданным весам"
+    ],
+    2,
+    "Ребалансировка восстанавливает целевую структуру, а не гарантирует доход."
+   ],
+   [
+    "Ребалансування",
+    "Зміна цін змінює ваги портфеля. Ребалансування повертає їх до обраного розподілу; воно може потребувати угод, комісій і податкових витрат. Вибір ваг та частоти не універсальний.",
+    "Із 100 одиниць в активі A є 70, а цільова вага — 60%. Без витрат треба перерозподілити 10 одиниць.",
+    "Що означає ребалансування?",
+    [
+     "Гарантію прибутку",
+     "Подвоєння кожної позиції",
+     "Повернення до заданих ваг"
+    ],
+    2,
+    "Ребалансування відновлює цільову структуру, а не гарантує дохід."
+   ],
+   [
+    "Rebalancing",
+    "Price changes alter portfolio weights. Rebalancing restores a chosen allocation and may involve trading fees and tax costs. Target weights and frequency are not universal.",
+    "Asset A holds 70 out of 100 units with a target of 60%. Ignoring costs, 10 units must be reallocated.",
+    "What does rebalancing mean?",
+    [
+     "Guaranteed profit",
+     "Doubling every position",
+     "Restoring target weights"
+    ],
+    2,
+    "Rebalancing restores allocation, not guaranteed returns."
+   ]
+  ]
+ ],
+ [
+  "capital-inflation",
+  [
+   [
+    "Номинальная и реальная доходность",
+    "Номинальная доходность измеряет изменение суммы, реальная — изменение покупательной способности. Точная формула: (1 + номинальная ставка) / (1 + инфляция) − 1.",
+    "Номинальные 8% при инфляции 5% означают реальный рост около 2,86%.",
+    "Какова реальная доходность?",
+    [
+     "13%",
+     "Около 2,86%",
+     "8%"
+    ],
+    1,
+    "1,08 / 1,05 − 1 ≈ 0,02857."
+   ],
+   [
+    "Номінальна та реальна дохідність",
+    "Номінальна дохідність вимірює зміну суми, реальна — зміну купівельної спроможності. Точна формула: (1 + номінальна ставка) / (1 + інфляція) − 1.",
+    "Номінальні 8% за інфляції 5% означають реальне зростання близько 2,86%.",
+    "Яка реальна дохідність?",
+    [
+     "13%",
+     "Близько 2,86%",
+     "8%"
+    ],
+    1,
+    "1,08 / 1,05 − 1 ≈ 0,02857."
+   ],
+   [
+    "Nominal and real return",
+    "Nominal return measures the change in amount; real return measures purchasing power. The exact formula is (1 + nominal rate) / (1 + inflation) − 1.",
+    "A nominal 8% return with 5% inflation implies approximately 2.86% real growth.",
+    "What is the real return?",
+    [
+     "13%",
+     "About 2.86%",
+     "8%"
+    ],
+    1,
+    "1.08 / 1.05 − 1 ≈ 0.02857."
+   ]
+  ]
+ ],
+ [
+  "capital-reserve",
+  [
+   [
+    "Резерв и сохранение капитала",
+    "Резерв помогает покрывать обязательства без вынужденной продажи активов в неблагоприятный момент. Ликвидность, горизонт и возможные потери оценивают отдельно. Деньги для обязательных расходов и учебный торговый капитал имеют разные задачи.",
+    "Если будущий платёж равен 1 000, а доступный резерв 600, разрыв составляет 400.",
+    "Что показывает пример?",
+    [
+     "Разрыв ликвидности 400",
+     "Гарантированный убыток 600",
+     "Прибыль 1 000"
+    ],
+    0,
+    "1 000 − 600 = 400: недостающая ликвидность."
+   ],
+   [
+    "Резерв і збереження капіталу",
+    "Резерв допомагає покривати зобов’язання без вимушеного продажу активів у несприятливий момент. Ліквідність, горизонт та можливі втрати оцінюють окремо. Кошти для обов’язкових витрат і навчальний торговий капітал мають різні цілі.",
+    "Майбутній платіж 1 000, доступний резерв 600: розрив 400.",
+    "Що показує приклад?",
+    [
+     "Розрив ліквідності 400",
+     "Гарантований збиток 600",
+     "Прибуток 1 000"
+    ],
+    0,
+    "1 000 − 600 = 400: нестача ліквідності."
+   ],
+   [
+    "Reserves and capital preservation",
+    "Reserves help meet obligations without forced asset sales at adverse times. Liquidity, time horizon and potential losses are assessed separately. Money for essential expenses and educational trading capital have different purposes.",
+    "A future payment of 1,000 with 600 in available reserves leaves a gap of 400.",
+    "What does the example show?",
+    [
+     "Liquidity gap of 400",
+     "Guaranteed loss of 600",
+     "Profit of 1,000"
+    ],
+    0,
+    "1,000 − 600 = 400: the liquidity shortfall."
+   ]
+  ]
+ ],
+ [
+  "capital-benchmark",
+  [
+   [
+    "Оценка результата и ориентир",
+    "Сравнение результата с подходящим ориентиром учитывает одинаковый период, валюту, комиссии и различия риска. Абсолютная прибыль не показывает, насколько эффективно использован капитал. Оценка по короткому периоду ненадёжна.",
+    "Условный портфель вырос на 6%, ориентир на 4%: разница 2 процентных пункта, без поправки на риск.",
+    "Какова разница?",
+    [
+     "2 процентных пункта",
+     "50 процентных пунктов",
+     "10%"
+    ],
+    0,
+    "6% − 4% = 2 процентных пункта."
+   ],
+   [
+    "Оцінка результату та орієнтир",
+    "Порівняння з відповідним орієнтиром враховує однаковий період, валюту, комісії та відмінності ризику. Абсолютний прибуток не показує ефективність використання капіталу. Оцінка за короткий період ненадійна.",
+    "Умовний портфель зріс на 6%, орієнтир на 4%: різниця 2 відсоткові пункти без поправки на ризик.",
+    "Яка різниця?",
+    [
+     "2 відсоткові пункти",
+     "50 відсоткових пунктів",
+     "10%"
+    ],
+    0,
+    "6% − 4% = 2 відсоткові пункти."
+   ],
+   [
+    "Performance and benchmarks",
+    "Comparison with an appropriate benchmark requires a consistent period, currency, costs and attention to risk differences. Absolute profit does not establish capital efficiency. Short-period assessments are unreliable.",
+    "A hypothetical portfolio rises 6%, benchmark 4%: difference is 2 percentage points, before risk adjustment.",
+    "What is the difference?",
+    [
+     "2 percentage points",
+     "50 percentage points",
+     "10%"
+    ],
+    0,
+    "6% − 4% = 2 percentage points."
+   ]
+  ]
+ ]
+];
 const languages=['ru','uk','en'];
-const modules=Object.freeze(['foundations','risk']);
-function lessons(lang,module='foundations'){const i=languages.includes(lang)?languages.indexOf(lang):2;return (module==='risk'?riskRaw:module==='all'?[...raw,...riskRaw]:raw).map(([id,translations])=>{const [title,theory,example,question,options,correct,explanation]=translations[i];return {id,title,theory,example,question,options,correct,explanation};});}
+const modules=Object.freeze(['foundations','risk','capital']);
+function lessons(lang,module='foundations'){const i=languages.includes(lang)?languages.indexOf(lang):2;return (module==='risk'?riskRaw:module==='capital'?capitalRaw:module==='all'?[...raw,...riskRaw,...capitalRaw]:raw).map(([id,translations])=>{const [title,theory,example,question,options,correct,explanation]=translations[i];return {id,title,theory,example,question,options,correct,explanation};});}
 function checkAnswer(id,choice,lang){const l=lessons(lang,'all').find(l=>l.id===id);return l&&Number.isInteger(choice)&&choice>=0&&choice<l.options.length?{correct:choice===l.correct,answer:l.correct,explanation:l.explanation}:null;}
 // Hypothetical cash-only long position, no leverage. Costs are estimated per unit.
 function riskCalc({capital,riskPercent,entry,stop,target,entryCost=0,exitCost=0}={}){
@@ -985,5 +1339,8 @@ function riskCalc({capital,riskPercent,entry,stop,target,entryCost=0,exitCost=0}
  return Object.values(values).every(Number.isFinite)?values:null;
 }
 function recovery(drawdownPercent){return Number.isFinite(drawdownPercent)&&drawdownPercent>=0&&drawdownPercent<100?100*drawdownPercent/(100-drawdownPercent):null;}
-const api=Object.freeze({lessons,checkAnswer,modules,riskCalc,recovery,languages:Object.freeze(languages)});if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.SunMarketCourse=api;
+function compound({capital,rate,periods}={}){if(![capital,rate,periods].every(Number.isFinite)||capital<0||rate< -100||!Number.isInteger(periods)||periods<0||periods>1000)return null;const value=capital*Math.pow(1+rate/100,periods);return Number.isFinite(value)?{value,change:value-capital}:null;}
+function realReturn(nominal,inflation){if(![nominal,inflation].every(Number.isFinite)||nominal< -100||inflation<=-100)return null;const v=100*((1+nominal/100)/(1+inflation/100)-1);return Number.isFinite(v)?v:null;}
+function portfolioReturn(assets){if(!Array.isArray(assets)||!assets.length||!assets.every(a=>a&&Number.isFinite(a.weight)&&a.weight>=0&&Number.isFinite(a.rate)&&a.rate>=-100)||Math.abs(assets.reduce((sum,a)=>sum+a.weight,0)-100)>1e-8)return null;const v=assets.reduce((sum,a)=>sum+a.weight/100*a.rate,0);return Number.isFinite(v)?v:null;}
+const api=Object.freeze({lessons,checkAnswer,modules,riskCalc,recovery,compound,realReturn,portfolioReturn,languages:Object.freeze(languages)});if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.SunMarketCourse=api;
 })(typeof window!=='undefined'?window:globalThis);
