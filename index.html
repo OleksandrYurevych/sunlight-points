@@ -280,7 +280,7 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
 .sm-pattern-library{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:4px;padding-top:6px}
 .sm-pattern-library span{padding:3px 6px;border:1px solid #344150;border-radius:4px;font-size:11px}
 </style>
-<script src="./sunmarket-patterns.js?v=1"></script>
+<script src="./sunmarket-patterns.js?v=2"></script>
 <script id="sunmarket-demo-script">
 (()=>{
  const root=document.getElementById('marketSection'),client=window.sunMarketDemoClient;
@@ -319,6 +319,14 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
  const patternLang=()=>document.documentElement.lang.split('-')[0],pw=()=>patternWords[patternLang()]||patternWords.en;
  const pname=id=>{const d=window.SunMarketPatterns?.catalog[id];return d?(d[patternLang()]||d.en):id};
  const expl={
+ gartley:['Пять экстремумов XABCD: B около 61,8%, D около 78,6% от XA.','П’ять екстремумів XABCD: B близько 61,8%, D близько 78,6% від XA.'],
+ bat:['Пять экстремумов: B около 38,2–50%, D около 88,6% от XA.','П’ять екстремумів: B близько 38,2–50%, D близько 88,6% від XA.'],
+ butterfly:['B около 78,6% от XA, D выходит за X на расчётное расширение 127–161,8%.','B близько 78,6% від XA, D виходить за X на розрахункове розширення 127–161,8%.'],
+ crab:['B около 38,2–61,8% от XA, D соответствует расширению 161,8%.','B близько 38,2–61,8% від XA, D відповідає розширенню 161,8%.'],
+ deepcrab:['B около 88,6%, D соответствует расширению 161,8% от XA.','B близько 88,6%, D відповідає розширенню 161,8% від XA.'],
+ abcd:['Четыре экстремума: движения AB и CD близки по величине.','Чотири екстремуми: рухи AB і CD близькі за величиною.'],
+ cypher:['C выходит за A, D возвращается примерно на 78,6% движения XC.','C виходить за A, D повертається приблизно на 78,6% руху XC.'],
+
  hs:['Три вершины, средняя выше соседних. Проверяется пробой линии шеи.','Три вершини, середня вища. Перевіряється пробій лінії шиї.'],
  ihs:['Три впадины, средняя ниже соседних. Проверяется пробой линии шеи.','Три западини, середня нижча. Перевіряється пробій лінії шиї.'],
  dt:['Две близкие вершины и промежуточная впадина.','Дві близькі вершини та проміжна западина.'],
@@ -391,7 +399,7 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
  let current=list.find(p=>keyOf(p)===selectedPattern)||list[0];
  sel.replaceChildren();for(const p of list){const o=document.createElement('option');o.value=keyOf(p);o.textContent=pname(p.id)+' · '+new Date(candles[p.end].time).toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'})+(p.confirmed?' ✓':'');sel.append(o)}
  sel.disabled=!list.length;if(current)sel.value=keyOf(current);
- box.replaceChildren();if(!current){box.textContent=closed.length<5?words[2]:words[3];}
+ const libraryOpen=!!box.querySelector('details[open]');box.replaceChildren();if(!current){box.textContent=closed.length<5?words[2]:words[3];}
  else{
  const p=current,accent=p.kind==='chart'?'#e8ba63':'#8ac5ff',status=p.kind==='candle'?words[6]:p.confirmed?words[5]:words[4];
  const group=add('g',{'pointer-events':'none'}),put=(tag,attrs,txt)=>add(tag,attrs,txt,group);
@@ -400,6 +408,7 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
  put('polyline',{points:p.points.map(q=>cx(q.i)+','+cy(q.p)).join(' '),stroke:accent,'stroke-width':1.6,fill:'none','stroke-linejoin':'round'});
  for(const line of p.lines)put('polyline',{points:line.map(q=>cx(q.i)+','+cy(q.p)).join(' '),stroke:accent,'stroke-width':1.25,fill:'none','stroke-dasharray':'5 3'});
  p.points.forEach(q=>put('circle',{cx:cx(q.i),cy:cy(q.p),r:2.5,fill:'#101720',stroke:accent,'stroke-width':1.3}));
+ if(['gartley','bat','butterfly','crab','deepcrab','cypher','abcd'].includes(p.id)){const names=p.id==='abcd'?['A','B','C','D']:['X','A','B','C','D'];p.points.forEach((q,j)=>put('text',{x:cx(q.i),y:Math.max(T+10,Math.min(B-5,cy(q.p)+(q.type===1?-8:14))),'text-anchor':'middle','font-size':10,fill:accent,'paint-order':'stroke',stroke:'#0c131d','stroke-width':3},names[j]));}
  if(['hs','ihs'].includes(p.id)&&p.points.length===5){const names=patternLang()==='ru'?['ЛП','Г','ПП']:patternLang()==='uk'?['ЛП','Г','ПП']:['LS','H','RS'];[0,2,4].forEach((idx,j)=>{const q=p.points[idx];put('text',{x:cx(q.i),y:Math.max(T+10,Math.min(B-5,cy(q.p)+(p.id==='hs'?-8:14))),'text-anchor':'middle','font-size':10,fill:accent,'paint-order':'stroke',stroke:'#0c131d','stroke-width':3},names[j])})}
  }else{
  const bars=candles.slice(p.start,p.end+1),top=cy(Math.max(...bars.map(c=>c.h))),bottom=cy(Math.min(...bars.map(c=>c.l)));
@@ -409,7 +418,7 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
  const label=document.createElement('strong'),detail=document.createElement('p'),state=document.createElement('small');label.textContent=pname(p.id);detail.textContent=pdesc(p.id);state.textContent=status+(p.level!==null?' · '+words[11]+' '+Number(p.level).toFixed(4):'');box.append(label,detail,state);
  }
  const note=document.createElement('small');note.className='sm-pattern-disclaimer';note.textContent=words[7];box.append(note);
- const lib=document.createElement('details'),summary=document.createElement('summary'),names=document.createElement('div');summary.textContent=words[9]+' · '+Object.keys(engine.catalog).length;names.className='sm-pattern-library';for(const id of Object.keys(engine.catalog)){const row=document.createElement('span');row.textContent=pname(id);row.title=pdesc(id);names.append(row)}lib.append(summary,names);box.append(lib);
+ const lib=document.createElement('details'),summary=document.createElement('summary'),names=document.createElement('div');summary.textContent=words[9]+' · '+Object.keys(engine.catalog).length;names.className='sm-pattern-library';for(const id of Object.keys(engine.catalog)){const row=document.createElement('span');row.textContent=pname(id);row.title=pdesc(id);names.append(row)}lib.open=libraryOpen;lib.append(summary,names);box.append(lib);
  }
  $('sm-pattern-enabled').addEventListener('change',()=>{selectedPattern="";draw()});
  $('sm-pattern-select').addEventListener('change',e=>{selectedPattern=e.target.value;draw()});
