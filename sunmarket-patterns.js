@@ -458,7 +458,7 @@ function modelStats(history,intervalMs,minSamples=20){
  const byId=new Map();for(const z of history){if(z.intervalMs!==intervalMs||!catalog[z.id])continue;if(!byId.has(z.id))byId.set(z.id,[]);byId.get(z.id).push(z);}
  return Object.keys(catalog).map(id=>{
   const rows=byId.get(id)||[],stats=outcomeStats(rows,intervalMs),n=stats.evaluated,p=n?stats.aligned/n:0,z=1.959963984540054;
-  const lower=n?(p+z*z/(2*n)-z*Math.sqrt((p*(1-p)+z*z/(4*n))/n))/(1+z*z/n):null;
+  const lower=n?(p===0?0:(p+z*z/(2*n)-z*Math.sqrt((p*(1-p)+z*z/(4*n))/n))/(1+z*z/n)):null;
   return {id,detected:rows.length,...stats,lower:lower===null?null:Math.max(0,lower*100),ranked:n>=minSamples&&n>0};
  }).sort((a,b)=>Number(b.ranked)-Number(a.ranked)||(a.ranked?(b.lower-a.lower||b.evaluated-a.evaluated):b.evaluated-a.evaluated||b.detected-a.detected)||a.id.localeCompare(b.id));
 }
