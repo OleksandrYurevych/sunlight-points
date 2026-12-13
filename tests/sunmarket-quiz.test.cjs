@@ -14,4 +14,14 @@ check(api.next(state)===state,'cannot skip question');check(api.answer(state,'in
 for(let i=0;i<n;i++){const q=state.questions[i],chosen=i%2?q.id:q.options.find(id=>id!==q.id);state=api.answer(state,chosen);check(api.answer(state,q.id)===state,'cannot score twice');state=api.next(state);}
 const r=api.result(state);check(state.finished&&r.correct===n/2&&r.percent===50&&r.mistakes.length===n/2,'final score and mistakes');check(api.next(state)===state,'finished state stable');}
 check(seen.size===141,'all patterns sampled');
+
+const levelCounts=api.levelCounts(catalog);
+check(Object.values(levelCounts).reduce((s,v)=>s+v,0)===141,'all topics assigned');
+for(const level of api.levels){
+ const n=levelCounts[level],session=api.create(lessonLines,lessonCandles,catalog,n,rand,level);
+ check(session.questions.length===n,'full level available '+level);
+ check(session.questions.every(q=>api.levelOf(q.id)===level),'only selected difficulty '+level);
+ for(const question of session.questions)check(new Set(question.options.map(id=>byId.get(id).signature)).size===4,'distinct level distractors '+question.id);
+}
+
 console.log('PASS: '+checks+' quiz checks');
