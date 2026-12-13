@@ -269,6 +269,12 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
 #sm-chart-navigation button:disabled{opacity:.35;cursor:default}
 #sm-chart-navigation button[aria-pressed=true]{color:#f4d18b;border-color:#d1a75b;background:#342a1b}
 #sm-chart-navigation small{color:#a6b3bf;font:11px system-ui;margin-inline-start:auto}
+#sm-drawing-tools{display:flex;flex-wrap:wrap;gap:5px;padding:5px 4px;align-items:center}
+#sm-drawing-tools button{border:1px solid #405064;border-radius:5px;background:#151e29;color:#e4d5b7;min-height:30px;padding:4px 8px;font:600 11px system-ui;cursor:pointer}
+#sm-drawing-tools button[aria-pressed=true]{background:#342a1b;border-color:#d1a75b;color:#f4d18b}
+#sm-drawing-tools button:disabled{opacity:.4}
+#sm-drawing-tools small{color:#a6b3bf;font:11px system-ui;flex-basis:100%}
+#sm-demo-chart.sm-drawing-enabled{cursor:crosshair;touch-action:none}
 #sunmarket-demo .sm-terminal.sm-expanded{position:fixed;inset:0;z-index:2147483000;overflow:auto;border-radius:0;padding:10px;background:#0c131d}
 #sunmarket-demo .sm-terminal.sm-expanded #sm-demo-chart{max-height:68vh;width:100%;object-fit:contain}
 #sm-demo-chart.sm-pan-enabled{touch-action:pan-y;cursor:grab}
@@ -319,12 +325,13 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
 <script src="./sunmarket-patterns.js?v=10"></script>
 <script src="./sunmarket-indicators.js?v=2"></script>
 <script src="./sunmarket-viewport.js?v=1"></script>
+<script src="./sunmarket-drawings.js?v=1"></script>
 <script id="sunmarket-demo-script">
 (()=>{
  const root=document.getElementById('marketSection'),client=window.sunMarketDemoClient;
  if(!root||!client||document.getElementById('sunmarket-demo'))return;
  const ui=document.createElement('section');ui.id='sunmarket-demo';
- ui.innerHTML='<h3 id="sm-demo-heading"></h3><p class="sm-demo-note" id="sm-demo-note"></p><div class="sm-demo-meta"><strong id="sm-demo-price">—</strong><span id="sm-demo-status" role="status"></span><div id="sm-demo-admin" hidden><button type="button" id="sm-demo-toggle"></button></div></div><div class="sm-terminal" dir="ltr"><div class="sm-terminal-top"><div id="sm-demo-periods" role="group" aria-label="Candle interval"><button type="button" data-min="1" aria-pressed="true">1m</button><button type="button" data-min="5" aria-pressed="false">5m</button><button type="button" data-min="15" aria-pressed="false">15m</button><button type="button" data-min="60" aria-pressed="false">1h</button><button type="button" data-min="240" aria-pressed="false">4h</button></div><span class="sm-chart-demo-tag">DEMO · SP/MV</span></div><div class="sm-pattern-tools"><label><input type="checkbox" id="sm-pattern-enabled" checked><span id="sm-pattern-label">Patterns</span></label><select id="sm-pattern-select" aria-label="Detected patterns"></select><span id="sm-candle-clock" dir="ltr"></span></div><div id="sm-demo-ohlc" aria-live="off"></div><div id="sm-chart-navigation"></div><div id="sm-indicator-tools"></div><div class="sm-ma-legend" id="sm-ma-legend"><span style="color:#e5b950">MA(7)</span><span style="color:#d887c5">MA(25)</span><span style="color:#a396ed">MA(99)</span></div><svg id="sm-demo-chart" viewBox="0 0 760 420" role="img"></svg><div id="sm-indicator-panels"></div><div class="sm-terminal-bottom"><span id="sm-demo-volume"></span><span id="sm-demo-range"></span></div><div id="sm-pattern-info" aria-live="polite"></div><div id="sm-pattern-academy"></div></div><div class="sm-demo-bots" id="sm-demo-bots"></div><p id="sm-demo-trades"></p>';
+ ui.innerHTML='<h3 id="sm-demo-heading"></h3><p class="sm-demo-note" id="sm-demo-note"></p><div class="sm-demo-meta"><strong id="sm-demo-price">—</strong><span id="sm-demo-status" role="status"></span><div id="sm-demo-admin" hidden><button type="button" id="sm-demo-toggle"></button></div></div><div class="sm-terminal" dir="ltr"><div class="sm-terminal-top"><div id="sm-demo-periods" role="group" aria-label="Candle interval"><button type="button" data-min="1" aria-pressed="true">1m</button><button type="button" data-min="5" aria-pressed="false">5m</button><button type="button" data-min="15" aria-pressed="false">15m</button><button type="button" data-min="60" aria-pressed="false">1h</button><button type="button" data-min="240" aria-pressed="false">4h</button></div><span class="sm-chart-demo-tag">DEMO · SP/MV</span></div><div class="sm-pattern-tools"><label><input type="checkbox" id="sm-pattern-enabled" checked><span id="sm-pattern-label">Patterns</span></label><select id="sm-pattern-select" aria-label="Detected patterns"></select><span id="sm-candle-clock" dir="ltr"></span></div><div id="sm-demo-ohlc" aria-live="off"></div><div id="sm-chart-navigation"></div><div id="sm-drawing-tools"></div><div id="sm-indicator-tools"></div><div class="sm-ma-legend" id="sm-ma-legend"><span style="color:#e5b950">MA(7)</span><span style="color:#d887c5">MA(25)</span><span style="color:#a396ed">MA(99)</span></div><svg id="sm-demo-chart" viewBox="0 0 760 420" role="img"></svg><div id="sm-indicator-panels"></div><div class="sm-terminal-bottom"><span id="sm-demo-volume"></span><span id="sm-demo-range"></span></div><div id="sm-pattern-info" aria-live="polite"></div><div id="sm-pattern-academy"></div></div><div class="sm-demo-bots" id="sm-demo-bots"></div><p id="sm-demo-trades"></p>';
  const realStats=root.querySelector(':scope > .stat-grid'),realChart=root.querySelector(':scope > .market-wrap');if(!realStats||!realChart)return;
  const switcher=document.createElement('div');switcher.id='sm-market-modes';switcher.setAttribute('role','group');
  switcher.innerHTML='<button type="button" id="sm-mode-demo" aria-pressed="true">DEMO</button><button type="button" id="sm-mode-real" aria-pressed="false">Market</button>';
@@ -666,6 +673,7 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
  }
  }
  let viewportCount=60,viewportAnchor=null,viewportBars=[],expanded=false,drag=null;
+ let drawingMode='pointer',drawingPending=[],drawingMarks=[],drawingContext=null;
  const viewportApi=()=>window.SunMarketViewport;
  function navWords(){return ({ru:['Приблизить','Отдалить','Раньше','Позже','К текущим','На весь экран','Закрыть экран','Свечей','Перетащите график для прокрутки'],uk:['Наблизити','Віддалити','Раніше','Пізніше','До поточних','На весь екран','Закрити екран','Свічок','Перетягніть графік для прокручування'],pl:['Powiększ','Pomniejsz','Wcześniej','Później','Do bieżących','Pełny ekran','Zamknij ekran','Świece','Przeciągnij wykres'],ar:['تكبير','تصغير','السابق','التالي','الحالي','ملء الشاشة','إغلاق الشاشة','شموع','اسحب الرسم'],en:['Zoom in','Zoom out','Earlier','Later','Live','Full screen','Exit full screen','Candles','Drag to pan']})[patternLang()]||['Zoom in','Zoom out','Earlier','Later','Live','Full screen','Exit full screen','Candles','Drag to pan'];}
  function applyView(v){viewportCount=v.count;viewportAnchor=v.anchor;selectedPattern='';draw();}
@@ -688,16 +696,56 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
  $('sm-demo-chart').classList.toggle('sm-pan-enabled',!!api&&viewportBars.length>0);
  $('sm-demo-chart').setAttribute('tabindex','0');
  }
+ const drawingApi=()=>window.SunMarketDrawings;
+ function drawingWords(){return ({ru:['Курсор','Линия тренда','Горизонталь','Канал','Прямоугольник','Стрелка','Линейка','Отменить','Очистить','Выберите точки на графике','Разметка текущего сеанса','Интервалов'],uk:['Курсор','Лінія тренду','Горизонталь','Канал','Прямокутник','Стрілка','Лінійка','Скасувати','Очистити','Оберіть точки на графіку','Розмітка поточного сеансу','Інтервалів'],pl:['Kursor','Linia trendu','Poziom','Kanał','Prostokąt','Strzałka','Miarka','Cofnij','Wyczyść','Wybierz punkty na wykresie','Rysunki bieżącej sesji','Interwały'],ar:['المؤشر','خط الاتجاه','أفقي','قناة','مستطيل','سهم','مسطرة','تراجع','مسح','اختر نقاط الرسم','رسومات الجلسة الحالية','فترات'],en:['Cursor','Trend line','Horizontal','Channel','Rectangle','Arrow','Ruler','Undo','Clear','Choose chart points','Current session drawings','Intervals']})[patternLang()]||['Cursor','Trend line','Horizontal','Channel','Rectangle','Arrow','Ruler','Undo','Clear','Choose chart points','Current session drawings','Intervals'];}
+ const drawingIds=['pointer','trend','horizontal','channel','rectangle','arrow','ruler','undo','clear'],drawingSymbols=['↖','╱','━','▱','▭','➜','↔','↶','×'];
+ function drawingTools(){
+ const host=$('sm-drawing-tools'),api=drawingApi(),words=drawingWords();if(!host.children.length){for(let i=0;i<drawingIds.length;i++){const id=drawingIds[i],b=document.createElement('button');b.type='button';b.dataset.draw=id;b.onclick=()=>{
+ if(id==='undo'){if(drawingPending.length)drawingPending.pop();else{const j=drawingMarks.findLastIndex(m=>m.interval===interval);if(j>=0)drawingMarks.splice(j,1);}}
+ else if(id==='clear'){drawingMarks=drawingMarks.filter(m=>m.interval!==interval);drawingPending=[];}
+ else{drawingMode=id;drawingPending=[];}draw();
+ };host.append(b);}host.append(document.createElement('small'));}
+ const count=drawingMarks.filter(m=>m.interval===interval).length;
+ for(const b of host.querySelectorAll('button')){const id=b.dataset.draw,i=drawingIds.indexOf(id);b.textContent=drawingSymbols[i]+' '+words[i];b.title=words[i];b.setAttribute('aria-label',words[i]);if(i<7)b.setAttribute('aria-pressed',String(drawingMode===id));b.disabled=!api||(id==='undo'&&!count&&!drawingPending.length)||(id==='clear'&&!count&&!drawingPending.length);}
+ host.lastElementChild.textContent=drawingMode==='pointer'?words[10]+': '+count:words[9]+' · '+drawingPending.length+'/'+(api?.tools[drawingMode]||0);
+ $('sm-demo-chart').classList.toggle('sm-drawing-enabled',drawingMode!=='pointer');
+ }
+ function renderDrawings(add,x,y,L,R,T,B,candles,all,view){
+ const api=drawingApi();if(!api||!candles.length)return;
+ const timeX=time=>{let lo=0,hi=all.length;while(lo<hi){const m=(lo+hi)>>1;if(all[m].time<time)lo=m+1;else hi=m;}if(lo<all.length&&all[lo].time===time)return x(lo-view.start);if(lo===0)return x(-1-view.start);if(lo===all.length)return x(all.length-view.start);return x(lo-1+(time-all[lo-1].time)/(all[lo].time-all[lo-1].time)-view.start);};
+ const defs=add('defs',{}),clip=add('clipPath',{id:'sm-drawing-clip'},undefined,defs);add('rect',{x:L,y:T,width:R-L,height:B-T},undefined,clip);
+ const group=add('g',{'clip-path':'url(#sm-drawing-clip)','pointer-events':'none'}),color='#e8ba63';
+ const put=(tag,attrs,txt)=>add(tag,attrs,txt,group);
+ for(const mark of drawingMarks.filter(m=>m.interval===interval)){
+ const q=api.project(mark,timeX,y,L,R);if(!q)continue;
+ if(q.polygon)put('polygon',{points:q.polygon.map(p=>p.join(',')).join(' '),fill:color,opacity:.09});
+ if(q.rect)put('rect',{...q.rect,stroke:color,'stroke-width':1.5,fill:color,'fill-opacity':.08});
+ for(const [x1,y1,x2,y2] of q.lines||[])put('line',{x1,y1,x2,y2,stroke:color,'stroke-width':1.6,'stroke-dasharray':mark.type==='ruler'?'4 3':'none'});
+ if(mark.type==='arrow'&&q.end){const a=mark.points[0],b=q.end,theta=Math.atan2(b.y-y(a.price),b.x-timeX(a.time));put('polygon',{points:[[b.x,b.y],[b.x-10*Math.cos(theta-.45),b.y-10*Math.sin(theta-.45)],[b.x-10*Math.cos(theta+.45),b.y-10*Math.sin(theta+.45)]].map(p=>p.join(',')).join(' '),fill:color});}
+ if(mark.type==='horizontal'&&q.labelAt)put('text',{x:R-5,y:q.labelAt.y-5,fill:color,'text-anchor':'end','font-size':11,'paint-order':'stroke',stroke:'#101720','stroke-width':3},mark.points[0].price.toFixed(4));
+ if(mark.type==='ruler'&&q.end){const m=api.measure(...mark.points,interval*60000);if(m){const xx=Math.max(L+5,Math.min(R-150,q.end.x)),yy=Math.max(T+13,Math.min(B-4,q.end.y-7));put('text',{x:xx,y:yy,fill:color,'font-size':11,'paint-order':'stroke',stroke:'#101720','stroke-width':3},(m.change>=0?'+':'')+m.change.toFixed(4)+' / '+(m.percent>=0?'+':'')+m.percent.toFixed(2)+'% · '+m.intervals+' '+drawingWords()[11]);}}
+ }
+ for(const p of drawingPending)put('circle',{cx:timeX(p.time),cy:y(p.price),r:4,stroke:color,fill:'#101720','stroke-width':2});
+ }
  const chartSurface=$('sm-demo-chart');
+ chartSurface.addEventListener('click',e=>{
+ if(drawingMode==='pointer'||!drawingContext||!drawingApi())return;
+ const ctx=drawingContext,matrix=chartSurface.getScreenCTM();if(!matrix)return;
+ const p=new DOMPoint(e.clientX,e.clientY).matrixTransform(matrix.inverse());if(p.x<ctx.x0||p.x>ctx.R||p.y<ctx.T||p.y>ctx.B)return;
+ const i=Math.max(0,Math.min(ctx.candles.length-1,Math.floor((p.x-ctx.x0)/ctx.step))),price=ctx.min+(ctx.B-p.y)/(ctx.B-ctx.T)*(ctx.max-ctx.min);
+ if(!Number.isFinite(price)||price<=0)return;drawingPending.push({time:ctx.candles[i].time,price});
+ if(drawingPending.length===drawingApi().tools[drawingMode]){const mark=drawingApi().create(drawingMode,drawingPending);if(mark){drawingMarks.push({...mark,interval});if(drawingMarks.length>200)drawingMarks.shift();}drawingPending=[];}
+ draw();
+ });
  chartSurface.addEventListener('wheel',e=>{if(!e.ctrlKey&&!e.metaKey)return;const api=viewportApi();if(!api||!viewportBars.length)return;e.preventDefault();applyView(api.zoom(viewportBars,viewportCount,viewportAnchor,e.deltaY>0?1.2:1/1.2));},{passive:false});
- chartSurface.addEventListener('pointerdown',e=>{if(!viewportApi()||!viewportBars.length||!e.isPrimary||e.button!==0)return;drag={id:e.pointerId,x:e.clientX,y:e.clientY,count:viewportCount,anchor:viewportAnchor};});
+ chartSurface.addEventListener('pointerdown',e=>{if(drawingMode!=='pointer'||!viewportApi()||!viewportBars.length||!e.isPrimary||e.button!==0)return;drag={id:e.pointerId,x:e.clientX,y:e.clientY,count:viewportCount,anchor:viewportAnchor};});
  chartSurface.addEventListener('pointerup',e=>{if(!drag||drag.id!==e.pointerId)return;const d=drag;drag=null;const dx=e.clientX-d.x,dy=e.clientY-d.y;if(Math.abs(dx)<16||Math.abs(dx)<Math.abs(dy))return;const width=chartSurface.getBoundingClientRect().width;if(width>0)applyView(viewportApi().move(viewportBars,d.count,d.anchor,-Math.round(dx/width*d.count*760/663)));});
  chartSurface.addEventListener('pointercancel',()=>{drag=null;});
  chartSurface.addEventListener('pointerleave',()=>{drag=null;});
  chartSurface.addEventListener('keydown',e=>{const api=viewportApi();if(!api||!viewportBars.length)return;let v=null;if(e.key==='ArrowLeft'||e.key==='ArrowRight')v=api.move(viewportBars,viewportCount,viewportAnchor,e.key==='ArrowLeft'?-5:5);else if(e.key==='+'||e.key==='=')v=api.zoom(viewportBars,viewportCount,viewportAnchor,.75);else if(e.key==='-')v=api.zoom(viewportBars,viewportCount,viewportAnchor,4/3);if(v){e.preventDefault();applyView(v);}});
- document.addEventListener('keydown',e=>{if(e.key==='Escape'&&expanded)setExpanded(false);});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(drawingMode!=='pointer'){drawingPending=[];drawingMode='pointer';draw();}else if(expanded)setExpanded(false);}});
  function draw(){
- renderAcademy();indicatorTools();
+ renderAcademy();indicatorTools();drawingTools();drawingContext=null;
  const svg=$('sm-demo-chart'),ns='http://www.w3.org/2000/svg',w=760,h=420,L=12,R=675,T=22,B=298,VT=318,VB=382;
  svg.replaceChildren();svg.onpointermove=null;svg.onpointerleave=null;
  const add=(tag,attrs,txt,parent=svg)=>{const e=document.createElementNS(ns,tag);for(const [k,v] of Object.entries(attrs))e.setAttribute(k,String(v));if(txt!==undefined)e.textContent=txt;parent.append(e);return e};
@@ -739,11 +787,12 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
  add('line',{x1:L,y1:yy,x2:R,y2:yy,stroke:color,'stroke-dasharray':'4 4','stroke-opacity':.75});
  add('rect',{x:R+3,y:yy-10,width:78,height:20,rx:3,fill:color});add('text',{x:R+42,y:yy+3.5,'text-anchor':'middle','font-size':10.5,fill:'#07171c','font-weight':700},price(last.c));
  showPatterns(candles,add,x,y,body,T,B,L,R,all.slice(-60));
+ drawingContext={candles,x0,step,min,max,T,B,R};renderDrawings(add,x,y,L,R,T,B,candles,all,view);
  const hover=add('g',{visibility:'hidden','pointer-events':'none'}),vline=add('line',{stroke:'#a6b3bf','stroke-dasharray':'3 4',y1:T,y2:VB},undefined,hover),hline=add('line',{stroke:'#a6b3bf','stroke-dasharray':'3 4',x1:L,x2:R},undefined,hover);
  svg.onpointermove=e=>{const matrix=svg.getScreenCTM();if(!matrix)return;const pt=new DOMPoint(e.clientX,e.clientY).matrixTransform(matrix.inverse());if(pt.x<x0||pt.x>R||pt.y<T||pt.y>VB){hover.setAttribute('visibility','hidden');setHeader(last);return}const i=Math.max(0,Math.min(candles.length-1,Math.floor((pt.x-x0)/step)));const xx=x(i),cy=Math.min(B,Math.max(T,pt.y));vline.setAttribute('x1',xx);vline.setAttribute('x2',xx);hline.setAttribute('y1',cy);hline.setAttribute('y2',cy);hover.setAttribute('visibility','visible');setHeader(candles[i]);};
  svg.onpointerleave=()=>{hover.setAttribute('visibility','hidden');setHeader(last)};
  }
- $('sm-demo-periods').addEventListener('click',e=>{const b=e.target.closest('button[data-min]');if(!b)return;interval=Number(b.dataset.min);viewportAnchor=null;viewportCount=60;selectedPattern='';lastPatternCache='';lastLivePatternCache='';candleClock();for(const item of $('sm-demo-periods').querySelectorAll('button'))item.setAttribute('aria-pressed',String(item===b));draw()});
+ $('sm-demo-periods').addEventListener('click',e=>{const b=e.target.closest('button[data-min]');if(!b)return;interval=Number(b.dataset.min);drawingPending=[];viewportAnchor=null;viewportCount=60;selectedPattern='';lastPatternCache='';lastLivePatternCache='';candleClock();for(const item of $('sm-demo-periods').querySelectorAll('button'))item.setAttribute('aria-pressed',String(item===b));draw()});
  function render(){labels();$('sm-demo-status').textContent=enabled===null?t()[11]:enabled?t()[2]:t()[3];$('sm-demo-price').textContent=trades.length?n(trades.at(-1).price,4)+' demo SP / MV':'—';const host=$('sm-demo-bots');host.replaceChildren();for(const b of bots){let d=document.createElement('div'),h=document.createElement('strong'),p=document.createElement('small');h.textContent=b.name;p.textContent=n(b.demo_sp,0)+' demo SP · '+n(b.demo_mv,0)+' demo MV';d.append(h,p);host.append(d)}$('sm-demo-trades').textContent=t()[6]+': '+(trades.length?trades.slice(-3).reverse().map(r=>r.buyer+' ← '+r.seller+' · '+r.quantity_mv+' MV / '+r.amount_sp+' SP').join(' | '):t()[7]);draw()}
  let loading=false;
  async function refresh(){if(loading)return;loading=true;try{const [c,b,r]=await Promise.all([client.from('sunmarket_demo_config').select('enabled').eq('id',1).single(),client.from('sunmarket_demo_bots').select('name,demo_sp,demo_mv').order('name'),client.from('sunmarket_demo_trades').select('created_at,buyer,seller,quantity_mv,amount_sp,price').order('id',{ascending:false}).limit(1000)]);if(c.error||b.error||r.error)throw Error();enabled=c.data.enabled;bots=b.data;trades=r.data.reverse();render()}catch{$('sm-demo-status').textContent=t()[8]}finally{loading=false}}
@@ -753,7 +802,7 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
 
  new MutationObserver(()=>render()).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
  setInterval(()=>{if(demoMode&&!document.hidden&&!root.hidden)refresh()},15000);
- renderAcademy();indicatorTools();navigationTools();labels();setMode(true);role().catch(()=>{});
+ renderAcademy();indicatorTools();navigationTools();drawingTools();labels();setMode(true);role().catch(()=>{});
 })();
 </script>
 
