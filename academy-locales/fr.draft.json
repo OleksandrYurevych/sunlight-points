@@ -1,0 +1,420 @@
+{
+  "lessons": {
+    "market": [
+      "Qu’est-ce qu’un marché ?",
+      "Les marchés réunissent acheteurs et vendeurs. Une transaction a lieu lorsque leurs conditions concordent. Les actions représentent des parts de propriété, les obligations des créances, et les paires de devises comparent deux monnaies. Les SP et MV de SunPoint Markets sont des unités pédagogiques internes, non des actifs monétaires.",
+      "Une cotation de 4 SP/MV signifie 4 SP pour un MV. L’achat de 3 MV coûte 12 SP avant commissions.",
+      "Que signifie 4 SP/MV ?",
+      [
+        "4 SP pour un MV",
+        "4 MV pour un SP",
+        "Rendement garanti de 4 %"
+      ],
+      0,
+      "La cotation exprime le prix d’une unité de base en unités de la devise de cotation."
+    ],
+    "orders": [
+      "Ordres et exécution",
+      "Un ordre au marché vise une exécution immédiate aux prix disponibles, sans garantie de prix. Un ordre à cours limité fixe le prix maximal d’achat ou minimal de vente ; son exécution n’est pas garantie. Un ordre stop s’active lorsque le seuil de déclenchement est atteint ; son exécution dépend du type d’ordre.",
+      "Une limite d’achat à 10 interdit un achat à 11, mais il peut ne pas y avoir de vendeur à 10.",
+      "Que limite un ordre d’achat à cours limité ?",
+      [
+        "Le délai d’exécution",
+        "Le prix maximal d’achat",
+        "Le bénéfice futur"
+      ],
+      1,
+      "La limite fixe le prix acceptable, sans garantir l’exécution."
+    ],
+    "liquidity": [
+      "Liquidité, spread et glissement de prix",
+      "La liquidité désigne la possibilité d’échanger un actif sans influencer sensiblement son prix. Le bid est la meilleure offre d’achat disponible et l’ask la meilleure offre de vente. Le spread est la différence ask moins bid. Le glissement de prix (slippage) est l’écart entre le prix attendu et le prix d’exécution effectif.",
+      "Un bid à 9,90 et un ask à 10,10 donnent un spread de 0,20. Un ordre important peut être exécuté à plusieurs prix.",
+      "Quel est le spread entre 9,90 et 10,10 ?",
+      [
+        "0,20",
+        "20",
+        "10"
+      ],
+      0,
+      "Spread = ask − bid = 0,20."
+    ],
+    "ohlc": [
+      "Chandeliers japonais : OHLC",
+      "Un chandelier présente quatre prix sur une période : O, ouverture ; H, plus haut ; L, plus bas ; C, clôture. Le corps relie les prix d’ouverture et de clôture, tandis que les mèches montrent les extrêmes. Si C est supérieur à O, le chandelier est haussier ; dans le cas inverse, il est baissier. Les couleurs dépendent des réglages.",
+      "O=100, H=112, L=96, C=108 : corps de 8, mèche supérieure de 4, mèche inférieure de 4.",
+      "Quel prix correspond au plus haut ?",
+      [
+        "108",
+        "100",
+        "112"
+      ],
+      2,
+      "H est le prix le plus élevé de la période."
+    ],
+    "timeframes": [
+      "Unités de temps et clôture du chandelier",
+      "L’unité de temps définit la durée d’un chandelier : 1m correspond à une minute et 1h à une heure. Les unités plus longues agrègent les transactions et masquent une partie des petits mouvements. Un chandelier non clôturé peut changer de forme et ne confirme pas définitivement une figure. Les transactions manquantes ne doivent pas être remplacées par des prix inventés.",
+      "Un chandelier horaire peut regrouper de nombreux mouvements différents à la minute.",
+      "Qu’est-ce qui peut changer avant la clôture du chandelier ?",
+      [
+        "Uniquement son nom",
+        "Le plus haut, le plus bas et le cours de clôture provisoire",
+        "Rien"
+      ],
+      1,
+      "Les valeurs définitives H, L et C ne sont connues qu’à la fin de la période."
+    ],
+    "trend": [
+      "Tendance et structure du marché",
+      "Une tendance haussière se décrit souvent par des sommets et des creux de plus en plus élevés, une tendance baissière par des sommets et des creux de plus en plus bas. Une consolidation n’a pas de direction persistante. La tendance dépend de l’échelle d’observation et ne se poursuit pas nécessairement.",
+      "Les sommets 105, 110, 115 et les creux 98, 103, 108 illustrent une structure haussière.",
+      "Qu’est-ce qui caractérise une structure haussière ?",
+      [
+        "Des sommets et creux plus bas",
+        "Des prix identiques",
+        "Des sommets et creux plus élevés"
+      ],
+      2,
+      "Une succession d’extrêmes croissants décrit une structure haussière."
+    ],
+    "levels": [
+      "Support et résistance",
+      "Un support est une zone où des prix en baisse ont précédemment rencontré de la demande ; une résistance est une zone où des prix en hausse ont rencontré de l’offre. Ce sont des zones d’observation, non des barrières infranchissables. De fausses cassures sont possibles. L’inversion des rôles après une cassure est possible, mais incertaine.",
+      "Des rebonds répétés autour de 100 peuvent indiquer une zone de support.",
+      "Un support garantit-il un retournement ?",
+      [
+        "Oui, toujours",
+        "Non",
+        "Uniquement avec un chandelier vert"
+      ],
+      1,
+      "Un niveau est une observation, non une garantie de mouvements futurs."
+    ],
+    "volume": [
+      "Volume des échanges",
+      "Le volume mesure la quantité échangée pendant une période, tandis que le montant des transactions mesure sa valeur. Un volume plus élevé peut refléter une activité accrue, mais ne détermine pas à lui seul le sens des prix. Le volume de SP sur notre marché de démonstration reflète les échanges internes, et non le volume des bourses mondiales.",
+      "Un chandelier de volume 150 pour une moyenne de 100 donne un volume relatif de 1,5×.",
+      "Que signifie un volume relatif de 1,5× ?",
+      [
+        "Le prix doit augmenter",
+        "Le volume dépasse de 50 % la moyenne de référence",
+        "Le rendement est de 150 %"
+      ],
+      1,
+      "150 / 100 = 1,5 ; il s’agit d’une comparaison d’activité, non d’une prévision des prix futurs."
+    ],
+    "indicators": [
+      "Indicateurs et leurs limites",
+      "Les SMA et EMA lissent les prix ; le RSI mesure le momentum relatif sur une échelle de 0 à 100 ; le MACD compare deux EMA ; l’ATR mesure la volatilité ; les bandes de Bollinger indiquent un intervalle statistique. Les indicateurs utilisent des données historiques et peuvent réagir avec retard. Si le nombre de chandeliers est insuffisant, les calculs ne sont pas définis.",
+      "Un RSI supérieur à 70 est traditionnellement associé à une zone de surachat, mais une tendance forte peut s’y maintenir.",
+      "Que mesure l’ATR ?",
+      [
+        "La direction future de la tendance",
+        "Le volume des transactions",
+        "La volatilité"
+      ],
+      2,
+      "L’ATR mesure l’amplitude réelle moyenne, non la direction."
+    ],
+    "patterns": [
+      "Figures graphiques et confirmation",
+      "Une figure graphique est une forme récurrente des prix. Le contexte, l’unité de temps et les critères de confirmation sont importants : une figure géométrique potentielle n’est pas une cassure confirmée. Un score de similitude décrit la forme, non la probabilité de réussite. Même une cassure confirmée peut échouer.",
+      "Un double sommet peut présenter deux sommets similaires, mais la cassure de la ligne de cou n’est confirmée qu’après une clôture appropriée.",
+      "Que signifie une similitude de figure de 95 % ?",
+      [
+        "Une probabilité de bénéfice de 95 %",
+        "Une évaluation des critères géométriques",
+        "Un retournement garanti"
+      ],
+      1,
+      "La similitude géométrique ne représente pas une probabilité statistique de rendement."
+    ],
+    "returns": [
+      "Variations des prix et coûts des transactions",
+      "Variation en pourcentage = (prix final − prix initial) / prix initial × 100 %. Le résultat d’une transaction dépend également de la quantité, des commissions et du glissement de prix. Des gains et pertes de même pourcentage ne s’annulent pas mutuellement.",
+      "100 augmente de 20 % pour atteindre 120, puis baisse de 20 % pour atteindre 96 : la perte nette est de 4 %.",
+      "Quel est le résultat après +20 % et −20 % ?",
+      [
+        "0 %",
+        "−4 %",
+        "+4 %"
+      ],
+      1,
+      "1,20 × 0,80 = 0,96 de la valeur initiale."
+    ],
+    "demo": [
+      "Marchés de démonstration et test des hypothèses",
+      "Les marchés de démonstration permettent l’observation sans transactions monétaires réelles. Les simulations diffèrent des marchés réels par leur liquidité, leurs participants, leurs coûts et leur exécution. Tester une hypothèse exige des règles définies à l’avance et des données qui n’ont pas servi à élaborer ces règles.",
+      "Observe l’évolution d’une figure avant et après la clôture du chandelier, puis compare-la à l’atlas des figures.",
+      "Que démontre un résultat de démonstration réussi ?",
+      [
+        "Un bénéfice réel garanti",
+        "L’hypothèse est toujours vraie",
+        "Uniquement le résultat de cette observation pédagogique"
+      ],
+      2,
+      "La simulation facilite l’apprentissage, mais ne prouve pas les rendements futurs."
+    ],
+    "risk-budget": [
+      "Risque et budget de perte",
+      "Le risque est la possibilité d’un résultat défavorable, y compris la perte de toute la position. Le budget de risque fixe la perte prévue avant une transaction. Le pourcentage de risque est un paramètre pédagogique, non une règle universelle.",
+      "Avec un capital hypothétique de 10 000 et un budget de 0,5 %, la perte prévue est de 50.",
+      "Quel est le budget de perte ?",
+      [
+        "500",
+        "50",
+        "5"
+      ],
+      1,
+      "10 000 × 0,005 = 50."
+    ],
+    "risk-stop": [
+      "Stop-loss et invalidation de l’hypothèse",
+      "Un stop définit une condition de sortie lorsque le prix évolue à l’encontre de l’hypothèse. Un ordre stop au marché ne garantit pas le prix d’exécution ; un ordre stop à cours limité peut rester inexécuté. Les écarts de cotation et une faible liquidité peuvent augmenter les pertes.",
+      "Entrée hypothétique en position longue à 100, stop à 95 : risque de prix prévu de 5 par unité avant coûts.",
+      "Le stop garantit-il une perte de 5 exactement ?",
+      [
+        "Oui",
+        "Uniquement la nuit",
+        "Non"
+      ],
+      2,
+      "Le prix d’exécution effectif peut différer du niveau du stop."
+    ],
+    "risk-position": [
+      "Taille de la position",
+      "La taille prévue d’une position se calcule en divisant le budget de perte par le risque unitaire, coûts estimés compris. Un achat hypothétique sans levier est limité par le capital disponible. Arrondir à l’entier inférieur réduit le risque prévu.",
+      "Budget 50, entrée 100, stop 95, coûts 0 : 50 / 5 = 10 unités.",
+      "Combien d’unités sont possibles dans cet exemple ?",
+      [
+        "10",
+        "50",
+        "500"
+      ],
+      0,
+      "50 / (100 − 95) = 10."
+    ],
+    "risk-reward": [
+      "Risque et gain potentiel (R)",
+      "R représente une unité du risque initialement prévu. Le gain net potentiel divisé par la perte prévue compare les distances jusqu’à l’objectif et au stop, en tenant compte des coûts. Ce ratio ne tient pas compte à lui seul des probabilités des résultats.",
+      "Entrée 100, stop 95, objectif 110, sans coûts : risque 5, gain 10, ratio 2:1.",
+      "Quel est le ratio gain/risque ?",
+      [
+        "1:2",
+        "2:1",
+        "10:1"
+      ],
+      1,
+      "10 / 5 = 2. Un ratio élevé ne garantit pas la rentabilité."
+    ],
+    "risk-expectancy": [
+      "Espérance mathématique",
+      "L’espérance est le résultat moyen pour des probabilités et des amplitudes de résultats supposées. Dans un modèle à deux résultats, E = p × W − (1 − p) × L, où W et L représentent les montants moyens des gains et pertes nets. Les estimations sur échantillon peuvent être instables.",
+      "40 % de gains de 2R et 60 % de pertes de 1R donnent E = 0,2R avant coûts supplémentaires.",
+      "Quelle est l’espérance dans cet exemple ?",
+      [
+        "−0,2R",
+        "0",
+        "0,2R"
+      ],
+      2,
+      "0,4 × 2 − 0,6 × 1 = 0,2R."
+    ],
+    "risk-drawdown": [
+      "Baisse du capital (Drawdown)",
+      "Le drawdown mesure la baisse par rapport au précédent sommet du capital. La récupération exige une hausse en pourcentage supérieure à la perte : pour une baisse d, la hausse nécessaire est d/(1−d).",
+      "Le capital passe de 10 000 à 8 000 : baisse de 20 % ; la récupération nécessite une hausse de 25 %.",
+      "Quelle hausse compense une perte de 20 % ?",
+      [
+        "25 %",
+        "20 %",
+        "10 %"
+      ],
+      0,
+      "2 000 / 8 000 = 25 %."
+    ],
+    "risk-leverage": [
+      "Effet de levier et liquidation",
+      "Le levier augmente l’exposition au marché par rapport aux fonds propres. Il amplifie les gains et les pertes ; les exigences de marge peuvent imposer la clôture d’une position. Certains produits peuvent entraîner des pertes supérieures au capital déposé.",
+      "Avec une exposition de 5 000 et un capital de 1 000, une baisse du prix de 10 % entraîne une perte de 500 avant coûts.",
+      "Quel pourcentage du capital est perdu ?",
+      [
+        "10 %",
+        "50 %",
+        "5 %"
+      ],
+      1,
+      "500 / 1 000 = 50 %. Cet exemple simplifié n’est pas un modèle de liquidation."
+    ],
+    "risk-correlation": [
+      "Risque global et corrélation",
+      "Plusieurs positions ne peuvent pas être évaluées uniquement selon leur nombre. Les actifs peuvent évoluer ensemble, notamment en période de tension. Les pertes individuelles prévues peuvent être additionnées comme scénario, mais non comme plafond garanti.",
+      "Trois positions ayant chacune un budget de perte de 100 peuvent perdre simultanément 300 ou davantage en cas d’écarts de cotation.",
+      "Trois actifs différents garantissent-ils des risques indépendants ?",
+      [
+        "Oui",
+        "Uniquement à bas prix",
+        "Non"
+      ],
+      2,
+      "Les corrélations évoluent et des facteurs communs peuvent affecter plusieurs actifs."
+    ],
+    "risk-streak": [
+      "Séries de pertes et risque de ruine",
+      "Même une espérance positive peut s’accompagner de séries de pertes. Avec une fraction fixe f du capital courant, n pertes proportionnelles identiques laissent (1−f)^n du capital initial. Ce modèle ne tient pas compte des écarts de cotation ni des commissions.",
+      "Cinq pertes hypothétiques de 2 % laissent 0,98⁵ ≈ 90,39 % du capital initial.",
+      "Quel capital reste-t-il approximativement ?",
+      [
+        "90,39 %",
+        "98 %",
+        "50 %"
+      ],
+      0,
+      "0,98⁵ ≈ 0,9039."
+    ],
+    "risk-plan": [
+      "Plan de risque et scénarios de stress",
+      "Un plan pédagogique consigne l’hypothèse, la perte acceptable, les conditions de sortie, les coûts estimés et les scénarios d’exécution défavorables. Les tests de résistance analysent des mouvements défavorables plus importants sans garantir la sécurité. Les résultats de démonstration ne se transposent pas automatiquement aux transactions réelles.",
+      "Après une entrée à 100, un stop à 95 est exécuté à 90 à la suite d’un écart de cotation : la perte de prix par unité double.",
+      "Que montre ce scénario ?",
+      [
+        "Le stop est toujours exécuté à 95",
+        "La perte réelle peut dépasser la perte prévue",
+        "Le prix doit revenir"
+      ],
+      1,
+      "100 − 90 = 10 au lieu des 5 prévus."
+    ],
+    "capital-allocation": [
+      "Allocation du capital",
+      "Le capital est réparti entre les actifs, les réserves de liquidités et d’autres objectifs. Le poids d’une position correspond à sa valeur divisée par la valeur totale du portefeuille. L’allocation dépend de l’horizon temporel, des obligations et de la capacité à supporter des pertes.",
+      "Dans un portefeuille hypothétique de 10 000 unités, une position de 2 000 représente un poids de 20 %.",
+      "Quel est le poids de la position ?",
+      [
+        "2 %",
+        "20 %",
+        "50 %"
+      ],
+      1,
+      "2 000 / 10 000 × 100 = 20 %."
+    ],
+    "capital-diversification": [
+      "Diversification et concentration",
+      "La diversification répartit l’exposition entre différentes sources de risque. De nombreux actifs du même secteur ne sont pas nécessairement indépendants. La concentration augmente l’influence d’une seule position ; la diversification n’élimine pas les pertes.",
+      "Cinq actifs dépendant d’une même entreprise peuvent toujours représenter une concentration.",
+      "Qu’est-ce qui compte pour la diversification ?",
+      [
+        "Uniquement le nombre de noms",
+        "Uniquement les prix des actifs",
+        "Des sources de risque différentes"
+      ],
+      2,
+      "Des noms différents ne garantissent pas des risques indépendants."
+    ],
+    "capital-compound": [
+      "Intérêts composés",
+      "Le réinvestissement à chaque période modifie la base de calcul de la période suivante. Avec un taux constant r sur n périodes, le résultat est C × (1+r)^n. Il s’agit d’un scénario mathématique, non d’une prévision de rendement ; les taux réels varient.",
+      "1 000 à un taux hypothétique de 10 % par période deviennent 1 210 après deux périodes.",
+      "Quelle est la valeur finale ?",
+      [
+        "1 200",
+        "1 210",
+        "2 000"
+      ],
+      1,
+      "1 000 × 1,1² = 1 210."
+    ],
+    "capital-return": [
+      "Rendement du portefeuille",
+      "Sans apports ni retraits externes, le rendement du portefeuille sur une période est la somme des poids initiaux des actifs multipliés par leurs rendements respectifs. Les flux de trésorerie nécessitent d’autres méthodes de mesure, comme le TWR ou le MWR.",
+      "60 % du portefeuille progressent de 10 % et 40 % baissent de 5 % : le rendement est de 4 %.",
+      "Quel est le rendement de cet exemple ?",
+      [
+        "4 %",
+        "5 %",
+        "15 %"
+      ],
+      0,
+      "0,6 × 10 % + 0,4 × (−5 %) = 4 %."
+    ],
+    "capital-rebalance": [
+      "Rééquilibrage du portefeuille",
+      "Les variations de prix modifient les poids du portefeuille. Le rééquilibrage rétablit l’allocation choisie et peut entraîner des commissions et des coûts fiscaux. Les poids cibles et la fréquence ne sont pas universels.",
+      "L’actif A représente 70 unités sur 100 pour un objectif de 60 %. Hors coûts, il faut réallouer 10 unités.",
+      "Que signifie le rééquilibrage ?",
+      [
+        "Un bénéfice garanti",
+        "Le doublement de chaque position",
+        "Le rétablissement des poids cibles"
+      ],
+      2,
+      "Le rééquilibrage rétablit l’allocation, mais ne garantit pas le rendement."
+    ],
+    "capital-inflation": [
+      "Rendement nominal et réel",
+      "Le rendement nominal mesure la variation du montant, tandis que le rendement réel mesure la variation du pouvoir d’achat. La formule exacte est (1 + rendement nominal) / (1 + inflation) − 1.",
+      "Un rendement nominal de 8 % avec une inflation de 5 % correspond à une croissance réelle d’environ 2,86 %.",
+      "Quel est le rendement réel ?",
+      [
+        "13 %",
+        "Environ 2,86 %",
+        "8 %"
+      ],
+      1,
+      "1,08 / 1,05 − 1 ≈ 0,02857."
+    ],
+    "capital-reserve": [
+      "Réserves et préservation du capital",
+      "Les réserves aident à honorer les obligations sans devoir vendre des actifs à un moment défavorable. La liquidité, l’horizon temporel et les pertes potentielles sont évalués séparément. L’argent destiné aux dépenses essentielles et le capital pédagogique ont des objectifs différents.",
+      "Un paiement futur de 1 000 avec des réserves disponibles de 600 laisse un déficit de 400.",
+      "Que montre cet exemple ?",
+      [
+        "Un déficit de liquidités de 400",
+        "Une perte garantie de 600",
+        "Un gain de 1 000"
+      ],
+      0,
+      "1 000 − 600 = 400 : déficit de liquidités."
+    ],
+    "capital-benchmark": [
+      "Performance et indices de référence",
+      "La comparaison avec un indice de référence approprié exige des périodes, des devises et des coûts comparables, ainsi que la prise en compte des différences de risque. Un gain absolu ne démontre pas l’efficacité du capital. Les évaluations à court terme sont peu fiables.",
+      "Un portefeuille hypothétique progresse de 6 % et l’indice de référence de 4 % : l’écart est de 2 points de pourcentage avant ajustement du risque.",
+      "Quel est l’écart ?",
+      [
+        "2 points de pourcentage",
+        "50 points de pourcentage",
+        "10 %"
+      ],
+      0,
+      "6 % − 4 % = 2 points de pourcentage."
+    ],
+    "psych-fomo": [
+      "FOMO — peur de manquer une occasion",
+      "Le FOMO apparaît lorsque la hausse des prix ou les résultats d’autres personnes suscitent un sentiment d’urgence. Les décisions émotionnelles peuvent remplacer les critères fixés à l’avance. Une occasion manquée n’est pas une perte.",
+      "Le prix monte brusquement, mais les critères de l’hypothèse pédagogique ne sont pas satisfaits. La hausse seule ne confirme pas l’hypothèse.",
+      "Qu’est-ce qu’une transaction manquée ?",
+      [
+        "Une perte inévitable",
+        "Une occasion non saisie, et non une perte effective",
+        "La nécessité d’entrer immédiatement"
+      ],
+      1,
+      "L’absence de transaction n’entraîne pas de perte de négociation."
+    ],
+    "psych-loss": [
+      "Aversion aux pertes",
+      "L’aversion aux pertes est la tendance à ressentir les pertes plus intensément que des gains comparables. Elle peut rendre difficile l’évaluation objective d’informations nouvelles. Le prix d’entrée ne détermine pas à lui seul le prix futur.",
+      "Une hypothèse pédagogique a été invalidée, mais un participant veut attendre le retour à l’ancien prix uniquement parce qu’il ne souhaite pas reconnaître son erreur.",
+      "Quel biais cognitif est illustré ?",
+      [
+        "La diversification",
+        "L’aversion aux pertes",
+        "Le rééquilibrage"
+      ],
+      1,
+      "La réticence à reconnaître une perte peut rendre difficile l’évaluation de l’hypothèse."
+    ]
+  }
+}
