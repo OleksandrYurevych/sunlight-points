@@ -1,0 +1,980 @@
+{
+  "lessons": {
+    "market": [
+      "Mis on turg?",
+      "Turud viivad kokku ostjad ja müüjad. Tehing toimub, kui nende tingimused kattuvad. Aktsiad esindavad omandiosa, võlakirjad võlga ning valuutapaarid võrdlevad kaht valuutat. SunPoint Marketsi SP ja MV on sisemised õppeühikud, mitte rahalised varad.",
+      "Noteering 4 SP/MV tähendab 4 SP-d ühe MV eest. Kolm MV-d maksavad enne tasusid 12 SP-d.",
+      "Mida tähendab 4 SP/MV?",
+      [
+        "4 SP-d ühe MV eest",
+        "4 MV-d ühe SP eest",
+        "Garanteeritud 4% tootlus"
+      ],
+      0,
+      "Noteering väljendab baasühiku hinda noteeringuvaluuta ühikutes."
+    ],
+    "orders": [
+      "Korraldused ja täitmine",
+      "Turukorralduse eesmärk on kohene täitmine saadaolevate hindadega ilma hinnagarantiita. Limiitkorraldus määrab kõrgeima ostuhinna või madalaima müügihinna, kuid ei taga täitmist. Stop-korraldus aktiveerub käivitustaseme saavutamisel; täitmine sõltub korralduse liigist.",
+      "Ostulimiit 10 välistab ostu hinnaga 11, kuid hinnaga 10 ei pruugi müüjaid olla.",
+      "Mida piirab ostu limiitkorraldus?",
+      [
+        "Täitmise aega",
+        "Kõrgeimat ostuhinda",
+        "Tulevast kasumit"
+      ],
+      1,
+      "Limiit määrab vastuvõetava hinna, kuid ei taga täitmist."
+    ],
+    "liquidity": [
+      "Likviidsus, hinnavahe ja hinnanihe",
+      "Likviidsus kirjeldab võimalust kaubelda varaga selle hinda oluliselt mõjutamata. Bid on parim saadaolev ostupakkumine ja ask parim müügipakkumine. Hinnavahe ehk spread on ask miinus bid. Hinnanihe (slippage) on oodatava ja tegeliku täitmishinna erinevus.",
+      "Bid 9,90 ja ask 10,10 annavad hinnavahe 0,20. Suur korraldus võib täituda mitme hinnaga.",
+      "Kui suur on hinnavahe 9,90 ja 10,10 vahel?",
+      [
+        "0,20",
+        "20",
+        "10"
+      ],
+      0,
+      "Spread = ask − bid = 0,20."
+    ],
+    "ohlc": [
+      "Jaapani küünlad: OHLC",
+      "Küünal näitab perioodi nelja hinda: O — avamishind, H — kõrgeim, L — madalaim, C — sulgemishind. Keha ühendab avamis- ja sulgemishinna, varjud näitavad äärmusi. Kui C > O, on küünal tõusev, kui C < O, siis langev. Värvid sõltuvad seadistustest.",
+      "O=100, H=112, L=96, C=108: keha 8, ülemine vari 4, alumine vari 4.",
+      "Milline hind on kõrgeim?",
+      [
+        "108",
+        "100",
+        "112"
+      ],
+      2,
+      "H on perioodi kõrgeim hind."
+    ],
+    "timeframes": [
+      "Ajaraamid ja küünla sulgumine",
+      "Ajaraam määrab küünla kestuse: 1m on üks minut, 1h üks tund. Pikemad ajaraamid koondavad tehinguid ja peidavad osa väiksematest liikumistest. Avatud küünal võib kuju muuta ega kinnita mustrit lõplikult. Puuduvaid tehinguid ei tohi asendada väljamõeldud hindadega.",
+      "Tunniküünal võib sisaldada palju erinevaid minutiliikumisi.",
+      "Mis võib enne küünla sulgumist muutuda?",
+      [
+        "Ainult nimi",
+        "Kõrgeim, madalaim ja esialgne sulgemishind",
+        "Mitte midagi"
+      ],
+      1,
+      "H, L ja C lõplikud väärtused selguvad alles perioodi lõpus."
+    ],
+    "trend": [
+      "Trend ja turustruktuur",
+      "Tõusutrendi iseloomustavad sageli kõrgemad tipud ja põhjad, langustrendi madalamad tipud ja põhjad. Külgsuunalisel turul puudub püsiv suund. Trend sõltub vaatlusskaalast ega pruugi jätkuda.",
+      "Tipud 105, 110, 115 ning põhjad 98, 103, 108 näitavad tõusvat struktuuri.",
+      "Mis iseloomustab tõusvat struktuuri?",
+      [
+        "Madalamad tipud ja põhjad",
+        "Ühesugused hinnad",
+        "Kõrgemad tipud ja põhjad"
+      ],
+      2,
+      "Tõusvate äärmusväärtuste jada kirjeldab tõusvat struktuuri."
+    ],
+    "levels": [
+      "Toetus ja vastupanu",
+      "Toetus on piirkond, kus langevad hinnad on varem kohanud nõudlust; vastupanu on piirkond, kus tõusvad hinnad on kohanud pakkumist. Need on vaadeldud piirkonnad, mitte läbimatud tõkked. Võimalikud on valeläbimurded. Läbimurde järel võivad rollid vahetuda, kuid see pole kindel.",
+      "Korduvad tõusureaktsioonid 100 ümbruses võivad viidata toetusalale.",
+      "Kas toetus tagab suunamuutuse?",
+      [
+        "Jah, alati",
+        "Ei",
+        "Ainult rohelise küünla puhul"
+      ],
+      1,
+      "Tase on tähelepanek, mitte tulevase liikumise garantii."
+    ],
+    "volume": [
+      "Kauplemismaht",
+      "Maht mõõdab perioodil kaubeldud kogust, käive selle väärtust. Suurem maht võib viidata aktiivsusele, kuid ei määra üksinda hinnasuunda. Meie demoturu SP-maht kajastab sisemisi tehinguid, mitte maailma börside kauplemismahtu.",
+      "Küünla maht 150 ja võrdluskeskmine 100 annavad suhteliseks mahuks 1,5×.",
+      "Mida tähendab suhteline maht 1,5×?",
+      [
+        "Hind peab tõusma",
+        "Maht on võrdluskeskmisest 50% suurem",
+        "Tootlus on 150%"
+      ],
+      1,
+      "150 / 100 = 1,5; võrreldakse aktiivsust, mitte tulevasi hindu."
+    ],
+    "indicators": [
+      "Indikaatorid ja nende piirangud",
+      "SMA ja EMA siluvad hindu; RSI mõõdab suhtelist momentumi skaalal 0–100; MACD võrdleb kaht EMA-d; ATR mõõdab volatiilsust; Bollingeri vööndid näitavad statistilist vahemikku. Indikaatorid kasutavad ajaloolisi andmeid ja võivad hilineda. Liiga väheste küünalde korral pole arvutused määratletud.",
+      "RSI üle 70 peetakse traditsiooniliselt üleostetud piirkonnaks, kuid tugev trend võib sinna jääda.",
+      "Mida ATR mõõdab?",
+      [
+        "Trendi tulevast suunda",
+        "Kauplemismahtu",
+        "Volatiilsust"
+      ],
+      2,
+      "ATR mõõdab keskmist tegelikku hinnavahemikku, mitte suunda."
+    ],
+    "patterns": [
+      "Graafikumustrid ja kinnitus",
+      "Graafikumuster on hinnaliikumises korduv kuju. Olulised on kontekst, ajaraam ja kinnituskriteeriumid: võimalik geomeetriline kuju ei ole kinnitatud läbimurre. Sarnasusskoor kirjeldab kuju, mitte edu tõenäosust. Ka kinnitatud läbimurded võivad ebaõnnestuda.",
+      "Topelttipul võib olla kaks sarnast tippu, kuid kaelajoone läbimurre kinnitub alles sobiva küünla sulgumise järel.",
+      "Mida tähendab mustri 95% sarnasus?",
+      [
+        "95% kasumi tõenäosust",
+        "Geomeetriliste kriteeriumide hindamist",
+        "Garanteeritud suunamuutust"
+      ],
+      1,
+      "Geomeetriline sarnasus ei ole statistiline tootluse tõenäosus."
+    ],
+    "returns": [
+      "Hinnamuutused ja tehingukulud",
+      "Protsentuaalne muutus = (lõpphind − alghind) / alghind × 100%. Tehingu tulemus sõltub ka kogusest, tasudest ja hinnanihkest. Võrdse protsendiga kasum ja kahjum ei tasakaalusta teineteist.",
+      "100 tõuseb 20% võrra 120-ni ja langeb seejärel 20% võrra 96-ni: netokahjum 4%.",
+      "Mis on tulemus pärast +20% ja −20% muutust?",
+      [
+        "0%",
+        "−4%",
+        "+4%"
+      ],
+      1,
+      "1,20 × 0,80 = 0,96 algväärtusest."
+    ],
+    "demo": [
+      "Demoturud ja hüpoteeside testimine",
+      "Demoturud võimaldavad jälgimist pärisrahaga kauplemata. Simulatsioonid erinevad tegelikest turgudest likviidsuse, osalejate, kulude ja täitmise poolest. Hüpoteeside testimiseks on vaja ette kindlaks määratud reegleid ja andmeid, mida ei kasutatud nende koostamiseks.",
+      "Jälgi mustri muutumist enne ja pärast küünla sulgumist ning võrdle mustriatlasega.",
+      "Mida tõendab edukas demotulemus?",
+      [
+        "Garanteeritud tegelikku kasumit",
+        "Hüpoteesi alati kehtimist",
+        "Ainult konkreetse õppevaatluse tulemust"
+      ],
+      2,
+      "Simulatsioon toetab õppimist, kuid ei tõenda tulevast tootlust."
+    ],
+    "risk-budget": [
+      "Risk ja kahjumieelarve",
+      "Risk on ebasoodsa tulemuse võimalus, sealhulgas kogu positsiooni kaotus. Riskieelarve määrab kavandatud kahjumi enne tehingut. Riskiprotsent on õppeparameeter, mitte universaalne reegel.",
+      "Hüpoteetilise 10 000 suuruse kapitali ja 0,5% eelarve korral on kavandatud kahjum 50.",
+      "Kui suur on kahjumieelarve?",
+      [
+        "500",
+        "50",
+        "5"
+      ],
+      1,
+      "10 000 × 0,005 = 50."
+    ],
+    "risk-stop": [
+      "Stop-loss ja hüpoteesi kehtetuks muutumine",
+      "Stop määrab väljumistingimuse, kui hind liigub hüpoteesile vastupidises suunas. Stop-market ei taga täitmishinda; stop-limit võib jääda täitmata. Hinnalüngad ja madal likviidsus võivad kahjumeid suurendada.",
+      "Hüpoteetiline pikk positsioon hinnaga 100, stop 95: kavandatud hinnarisk 5 ühiku kohta enne kulusid.",
+      "Kas stop tagab täpselt 5 suuruse kahjumi?",
+      [
+        "Jah",
+        "Ainult öösel",
+        "Ei"
+      ],
+      2,
+      "Tegelik täitmishind võib stop-tasemest erineda."
+    ],
+    "risk-position": [
+      "Positsiooni suurus",
+      "Kavandatud positsiooni suurus arvutatakse kahjumieelarve jagamisel ühikuriskiga, sealhulgas hinnangulised kulud. Võimenduseta hüpoteetilist ostu piirab olemasolev kapital. Allapoole ümardamine vähendab kavandatud riski.",
+      "Eelarve 50, sisenemine 100, stop 95, kulud 0: 50 / 5 = 10 ühikut.",
+      "Mitu ühikut on näites võimalik osta?",
+      [
+        "10",
+        "50",
+        "500"
+      ],
+      0,
+      "50 / (100 − 95) = 10."
+    ],
+    "risk-reward": [
+      "Risk ja võimalik kasum (R)",
+      "R on algselt kavandatud riski üks ühik. Võimaliku netokasumi jagamine kavandatud kahjumiga võrdleb eesmärgi ja stopi kaugusi kulusid arvesse võttes. Suhe üksi ei sisalda tulemuste tõenäosusi.",
+      "Sisenemine 100, stop 95, eesmärk 110, kuludeta: risk 5, kasum 10, suhe 2:1.",
+      "Milline on kasumi ja riski suhe?",
+      [
+        "1:2",
+        "2:1",
+        "10:1"
+      ],
+      1,
+      "10 / 5 = 2. Kõrge suhe ei taga kasumlikkust."
+    ],
+    "risk-expectancy": [
+      "Ootusväärtus",
+      "Ootusväärtus on keskmine tulemus eeldatavate tõenäosuste ja tulemuste suuruste korral. Kahe tulemusega mudelis E = p × W − (1 − p) × L, kus W ja L on keskmine netokasum ja netokahjum. Valimipõhised hinnangud võivad olla ebastabiilsed.",
+      "40% tõenäosus teenida 2R ja 60% tõenäosus kaotada 1R annavad E = 0,2R enne lisakulusid.",
+      "Mis on näite ootusväärtus?",
+      [
+        "−0,2R",
+        "0",
+        "0,2R"
+      ],
+      2,
+      "0,4 × 2 − 0,6 × 1 = 0,2R."
+    ],
+    "risk-drawdown": [
+      "Kapitali langus (Drawdown)",
+      "Drawdown mõõdab kapitali langust varasemast tipust. Taastumine nõuab kaotusest suuremat protsentuaalset tõusu: languse d korral on vajalik tõus d/(1−d).",
+      "Kapital langeb 10 000-lt 8 000-ni: langus 20%, taastumiseks on vaja 25% tõusu.",
+      "Milline tõus kompenseerib 20% kahjumi?",
+      [
+        "25%",
+        "20%",
+        "10%"
+      ],
+      0,
+      "2 000 / 8 000 = 25%."
+    ],
+    "risk-leverage": [
+      "Finantsvõimendus ja sundlikvideerimine",
+      "Võimendus suurendab turupositsiooni omakapitali suhtes. See võimendab kasumeid ja kahjumeid; tagatisnõuded võivad sundida positsiooni sulgema. Mõne toote kahjum võib ületada sissemakstud kapitali.",
+      "Turupositsiooni 5 000 ja kapitali 1 000 korral tähendab 10% hinnalangus enne kulusid 500 kahjumit.",
+      "Kui suur osa kapitalist kaob?",
+      [
+        "10%",
+        "50%",
+        "5%"
+      ],
+      1,
+      "500 / 1 000 = 50%. Lihtsustatud näide ei ole likvideerimismudel."
+    ],
+    "risk-correlation": [
+      "Kogurisk ja korrelatsioon",
+      "Mitut positsiooni ei saa hinnata üksnes nende arvu põhjal. Varad võivad liikuda koos, eriti stressiolukordades. Kavandatud üksikkahjumid võib liita stsenaariumina, kuid mitte garanteeritud ülempiirina.",
+      "Kolm positsiooni, mille igaühe kahjumieelarve on 100, võivad hinnalünkade korral korraga kaotada 300 või rohkem.",
+      "Kas kolm erinevat vara tagavad sõltumatud riskid?",
+      [
+        "Jah",
+        "Ainult madalate hindade korral",
+        "Ei"
+      ],
+      2,
+      "Korrelatsioonid muutuvad ja ühised tegurid võivad mõjutada paljusid varasid."
+    ],
+    "risk-streak": [
+      "Kahjumiseeriad ja kapitali ammendumise risk",
+      "Ka positiivse ootusväärtuse korral võib esineda kahjumiseeriaid. Kui igal korral kaotatakse praeguse kapitali püsiv osa f, jääb pärast n ühesugust suhtelist kahjumit alles (1−f)^n algkapitalist. Mudel ei arvesta hinnalünki ega tasusid.",
+      "Viie hüpoteetilise 2% kahjumi järel jääb alles 0,98⁵ ≈ 90,39% algkapitalist.",
+      "Ligikaudu kui palju kapitali jääb alles?",
+      [
+        "90,39%",
+        "98%",
+        "50%"
+      ],
+      0,
+      "0,98⁵ ≈ 0,9039."
+    ],
+    "risk-plan": [
+      "Riskiplaan ja stressistsenaariumid",
+      "Õppeplaan dokumenteerib hüpoteesi, vastuvõetava kahjumi, väljumistingimused, hinnangulised kulud ja ebasoodsad täitmisstsenaariumid. Stressitestid uurivad suuremaid ebasoodsaid liikumisi ohutust tagamata. Demotulemusi ei saa automaatselt üle kanda tegelikule kauplemisele.",
+      "Pärast sisenemist hinnaga 100 täitub stop 95 hinnalünga tõttu hinnaga 90: hinnakahjum ühiku kohta kahekordistub.",
+      "Mida stsenaarium näitab?",
+      [
+        "Stop täitub alati hinnaga 95",
+        "Tegelik kahjum võib ületada kavandatut",
+        "Hind peab tagasi pöörduma"
+      ],
+      1,
+      "100 − 90 = 10 kavandatud 5 asemel."
+    ],
+    "capital-allocation": [
+      "Kapitali jaotamine",
+      "Kapital jaotatakse varade, likviidsete reservide ja muude eesmärkide vahel. Positsiooni osakaal on selle väärtus jagatuna portfelli koguväärtusega. Jaotus sõltub ajahorisondist, kohustustest ja võimest kahjumeid taluda.",
+      "Hüpoteetilises 10 000 ühiku suuruses portfellis on 2 000 väärtusega positsiooni osakaal 20%.",
+      "Kui suur on positsiooni osakaal?",
+      [
+        "2%",
+        "20%",
+        "50%"
+      ],
+      1,
+      "2 000 / 10 000 × 100 = 20%."
+    ],
+    "capital-diversification": [
+      "Hajutamine ja kontsentratsioon",
+      "Hajutamine jaotab riskipositsiooni erinevate riskiallikate vahel. Paljud sama sektori varad ei pruugi olla sõltumatud. Kontsentratsioon suurendab ühe positsiooni mõju; hajutamine ei kõrvalda kahjumeid.",
+      "Viis samast ettevõttest sõltuvat vara võivad endiselt tähendada kontsentratsiooni.",
+      "Mis on hajutamisel oluline?",
+      [
+        "Ainult nimetuste arv",
+        "Ainult varade hinnad",
+        "Erinevad riskiallikad"
+      ],
+      2,
+      "Erinevad nimetused ei taga sõltumatuid riske."
+    ],
+    "capital-compound": [
+      "Liitintress",
+      "Igal perioodil reinvesteerimine muudab järgmise perioodi arvutusalust. Püsiva intressimääraga r ja n perioodi korral on tulemus C × (1+r)^n. See on matemaatiline stsenaarium, mitte tootlusprognoos; tegelikud määrad muutuvad.",
+      "1 000 hüpoteetilise 10% perioodimääraga kasvab kahe perioodiga 1 210-ni.",
+      "Mis on lõppväärtus?",
+      [
+        "1 200",
+        "1 210",
+        "2 000"
+      ],
+      1,
+      "1 000 × 1,1² = 1 210."
+    ],
+    "capital-return": [
+      "Portfelli tootlus",
+      "Väliste sisse- ja väljamakseteta on perioodi portfellitootlus varade algsete osakaalude ja vastavate tootluste korrutiste summa. Rahavood nõuavad teisi mõõtmismeetodeid, näiteks TWR või MWR.",
+      "60% portfellist tõuseb 10% ja 40% langeb 5%: tootlus 4%.",
+      "Mis on näite tootlus?",
+      [
+        "4%",
+        "5%",
+        "15%"
+      ],
+      0,
+      "0,6 × 10% + 0,4 × (−5%) = 4%."
+    ],
+    "capital-rebalance": [
+      "Portfelli tasakaalustamine",
+      "Hinnamuutused muudavad portfelli osakaale. Tasakaalustamine taastab valitud jaotuse ning võib kaasa tuua tasusid ja maksukulusid. Sihtosakaalud ja sagedus ei ole universaalsed.",
+      "Vara A moodustab 70 ühikut 100-st, eesmärk on 60%. Kuludeta tuleb ümber jaotada 10 ühikut.",
+      "Mida tähendab tasakaalustamine?",
+      [
+        "Garanteeritud kasumit",
+        "Iga positsiooni kahekordistamist",
+        "Sihtosakaalude taastamist"
+      ],
+      2,
+      "Tasakaalustamine taastab jaotuse, kuid ei taga tootlust."
+    ],
+    "capital-inflation": [
+      "Nominaal- ja reaaltootlus",
+      "Nominaaltootlus mõõdab summa muutust, reaaltootlus ostujõu muutust. Täpne valem on (1 + nominaaltootlus) / (1 + inflatsioon) − 1.",
+      "8% nominaaltootlus 5% inflatsiooniga vastab ligikaudu 2,86% reaalkasvule.",
+      "Mis on reaaltootlus?",
+      [
+        "13%",
+        "Ligikaudu 2,86%",
+        "8%"
+      ],
+      1,
+      "1,08 / 1,05 − 1 ≈ 0,02857."
+    ],
+    "capital-reserve": [
+      "Reservid ja kapitali säilitamine",
+      "Reservid aitavad täita kohustusi, ilma et varasid peaks müüma ebasoodsal ajal. Likviidsust, ajahorisonti ja võimalikke kahjumeid hinnatakse eraldi. Vajalike kulude raha ja õppekapital teenivad erinevaid eesmärke.",
+      "Tulevane makse 1 000 ja olemasolevad reservid 600 annavad puudujäägiks 400.",
+      "Mida näide näitab?",
+      [
+        "Likviidsuspuudujääki 400",
+        "Garanteeritud kahjumit 600",
+        "Kasumit 1 000"
+      ],
+      0,
+      "1 000 − 600 = 400: likviidsuspuudujääk."
+    ],
+    "capital-benchmark": [
+      "Tulemused ja võrdlusindeksid",
+      "Sobiva indeksiga võrdlemine eeldab sama perioodi, valuutat, võrreldavaid kulusid ning riskierinevuste arvestamist. Absoluutne kasum ei tõenda kapitali tõhusat kasutamist. Lühiajalised hinnangud võivad olla ebausaldusväärsed.",
+      "Hüpoteetiline portfell tõuseb 6% ja võrdlusindeks 4%: erinevus enne riskikohandust on 2 protsendipunkti.",
+      "Kui suur on erinevus?",
+      [
+        "2 protsendipunkti",
+        "50 protsendipunkti",
+        "10%"
+      ],
+      0,
+      "6% − 4% = 2 protsendipunkti."
+    ],
+    "psych-fomo": [
+      "FOMO: hirm võimalusest ilma jääda",
+      "FOMO tekib, kui hinnatõus või teiste tulemused tekitavad kiireloomulisuse tunde. Emotsionaalsed otsused võivad asendada ette määratud kriteeriumid. Kasutamata võimalus ei ole rahaline kahjum.",
+      "Hind tõuseb kiiresti, kuid õppehüpoteesi kriteeriumid pole täidetud. Tõus üksi ei kinnita hüpoteesi.",
+      "Mis on tegemata jäänud tehing?",
+      [
+        "Vältimatu kahjum",
+        "Kasutamata võimalus, mitte tegelik kahjum",
+        "Vajadus kohe turule siseneda"
+      ],
+      1,
+      "Tehinguta ei teki kauplemiskahjumit."
+    ],
+    "psych-loss": [
+      "Kahjumikartus",
+      "Kahjumikartus on kalduvus kogeda kahjumeid tugevamalt kui samaväärseid kasumeid. See võib raskendada uue teabe objektiivset hindamist. Sisenemishind üksi ei määra tulevast hinda.",
+      "Õppehüpotees on kehtetuks muutunud, kuid osaleja ootab vana hinna taastumist üksnes selleks, et mitte tunnistada viga.",
+      "Millist kognitiivset kallutatust näide illustreerib?",
+      [
+        "Hajutamist",
+        "Kahjumikartust",
+        "Tasakaalustamist"
+      ],
+      1,
+      "Soovimatus kahjumit tunnistada võib raskendada hüpoteesi hindamist."
+    ],
+    "psych-revenge": [
+      "Kättemaksukauplemine (Revenge Trading)",
+      "Kättemaksukauplemine on impulsiivne soov korvata kahjum kohe uue tehinguga. Varasemad kahjumid ei suurenda järgmise hüpoteesi õigsuse tõenäosust. Paus ja protsessi läbivaatamine aitavad eraldada emotsioonid hinnangust.",
+      "Pärast kaht simuleeritud kahjumit suurendab osaleja järgmist positsiooni üksnes selleks, et kahjum kiiresti tagasi teenida.",
+      "Mis motiveerib seda otsust?",
+      [
+        "Uus kontrollitud teave",
+        "Garanteeritud graafikumuster",
+        "Soov kahjum tagasi teenida"
+      ],
+      2,
+      "Varasemad kahjumid ei kinnita iseenesest uut hüpoteesi."
+    ],
+    "psych-overconfidence": [
+      "Liigne enesekindlus ja juhus",
+      "Kasumite seeria võib tekitada liigset enesekindlust. Väike valim ei võimalda oskusi juhusest usaldusväärselt eristada. Edu simulatsioonis ei tõenda tulevast kasumlikkust.",
+      "Kolm järjestikust edukat simuleeritud tehingut ei tõenda strateegia vastupidavust.",
+      "Mida saab kolmest tulemusest järeldada?",
+      [
+        "Ainult selle väikese valimi tulemust",
+        "Garanteeritud edu",
+        "Riski puudumist"
+      ],
+      0,
+      "Vastupidavuse hindamine nõuab rohkem andmeid ja teste."
+    ],
+    "psych-confirmation": [
+      "Kinnituskallutatus",
+      "Kinnituskallutatus on kalduvus otsida ja tõlgendada tõendeid, mis toetavad olemasolevat veendumust. Objektiivne hinnang arvestab ka tingimustega, mis võivad hüpoteesi kehtetuks muuta.",
+      "Tuvastatakse võimalik suunamuutus, kuid osa andmeid räägib sellele vastu. Nende eiramine viib ühekülgse hinnanguni.",
+      "Mis aitab hüpoteesi testida?",
+      [
+        "Ainult kinnitavate tõendite otsimine",
+        "Nii toetavate kui ka vasturääkivate tõendite otsimine",
+        "Vastuolude eiramine"
+      ],
+      1,
+      "Vasturääkivad tõendid on samuti hindamisel olulised."
+    ],
+    "psych-anchoring": [
+      "Ankurdamisefekt",
+      "Ankurdamine tähendab liigset sõltuvust esimesest vaadeldud väärtusest või hinnangust. Varasem tipp, sisenemishind või prognoos võib saada psühholoogiliseks võrdluspunktiks hoolimata muutunud tingimustest.",
+      "Vara maksis varem 100. Tänane hind 50 ei tähenda automaatselt võimalust.",
+      "Mida tõendab varasem tipp?",
+      [
+        "Hinna vältimatut taastumist",
+        "Garanteeritud alahinnatust",
+        "Ainult ajaloolist fakti"
+      ],
+      2,
+      "Ajalooline hind ei taga tulevast väärtust."
+    ],
+    "psych-recency": [
+      "Hiljutiste sündmuste ülehindamine",
+      "See kallutatus annab viimastele vaatlustele laiema teabega võrreldes liiga suure kaalu. Mõned tõusvad küünlad ei taga tõusu jätkumist. Skaala ja kontekst on olulised.",
+      "Pärast kolme rohelist küünalt peab osaleja edasist tõusu vältimatuks.",
+      "Milles seisneb viga?",
+      [
+        "OHLC kasutamises",
+        "Viimaste vaatluste ülehindamises",
+        "Mahu arvutamises"
+      ],
+      1,
+      "Lühike seeria ei taga järgmist tulemust."
+    ],
+    "psych-herd": [
+      "Karjakäitumine ja sotsiaalne surve",
+      "Sotsiaalne heakskiit võib panna inimesi teisi jäljendama ilma iseseisva hinnanguta. Populaarsus ei tõenda tõesust. Vaatlusi, hüpoteese ja reklaamiväiteid tuleb eristada.",
+      "Paljud vestluses lubavad garanteeritud kasumit. Sõnumite arv ei ole turutõend.",
+      "Mida näitab lubaduse populaarsus?",
+      [
+        "Garanteeritud tootlust",
+        "Prognoosi täpsust",
+        "Ainult veendumuse levikut"
+      ],
+      2,
+      "Populaarsus ja usaldusväärsus on erinevad mõisted."
+    ],
+    "psych-overtrade": [
+      "Liigne kauplemine ja väsimus",
+      "Overtrading tähendab liigset kauplemisaktiivsust võrreldes ette määratud protsessiga. Paljud tehingud suurendavad kogukulusid, väsimus võib vähendada tähelepanu. Sobiva stsenaariumi puudumine on vastuvõetav.",
+      "Kümme lisatehingut, igaühe tasu 2 ühikut, tekitavad 20 ühiku suuruse kulu ilma muude kuludeta.",
+      "Kui suured on lisatasud kokku?",
+      [
+        "20",
+        "2",
+        "200"
+      ],
+      0,
+      "10 × 2 = 20. Sagedus üksi ei tõenda kvaliteeti."
+    ],
+    "psych-process": [
+      "Distsipliin ja protsessi hindamine",
+      "Otsuse kvaliteet ja selle juhuslik tulemus on erinevad asjad. Hästi põhjendatud simuleeritud otsus võib viia kahjumini ning halvasti põhjendatud otsus kasumini. Protsessi hindamisel vaadeldakse reeglite järgimist, kulusid ja andmete kvaliteeti.",
+      "Osaleja rikub õppeplaani, kuid teenib kasumit. Üks tulemus ei kinnita protsessi.",
+      "Mida näitab kasum sel juhul?",
+      [
+        "Reeglite rikkumine on alati kasulik",
+        "Vaadeldud tulemust, mitte tõendit otsuse kvaliteedist",
+        "Riski puudumist"
+      ],
+      1,
+      "Üks tulemus ei asenda protsessi hindamist."
+    ],
+    "fund-macro": [
+      "Makromajandus ja SKP",
+      "Sisemajanduse koguprodukt (SKP) mõõdab kindlal perioodil majanduses toodetud lõppkaupade ja teenuste väärtust. Reaalne SKP arvestab hinnamuutusi. Turud reageerivad ka ootustest kõrvalekalletele, mitte ainult avaldatud andmetele.",
+      "Reaalne SKP kasvab 100-lt 103 hüpoteetilise ühikuni.",
+      "Kui suur on reaalkasv?",
+      [
+        "3%",
+        "103%",
+        "0,3%"
+      ],
+      0,
+      "(103/100 − 1) × 100 = 3%."
+    ],
+    "fund-inflation": [
+      "Inflatsioon ja hinnaindeksid",
+      "Inflatsioon on üldise hinnataseme tõus. Tarbijahinnaindeks jälgib kaupade ja teenuste ostukorvi maksumuse muutust. Inflatsioonimäära langus ei tähenda hindade langust.",
+      "Indeks tõuseb aastaga 120-lt 126-ni.",
+      "Kui suur on aastane inflatsioon?",
+      [
+        "6%",
+        "5%",
+        "26%"
+      ],
+      1,
+      "(126/120 − 1) × 100 = 5%."
+    ],
+    "fund-rates": [
+      "Intressimäärad ja keskpangad",
+      "Rahapoliitika mõjutab rahastamiskulusid, nõudlust ja varade väärtuse hindamist. Muude tingimuste samaks jäädes vähendab kõrgem nõutav tootlus fikseeritud tulevaste maksete nüüdisväärtust. Turureaktsioonid sõltuvad ka ootustest.",
+      "Aasta pärast laekuva 110 suuruse makse nüüdisväärtus on 10% diskontomääraga 100.",
+      "Mis juhtub nüüdisväärtusega diskontomäära tõustes?",
+      [
+        "See tõuseb alati",
+        "See ei muutu",
+        "See langeb, kui muud tingimused jäävad samaks"
+      ],
+      2,
+      "Nüüdisväärtus = tulevane makse / (1 + määr)."
+    ],
+    "fund-news": [
+      "Majanduskalender ja ootused",
+      "Tööhõive, inflatsiooni, SKP ja keskpankade otsuste avaldamine võib ootusi muuta. Olulised on võrdlusperiood, avaldamisaeg, andmete parandused ning kõrvalekalded konsensusprognoosist. Reaktsiooni suund ei ole garanteeritud.",
+      "Oodati 3% inflatsiooni, kuid avaldatakse 4%.",
+      "Kui suur on kõrvalekalle ootusest?",
+      [
+        "1 protsendipunkt",
+        "4 protsendipunkti",
+        "7%"
+      ],
+      0,
+      "4% − 3% = 1 protsendipunkt."
+    ],
+    "fund-statements": [
+      "Kolm finantsaruannet",
+      "Bilanss näitab varasid, kohustisi ja omakapitali kindlal ajahetkel. Kasumiaruanne näitab perioodi tulusid ja kulusid. Rahavoogude aruanne näitab rahavooge. Kasum ja rahavood on erinevad asjad.",
+      "Varad 500, kohustised 300.",
+      "Kui suur on omakapital?",
+      [
+        "800",
+        "200",
+        "300"
+      ],
+      1,
+      "Varad miinus kohustised = 200."
+    ],
+    "fund-margin": [
+      "Müügitulu, kasum ja marginaalid",
+      "Müügitulu kajastab raamatupidamises tunnustatud müügitulusid. Puhaskasum on tulemus pärast kajastatud kulusid ja makse. Puhasmarginaal on puhaskasum jagatuna müügituluga. Võrdlused nõuavad võrreldavaid perioode ja arvestusreegleid.",
+      "Müügitulu 1 000, puhaskasum 80.",
+      "Kui suur on puhasmarginaal?",
+      [
+        "80%",
+        "0,8%",
+        "8%"
+      ],
+      2,
+      "80 / 1 000 × 100 = 8%."
+    ],
+    "fund-cashflow": [
+      "Rahavood ja võlg",
+      "Äritegevuse rahavoog kajastab põhitegevuse rahalisi liikumisi. Lihtsustatud vaba rahavoog on äritegevuse rahavoog miinus kapitalikulutused. Võlaanalüüs arvestab tähtaegu, intressimäärasid ja võla teenindamise võimet.",
+      "Äritegevuse rahavoog 120, kapitalikulutused 50.",
+      "Mis on lihtsustatud FCF?",
+      [
+        "70",
+        "170",
+        "50"
+      ],
+      0,
+      "120 − 50 = 70."
+    ],
+    "fund-valuation": [
+      "Turukapitalisatsioon ja P/E",
+      "Aktsiate turukapitalisatsioon on aktsia hind korrutatuna käibel olevate aktsiate arvuga. P/E jagab turukapitalisatsiooni lihtaktsionäridele kuuluva kasumiga võrreldaval perioodil. Null- või negatiivse kasumi korral pole P/E tavaliselt eriti informatiivne. Madal P/E ei tõenda alahinnatust.",
+      "Hind 20, 100 aktsiat, aastakasum 200.",
+      "Mis on P/E suhtarv?",
+      [
+        "2",
+        "10",
+        "100"
+      ],
+      1,
+      "20 × 100 / 200 = 10."
+    ],
+    "fund-dcf": [
+      "Diskonteerimine ja väärtuse hindamine",
+      "DCF-meetod hindab oodatavate tulevaste rahavoogude nüüdisväärtust diskontomäära abil. Tulemus sõltub kasvu, riski ja lõppväärtuse eeldustest. Meetod ei määra üht õiget turuhinda.",
+      "Hüpoteetiline makse 121 kahe aasta pärast, aastane diskontomäär 10%.",
+      "Mis on nüüdisväärtus?",
+      [
+        "121",
+        "110",
+        "100"
+      ],
+      2,
+      "121 / 1,1² = 100."
+    ],
+    "fund-tokenomics": [
+      "Tokenoomika ja tokenite pakkumine",
+      "Tokenoomika uurib tokenite väljastamist, jaotust, kasutatavust, stiimuleid ja vabastamist. Ringluses olevate tokenite turukapitalisatsioon on hind × ringluses olev kogus. FDV on kogu pakkumise hüpoteetiline väärtus praeguse hinnaga, mitte kapitali sissevoolu prognoos. Sisemised SP ja MV ei ole rahalised varad.",
+      "Hüpoteetiline token maksab 2, ringluses on 100 ning maksimaalne pakkumine on 500.",
+      "Mis on ringluses olevate tokenite turukapitalisatsioon?",
+      [
+        "200",
+        "1 000",
+        "500"
+      ],
+      0,
+      "2 × 100 = 200; FDV maksimaalse pakkumise korral = 1 000."
+    ],
+    "fund-dilution": [
+      "Osaluse lahjenemine ja tokenite vabastamine",
+      "Ühikute arvu suurenemine võib vähendada olemasoleva omaniku osakaalu, kui ta ei osta ühikuid juurde. Vabastamine ei tähenda tingimata kohest müüki ning pakkumise muutused ei määra automaatselt hinda. Kontrolli emissioonigraafikut ja tingimusi.",
+      "Omanikul on 10 ühikut 100-st. Väljastatakse 100 ühikut juurde, omaniku kogus ei muutu.",
+      "Kui suur on tema uus osakaal?",
+      [
+        "10%",
+        "5%",
+        "20%"
+      ],
+      1,
+      "10 / 200 × 100 = 5%."
+    ],
+    "fund-research": [
+      "Allikad ja fundamentaalsed hüpoteesid",
+      "Esmased allikad hõlmavad emitentide aruandeid, ametlikku statistikat ja järelevalveasutuste dokumente. Kontrolli kuupäeva, võrdlusperioodi, valuutat, meetodit, huvide konflikte ja vasturääkivaid tõendeid. Fundamentaalne ja tehniline analüüs on erinevad meetodid; kumbki ei taga tulemusi.",
+      "Sotsiaalmeedias lubatakse kasumikasvu, kuid aruanded seda ei kinnita.",
+      "Mis on kontrollitav fakt?",
+      [
+        "Autori lubadus",
+        "Postituse populaarsus",
+        "Kindla perioodi avaldatud andmed"
+      ],
+      2,
+      "Esmased andmed võimaldavad väiteid kontrollida; prognoosid jäävad hüpoteesideks."
+    ],
+    "crypto-ledger": [
+      "Krüptovaluutad ja plokiahelad",
+      "Krüptovaluuta on digitaalne vara, mille ülekandereeglid määrab võrguprotokoll. Plokiahel on omavahel seotud andmeplokkide register, mille koopiaid võivad sõltumatud sõlmed hooldada. Kõik digitaalsed varad ei ole detsentraliseeritud.",
+      "Sõlmed kontrollivad ülekannet võrgu reeglite järgi.",
+      "Mis on plokiahel?",
+      [
+        "Börsi parool",
+        "Omavahel seotud andmete register",
+        "Hinnatõusu garantii"
+      ],
+      1,
+      "Plokiahel salvestab teavet, mitte tootluslubadusi."
+    ],
+    "crypto-bitcoin": [
+      "Bitcoin, krüptograafilised räsid ja kinnitused",
+      "Bitcoin kasutab plokkide ühendamiseks krüptograafilisi räsisid ning vahendite kulutamise lubamiseks digiallkirju. Sõlmed kontrollivad reegleid; kaevandajad loovad plokke töötõendiga. Kinnitused vähendavad ümberkorralduse riski, kuid ei anna absoluutset garantiid.",
+      "Plokki lisatud tehing saab esimese kinnituse.",
+      "Mida tõendab digitaalallkiri?",
+      [
+        "Autoriseerimist vastava võtmega",
+        "Passijärgset isikut",
+        "Garanteeritud kasumit"
+      ],
+      0,
+      "Allkiri tõendab vastava võtme kontrolli, mitte isikusamasust."
+    ],
+    "crypto-consensus": [
+      "Konsensus: Proof of Work ja Proof of Stake",
+      "PoW kasutab arvutustööd; PoS kasutab valideerijate majanduslikku panust ja protokolli reegleid. Ressursid, riskid ja tehingute lõplikkus erinevad. Staking võib hõlmata vahendite lukustamist, hinnamuutusi ja karistusi.",
+      "Bitcoin kasutab PoW-d ja Ethereum PoS-i.",
+      "Mida tähendab PoS?",
+      [
+        "Garanteeritud intressi",
+        "Proof of Work",
+        "Proof of Stake (panusetõend)"
+      ],
+      2,
+      "Proof of Stake kasutab majanduslikku panust ja konsensusreegleid."
+    ],
+    "crypto-coins": [
+      "Mündid, tokenid ja nutilepingud",
+      "Natiivne münt kuulub võrgu protokolli juurde. Tokeni võib väljastada olemasolevas võrgus nutilepingu kaudu. Nutilepingud on täitmisreeglitega programmid; koodivead ja administraatori õigused tekitavad riske.",
+      "ETH on Ethereumi natiivne vara; ERC-20 on asendatavate tokenite standard.",
+      "Mis on nutileping?",
+      [
+        "Täitmisreeglitega programm",
+        "Pangahoius",
+        "Kahjumikindlustus"
+      ],
+      0,
+      "Kood täidab reegleid, kuid ei taga nende ohutust."
+    ],
+    "crypto-wallet": [
+      "Rahakott, aadress ja privaatvõti",
+      "Rahakott haldab võtmeid, mitte ei salvesta münte failidena. Avalikku aadressi kasutatakse vahendite vastuvõtmiseks; privaatvõti autoriseerib allkirju. Taastamisfraas võib taastada paljude rahakottide võtmed. Ära jaga seda kunagi.",
+      "Klienditoena esinev isik palub taastamisfraasi. See on ohtlik.",
+      "Mida ei tohi jagada isegi klienditoega?",
+      [
+        "Avalikku vastuvõtuaadressi",
+        "Privaatvõtit või taastamisfraasi",
+        "Võrgu nime"
+      ],
+      1,
+      "Salajaste võtmete valdaja võib vahendeid kontrollida."
+    ],
+    "crypto-custody": [
+      "Kolmanda osapoole hoiustamine ja iseseisev hoiustamine",
+      "Iseseisval hoiustamisel vastutab kasutaja võtmete ja varukoopiate eest. Kolmanda osapoole hoiustamisel haldab võtmeid vahendaja, mis lisab küberrünnaku, maksejõuetuse või blokeerimise riski. Riistvaralised rahakotid vähendavad mõningaid riske, kuid ei välista kõiki vigu.",
+      "Börsikonto saldo ei tähenda, et kontrollid börsi privaatvõtmeid.",
+      "Millise lisariski toob kolmanda osapoole hoiustamine?",
+      [
+        "Garanteeritud tagasimakse",
+        "Riski puudumise",
+        "Vahendajaga seotud riski"
+      ],
+      2,
+      "Juurdepääs vahenditele sõltub vahendajast."
+    ],
+    "crypto-transfer": [
+      "Võrgud, tasud ja ülekanded",
+      "Sama sümbol võib esineda eri võrkudes. Aadress, võrk, vara ja vajaduse korral memo/tag peavad vastama saaja andmetele. Tasud sõltuvad protokolli reeglitest ja võrgu koormusest. Ekslikud ülekanded on sageli pöördumatud.",
+      "Ühesugused tokenite nimed ei tähenda ühilduvaid võrke.",
+      "Mida tuleb enne ülekannet kontrollida?",
+      [
+        "Ainult hinda",
+        "Võrku, aadressi, vara ja nõutavaid andmeid",
+        "Ainult logo"
+      ],
+      1,
+      "Kõik ülekandeandmed peavad kattuma; vead võivad olla pöördumatud."
+    ],
+    "crypto-stable": [
+      "Stabiilsusmündid ja hinnaseose kadumine",
+      "Stabiilsusmünt püüab hoida oma hinda võrdlusväärtuse lähedal. Mehhanismid hõlmavad reserve, tagatisi ja algoritmilisi reegleid. Hinnaseos võib kaduda ning tekkida võivad lunastamise, likviidsuse või vastaspoolte probleemid.",
+      "Hüpoteetilise tokeni sihthind on 1, kuid sellega kaubeldakse hinnaga 0,90.",
+      "Mis juhtus?",
+      [
+        "10% kõrvalekalle võrdlusväärtusest",
+        "Garanteeritud 10% tootlus",
+        "Hind ei saa muutuda"
+      ],
+      0,
+      "Hind kaldus kõrvale 10%; hinnaseos ei ole garantii."
+    ],
+    "crypto-exchange": [
+      "CEX, DEX ja hetketurud",
+      "Tsentraliseeritud börs (CEX) haldab tavaliselt kontosid ja korraldusi. Detsentraliseeritud börs (DEX) kasutab protokolli ja nutilepinguid. Hetketurul vahetatakse vara ennast, erinevalt tuletisinstrumentidest. Kulud, likviidsus ja riskid erinevad.",
+      "DEX-is võib vahetus toimuda likviidsuskogumi kaudu.",
+      "Mis iseloomustab DEX-i?",
+      [
+        "Alati nulltasud",
+        "Alati garanteeritud hind",
+        "Täitmine detsentraliseeritud protokolli kaudu"
+      ],
+      2,
+      "DEX kasutab protokolli; täitmis- ja koodiriskid jäävad alles."
+    ],
+    "crypto-defi": [
+      "DeFi, likviidsuskogumid ja tootlus",
+      "DeFi hõlmab plokiahelapõhiseid finantsrakendusi, näiteks vahetust ja laenamist. Likviidsuse pakkujad puutuvad kokku kogumi koosseisu muutuste, lepinguriskide ning varade pelga hoidmisega võrreldes tekkida võivate kahjumitega. APY on hinnanguline aastane liitintressiga tootlus, mitte garanteeritud määr.",
+      "Reklaamitud kõrge APY võib sõltuda ajutistest stiimulitest.",
+      "Mida tähendab kõrge APY?",
+      [
+        "Garanteeritud väljamakseid",
+        "Hinnangulist aastatootlust kindlate eelduste korral",
+        "Riski puudumist"
+      ],
+      1,
+      "Hinnangud sõltuvad määradest ja tingimustest; tegelikud tulemused võivad erineda."
+    ],
+    "crypto-explorer": [
+      "Plokiahela sirvijad ja läbipaistvus",
+      "Sirvijad näitavad saadaolevaid võrguandmeid, sealhulgas tehinguid, plokke, olekuid ja aadresse. Tehinguräsi on identifikaator, mitte salajane võti. Avalikud võrgud on sageli pseudonüümsed, kuid aadresside tegevust võib seostada isikutega. Sirvija ei tõenda projekti usaldusväärsust.",
+      "Räsi abil võib leida tehingu vastavast võrgust.",
+      "Mida võimaldab tehinguräsi?",
+      [
+        "Saadaolevate tehinguandmete leidmist",
+        "Privaatvõtme paljastamist",
+        "Tulevaste hindade ennustamist"
+      ],
+      0,
+      "Räsi tuvastab kirje, mitte salajast võtit."
+    ],
+    "crypto-security": [
+      "Pettused ja digiturvalisus",
+      "Levinud ohud on andmepüük, võltsrakendused, garanteeritud tootluse lubadused, võlts klienditugi ja ohtlikud nutilepingute õigused. Kontrolli ametlikke allikaid, ära sisesta kunagi salajasi taastamisfraase tundmatutele veebilehtedele ega allkirjasta tehinguid, millest sa aru ei saa. Akadeemias õppimine ei nõua päris rahakotti ega sissemakset.",
+      "Tundmatu veebileht lubab pärast rahakoti ühendamist sinu vahendid kahekordistada.",
+      "Mis on ohumärk?",
+      [
+        "Õppetekst",
+        "Kohustusliku sissemakse puudumine",
+        "Garanteeritud kahekordistamine tundmatul veebilehel"
+      ],
+      2,
+      "Garanteeritud tootlus ja rahakotile juurdepääsu taotlused on tõsised ohumärgid."
+    ]
+  },
+  "ui": {
+    "ui": [
+      "Light of the Sun Crypto Academy",
+      "Moodul 2 · Finantsturgude alused",
+      "Tasuta sissejuhatav kursus · 12 õppetundi",
+      "Lõpetatud",
+      "Õppetund",
+      "Näide",
+      "Kontrolli oma teadmisi",
+      "Õige!",
+      "Proovi uuesti.",
+      "Eelmine",
+      "Järgmine",
+      "Kõik õppetunnid on läbitud!",
+      "Edusammud salvestatakse sinu kontole. SP-punkte ei anta.",
+      "Kursus on saadaval eesti keeles."
+    ],
+    "extra": [
+      "Õppemoodul",
+      "Moodul 3 · Riskijuhtimine",
+      "Tasuta kursus",
+      "Õppekalkulaator · võimenduseta ost",
+      "Hüpoteetiline kapital",
+      "Riskieelarve, %",
+      "Sisenemishind",
+      "Stop",
+      "Eesmärk",
+      "Sisenemiskulu ühiku kohta",
+      "Väljumiskulu ühiku kohta",
+      "Kahjumieelarve",
+      "Täisühikud",
+      "Kavandatud kahjum",
+      "Võimalik tulemus",
+      "Kasum / risk",
+      "Kasutatud kapital",
+      "Sisesta kehtivad väärtused: stop sisenemishinnast allpool, eesmärk sellest kõrgemal.",
+      "Hüpoteetiline arvutus: stop ei taga täitmishinda. See ei ole kauplemissoovitus.",
+      "Kapitali langus, %",
+      "Taastumiseks vajalik tõus",
+      "Langus peab olema vähemalt 0% ja alla 100%."
+    ],
+    "capitalWords": [
+      "Moodul 4 · Kapitali juhtimine",
+      "Ava kursus",
+      "Sulge kursus",
+      "Liitintress · hüpoteetiline stsenaarium",
+      "Algkapital",
+      "Perioodi määr, %",
+      "Perioodide arv",
+      "Lõppväärtus",
+      "Kapitali muutus",
+      "Nominaaltootlus, %",
+      "Inflatsioon, %",
+      "Reaaltootlus",
+      "Vara A osakaal, %",
+      "Tootlus A, %",
+      "Tootlus B, %",
+      "Portfelli tootlus",
+      "Kontrolli sisestatud väärtusi",
+      "Õppearvutused ei ole tootlusprognoosid.",
+      "Ametlik Telegrami kanal"
+    ],
+    "psychWords": [
+      "Moodul 5 · Kauplemispsühholoogia",
+      "Õppeotsuste kontrollnimekiri",
+      "Oskan selgitada hüpoteesi ja selle testimise kriteeriume.",
+      "Olen arvestanud vasturääkivate tõenditega.",
+      "Mõistan võimalikke kahjumeid ja kulusid.",
+      "Ma ei püüa kahjumeid tagasi teenida ega teiste tehinguid kopeerida.",
+      "Võin tehingust loobuda ilma kiireloomulisuse tundeta.",
+      "Olen keskendunud ega tegutse väsimuse mõjul.",
+      "Kontrollitud",
+      "Kõik punktid on kontrollitud. See ei ole kauplemissignaal ega garantii.",
+      "Märkimata punktid annavad põhjust õppe stsenaariumi uuesti hinnata.",
+      "Lähtesta kontrollnimekiri"
+    ],
+    "fundWords": [
+      "Moodul 6 · Fundamentaalanalüüs",
+      "Ettevõtte õppeotstarbeline väärtuse hindamine",
+      "Aktsia hind",
+      "Käibel olevate aktsiate arv",
+      "Lihtaktsionäridele kuuluv aastane puhaskasum",
+      "Aastane müügitulu",
+      "Turukapitalisatsioon",
+      "P/E",
+      "Puhasmarginaal, %",
+      "Tokenoomika · hüpoteetiline token",
+      "Tokeni hind",
+      "Ringluses olev pakkumine",
+      "Maksimaalne pakkumine",
+      "Ringluses olevate tokenite turukapitalisatsioon",
+      "FDV",
+      "Ringluses olev osakaal, %",
+      "Diskonteerimine",
+      "Tulevane makse",
+      "Perioodi määr, %",
+      "Perioodide arv",
+      "Nüüdisväärtus",
+      "Kehtiv väärtus puudub",
+      "Hüpoteetilised arvutused ei ole tegelike varade hinnangud ega soovitused."
+    ],
+    "cryptoWords": [
+      "Moodul 1 · Krüptovaluutade alused",
+      "Täiendavad allikad",
+      "Kuidas Bitcoin töötab?",
+      "Ethereumi turvalisus",
+      "Krüptopettuste hoiatused"
+    ],
+    "progressWords": [
+      "Edusammud salvestatakse sinu kontole. Külalise edusammud jäävad sellesse brauserisse. Sertifikaadi saamiseks vasta küsimustele pärast sisselogimist.",
+      "Sünkroonimine…",
+      "Sünkroonimine ebaõnnestus. Proovi uuesti",
+      "Kontole salvestatud",
+      "Külalise edusammud"
+    ],
+    "exam": [
+      "Lõpueksam",
+      "Eksami avamiseks läbi kõik 64 õppetundi.",
+      "Alusta eksamit",
+      "Küsimus",
+      "Eelmine",
+      "Järgmine",
+      "Sisesta oma ees- ja perekonnanimi täpselt nii, nagu need peavad sertifikaadil olema.",
+      "Ees- ja perekonnanimi",
+      "Esita hindamiseks",
+      "Eksami tegemiseks ja sertifikaadi saamiseks logi sisse.",
+      "Mitte sooritatud",
+      "Sooritatud",
+      "Kursuse läbimise sertifikaat",
+      "Salvesta / prindi PDF",
+      "Tee eksam uuesti",
+      "Laadimine…",
+      "Serveriga ühendamine ebaõnnestus. Proovi uuesti.",
+      "64 küsimust · läbimise piir 52/64 · tasuta · ajapiiranguta. Õppematerjalide kasutamise võimalusega õppeeksam, mitte järelevalvega akrediteerimine.",
+      "Õiged vastused",
+      "Sertifikaat on juba väljastatud",
+      "Sertifikaadi number",
+      "Väljastamise kuupäev",
+      "Akadeemia sisemine sertifikaat, mitte kutselitsents ega akrediteering. Nime esitab õppija.",
+      "Kontrolli ees- ja perekonnanime enne väljastamist: need salvestatakse sertifikaadile.",
+      "Vastus registreeritud",
+      "Sulge eksam"
+    ]
+  }
+}
