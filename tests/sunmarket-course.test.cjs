@@ -19,7 +19,7 @@ check(JSON.stringify(api.lessons('fr'))===JSON.stringify(base),'English fallback
 check(api.checkAnswer('unknown',0,'en')===null,'unknown lesson');
 
 const risk=api.lessons('en','risk'),all=api.lessons('en','all');
-check(risk.length===10&&all.length===52&&new Set(all.map(l=>l.id)).size===52,'module counts');
+check(risk.length===10&&all.length===64&&new Set(all.map(l=>l.id)).size===64,'module counts');
 for(const lang of api.languages){const lessons=api.lessons(lang,'risk');check(lessons.map(l=>l.id).join(',')===risk.map(l=>l.id).join(','),'risk localization');
  for(const l of lessons){check(['title','theory','example','question','explanation'].every(k=>typeof l[k]==='string'&&l[k].length>0),'risk content');check(l.options.length===3&&new Set(l.options).size===3,'risk options');check(l.correct===risk.find(b=>b.id===l.id).correct,'translation answer');for(let i=0;i<3;i++)check(api.checkAnswer(l.id,i,lang).correct===(i===l.correct),'risk scoring');}}
 const sample={capital:10000,riskPercent:.5,entry:100,stop:95,target:110};
@@ -70,5 +70,11 @@ check(api.tokenMetrics({price:2,circulating:600,maximum:500})===null,'invalid su
 check(Math.abs(api.presentValue({payment:121,rate:10,periods:2})-100)<1e-8,'discount example');
 check(api.presentValue({payment:100,rate:-100,periods:1})===null,'invalid discount rate');
 for(let i=1;i<=100;i++){const p=api.tokenMetrics({price:i,circulating:100,maximum:500});check(p.fdv>=p.cap&&p.circulatingPercent===20,'supply relationship');const x=api.presentValue({payment:100,rate:i,periods:2});check(x>0&&x<100,'positive discount');}
+
+
+const cryptoLessons=api.lessons('en','crypto');
+check(cryptoLessons.length===12&&api.modules.includes('crypto'),'crypto module');
+for(const lang of api.languages){const ls=api.lessons(lang,'crypto');check(ls.map(l=>l.id).join(',')===cryptoLessons.map(l=>l.id).join(','),'crypto localization');
+ for(const l of ls){check(['title','theory','example','question','explanation'].every(k=>typeof l[k]==='string'&&l[k].length>0),'crypto content');check(l.options.length===3&&new Set(l.options).size===3,'crypto choices');check(l.correct===cryptoLessons.find(b=>b.id===l.id).correct,'crypto translation answer');for(let i=0;i<3;i++)check(api.checkAnswer(l.id,i,lang).correct===(i===l.correct),'crypto scoring');}}
 
 console.log('PASS: '+checks+' course checks');
