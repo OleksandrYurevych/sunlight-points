@@ -1,0 +1,4 @@
+const assert=require('node:assert/strict'),course=require('../sunmarket-course.js'),exam=require('../sunmarket-exam.js');let count=0;const check=(v,m)=>{assert.ok(v,m);count++};
+const ls=course.lessons('en','all');
+for(let n=0;n<50;n++){let seed=n+1;const rng=()=>((seed=(seed*1664525+1013904223)>>>0)/4294967296);const qs=exam.createExam(ls,rng);check(qs.length===52&&new Set(qs.map(q=>q.id)).size===52,'question coverage');const answers=Object.fromEntries(ls.map(l=>[l.id,l.correct]));check(exam.complete(qs,answers),'all answers accepted');check(qs.every(q=>q.options.length===3&&new Set(q.options).size===3),'options shuffled without duplicates');delete answers[qs[0].id];check(!exam.complete(qs,answers),'missing answer rejected');answers[qs[0].id]=99;check(!exam.complete(qs,answers),'invalid option rejected');}
+console.log('PASS: '+count+' final exam checks');
