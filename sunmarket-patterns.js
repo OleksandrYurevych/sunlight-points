@@ -77,6 +77,40 @@ function patternFit(id,points,data){
  }else if(['vbottom','vtop','zigzagup','zigzagdn'].includes(id)){
   if(points.length===3){const [a,b,c]=points,ab=Math.abs(a.p-b.p),bc=Math.abs(b.p-c.p);metrics={price:Math.min(ab,bc)/Math.max(ab,bc,1e-12),time:symmetry(b.i-a.i,c.i-b.i)};}
   else if(points.length===4){const [a,b,c,d]=points,ab=Math.abs(a.p-b.p),bc=Math.abs(b.p-c.p),cd=Math.abs(c.p-d.p);if(ab>0)metrics={ratioB:similarity(Math.abs(bc/ab-.618),.618),ratioD:similarity(Math.abs(cd/ab-1),1)};}
+ }else if(['cup','icup','roundb','roundt'].includes(id)&&points.length>=5){
+  const start=points[0].i,raw=data.slice(start,start+24),sign=['cup','roundb'].includes(id)?1:-1;
+  if(raw.length===24){const v=raw.map(c=>sign*c.c),left=avg(v.slice(0,3)),right=avg(v.slice(-3)),bottom=Math.min(...v),depth=(left+right)/2-bottom;
+   if(depth>0)metrics={price:similarity(Math.abs(left-right),depth),time:symmetry(v.indexOf(bottom)+1,24-v.indexOf(bottom)),shape:clamp(1-(avg(v.slice(7,17))-bottom)/depth)};
+  }
+ }else if(['pierce','dark','gapup','gapdn','dojistar','kickb','kicks','kicklen','counterb','counters','onneck','inneck','thrust','pigeon','sepb','seps'].includes(id)&&points.length===2){
+  const [a,b]=points.map(p=>data[p.i]),r=Math.max(a.h-a.l,b.h-b.l),ab=Math.abs(a.c-a.o),bb=Math.abs(b.c-b.o),at=Math.max(a.o,a.c),al=Math.min(a.o,a.c),bt=Math.max(b.o,b.c),bl=Math.min(b.o,b.c);
+  if(r>0){
+   if(['gapup','gapdn'].includes(id))metrics={gap:clamp((id==='gapup'?b.l-a.h:a.l-b.h)/r)};
+   else if(['kickb','kicks','kicklen'].includes(id))metrics={body:avg([ab/(a.h-a.l||r),bb/(b.h-b.l||r)]),gap:clamp(Math.max(b.l-a.h,a.l-b.h)/r)};
+   else if(id==='dojistar')metrics={body:clamp(1-bb/(b.h-b.l||r)),gap:clamp(Math.max(bl-at,al-bt)/r)};
+   else if(['counterb','counters'].includes(id))metrics={price:similarity(Math.abs(a.c-b.c),r),body:Math.min(ab,bb)/Math.max(ab,bb,1e-12)};
+   else if(['sepb','seps'].includes(id))metrics={price:similarity(Math.abs(a.o-b.o),r),body:clamp(bb/(b.h-b.l||r))};
+   else if(id==='pigeon'&&ab>0)metrics={body:clamp(1-bb/ab),coverage:similarity(Math.abs((a.o+a.c-b.o-b.c)/2),ab)};
+   else if(id==='onneck')metrics={price:similarity(Math.abs(b.c-a.l),r)};
+   else if(ab>0){const recovery=Math.abs(b.c-a.c)/ab,target=id==='inneck'?.06:id==='thrust'?.31:.5;metrics={recovery:similarity(Math.abs(recovery-target),1),body:clamp(bb/(b.h-b.l||r))};}
+  }
+ }else if(['insideup','insidedn','outsideup','outsidedn','abandonb','abandons','tristarb','tristars','sandwich','identcrows'].includes(id)&&points.length===3){
+  const [a,b,c]=points.map(p=>data[p.i]),body=v=>Math.abs(v.c-v.o),ab=body(a),bb=body(b),cb=body(c),r=Math.max(a.h-a.l,b.h-b.l,c.h-c.l);
+  if(r>0){
+   if(['tristarb','tristars'].includes(id))metrics={body:avg([a,b,c].map(v=>clamp(1-body(v)/(v.h-v.l||r)))),gap:clamp(Math.min(Math.abs(b.c-a.c),Math.abs(b.c-c.c))/r)};
+   else if(['abandonb','abandons'].includes(id))metrics={body:clamp(1-bb/(b.h-b.l||r)),gap:clamp((id==='abandonb'?Math.min(a.l,c.l)-b.h:b.l-Math.max(a.h,c.h))/r)};
+   else if(id==='sandwich')metrics={price:similarity(Math.abs(a.c-c.c),r)};
+   else if(id==='identcrows')metrics={price:similarity(avg([Math.abs(b.o-a.c),Math.abs(c.o-b.c)]),r),body:avg([a,b,c].map(v=>clamp(body(v)/(v.h-v.l||r))))};
+   else if(ab>0&&bb>0)metrics={coverage:['insideup','insidedn'].includes(id)?clamp(1-bb/ab):clamp((bb-ab)/ab+.5),recovery:clamp(cb/r)};
+  }
+ }else if(['rising3','falling3','mathold'].includes(id)&&points.length===5){
+  const bars=points.map(p=>data[p.i]),a=bars[0],z=bars[4],body=v=>Math.abs(v.c-v.o),ab=body(a);
+  if(ab>0)metrics={body:clamp(1-avg(bars.slice(1,4).map(body))/ab),recovery:clamp(Math.abs(z.c-a.c)/ab),price:Math.min(ab,body(z))/Math.max(ab,body(z),1e-12)};
+ }else if(['diamondtop','diamondbottom'].includes(id)&&points.length===8){
+  const highs=points.filter(p=>p.type===1),lows=points.filter(p=>p.type===-1);
+  if(highs.length===4&&lows.length===4){const left=highs[0].p-lows[0].p,right=highs[3].p-lows[3].p,middle=Math.max(highs[1].p,highs[2].p)-Math.min(lows[1].p,lows[2].p);if(middle>0)metrics={price:similarity(Math.abs(left-right),middle),shape:clamp(1-Math.max(left,right)/middle)};}
+ }else if(['dragonb','dragons'].includes(id)&&points.length===4){
+  const [a,b,c,d]=points,depth=Math.abs(a.p-b.p);if(depth>0)metrics={price:similarity(Math.abs(b.p-d.p),depth),ratioC:similarity(Math.abs(Math.abs(c.p-b.p)/depth-.515),.515),time:symmetry(c.i-b.i,d.i-c.i)};
  }
  if(!metrics)return null;
  return {score:Math.round(avg(Object.values(metrics))*100),metrics:Object.fromEntries(Object.entries(metrics).map(([key,v])=>[key,Math.round(v*100)]))};
@@ -418,5 +452,15 @@ function outcomeStats(history,intervalMs){
  const evaluated=counts.aligned+counts.opposed+counts.flat;
  return {...counts,evaluated,rate:evaluated?100*counts.aligned/evaluated:null};
 }
-global.SunMarketPatterns=Object.freeze({catalog,scan,scanLevels,mergeHistory,evaluateHistory,outcomeStats});
+// Per-model statistics use the same eligible live observations as the aggregate.
+// Rank by the Wilson lower bound (95% interval), not the raw percentage.
+function modelStats(history,intervalMs,minSamples=20){
+ const byId=new Map();for(const z of history){if(z.intervalMs!==intervalMs||!catalog[z.id])continue;if(!byId.has(z.id))byId.set(z.id,[]);byId.get(z.id).push(z);}
+ return Object.keys(catalog).map(id=>{
+  const rows=byId.get(id)||[],stats=outcomeStats(rows,intervalMs),n=stats.evaluated,p=n?stats.aligned/n:0,z=1.959963984540054;
+  const lower=n?(p+z*z/(2*n)-z*Math.sqrt((p*(1-p)+z*z/(4*n))/n))/(1+z*z/n):null;
+  return {id,detected:rows.length,...stats,lower:lower===null?null:Math.max(0,lower*100),ranked:n>=minSamples&&n>0};
+ }).sort((a,b)=>Number(b.ranked)-Number(a.ranked)||(a.ranked?(b.lower-a.lower||b.evaluated-a.evaluated):b.evaluated-a.evaluated||b.detected-a.detected)||a.id.localeCompare(b.id));
+}
+global.SunMarketPatterns=Object.freeze({catalog,scan,scanLevels,mergeHistory,evaluateHistory,outcomeStats,modelStats});
 })(window);
