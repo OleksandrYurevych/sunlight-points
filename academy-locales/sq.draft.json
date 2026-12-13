@@ -1,0 +1,420 @@
+{
+  "lessons": {
+    "market": [
+      "Çfarë është tregu?",
+      "Tregjet lidhin blerësit me shitësit. Transaksioni kryhet kur kushtet e tyre përputhen. Aksionet përfaqësojnë pjesë pronësie, obligacionet borxh, ndërsa çiftet valutore krahasojnë dy valuta. SP dhe MV në SunPoint Markets janë njësi të brendshme mësimore, jo aktive monetare.",
+      "Kuotimi 4 SP/MV nënkupton 4 SP për një MV. Tri MV kushtojnë 12 SP para tarifave.",
+      "Çfarë do të thotë 4 SP/MV?",
+      [
+        "4 SP për një MV",
+        "4 MV për një SP",
+        "Kthim i garantuar 4 %"
+      ],
+      0,
+      "Kuotimi shpreh çmimin e njësisë bazë në njësi të valutës së kuotuar."
+    ],
+    "orders": [
+      "Urdhrat dhe ekzekutimi",
+      "Urdhri i tregut synon ekzekutim të menjëhershëm me çmimet e disponueshme, pa garanci çmimi. Urdhri limit përcakton çmimin maksimal të blerjes ose minimal të shitjes, por nuk garanton ekzekutimin. Urdhri stop aktivizohet në një nivel të caktuar; ekzekutimi varet nga lloji i urdhrit.",
+      "Limiti i blerjes 10 përjashton blerjen me 11, por mund të mos ketë shitës me 10.",
+      "Çfarë kufizon urdhri limit i blerjes?",
+      [
+        "Kohën e ekzekutimit",
+        "Çmimin maksimal të blerjes",
+        "Fitimin e ardhshëm"
+      ],
+      1,
+      "Limiti përcakton çmimin e pranueshëm, por nuk garanton ekzekutimin."
+    ],
+    "liquidity": [
+      "Likuiditeti, spread dhe rrëshqitja e çmimit",
+      "Likuiditeti është mundësia e tregtimit të një aktivi pa ndikuar ndjeshëm në çmim. Bid është oferta më e mirë e blerjes, ask oferta më e mirë e shitjes. Spread është ask minus bid. Rrëshqitja (slippage) është diferenca midis çmimit të pritur dhe atij real të ekzekutimit.",
+      "Bid 9,90 dhe ask 10,10 japin spread 0,20. Një urdhër i madh mund të ekzekutohet me disa çmime.",
+      "Sa është spread midis 9,90 dhe 10,10?",
+      [
+        "0,20",
+        "20",
+        "10"
+      ],
+      0,
+      "Spread = ask − bid = 0,20."
+    ],
+    "ohlc": [
+      "Qirinjtë japonezë: OHLC",
+      "Qiriu tregon katër çmime të periudhës: O – hapja, H – maksimumi, L – minimumi, C – mbyllja. Trupi lidh çmimin e hapjes me atë të mbylljes, hijet tregojnë ekstremet. Nëse C > O, qiriu është rritës, nëse C < O, rënës. Ngjyrat varen nga cilësimet.",
+      "O=100, H=112, L=96, C=108: trupi 8, hija e sipërme 4, e poshtmja 4.",
+      "Cili është çmimi më i lartë?",
+      [
+        "108",
+        "100",
+        "112"
+      ],
+      2,
+      "H është çmimi më i lartë i periudhës."
+    ],
+    "timeframes": [
+      "Intervalet kohore dhe mbyllja e qiriut",
+      "Intervali përcakton kohëzgjatjen e qiriut: 1m është një minutë, 1h një orë. Intervalet më të gjata bashkojnë transaksionet dhe fshehin disa lëvizje të vogla. Qiriu i hapur mund të ndryshojë formë dhe nuk konfirmon përfundimisht modelin. Transaksionet që mungojnë nuk duhen zëvendësuar me çmime të sajuara.",
+      "Një qiri orar mund të përmbajë shumë lëvizje të ndryshme minutore.",
+      "Çfarë mund të ndryshojë para mbylljes së qiriut?",
+      [
+        "Vetëm emri",
+        "Maksimumi, minimumi dhe çmimi i përkohshëm i mbylljes",
+        "Asgjë"
+      ],
+      1,
+      "Vlerat përfundimtare H, L dhe C njihen vetëm në fund të periudhës."
+    ],
+    "trend": [
+      "Trendi dhe struktura e tregut",
+      "Trendi rritës shpesh karakterizohet nga maja dhe funde më të larta, ndërsa ai rënës nga maja dhe funde më të ulëta. Tregu anësor nuk ka drejtim të qëndrueshëm. Trendi varet nga shkalla e vëzhgimit dhe nuk vazhdon domosdoshmërisht.",
+      "Majat 105, 110, 115 dhe fundet 98, 103, 108 tregojnë strukturë rritëse.",
+      "Çfarë karakterizon strukturën rritëse?",
+      [
+        "Maja dhe funde më të ulëta",
+        "Çmime të barabarta",
+        "Maja dhe funde më të larta"
+      ],
+      2,
+      "Një varg ekstremesh në rritje përshkruan strukturë rritëse."
+    ],
+    "levels": [
+      "Mbështetja dhe rezistenca",
+      "Mbështetja është zona ku çmimet në rënie kanë hasur më parë kërkesë; rezistenca është zona ku çmimet në rritje kanë hasur ofertë. Janë zona të vëzhguara, jo pengesa të pakalueshme. Thyerjet e rreme janë të mundshme. Pas thyerjes rolet mund të ndërrohen, por kjo nuk është e sigurt.",
+      "Kërcimet e përsëritura lart rreth 100 mund të tregojnë zonë mbështetjeje.",
+      "A garanton mbështetja kthesë?",
+      [
+        "Po, gjithmonë",
+        "Jo",
+        "Vetëm me qiri të gjelbër"
+      ],
+      1,
+      "Niveli është vëzhgim, jo garanci e lëvizjes së ardhshme."
+    ],
+    "volume": [
+      "Vëllimi i tregtimit",
+      "Vëllimi mat sasinë e tregtuar gjatë periudhës, ndërsa qarkullimi vlerën e saj. Vëllimi më i madh mund të tregojë aktivitet më të lartë, por nuk përcakton vetë drejtimin e çmimit. Vëllimi SP në tregun tonë demonstrues pasqyron transaksionet e brendshme, jo vëllimin e bursave botërore.",
+      "Qiriu me vëllim 150 dhe mesatare reference 100 ka vëllim relativ 1,5×.",
+      "Çfarë do të thotë vëllimi relativ 1,5×?",
+      [
+        "Çmimi duhet të rritet",
+        "Vëllimi është 50 % mbi mesataren e referencës",
+        "Kthimi është 150 %"
+      ],
+      1,
+      "150 / 100 = 1,5; krahasohet aktiviteti, jo çmimet e ardhshme."
+    ],
+    "indicators": [
+      "Treguesit dhe kufizimet e tyre",
+      "SMA dhe EMA zbutin çmimet; RSI mat momentumin relativ në shkallën 0–100; MACD krahason dy EMA; ATR mat luhatshmërinë; brezat Bollinger tregojnë një interval statistikor. Treguesit përdorin të dhëna historike dhe mund të vonohen. Me shumë pak qirinj llogaritjet nuk përcaktohen.",
+      "RSI mbi 70 tradicionalisht quhet zonë e mbiblerjes, por një trend i fortë mund të mbetet aty.",
+      "Çfarë mat ATR?",
+      [
+        "Drejtimin e ardhshëm të trendit",
+        "Vëllimin e tregtimit",
+        "Luhatshmërinë"
+      ],
+      2,
+      "ATR mat intervalin mesatar real të çmimit, jo drejtimin."
+    ],
+    "patterns": [
+      "Modelet grafike dhe konfirmimi",
+      "Modeli grafik është formë e përsëritur e lëvizjes së çmimit. Konteksti, intervali dhe kriteret e konfirmimit janë të rëndësishme: forma e mundshme gjeometrike nuk është thyerje e konfirmuar. Vlerësimi i ngjashmërisë përshkruan formën, jo probabilitetin e suksesit. Edhe thyerjet e konfirmuara mund të dështojnë.",
+      "Maja e dyfishtë mund të ketë dy maja të ngjashme, por thyerja e vijës së qafës konfirmohet vetëm me mbylljen e duhur të qiriut.",
+      "Çfarë nënkupton ngjashmëria 95 % e modelit?",
+      [
+        "Probabilitet 95 % fitimi",
+        "Vlerësim të kritereve gjeometrike",
+        "Kthesë të garantuar"
+      ],
+      1,
+      "Ngjashmëria gjeometrike nuk është probabilitet statistikor i kthimit."
+    ],
+    "returns": [
+      "Ndryshimet e çmimeve dhe kostot e transaksioneve",
+      "Ndryshimi në përqindje = (çmimi përfundimtar − çmimi fillestar) / çmimi fillestar × 100 %. Rezultati varet edhe nga sasia, tarifat dhe rrëshqitja. Fitimet dhe humbjet me përqindje të barabarta nuk anulohen.",
+      "100 rritet 20 % në 120, pastaj bie 20 % në 96: humbje neto 4 %.",
+      "Cili është rezultati pas +20 % dhe −20 %?",
+      [
+        "0 %",
+        "−4 %",
+        "+4 %"
+      ],
+      1,
+      "1,20 × 0,80 = 0,96 e vlerës fillestare."
+    ],
+    "demo": [
+      "Tregjet demonstrative dhe testimi i hipotezave",
+      "Tregjet demonstrative lejojnë vëzhgim pa tregtim me para reale. Simulimet ndryshojnë nga tregjet reale në likuiditet, pjesëmarrës, kosto dhe ekzekutim. Testimi i hipotezave kërkon rregulla të paracaktuara dhe të dhëna që nuk janë përdorur në hartimin e tyre.",
+      "Vëzhgo ndryshimet e modelit para dhe pas mbylljes së qiriut dhe krahasoji me atlasin e modeleve.",
+      "Çfarë provon një rezultat i suksesshëm demonstrativ?",
+      [
+        "Fitim real të garantuar",
+        "Që hipoteza është gjithmonë e saktë",
+        "Vetëm rezultatin e atij vëzhgimi mësimor"
+      ],
+      2,
+      "Simulimi ndihmon të mësuarit, por nuk provon kthimin e ardhshëm."
+    ],
+    "risk-budget": [
+      "Rreziku dhe buxheti i humbjes",
+      "Rreziku është mundësia e një rezultati të pafavorshëm, duke përfshirë humbjen e gjithë pozicionit. Buxheti i rrezikut përcakton humbjen e planifikuar para transaksionit. Përqindja e rrezikut është parametër mësimor, jo rregull universal.",
+      "Me kapital hipotetik 10 000 dhe buxhet 0,5 %, humbja e planifikuar është 50.",
+      "Sa është buxheti i humbjes?",
+      [
+        "500",
+        "50",
+        "5"
+      ],
+      1,
+      "10 000 × 0,005 = 50."
+    ],
+    "risk-stop": [
+      "Stop-loss dhe pavlefshmëria e hipotezës",
+      "Stop përcakton kushtin e daljes kur çmimi lëviz kundër hipotezës. Stop-market nuk garanton çmimin e ekzekutimit; stop-limit mund të mbetet i paekzekutuar. Boshllëqet e çmimeve dhe likuiditeti i ulët mund të rrisin humbjet.",
+      "Pozicion i gjatë hipotetik me 100, stop 95: rrezik i planifikuar 5 për njësi para kostove.",
+      "A garanton stop humbje saktësisht 5?",
+      [
+        "Po",
+        "Vetëm natën",
+        "Jo"
+      ],
+      2,
+      "Çmimi real i ekzekutimit mund të ndryshojë nga niveli stop."
+    ],
+    "risk-position": [
+      "Madhësia e pozicionit",
+      "Madhësia e planifikuar llogaritet duke pjesëtuar buxhetin e humbjes me rrezikun për njësi, përfshirë kostot e vlerësuara. Blerja hipotetike pa levë kufizohet nga kapitali i disponueshëm. Rrumbullakimi poshtë ul rrezikun e planifikuar.",
+      "Buxheti 50, hyrja 100, stop 95, kostot 0: 50 / 5 = 10 njësi.",
+      "Sa njësi mund të blihen në shembull?",
+      [
+        "10",
+        "50",
+        "500"
+      ],
+      0,
+      "50 / (100 − 95) = 10."
+    ],
+    "risk-reward": [
+      "Rreziku dhe fitimi i mundshëm (R)",
+      "R është njësi e rrezikut të planifikuar fillimisht. Raporti i fitimit neto të mundshëm me humbjen e planifikuar krahason distancat deri te objektivi dhe stop, duke përfshirë kostot. Raporti nuk përfshin vetë probabilitetet e rezultateve.",
+      "Hyrja 100, stop 95, objektivi 110, pa kosto: rrezik 5, fitim 10, raport 2:1.",
+      "Sa është raporti fitim/rrezik?",
+      [
+        "1:2",
+        "2:1",
+        "10:1"
+      ],
+      1,
+      "10 / 5 = 2. Raporti i lartë nuk garanton përfitueshmëri."
+    ],
+    "risk-expectancy": [
+      "Vlera e pritshme",
+      "Vlera e pritshme është rezultati mesatar sipas probabiliteteve dhe madhësive të supozuara të rezultateve. Në modelin me dy rezultate E = p × W − (1 − p) × L, ku W dhe L janë fitimi dhe humbja mesatare neto. Vlerësimet nga mostrat mund të jenë të paqëndrueshme.",
+      "40 % mundësi fitimi 2R dhe 60 % mundësi humbjeje 1R japin E = 0,2R para kostove shtesë.",
+      "Sa është vlera e pritshme në shembull?",
+      [
+        "−0,2R",
+        "0",
+        "0,2R"
+      ],
+      2,
+      "0,4 × 2 − 0,6 × 1 = 0,2R."
+    ],
+    "risk-drawdown": [
+      "Rënia e kapitalit (Drawdown)",
+      "Drawdown mat rënien e kapitalit nga maksimumi i mëparshëm. Rimëkëmbja kërkon rritje përqindjeje më të madhe se humbja: për rënie d nevojitet rritje d/(1−d).",
+      "Kapitali bie nga 10 000 në 8 000: rënie 20 %, nevojitet rritje 25 % për rimëkëmbje.",
+      "Cila rritje kompenson humbjen 20 %?",
+      [
+        "25 %",
+        "20 %",
+        "10 %"
+      ],
+      0,
+      "2 000 / 8 000 = 25 %."
+    ],
+    "risk-leverage": [
+      "Leva financiare dhe likuidimi i detyruar",
+      "Leva rrit ekspozimin në treg në raport me kapitalin vetjak. Ajo përforcon fitimet dhe humbjet; kërkesat e marzhit mund të detyrojnë mbylljen e pozicionit. Humbjet e disa produkteve mund të tejkalojnë kapitalin e investuar.",
+      "Me ekspozim 5 000 dhe kapital 1 000, rënia e çmimit 10 % nënkupton humbje 500 para kostove.",
+      "Cila pjesë e kapitalit humbet?",
+      [
+        "10 %",
+        "50 %",
+        "5 %"
+      ],
+      1,
+      "500 / 1 000 = 50 %. Shembulli i thjeshtuar nuk është model likuidimi."
+    ],
+    "risk-correlation": [
+      "Rreziku i përgjithshëm dhe korrelacioni",
+      "Pozicionet e shumta nuk vlerësohen vetëm nga numri. Aktivet mund të lëvizin së bashku, veçanërisht në kushte stresi. Humbjet individuale të planifikuara mund të mblidhen si skenar, por jo si kufi maksimal i garantuar.",
+      "Tri pozicione me buxhet humbjeje 100 secili mund të humbasin njëkohësisht 300 ose më shumë gjatë boshllëqeve të çmimeve.",
+      "A garantojnë tri aktive të ndryshme rreziqe të pavarura?",
+      [
+        "Po",
+        "Vetëm me çmime të ulëta",
+        "Jo"
+      ],
+      2,
+      "Korrelacionet ndryshojnë dhe faktorët e përbashkët mund të ndikojnë shumë aktive."
+    ],
+    "risk-streak": [
+      "Seritë e humbjeve dhe rreziku i shterimit të kapitalit",
+      "Edhe me vlerë të pritshme pozitive mund të ketë seri humbjesh. Nëse çdo herë humbet një pjesë fikse f e kapitalit aktual, pas n humbjeve proporcionale të barabarta mbetet (1−f)^n e kapitalit fillestar. Modeli nuk përfshin boshllëqet e çmimeve dhe tarifat.",
+      "Pas pesë humbjeve hipotetike prej 2 % mbetet 0,98⁵ ≈ 90,39 % e kapitalit fillestar.",
+      "Përafërsisht sa kapital mbetet?",
+      [
+        "90,39 %",
+        "98 %",
+        "50 %"
+      ],
+      0,
+      "0,98⁵ ≈ 0,9039."
+    ],
+    "risk-plan": [
+      "Plani i rrezikut dhe skenarët e stresit",
+      "Plani mësimor regjistron hipotezën, humbjen e pranueshme, kushtet e daljes, kostot e vlerësuara dhe skenarët e pafavorshëm të ekzekutimit. Testet e stresit shqyrtojnë lëvizje më të mëdha të pafavorshme pa garantuar siguri. Rezultatet demonstrative nuk transferohen automatikisht në tregtimin real.",
+      "Pas hyrjes me 100, stop 95 ekzekutohet me 90 për shkak të boshllëkut të çmimit: humbja për njësi dyfishohet.",
+      "Çfarë tregon skenari?",
+      [
+        "Stop ekzekutohet gjithmonë me 95",
+        "Humbja reale mund të tejkalojë atë të planifikuar",
+        "Çmimi duhet të kthehet"
+      ],
+      1,
+      "100 − 90 = 10 në vend të 5 të planifikuara."
+    ],
+    "capital-allocation": [
+      "Shpërndarja e kapitalit",
+      "Kapitali ndahet midis aktiveve, rezervave likuide dhe qëllimeve të tjera. Pesha e pozicionit është vlera e tij pjesëtuar me vlerën totale të portofolit. Shpërndarja varet nga horizonti kohor, detyrimet dhe aftësia për të përballuar humbjet.",
+      "Në portofol hipotetik prej 10 000 njësish, pozicioni me vlerë 2 000 ka peshë 20 %.",
+      "Sa është pesha e pozicionit?",
+      [
+        "2 %",
+        "20 %",
+        "50 %"
+      ],
+      1,
+      "2 000 / 10 000 × 100 = 20 %."
+    ],
+    "capital-diversification": [
+      "Diversifikimi dhe përqendrimi",
+      "Diversifikimi shpërndan ekspozimin mes burimeve të ndryshme të rrezikut. Shumë aktive të të njëjtit sektor nuk janë domosdoshmërisht të pavarura. Përqendrimi rrit ndikimin e një pozicioni; diversifikimi nuk eliminon humbjet.",
+      "Pesë aktive që varen nga e njëjta kompani ende mund të nënkuptojnë përqendrim.",
+      "Çfarë është e rëndësishme për diversifikimin?",
+      [
+        "Vetëm numri i emrave",
+        "Vetëm çmimet e aktiveve",
+        "Burime të ndryshme rreziku"
+      ],
+      2,
+      "Emrat e ndryshëm nuk garantojnë rreziqe të pavarura."
+    ],
+    "capital-compound": [
+      "Interesi i përbërë",
+      "Riinvestimi në çdo periudhë ndryshon bazën e llogaritjes për periudhën pasuese. Me normë konstante r për n periudha, rezultati është C × (1+r)^n. Ky është skenar matematikor, jo parashikim kthimi; normat reale ndryshojnë.",
+      "1 000 me normë hipotetike 10 % për periudhë rritet në 1 210 pas dy periudhave.",
+      "Sa është vlera përfundimtare?",
+      [
+        "1 200",
+        "1 210",
+        "2 000"
+      ],
+      1,
+      "1 000 × 1,1² = 1 210."
+    ],
+    "capital-return": [
+      "Kthimi i portofolit",
+      "Pa depozita dhe tërheqje të jashtme, kthimi i portofolit për periudhën është shuma e prodhimeve të peshave fillestare të aktiveve me kthimet përkatëse. Flukset monetare kërkojnë metoda të tjera matjeje, si TWR ose MWR.",
+      "60 % e portofolit rritet 10 %, ndërsa 40 % bie 5 %: kthimi 4 %.",
+      "Sa është kthimi në shembull?",
+      [
+        "4 %",
+        "5 %",
+        "15 %"
+      ],
+      0,
+      "0,6 × 10 % + 0,4 × (−5 %) = 4 %."
+    ],
+    "capital-rebalance": [
+      "Ribalancimi i portofolit",
+      "Ndryshimet e çmimeve ndryshojnë peshat e portofolit. Ribalancimi rikthen shpërndarjen e zgjedhur dhe mund të sjellë kosto transaksionesh dhe tatimore. Peshat e synuara dhe shpeshtësia nuk janë universale.",
+      "Aktivi A përbën 70 nga 100 njësi me objektiv 60 %. Pa kosto duhen rishpërndarë 10 njësi.",
+      "Çfarë do të thotë ribalancim?",
+      [
+        "Fitim i garantuar",
+        "Dyfishim i çdo pozicioni",
+        "Rikthim i peshave të synuara"
+      ],
+      2,
+      "Ribalancimi rikthen shpërndarjen, por nuk garanton kthimin."
+    ],
+    "capital-inflation": [
+      "Kthimi nominal dhe real",
+      "Kthimi nominal mat ndryshimin e shumës, ai real ndryshimin e fuqisë blerëse. Formula e saktë është (1 + kthimi nominal) / (1 + inflacioni) − 1.",
+      "Kthimi nominal 8 % me inflacion 5 % i përgjigjet rritjes reale rreth 2,86 %.",
+      "Sa është kthimi real?",
+      [
+        "13 %",
+        "Rreth 2,86 %",
+        "8 %"
+      ],
+      1,
+      "1,08 / 1,05 − 1 ≈ 0,02857."
+    ],
+    "capital-reserve": [
+      "Rezervat dhe ruajtja e kapitalit",
+      "Rezervat ndihmojnë në përmbushjen e detyrimeve pa shitur aktive në kohë të pafavorshme. Likuiditeti, horizonti kohor dhe humbjet e mundshme vlerësohen veçmas. Paratë për shpenzime të domosdoshme dhe kapitali mësimor kanë qëllime të ndryshme.",
+      "Pagesa e ardhshme 1 000 dhe rezervat e disponueshme 600 krijojnë mungesë 400.",
+      "Çfarë tregon shembulli?",
+      [
+        "Mungesë likuiditeti 400",
+        "Humbje të garantuar 600",
+        "Fitim 1 000"
+      ],
+      0,
+      "1 000 − 600 = 400: mungesë likuiditeti."
+    ],
+    "capital-benchmark": [
+      "Rezultatet dhe indekset e referencës",
+      "Krahasimi me indeks të përshtatshëm kërkon të njëjtën periudhë, valutë, kosto të krahasueshme dhe marrje parasysh të ndryshimeve të rrezikut. Fitimi absolut nuk provon përdorim efikas të kapitalit. Vlerësimet afatshkurtra mund të jenë të pasigurta.",
+      "Portofoli hipotetik rritet 6 %, indeksi referues 4 %: diferenca para përshtatjes për rrezikun është 2 pikë përqindjeje.",
+      "Sa është diferenca?",
+      [
+        "2 pikë përqindjeje",
+        "50 pikë përqindjeje",
+        "10 %"
+      ],
+      0,
+      "6 % − 4 % = 2 pikë përqindjeje."
+    ],
+    "psych-fomo": [
+      "FOMO: frika e humbjes së mundësisë",
+      "FOMO lind kur rritja e çmimeve ose rezultatet e të tjerëve krijojnë ndjenjë urgjence. Vendimet emocionale mund të zëvendësojnë kriteret e paracaktuara. Mundësia e humbur nuk është humbje financiare.",
+      "Çmimi rritet shpejt, por kriteret e hipotezës mësimore nuk plotësohen. Rritja vetë nuk konfirmon hipotezën.",
+      "Çfarë është një transaksion i pakryer?",
+      [
+        "Humbje e pashmangshme",
+        "Mundësi e papërdorur, jo humbje reale",
+        "Nevojë për hyrje të menjëhershme"
+      ],
+      1,
+      "Pa transaksion nuk ka humbje nga tregtimi."
+    ],
+    "psych-loss": [
+      "Neveria ndaj humbjes",
+      "Neveria ndaj humbjes është prirja për t'i përjetuar humbjet më fort se fitimet e barabarta. Kjo mund të vështirësojë vlerësimin objektiv të informacionit të ri. Çmimi i hyrjes nuk përcakton vetë çmimin e ardhshëm.",
+      "Hipoteza mësimore është bërë e pavlefshme, por pjesëmarrësi pret kthimin e çmimit të vjetër vetëm për të mos pranuar gabimin.",
+      "Cilin paragjykim njohës tregon shembulli?",
+      [
+        "Diversifikimin",
+        "Neverinë ndaj humbjes",
+        "Ribalancimin"
+      ],
+      1,
+      "Mosgatishmëria për të pranuar humbjen mund të vështirësojë vlerësimin e hipotezës."
+    ]
+  }
+}
