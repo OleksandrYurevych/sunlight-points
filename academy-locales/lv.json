@@ -1,0 +1,980 @@
+{
+  "lessons": {
+    "market": [
+      "Kas ir tirgus?",
+      "Tirgi savieno pircējus un pārdevējus. Darījums notiek, ja viņu nosacījumi sakrīt. Akcijas apzīmē īpašuma daļas, obligācijas — parādu, valūtu pāri salīdzina divas valūtas. SunPoint Markets SP un MV ir iekšējas mācību vienības, nevis monetāri aktīvi.",
+      "Kotējums 4 SP/MV nozīmē 4 SP par vienu MV. Trīs MV maksā 12 SP pirms komisijām.",
+      "Ko nozīmē 4 SP/MV?",
+      [
+        "4 SP par vienu MV",
+        "4 MV par vienu SP",
+        "Garantēta 4% atdeve"
+      ],
+      0,
+      "Kotējums izsaka bāzes vienības cenu kotējuma valūtas vienībās."
+    ],
+    "orders": [
+      "Rīkojumi un izpilde",
+      "Tirgus rīkojuma mērķis ir tūlītēja izpilde par pieejamajām cenām bez cenas garantijas. Limita rīkojums nosaka augstāko pirkšanas vai zemāko pārdošanas cenu, bet negarantē izpildi. Stop rīkojums aktivizējas, sasniedzot sliekšņa līmeni; izpilde atkarīga no rīkojuma veida.",
+      "Pirkšanas limits 10 izslēdz pirkumu par 11, bet par 10 var nebūt pārdevēju.",
+      "Ko ierobežo pirkšanas limita rīkojums?",
+      [
+        "Izpildes laiku",
+        "Augstāko pirkšanas cenu",
+        "Nākotnes peļņu"
+      ],
+      1,
+      "Limits nosaka pieņemamo cenu, bet negarantē izpildi."
+    ],
+    "liquidity": [
+      "Likviditāte, spreds un cenas novirze",
+      "Likviditāte raksturo iespēju tirgot aktīvu, būtiski neietekmējot cenu. Bid ir labākais pieejamais pirkšanas piedāvājums, ask — labākais pārdošanas piedāvājums. Spreds ir ask mīnus bid. Cenas novirze (slippage) ir gaidītās un faktiskās izpildes cenas starpība.",
+      "Bid 9,90 un ask 10,10 dod spredu 0,20. Lielu rīkojumu var izpildīt par vairākām cenām.",
+      "Kāds ir spreds starp 9,90 un 10,10?",
+      [
+        "0,20",
+        "20",
+        "10"
+      ],
+      0,
+      "Spreds = ask − bid = 0,20."
+    ],
+    "ohlc": [
+      "Japāņu sveces: OHLC",
+      "Svece rāda četras perioda cenas: O — atvēršanas, H — augstākā, L — zemākā, C — slēgšanas. Ķermenis savieno atvēršanas un slēgšanas cenu, ēnas rāda galējās vērtības. Ja C > O, svece ir augoša, ja C < O — krītoša. Krāsas atkarīgas no iestatījumiem.",
+      "O=100, H=112, L=96, C=108: ķermenis 8, augšējā ēna 4, apakšējā ēna 4.",
+      "Kura cena ir augstākā?",
+      [
+        "108",
+        "100",
+        "112"
+      ],
+      2,
+      "H ir perioda augstākā cena."
+    ],
+    "timeframes": [
+      "Laika intervāli un sveces slēgšana",
+      "Laika intervāls nosaka sveces ilgumu: 1m ir minūte, 1h — stunda. Garāki intervāli apkopo darījumus un slēpj daļu mazāku kustību. Atvērta svece var mainīt formu un galīgi neapstiprina modeli. Trūkstošus darījumus nedrīkst aizstāt ar izdomātām cenām.",
+      "Stundas svece var ietvert daudzas dažādas minūšu kustības.",
+      "Kas var mainīties pirms sveces slēgšanas?",
+      [
+        "Tikai nosaukums",
+        "Augstākā, zemākā un provizoriskā slēgšanas cena",
+        "Nekas"
+      ],
+      1,
+      "Galīgās H, L un C vērtības zināmas tikai perioda beigās."
+    ],
+    "trend": [
+      "Trends un tirgus struktūra",
+      "Augšupejošu trendu bieži raksturo augstākas virsotnes un ieplakas, lejupslīdošu — zemākas. Sānkustības tirgum nav pastāvīga virziena. Trends atkarīgs no novērošanas mēroga un var neturpināties.",
+      "Virsotnes 105, 110, 115 un ieplakas 98, 103, 108 rāda augošu struktūru.",
+      "Kas raksturo augošu struktūru?",
+      [
+        "Zemākas virsotnes un ieplakas",
+        "Vienādas cenas",
+        "Augstākas virsotnes un ieplakas"
+      ],
+      2,
+      "Augošu galējo vērtību secība raksturo augošu struktūru."
+    ],
+    "levels": [
+      "Atbalsts un pretestība",
+      "Atbalsts ir zona, kur krītošas cenas agrāk sastapušas pieprasījumu; pretestība — zona, kur augošas cenas sastapušas piedāvājumu. Tās ir novērotas zonas, nevis nepārvaramas barjeras. Iespējami viltus izrāvieni. Pēc izrāviena lomas var mainīties, taču tas nav droši.",
+      "Atkārtoti atlēcieni uz augšu ap 100 var liecināt par atbalsta zonu.",
+      "Vai atbalsts garantē virziena maiņu?",
+      [
+        "Jā, vienmēr",
+        "Nē",
+        "Tikai zaļas sveces gadījumā"
+      ],
+      1,
+      "Līmenis ir novērojums, nevis nākotnes kustības garantija."
+    ],
+    "volume": [
+      "Tirdzniecības apjoms",
+      "Apjoms mēra periodā tirgoto daudzumu, apgrozījums — tā vērtību. Lielāks apjoms var norādīt uz lielāku aktivitāti, bet pats nenosaka cenas virzienu. Mūsu demonstrācijas tirgus SP apjoms atspoguļo iekšējos darījumus, nevis pasaules biržu apjomu.",
+      "Sveces apjoms 150 un atsauces vidējais 100 dod relatīvo apjomu 1,5×.",
+      "Ko nozīmē relatīvais apjoms 1,5×?",
+      [
+        "Cenai jāaug",
+        "Apjoms ir par 50% lielāks nekā atsauces vidējais",
+        "Atdeve ir 150%"
+      ],
+      1,
+      "150 / 100 = 1,5; salīdzina aktivitāti, nevis nākotnes cenas."
+    ],
+    "indicators": [
+      "Indikatori un to ierobežojumi",
+      "SMA un EMA izlīdzina cenas; RSI mēra relatīvo impulsu skalā 0–100; MACD salīdzina divus EMA; ATR mēra svārstīgumu; Bollindžera joslas rāda statistisku diapazonu. Indikatori izmanto vēsturiskus datus un var atpalikt. Ja sveču ir pārāk maz, aprēķini nav definēti.",
+      "RSI virs 70 tradicionāli uzskata par pārpirktu zonu, bet spēcīgs trends tajā var saglabāties.",
+      "Ko mēra ATR?",
+      [
+        "Trenda nākotnes virzienu",
+        "Tirdzniecības apjomu",
+        "Svārstīgumu"
+      ],
+      2,
+      "ATR mēra vidējo patieso cenu diapazonu, nevis virzienu."
+    ],
+    "patterns": [
+      "Grafiku modeļi un apstiprinājums",
+      "Grafika modelis ir atkārtota forma cenu kustībā. Svarīgs ir konteksts, laika intervāls un apstiprinājuma kritēriji: iespējama ģeometriska forma nav apstiprināts izrāviens. Līdzības vērtējums raksturo formu, nevis panākumu varbūtību. Arī apstiprināti izrāvieni var neizdoties.",
+      "Dubultai virsotnei var būt divas līdzīgas virsotnes, bet kakla līnijas izrāvienu apstiprina tikai atbilstoša sveces slēgšana.",
+      "Ko nozīmē 95% modeļa līdzība?",
+      [
+        "95% peļņas varbūtību",
+        "Ģeometrisko kritēriju novērtējumu",
+        "Garantētu virziena maiņu"
+      ],
+      1,
+      "Ģeometriskā līdzība nav statistiska atdeves varbūtība."
+    ],
+    "returns": [
+      "Cenu izmaiņas un darījumu izmaksas",
+      "Procentuālā izmaiņa = (beigu cena − sākuma cena) / sākuma cena × 100%. Darījuma rezultāts atkarīgs arī no daudzuma, komisijām un cenas novirzes. Vienādi procentuāli ieguvumi un zaudējumi viens otru neatceļ.",
+      "100 pieaug par 20% līdz 120 un tad krīt par 20% līdz 96: neto zaudējums 4%.",
+      "Kāds ir rezultāts pēc +20% un −20%?",
+      [
+        "0%",
+        "−4%",
+        "+4%"
+      ],
+      1,
+      "1,20 × 0,80 = 0,96 no sākotnējās vērtības."
+    ],
+    "demo": [
+      "Demonstrācijas tirgi un hipotēžu pārbaude",
+      "Demonstrācijas tirgi ļauj novērot bez darījumiem ar īstu naudu. Simulācijas atšķiras no reāliem tirgiem pēc likviditātes, dalībniekiem, izmaksām un izpildes. Hipotēžu pārbaudei vajadzīgi iepriekš noteikti noteikumi un dati, kas nav izmantoti to izstrādē.",
+      "Novēro modeļa izmaiņas pirms un pēc sveces slēgšanas un salīdzini ar modeļu atlantu.",
+      "Ko pierāda veiksmīgs demonstrācijas rezultāts?",
+      [
+        "Garantētu reālu peļņu",
+        "Hipotēzes nemainīgu patiesumu",
+        "Tikai konkrētā mācību novērojuma rezultātu"
+      ],
+      2,
+      "Simulācija palīdz mācīties, bet nepierāda nākotnes atdevi."
+    ],
+    "risk-budget": [
+      "Risks un zaudējumu budžets",
+      "Risks ir nelabvēlīga iznākuma iespēja, tostarp visas pozīcijas zaudēšana. Riska budžets nosaka plānotos zaudējumus pirms darījuma. Riska procents ir mācību parametrs, nevis universāls noteikums.",
+      "Pie hipotētiska kapitāla 10 000 un budžeta 0,5% plānotie zaudējumi ir 50.",
+      "Kāds ir zaudējumu budžets?",
+      [
+        "500",
+        "50",
+        "5"
+      ],
+      1,
+      "10 000 × 0,005 = 50."
+    ],
+    "risk-stop": [
+      "Stop-loss un hipotēzes atcelšana",
+      "Stop nosaka iziešanas nosacījumu, kad cena virzās pret hipotēzi. Stop-market negarantē izpildes cenu; stop-limit var palikt neizpildīts. Cenu pārrāvumi un zema likviditāte var palielināt zaudējumus.",
+      "Hipotētiska garā pozīcija par 100, stop 95: plānotais cenas risks 5 par vienību pirms izmaksām.",
+      "Vai stop garantē tieši 5 zaudējumu?",
+      [
+        "Jā",
+        "Tikai naktī",
+        "Nē"
+      ],
+      2,
+      "Faktiskā izpildes cena var atšķirties no stop līmeņa."
+    ],
+    "risk-position": [
+      "Pozīcijas lielums",
+      "Plānoto pozīcijas lielumu aprēķina, dalot zaudējumu budžetu ar risku uz vienību, ieskaitot paredzamās izmaksas. Hipotētisku pirkumu bez sviras ierobežo pieejamais kapitāls. Noapaļošana uz leju samazina plānoto risku.",
+      "Budžets 50, ieeja 100, stop 95, izmaksas 0: 50 / 5 = 10 vienības.",
+      "Cik vienību var iegādāties piemērā?",
+      [
+        "10",
+        "50",
+        "500"
+      ],
+      0,
+      "50 / (100 − 95) = 10."
+    ],
+    "risk-reward": [
+      "Risks un iespējamā peļņa (R)",
+      "R ir viena sākotnēji plānotā riska vienība. Iespējamās neto peļņas attiecība pret plānotajiem zaudējumiem salīdzina attālumu līdz mērķim un stop, ņemot vērā izmaksas. Attiecība pati neietver iznākumu varbūtības.",
+      "Ieeja 100, stop 95, mērķis 110, bez izmaksām: risks 5, peļņa 10, attiecība 2:1.",
+      "Kāda ir peļņas un riska attiecība?",
+      [
+        "1:2",
+        "2:1",
+        "10:1"
+      ],
+      1,
+      "10 / 5 = 2. Augsta attiecība negarantē rentabilitāti."
+    ],
+    "risk-expectancy": [
+      "Sagaidāmā vērtība",
+      "Sagaidāmā vērtība ir vidējais iznākums pie pieņemtām varbūtībām un iznākumu lielumiem. Divu iznākumu modelī E = p × W − (1 − p) × L, kur W un L ir vidējā neto peļņa un neto zaudējumi. Izlases aplēses var būt nestabilas.",
+      "40% iespēja gūt 2R un 60% iespēja zaudēt 1R dod E = 0,2R pirms papildu izmaksām.",
+      "Kāda ir sagaidāmā vērtība piemērā?",
+      [
+        "−0,2R",
+        "0",
+        "0,2R"
+      ],
+      2,
+      "0,4 × 2 − 0,6 × 1 = 0,2R."
+    ],
+    "risk-drawdown": [
+      "Kapitāla kritums (Drawdown)",
+      "Drawdown mēra kapitāla kritumu no iepriekšējā maksimuma. Atgūšanai nepieciešams lielāks procentuālais pieaugums nekā zaudējums: kritumam d vajadzīgais pieaugums ir d/(1−d).",
+      "Kapitāls krīt no 10 000 līdz 8 000: kritums 20%, atgūšanai vajag 25% kāpumu.",
+      "Kāds pieaugums kompensē 20% zaudējumu?",
+      [
+        "25%",
+        "20%",
+        "10%"
+      ],
+      0,
+      "2 000 / 8 000 = 25%."
+    ],
+    "risk-leverage": [
+      "Finanšu svira un piespiedu likvidācija",
+      "Svira palielina tirgus ekspozīciju attiecībā pret pašu kapitālu. Tā pastiprina peļņu un zaudējumus; maržas prasības var piespiest slēgt pozīciju. Dažiem produktiem zaudējumi var pārsniegt ieguldīto kapitālu.",
+      "Pie ekspozīcijas 5 000 un kapitāla 1 000 cenas kritums par 10% nozīmē 500 zaudējumu pirms izmaksām.",
+      "Kāda kapitāla daļa tiek zaudēta?",
+      [
+        "10%",
+        "50%",
+        "5%"
+      ],
+      1,
+      "500 / 1 000 = 50%. Vienkāršotais piemērs nav likvidācijas modelis."
+    ],
+    "risk-correlation": [
+      "Kopējais risks un korelācija",
+      "Vairākas pozīcijas nevar vērtēt tikai pēc to skaita. Aktīvi var kustēties kopā, īpaši stresa apstākļos. Atsevišķos plānotos zaudējumus var saskaitīt kā scenāriju, bet ne kā garantētu augšējo robežu.",
+      "Trīs pozīcijas ar zaudējumu budžetu 100 katrai cenu pārrāvumos vienlaikus var zaudēt 300 vai vairāk.",
+      "Vai trīs atšķirīgi aktīvi garantē neatkarīgus riskus?",
+      [
+        "Jā",
+        "Tikai pie zemām cenām",
+        "Nē"
+      ],
+      2,
+      "Korelācijas mainās, un kopīgi faktori var ietekmēt daudzus aktīvus."
+    ],
+    "risk-streak": [
+      "Zaudējumu sērijas un kapitāla izsīkšanas risks",
+      "Arī pie pozitīvas sagaidāmās vērtības iespējamas zaudējumu sērijas. Zaudējot nemainīgu pašreizējā kapitāla daļu f, pēc n vienādiem proporcionāliem zaudējumiem paliek (1−f)^n no sākuma kapitāla. Modelis neņem vērā cenu pārrāvumus un komisijas.",
+      "Pēc pieciem hipotētiskiem 2% zaudējumiem paliek 0,98⁵ ≈ 90,39% sākuma kapitāla.",
+      "Aptuveni cik kapitāla paliek?",
+      [
+        "90,39%",
+        "98%",
+        "50%"
+      ],
+      0,
+      "0,98⁵ ≈ 0,9039."
+    ],
+    "risk-plan": [
+      "Riska plāns un stresa scenāriji",
+      "Mācību plānā fiksē hipotēzi, pieņemamos zaudējumus, iziešanas nosacījumus, aplēstās izmaksas un nelabvēlīgus izpildes scenārijus. Stresa testi pēta lielākas nelabvēlīgas kustības, negarantējot drošību. Demonstrācijas rezultātus nevar automātiski attiecināt uz reāliem darījumiem.",
+      "Pēc ieejas par 100 stop 95 cenu pārrāvuma dēļ izpildās par 90: cenas zaudējums vienībai dubultojas.",
+      "Ko rāda scenārijs?",
+      [
+        "Stop vienmēr izpildās par 95",
+        "Faktiskie zaudējumi var pārsniegt plānotos",
+        "Cenai jāatgriežas"
+      ],
+      1,
+      "100 − 90 = 10 plānoto 5 vietā."
+    ],
+    "capital-allocation": [
+      "Kapitāla sadalījums",
+      "Kapitālu sadala starp aktīviem, likvīdām rezervēm un citiem mērķiem. Pozīcijas īpatsvars ir tās vērtība dalīta ar portfeļa kopējo vērtību. Sadalījums atkarīgs no laika horizonta, saistībām un spējas segt zaudējumus.",
+      "Hipotētiskā portfelī ar 10 000 vienībām pozīcijas 2 000 īpatsvars ir 20%.",
+      "Kāds ir pozīcijas īpatsvars?",
+      [
+        "2%",
+        "20%",
+        "50%"
+      ],
+      1,
+      "2 000 / 10 000 × 100 = 20%."
+    ],
+    "capital-diversification": [
+      "Diversifikācija un koncentrācija",
+      "Diversifikācija sadala ekspozīciju starp dažādiem riska avotiem. Daudzi vienas nozares aktīvi var nebūt neatkarīgi. Koncentrācija palielina vienas pozīcijas ietekmi; diversifikācija nenovērš zaudējumus.",
+      "Pieci no viena uzņēmuma atkarīgi aktīvi joprojām var nozīmēt koncentrāciju.",
+      "Kas svarīgs diversifikācijai?",
+      [
+        "Tikai nosaukumu skaits",
+        "Tikai aktīvu cenas",
+        "Dažādi riska avoti"
+      ],
+      2,
+      "Dažādi nosaukumi negarantē neatkarīgus riskus."
+    ],
+    "capital-compound": [
+      "Saliktie procenti",
+      "Atkārtota ieguldīšana katrā periodā maina nākamā perioda aprēķina bāzi. Pie nemainīgas likmes r un n periodiem rezultāts ir C × (1+r)^n. Tas ir matemātisks scenārijs, nevis atdeves prognoze; reālās likmes mainās.",
+      "1 000 ar hipotētisku 10% likmi periodā divos periodos kļūst par 1 210.",
+      "Kāda ir beigu vērtība?",
+      [
+        "1 200",
+        "1 210",
+        "2 000"
+      ],
+      1,
+      "1 000 × 1,1² = 1 210."
+    ],
+    "capital-return": [
+      "Portfeļa atdeve",
+      "Bez ārējām iemaksām un izmaksām perioda portfeļa atdeve ir aktīvu sākotnējo īpatsvaru un atbilstošās atdeves reizinājumu summa. Naudas plūsmām vajadzīgas citas mērīšanas metodes, piemēram, TWR vai MWR.",
+      "60% portfeļa aug par 10%, 40% krīt par 5%: atdeve 4%.",
+      "Kāda ir atdeve piemērā?",
+      [
+        "4%",
+        "5%",
+        "15%"
+      ],
+      0,
+      "0,6 × 10% + 0,4 × (−5%) = 4%."
+    ],
+    "capital-rebalance": [
+      "Portfeļa līdzsvarošana",
+      "Cenu izmaiņas maina portfeļa īpatsvarus. Līdzsvarošana atjauno izvēlēto sadalījumu un var radīt komisijas un nodokļu izmaksas. Mērķa īpatsvari un biežums nav universāli.",
+      "Aktīvs A veido 70 no 100 vienībām, mērķis ir 60%. Bez izmaksām jāpārdala 10 vienības.",
+      "Ko nozīmē līdzsvarošana?",
+      [
+        "Garantētu peļņu",
+        "Katras pozīcijas dubultošanu",
+        "Mērķa īpatsvaru atjaunošanu"
+      ],
+      2,
+      "Līdzsvarošana atjauno sadalījumu, bet negarantē atdevi."
+    ],
+    "capital-inflation": [
+      "Nominālā un reālā atdeve",
+      "Nominālā atdeve mēra summas izmaiņas, reālā — pirktspējas izmaiņas. Precīza formula ir (1 + nominālā atdeve) / (1 + inflācija) − 1.",
+      "8% nominālā atdeve pie 5% inflācijas atbilst aptuveni 2,86% reālajam pieaugumam.",
+      "Kāda ir reālā atdeve?",
+      [
+        "13%",
+        "Aptuveni 2,86%",
+        "8%"
+      ],
+      1,
+      "1,08 / 1,05 − 1 ≈ 0,02857."
+    ],
+    "capital-reserve": [
+      "Rezerves un kapitāla saglabāšana",
+      "Rezerves palīdz izpildīt saistības, nepārdodot aktīvus nelabvēlīgā brīdī. Likviditāti, laika horizontu un iespējamos zaudējumus vērtē atsevišķi. Naudai nepieciešamiem izdevumiem un mācību kapitālam ir atšķirīgi mērķi.",
+      "Nākotnes maksājums 1 000 un pieejamās rezerves 600 rada iztrūkumu 400.",
+      "Ko rāda piemērs?",
+      [
+        "Likviditātes iztrūkumu 400",
+        "Garantētu zaudējumu 600",
+        "Peļņu 1 000"
+      ],
+      0,
+      "1 000 − 600 = 400: likviditātes iztrūkums."
+    ],
+    "capital-benchmark": [
+      "Rezultāti un salīdzinājuma indeksi",
+      "Salīdzinājums ar piemērotu indeksu prasa vienādu periodu, valūtu, salīdzināmas izmaksas un riska atšķirību ievērošanu. Absolūtā peļņa nepierāda efektīvu kapitāla izmantošanu. Īstermiņa vērtējumi var būt neuzticami.",
+      "Hipotētisks portfelis aug par 6%, salīdzinājuma indekss par 4%: starpība pirms riska korekcijas ir 2 procentpunkti.",
+      "Kāda ir starpība?",
+      [
+        "2 procentpunkti",
+        "50 procentpunkti",
+        "10%"
+      ],
+      0,
+      "6% − 4% = 2 procentpunkti."
+    ],
+    "psych-fomo": [
+      "FOMO: bailes palaist garām iespēju",
+      "FOMO rodas, ja cenu kāpums vai citu rezultāti rada steidzamības sajūtu. Emocionāli lēmumi var aizstāt iepriekš noteiktos kritērijus. Neizmantota iespēja nav finansiāls zaudējums.",
+      "Cena strauji kāpj, bet mācību hipotēzes kritēriji nav izpildīti. Kāpums pats to neapstiprina.",
+      "Kas ir nenotikusi tirdzniecība?",
+      [
+        "Nenovēršams zaudējums",
+        "Neizmantota iespēja, nevis faktisks zaudējums",
+        "Nepieciešamība uzreiz ieiet tirgū"
+      ],
+      1,
+      "Bez darījuma nerodas tirdzniecības zaudējumi."
+    ],
+    "psych-loss": [
+      "Izvairīšanās no zaudējumiem",
+      "Izvairīšanās no zaudējumiem ir tieksme izjust zaudējumus spēcīgāk nekā līdzvērtīgus ieguvumus. Tā var apgrūtināt jaunas informācijas objektīvu vērtēšanu. Ieejas cena pati nenosaka nākotnes cenu.",
+      "Mācību hipotēze vairs nav spēkā, bet dalībnieks gaida vecās cenas atgriešanos tikai tāpēc, lai neatzītu kļūdu.",
+      "Kādu kognitīvo novirzi rāda piemērs?",
+      [
+        "Diversifikāciju",
+        "Izvairīšanos no zaudējumiem",
+        "Līdzsvarošanu"
+      ],
+      1,
+      "Nevēlēšanās atzīt zaudējumus var apgrūtināt hipotēzes vērtēšanu."
+    ],
+    "psych-revenge": [
+      "Atriebības tirdzniecība (Revenge Trading)",
+      "Atriebības tirdzniecība ir impulsīva vēlme uzreiz atgūt zaudējumus ar jaunu darījumu. Iepriekšējie zaudējumi nepalielina nākamās hipotēzes pareizības varbūtību. Pauze un procesa pārskatīšana palīdz nošķirt emocijas no vērtējuma.",
+      "Pēc diviem simulētiem zaudējumiem dalībnieks palielina nākamo pozīciju tikai tāpēc, lai ātri atgūtu zaudēto.",
+      "Kas motivē šo lēmumu?",
+      [
+        "Jauna pārbaudīta informācija",
+        "Garantēts grafika modelis",
+        "Vēlme atgūt zaudējumus"
+      ],
+      2,
+      "Iepriekšējie zaudējumi paši neapstiprina jaunu hipotēzi."
+    ],
+    "psych-overconfidence": [
+      "Pārmērīga pašpārliecība un nejaušība",
+      "Peļņas sērija var radīt pārmērīgu pašpārliecību. Neliela izlase neļauj ticami nošķirt prasmes no nejaušības. Panākumi simulācijā nepierāda nākotnes rentabilitāti.",
+      "Trīs secīgi veiksmīgi simulēti darījumi nepierāda stratēģijas noturību.",
+      "Ko var secināt no trim rezultātiem?",
+      [
+        "Tikai šīs nelielās izlases rezultātu",
+        "Garantētus panākumus",
+        "Riska neesamību"
+      ],
+      0,
+      "Noturības vērtēšanai nepieciešams vairāk datu un testu."
+    ],
+    "psych-confirmation": [
+      "Apstiprinājuma aizspriedums",
+      "Apstiprinājuma aizspriedums ir tieksme meklēt un interpretēt pierādījumus par labu esošai pārliecībai. Objektīvs vērtējums ņem vērā arī apstākļus, kas var padarīt hipotēzi nederīgu.",
+      "Konstatē iespējamu virziena maiņu, bet daži dati tai ir pretrunā. To ignorēšana rada vienpusīgu vērtējumu.",
+      "Kas palīdz pārbaudīt hipotēzi?",
+      [
+        "Meklēt tikai apstiprinošus pierādījumus",
+        "Meklēt gan atbalstošus, gan pretrunīgus pierādījumus",
+        "Ignorēt pretrunas"
+      ],
+      1,
+      "Arī pretrunīgi pierādījumi ir svarīgi vērtējumā."
+    ],
+    "psych-anchoring": [
+      "Enkurošanās efekts",
+      "Enkurošanās nozīmē pārmērīgu paļaušanos uz pirmo novēroto vērtību vai aplēsi. Iepriekšējais maksimums, ieejas cena vai prognoze var kļūt par psiholoģisku atskaites punktu par spīti apstākļu maiņai.",
+      "Aktīvs iepriekš maksāja 100. Šodienas cena 50 automātiski nenozīmē izdevību.",
+      "Ko pierāda agrākais maksimums?",
+      [
+        "Obligātu cenas atgriešanos",
+        "Garantētu nenovērtētību",
+        "Tikai vēsturisku faktu"
+      ],
+      2,
+      "Vēsturiskā cena negarantē nākotnes vērtību."
+    ],
+    "psych-recency": [
+      "Neseno notikumu pārvērtēšana",
+      "Šī novirze piešķir pēdējiem novērojumiem pārmērīgu svaru salīdzinājumā ar plašāku informāciju. Dažas augošas sveces negarantē kāpuma turpinājumu. Svarīgs ir mērogs un konteksts.",
+      "Pēc trim zaļām svecēm dalībnieks uzskata turpmāku kāpumu par nenovēršamu.",
+      "Kāda ir kļūda?",
+      [
+        "OHLC izmantošana",
+        "Pēdējo novērojumu pārvērtēšana",
+        "Apjoma aprēķināšana"
+      ],
+      1,
+      "Īsa secība negarantē nākamo rezultātu."
+    ],
+    "psych-herd": [
+      "Bara uzvedība un sociālais spiediens",
+      "Sociāls apstiprinājums var mudināt atdarināt citus bez neatkarīga vērtējuma. Popularitāte nepierāda patiesumu. Jānošķir novērojumi, hipotēzes un reklāmas apgalvojumi.",
+      "Daudzi tērzētavā sola garantētu peļņu. Ziņojumu skaits nav tirgus pierādījums.",
+      "Ko rāda solījuma popularitāte?",
+      [
+        "Garantētu atdevi",
+        "Prognozes precizitāti",
+        "Tikai pārliecības izplatību"
+      ],
+      2,
+      "Popularitāte un ticamība ir dažādi jēdzieni."
+    ],
+    "psych-overtrade": [
+      "Pārmērīga tirdzniecība un nogurums",
+      "Overtrading ir pārmērīga tirdzniecības aktivitāte salīdzinājumā ar iepriekš noteiktu procesu. Bieži darījumi palielina kopējās izmaksas, nogurums var mazināt uzmanību. Piemērota scenārija neesamība ir pieņemama.",
+      "Desmit papildu darījumi ar maksu 2 vienības katram rada 20 vienību izmaksas bez citiem izdevumiem.",
+      "Cik lielas ir kopējās papildu komisijas?",
+      [
+        "20",
+        "2",
+        "200"
+      ],
+      0,
+      "10 × 2 = 20. Biežums pats nepierāda kvalitāti."
+    ],
+    "psych-process": [
+      "Disciplīna un procesa vērtēšana",
+      "Lēmuma kvalitāte un tā nejaušais iznākums ir dažādas lietas. Labi pamatots simulēts lēmums var nest zaudējumus, slikti pamatots — peļņu. Procesa vērtējumā pārbauda noteikumu ievērošanu, izmaksas un datu kvalitāti.",
+      "Dalībnieks pārkāpj mācību plānu, bet gūst peļņu. Viens rezultāts neapstiprina procesu.",
+      "Ko šajā gadījumā rāda peļņa?",
+      [
+        "Noteikumu pārkāpšana vienmēr ir izdevīga",
+        "Novēroto iznākumu, nevis lēmuma kvalitātes pierādījumu",
+        "Riska neesamību"
+      ],
+      1,
+      "Viens rezultāts neaizstāj procesa vērtējumu."
+    ],
+    "fund-macro": [
+      "Makroekonomika un IKP",
+      "Iekšzemes kopprodukts (IKP) mēra ekonomikā noteiktā periodā saražoto gala preču un pakalpojumu vērtību. Reālais IKP ņem vērā cenu izmaiņas. Tirgi reaģē arī uz novirzēm no gaidītā, ne tikai publicētiem datiem.",
+      "Reālais IKP aug no 100 līdz 103 hipotētiskām vienībām.",
+      "Kāds ir reālais pieaugums?",
+      [
+        "3%",
+        "103%",
+        "0,3%"
+      ],
+      0,
+      "(103/100 − 1) × 100 = 3%."
+    ],
+    "fund-inflation": [
+      "Inflācija un cenu indeksi",
+      "Inflācija ir vispārējā cenu līmeņa kāpums. Patēriņa cenu indekss seko preču un pakalpojumu groza izmaksu izmaiņām. Inflācijas tempa samazināšanās nenozīmē cenu kritumu.",
+      "Indekss gada laikā aug no 120 līdz 126.",
+      "Kāda ir gada inflācija?",
+      [
+        "6%",
+        "5%",
+        "26%"
+      ],
+      1,
+      "(126/120 − 1) × 100 = 5%."
+    ],
+    "fund-rates": [
+      "Procentu likmes un centrālās bankas",
+      "Monetārā politika ietekmē finansēšanas izmaksas, pieprasījumu un aktīvu vērtējumu. Citiem apstākļiem nemainoties, augstāka prasītā atdeve samazina fiksētu nākotnes maksājumu pašreizējo vērtību. Tirgus reakcijas atkarīgas arī no gaidām.",
+      "Maksājums 110 pēc gada šodien ir vērts 100 pie 10% diskonta likmes.",
+      "Kas notiek ar pašreizējo vērtību, ja diskonta likme aug?",
+      [
+        "Tā vienmēr aug",
+        "Tā nemainās",
+        "Tā krītas, citiem apstākļiem nemainoties"
+      ],
+      2,
+      "Pašreizējā vērtība = nākotnes maksājums / (1 + likme)."
+    ],
+    "fund-news": [
+      "Ekonomiskais kalendārs un gaidas",
+      "Nodarbinātības, inflācijas, IKP datu un centrālo banku lēmumu publicēšana var mainīt gaidas. Svarīgs ir atsauces periods, publicēšanas laiks, datu pārskatīšana un novirzes no konsensa prognozes. Reakcijas virziens nav garantēts.",
+      "Gaidīja 3% inflāciju, bet publicē 4%.",
+      "Kāda ir novirze no gaidītā?",
+      [
+        "1 procentpunkts",
+        "4 procentpunkti",
+        "7%"
+      ],
+      0,
+      "4% − 3% = 1 procentpunkts."
+    ],
+    "fund-statements": [
+      "Trīs finanšu pārskati",
+      "Bilance rāda aktīvus, saistības un pašu kapitālu noteiktā datumā. Peļņas vai zaudējumu aprēķins rāda perioda ieņēmumus un izmaksas. Naudas plūsmas pārskats rāda naudas kustību. Peļņa un naudas plūsma atšķiras.",
+      "Aktīvi 500, saistības 300.",
+      "Kāds ir pašu kapitāls?",
+      [
+        "800",
+        "200",
+        "300"
+      ],
+      1,
+      "Aktīvi mīnus saistības = 200."
+    ],
+    "fund-margin": [
+      "Ieņēmumi, peļņa un maržas",
+      "Apgrozījums atspoguļo uzskaitē atzītos pārdošanas ieņēmumus. Neto peļņa ir rezultāts pēc atzītajām izmaksām un nodokļiem. Neto marža ir neto peļņa dalīta ar apgrozījumu. Salīdzinājumam vajadzīgi salīdzināmi periodi un uzskaites noteikumi.",
+      "Apgrozījums 1 000, neto peļņa 80.",
+      "Kāda ir neto marža?",
+      [
+        "80%",
+        "0,8%",
+        "8%"
+      ],
+      2,
+      "80 / 1 000 × 100 = 8%."
+    ],
+    "fund-cashflow": [
+      "Naudas plūsmas un parādi",
+      "Pamatdarbības naudas plūsma atspoguļo naudas kustību no uzņēmuma darbības. Vienkāršotā brīvā naudas plūsma ir pamatdarbības plūsma mīnus kapitālieguldījumi. Parādu analīzē ņem vērā termiņus, procentu likmes un spēju apkalpot parādus.",
+      "Pamatdarbības naudas plūsma 120, kapitālieguldījumi 50.",
+      "Kāda ir vienkāršotā FCF?",
+      [
+        "70",
+        "170",
+        "50"
+      ],
+      0,
+      "120 − 50 = 70."
+    ],
+    "fund-valuation": [
+      "Tirgus kapitalizācija un P/E",
+      "Akciju tirgus kapitalizācija ir akcijas cena reizināta ar apgrozībā esošo akciju skaitu. P/E dala kapitalizāciju ar parasto akciju īpašniekiem pienākošos peļņu salīdzināmā periodā. Pie nulles vai negatīvas peļņas P/E parasti ir maz informatīvs. Zems P/E nepierāda nenovērtētību.",
+      "Cena 20, 100 akciju, gada peļņa 200.",
+      "Kāda ir P/E attiecība?",
+      [
+        "2",
+        "10",
+        "100"
+      ],
+      1,
+      "20 × 100 / 200 = 10."
+    ],
+    "fund-dcf": [
+      "Diskontēšana un vērtēšana",
+      "DCF metode aplēš paredzamo nākotnes naudas plūsmu pašreizējo vērtību ar diskonta likmi. Rezultāts ir jutīgs pret pieņēmumiem par izaugsmi, risku un terminālo vērtību. Metode nenosaka vienu pareizo tirgus cenu.",
+      "Hipotētisks maksājums 121 pēc diviem gadiem, gada diskonta likme 10%.",
+      "Kāda ir pašreizējā vērtība?",
+      [
+        "121",
+        "110",
+        "100"
+      ],
+      2,
+      "121 / 1,1² = 100."
+    ],
+    "fund-tokenomics": [
+      "Tokenomika un tokenu piedāvājums",
+      "Tokenomika pēta tokenu emisiju, sadalījumu, lietderību, stimulus un atbloķēšanu. Apgrozībā esošo tokenu kapitalizācija ir cena × apgrozībā esošais daudzums. FDV ir visa piedāvājuma hipotētisks vērtējums par pašreizējo cenu, nevis kapitāla ieplūdes prognoze. Iekšējie SP un MV nav monetāri aktīvi.",
+      "Hipotētisks tokens maksā 2, apgrozībā ir 100, maksimālais piedāvājums 500.",
+      "Kāda ir apgrozībā esošo tokenu kapitalizācija?",
+      [
+        "200",
+        "1 000",
+        "500"
+      ],
+      0,
+      "2 × 100 = 200; FDV pie maksimālā piedāvājuma = 1 000."
+    ],
+    "fund-dilution": [
+      "Īpašuma daļas atšķaidīšana un tokenu atbloķēšana",
+      "Vienību skaita pieaugums var samazināt esošā īpašnieka daļu, ja viņš nepērk papildu vienības. Atbloķēšana ne vienmēr nozīmē tūlītēju pārdošanu, un piedāvājuma izmaiņas automātiski nenosaka cenu. Pārbaudi emisijas grafiku un nosacījumus.",
+      "Īpašniekam pieder 10 no 100 vienībām. Emitē vēl 100, viņa daudzums nemainās.",
+      "Kāda ir viņa jaunā daļa?",
+      [
+        "10%",
+        "5%",
+        "20%"
+      ],
+      1,
+      "10 / 200 × 100 = 5%."
+    ],
+    "fund-research": [
+      "Avoti un fundamentālās hipotēzes",
+      "Primārie avoti ietver emitentu pārskatus, oficiālo statistiku un uzraudzības iestāžu dokumentus. Pārbaudi datumu, atsauces periodu, valūtu, metodi, interešu konfliktus un pretrunīgus pierādījumus. Fundamentālā un tehniskā analīze ir atšķirīgas metodes; neviena negarantē rezultātus.",
+      "Sociālajos tīklos sola peļņas pieaugumu, bet pārskati to neapstiprina.",
+      "Kas ir pārbaudāms fakts?",
+      [
+        "Autora solījums",
+        "Ieraksta popularitāte",
+        "Publicētie dati par konkrētu periodu"
+      ],
+      2,
+      "Primārie dati ļauj pārbaudīt apgalvojumus; prognozes paliek hipotēzes."
+    ],
+    "crypto-ledger": [
+      "Kriptovalūtas un blokķēdes",
+      "Kriptovalūta ir digitāls aktīvs, kura pārvedumu noteikumus nosaka tīkla protokols. Blokķēde ir saistītu datu bloku reģistrs, kura kopijas var uzturēt neatkarīgi mezgli. Ne visi digitālie aktīvi ir decentralizēti.",
+      "Mezgli pārbauda pārvedumu saskaņā ar tīkla noteikumiem.",
+      "Kas ir blokķēde?",
+      [
+        "Biržas parole",
+        "Savstarpēji saistītu datu reģistrs",
+        "Cenu kāpuma garantija"
+      ],
+      1,
+      "Blokķēde glabā informāciju, nevis atdeves solījumus."
+    ],
+    "crypto-bitcoin": [
+      "Bitcoin, kriptogrāfiskās jaucējvērtības un apstiprinājumi",
+      "Bitcoin saista blokus ar kriptogrāfiskām jaucējvērtībām un atļauj līdzekļu tērēšanu ar digitāliem parakstiem. Mezgli pārbauda noteikumus; ieguvēji veido blokus ar darba apliecinājumu. Apstiprinājumi mazina reorganizācijas risku, bet nedod absolūtu garantiju.",
+      "Blokā iekļauts darījums saņem pirmo apstiprinājumu.",
+      "Ko pierāda digitālais paraksts?",
+      [
+        "Autorizāciju ar atbilstošo atslēgu",
+        "Identitāti pēc pases",
+        "Garantētu peļņu"
+      ],
+      0,
+      "Paraksts pierāda atbilstošās atslēgas kontroli, nevis personisko identitāti."
+    ],
+    "crypto-consensus": [
+      "Konsenss: Proof of Work un Proof of Stake",
+      "PoW izmanto skaitļošanas darbu; PoS izmanto validatoru ekonomisko likmi un protokola noteikumus. Resursi, riski un darījumu galīgums atšķiras. Staking var ietvert līdzekļu bloķēšanu, cenu izmaiņas un sankcijas.",
+      "Bitcoin izmanto PoW, Ethereum — PoS.",
+      "Ko nozīmē PoS?",
+      [
+        "Garantētus procentus",
+        "Proof of Work",
+        "Proof of Stake (likmes apliecinājums)"
+      ],
+      2,
+      "Proof of Stake izmanto ekonomisko likmi un konsensa noteikumus."
+    ],
+    "crypto-coins": [
+      "Monētas, tokeni un viedie līgumi",
+      "Vietējā monēta pieder tīkla protokolam. Tokenu var emitēt esošā tīklā ar viedo līgumu. Viedie līgumi ir programmas ar izpildes noteikumiem; koda kļūdas un administratoru tiesības rada riskus.",
+      "ETH ir Ethereum vietējais aktīvs; ERC-20 ir aizvietojamu tokenu standarts.",
+      "Kas ir viedais līgums?",
+      [
+        "Programma ar izpildes noteikumiem",
+        "Bankas depozīts",
+        "Apdrošināšana pret zaudējumiem"
+      ],
+      0,
+      "Kods izpilda noteikumus, bet negarantē to drošību."
+    ],
+    "crypto-wallet": [
+      "Maks, adrese un privātā atslēga",
+      "Maks pārvalda atslēgas, nevis glabā monētas failos. Publisku adresi izmanto līdzekļu saņemšanai; privātā atslēga autorizē parakstus. Atjaunošanas frāze var atjaunot daudzu maku atslēgas. Nekad to neizpaud.",
+      "Persona, kas uzdodas par atbalsta darbinieku, lūdz atjaunošanas frāzi. Tas ir bīstami.",
+      "Ko nedrīkst izpaust pat atbalsta dienestam?",
+      [
+        "Publisku saņemšanas adresi",
+        "Privāto atslēgu vai atjaunošanas frāzi",
+        "Tīkla nosaukumu"
+      ],
+      1,
+      "Slepeno atslēgu turētājs var kontrolēt līdzekļus."
+    ],
+    "crypto-custody": [
+      "Trešās puses glabāšana un pašglabāšana",
+      "Pašglabāšanā lietotājs atbild par atslēgām un rezerves kopijām. Trešās puses glabāšanā atslēgas pārvalda starpnieks, radot kiberuzbrukumu, maksātnespējas vai bloķēšanas risku. Aparatūras maki mazina dažus riskus, bet nenovērš visas kļūdas.",
+      "Biržas konta atlikums nenozīmē biržas privāto atslēgu kontroli.",
+      "Kādu papildu risku rada trešās puses glabāšana?",
+      [
+        "Garantētu atmaksu",
+        "Riska neesamību",
+        "Starpnieka risku"
+      ],
+      2,
+      "Piekļuve līdzekļiem atkarīga no starpnieka."
+    ],
+    "crypto-transfer": [
+      "Tīkli, komisijas un pārvedumi",
+      "Tas pats simbols var būt dažādos tīklos. Adresei, tīklam, aktīvam un vajadzības gadījumā memo/tag jāatbilst saņēmēja datiem. Komisijas atkarīgas no protokola noteikumiem un tīkla slodzes. Kļūdaini pārvedumi bieži ir neatgriezeniski.",
+      "Vienādi tokenu nosaukumi nenozīmē savietojamus tīklus.",
+      "Kas jāpārbauda pirms pārveduma?",
+      [
+        "Tikai cena",
+        "Tīkls, adrese, aktīvs un vajadzīgie dati",
+        "Tikai logotips"
+      ],
+      1,
+      "Visiem pārveduma datiem jāsakrīt; kļūdas var būt neatgriezeniskas."
+    ],
+    "crypto-stable": [
+      "Stabilās monētas un cenas piesaistes zudums",
+      "Stabilā monēta cenšas saglabāt cenu tuvu atsauces vērtībai. Mehānismi ietver rezerves, nodrošinājumu un algoritmiskus noteikumus. Var zust cenas piesaiste un rasties izpirkšanas, likviditātes vai darījuma partnera problēmas.",
+      "Hipotētisks tokens ar mērķa cenu 1 tiek tirgots par 0,90.",
+      "Kas notika?",
+      [
+        "10% novirze no atsauces vērtības",
+        "Garantēta 10% atdeve",
+        "Cena nevar mainīties"
+      ],
+      0,
+      "Cena novirzījās par 10%; piesaiste nav garantija."
+    ],
+    "crypto-exchange": [
+      "CEX, DEX un tūlītējo darījumu tirgi",
+      "Centralizēta birža (CEX) parasti pārvalda kontus un rīkojumus. Decentralizēta birža (DEX) izmanto protokolu un viedos līgumus. Spot tirgū apmaina pašu aktīvu, atšķirībā no atvasinātajiem instrumentiem. Izmaksas, likviditāte un riski atšķiras.",
+      "Maiņa DEX var notikt ar likviditātes pūla starpniecību.",
+      "Kas raksturo DEX?",
+      [
+        "Vienmēr nulles komisijas",
+        "Vienmēr garantēta cena",
+        "Izpilde ar decentralizētu protokolu"
+      ],
+      2,
+      "DEX izmanto protokolu; izpildes un koda riski saglabājas."
+    ],
+    "crypto-defi": [
+      "DeFi, likviditātes pūli un atdeve",
+      "DeFi ietver blokķēdes finanšu lietotnes, piemēram, maiņu un aizdevumus. Likviditātes nodrošinātāji saskaras ar pūla sastāva izmaiņām, līgumu riskiem un iespējamiem zaudējumiem salīdzinājumā ar vienkāršu aktīvu turēšanu. APY ir aplēstā gada atdeve ar saliktajiem procentiem, nevis garantēta likme.",
+      "Reklamēts augsts APY var būt atkarīgs no īslaicīgiem stimuliem.",
+      "Ko nozīmē augsts APY?",
+      [
+        "Garantētus maksājumus",
+        "Aplēstu gada atdevi pie noteiktiem pieņēmumiem",
+        "Riska neesamību"
+      ],
+      1,
+      "Aplēses atkarīgas no likmēm un nosacījumiem; faktiskie rezultāti var atšķirties."
+    ],
+    "crypto-explorer": [
+      "Blokķēdes pārlūki un pārredzamība",
+      "Pārlūki rāda pieejamos tīkla datus, tostarp darījumus, blokus, stāvokļus un adreses. Darījuma jaucējvērtība ir identifikators, nevis slepena atslēga. Publiski tīkli bieži ir pseidonīmi, bet adrešu darbības var saistīt ar personām. Pārlūks nepierāda projekta uzticamību.",
+      "Ar jaucējvērtību var atrast darījumu attiecīgajā tīklā.",
+      "Ko ļauj darījuma jaucējvērtība?",
+      [
+        "Atrast pieejamos darījuma datus",
+        "Atklāt privāto atslēgu",
+        "Prognozēt nākotnes cenas"
+      ],
+      0,
+      "Jaucējvērtība identificē ierakstu, nevis slepenu atslēgu."
+    ],
+    "crypto-security": [
+      "Krāpšana un digitālā drošība",
+      "Bieži draudi ir pikšķerēšana, viltotas lietotnes, garantētas atdeves solījumi, viltus atbalsts un bīstamas viedo līgumu atļaujas. Pārbaudi oficiālos avotus, nekad neievadi slepenas atjaunošanas frāzes nezināmās vietnēs un neparaksti nesaprotamus darījumus. Studijām akadēmijā nav vajadzīgs īsts maks vai iemaksa.",
+      "Nezināma vietne sola dubultot līdzekļus pēc maka pieslēgšanas.",
+      "Kas ir brīdinājuma pazīme?",
+      [
+        "Mācību teksts",
+        "Obligātas iemaksas neesamība",
+        "Garantēta dubultošana nezināmā vietnē"
+      ],
+      2,
+      "Garantētas atdeves un maka piekļuves pieprasījumi ir nopietnas brīdinājuma pazīmes."
+    ]
+  },
+  "ui": {
+    "ui": [
+      "Light of the Sun Crypto Academy",
+      "2. modulis · Finanšu tirgu pamati",
+      "Bezmaksas ievadkurss · 12 nodarbības",
+      "Pabeigts",
+      "Nodarbība",
+      "Piemērs",
+      "Pārbaudi zināšanas",
+      "Pareizi!",
+      "Mēģini vēlreiz.",
+      "Iepriekšējā",
+      "Nākamā",
+      "Visas nodarbības pabeigtas!",
+      "Progress tiek saglabāts tavā kontā. SP netiek piešķirti.",
+      "Kurss pieejams latviešu valodā."
+    ],
+    "extra": [
+      "Mācību modulis",
+      "3. modulis · Riska pārvaldība",
+      "Bezmaksas kurss",
+      "Mācību kalkulators · pirkums bez sviras",
+      "Hipotētisks kapitāls",
+      "Riska budžets, %",
+      "Ieejas cena",
+      "Stop",
+      "Mērķis",
+      "Ieejas izmaksas vienībai",
+      "Iziešanas izmaksas vienībai",
+      "Zaudējumu budžets",
+      "Veselas vienības",
+      "Plānotie zaudējumi",
+      "Iespējamais rezultāts",
+      "Peļņa / risks",
+      "Izmantotais kapitāls",
+      "Ievadi derīgas vērtības: stop zem ieejas cenas, mērķis virs tās.",
+      "Hipotētisks aprēķins: stop negarantē izpildes cenu. Tas nav tirdzniecības ieteikums.",
+      "Kapitāla kritums, %",
+      "Atgūšanai nepieciešamais kāpums",
+      "Kritumam jābūt vismaz 0% un mazākam par 100%."
+    ],
+    "capitalWords": [
+      "4. modulis · Kapitāla pārvaldība",
+      "Atvērt kursu",
+      "Aizvērt kursu",
+      "Saliktie procenti · hipotētisks scenārijs",
+      "Sākuma kapitāls",
+      "Perioda likme, %",
+      "Periodu skaits",
+      "Beigu vērtība",
+      "Kapitāla izmaiņa",
+      "Nominālā atdeve, %",
+      "Inflācija, %",
+      "Reālā atdeve",
+      "Aktīva A īpatsvars, %",
+      "Atdeve A, %",
+      "Atdeve B, %",
+      "Portfeļa atdeve",
+      "Pārbaudi ievadītās vērtības",
+      "Mācību aprēķini nav atdeves prognozes.",
+      "Oficiālais Telegram kanāls"
+    ],
+    "psychWords": [
+      "5. modulis · Tirdzniecības psiholoģija",
+      "Mācību lēmumu kontrolsaraksts",
+      "Varu izskaidrot hipotēzi un tās pārbaudes kritērijus.",
+      "Esmu ņēmis vērā pretrunīgus pierādījumus.",
+      "Saprotu iespējamos zaudējumus un izmaksas.",
+      "Nemēģinu atgūt zaudējumus vai kopēt citu darījumus.",
+      "Varu atteikties no darījuma bez steigas sajūtas.",
+      "Esmu koncentrējies un nerīkojos noguruma ietekmē.",
+      "Pārbaudīts",
+      "Visi punkti pārbaudīti. Tas nav tirdzniecības signāls vai garantija.",
+      "Neatzīmēti punkti ir iemesls pārskatīt mācību scenāriju.",
+      "Atiestatīt kontrolsarakstu"
+    ],
+    "fundWords": [
+      "6. modulis · Fundamentālā analīze",
+      "Uzņēmuma mācību vērtējums",
+      "Akcijas cena",
+      "Apgrozībā esošo akciju skaits",
+      "Gada neto peļņa parasto akciju īpašniekiem",
+      "Gada apgrozījums",
+      "Tirgus kapitalizācija",
+      "P/E",
+      "Neto marža, %",
+      "Tokenomika · hipotētisks tokens",
+      "Tokena cena",
+      "Apgrozībā esošais piedāvājums",
+      "Maksimālais piedāvājums",
+      "Apgrozībā esošo tokenu kapitalizācija",
+      "FDV",
+      "Apgrozībā esošā daļa, %",
+      "Diskontēšana",
+      "Nākotnes maksājums",
+      "Perioda likme, %",
+      "Periodu skaits",
+      "Pašreizējā vērtība",
+      "Nav derīgas vērtības",
+      "Hipotētiskie aprēķini nav reālu aktīvu vērtējumi vai ieteikumi."
+    ],
+    "cryptoWords": [
+      "1. modulis · Kriptovalūtu pamati",
+      "Papildu avoti",
+      "Kā darbojas Bitcoin?",
+      "Ethereum drošība",
+      "Brīdinājumi par kriptokrāpšanu"
+    ],
+    "progressWords": [
+      "Progress tiek saglabāts tavā kontā. Viesa progress paliek šajā pārlūkā. Lai saņemtu sertifikātu, atbildi uz jautājumiem pēc pieslēgšanās.",
+      "Sinhronizācija…",
+      "Sinhronizācija neizdevās. Mēģini vēlreiz",
+      "Saglabāts kontā",
+      "Viesa progress"
+    ],
+    "exam": [
+      "Noslēguma eksāmens",
+      "Pabeidz visas 64 nodarbības, lai atbloķētu eksāmenu.",
+      "Sākt eksāmenu",
+      "Jautājums",
+      "Iepriekšējais",
+      "Nākamais",
+      "Ievadi vārdu un uzvārdu tieši tā, kā tiem jāparādās sertifikātā.",
+      "Vārds un uzvārds",
+      "Iesniegt vērtēšanai",
+      "Pieslēdzies, lai kārtotu eksāmenu un saņemtu sertifikātu.",
+      "Nav nokārtots",
+      "Nokārtots",
+      "Kursa pabeigšanas sertifikāts",
+      "Saglabāt / drukāt PDF",
+      "Kārtot eksāmenu atkārtoti",
+      "Ielādē…",
+      "Neizdevās savienoties ar serveri. Mēģini vēlreiz.",
+      "64 jautājumi · nokārtošanas slieksnis 52/64 · bez maksas · bez laika ierobežojuma. Mācību eksāmens ar pieeju materiāliem, nevis uzraudzīta akreditācija.",
+      "Pareizās atbildes",
+      "Sertifikāts jau izsniegts",
+      "Sertifikāta numurs",
+      "Izsniegšanas datums",
+      "Akadēmijas iekšējs sertifikāts, nevis profesionāla licence vai akreditācija. Vārdu norāda students.",
+      "Pirms izsniegšanas pārbaudi vārdu un uzvārdu: tie tiks saglabāti sertifikātā.",
+      "Atbilde reģistrēta",
+      "Aizvērt eksāmenu"
+    ]
+  }
+}
