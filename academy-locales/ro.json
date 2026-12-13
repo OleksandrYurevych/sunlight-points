@@ -1,0 +1,980 @@
+{
+  "lessons": {
+    "market": [
+      "Ce este o piață?",
+      "Piețele reunesc cumpărătorii și vânzătorii. O tranzacție are loc atunci când condițiile lor coincid. Acțiunile reprezintă participații la capital, obligațiunile reprezintă datorii, iar perechile valutare compară două monede. SP și MV din SunPoint Markets sunt unități educaționale interne, nu active monetare.",
+      "O cotație de 4 SP/MV înseamnă 4 SP pentru un MV. Cumpărarea a 3 MV costă 12 SP înainte de comisioane.",
+      "Ce înseamnă 4 SP/MV?",
+      [
+        "4 SP pentru un MV",
+        "4 MV pentru un SP",
+        "Randament garantat de 4%"
+      ],
+      0,
+      "Cotația exprimă prețul unei unități de bază în unități ale monedei de cotare."
+    ],
+    "orders": [
+      "Ordine și executarea lor",
+      "Un ordin la piață urmărește executarea imediată la prețurile disponibile, fără a garanta prețul. Un ordin limită stabilește prețul maxim de cumpărare sau minim de vânzare; executarea nu este garantată. Un ordin stop se activează la atingerea nivelului de declanșare, iar executarea depinde de tipul ordinului.",
+      "O limită de cumpărare de 10 nu permite cumpărarea la 11, dar la 10 este posibil să nu existe vânzători.",
+      "Ce limitează un ordin limită de cumpărare?",
+      [
+        "Timpul de executare",
+        "Prețul maxim de cumpărare",
+        "Profitul viitor"
+      ],
+      1,
+      "Limita stabilește prețul acceptabil, dar nu garantează executarea."
+    ],
+    "liquidity": [
+      "Lichiditate, spread și derapaj de preț",
+      "Lichiditatea este posibilitatea de a tranzacționa un activ fără a-i influența semnificativ prețul. Bid este cea mai bună ofertă disponibilă de cumpărare, iar Ask cea mai bună ofertă de vânzare. Spread-ul este diferența Ask minus Bid. Derapajul de preț (slippage) este diferența dintre prețul așteptat și cel efectiv de executare.",
+      "Bid 9,90 și Ask 10,10 înseamnă un spread de 0,20. Un ordin mare poate fi executat la mai multe prețuri.",
+      "Care este spread-ul dintre 9,90 și 10,10?",
+      [
+        "0,20",
+        "20",
+        "10"
+      ],
+      0,
+      "Spread = Ask − Bid = 0,20."
+    ],
+    "ohlc": [
+      "Lumânări japoneze: OHLC",
+      "O lumânare arată patru prețuri ale unui interval: O — deschidere, H — maxim, L — minim, C — închidere. Corpul unește prețurile de deschidere și închidere, iar umbrele arată extremele. Dacă C este peste O, lumânarea este ascendentă; dacă este sub O, este descendentă. Culorile depind de setări.",
+      "O=100, H=112, L=96, C=108: corp 8, umbră superioară 4, umbră inferioară 4.",
+      "Care preț este maximul?",
+      [
+        "108",
+        "100",
+        "112"
+      ],
+      2,
+      "H este cel mai mare preț din interval."
+    ],
+    "timeframes": [
+      "Intervale de timp și închiderea lumânării",
+      "Intervalul temporal stabilește durata unei lumânări: 1m înseamnă un minut, iar 1h o oră. Intervalele mai mari agregă tranzacțiile și ascund o parte dintre mișcările mai mici. O lumânare neînchisă își poate schimba forma și nu confirmă definitiv o configurație grafică. Tranzacțiile lipsă nu trebuie înlocuite cu prețuri inventate.",
+      "O lumânare orară poate cuprinde numeroase mișcări diferite la nivel de minut.",
+      "Ce se poate schimba înainte de închiderea lumânării?",
+      [
+        "Doar denumirea ei",
+        "Maximul, minimul și prețul curent de închidere",
+        "Nimic"
+      ],
+      1,
+      "Valorile finale H, L și C sunt cunoscute abia la sfârșitul intervalului."
+    ],
+    "trend": [
+      "Tendința și structura pieței",
+      "O tendință ascendentă este descrisă adesea prin maxime și minime tot mai ridicate, iar una descendentă prin maxime și minime tot mai joase. Consolidarea nu are o direcție persistentă. Tendința depinde de scara observației și nu este obligatoriu să continue.",
+      "Maximele 105, 110, 115 și minimele 98, 103, 108 ilustrează o structură ascendentă.",
+      "Ce caracterizează o structură ascendentă?",
+      [
+        "Maxime și minime mai joase",
+        "Prețuri identice",
+        "Maxime și minime mai ridicate"
+      ],
+      2,
+      "O succesiune de extreme tot mai ridicate descrie o structură ascendentă."
+    ],
+    "levels": [
+      "Suport și rezistență",
+      "Suportul este o zonă în care prețurile în scădere au întâlnit anterior cerere; rezistența este o zonă în care prețurile în creștere au întâlnit ofertă. Sunt zone de observație, nu bariere de netrecut. Străpungerile false sunt posibile. Inversarea rolurilor după străpungere este posibilă, dar incertă.",
+      "Revenirile repetate în jurul nivelului 100 pot indica o zonă de suport.",
+      "Suportul garantează inversarea tendinței?",
+      [
+        "Da, întotdeauna",
+        "Nu",
+        "Doar în cazul unei lumânări verzi"
+      ],
+      1,
+      "Un nivel este o observație, nu o garanție a mișcărilor viitoare."
+    ],
+    "volume": [
+      "Volumul tranzacțiilor",
+      "Volumul măsoară cantitatea tranzacționată într-un interval, iar valoarea tranzacțiilor măsoară contravaloarea acesteia. Un volum mai mare poate reflecta o activitate mai intensă, dar nu determină singur direcția prețului. Volumul SP din piața noastră demonstrativă reflectă tranzacțiile interne, nu volumul burselor mondiale.",
+      "Un volum al lumânării de 150 față de o medie de 100 înseamnă un volum relativ de 1,5×.",
+      "Ce înseamnă un volum relativ de 1,5×?",
+      [
+        "Prețul trebuie să crească",
+        "Volumul este cu 50% peste media de referință",
+        "Randamentul este de 150%"
+      ],
+      1,
+      "150 / 100 = 1,5; aceasta este o comparație a activității, nu a prețurilor viitoare."
+    ],
+    "indicators": [
+      "Indicatori și limitele lor",
+      "SMA și EMA netezesc prețurile; RSI măsoară impulsul relativ pe o scară de la 0 la 100; MACD compară două EMA; ATR măsoară volatilitatea; benzile Bollinger indică un interval statistic. Indicatorii folosesc date istorice și pot reacționa cu întârziere. Dacă există prea puține lumânări, calculele nu sunt definite.",
+      "Un RSI peste 70 este descris tradițional drept zonă de supracumpărare, dar o tendință puternică poate persista în această zonă.",
+      "Ce măsoară ATR?",
+      [
+        "Direcția viitoare a tendinței",
+        "Volumul tranzacțiilor",
+        "Volatilitatea"
+      ],
+      2,
+      "ATR măsoară intervalul real mediu, nu direcția."
+    ],
+    "patterns": [
+      "Configurații grafice și confirmare",
+      "O configurație grafică este o formă recurentă a prețurilor. Contextul, intervalul temporal și criteriile de confirmare sunt importante: o configurație geometrică posibilă nu reprezintă o străpungere confirmată. Scorul de similitudine descrie forma, nu probabilitatea succesului. Chiar și străpungerile confirmate pot eșua.",
+      "Un dublu vârf poate avea două maxime asemănătoare, dar străpungerea liniei gâtului se confirmă abia după închiderea corespunzătoare a lumânării.",
+      "Ce înseamnă o similitudine de 95% a configurației?",
+      [
+        "Probabilitate de profit de 95%",
+        "Evaluarea criteriilor geometrice",
+        "Inversare garantată"
+      ],
+      1,
+      "Similitudinea geometrică nu reprezintă o probabilitate statistică a randamentului."
+    ],
+    "returns": [
+      "Variația prețurilor și costurile tranzacțiilor",
+      "Variația procentuală = (preț final − preț inițial) / preț inițial × 100%. Rezultatul unei tranzacții depinde și de cantitate, comisioane și derapajul de preț. Câștigurile și pierderile procentuale egale nu se anulează reciproc.",
+      "100 crește cu 20% până la 120, apoi scade cu 20% până la 96: pierderea netă este de 4%.",
+      "Care este rezultatul după +20% și −20%?",
+      [
+        "0%",
+        "−4%",
+        "+4%"
+      ],
+      1,
+      "1,20 × 0,80 = 0,96 din valoarea inițială."
+    ],
+    "demo": [
+      "Piețe demonstrative și testarea ipotezelor",
+      "Piețele demonstrative permit observația fără tranzacții cu bani reali. Simulările diferă de piețele reale prin lichiditate, participanți, costuri și executare. Testarea ipotezelor necesită reguli stabilite în prealabil și date care nu au fost folosite la elaborarea acestora.",
+      "Observă schimbarea unei configurații înainte și după închiderea lumânării, apoi compar-o cu atlasul de configurații.",
+      "Ce demonstrează un rezultat demonstrativ reușit?",
+      [
+        "Profit real garantat",
+        "Ipoteza este întotdeauna adevărată",
+        "Doar rezultatul observației educaționale respective"
+      ],
+      2,
+      "Simularea sprijină învățarea, dar nu dovedește randamente viitoare."
+    ],
+    "risk-budget": [
+      "Riscul și bugetul de pierdere",
+      "Riscul reprezintă posibilitatea unui rezultat nefavorabil, inclusiv pierderea întregii poziții. Bugetul de risc stabilește pierderea planificată înaintea unei tranzacții. Procentul de risc este un parametru educațional, nu o regulă universală.",
+      "La un capital ipotetic de 10 000 și un buget de 0,5%, pierderea planificată este de 50.",
+      "Care este bugetul de pierdere?",
+      [
+        "500",
+        "50",
+        "5"
+      ],
+      1,
+      "10 000 × 0,005 = 50."
+    ],
+    "risk-stop": [
+      "Stop-loss și invalidarea ipotezei",
+      "Un stop definește condiția de ieșire atunci când prețul se mișcă împotriva ipotezei. Un ordin stop-market nu garantează prețul de executare; un ordin stop-limit poate rămâne neexecutat. Golurile de preț și lichiditatea redusă pot mări pierderile.",
+      "Intrare ipotetică într-o poziție long la 100, stop la 95: riscul de preț planificat este de 5 pe unitate, înainte de costuri.",
+      "Garantează stopul o pierdere de exact 5?",
+      [
+        "Da",
+        "Doar noaptea",
+        "Nu"
+      ],
+      2,
+      "Prețul efectiv de executare poate diferi de nivelul stopului."
+    ],
+    "risk-position": [
+      "Dimensiunea poziției",
+      "Dimensiunea planificată a poziției se calculează împărțind bugetul de pierdere la riscul pe unitate, inclusiv costurile estimate. O cumpărare ipotetică fără levier este limitată de capitalul disponibil. Rotunjirea în jos reduce riscul planificat.",
+      "Buget 50, intrare 100, stop 95, costuri 0: 50 / 5 = 10 unități.",
+      "Câte unități sunt posibile în acest exemplu?",
+      [
+        "10",
+        "50",
+        "500"
+      ],
+      0,
+      "50 / (100 − 95) = 10."
+    ],
+    "risk-reward": [
+      "Risc și câștig potențial (R)",
+      "R reprezintă o unitate a riscului planificat inițial. Împărțirea câștigului net potențial la pierderea planificată compară distanțele până la țintă și stop, ținând cont de costuri. Raportul singur nu include probabilitățile rezultatelor.",
+      "Intrare 100, stop 95, țintă 110, fără costuri: risc 5, câștig 10, raport 2:1.",
+      "Care este raportul dintre câștig și risc?",
+      [
+        "1:2",
+        "2:1",
+        "10:1"
+      ],
+      1,
+      "10 / 5 = 2. Un raport ridicat nu garantează profitabilitatea."
+    ],
+    "risk-expectancy": [
+      "Valoarea așteptată",
+      "Valoarea așteptată este rezultatul mediu în condițiile unor probabilități și mărimi ale rezultatelor presupuse. În modelul cu două rezultate, E = p × W − (1 − p) × L, unde W și L sunt mărimile câștigurilor și pierderilor nete medii. Estimările bazate pe eșantioane pot fi instabile.",
+      "40% câștiguri de 2R și 60% pierderi de 1R dau E = 0,2R înaintea costurilor suplimentare.",
+      "Care este valoarea așteptată în exemplu?",
+      [
+        "−0,2R",
+        "0",
+        "0,2R"
+      ],
+      2,
+      "0,4 × 2 − 0,6 × 1 = 0,2R."
+    ],
+    "risk-drawdown": [
+      "Declinul capitalului (Drawdown)",
+      "Drawdown măsoară scăderea față de maximul anterior al capitalului. Pentru recuperare este necesară o creștere procentuală mai mare decât pierderea: la un declin d, creșterea necesară este d/(1−d).",
+      "Capitalul scade de la 10 000 la 8 000: declin de 20%; recuperarea necesită o creștere de 25%.",
+      "Ce creștere compensează o pierdere de 20%?",
+      [
+        "25%",
+        "20%",
+        "10%"
+      ],
+      0,
+      "2 000 / 8 000 = 25%."
+    ],
+    "risk-leverage": [
+      "Efectul de levier și lichidarea",
+      "Levierul mărește expunerea la piață în raport cu capitalul propriu. Amplifică atât câștigurile, cât și pierderile; cerințele de marjă pot impune închiderea poziției. Unele produse pot genera pierderi care depășesc capitalul depus.",
+      "La o expunere de 5 000 și un capital de 1 000, o scădere a prețului cu 10% înseamnă o pierdere de 500 înainte de costuri.",
+      "Ce procent din capital se pierde?",
+      [
+        "10%",
+        "50%",
+        "5%"
+      ],
+      1,
+      "500 / 1 000 = 50%. Exemplul simplificat nu este un model de lichidare."
+    ],
+    "risk-correlation": [
+      "Riscul total și corelația",
+      "Mai multe poziții nu pot fi evaluate doar după numărul lor. Activele se pot mișca împreună, mai ales în condiții de stres. Pierderile planificate individual pot fi însumate ca scenariu, dar nu ca limită maximă garantată.",
+      "Trei poziții cu bugete de pierdere de câte 100 pot pierde simultan 300 sau mai mult în cazul golurilor de preț.",
+      "Trei active diferite garantează riscuri independente?",
+      [
+        "Da",
+        "Doar la prețuri mici",
+        "Nu"
+      ],
+      2,
+      "Corelațiile se schimbă, iar factorii comuni pot afecta numeroase active."
+    ],
+    "risk-streak": [
+      "Serii de pierderi și riscul de ruină",
+      "Chiar și o valoare așteptată pozitivă poate fi însoțită de serii de pierderi. La o fracțiune fixă f din capitalul curent, după n pierderi proporționale egale rămâne (1−f)^n din capitalul inițial. Modelul nu include golurile de preț sau comisioanele.",
+      "Cinci pierderi ipotetice de câte 2% lasă 0,98⁵ ≈ 90,39% din capitalul inițial.",
+      "Aproximativ cât capital rămâne?",
+      [
+        "90,39%",
+        "98%",
+        "50%"
+      ],
+      0,
+      "0,98⁵ ≈ 0,9039."
+    ],
+    "risk-plan": [
+      "Planul de risc și scenarii de stres",
+      "Un plan educațional consemnează ipoteza, pierderea acceptabilă, condițiile de ieșire, costurile estimate și scenariile nefavorabile de executare. Testele de stres analizează mișcări nefavorabile mai mari, fără a garanta siguranța. Rezultatele demonstrative nu se transferă automat asupra tranzacțiilor reale.",
+      "Un stop la 95 după intrarea la 100 este executat la 90 în urma unui gol de preț: pierderea de preț pe unitate se dublează.",
+      "Ce arată acest scenariu?",
+      [
+        "Stopul este executat întotdeauna la 95",
+        "Pierderea efectivă poate depăși pierderea planificată",
+        "Prețul trebuie să revină"
+      ],
+      1,
+      "100 − 90 = 10 în loc de 5, cât era planificat."
+    ],
+    "capital-allocation": [
+      "Alocarea capitalului",
+      "Capitalul se distribuie între active, rezerve de numerar și alte obiective. Ponderea unei poziții este valoarea ei împărțită la valoarea totală a portofoliului. Alocarea depinde de orizontul temporal, obligații și capacitatea de a suporta pierderi.",
+      "Într-un portofoliu ipotetic de 10 000 de unități, o poziție de 2 000 are o pondere de 20%.",
+      "Care este ponderea poziției?",
+      [
+        "2%",
+        "20%",
+        "50%"
+      ],
+      1,
+      "2 000 / 10 000 × 100 = 20%."
+    ],
+    "capital-diversification": [
+      "Diversificare și concentrare",
+      "Diversificarea distribuie expunerea între surse diferite de risc. Numeroase active din același sector nu sunt neapărat independente. Concentrarea mărește influența unei singure poziții; diversificarea nu elimină pierderile.",
+      "Cinci active care depind de aceeași companie pot reprezenta în continuare o concentrare.",
+      "Ce contează pentru diversificare?",
+      [
+        "Doar numărul de denumiri",
+        "Doar prețurile activelor",
+        "Surse diferite de risc"
+      ],
+      2,
+      "Denumirile diferite nu garantează riscuri independente."
+    ],
+    "capital-compound": [
+      "Dobânda compusă",
+      "Reinvestirea în fiecare perioadă modifică baza de calcul a perioadei următoare. La o rată constantă r pe parcursul a n perioade, rezultatul este C × (1+r)^n. Acesta este un scenariu matematic, nu o prognoză a randamentului; ratele reale se schimbă.",
+      "1 000 la o rată ipotetică de 10% pe perioadă, timp de două perioade, devin 1 210.",
+      "Care este valoarea finală?",
+      [
+        "1 200",
+        "1 210",
+        "2 000"
+      ],
+      1,
+      "1 000 × 1,1² = 1 210."
+    ],
+    "capital-return": [
+      "Randamentul portofoliului",
+      "În absența depunerilor și retragerilor externe, randamentul portofoliului pentru o perioadă este suma ponderilor inițiale ale activelor înmulțite cu randamentele lor. Fluxurile de numerar necesită alte metode de măsurare, precum TWR sau MWR.",
+      "60% din portofoliu crește cu 10%, iar 40% scade cu 5%: randamentul este de 4%.",
+      "Care este randamentul în exemplu?",
+      [
+        "4%",
+        "5%",
+        "15%"
+      ],
+      0,
+      "0,6 × 10% + 0,4 × (−5%) = 4%."
+    ],
+    "capital-rebalance": [
+      "Reechilibrarea portofoliului",
+      "Modificările prețurilor schimbă ponderile portofoliului. Reechilibrarea restabilește alocarea aleasă și poate implica comisioane și costuri fiscale. Ponderile țintă și frecvența nu sunt universale.",
+      "Activul A reprezintă 70 din 100 de unități, iar ținta este de 60%. Fără a lua în calcul costurile, trebuie realocate 10 unități.",
+      "Ce înseamnă reechilibrarea?",
+      [
+        "Profit garantat",
+        "Dublarea fiecărei poziții",
+        "Restabilirea ponderilor țintă"
+      ],
+      2,
+      "Reechilibrarea restabilește alocarea, dar nu garantează randamentul."
+    ],
+    "capital-inflation": [
+      "Randament nominal și real",
+      "Randamentul nominal măsoară variația sumei, iar cel real variația puterii de cumpărare. Formula exactă este (1 + randament nominal) / (1 + inflație) − 1.",
+      "Un randament nominal de 8% la o inflație de 5% înseamnă o creștere reală de aproximativ 2,86%.",
+      "Care este randamentul real?",
+      [
+        "13%",
+        "Aproximativ 2,86%",
+        "8%"
+      ],
+      1,
+      "1,08 / 1,05 − 1 ≈ 0,02857."
+    ],
+    "capital-reserve": [
+      "Rezerve și conservarea capitalului",
+      "Rezervele ajută la îndeplinirea obligațiilor fără vânzarea forțată a activelor într-un moment nefavorabil. Lichiditatea, orizontul temporal și pierderile potențiale se evaluează separat. Banii pentru cheltuieli esențiale și capitalul educațional au scopuri diferite.",
+      "O plată viitoare de 1 000, în condițiile unor rezerve disponibile de 600, lasă un deficit de 400.",
+      "Ce arată exemplul?",
+      [
+        "Un deficit de lichiditate de 400",
+        "O pierdere garantată de 600",
+        "Un câștig de 1 000"
+      ],
+      0,
+      "1 000 − 600 = 400: deficit de lichiditate."
+    ],
+    "capital-benchmark": [
+      "Performanță și indici de referință",
+      "Comparația cu un indice de referință (benchmark) adecvat necesită aceeași perioadă, aceeași monedă, costuri comparabile și luarea în considerare a diferențelor de risc. Profitul absolut nu dovedește eficiența capitalului. Evaluările pe termen scurt sunt nesigure.",
+      "Un portofoliu ipotetic crește cu 6%, iar indicele de referință cu 4%: diferența este de 2 puncte procentuale înaintea ajustării la risc.",
+      "Care este diferența?",
+      [
+        "2 puncte procentuale",
+        "50 de puncte procentuale",
+        "10%"
+      ],
+      0,
+      "6% − 4% = 2 puncte procentuale."
+    ],
+    "psych-fomo": [
+      "FOMO — teama de a rata o oportunitate",
+      "FOMO apare atunci când creșterea prețurilor sau rezultatele altor persoane creează senzația de urgență. Deciziile emoționale pot înlocui criteriile stabilite în prealabil. O oportunitate ratată nu este o pierdere.",
+      "Prețul crește brusc, însă criteriile ipotezei educaționale nu sunt îndeplinite. Creșterea singură nu confirmă ipoteza.",
+      "Ce reprezintă o tranzacție ratată?",
+      [
+        "O pierdere inevitabilă",
+        "O oportunitate nevalorificată, nu o pierdere efectivă",
+        "Necesitatea intrării imediate"
+      ],
+      1,
+      "Absența unei tranzacții nu generează o pierdere de tranzacționare."
+    ],
+    "psych-loss": [
+      "Aversiunea față de pierdere",
+      "Aversiunea față de pierdere este tendința de a resimți pierderile mai intens decât câștigurile comparabile. Aceasta poate îngreuna evaluarea obiectivă a informațiilor noi. Prețul de intrare nu determină singur prețul viitor.",
+      "O ipoteză educațională a fost invalidată, însă participantul vrea să aștepte revenirea la prețul anterior doar pentru că nu dorește să recunoască o greșeală.",
+      "Ce distorsiune cognitivă este ilustrată?",
+      [
+        "Diversificarea",
+        "Aversiunea față de pierdere",
+        "Reechilibrarea"
+      ],
+      1,
+      "Reticența de a recunoaște o pierdere poate îngreuna evaluarea ipotezei."
+    ],
+    "psych-revenge": [
+      "Tranzacționarea de răzbunare (Revenge Trading)",
+      "Tranzacționarea de răzbunare este dorința impulsivă de a recupera imediat o pierdere printr-o nouă tranzacție. Pierderile anterioare nu sporesc probabilitatea ca următoarea ipoteză să fie corectă. O pauză și revizuirea procesului pot separa emoțiile de evaluare.",
+      "După două pierderi simulate, un participant mărește următoarea poziție doar pentru a recupera rapid pierderile.",
+      "Ce motivează această decizie?",
+      [
+        "Informații noi verificate",
+        "O configurație grafică garantată",
+        "Dorința de a recupera pierderile"
+      ],
+      2,
+      "Pierderile anterioare nu confirmă singure o nouă ipoteză."
+    ],
+    "psych-overconfidence": [
+      "Încrederea excesivă în sine și hazardul",
+      "O serie de câștiguri poate genera încredere excesivă în sine. Un eșantion mic nu permite separarea fiabilă a competenței de hazard. Succesul în modul demonstrativ nu dovedește profitabilitatea viitoare.",
+      "Trei tranzacții simulate reușite consecutiv nu demonstrează robustețea unei strategii.",
+      "Ce se poate deduce din trei rezultate?",
+      [
+        "Doar rezultatul acestui eșantion mic",
+        "Succes garantat",
+        "Absența riscului"
+      ],
+      0,
+      "Evaluarea robusteții necesită mai multe date și teste."
+    ],
+    "psych-confirmation": [
+      "Prejudecata de confirmare",
+      "Prejudecata de confirmare este tendința de a căuta și interpreta dovezi în favoarea unei convingeri existente. O evaluare obiectivă ia în considerare și condițiile care ar putea infirma ipoteza.",
+      "A fost identificată o posibilă inversare, dar unele date o contrazic. Ignorarea acestor date conduce la o evaluare unilaterală.",
+      "Ce ajută la verificarea unei ipoteze?",
+      [
+        "Căutarea exclusivă a confirmărilor",
+        "Căutarea dovezilor favorabile și contradictorii",
+        "Ignorarea contradicțiilor"
+      ],
+      1,
+      "Dovezile contradictorii sunt și ele importante pentru evaluarea ipotezei."
+    ],
+    "psych-anchoring": [
+      "Efectul de ancorare",
+      "Efectul de ancorare desemnează orientarea excesivă după primul număr sau prima estimare observată. Un maxim anterior, prețul de intrare sau o prognoză pot deveni repere psihologice chiar dacă situația s-a schimbat.",
+      "Un activ costa anterior 100. Prețul actual de 50 nu reprezintă automat o oportunitate.",
+      "Ce dovedește un maxim anterior?",
+      [
+        "Revenirea obligatorie a prețului",
+        "Subevaluarea garantată",
+        "Doar un fapt istoric"
+      ],
+      2,
+      "Un preț istoric nu garantează valoarea viitoare."
+    ],
+    "psych-recency": [
+      "Prejudecata de recență",
+      "Prejudecata de recență acordă o pondere excesivă evenimentelor recente în raport cu informațiile mai ample. Câteva lumânări ascendente nu garantează continuarea creșterii. Scara și contextul sunt importante.",
+      "După trei lumânări verzi, un participant consideră inevitabilă continuarea creșterii.",
+      "În ce constă eroarea?",
+      [
+        "Utilizarea OHLC",
+        "Supraevaluarea observațiilor recente",
+        "Calcularea volumului"
+      ],
+      1,
+      "O succesiune scurtă nu garantează rezultatul următor."
+    ],
+    "psych-herd": [
+      "Comportamentul de turmă și presiunea socială",
+      "Validarea socială poate determina imitarea altor persoane fără o evaluare independentă. Popularitatea nu dovedește adevărul. Trebuie diferențiate observațiile, ipotezele și afirmațiile publicitare.",
+      "Numeroase persoane dintr-un chat promit profituri garantate. Numărul mesajelor nu reprezintă o dovadă de piață.",
+      "Ce dovedește popularitatea unei promisiuni?",
+      [
+        "Randamente garantate",
+        "Corectitudinea prognozei",
+        "Doar răspândirea convingerii"
+      ],
+      2,
+      "Popularitatea și credibilitatea sunt lucruri diferite."
+    ],
+    "psych-overtrade": [
+      "Tranzacționarea excesivă și oboseala",
+      "Overtrading înseamnă o activitate de tranzacționare excesivă în raport cu un proces stabilit anterior. Tranzacțiile frecvente măresc costurile totale, iar oboseala poate afecta atenția. Absența unui scenariu adecvat este acceptabilă.",
+      "Zece tranzacții suplimentare cu un comision de 2 unități fiecare generează costuri de 20 de unități, fără alte cheltuieli.",
+      "Care sunt comisioanele suplimentare?",
+      [
+        "20",
+        "2",
+        "200"
+      ],
+      0,
+      "10 × 2 = 20. Frecvența nu dovedește singură calitatea."
+    ],
+    "psych-process": [
+      "Disciplina și evaluarea procesului",
+      "Calitatea unei decizii și rezultatul aleatoriu sunt lucruri diferite. O decizie simulată bine fundamentată poate duce la pierdere, iar una slab fundamentată la câștig. Revizuirea procesului examinează respectarea regulilor, costurile și calitatea datelor.",
+      "Un participant încalcă planul educațional, dar obține un câștig. Un singur rezultat nu validează procesul.",
+      "Ce arată câștigul în acest caz?",
+      [
+        "Încălcarea regulilor ajută întotdeauna",
+        "Rezultatul observat, nu o dovadă a calității deciziei",
+        "Absența riscului"
+      ],
+      1,
+      "Un singur rezultat nu înlocuiește evaluarea procesului."
+    ],
+    "fund-macro": [
+      "Macroeconomie și PIB",
+      "Produsul intern brut (PIB) măsoară valoarea bunurilor și serviciilor finale produse într-o economie într-o anumită perioadă. PIB-ul real ține cont de variația prețurilor. Piețele reacționează la abaterile față de așteptări, nu doar la cifrele publicate.",
+      "PIB-ul real crește de la 100 la 103 unități ipotetice.",
+      "Care este creșterea reală?",
+      [
+        "3%",
+        "103%",
+        "0,3%"
+      ],
+      0,
+      "(103/100 − 1) × 100 = 3%."
+    ],
+    "fund-inflation": [
+      "Inflația și indicii prețurilor",
+      "Inflația reprezintă creșterea nivelului general al prețurilor. Un indice al prețurilor de consum urmărește modificarea costului unui coș de bunuri și servicii. Reducerea ratei inflației nu înseamnă scăderea prețurilor.",
+      "Indicele crește de la 120 la 126 într-un an.",
+      "Care este inflația anuală?",
+      [
+        "6%",
+        "5%",
+        "26%"
+      ],
+      1,
+      "(126/120 − 1) × 100 = 5%."
+    ],
+    "fund-rates": [
+      "Ratele dobânzilor și băncile centrale",
+      "Politica monetară influențează costurile finanțării, cererea și evaluarea activelor. În condiții neschimbate, un randament solicitat mai ridicat reduce valoarea prezentă a plăților viitoare fixe. Reacția pieței depinde și de așteptări.",
+      "O plată de 110 peste un an are astăzi o valoare de 100 la o rată de actualizare de 10%.",
+      "Ce se întâmplă cu valoarea prezentă la o rată de actualizare mai mare?",
+      [
+        "Crește întotdeauna",
+        "Rămâne neschimbată",
+        "Scade, celelalte condiții fiind egale"
+      ],
+      2,
+      "Valoarea prezentă = plata viitoare / (1 + rata)."
+    ],
+    "fund-news": [
+      "Calendarul economic și așteptările",
+      "Publicarea datelor privind ocuparea forței de muncă, inflația, PIB-ul și deciziile băncilor centrale poate modifica așteptările. Perioada de referință, momentul publicării, revizuirile datelor și abaterile față de consens sunt importante. Direcția reacției nu este garantată.",
+      "Se aștepta o inflație de 3%, dar cifra publicată este de 4%.",
+      "Care este abaterea față de așteptări?",
+      [
+        "1 punct procentual",
+        "4 puncte procentuale",
+        "7%"
+      ],
+      0,
+      "4% − 3% = 1 punct procentual."
+    ],
+    "fund-statements": [
+      "Trei situații financiare",
+      "Bilanțul prezintă activele, datoriile și capitalurile proprii la o anumită dată. Contul de profit și pierdere prezintă veniturile și cheltuielile unei perioade. Situația fluxurilor de numerar prezintă mișcările de numerar. Profitul și fluxul de numerar sunt diferite.",
+      "Active 500, datorii 300.",
+      "Care este valoarea capitalurilor proprii?",
+      [
+        "800",
+        "200",
+        "300"
+      ],
+      1,
+      "Active minus datorii = 200."
+    ],
+    "fund-margin": [
+      "Venituri, profit și marje",
+      "Veniturile din vânzări reflectă veniturile recunoscute contabil din activitatea de vânzare, iar profitul net este rezultatul după cheltuielile și impozitele recunoscute. Marja netă este profitul net împărțit la venituri. Comparațiile necesită perioade și reguli contabile comparabile.",
+      "Venituri 1 000; profit net 80.",
+      "Care este marja netă?",
+      [
+        "80%",
+        "0,8%",
+        "8%"
+      ],
+      2,
+      "80 / 1 000 × 100 = 8%."
+    ],
+    "fund-cashflow": [
+      "Fluxul de numerar și îndatorarea",
+      "Fluxul de numerar operațional reflectă mișcările de numerar din activitatea de exploatare. Fluxul de numerar liber simplificat este fluxul operațional minus cheltuielile de capital. Analiza datoriilor ia în considerare scadențele, ratele dobânzilor și capacitatea de a rambursa datoriile.",
+      "Flux de numerar operațional 120; cheltuieli de capital 50.",
+      "Care este FCF simplificat?",
+      [
+        "70",
+        "170",
+        "50"
+      ],
+      0,
+      "120 − 50 = 70."
+    ],
+    "fund-valuation": [
+      "Capitalizarea bursieră și P/E",
+      "Capitalizarea bursieră a acțiunilor este prețul acțiunii înmulțit cu numărul acțiunilor în circulație. P/E împarte capitalizarea la profitul atribuibil acționarilor ordinari pentru o perioadă comparabilă. La un profit nul sau negativ, P/E nu este de obicei relevant. Un P/E scăzut nu dovedește subevaluarea.",
+      "Preț 20, 100 de acțiuni, profit anual 200.",
+      "Care este P/E?",
+      [
+        "2",
+        "10",
+        "100"
+      ],
+      1,
+      "20 × 100 / 200 = 10."
+    ],
+    "fund-dcf": [
+      "Actualizare și evaluare",
+      "Metoda DCF estimează valoarea prezentă a fluxurilor de numerar viitoare așteptate cu ajutorul unei rate de actualizare. Rezultatul este sensibil la ipotezele privind creșterea, riscul și valoarea terminală. Nu stabilește unicul preț corect de piață.",
+      "Plată ipotetică de 121 peste doi ani, rată anuală de actualizare 10%.",
+      "Care este valoarea prezentă?",
+      [
+        "121",
+        "110",
+        "100"
+      ],
+      2,
+      "121 / 1,1² = 100."
+    ],
+    "fund-tokenomics": [
+      "Tokenomics și oferta de tokenuri",
+      "Tokenomics analizează emiterea, distribuția, utilitatea, stimulentele și deblocarea tokenurilor. Capitalizarea în circulație este prețul × oferta în circulație. FDV reprezintă evaluarea ipotetică a ofertei totale la prețul actual, nu o prognoză a intrărilor de bani. Unitățile interne SP și MV nu sunt active monetare.",
+      "Un token ipotetic costă 2; 100 sunt în circulație, iar oferta maximă este 500.",
+      "Care este capitalizarea în circulație?",
+      [
+        "200",
+        "1 000",
+        "500"
+      ],
+      0,
+      "2 × 100 = 200; FDV la oferta maximă = 1 000."
+    ],
+    "fund-dilution": [
+      "Diluarea și deblocarea tokenurilor",
+      "Creșterea numărului de unități poate reduce ponderea unui deținător existent dacă acesta nu cumpără suplimentar. Deblocarea nu implică neapărat vânzarea imediată, iar modificarea ofertei nu determină automat prețul. Trebuie verificate calendarul și condițiile emiterii.",
+      "Un deținător are 10 din 100 de unități. Sunt emise încă 100; numărul unităților sale rămâne neschimbat.",
+      "Care este noua sa pondere?",
+      [
+        "10%",
+        "5%",
+        "20%"
+      ],
+      1,
+      "10 / 200 × 100 = 5%."
+    ],
+    "fund-research": [
+      "Surse și ipoteze fundamentale",
+      "Sursele primare includ rapoartele emitenților, statisticile oficiale și documentele autorităților de reglementare. Verifică data, perioada de raportare, moneda, metoda, conflictele de interese și dovezile contradictorii. Analiza fundamentală și cea tehnică sunt metode diferite; niciuna nu garantează rezultate.",
+      "Pe rețelele sociale se promite creșterea profitului, însă rapoartele nu o confirmă.",
+      "Ce reprezintă un fapt verificabil?",
+      [
+        "Promisiunea autorului",
+        "Popularitatea postării",
+        "Date publicate pentru o perioadă determinată"
+      ],
+      2,
+      "Datele primare permit verificarea afirmațiilor; prognozele rămân ipoteze."
+    ],
+    "crypto-ledger": [
+      "Criptomonede și blockchain",
+      "O criptomonedă este un activ digital ale cărui reguli de transfer sunt definite printr-un protocol de rețea. Un blockchain este un registru de blocuri de date interconectate, ale cărui copii pot fi păstrate de noduri independente. Nu toate activele digitale sunt descentralizate.",
+      "Nodurile verifică un transfer conform regulilor rețelei.",
+      "Ce este un blockchain?",
+      [
+        "O parolă de bursă",
+        "Un registru de date interconectate",
+        "O garanție a creșterii prețurilor"
+      ],
+      1,
+      "Un blockchain stochează informații, nu promisiuni de randament."
+    ],
+    "crypto-bitcoin": [
+      "Bitcoin, hashuri criptografice și confirmări",
+      "Bitcoin utilizează hashuri criptografice pentru a conecta blocurile și semnături digitale pentru autorizarea cheltuirii fondurilor. Nodurile verifică regulile, iar minerii creează blocuri cu dovada muncii. Confirmările reduc riscul de reorganizare, dar nu oferă o garanție absolută.",
+      "O tranzacție inclusă într-un bloc primește prima confirmare.",
+      "Ce dovedește o semnătură digitală?",
+      [
+        "Autorizarea cu cheia corespunzătoare",
+        "Identitatea din pașaport",
+        "Profit garantat"
+      ],
+      0,
+      "Semnătura dovedește controlul cheii corespunzătoare, nu identitatea personală."
+    ],
+    "crypto-consensus": [
+      "Consens: Proof of Work și Proof of Stake",
+      "PoW utilizează muncă de calcul; PoS utilizează participația economică a validatorilor și regulile protocolului. Resursele, riscurile și finalitatea tranzacțiilor diferă. Stakingul poate implica perioade de blocare, modificări ale prețului și penalizări.",
+      "Bitcoin utilizează PoW; Ethereum utilizează PoS.",
+      "Ce înseamnă PoS?",
+      [
+        "Dobânzi garantate",
+        "Dovada muncii",
+        "Proof of Stake (dovada participației)"
+      ],
+      2,
+      "Proof of Stake utilizează participația economică și regulile de consens."
+    ],
+    "crypto-coins": [
+      "Monede, tokenuri și contracte inteligente",
+      "O monedă nativă aparține protocolului rețelei. Un token poate fi emis printr-un contract inteligent într-o rețea existentă. Contractele inteligente sunt programe cu reguli de executare; erorile de cod și drepturile administratorilor generează riscuri.",
+      "ETH este activul nativ al Ethereum; ERC-20 este un standard pentru tokenuri fungibile.",
+      "Ce este un contract inteligent?",
+      [
+        "Un program cu reguli de executare",
+        "Un depozit bancar",
+        "O asigurare împotriva pierderilor"
+      ],
+      0,
+      "Codul execută reguli, dar nu garantează siguranța lor."
+    ],
+    "crypto-wallet": [
+      "Portofel, adresă și cheie privată",
+      "Un portofel gestionează cheile, în loc să stocheze monedele sub formă de fișiere. O adresă publică servește la primirea fondurilor; o cheie privată autorizează semnăturile. O frază de recuperare poate restabili cheile în numeroase portofele. Nu o comunica niciodată altor persoane.",
+      "Un presupus angajat al serviciului de asistență solicită fraza de recuperare. Acest lucru este periculos.",
+      "Ce nu trebuie comunicat nici măcar serviciului de asistență?",
+      [
+        "Adresa publică de primire",
+        "Cheia privată sau fraza de recuperare",
+        "Denumirea rețelei"
+      ],
+      1,
+      "Cine deține cheile secrete poate controla fondurile."
+    ],
+    "crypto-custody": [
+      "Custodie prin intermediar și autocustodie",
+      "În cazul autocustodiei, utilizatorul răspunde de chei și copiile de siguranță. În cazul custodiei prin intermediar, acesta gestionează cheile, ceea ce introduce riscuri suplimentare de atacuri informatice, insolvență sau blocare. Portofelele hardware reduc anumite riscuri, dar nu previn toate erorile.",
+      "Un sold pe o bursă nu înseamnă că utilizatorul controlează cheile private ale bursei.",
+      "Ce risc suplimentar apare în cazul custodiei prin intermediar?",
+      [
+        "Rambursare garantată",
+        "Absența riscului",
+        "Riscul intermediarului"
+      ],
+      2,
+      "Accesul depinde de intermediar."
+    ],
+    "crypto-transfer": [
+      "Rețele, comisioane și transferuri",
+      "Același simbol bursier poate exista pe rețele diferite. Adresa, rețeaua, activul și, după caz, memo/tag trebuie să corespundă datelor destinatarului. Comisioanele depind de regulile protocolului și de congestionarea rețelei. Transferurile eronate sunt adesea ireversibile.",
+      "Denumirile identice ale tokenurilor nu înseamnă că rețelele sunt compatibile.",
+      "Ce trebuie verificat înaintea unui transfer?",
+      [
+        "Doar prețul",
+        "Rețeaua, adresa, activul și datele necesare",
+        "Doar sigla"
+      ],
+      1,
+      "Toate datele transferului trebuie să corespundă; erorile pot fi ireversibile."
+    ],
+    "crypto-stable": [
+      "Stablecoins și pierderea parității",
+      "Un stablecoin urmărește să mențină un preț raportat la o valoare de referință. Mecanismele includ rezerve, garanții și reguli algoritmice. Sunt posibile pierderea parității și probleme de răscumpărare, lichiditate sau contraparte.",
+      "Un token ipotetic cu valoare țintă de 1 este tranzacționat la 0,90.",
+      "Ce s-a întâmplat?",
+      [
+        "O abatere de 10% față de valoarea de referință",
+        "Randament garantat de 10%",
+        "Prețul nu se poate schimba"
+      ],
+      0,
+      "Prețul s-a abătut cu 10%; paritatea nu este o garanție."
+    ],
+    "crypto-exchange": [
+      "CEX, DEX și piețe spot",
+      "O bursă centralizată (CEX) gestionează de regulă conturile și ordinele. O bursă descentralizată (DEX) utilizează un protocol și contracte inteligente. Spot desemnează schimbul activului propriu-zis, spre deosebire de instrumentele derivate. Costurile, lichiditatea și riscurile diferă.",
+      "Un schimb pe o DEX poate avea loc printr-un fond de lichiditate.",
+      "Ce caracterizează o DEX?",
+      [
+        "Comisioane întotdeauna nule",
+        "Preț întotdeauna garantat",
+        "Executare printr-un protocol descentralizat"
+      ],
+      2,
+      "O DEX utilizează un protocol; riscurile de executare și de cod persistă."
+    ],
+    "crypto-defi": [
+      "DeFi, fonduri de lichiditate și randamente",
+      "DeFi cuprinde aplicații financiare bazate pe blockchain, precum schimbul și creditarea. Furnizorii de lichiditate sunt expuși modificării componenței fondului, riscurilor contractuale și pierderilor față de simpla deținere a activelor. APY este un randament anual estimat cu dobândă compusă, nu o rată garantată.",
+      "Un APY ridicat promovat în reclame poate depinde de stimulente temporare.",
+      "Ce înseamnă un APY ridicat?",
+      [
+        "Plăți garantate",
+        "Randament anual estimat în anumite ipoteze",
+        "Absența riscului"
+      ],
+      1,
+      "Estimările depind de rate și condiții; rezultatele reale pot diferi."
+    ],
+    "crypto-explorer": [
+      "Exploratoare de blocuri și transparență",
+      "Exploratoarele afișează înregistrări accesibile ale rețelei, inclusiv tranzacții, blocuri, stări și adrese. Hashul unei tranzacții este un identificator, nu o cheie secretă. Rețelele publice sunt adesea pseudonime, dar activitatea adreselor poate fi asociată unor persoane. Un explorator nu dovedește credibilitatea unui proiect.",
+      "Un hash permite găsirea unei tranzacții în rețeaua corespunzătoare.",
+      "Ce permite hashul unei tranzacții?",
+      [
+        "Găsirea datelor accesibile ale tranzacției",
+        "Dezvăluirea cheii private",
+        "Previzionarea prețurilor viitoare"
+      ],
+      0,
+      "Hashul identifică o înregistrare, nu o cheie secretă."
+    ],
+    "crypto-security": [
+      "Fraude și securitate digitală",
+      "Amenințările obișnuite includ phishingul, aplicațiile false, promisiunile de randamente garantate, serviciile false de asistență și permisiunile periculoase ale contractelor inteligente. Verifică sursele oficiale, nu introduce niciodată fraze secrete pe site-uri necunoscute și nu semna tranzacții pe care nu le înțelegi. Studiul în academie nu necesită un portofel real sau o depunere.",
+      "Un site necunoscut promite dublarea fondurilor după conectarea portofelului.",
+      "Care este un semnal de alarmă?",
+      [
+        "Un text educațional",
+        "Absența unei depuneri obligatorii",
+        "Dublare garantată pe un site necunoscut"
+      ],
+      2,
+      "Randamentele garantate și solicitările de acces la portofel sunt semnale serioase de alarmă."
+    ]
+  },
+  "ui": {
+    "ui": [
+      "Light of the Sun Crypto Academy",
+      "Modulul 2 · Fundamentele piețelor financiare",
+      "Curs introductiv gratuit · 12 lecții",
+      "Finalizat",
+      "Lecție",
+      "Exemplu",
+      "Verifică-ți cunoștințele",
+      "Corect!",
+      "Încearcă din nou.",
+      "Înapoi",
+      "Înainte",
+      "Toate lecțiile sunt finalizate!",
+      "Progresul este salvat în cont. Nu se acordă SP.",
+      "Cursul este disponibil în limba română."
+    ],
+    "extra": [
+      "Modul educațional",
+      "Modulul 3 · Gestionarea riscului",
+      "Curs gratuit",
+      "Calculator educațional · cumpărare fără levier",
+      "Capital ipotetic",
+      "Buget de risc, %",
+      "Preț de intrare",
+      "Stop",
+      "Țintă",
+      "Cost de intrare pe unitate",
+      "Cost de ieșire pe unitate",
+      "Buget de pierdere",
+      "Unități întregi",
+      "Pierdere planificată",
+      "Rezultat potențial",
+      "Câștig / risc",
+      "Capital utilizat",
+      "Introdu valori valide: stop sub intrare, țintă peste intrare.",
+      "Calcul ipotetic: un stop nu garantează prețul de executare. Nu este o recomandare de tranzacționare.",
+      "Declin al capitalului, %",
+      "Creștere necesară pentru recuperare",
+      "Declinul trebuie să fie de la 0% până la mai puțin de 100%."
+    ],
+    "capitalWords": [
+      "Modulul 4 · Gestionarea capitalului",
+      "Deschide cursul",
+      "Închide cursul",
+      "Dobândă compusă · scenariu ipotetic",
+      "Capital inițial",
+      "Rată pe perioadă, %",
+      "Număr de perioade",
+      "Valoare finală",
+      "Modificarea capitalului",
+      "Randament nominal, %",
+      "Inflație, %",
+      "Randament real",
+      "Ponderea activului A, %",
+      "Randamentul A, %",
+      "Randamentul B, %",
+      "Randamentul portofoliului",
+      "Verifică valorile introduse",
+      "Calculele educaționale nu sunt prognoze ale randamentului.",
+      "Canal oficial Telegram"
+    ],
+    "psychWords": [
+      "Modulul 5 · Psihologia tranzacționării",
+      "Listă de verificare pentru decizii educaționale",
+      "Pot explica ipoteza și criteriile de verificare.",
+      "Am luat în considerare dovezile împotriva ipotezei mele.",
+      "Înțeleg pierderile și costurile posibile.",
+      "Nu încerc să recuperez pierderile sau să copiez tranzacțiile altora.",
+      "Pot renunța la o tranzacție fără senzația de urgență.",
+      "Sunt concentrat și nu acționez sub influența oboselii.",
+      "Verificat",
+      "Toate punctele au fost verificate. Acesta nu este un semnal de tranzacționare sau o garanție.",
+      "Punctele nebifate sunt un motiv de a revizui scenariul educațional.",
+      "Resetează lista"
+    ],
+    "fundWords": [
+      "Modulul 6 · Analiză fundamentală",
+      "Evaluarea educațională a unei companii",
+      "Prețul acțiunii",
+      "Numărul acțiunilor în circulație",
+      "Profit net anual atribuibil acționarilor ordinari",
+      "Venituri anuale",
+      "Capitalizare bursieră",
+      "P/E",
+      "Marjă netă, %",
+      "Tokenomics · token ipotetic",
+      "Prețul tokenului",
+      "Ofertă în circulație",
+      "Ofertă maximă",
+      "Capitalizare în circulație",
+      "FDV",
+      "Pondere în circulație, %",
+      "Actualizare",
+      "Plată viitoare",
+      "Rată pe perioadă, %",
+      "Număr de perioade",
+      "Valoare prezentă",
+      "Nicio valoare validă",
+      "Calculele ipotetice nu sunt evaluări ale activelor reale și nici recomandări."
+    ],
+    "cryptoWords": [
+      "Modulul 1 · Fundamentele criptomonedelor",
+      "Materiale suplimentare",
+      "Cum funcționează Bitcoin",
+      "Securitatea Ethereum",
+      "Avertismente privind fraudele cu criptomonede"
+    ],
+    "progressWords": [
+      "Progresul este salvat în cont. Progresul vizitatorilor rămâne în acest browser. Pentru a obține un certificat, răspunde la întrebări după autentificare.",
+      "Se sincronizează…",
+      "Sincronizarea a eșuat. Încearcă din nou",
+      "Salvat în cont",
+      "Progresul vizitatorului"
+    ],
+    "exam": [
+      "Examen final",
+      "Finalizează toate cele 64 de lecții pentru a debloca examenul.",
+      "Începe examenul",
+      "Întrebare",
+      "Înapoi",
+      "Înainte",
+      "Introdu prenumele și numele exact așa cum trebuie să apară pe certificat.",
+      "Prenume și nume",
+      "Trimite pentru evaluare",
+      "Autentifică-te pentru a susține examenul și a primi certificatul.",
+      "Examen nepromovat",
+      "Examen promovat",
+      "Certificat de absolvire a cursului",
+      "Salvează / imprimă PDF",
+      "Repetă examenul",
+      "Se încarcă…",
+      "Conexiunea la server a eșuat. Încearcă din nou.",
+      "64 de întrebări · prag de promovare 52/64 · gratuit · fără limită de timp. Examen educațional cu acces la materiale, nu acreditare supravegheată.",
+      "Răspunsuri corecte",
+      "Certificatul a fost deja emis",
+      "Numărul certificatului",
+      "Data emiterii",
+      "Certificat intern al academiei, nu licență profesională sau acreditare. Numele este furnizat de cursant.",
+      "Verifică prenumele și numele înainte de emitere – acestea vor fi salvate pe certificat.",
+      "Răspuns înregistrat",
+      "Închide examenul"
+    ]
+  }
+}
