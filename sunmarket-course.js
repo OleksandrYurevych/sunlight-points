@@ -1326,9 +1326,451 @@ const capitalRaw=[
   ]
  ]
 ];
+const psychologyRaw=[
+ [
+  "psych-fomo",
+  [
+   [
+    "FOMO — страх упустить возможность",
+    "FOMO возникает, когда рост цены или чужие результаты создают ощущение срочности. Эмоциональное решение может подменить заранее определённые критерии. Пропущенная возможность не является убытком.",
+    "Цена резко выросла, а условия учебной гипотезы не выполнены. Сам факт роста не подтверждает гипотезу.",
+    "Что означает пропущенная сделка?",
+    [
+     "Обязательный убыток",
+     "Не реализованная возможность, а не фактический убыток",
+     "Необходимость немедленно открыть позицию"
+    ],
+    1,
+    "Отсутствие сделки не создаёт торгового убытка."
+   ],
+   [
+    "FOMO — страх втратити можливість",
+    "FOMO виникає, коли зростання ціни або чужі результати створюють відчуття терміновості. Емоційне рішення може підмінити заздалегідь визначені критерії. Пропущена можливість не є збитком.",
+    "Ціна різко зросла, але умови навчальної гіпотези не виконано. Саме зростання не підтверджує гіпотезу.",
+    "Що означає пропущена угода?",
+    [
+     "Обов’язковий збиток",
+     "Нереалізована можливість, а не фактичний збиток",
+     "Необхідність негайно відкрити позицію"
+    ],
+    1,
+    "Відсутність угоди не створює торгового збитку."
+   ],
+   [
+    "FOMO — fear of missing out",
+    "FOMO occurs when rising prices or other people's results create urgency. Emotional decisions may replace predefined criteria. A missed opportunity is not a loss.",
+    "Price rises sharply but the educational hypothesis criteria are unmet. The rise alone does not confirm the hypothesis.",
+    "What is a missed trade?",
+    [
+     "An unavoidable loss",
+     "An unrealized opportunity, not an actual loss",
+     "A requirement to enter immediately"
+    ],
+    1,
+    "Not making a trade does not create a trading loss."
+   ]
+  ]
+ ],
+ [
+  "psych-loss",
+  [
+   [
+    "Неприятие потерь",
+    "Неприятие потерь — тенденция воспринимать потерю сильнее сопоставимого выигрыша. Это может мешать объективной оценке новой информации. Цена входа сама по себе не определяет будущую цену.",
+    "Учебная гипотеза опровергнута, но участник хочет дождаться прежней цены лишь потому, что не желает признать ошибку.",
+    "Как называется это искажение?",
+    [
+     "Диверсификация",
+     "Неприятие потерь",
+     "Ребалансировка"
+    ],
+    1,
+    "Нежелание признать потерю может мешать оценке гипотезы."
+   ],
+   [
+    "Неприйняття втрат",
+    "Неприйняття втрат — тенденція сприймати втрату сильніше за порівнянний виграш. Це може заважати об’єктивній оцінці нової інформації. Ціна входу сама по собі не визначає майбутню ціну.",
+    "Навчальну гіпотезу спростовано, але учасник хоче дочекатися попередньої ціни лише через небажання визнати помилку.",
+    "Як називається це викривлення?",
+    [
+     "Диверсифікація",
+     "Неприйняття втрат",
+     "Ребалансування"
+    ],
+    1,
+    "Небажання визнати втрату може заважати оцінці гіпотези."
+   ],
+   [
+    "Loss aversion",
+    "Loss aversion is the tendency to experience losses more strongly than comparable gains. It may interfere with objective evaluation of new information. Entry price alone does not determine future price.",
+    "An educational hypothesis is invalidated, but a participant wants to wait for the previous price solely to avoid admitting a mistake.",
+    "What bias is illustrated?",
+    [
+     "Diversification",
+     "Loss aversion",
+     "Rebalancing"
+    ],
+    1,
+    "Reluctance to acknowledge a loss can interfere with evaluating a hypothesis."
+   ]
+  ]
+ ],
+ [
+  "psych-revenge",
+  [
+   [
+    "Торговля из мести",
+    "Revenge trading — импульсивное стремление немедленно компенсировать потерю новой сделкой. Размер прошлой потери не делает следующую гипотезу более вероятной. Пауза и разбор процесса помогают отделить эмоцию от решения.",
+    "После двух учебных убытков участник увеличивает размер следующей позиции только ради быстрого восстановления.",
+    "Что определяет такое решение?",
+    [
+     "Новая проверенная информация",
+     "Гарантированная закономерность",
+     "Стремление отыграться"
+    ],
+    2,
+    "Прошлые потери сами по себе не подтверждают новую гипотезу."
+   ],
+   [
+    "Торгівля з помсти",
+    "Revenge trading — імпульсивне прагнення негайно компенсувати втрату новою угодою. Розмір минулої втрати не робить наступну гіпотезу ймовірнішою. Пауза й аналіз процесу допомагають відокремити емоцію від рішення.",
+    "Після двох навчальних збитків учасник збільшує розмір наступної позиції лише заради швидкого відновлення.",
+    "Що визначає таке рішення?",
+    [
+     "Нова перевірена інформація",
+     "Гарантована закономірність",
+     "Прагнення відігратися"
+    ],
+    2,
+    "Минулі втрати самі по собі не підтверджують нову гіпотезу."
+   ],
+   [
+    "Revenge trading",
+    "Revenge trading is the impulsive urge to recover a loss immediately through another trade. Past losses do not make the next hypothesis more probable. A pause and process review can separate emotion from judgment.",
+    "After two simulated losses a participant increases the next position solely to recover quickly.",
+    "What drives this decision?",
+    [
+     "New verified information",
+     "A guaranteed pattern",
+     "The urge to win losses back"
+    ],
+    2,
+    "Past losses alone do not validate a new hypothesis."
+   ]
+  ]
+ ],
+ [
+  "psych-overconfidence",
+  [
+   [
+    "Самоуверенность и случайность",
+    "Серия успешных результатов может породить чрезмерную уверенность. Маленькая выборка не позволяет надёжно отделить навык от случайности. Успех в деморежиме не подтверждает будущую прибыль.",
+    "Три удачных учебных сделки подряд не доказывают устойчивость стратегии.",
+    "Что можно заключить из трёх результатов?",
+    [
+     "Только результат этой небольшой выборки",
+     "Гарантию успеха",
+     "Отсутствие риска"
+    ],
+    0,
+    "Для оценки устойчивости нужны дополнительные данные и проверка."
+   ],
+   [
+    "Самовпевненість і випадковість",
+    "Серія успішних результатів може породити надмірну впевненість. Мала вибірка не дає надійно відокремити навичку від випадковості. Успіх у деморежимі не підтверджує майбутній прибуток.",
+    "Три вдалі навчальні угоди поспіль не доводять стійкість стратегії.",
+    "Що можна виснувати з трьох результатів?",
+    [
+     "Лише результат цієї малої вибірки",
+     "Гарантію успіху",
+     "Відсутність ризику"
+    ],
+    0,
+    "Для оцінки стійкості потрібні додаткові дані та перевірка."
+   ],
+   [
+    "Overconfidence and randomness",
+    "A winning streak can create overconfidence. Small samples cannot reliably separate skill from chance. Demo success does not establish future profitability.",
+    "Three successful simulated trades in a row do not demonstrate strategy robustness.",
+    "What can three outcomes establish?",
+    [
+     "Only the result of this small sample",
+     "Guaranteed success",
+     "Absence of risk"
+    ],
+    0,
+    "Assessing robustness requires more data and testing."
+   ]
+  ]
+ ],
+ [
+  "psych-confirmation",
+  [
+   [
+    "Предвзятость подтверждения",
+    "Confirmation bias — склонность искать и интерпретировать сведения в пользу уже принятого мнения. Объективная проверка включает условия, которые способны опровергнуть гипотезу.",
+    "На графике выделен возможный разворот, но часть признаков ему противоречит. Игнорирование этих признаков делает оценку односторонней.",
+    "Что помогает проверить гипотезу?",
+    [
+     "Только поиск подтверждений",
+     "Поиск подтверждающих и опровергающих данных",
+     "Игнорирование противоречий"
+    ],
+    1,
+    "Противоречащая информация так же важна для оценки гипотезы."
+   ],
+   [
+    "Упередження підтвердження",
+    "Confirmation bias — схильність шукати й тлумачити відомості на користь уже прийнятої думки. Об’єктивна перевірка включає умови, здатні спростувати гіпотезу.",
+    "На графіку виділено можливий розворот, але частина ознак йому суперечить. Ігнорування цих ознак робить оцінку однобічною.",
+    "Що допомагає перевірити гіпотезу?",
+    [
+     "Лише пошук підтверджень",
+     "Пошук підтверджувальних і спростовувальних даних",
+     "Ігнорування суперечностей"
+    ],
+    1,
+    "Суперечлива інформація також важлива для оцінки гіпотези."
+   ],
+   [
+    "Confirmation bias",
+    "Confirmation bias is the tendency to seek and interpret evidence in favor of an existing belief. Objective evaluation includes conditions that could invalidate the hypothesis.",
+    "A possible reversal is highlighted, but some evidence contradicts it. Ignoring that evidence makes the assessment one-sided.",
+    "What helps test a hypothesis?",
+    [
+     "Seeking only confirmation",
+     "Seeking both supporting and contradictory evidence",
+     "Ignoring contradictions"
+    ],
+    1,
+    "Contradictory evidence is also important when evaluating a hypothesis."
+   ]
+  ]
+ ],
+ [
+  "psych-anchoring",
+  [
+   [
+    "Эффект якоря",
+    "Якорение — чрезмерная зависимость от первой замеченной цифры или оценки. Прошлый максимум, цена входа или прогноз могут стать психологическим ориентиром, даже когда условия изменились.",
+    "Актив когда-то стоил 100. Это не означает, что текущая цена 50 автоматически является выгодной.",
+    "Что доказывает прошлый максимум?",
+    [
+     "Обязательное возвращение цены",
+     "Гарантированную недооценку",
+     "Только исторический факт"
+    ],
+    2,
+    "Историческая цена не является гарантией будущей стоимости."
+   ],
+   [
+    "Ефект якоря",
+    "Якоріння — надмірна залежність від першої поміченої цифри чи оцінки. Минулий максимум, ціна входу або прогноз можуть стати психологічним орієнтиром, навіть якщо умови змінилися.",
+    "Актив колись коштував 100. Це не означає, що поточна ціна 50 автоматично є вигідною.",
+    "Що доводить минулий максимум?",
+    [
+     "Обов’язкове повернення ціни",
+     "Гарантовану недооцінку",
+     "Лише історичний факт"
+    ],
+    2,
+    "Історична ціна не гарантує майбутню вартість."
+   ],
+   [
+    "Anchoring",
+    "Anchoring is excessive reliance on the first observed number or estimate. A prior high, entry price or forecast can become a psychological reference even after conditions change.",
+    "An asset once cost 100. A current price of 50 is not automatically a bargain.",
+    "What does a prior high establish?",
+    [
+     "A mandatory price recovery",
+     "Guaranteed undervaluation",
+     "Only a historical fact"
+    ],
+    2,
+    "Historical price does not guarantee future value."
+   ]
+  ]
+ ],
+ [
+  "psych-recency",
+  [
+   [
+    "Эффект недавности",
+    "Эффект недавности — переоценка последних событий относительно более широкой информации. Несколько растущих свечей не гарантируют продолжение роста. При анализе важны масштаб и контекст.",
+    "После трёх зелёных свечей участник считает любой последующий рост неизбежным.",
+    "В чём ошибка?",
+    [
+     "В использовании OHLC",
+     "В переоценке недавних наблюдений",
+     "В расчёте объёма"
+    ],
+    1,
+    "Короткая последовательность не гарантирует следующий исход."
+   ],
+   [
+    "Ефект недавності",
+    "Ефект недавності — переоцінка останніх подій порівняно з ширшою інформацією. Кілька висхідних свічок не гарантують продовження зростання. Важливі масштаб і контекст.",
+    "Після трьох зелених свічок учасник вважає подальше зростання неминучим.",
+    "У чому помилка?",
+    [
+     "У використанні OHLC",
+     "У переоцінці недавніх спостережень",
+     "У розрахунку обсягу"
+    ],
+    1,
+    "Коротка послідовність не гарантує наступний результат."
+   ],
+   [
+    "Recency bias",
+    "Recency bias overweights recent events relative to broader information. Several rising candles do not guarantee continued gains. Scale and context matter.",
+    "After three green candles a participant believes further gains are inevitable.",
+    "What is the error?",
+    [
+     "Using OHLC",
+     "Overweighting recent observations",
+     "Calculating volume"
+    ],
+    1,
+    "A short sequence does not guarantee the next outcome."
+   ]
+  ]
+ ],
+ [
+  "psych-herd",
+  [
+   [
+    "Стадное поведение и социальное давление",
+    "Социальное доказательство может побуждать повторять чужие действия без самостоятельной проверки. Популярность мнения не подтверждает его истинность. Необходимо различать наблюдения, предположения и рекламные обещания.",
+    "В чате многие обещают гарантированный рост. Количество сообщений не является рыночным доказательством.",
+    "Что подтверждает популярность обещания?",
+    [
+     "Гарантию доходности",
+     "Достоверность прогноза",
+     "Лишь распространённость мнения"
+    ],
+    2,
+    "Популярность мнения и достоверность — разные вещи."
+   ],
+   [
+    "Стадна поведінка та соціальний тиск",
+    "Соціальне підтвердження може спонукати повторювати чужі дії без самостійної перевірки. Популярність думки не підтверджує її істинність. Треба розрізняти спостереження, припущення й рекламні обіцянки.",
+    "У чаті багато людей обіцяють гарантоване зростання. Кількість повідомлень не є ринковим доказом.",
+    "Що підтверджує популярність обіцянки?",
+    [
+     "Гарантію дохідності",
+     "Достовірність прогнозу",
+     "Лише поширеність думки"
+    ],
+    2,
+    "Популярність думки й достовірність — різні речі."
+   ],
+   [
+    "Herd behavior and social pressure",
+    "Social proof can encourage copying others without independent evaluation. Popularity does not establish truth. Distinguish observations, assumptions and promotional claims.",
+    "Many people in a chat promise guaranteed gains. Message volume is not market evidence.",
+    "What does the popularity of a promise establish?",
+    [
+     "Guaranteed returns",
+     "Forecast accuracy",
+     "Only how widespread the belief is"
+    ],
+    2,
+    "Popularity and reliability are different concepts."
+   ]
+  ]
+ ],
+ [
+  "psych-overtrade",
+  [
+   [
+    "Чрезмерная торговля и усталость",
+    "Overtrading — избыточное количество действий относительно заранее определённого процесса. Частые сделки увеличивают суммарные издержки, а усталость может ухудшать внимание. Отсутствие подходящего сценария допустимо.",
+    "Десять дополнительных сделок с комиссией 2 единицы каждая создают 20 единиц издержек без учёта других затрат.",
+    "Каковы дополнительные комиссии?",
+    [
+     "20",
+     "2",
+     "200"
+    ],
+    0,
+    "10 × 2 = 20. Частота сама по себе не доказывает качество."
+   ],
+   [
+    "Надмірна торгівля та втома",
+    "Overtrading — надмірна кількість дій відносно заздалегідь визначеного процесу. Часті угоди збільшують витрати, а втома може погіршувати увагу. Відсутність відповідного сценарію допустима.",
+    "Десять додаткових угод із комісією 2 одиниці кожна створюють 20 одиниць витрат.",
+    "Які додаткові комісії?",
+    [
+     "20",
+     "2",
+     "200"
+    ],
+    0,
+    "10 × 2 = 20. Частота сама по собі не доводить якість."
+   ],
+   [
+    "Overtrading and fatigue",
+    "Overtrading means excessive activity relative to a predefined process. Frequent trades increase cumulative costs; fatigue can impair attention. Having no suitable scenario is acceptable.",
+    "Ten additional trades with fees of 2 units each create 20 units of costs, excluding other expenses.",
+    "What are the extra fees?",
+    [
+     "20",
+     "2",
+     "200"
+    ],
+    0,
+    "10 × 2 = 20. Frequency alone does not establish quality."
+   ]
+  ]
+ ],
+ [
+  "psych-process",
+  [
+   [
+    "Дисциплина и оценка процесса",
+    "Качество решения и случайный результат отличаются. Обоснованное учебное решение может закончиться потерей, а необоснованное — прибылью. Анализ процесса проверяет выполнение правил, учёт издержек и корректность исходных данных.",
+    "Участник нарушил собственный учебный план, но получил прибыль. Один результат не подтверждает качество процесса.",
+    "Что показывает прибыль в этом случае?",
+    [
+     "Что нарушение правил всегда полезно",
+     "Результат наблюдения, а не доказательство качества решения",
+     "Что риск отсутствует"
+    ],
+    1,
+    "Результат отдельной сделки не заменяет оценку процесса."
+   ],
+   [
+    "Дисципліна та оцінка процесу",
+    "Якість рішення й випадковий результат відрізняються. Обґрунтоване навчальне рішення може завершитися втратою, а необґрунтоване — прибутком. Аналіз процесу перевіряє виконання правил, витрати та коректність даних.",
+    "Учасник порушив власний навчальний план, але отримав прибуток. Один результат не підтверджує якість процесу.",
+    "Що показує прибуток у цьому разі?",
+    [
+     "Що порушення правил завжди корисне",
+     "Результат спостереження, а не доказ якості рішення",
+     "Що ризик відсутній"
+    ],
+    1,
+    "Результат окремої угоди не замінює оцінку процесу."
+   ],
+   [
+    "Discipline and process evaluation",
+    "Decision quality and random outcomes differ. A well-reasoned simulated decision can lose, while a poorly reasoned one can win. Process review checks rule adherence, costs and data quality.",
+    "A participant violates their educational plan but makes a profit. One outcome does not validate the process.",
+    "What does the profit establish in this case?",
+    [
+     "Breaking rules is always useful",
+     "An observed outcome, not proof of decision quality",
+     "Risk is absent"
+    ],
+    1,
+    "A single outcome cannot replace process evaluation."
+   ]
+  ]
+ ]
+];
 const languages=['ru','uk','en'];
-const modules=Object.freeze(['foundations','risk','capital']);
-function lessons(lang,module='foundations'){const i=languages.includes(lang)?languages.indexOf(lang):2;return (module==='risk'?riskRaw:module==='capital'?capitalRaw:module==='all'?[...raw,...riskRaw,...capitalRaw]:raw).map(([id,translations])=>{const [title,theory,example,question,options,correct,explanation]=translations[i];return {id,title,theory,example,question,options,correct,explanation};});}
+const modules=Object.freeze(['foundations','risk','capital','psychology']);
+function lessons(lang,module='foundations'){const i=languages.includes(lang)?languages.indexOf(lang):2;return (module==='risk'?riskRaw:module==='capital'?capitalRaw:module==='psychology'?psychologyRaw:module==='all'?[...raw,...riskRaw,...capitalRaw,...psychologyRaw]:raw).map(([id,translations])=>{const [title,theory,example,question,options,correct,explanation]=translations[i];return {id,title,theory,example,question,options,correct,explanation};});}
 function checkAnswer(id,choice,lang){const l=lessons(lang,'all').find(l=>l.id===id);return l&&Number.isInteger(choice)&&choice>=0&&choice<l.options.length?{correct:choice===l.correct,answer:l.correct,explanation:l.explanation}:null;}
 // Hypothetical cash-only long position, no leverage. Costs are estimated per unit.
 function riskCalc({capital,riskPercent,entry,stop,target,entryCost=0,exitCost=0}={}){
