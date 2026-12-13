@@ -199,4 +199,21 @@ check(engine.recentPatterns(feedPatterns,feedBars,ms,7*ms,1).length===2,'one can
 check(engine.recentPatterns([],feedBars,ms,7*ms).length===0,'empty feed');
 check(engine.recentPatterns(feedPatterns,feedBars,0,7*ms).length===0,'invalid interval');
 
+
+const studyBars=Array.from({length:10},(_,i)=>({time:i*ms}));
+const studyCandidate={id:'dt',start:1,end:4,points:[{i:1},{i:4}],kind:'chart',confirmed:false};
+const studyConfirmed={...studyCandidate,end:8,confirmed:true,breakout:{direction:'down'}};
+const studyKey=engine.formationKey(studyCandidate,studyBars);
+check(studyKey===engine.formationKey(studyConfirmed,studyBars),'stable learning key at breakout');
+const pinned=engine.selectLearningPattern([studyCandidate,studyConfirmed],studyBars,ms,10*ms,studyKey);
+check(pinned.current===studyConfirmed&&pinned.selected===studyKey,'pinned pattern survives confirmation');
+check(pinned.list.length===1&&pinned.recent.length===1,'candidate and breakout deduplicate');
+check(engine.selectLearningPattern([studyCandidate],studyBars,ms,10*ms).current===null,'auto does not show stale pattern');
+check(engine.selectLearningPattern([studyCandidate],studyBars,ms,10*ms,studyKey).current===studyCandidate,'explicit older pin stays visible');
+check(engine.selectLearningPattern([],studyBars,ms,10*ms,studyKey).selected==='','missing pin returns to auto');
+const newStudy={id:'hammer',start:9,end:9,points:[{i:9}],kind:'candle'};
+check(engine.selectLearningPattern([studyConfirmed,newStudy],studyBars,ms,10*ms).current===newStudy,'auto selects latest closed formation');
+check(engine.selectLearningPattern([studyConfirmed,newStudy],studyBars,ms,10*ms,studyKey).current===studyConfirmed,'pin not interrupted by new formation');
+check(engine.selectLearningPattern([studyConfirmed,newStudy],studyBars,ms,9*ms).current===studyConfirmed,'open candle excluded');
+
 console.log('PASS: '+checks+' scanner integrity checks');
