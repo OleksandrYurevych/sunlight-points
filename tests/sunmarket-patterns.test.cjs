@@ -74,4 +74,33 @@ for(let k=0;k<200;k++){
  check(zones.length<=6&&zones.every(z=>z.touches>=2&&z.first<z.last&&Number.isFinite(z.price)&&(z.type==='support'?z.price<last:z.price>last)),'valid levels '+k);
 }
 
+
+const partial=fixture().slice(0,17),firstScan=engine.scan(partial,ms,now);
+let journal=engine.mergeHistory([],firstScan,partial,ms,now);
+const candidate=journal.find(z=>z.id==='dt'&&!z.confirmed);
+check(!!candidate,'candidate in journal');
+journal=engine.mergeHistory(journal,engine.scan(fixture(),ms,now),fixture(),ms,now+1);
+const confirmed=journal.find(z=>z.key===candidate.key);
+check(confirmed.confirmed&&confirmed.firstSeen===now&&confirmed.breakout.direction==='down','candidate upgrades without duplicate');
+check(journal.filter(z=>z.key===candidate.key).length===1,'one record per formation');
+const sameJournal=engine.mergeHistory(journal,engine.scan(fixture(),ms,now),fixture(),ms,now+2);
+check(same(journal,sameJournal),'repeated scan idempotent');
+const older=engine.mergeHistory(journal,firstScan,partial,ms,now+3);
+check(older.find(z=>z.key===candidate.key).confirmed,'confirmed state not downgraded');
+check(engine.mergeHistory(journal,[],[],ms,now,3).length===3,'journal capped');
+const secondInterval=engine.mergeHistory(journal,engine.scan(fixture(),ms,now),fixture(),ms*5,now);
+check(secondInterval.some(z=>z.intervalMs===ms*5)&&secondInterval.some(z=>z.intervalMs===ms),'timeframes separate');
+const single=[{time:0,o:100,c:110,h:110,l:100,v:10}];
+check(engine.scan(single,ms,now).some(p=>p.id==='marub'&&p.fit?.score===100),'marubozu geometry');
+const interpolated=[104,102,100,105,110,115,120,116,112,109,107.64,109,111,113,114,112,109,106,104.28,106,109,112,115];
+const harmonic=interpolated.map((p,i)=>({time:i*ms,o:p,h:p+.01,l:p-.01,c:p,v:10}));
+check(engine.scan(harmonic,ms,now).some(p=>p.id==='gartley'&&p.fit&&Object.keys(p.fit.metrics).length===4),'Gartley ratios');
+const covered=new Set();
+for(let k=0;k<200;k++){
+ const x=bars(60),found=engine.scan(x,ms,now);
+ for(const p of found)if(p.fit)covered.add(p.id);
+ check(found.every(p=>p.fit===null||(Number.isInteger(p.fit.score)&&p.fit.score>=0&&p.fit.score<=100&&Object.values(p.fit.metrics).every(v=>Number.isInteger(v)&&v>=0&&v<=100))),'expanded bounded score '+k);
+}
+console.log('Scored model IDs seen in random fixtures: '+covered.size);
+
 console.log('PASS: '+checks+' scanner integrity checks');
