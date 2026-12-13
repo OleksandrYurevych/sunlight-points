@@ -19,7 +19,7 @@ check(JSON.stringify(api.lessons('fr'))===JSON.stringify(base),'English fallback
 check(api.checkAnswer('unknown',0,'en')===null,'unknown lesson');
 
 const risk=api.lessons('en','risk'),all=api.lessons('en','all');
-check(risk.length===10&&all.length===22&&new Set(all.map(l=>l.id)).size===22,'module counts');
+check(risk.length===10&&all.length===30&&new Set(all.map(l=>l.id)).size===30,'module counts');
 for(const lang of api.languages){const lessons=api.lessons(lang,'risk');check(lessons.map(l=>l.id).join(',')===risk.map(l=>l.id).join(','),'risk localization');
  for(const l of lessons){check(['title','theory','example','question','explanation'].every(k=>typeof l[k]==='string'&&l[k].length>0),'risk content');check(l.options.length===3&&new Set(l.options).size===3,'risk options');check(l.correct===risk.find(b=>b.id===l.id).correct,'translation answer');for(let i=0;i<3;i++)check(api.checkAnswer(l.id,i,lang).correct===(i===l.correct),'risk scoring');}}
 const sample={capital:10000,riskPercent:.5,entry:100,stop:95,target:110};
@@ -33,4 +33,19 @@ check(api.riskCalc({...sample,riskPercent:0})===null,'zero budget');
 check(api.recovery(20)===25&&api.recovery(50)===100&&api.recovery(100)===null,'recovery formula');
 for(let i=1;i<=300;i++){const capital=1000+i*53,entry=30+i*.4,stop=entry*.92,target=entry*1.2,riskPercent=.1+i/100,entryCost=.2,exitCost=.3;const v=api.riskCalc({capital,entry,stop,target,riskPercent,entryCost,exitCost});check(v.quantity>=0&&Number.isInteger(v.quantity)&&v.plannedLoss<=v.budget+1e-8&&v.capitalUsed<=capital+1e-8,'bounded position '+i);}
 
-console.log('PASS: '+checks+' course and risk checks');
+
+const capitalLessons=api.lessons('en','capital');
+check(capitalLessons.length===8&&api.modules.join(',')==='foundations,risk,capital','capital module');
+for(const lang of api.languages){const ls=api.lessons(lang,'capital');check(ls.map(l=>l.id).join(',')===capitalLessons.map(l=>l.id).join(','),'capital localization');
+ for(const l of ls){check(['title','theory','example','question','explanation'].every(k=>typeof l[k]==='string'&&l[k].length>0),'capital content');check(l.options.length===3&&new Set(l.options).size===3,'capital choices');check(l.correct===capitalLessons.find(b=>b.id===l.id).correct,'capital translation answer');for(let i=0;i<3;i++)check(api.checkAnswer(l.id,i,lang).correct===(i===l.correct),'capital scoring');}}
+check(Math.abs(api.compound({capital:1000,rate:10,periods:2}).value-1210)<1e-8,'compound example');
+check(api.compound({capital:1000,rate:-100,periods:1}).value===0,'total loss');
+check(api.compound({capital:1000,rate:-101,periods:1})===null,'invalid return');
+check(api.compound({capital:1000,rate:10,periods:1.5})===null,'invalid periods');
+check(Math.abs(api.realReturn(8,5)-2.857142857142857)<1e-8,'real return');
+check(api.realReturn(8,-100)===null,'invalid inflation');
+check(api.portfolioReturn([{weight:60,rate:10},{weight:40,rate:-5}])===4,'weighted return');
+check(api.portfolioReturn([{weight:60,rate:10},{weight:30,rate:-5}])===null,'invalid weights');
+for(let i=0;i<=100;i++){const w=i,r=api.portfolioReturn([{weight:w,rate:10},{weight:100-w,rate:-5}]);check(Math.abs(r-(.15*w-5))<1e-8,'weighted interpolation '+i);}
+
+console.log('PASS: '+checks+' course checks');
