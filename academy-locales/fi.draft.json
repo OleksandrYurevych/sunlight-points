@@ -1,0 +1,420 @@
+{
+  "lessons": {
+    "market": [
+      "Mikä on markkina?",
+      "Markkinat yhdistävät ostajat ja myyjät. Kauppa toteutuu, kun heidän ehtonsa kohtaavat. Osakkeet edustavat omistusosuuksia, joukkovelkakirjat velkaa, ja valuuttaparit vertaavat kahta valuuttaa. SunPoint Marketsin SP ja MV ovat sisäisiä opetusyksiköitä, eivät rahavaroja.",
+      "Noteeraus 4 SP/MV tarkoittaa 4 SP:tä yhdestä MV:stä. Kolme MV:tä maksaa 12 SP:tä ennen kuluja.",
+      "Mitä 4 SP/MV tarkoittaa?",
+      [
+        "4 SP:tä yhdestä MV:stä",
+        "4 MV:tä yhdestä SP:stä",
+        "Taattu 4 %:n tuotto"
+      ],
+      0,
+      "Noteeraus ilmaisee perusyksikön hinnan noteerausvaluutan yksikköinä."
+    ],
+    "orders": [
+      "Toimeksiannot ja toteutus",
+      "Markkinatoimeksianto pyrkii välittömään toteutukseen saatavilla olevilla hinnoilla ilman hintatakuuta. Rajahintatoimeksianto asettaa korkeimman ostohinnan tai alimman myyntihinnan, mutta ei takaa toteutusta. Stop-toimeksianto aktivoituu laukaisutason saavuttamisen jälkeen; toteutus riippuu toimeksiannon tyypistä.",
+      "Ostoraja 10 estää ostamisen hintaan 11, mutta hinnalla 10 ei välttämättä ole myyjiä.",
+      "Mitä ostorajatoimeksianto rajoittaa?",
+      [
+        "Toteutusaikaa",
+        "Korkeinta ostohintaa",
+        "Tulevaa voittoa"
+      ],
+      1,
+      "Raja määrää hyväksyttävän hinnan mutta ei takaa toteutusta."
+    ],
+    "liquidity": [
+      "Likviditeetti, spread ja hintaliukuma",
+      "Likviditeetti kuvaa mahdollisuutta käydä kauppaa omaisuuserällä vaikuttamatta merkittävästi sen hintaan. Bid on paras saatavilla oleva ostotarjous ja ask paras myyntitarjous. Spread on ask miinus bid. Hintaliukuma (slippage) on odotetun ja toteutuneen hinnan ero.",
+      "Bid 9,90 ja ask 10,10 antavat spreadiksi 0,20. Suuri toimeksianto voi toteutua useilla hinnoilla.",
+      "Mikä on spread hintojen 9,90 ja 10,10 välillä?",
+      [
+        "0,20",
+        "20",
+        "10"
+      ],
+      0,
+      "Spread = ask − bid = 0,20."
+    ],
+    "ohlc": [
+      "Japanilaiset kynttilät: OHLC",
+      "Kynttilä näyttää neljä hintaa jaksolta: O — avaus, H — korkein, L — alin, C — päätös. Runko yhdistää avaus- ja päätöshinnan; varjot näyttävät ääriarvot. Kun C > O, kynttilä on nouseva, ja kun C < O, laskeva. Värit riippuvat asetuksista.",
+      "O=100, H=112, L=96, C=108: runko 8, ylävarjo 4, alavarjo 4.",
+      "Mikä on korkein hinta?",
+      [
+        "108",
+        "100",
+        "112"
+      ],
+      2,
+      "H on jakson korkein hinta."
+    ],
+    "timeframes": [
+      "Aikavälit ja kynttilän sulkeutuminen",
+      "Aikaväli määrää kynttilän keston: 1m on minuutti, 1h tunti. Pidemmät aikavälit yhdistävät kauppoja ja peittävät osan pienemmistä liikkeistä. Avoin kynttilä voi muuttaa muotoaan eikä vahvista kuviota lopullisesti. Puuttuvia kauppoja ei saa korvata keksityillä hinnoilla.",
+      "Tuntikynttilä voi sisältää monia erilaisia minuuttiliikkeitä.",
+      "Mikä voi muuttua ennen kynttilän sulkeutumista?",
+      [
+        "Vain nimi",
+        "Korkein, alin ja alustava päätöshinta",
+        "Ei mikään"
+      ],
+      1,
+      "H:n, L:n ja C:n lopulliset arvot selviävät vasta jakson päättyessä."
+    ],
+    "trend": [
+      "Trendi ja markkinarakenne",
+      "Nousutrendiä kuvaavat usein korkeammat huiput ja pohjat, laskutrendiä matalammat huiput ja pohjat. Sivuttaismarkkinalla ei ole pysyvää suuntaa. Trendi riippuu tarkastelun mittakaavasta eikä välttämättä jatku.",
+      "Huiput 105, 110, 115 ja pohjat 98, 103, 108 osoittavat nousevaa rakennetta.",
+      "Mikä luonnehtii nousevaa rakennetta?",
+      [
+        "Matalammat huiput ja pohjat",
+        "Samat hinnat",
+        "Korkeammat huiput ja pohjat"
+      ],
+      2,
+      "Nousevien ääriarvojen sarja kuvaa nousevaa rakennetta."
+    ],
+    "levels": [
+      "Tuki ja vastus",
+      "Tuki on alue, jolla laskeva hinta on aiemmin kohdannut kysyntää; vastus on alue, jolla nouseva hinta on kohdannut tarjontaa. Ne ovat havaittuja alueita, eivät läpäisemättömiä esteitä. Väärät läpimurrot ovat mahdollisia. Roolit voivat vaihtua läpimurron jälkeen, mutta se on epävarmaa.",
+      "Toistuvat nousureaktiot 100:n tuntumassa voivat viitata tukialueeseen.",
+      "Takaako tuki suunnanmuutoksen?",
+      [
+        "Kyllä, aina",
+        "Ei",
+        "Vain vihreällä kynttilällä"
+      ],
+      1,
+      "Taso on havainto, ei tulevan liikkeen takuu."
+    ],
+    "volume": [
+      "Kaupankäyntivolyymi",
+      "Volyymi mittaa vaihdettua määrää jaksolla, vaihto puolestaan sen arvoa. Suurempi volyymi voi kertoa aktiivisuudesta, mutta ei yksin määrää hinnan suuntaa. Demomarkkinamme SP-volyymi kuvaa sisäisiä kauppoja, ei maailman pörssien volyymia.",
+      "Kynttilän volyymi 150 ja vertailukeskiarvo 100 antavat suhteelliseksi volyymiksi 1,5×.",
+      "Mitä suhteellinen volyymi 1,5× tarkoittaa?",
+      [
+        "Hinnan on noustava",
+        "Volyymi on 50 % vertailukeskiarvoa suurempi",
+        "Tuotto on 150 %"
+      ],
+      1,
+      "150 / 100 = 1,5; vertailu koskee aktiivisuutta, ei tulevia hintoja."
+    ],
+    "indicators": [
+      "Indikaattorit ja niiden rajoitukset",
+      "SMA ja EMA tasoittavat hintoja; RSI mittaa suhteellista momenttia asteikolla 0–100; MACD vertailee kahta EMA:ta; ATR mittaa volatiliteettia; Bollingerin nauhat näyttävät tilastollisen vaihteluvälin. Indikaattorit käyttävät historiallisia tietoja ja voivat viivästyä. Liian vähillä kynttilöillä laskelmat eivät ole määriteltyjä.",
+      "Yli 70:n RSI:tä pidetään perinteisesti yliostettuna, mutta vahva trendi voi pysyä alueella.",
+      "Mitä ATR mittaa?",
+      [
+        "Trendin tulevaa suuntaa",
+        "Kaupankäyntivolyymia",
+        "Volatiliteettia"
+      ],
+      2,
+      "ATR mittaa keskimääräistä todellista vaihteluväliä, ei suuntaa."
+    ],
+    "patterns": [
+      "Kaaviokuviot ja vahvistus",
+      "Kaaviokuvio on hinnan kehityksessä toistuva muoto. Asiayhteys, aikaväli ja vahvistuskriteerit ovat tärkeitä: mahdollinen geometrinen muoto ei ole vahvistettu läpimurto. Samankaltaisuuspisteet kuvaavat muotoa, eivät onnistumistodennäköisyyttä. Myös vahvistettu läpimurto voi epäonnistua.",
+      "Kaksoishuipussa voi olla kaksi samankaltaista huippua, mutta kaulalinjan läpimurto vahvistuu vasta asianmukaisella kynttilän sulkeutumisella.",
+      "Mitä kuvion 95 %:n samankaltaisuus tarkoittaa?",
+      [
+        "95 %:n voiton todennäköisyyttä",
+        "Geometristen kriteerien arviointia",
+        "Taattua suunnanmuutosta"
+      ],
+      1,
+      "Geometrinen samankaltaisuus ei ole tilastollinen tuoton todennäköisyys."
+    ],
+    "returns": [
+      "Hintamuutokset ja kaupankäyntikulut",
+      "Prosenttimuutos = (loppuhinta − alkuhinta) / alkuhinta × 100 %. Kaupan tulos riippuu myös määrästä, maksuista ja hintaliukumasta. Samansuuruiset prosentuaaliset voitot ja tappiot eivät kumoa toisiaan.",
+      "100 nousee 20 % arvoon 120 ja laskee sitten 20 % arvoon 96: nettotappio 4 %.",
+      "Mikä on tulos muutosten +20 % ja −20 % jälkeen?",
+      [
+        "0 %",
+        "−4 %",
+        "+4 %"
+      ],
+      1,
+      "1,20 × 0,80 = 0,96 alkuperäisestä arvosta."
+    ],
+    "demo": [
+      "Demomarkkinat ja hypoteesien testaus",
+      "Demomarkkinat mahdollistavat havainnoinnin ilman oikean rahan kauppoja. Simulaatiot eroavat todellisista markkinoista likviditeetin, osallistujien, kulujen ja toteutuksen osalta. Hypoteesien testaus edellyttää ennakkoon määriteltyjä sääntöjä ja aineistoa, jota ei käytetty niiden laatimiseen.",
+      "Havainnoi kuvion muutosta ennen kynttilän sulkeutumista ja sen jälkeen ja vertaa kuvioatlakseen.",
+      "Mitä onnistunut demotulos osoittaa?",
+      [
+        "Taattua todellista voittoa",
+        "Hypoteesin olevan aina oikea",
+        "Vain kyseisen opetushavainnon tuloksen"
+      ],
+      2,
+      "Simulaatio tukee oppimista mutta ei todista tulevaa tuottoa."
+    ],
+    "risk-budget": [
+      "Riski ja tappiobudjetti",
+      "Riski on epäedullisen lopputuloksen mahdollisuus, mukaan lukien koko position menetys. Riskibudjetti määrittää suunnitellun tappion ennen kauppaa. Riskiprosentti on opetuksen parametri, ei yleispätevä sääntö.",
+      "Kuvitteellisella 10 000:n pääomalla ja 0,5 %:n budjetilla suunniteltu tappio on 50.",
+      "Mikä on tappiobudjetti?",
+      [
+        "500",
+        "50",
+        "5"
+      ],
+      1,
+      "10 000 × 0,005 = 50."
+    ],
+    "risk-stop": [
+      "Stop-loss ja hypoteesin kumoutuminen",
+      "Stop määrittää poistumisehdon hinnan liikkuessa hypoteesia vastaan. Stop-market ei takaa toteutushintaa; stop-limit voi jäädä toteutumatta. Hinta-aukot ja vähäinen likviditeetti voivat kasvattaa tappioita.",
+      "Kuvitteellinen pitkä positio hintaan 100, stop 95: suunniteltu hintariski 5 yksikköä kohti ennen kuluja.",
+      "Takaako stop täsmälleen 5:n tappion?",
+      [
+        "Kyllä",
+        "Vain yöllä",
+        "Ei"
+      ],
+      2,
+      "Todellinen toteutushinta voi poiketa stop-tasosta."
+    ],
+    "risk-position": [
+      "Position koko",
+      "Suunniteltu positiokoko lasketaan jakamalla tappiobudjetti yksikkökohtaisella riskillä, arvioidut kulut mukaan lukien. Kuvitteellista ostoa ilman vipua rajoittaa käytettävissä oleva pääoma. Pyöristäminen alaspäin pienentää suunniteltua riskiä.",
+      "Budjetti 50, aloitushinta 100, stop 95, kulut 0: 50 / 5 = 10 yksikköä.",
+      "Kuinka monta yksikköä esimerkissä voidaan ostaa?",
+      [
+        "10",
+        "50",
+        "500"
+      ],
+      0,
+      "50 / (100 − 95) = 10."
+    ],
+    "risk-reward": [
+      "Riski ja mahdollinen voitto (R)",
+      "R on alkuperäisen suunnitellun riskin yksikkö. Mahdollisen nettovoiton suhde suunniteltuun tappioon vertailee tavoitteen ja stopin etäisyyksiä kulut huomioiden. Suhde ei yksin huomioi lopputulosten todennäköisyyksiä.",
+      "Aloitus 100, stop 95, tavoite 110, ei kuluja: riski 5, voitto 10, suhde 2:1.",
+      "Mikä on voiton ja riskin suhde?",
+      [
+        "1:2",
+        "2:1",
+        "10:1"
+      ],
+      1,
+      "10 / 5 = 2. Suuri suhde ei takaa kannattavuutta."
+    ],
+    "risk-expectancy": [
+      "Odotusarvo",
+      "Odotusarvo on keskimääräinen lopputulos oletetuilla todennäköisyyksillä ja tulosten suuruuksilla. Kahden tuloksen mallissa E = p × W − (1 − p) × L, jossa W ja L ovat keskimääräinen nettovoitto ja nettotappio. Otoksista saadut arviot voivat olla epävakaita.",
+      "40 %:n mahdollisuus 2R:n voittoon ja 60 %:n mahdollisuus 1R:n tappioon antavat E = 0,2R ennen lisäkuluja.",
+      "Mikä on odotusarvo esimerkissä?",
+      [
+        "−0,2R",
+        "0",
+        "0,2R"
+      ],
+      2,
+      "0,4 × 2 − 0,6 × 1 = 0,2R."
+    ],
+    "risk-drawdown": [
+      "Pääoman lasku (Drawdown)",
+      "Drawdown mittaa pääoman laskua edellisestä huipusta. Palautuminen vaatii tappiota suuremman prosentuaalisen nousun: laskulla d tarvittava nousu on d/(1−d).",
+      "Pääoma laskee 10 000:sta 8 000:een: lasku 20 %, palautumiseen vaaditaan 25 %:n nousu.",
+      "Mikä nousu korvaa 20 %:n tappion?",
+      [
+        "25 %",
+        "20 %",
+        "10 %"
+      ],
+      0,
+      "2 000 / 8 000 = 25 %."
+    ],
+    "risk-leverage": [
+      "Velkavipu ja pakkolikvidointi",
+      "Vipu kasvattaa markkina-altistusta suhteessa omaan pääomaan. Se voimistaa voittoja ja tappioita; vakuusvaatimukset voivat pakottaa sulkemaan position. Joillakin tuotteilla tappiot voivat ylittää sijoitetun pääoman.",
+      "Altistuksella 5 000 ja pääomalla 1 000 hinnan 10 %:n lasku merkitsee 500:n tappiota ennen kuluja.",
+      "Kuinka suuri osuus pääomasta menetetään?",
+      [
+        "10 %",
+        "50 %",
+        "5 %"
+      ],
+      1,
+      "500 / 1 000 = 50 %. Yksinkertaistettu esimerkki ei ole likvidointimalli."
+    ],
+    "risk-correlation": [
+      "Kokonaisriski ja korrelaatio",
+      "Useita positioita ei voida arvioida vain niiden lukumäärän perusteella. Omaisuuserät voivat liikkua yhdessä, erityisesti stressitilanteissa. Suunnitellut tappiot voidaan laskea yhteen skenaariona, mutta ei taattuna ylärajana.",
+      "Kolme positiota, joiden tappiobudjetti on 100 kullekin, voivat hinta-aukoissa menettää samanaikaisesti 300 tai enemmän.",
+      "Takaavatko kolme eri omaisuuserää riippumattomat riskit?",
+      [
+        "Kyllä",
+        "Vain matalilla hinnoilla",
+        "Ei"
+      ],
+      2,
+      "Korrelaatiot muuttuvat ja yhteiset tekijät voivat vaikuttaa moniin omaisuuseriin."
+    ],
+    "risk-streak": [
+      "Tappiosarjat ja pääoman ehtymisen riski",
+      "Positiivisesta odotusarvosta huolimatta voi esiintyä tappiosarjoja. Kun nykyisestä pääomasta menetetään vakio-osuus f, n yhtä suuren suhteellisen tappion jälkeen jäljellä on (1−f)^n alkuperäisestä pääomasta. Malli ei huomioi hinta-aukkoja tai maksuja.",
+      "Viiden kuvitteellisen 2 %:n tappion jälkeen jäljellä on 0,98⁵ ≈ 90,39 % alkuperäisestä pääomasta.",
+      "Kuinka paljon pääomaa jää suunnilleen?",
+      [
+        "90,39 %",
+        "98 %",
+        "50 %"
+      ],
+      0,
+      "0,98⁵ ≈ 0,9039."
+    ],
+    "risk-plan": [
+      "Riskisuunnitelma ja stressiskenaariot",
+      "Opetussuunnitelma kirjaa hypoteesin, hyväksyttävän tappion, poistumisehdot, arvioidut kulut ja epäedulliset toteutusskenaariot. Stressitestit tarkastelevat suurempia epäedullisia liikkeitä takaamatta turvallisuutta. Demotuloksia ei voida siirtää automaattisesti todelliseen kaupankäyntiin.",
+      "Aloituksen 100 jälkeen stop 95 toteutuu hinnalla 90 hinta-aukon vuoksi: yksikkökohtainen hintatappio kaksinkertaistuu.",
+      "Mitä skenaario osoittaa?",
+      [
+        "Stop toteutuu aina hinnalla 95",
+        "Todellinen tappio voi ylittää suunnitellun",
+        "Hinnan on palattava"
+      ],
+      1,
+      "100 − 90 = 10 suunnitellun 5:n sijaan."
+    ],
+    "capital-allocation": [
+      "Pääoman allokointi",
+      "Pääoma jaetaan omaisuuserien, likvidien reservien ja muiden tavoitteiden kesken. Position paino on sen arvo jaettuna salkun kokonaisarvolla. Allokointi riippuu aikahorisontista, velvoitteista ja kyvystä sietää tappioita.",
+      "Kuvitteellisessa 10 000 yksikön salkussa 2 000:n position paino on 20 %.",
+      "Mikä on position paino?",
+      [
+        "2 %",
+        "20 %",
+        "50 %"
+      ],
+      1,
+      "2 000 / 10 000 × 100 = 20 %."
+    ],
+    "capital-diversification": [
+      "Hajauttaminen ja keskittyminen",
+      "Hajauttaminen jakaa altistuksen eri riskilähteisiin. Monet saman alan omaisuuserät eivät välttämättä ole riippumattomia. Keskittyminen kasvattaa yhden position vaikutusta; hajauttaminen ei poista tappioita.",
+      "Viisi samasta yrityksestä riippuvaista omaisuuserää voi silti tarkoittaa keskittymistä.",
+      "Mikä on tärkeää hajauttamisessa?",
+      [
+        "Vain nimien määrä",
+        "Vain omaisuuserien hinnat",
+        "Erilaiset riskilähteet"
+      ],
+      2,
+      "Eri nimet eivät takaa riippumattomia riskejä."
+    ],
+    "capital-compound": [
+      "Korkoa korolle",
+      "Uudelleensijoittaminen joka jaksolla muuttaa seuraavan jakson laskentapohjaa. Vakiokorolla r ja n jaksolla tulos on C × (1+r)^n. Tämä on matemaattinen skenaario, ei tuottoennuste; todelliset korot vaihtelevat.",
+      "1 000 kuvitteellisella 10 %:n jaksokorolla kasvaa kahdessa jaksossa 1 210:een.",
+      "Mikä on loppuarvo?",
+      [
+        "1 200",
+        "1 210",
+        "2 000"
+      ],
+      1,
+      "1 000 × 1,1² = 1 210."
+    ],
+    "capital-return": [
+      "Salkun tuotto",
+      "Ilman ulkoisia talletuksia ja nostoja salkun jakson tuotto on omaisuuserien alkuperäisten painojen ja niitä vastaavien tuottojen tulojen summa. Rahavirrat edellyttävät muita mittaustapoja, kuten TWR tai MWR.",
+      "60 % salkusta nousee 10 % ja 40 % laskee 5 %: tuotto 4 %.",
+      "Mikä on tuotto esimerkissä?",
+      [
+        "4 %",
+        "5 %",
+        "15 %"
+      ],
+      0,
+      "0,6 × 10 % + 0,4 × (−5 %) = 4 %."
+    ],
+    "capital-rebalance": [
+      "Salkun tasapainottaminen",
+      "Hintamuutokset muuttavat salkun painoja. Tasapainottaminen palauttaa valitun allokaation ja voi aiheuttaa kuluja ja veroseuraamuksia. Tavoitepainot ja tiheys eivät ole yleispäteviä.",
+      "Omaisuuserä A muodostaa 70 yksikköä sadasta tavoitteen ollessa 60 %. Ilman kuluja 10 yksikköä on jaettava uudelleen.",
+      "Mitä tasapainottaminen tarkoittaa?",
+      [
+        "Taattua voittoa",
+        "Jokaisen position kaksinkertaistamista",
+        "Tavoitepainojen palauttamista"
+      ],
+      2,
+      "Tasapainottaminen palauttaa allokaation muttei takaa tuottoa."
+    ],
+    "capital-inflation": [
+      "Nimellinen ja reaalinen tuotto",
+      "Nimellinen tuotto mittaa summan muutosta, reaalinen tuotto ostovoiman muutosta. Tarkka kaava on (1 + nimellistuotto) / (1 + inflaatio) − 1.",
+      "8 %:n nimellistuotto 5 %:n inflaatiolla vastaa noin 2,86 %:n reaalikasvua.",
+      "Mikä on reaalituotto?",
+      [
+        "13 %",
+        "Noin 2,86 %",
+        "8 %"
+      ],
+      1,
+      "1,08 / 1,05 − 1 ≈ 0,02857."
+    ],
+    "capital-reserve": [
+      "Reservit ja pääoman säilyttäminen",
+      "Reservit auttavat täyttämään velvoitteet ilman omaisuuserien myyntiä epäedullisena ajankohtana. Likviditeetti, aikahorisontti ja mahdolliset tappiot arvioidaan erikseen. Välttämättömiin menoihin tarkoitetulla rahalla ja opetuspääomalla on eri tarkoitukset.",
+      "Tuleva maksu 1 000 ja käytettävissä olevat reservit 600 jättävät 400:n vajauksen.",
+      "Mitä esimerkki osoittaa?",
+      [
+        "400:n likviditeettivajeen",
+        "Taattua 600:n tappiota",
+        "1 000:n voittoa"
+      ],
+      0,
+      "1 000 − 600 = 400: likviditeettivaje."
+    ],
+    "capital-benchmark": [
+      "Tulokset ja vertailuindeksit",
+      "Vertailu sopivaan indeksiin edellyttää samaa ajanjaksoa, valuuttaa, vertailukelpoisia kuluja ja riskierojen huomioimista. Absoluuttinen voitto ei osoita tehokasta pääoman käyttöä. Lyhyen aikavälin arviot voivat olla epäluotettavia.",
+      "Kuvitteellinen salkku nousee 6 % ja vertailuindeksi 4 %: ero on 2 prosenttiyksikköä ennen riskikorjausta.",
+      "Mikä on ero?",
+      [
+        "2 prosenttiyksikköä",
+        "50 prosenttiyksikköä",
+        "10 %"
+      ],
+      0,
+      "6 % − 4 % = 2 prosenttiyksikköä."
+    ],
+    "psych-fomo": [
+      "FOMO: pelko tilaisuuden menettämisestä",
+      "FOMO syntyy, kun hinnannousu tai muiden tulokset luovat kiireen tunteen. Tunnepohjaiset päätökset voivat syrjäyttää ennalta asetetut kriteerit. Menetetty tilaisuus ei ole taloudellinen tappio.",
+      "Hinta nousee nopeasti, mutta opetushypoteesin kriteerit eivät täyty. Nousu ei yksin vahvista hypoteesia.",
+      "Mitä toteutumaton kauppa tarkoittaa?",
+      [
+        "Väistämätöntä tappiota",
+        "Käyttämätöntä tilaisuutta, ei todellista tappiota",
+        "Tarvetta aloittaa kauppa heti"
+      ],
+      1,
+      "Ilman kauppaa ei synny kaupankäyntitappiota."
+    ],
+    "psych-loss": [
+      "Tappionkarttaminen",
+      "Tappionkarttaminen on taipumus kokea tappiot voimakkaammin kuin vastaavat voitot. Se voi vaikeuttaa uuden tiedon objektiivista arviointia. Aloitushinta ei yksin määrää tulevaa hintaa.",
+      "Opetushypoteesi on kumoutunut, mutta osallistuja odottaa vanhan hinnan palaamista vain välttääkseen virheen myöntämisen.",
+      "Mitä kognitiivista vinoumaa esimerkki kuvaa?",
+      [
+        "Hajauttamista",
+        "Tappionkarttamista",
+        "Tasapainottamista"
+      ],
+      1,
+      "Haluttomuus myöntää tappio voi vaikeuttaa hypoteesin arviointia."
+    ]
+  }
+}
