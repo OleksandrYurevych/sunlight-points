@@ -1,0 +1,420 @@
+{
+  "lessons": {
+    "market": [
+      "O que é um mercado?",
+      "Os mercados aproximam compradores e vendedores. Uma transação ocorre quando as suas condições coincidem. As ações representam participações no capital, as obrigações representam dívida e os pares cambiais comparam duas moedas. SP e MV no SunPoint Markets são unidades educativas internas, não ativos monetários.",
+      "Uma cotação de 4 SP/MV significa 4 SP por um MV. Três MV custam 12 SP antes das comissões.",
+      "O que significa 4 SP/MV?",
+      [
+        "4 SP por um MV",
+        "4 MV por um SP",
+        "Rentabilidade garantida de 4%"
+      ],
+      0,
+      "A cotação exprime o preço de uma unidade base em unidades da moeda de cotação."
+    ],
+    "orders": [
+      "Ordens e execução",
+      "Uma ordem de mercado procura execução imediata aos preços disponíveis, sem garantia de preço. Uma ordem limitada estabelece o preço máximo de compra ou mínimo de venda; a execução não é garantida. Uma ordem stop é ativada quando se atinge o nível de ativação; a execução depende do tipo de ordem.",
+      "Um limite de compra de 10 impede a compra a 11, mas pode não haver vendedores a 10.",
+      "O que limita uma ordem limitada de compra?",
+      [
+        "O tempo de execução",
+        "O preço máximo de compra",
+        "O lucro futuro"
+      ],
+      1,
+      "O limite determina o preço aceitável, mas não garante a execução."
+    ],
+    "liquidity": [
+      "Liquidez, spread e derrapagem de preço",
+      "A liquidez é a possibilidade de negociar um ativo sem afetar significativamente o seu preço. Bid é a melhor oferta de compra disponível e ask a melhor oferta de venda. O spread é ask menos bid. A derrapagem de preço (slippage) é a diferença entre o preço esperado e o preço efetivo de execução.",
+      "Bid de 9,90 e ask de 10,10 resultam num spread de 0,20. Uma ordem de grande dimensão pode ser executada a vários preços.",
+      "Qual é o spread entre 9,90 e 10,10?",
+      [
+        "0,20",
+        "20",
+        "10"
+      ],
+      0,
+      "Spread = ask − bid = 0,20."
+    ],
+    "ohlc": [
+      "Velas japonesas: OHLC",
+      "Uma vela apresenta quatro preços de um período: O, abertura; H, máximo; L, mínimo; C, fecho. O corpo liga a abertura ao fecho e as sombras mostram os extremos. Se C for superior a O, a vela é de alta; se for inferior, é de baixa. As cores dependem das definições.",
+      "O=100, H=112, L=96, C=108: corpo 8, sombra superior 4, sombra inferior 4.",
+      "Qual dos preços corresponde ao máximo?",
+      [
+        "108",
+        "100",
+        "112"
+      ],
+      2,
+      "H é o preço mais elevado do período."
+    ],
+    "timeframes": [
+      "Intervalos temporais e fecho da vela",
+      "O intervalo temporal determina a duração de uma vela: 1m significa um minuto e 1h uma hora. Intervalos maiores agregam transações e ocultam parte dos movimentos menores. Uma vela aberta pode mudar de forma e não confirma definitivamente um padrão. As transações em falta não devem ser substituídas por preços inventados.",
+      "Uma vela horária pode incluir muitos movimentos distintos de um minuto.",
+      "O que pode mudar antes do fecho da vela?",
+      [
+        "Apenas o seu nome",
+        "O máximo, o mínimo e o preço de fecho provisório",
+        "Nada"
+      ],
+      1,
+      "Os valores definitivos de H, L e C só são conhecidos no final do período."
+    ],
+    "trend": [
+      "Tendência e estrutura do mercado",
+      "Uma tendência de alta é frequentemente descrita por máximos e mínimos crescentes, e uma de baixa por máximos e mínimos decrescentes. Uma fase lateral não tem uma direção persistente. A tendência depende da escala de observação e não tem necessariamente de continuar.",
+      "Os máximos 105, 110, 115 e os mínimos 98, 103, 108 ilustram uma estrutura de alta.",
+      "O que caracteriza uma estrutura de alta?",
+      [
+        "Máximos e mínimos decrescentes",
+        "Preços idênticos",
+        "Máximos e mínimos crescentes"
+      ],
+      2,
+      "Uma sequência de extremos crescentes descreve uma estrutura de alta."
+    ],
+    "levels": [
+      "Suporte e resistência",
+      "O suporte é uma zona onde os preços em queda encontraram anteriormente procura; a resistência é uma zona onde os preços em alta encontraram oferta. São zonas de observação, não barreiras intransponíveis. Podem ocorrer falsos rompimentos. A troca de papéis após um rompimento é possível, mas incerta.",
+      "Reações de recuperação repetidas perto de 100 podem indicar uma zona de suporte.",
+      "O suporte garante uma inversão?",
+      [
+        "Sim, sempre",
+        "Não",
+        "Apenas com uma vela verde"
+      ],
+      1,
+      "Um nível é uma observação, não uma garantia de movimentos futuros."
+    ],
+    "volume": [
+      "Volume de negociação",
+      "O volume mede a quantidade negociada durante um período, enquanto o montante negociado mede o seu valor. Um volume maior pode indicar mais atividade, mas não determina por si só a direção do preço. O volume de SP no nosso mercado de demonstração reflete transações internas, não o volume das bolsas mundiais.",
+      "Uma vela com volume de 150 face a uma média de 100 tem um volume relativo de 1,5×.",
+      "O que significa um volume relativo de 1,5×?",
+      [
+        "O preço tem de subir",
+        "O volume é 50% superior à média de referência",
+        "A rentabilidade é de 150%"
+      ],
+      1,
+      "150 / 100 = 1,5; compara a atividade, não os preços futuros."
+    ],
+    "indicators": [
+      "Indicadores e as suas limitações",
+      "SMA e EMA suavizam os preços; RSI mede o momentum relativo numa escala de 0 a 100; MACD compara duas EMA; ATR mede a volatilidade; as bandas de Bollinger mostram um intervalo estatístico. Os indicadores utilizam dados históricos e podem reagir com atraso. Com poucas velas, os cálculos não estão definidos.",
+      "Um RSI superior a 70 é tradicionalmente considerado uma zona de sobrecompra, mas uma tendência forte pode manter-se nessa zona.",
+      "O que mede o ATR?",
+      [
+        "A direção futura da tendência",
+        "O volume de negociação",
+        "A volatilidade"
+      ],
+      2,
+      "O ATR mede a amplitude verdadeira média, não a direção."
+    ],
+    "patterns": [
+      "Padrões gráficos e confirmação",
+      "Um padrão gráfico é uma forma recorrente dos preços. O contexto, o intervalo temporal e os critérios de confirmação são importantes: uma figura geométrica potencial não é um rompimento confirmado. Uma pontuação de semelhança descreve a forma, não a probabilidade de sucesso. Até os rompimentos confirmados podem falhar.",
+      "Um duplo topo pode ter dois máximos semelhantes, mas o rompimento da linha de pescoço só é confirmado após o fecho adequado da vela.",
+      "O que significa uma semelhança de 95% do padrão?",
+      [
+        "Probabilidade de lucro de 95%",
+        "Avaliação de critérios geométricos",
+        "Inversão garantida"
+      ],
+      1,
+      "A semelhança geométrica não constitui uma probabilidade estatística de rentabilidade."
+    ],
+    "returns": [
+      "Variações de preço e custos de transação",
+      "Variação percentual = (preço final − preço inicial) / preço inicial × 100%. O resultado de uma transação depende também da quantidade, das comissões e da derrapagem de preço. Ganhos e perdas percentuais iguais não se anulam.",
+      "100 sobe 20% até 120 e depois desce 20% até 96: perda líquida de 4%.",
+      "Qual é o resultado após +20% e −20%?",
+      [
+        "0%",
+        "−4%",
+        "+4%"
+      ],
+      1,
+      "1,20 × 0,80 = 0,96 do valor inicial."
+    ],
+    "demo": [
+      "Mercados de demonstração e teste de hipóteses",
+      "Os mercados de demonstração permitem observar sem transações com dinheiro real. As simulações diferem dos mercados reais em liquidez, participantes, custos e execução. Testar hipóteses exige regras definidas previamente e dados que não tenham sido utilizados para as elaborar.",
+      "Observa a alteração de um padrão antes e depois do fecho da vela e compara-o com o atlas de padrões.",
+      "O que demonstra um resultado positivo na simulação?",
+      [
+        "Lucro real garantido",
+        "A hipótese é sempre verdadeira",
+        "Apenas o resultado dessa observação educativa"
+      ],
+      2,
+      "A simulação apoia a aprendizagem, mas não demonstra rentabilidades futuras."
+    ],
+    "risk-budget": [
+      "Risco e orçamento de perda",
+      "O risco é a possibilidade de um resultado desfavorável, incluindo a perda da totalidade da posição. O orçamento de risco estabelece a perda planeada antes de uma transação. A percentagem de risco é um parâmetro educativo, não uma regra universal.",
+      "Com um capital hipotético de 10 000 e um orçamento de 0,5%, a perda planeada é 50.",
+      "Qual é o orçamento de perda?",
+      [
+        "500",
+        "50",
+        "5"
+      ],
+      1,
+      "10 000 × 0,005 = 50."
+    ],
+    "risk-stop": [
+      "Stop-loss e invalidação da hipótese",
+      "Um stop define uma condição de saída quando o preço se move contra a hipótese. Uma ordem stop de mercado não garante o preço de execução; uma ordem stop limitada pode ficar por executar. Os gaps de preço e a baixa liquidez podem aumentar as perdas.",
+      "Entrada hipotética numa posição longa a 100, stop a 95: risco de preço planeado de 5 por unidade antes dos custos.",
+      "O stop garante uma perda de exatamente 5?",
+      [
+        "Sim",
+        "Apenas à noite",
+        "Não"
+      ],
+      2,
+      "O preço efetivo de execução pode diferir do nível do stop."
+    ],
+    "risk-position": [
+      "Dimensão da posição",
+      "A dimensão planeada da posição calcula-se dividindo o orçamento de perda pelo risco por unidade, incluindo os custos estimados. Uma compra hipotética sem alavancagem está limitada pelo capital disponível. Arredondar por defeito reduz o risco planeado.",
+      "Orçamento 50, entrada 100, stop 95, custos 0: 50 / 5 = 10 unidades.",
+      "Quantas unidades são possíveis neste exemplo?",
+      [
+        "10",
+        "50",
+        "500"
+      ],
+      0,
+      "50 / (100 − 95) = 10."
+    ],
+    "risk-reward": [
+      "Risco e ganho potencial (R)",
+      "R representa uma unidade do risco inicialmente planeado. O ganho líquido potencial dividido pela perda planeada compara as distâncias ao objetivo e ao stop, tendo em conta os custos. O rácio, por si só, não considera as probabilidades dos resultados.",
+      "Entrada 100, stop 95, objetivo 110, sem custos: risco 5, ganho 10, rácio 2:1.",
+      "Qual é o rácio ganho/risco?",
+      [
+        "1:2",
+        "2:1",
+        "10:1"
+      ],
+      1,
+      "10 / 5 = 2. Um rácio elevado não garante rentabilidade."
+    ],
+    "risk-expectancy": [
+      "Valor esperado",
+      "O valor esperado é o resultado médio dadas as probabilidades e magnitudes dos resultados pressupostas. No modelo com dois resultados, E = p × W − (1 − p) × L, em que W e L são os montantes médios dos ganhos e perdas líquidos. As estimativas amostrais podem ser instáveis.",
+      "40% de ganhos de 2R e 60% de perdas de 1R resultam em E = 0,2R antes dos custos adicionais.",
+      "Qual é o valor esperado no exemplo?",
+      [
+        "−0,2R",
+        "0",
+        "0,2R"
+      ],
+      2,
+      "0,4 × 2 − 0,6 × 1 = 0,2R."
+    ],
+    "risk-drawdown": [
+      "Queda do capital (Drawdown)",
+      "O drawdown mede a redução face ao máximo anterior do capital. A recuperação exige um aumento percentual superior à perda: para uma queda d, o aumento necessário é d/(1−d).",
+      "O capital desce de 10 000 para 8 000: queda de 20%; a recuperação exige um aumento de 25%.",
+      "Que aumento compensa uma perda de 20%?",
+      [
+        "25%",
+        "20%",
+        "10%"
+      ],
+      0,
+      "2 000 / 8 000 = 25%."
+    ],
+    "risk-leverage": [
+      "Alavancagem e liquidação",
+      "A alavancagem aumenta a exposição ao mercado relativamente ao capital próprio. Amplifica ganhos e perdas; os requisitos de margem podem obrigar ao encerramento de uma posição. Alguns produtos podem gerar perdas superiores ao capital depositado.",
+      "Com uma exposição de 5 000 e capital de 1 000, uma queda do preço de 10% implica uma perda de 500 antes dos custos.",
+      "Que percentagem do capital se perde?",
+      [
+        "10%",
+        "50%",
+        "5%"
+      ],
+      1,
+      "500 / 1 000 = 50%. Este exemplo simplificado não é um modelo de liquidação."
+    ],
+    "risk-correlation": [
+      "Risco total e correlação",
+      "Não é possível avaliar várias posições apenas pelo seu número. Os ativos podem mover-se em conjunto, sobretudo em condições de tensão. As perdas individuais planeadas podem ser somadas como cenário, mas não como limite máximo garantido.",
+      "Três posições com orçamentos de perda de 100 cada podem perder simultaneamente 300 ou mais em caso de gaps de preço.",
+      "Três ativos diferentes garantem riscos independentes?",
+      [
+        "Sim",
+        "Apenas com preços baixos",
+        "Não"
+      ],
+      2,
+      "As correlações mudam e fatores comuns podem afetar numerosos ativos."
+    ],
+    "risk-streak": [
+      "Séries de perdas e risco de ruína",
+      "Mesmo com valor esperado positivo podem ocorrer séries de perdas. Com uma fração fixa f do capital atual, após n perdas proporcionais iguais resta (1−f)^n do capital inicial. O modelo não considera gaps de preço nem comissões.",
+      "Cinco perdas hipotéticas de 2% deixam 0,98⁵ ≈ 90,39% do capital inicial.",
+      "Quanto capital resta aproximadamente?",
+      [
+        "90,39%",
+        "98%",
+        "50%"
+      ],
+      0,
+      "0,98⁵ ≈ 0,9039."
+    ],
+    "risk-plan": [
+      "Plano de risco e cenários de tensão",
+      "Um plano educativo regista a hipótese, a perda aceitável, as condições de saída, os custos estimados e os cenários desfavoráveis de execução. Os testes de esforço analisam movimentos adversos mais amplos sem garantir segurança. Os resultados de demonstração não se aplicam automaticamente às transações reais.",
+      "Após uma entrada a 100, um stop a 95 é executado a 90 devido a um gap: a perda de preço por unidade duplica.",
+      "O que mostra este cenário?",
+      [
+        "O stop é sempre executado a 95",
+        "A perda efetiva pode ultrapassar a planeada",
+        "O preço tem de regressar"
+      ],
+      1,
+      "100 − 90 = 10 em vez dos 5 planeados."
+    ],
+    "capital-allocation": [
+      "Alocação do capital",
+      "O capital é distribuído entre ativos, reservas de liquidez e outros objetivos. O peso de uma posição é o seu valor dividido pelo valor total da carteira. A alocação depende do horizonte temporal, das obrigações e da capacidade de suportar perdas.",
+      "Numa carteira hipotética de 10 000 unidades, uma posição de 2 000 tem um peso de 20%.",
+      "Qual é o peso da posição?",
+      [
+        "2%",
+        "20%",
+        "50%"
+      ],
+      1,
+      "2 000 / 10 000 × 100 = 20%."
+    ],
+    "capital-diversification": [
+      "Diversificação e concentração",
+      "A diversificação distribui a exposição por diferentes fontes de risco. Muitos ativos do mesmo setor não são necessariamente independentes. A concentração aumenta a influência de uma única posição; a diversificação não elimina as perdas.",
+      "Cinco ativos dependentes da mesma empresa podem continuar a representar concentração.",
+      "O que importa para a diversificação?",
+      [
+        "Apenas o número de nomes",
+        "Apenas os preços dos ativos",
+        "Fontes de risco diferentes"
+      ],
+      2,
+      "Nomes diferentes não garantem riscos independentes."
+    ],
+    "capital-compound": [
+      "Juros compostos",
+      "O reinvestimento em cada período altera a base de cálculo do período seguinte. Com uma taxa constante r durante n períodos, o resultado é C × (1+r)^n. É um cenário matemático, não uma previsão de rentabilidade; as taxas reais variam.",
+      "1 000 a uma taxa hipotética de 10% por período tornam-se 1 210 após dois períodos.",
+      "Qual é o valor final?",
+      [
+        "1 200",
+        "1 210",
+        "2 000"
+      ],
+      1,
+      "1 000 × 1,1² = 1 210."
+    ],
+    "capital-return": [
+      "Rentabilidade da carteira",
+      "Sem entradas ou levantamentos externos, a rentabilidade da carteira num período é a soma dos pesos iniciais dos ativos multiplicados pelas respetivas rentabilidades. Os fluxos de caixa exigem outros métodos de medição, como TWR ou MWR.",
+      "60% da carteira sobe 10% e 40% desce 5%: rentabilidade de 4%.",
+      "Qual é a rentabilidade no exemplo?",
+      [
+        "4%",
+        "5%",
+        "15%"
+      ],
+      0,
+      "0,6 × 10% + 0,4 × (−5%) = 4%."
+    ],
+    "capital-rebalance": [
+      "Reequilíbrio da carteira",
+      "As variações dos preços alteram os pesos da carteira. O reequilíbrio restabelece a alocação escolhida e pode implicar comissões e custos fiscais. Os pesos-alvo e a frequência não são universais.",
+      "O ativo A representa 70 de 100 unidades, com um objetivo de 60%. Sem considerar custos, é necessário realocar 10 unidades.",
+      "O que significa reequilibrar?",
+      [
+        "Lucro garantido",
+        "Duplicar cada posição",
+        "Restabelecer os pesos-alvo"
+      ],
+      2,
+      "O reequilíbrio restabelece a alocação, mas não garante rentabilidade."
+    ],
+    "capital-inflation": [
+      "Rentabilidade nominal e real",
+      "A rentabilidade nominal mede a variação do montante; a real mede a variação do poder de compra. A fórmula exata é (1 + rentabilidade nominal) / (1 + inflação) − 1.",
+      "Uma rentabilidade nominal de 8% com inflação de 5% corresponde a um crescimento real de aproximadamente 2,86%.",
+      "Qual é a rentabilidade real?",
+      [
+        "13%",
+        "Aproximadamente 2,86%",
+        "8%"
+      ],
+      1,
+      "1,08 / 1,05 − 1 ≈ 0,02857."
+    ],
+    "capital-reserve": [
+      "Reservas e preservação do capital",
+      "As reservas ajudam a cumprir obrigações sem ter de vender ativos em momentos desfavoráveis. A liquidez, o horizonte temporal e as perdas potenciais são avaliados separadamente. O dinheiro para despesas essenciais e o capital educativo têm finalidades diferentes.",
+      "Um pagamento futuro de 1 000 com reservas disponíveis de 600 deixa um défice de 400.",
+      "O que mostra o exemplo?",
+      [
+        "Um défice de liquidez de 400",
+        "Uma perda garantida de 600",
+        "Um ganho de 1 000"
+      ],
+      0,
+      "1 000 − 600 = 400: défice de liquidez."
+    ],
+    "capital-benchmark": [
+      "Resultados e índices de referência",
+      "A comparação com um índice de referência adequado exige o mesmo período, a mesma moeda, custos comparáveis e a consideração das diferenças de risco. Um lucro absoluto não demonstra eficiência do capital. As avaliações de curto prazo são pouco fiáveis.",
+      "Uma carteira hipotética sobe 6% e o índice de referência 4%: diferença de 2 pontos percentuais antes do ajustamento ao risco.",
+      "Qual é a diferença?",
+      [
+        "2 pontos percentuais",
+        "50 pontos percentuais",
+        "10%"
+      ],
+      0,
+      "6% − 4% = 2 pontos percentuais."
+    ],
+    "psych-fomo": [
+      "FOMO: medo de perder uma oportunidade",
+      "O FOMO surge quando as subidas de preços ou os resultados de outras pessoas geram uma sensação de urgência. As decisões emocionais podem substituir os critérios definidos previamente. Uma oportunidade perdida não constitui uma perda financeira.",
+      "O preço sobe rapidamente, mas os critérios da hipótese educativa não são cumpridos. A subida, por si só, não confirma a hipótese.",
+      "O que é uma transação não realizada?",
+      [
+        "Uma perda inevitável",
+        "Uma oportunidade não aproveitada, não uma perda efetiva",
+        "A necessidade de entrar imediatamente"
+      ],
+      1,
+      "Sem uma transação não ocorre uma perda de negociação."
+    ],
+    "psych-loss": [
+      "Aversão à perda",
+      "A aversão à perda é a tendência para sentir as perdas com maior intensidade do que ganhos comparáveis. Pode dificultar a avaliação objetiva de novas informações. O preço de entrada, por si só, não determina o preço futuro.",
+      "Uma hipótese educativa foi invalidada, mas o participante quer esperar pelo regresso ao preço anterior apenas porque não deseja reconhecer o erro.",
+      "Que enviesamento cognitivo está ilustrado?",
+      [
+        "Diversificação",
+        "Aversão à perda",
+        "Reequilíbrio"
+      ],
+      1,
+      "A relutância em reconhecer uma perda pode dificultar a avaliação da hipótese."
+    ]
+  }
+}
