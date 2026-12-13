@@ -392,10 +392,10 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
  const box=el('details');box.className='sm-course-calc';box.open=true;box.append(el('summary',w[3]));const fields=el('div');fields.className='sm-course-fields';const output=el('div');output.className='sm-course-result';output.setAttribute('aria-live','polite');
  const keys=['capital','riskPercent','entry','stop','target','entryCost','exitCost'];
  const update=()=>{const args=Object.fromEntries(keys.map(k=>[k,calcState[k].trim()===''?NaN:Number(calcState[k])])),r=api.riskCalc(args),fmt=v=>Number(v).toLocaleString(lang,{maximumFractionDigits:4});output.replaceChildren();
- if(!r)output.append(el('p',w[16]));else for(const [i,v] of [[10,r.budget],[11,r.quantity],[12,r.plannedLoss],[13,r.potentialReward],[14,r.ratio],[15,r.capitalUsed]]){const row=el('div');row.append(el('span',w[i]),el('strong',fmt(v)+(i===14?':1':'')));output.append(row);}
- const d=calcState.drawdown.trim()===''?NaN:Number(calcState.drawdown),gain=api.recovery(d);output.append(el('p',gain===null?w[20]:w[19]+': '+fmt(gain)+'%'));};
+ if(!r)output.append(el('p',w[17]));else for(const [i,v] of [[11,r.budget],[12,r.quantity],[13,r.plannedLoss],[14,r.potentialReward],[15,r.ratio],[16,r.capitalUsed]]){const row=el('div');row.append(el('span',w[i]),el('strong',fmt(v)+(i===15?':1':'')));output.append(row);}
+ const d=calcState.drawdown.trim()===''?NaN:Number(calcState.drawdown),gain=api.recovery(d);output.append(el('p',gain===null?w[21]:w[20]+': '+fmt(gain)+'%'));};
  const input=(k,title)=>{const label=el('label',title),field=el('input');field.type='number';field.step='any';field.min='0';field.value=calcState[k];field.oninput=()=>{calcState[k]=field.value;update();};label.append(field);return label;};
- keys.forEach((k,i)=>fields.append(input(k,w[4+i])));fields.append(input('drawdown',w[18]));box.append(fields,output,el('small',w[17]));update();return box;
+ keys.forEach((k,i)=>fields.append(input(k,w[4+i])));fields.append(input('drawdown',w[19]));box.append(fields,output,el('small',w[18]));update();return box;
  }
  function render(){
  const requested=(document.documentElement.lang||'en').toLowerCase().split('-')[0];lang=ui[requested]?requested:'en';const words=ui[lang],w=extra[lang],lessons=api.lessons(lang,moduleId),l=lessons[index];if(!l)return;const done=lessons.filter(item=>completed.has(item.id)).length;
