@@ -1,0 +1,980 @@
+{
+  "lessons": {
+    "market": [
+      "Piyasa nedir?",
+      "Piyasalar alıcıları ve satıcıları bir araya getirir. Koşulları uyuştuğunda işlem gerçekleşir. Hisse senetleri ortaklık paylarını, tahviller borcu temsil eder; döviz çiftleri iki para birimini karşılaştırır. SunPoint Markets içindeki SP ve MV parasal varlık değil, dahili eğitim birimleridir.",
+      "4 SP/MV kotasyonu bir MV için 4 SP anlamına gelir. Üç MV komisyonlar hariç 12 SP tutar.",
+      "4 SP/MV ne anlama gelir?",
+      [
+        "Bir MV için 4 SP",
+        "Bir SP için 4 MV",
+        "Garantili %4 getiri"
+      ],
+      0,
+      "Kotasyon, baz birimin fiyatını karşıt para birimi cinsinden ifade eder."
+    ],
+    "orders": [
+      "Emirler ve gerçekleşme",
+      "Piyasa emri, fiyat garantisi olmadan mevcut fiyatlardan hemen gerçekleşmeyi amaçlar. Limit emir azami alış veya asgari satış fiyatını belirler; gerçekleşme garantisi yoktur. Stop emir tetikleme seviyesine ulaşıldığında etkinleşir; gerçekleşme emrin türüne bağlıdır.",
+      "10 seviyesindeki alış limiti 11'den alımı engeller, ancak 10 seviyesinde satıcı bulunmayabilir.",
+      "Limit alış emri neyi sınırlar?",
+      [
+        "Gerçekleşme süresini",
+        "Azami alış fiyatını",
+        "Gelecekteki kârı"
+      ],
+      1,
+      "Limit kabul edilebilir fiyatı belirler, ancak gerçekleşmeyi garanti etmez."
+    ],
+    "liquidity": [
+      "Likidite, spread ve fiyat kayması",
+      "Likidite, bir varlığın fiyatını önemli ölçüde etkilemeden işlem yapabilme olanağıdır. Bid mevcut en iyi alış, ask en iyi satış teklifidir. Spread ask eksi bid farkıdır. Fiyat kayması (slippage), beklenen fiyat ile gerçekleşen fiyat arasındaki farktır.",
+      "9,90 bid ve 10,10 ask için spread 0,20'dir. Büyük emir farklı fiyatlardan gerçekleşebilir.",
+      "9,90 ile 10,10 arasındaki spread nedir?",
+      [
+        "0,20",
+        "20",
+        "10"
+      ],
+      0,
+      "Spread = ask − bid = 0,20."
+    ],
+    "ohlc": [
+      "Japon mumları: OHLC",
+      "Bir mum, döneme ait dört fiyatı gösterir: O açılış, H en yüksek, L en düşük, C kapanış. Gövde açılış ile kapanışı birleştirir, fitiller uç değerleri gösterir. C, O'dan büyükse yükseliş mumu, küçükse düşüş mumudur. Renkler ayarlara bağlıdır.",
+      "O=100, H=112, L=96, C=108: gövde 8, üst fitil 4, alt fitil 4.",
+      "En yüksek fiyat hangisidir?",
+      [
+        "108",
+        "100",
+        "112"
+      ],
+      2,
+      "H, dönemin en yüksek fiyatıdır."
+    ],
+    "timeframes": [
+      "Zaman dilimleri ve mum kapanışı",
+      "Zaman dilimi mumun süresini belirler: 1m bir dakika, 1h bir saattir. Daha uzun dilimler işlemleri birleştirir ve küçük hareketlerin bir bölümünü gizler. Açık mumun şekli değişebilir ve bir formasyonu kesin olarak doğrulamaz. Eksik işlemler uydurma fiyatlarla doldurulmamalıdır.",
+      "Bir saatlik mum çok sayıda farklı dakikalık hareketi içerebilir.",
+      "Mum kapanmadan önce ne değişebilir?",
+      [
+        "Yalnızca adı",
+        "En yüksek, en düşük ve geçici kapanış fiyatı",
+        "Hiçbir şey"
+      ],
+      1,
+      "H, L ve C'nin kesin değerleri ancak dönem sonunda bilinir."
+    ],
+    "trend": [
+      "Trend ve piyasa yapısı",
+      "Yükseliş trendi genellikle yükselen tepeler ve diplerle, düşüş trendi ise alçalan tepeler ve diplerle tanımlanır. Yatay piyasada kalıcı yön yoktur. Trend gözlem ölçeğine bağlıdır ve devam etmek zorunda değildir.",
+      "105, 110, 115 tepeleri ile 98, 103, 108 dipleri yükseliş yapısını gösterir.",
+      "Yükseliş yapısını ne karakterize eder?",
+      [
+        "Alçalan tepeler ve dipler",
+        "Aynı fiyatlar",
+        "Yükselen tepeler ve dipler"
+      ],
+      2,
+      "Yükselen uç değerler dizisi yükseliş yapısını tanımlar."
+    ],
+    "levels": [
+      "Destek ve direnç",
+      "Destek, düşen fiyatların daha önce taleple karşılaştığı; direnç ise yükselen fiyatların arzla karşılaştığı bölgedir. Bunlar gözlem bölgeleridir, aşılmaz engeller değildir. Sahte kırılmalar olabilir. Kırılma sonrası roller değişebilir, ancak bu kesin değildir.",
+      "100 civarında tekrarlanan yukarı tepkiler bir destek bölgesine işaret edebilir.",
+      "Destek, yön değişimini garanti eder mi?",
+      [
+        "Evet, her zaman",
+        "Hayır",
+        "Yalnızca yeşil mumla"
+      ],
+      1,
+      "Bir seviye gözlemdir, gelecekteki hareketlerin garantisi değildir."
+    ],
+    "volume": [
+      "İşlem hacmi",
+      "Hacim, bir dönemde işlem gören miktarı; işlem tutarı ise bunun değerini ölçer. Daha yüksek hacim daha fazla etkinlik gösterebilir, ancak fiyat yönünü tek başına belirlemez. Demo piyasamızdaki SP hacmi dünya borsalarının hacmini değil, dahili işlemleri yansıtır.",
+      "150 hacimli mumun referans ortalaması 100 ise göreli hacim 1,5× olur.",
+      "1,5× göreli hacim ne demektir?",
+      [
+        "Fiyat yükselmek zorundadır",
+        "Hacim referans ortalamasından %50 yüksektir",
+        "Getiri %150'dir"
+      ],
+      1,
+      "150 / 100 = 1,5; gelecekteki fiyatları değil, etkinliği karşılaştırır."
+    ],
+    "indicators": [
+      "Göstergeler ve sınırlamaları",
+      "SMA ve EMA fiyatları yumuşatır; RSI göreli momentumu 0–100 ölçeğinde ölçer; MACD iki EMA'yı karşılaştırır; ATR oynaklığı ölçer; Bollinger bantları istatistiksel aralık gösterir. Göstergeler geçmiş verileri kullanır ve gecikebilir. Mum sayısı yetersizse hesaplamalar tanımsızdır.",
+      "70 üzeri RSI geleneksel olarak aşırı alım bölgesi sayılır, ancak güçlü bir trend bu bölgede kalabilir.",
+      "ATR neyi ölçer?",
+      [
+        "Trendin gelecekteki yönünü",
+        "İşlem hacmini",
+        "Oynaklığı"
+      ],
+      2,
+      "ATR yönü değil, ortalama gerçek aralığı ölçer."
+    ],
+    "patterns": [
+      "Grafik formasyonları ve doğrulama",
+      "Grafik formasyonu fiyatlarda tekrar eden bir şekildir. Bağlam, zaman dilimi ve doğrulama ölçütleri önemlidir: olası geometrik şekil doğrulanmış kırılma değildir. Benzerlik puanı başarı olasılığını değil, şekli açıklar. Doğrulanmış kırılmalar bile başarısız olabilir.",
+      "Çift tepe benzer iki tepe içerebilir, ancak boyun çizgisinin kırılması uygun mum kapanışından sonra doğrulanır.",
+      "%95 formasyon benzerliği ne anlama gelir?",
+      [
+        "%95 kâr olasılığı",
+        "Geometrik ölçütlerin değerlendirilmesi",
+        "Garantili yön değişimi"
+      ],
+      1,
+      "Geometrik benzerlik istatistiksel getiri olasılığı değildir."
+    ],
+    "returns": [
+      "Fiyat değişimleri ve işlem maliyetleri",
+      "Yüzde değişim = (son fiyat − ilk fiyat) / ilk fiyat × 100%. İşlem sonucu miktar, komisyon ve fiyat kaymasına da bağlıdır. Eşit yüzdeli kazanç ve kayıplar birbirini götürmez.",
+      "100, %20 artarak 120 olur ve ardından %20 düşerek 96 olur: net kayıp %4.",
+      "+%20 ve −%20 sonrasında sonuç nedir?",
+      [
+        "%0",
+        "−%4",
+        "+%4"
+      ],
+      1,
+      "1,20 × 0,80 = başlangıç değerinin 0,96'sı."
+    ],
+    "demo": [
+      "Demo piyasaları ve hipotez testi",
+      "Demo piyasaları gerçek para işlemleri olmadan gözlem yapmayı sağlar. Simülasyonlar gerçek piyasalardan likidite, katılımcılar, maliyetler ve gerçekleşme bakımından farklıdır. Hipotez testi önceden belirlenmiş kurallar ve bu kurallar hazırlanırken kullanılmamış veriler gerektirir.",
+      "Bir formasyonun mum kapanışından önceki ve sonraki değişimini gözlemle, ardından formasyon atlasıyla karşılaştır.",
+      "Başarılı bir demo sonucu neyi gösterir?",
+      [
+        "Garantili gerçek kârı",
+        "Hipotezin her zaman doğru olduğunu",
+        "Yalnızca ilgili eğitim gözleminin sonucunu"
+      ],
+      2,
+      "Simülasyon öğrenmeyi destekler, ancak gelecekteki getirileri kanıtlamaz."
+    ],
+    "risk-budget": [
+      "Risk ve kayıp bütçesi",
+      "Risk, pozisyonun tamamının kaybı da dahil olmak üzere olumsuz sonuç olasılığıdır. Risk bütçesi işlem öncesinde planlanan kaybı belirler. Risk yüzdesi evrensel kural değil, eğitim parametresidir.",
+      "10 000 varsayımsal sermaye ve %0,5 bütçeyle planlanan kayıp 50'dir.",
+      "Kayıp bütçesi nedir?",
+      [
+        "500",
+        "50",
+        "5"
+      ],
+      1,
+      "10 000 × 0,005 = 50."
+    ],
+    "risk-stop": [
+      "Stop-loss ve hipotezin geçersizleşmesi",
+      "Stop, fiyat hipotezin tersine hareket ettiğinde çıkış koşulunu belirler. Piyasa stop emri gerçekleşme fiyatını garanti etmez; stop-limit emri gerçekleşmeyebilir. Fiyat boşlukları ve düşük likidite kayıpları artırabilir.",
+      "100'den varsayımsal uzun pozisyon, stop 95: maliyetlerden önce birim başına planlanan fiyat riski 5.",
+      "Stop tam olarak 5 kaybı garanti eder mi?",
+      [
+        "Evet",
+        "Yalnızca gece",
+        "Hayır"
+      ],
+      2,
+      "Gerçekleşen fiyat stop seviyesinden farklı olabilir."
+    ],
+    "risk-position": [
+      "Pozisyon büyüklüğü",
+      "Planlanan pozisyon büyüklüğü, kayıp bütçesinin tahmini maliyetler dahil birim riske bölünmesiyle hesaplanır. Kaldıraçsız varsayımsal alım mevcut sermayeyle sınırlıdır. Aşağı yuvarlama planlanan riski azaltır.",
+      "Bütçe 50, giriş 100, stop 95, maliyet 0: 50 / 5 = 10 birim.",
+      "Bu örnekte kaç birim mümkündür?",
+      [
+        "10",
+        "50",
+        "500"
+      ],
+      0,
+      "50 / (100 − 95) = 10."
+    ],
+    "risk-reward": [
+      "Risk ve potansiyel kazanç (R)",
+      "R başlangıçta planlanan riskin bir birimidir. Potansiyel net kazancın planlanan kayba bölünmesi, maliyetleri dikkate alarak hedef ve stop mesafelerini karşılaştırır. Oran tek başına sonuç olasılıklarını içermez.",
+      "Giriş 100, stop 95, hedef 110, maliyet yok: risk 5, kazanç 10, oran 2:1.",
+      "Kazanç/risk oranı nedir?",
+      [
+        "1:2",
+        "2:1",
+        "10:1"
+      ],
+      1,
+      "10 / 5 = 2. Yüksek oran kârlılığı garanti etmez."
+    ],
+    "risk-expectancy": [
+      "Beklenen değer",
+      "Beklenen değer, varsayılan olasılıklar ve sonuç büyüklükleri altında ortalama sonuçtur. İki sonuçlu modelde E = p × W − (1 − p) × L; W ve L ortalama net kazanç ve kayıp büyüklükleridir. Örneklem tahminleri istikrarsız olabilir.",
+      "%40 olasılıkla 2R kazanç ve %60 olasılıkla 1R kayıp, ek maliyetlerden önce E = 0,2R verir.",
+      "Örnekte beklenen değer nedir?",
+      [
+        "−0,2R",
+        "0",
+        "0,2R"
+      ],
+      2,
+      "0,4 × 2 − 0,6 × 1 = 0,2R."
+    ],
+    "risk-drawdown": [
+      "Sermaye düşüşü (Drawdown)",
+      "Drawdown, sermayenin önceki zirvesine göre azalmasını ölçer. Toparlanmak için kayıptan daha büyük yüzdesel artış gerekir: d düşüşü için gerekli artış d/(1−d) olur.",
+      "Sermaye 10 000'den 8 000'e düşer: %20 düşüş; toparlanmak için %25 artış gerekir.",
+      "%20 kaybı hangi artış telafi eder?",
+      [
+        "%25",
+        "%20",
+        "%10"
+      ],
+      0,
+      "2 000 / 8 000 = %25."
+    ],
+    "risk-leverage": [
+      "Kaldıraç ve tasfiye",
+      "Kaldıraç, öz sermayeye göre piyasa maruziyetini artırır. Kazançları ve kayıpları büyütür; teminat gereklilikleri pozisyonun kapanmasını zorunlu kılabilir. Bazı ürünler yatırılan sermayeyi aşan kayıplara yol açabilir.",
+      "5 000 maruziyet ve 1 000 sermayeyle %10 fiyat düşüşü, maliyetler öncesinde 500 kayıp demektir.",
+      "Sermayenin yüzde kaçı kaybedilir?",
+      [
+        "%10",
+        "%50",
+        "%5"
+      ],
+      1,
+      "500 / 1 000 = %50. Bu basitleştirilmiş örnek tasfiye modeli değildir."
+    ],
+    "risk-correlation": [
+      "Toplam risk ve korelasyon",
+      "Birden fazla pozisyon yalnızca sayısına göre değerlendirilemez. Varlıklar özellikle stresli koşullarda birlikte hareket edebilir. Tekil planlanan kayıplar senaryo olarak toplanabilir, ancak garantili üst sınır oluşturmaz.",
+      "Her biri 100 kayıp bütçeli üç pozisyon fiyat boşluklarında eşzamanlı 300 veya daha fazla kaybedebilir.",
+      "Üç farklı varlık bağımsız riskleri garanti eder mi?",
+      [
+        "Evet",
+        "Yalnızca düşük fiyatlarda",
+        "Hayır"
+      ],
+      2,
+      "Korelasyonlar değişir ve ortak etkenler birçok varlığı etkileyebilir."
+    ],
+    "risk-streak": [
+      "Kayıp serileri ve tükenme riski",
+      "Beklenen değer pozitif olsa bile kayıp serileri yaşanabilir. Mevcut sermayenin sabit f oranı için n eşit oransal kayıp sonrası başlangıç sermayesinin (1−f)^n kadarı kalır. Model fiyat boşluklarını ve komisyonları içermez.",
+      "Beş varsayımsal %2 kayıptan sonra başlangıç sermayesinin 0,98⁵ ≈ %90,39'u kalır.",
+      "Yaklaşık ne kadar sermaye kalır?",
+      [
+        "%90,39",
+        "%98",
+        "%50"
+      ],
+      0,
+      "0,98⁵ ≈ 0,9039."
+    ],
+    "risk-plan": [
+      "Risk planı ve stres senaryoları",
+      "Eğitim planı hipotezi, kabul edilebilir kaybı, çıkış koşullarını, tahmini maliyetleri ve olumsuz gerçekleşme senaryolarını kaydeder. Stres testleri güvenliği garanti etmeden daha büyük olumsuz hareketleri inceler. Demo sonuçları gerçek işlemlere otomatik olarak aktarılmaz.",
+      "100'den giriş sonrası 95 stop emri fiyat boşluğu nedeniyle 90'dan gerçekleşir: birim başına fiyat kaybı iki katına çıkar.",
+      "Bu senaryo neyi gösterir?",
+      [
+        "Stop her zaman 95'ten gerçekleşir",
+        "Gerçek kayıp planlanandan fazla olabilir",
+        "Fiyat geri dönmek zorundadır"
+      ],
+      1,
+      "100 − 90 = 10, planlanan 5 yerine."
+    ],
+    "capital-allocation": [
+      "Sermaye dağılımı",
+      "Sermaye varlıklar, nakit rezervleri ve diğer hedefler arasında dağıtılır. Pozisyon ağırlığı, değerinin toplam portföy değerine bölünmesidir. Dağılım zaman ufkuna, yükümlülüklere ve kayıpları karşılama kapasitesine bağlıdır.",
+      "10 000 birimlik varsayımsal portföyde 2 000 değerindeki pozisyonun ağırlığı %20'dir.",
+      "Pozisyonun ağırlığı nedir?",
+      [
+        "%2",
+        "%20",
+        "%50"
+      ],
+      1,
+      "2 000 / 10 000 × 100 = %20."
+    ],
+    "capital-diversification": [
+      "Çeşitlendirme ve yoğunlaşma",
+      "Çeşitlendirme maruziyeti farklı risk kaynaklarına dağıtır. Aynı sektördeki birçok varlık mutlaka bağımsız değildir. Yoğunlaşma tek pozisyonun etkisini artırır; çeşitlendirme kayıpları ortadan kaldırmaz.",
+      "Aynı şirkete bağımlı beş varlık hâlâ yoğunlaşma oluşturabilir.",
+      "Çeşitlendirme için önemli olan nedir?",
+      [
+        "Yalnızca isim sayısı",
+        "Yalnızca varlık fiyatları",
+        "Farklı risk kaynakları"
+      ],
+      2,
+      "Farklı isimler bağımsız riskleri garanti etmez."
+    ],
+    "capital-compound": [
+      "Bileşik faiz",
+      "Her dönemde yeniden yatırım, sonraki dönemin hesaplama tabanını değiştirir. n dönem boyunca sabit r oranıyla sonuç C × (1+r)^n olur. Bu matematiksel senaryodur, getiri tahmini değildir; gerçek oranlar değişir.",
+      "Dönem başına varsayımsal %10 oranla 1 000, iki dönem sonunda 1 210 olur.",
+      "Son değer nedir?",
+      [
+        "1 200",
+        "1 210",
+        "2 000"
+      ],
+      1,
+      "1 000 × 1,1² = 1 210."
+    ],
+    "capital-return": [
+      "Portföy getirisi",
+      "Harici para giriş ve çıkışları yoksa bir dönemin portföy getirisi, varlıkların başlangıç ağırlıkları ile ilgili getirilerinin çarpımları toplamıdır. Nakit akışları TWR veya MWR gibi başka ölçüm yöntemlerini gerektirir.",
+      "Portföyün %60'ı %10 yükselir, %40'ı %5 düşer: getiri %4.",
+      "Örnekte getiri nedir?",
+      [
+        "%4",
+        "%5",
+        "%15"
+      ],
+      0,
+      "0,6 × %10 + 0,4 × (−%5) = %4."
+    ],
+    "capital-rebalance": [
+      "Portföyü yeniden dengeleme",
+      "Fiyat değişimleri portföy ağırlıklarını değiştirir. Yeniden dengeleme seçilen dağılımı geri yükler; komisyon ve vergi maliyetleri doğurabilir. Hedef ağırlıklar ve sıklık evrensel değildir.",
+      "A varlığı 100 birimin 70'ini oluşturur; hedef %60'tır. Maliyetler hariç 10 birim yeniden dağıtılmalıdır.",
+      "Yeniden dengeleme ne demektir?",
+      [
+        "Garantili kâr",
+        "Her pozisyonu ikiye katlamak",
+        "Hedef ağırlıkları geri yüklemek"
+      ],
+      2,
+      "Yeniden dengeleme dağılımı geri yükler, ancak getiri garantisi vermez."
+    ],
+    "capital-inflation": [
+      "Nominal ve reel getiri",
+      "Nominal getiri tutardaki değişimi, reel getiri satın alma gücündeki değişimi ölçer. Kesin formül (1 + nominal getiri) / (1 + enflasyon) − 1 şeklindedir.",
+      "%5 enflasyonla %8 nominal getiri yaklaşık %2,86 reel artışa karşılık gelir.",
+      "Reel getiri nedir?",
+      [
+        "%13",
+        "Yaklaşık %2,86",
+        "%8"
+      ],
+      1,
+      "1,08 / 1,05 − 1 ≈ 0,02857."
+    ],
+    "capital-reserve": [
+      "Rezervler ve sermayenin korunması",
+      "Rezervler, elverişsiz zamanda varlık satmak zorunda kalmadan yükümlülüklerin karşılanmasına yardımcı olur. Likidite, zaman ufku ve potansiyel kayıplar ayrı değerlendirilir. Temel harcamalara ayrılan para ile eğitim sermayesinin amaçları farklıdır.",
+      "1 000 tutarında gelecekteki ödeme ve 600 mevcut rezerv, 400 açık bırakır.",
+      "Örnek neyi gösterir?",
+      [
+        "400 likidite açığı",
+        "Garantili 600 kayıp",
+        "1 000 kazanç"
+      ],
+      0,
+      "1 000 − 600 = 400: likidite açığı."
+    ],
+    "capital-benchmark": [
+      "Performans ve karşılaştırma ölçütleri",
+      "Uygun bir referans endeksle karşılaştırma aynı dönemi, aynı para birimini, karşılaştırılabilir maliyetleri ve risk farklılıklarının dikkate alınmasını gerektirir. Mutlak kâr sermaye verimliliğini kanıtlamaz. Kısa vadeli değerlendirmeler güvenilir olmayabilir.",
+      "Varsayımsal portföy %6, referans endeks %4 yükselir: risk düzeltmesi öncesinde fark 2 yüzde puandır.",
+      "Fark nedir?",
+      [
+        "2 yüzde puan",
+        "50 yüzde puan",
+        "%10"
+      ],
+      0,
+      "%6 − %4 = 2 yüzde puan."
+    ],
+    "psych-fomo": [
+      "FOMO: fırsatı kaçırma korkusu",
+      "FOMO, fiyat artışları veya başkalarının sonuçları aciliyet hissi yarattığında ortaya çıkar. Duygusal kararlar önceden belirlenen ölçütlerin yerini alabilir. Kaçırılan fırsat mali kayıp değildir.",
+      "Fiyat hızla yükselir, ancak eğitim hipotezinin ölçütleri karşılanmaz. Yükseliş tek başına hipotezi doğrulamaz.",
+      "Gerçekleştirilmeyen işlem nedir?",
+      [
+        "Kaçınılmaz kayıp",
+        "Gerçek kayıp değil, kullanılmamış fırsat",
+        "Hemen giriş yapma gerekliliği"
+      ],
+      1,
+      "İşlem yoksa işlem kaynaklı kayıp da oluşmaz."
+    ],
+    "psych-loss": [
+      "Kayıptan kaçınma",
+      "Kayıptan kaçınma, kayıpları eşdeğer kazançlardan daha yoğun hissetme eğilimidir. Yeni bilgilerin nesnel değerlendirilmesini zorlaştırabilir. Giriş fiyatı gelecekteki fiyatı tek başına belirlemez.",
+      "Eğitim hipotezi geçersizleşmiştir, ancak katılımcı yalnızca hatasını kabul etmek istemediği için eski fiyata dönülmesini bekler.",
+      "Hangi bilişsel yanlılık gösterilmektedir?",
+      [
+        "Çeşitlendirme",
+        "Kayıptan kaçınma",
+        "Yeniden dengeleme"
+      ],
+      1,
+      "Kaybı kabul etme isteksizliği hipotezin değerlendirilmesini zorlaştırabilir."
+    ],
+    "psych-revenge": [
+      "İntikam işlemleri (Revenge Trading)",
+      "İntikam işlemi, bir kaybı yeni bir işlemle hemen telafi etme yönündeki dürtüsel istektir. Önceki kayıplar sonraki hipotezin doğru olma olasılığını artırmaz. Ara vermek ve süreci gözden geçirmek duyguları değerlendirmeden ayırmaya yardımcı olabilir.",
+      "İki simülasyon kaybından sonra katılımcı yalnızca kayıplarını hızla telafi etmek için sonraki pozisyonunu büyütür.",
+      "Bu kararı ne motive eder?",
+      [
+        "Doğrulanmış yeni bilgiler",
+        "Garantili grafik formasyonu",
+        "Kayıpları telafi etme isteği"
+      ],
+      2,
+      "Önceki kayıplar tek başına yeni bir hipotezi doğrulamaz."
+    ],
+    "psych-overconfidence": [
+      "Aşırı özgüven ve rastlantı",
+      "Kazanç serisi aşırı özgüvene yol açabilir. Küçük örneklem, beceriyi rastlantıdan güvenilir biçimde ayırmaya yetmez. Demo modundaki başarı gelecekteki kârlılığı kanıtlamaz.",
+      "Art arda üç başarılı simülasyon işlemi bir stratejinin sağlamlığını kanıtlamaz.",
+      "Üç sonuçtan ne çıkarılabilir?",
+      [
+        "Yalnızca bu küçük örneklemin sonucu",
+        "Garantili başarı",
+        "Riskin bulunmaması"
+      ],
+      0,
+      "Sağlamlığın değerlendirilmesi daha fazla veri ve test gerektirir."
+    ],
+    "psych-confirmation": [
+      "Doğrulama yanlılığı",
+      "Doğrulama yanlılığı, mevcut bir inancı destekleyen kanıtları arama ve yorumlama eğilimidir. Nesnel değerlendirme hipotezi geçersiz kılabilecek koşulları da dikkate alır.",
+      "Olası bir yön değişimi belirlenir, ancak bazı veriler bununla çelişir. Bunları görmezden gelmek değerlendirmeyi tek taraflı yapar.",
+      "Hipotezi sınamaya ne yardımcı olur?",
+      [
+        "Yalnızca doğrulayıcı kanıt aramak",
+        "Destekleyici ve karşıt kanıtları aramak",
+        "Çelişkileri görmezden gelmek"
+      ],
+      1,
+      "Karşıt kanıtlar da hipotezin değerlendirilmesinde önemlidir."
+    ],
+    "psych-anchoring": [
+      "Çapalama etkisi",
+      "Çapalama etkisi, ilk görülen sayıya veya tahmine aşırı bağımlı kalmaktır. Koşullar değişse bile eski zirve, giriş fiyatı veya tahmin psikolojik referans noktası olabilir.",
+      "Bir varlık önceden 100 değerindeydi. Bugünkü 50 fiyatı otomatik olarak fırsat anlamına gelmez.",
+      "Önceki zirve neyi kanıtlar?",
+      [
+        "Fiyatın mutlaka geri döneceğini",
+        "Garantili düşük değerlemeyi",
+        "Yalnızca tarihsel bir olguyu"
+      ],
+      2,
+      "Geçmiş fiyat gelecekteki değeri garanti etmez."
+    ],
+    "psych-recency": [
+      "Yakın geçmiş yanlılığı",
+      "Yakın geçmiş yanlılığı, daha kapsamlı bilgilere kıyasla son olaylara aşırı ağırlık vermektir. Birkaç yükseliş mumu yükselişin süreceğini garanti etmez. Ölçek ve bağlam önemlidir.",
+      "Üç yeşil mumdan sonra katılımcı yükselişin devamını kaçınılmaz sayar.",
+      "Hata nedir?",
+      [
+        "OHLC kullanmak",
+        "Son gözlemlere aşırı önem vermek",
+        "Hacmi hesaplamak"
+      ],
+      1,
+      "Kısa bir dizi sonraki sonucu garanti etmez."
+    ],
+    "psych-herd": [
+      "Sürü davranışı ve sosyal baskı",
+      "Sosyal onay, bağımsız değerlendirme yapmadan başkalarını taklit etmeye yöneltebilir. Popülerlik doğruluğu kanıtlamaz. Gözlemler, hipotezler ve reklam iddiaları birbirinden ayrılmalıdır.",
+      "Sohbette birçok kişi garantili kâr vaat eder. Mesaj sayısı piyasa kanıtı değildir.",
+      "Bir vaadin popülerliği neyi gösterir?",
+      [
+        "Garantili getirileri",
+        "Tahminin doğruluğunu",
+        "Yalnızca inancın yaygınlığını"
+      ],
+      2,
+      "Popülerlik ve güvenilirlik farklı kavramlardır."
+    ],
+    "psych-overtrade": [
+      "Aşırı işlem ve yorgunluk",
+      "Overtrading, önceden belirlenmiş sürece göre aşırı işlem yapmaktır. Sık işlemler toplam maliyetleri artırır; yorgunluk dikkati azaltabilir. Uygun senaryo bulunmaması kabul edilebilir.",
+      "Her biri 2 birim komisyonlu on ek işlem, başka masraf olmadan 20 birim maliyet doğurur.",
+      "Ek komisyonların toplamı nedir?",
+      [
+        "20",
+        "2",
+        "200"
+      ],
+      0,
+      "10 × 2 = 20. Sıklık tek başına kaliteyi kanıtlamaz."
+    ],
+    "psych-process": [
+      "Disiplin ve süreç değerlendirmesi",
+      "Kararın kalitesi ile rastlantısal sonucu farklıdır. İyi temellendirilmiş bir simülasyon kararı kayıpla, kötü temellendirilmiş karar kazançla sonuçlanabilir. Süreç incelemesi kurallara uyumu, maliyetleri ve veri kalitesini değerlendirir.",
+      "Katılımcı eğitim planını ihlal eder, ancak kazanç sağlar. Tek sonuç süreci doğrulamaz.",
+      "Bu durumda kazanç neyi gösterir?",
+      [
+        "Kuralları ihlal etmek her zaman faydalıdır",
+        "Gözlenen sonucu, karar kalitesinin kanıtını değil",
+        "Riskin bulunmadığını"
+      ],
+      1,
+      "Tek sonuç süreç değerlendirmesinin yerini tutmaz."
+    ],
+    "fund-macro": [
+      "Makroekonomi ve GSYH",
+      "Gayrisafi yurt içi hasıla (GSYH), bir ekonomide belirli dönemde üretilen nihai mal ve hizmetlerin değerini ölçer. Reel GSYH fiyat değişimlerini dikkate alır. Piyasalar yalnızca açıklanan rakamlara değil, beklentilerden sapmalara da tepki verir.",
+      "Reel GSYH 100'den 103 varsayımsal birime yükselir.",
+      "Reel büyüme nedir?",
+      [
+        "%3",
+        "%103",
+        "%0,3"
+      ],
+      0,
+      "(103/100 − 1) × 100 = %3."
+    ],
+    "fund-inflation": [
+      "Enflasyon ve fiyat endeksleri",
+      "Enflasyon genel fiyat düzeyinin yükselmesidir. Tüketici fiyat endeksi, mal ve hizmet sepetinin maliyetindeki değişimi izler. Enflasyon oranının düşmesi fiyatların düştüğü anlamına gelmez.",
+      "Endeks bir yılda 120'den 126'ya yükselir.",
+      "Yıllık enflasyon nedir?",
+      [
+        "%6",
+        "%5",
+        "%26"
+      ],
+      1,
+      "(126/120 − 1) × 100 = %5."
+    ],
+    "fund-rates": [
+      "Faiz oranları ve merkez bankaları",
+      "Para politikası finansman maliyetlerini, talebi ve varlık değerlemelerini etkiler. Diğer koşullar sabitken daha yüksek gerekli getiri, gelecekteki sabit ödemelerin bugünkü değerini azaltır. Piyasa tepkileri beklentilere de bağlıdır.",
+      "Bir yıl sonraki 110 tutarındaki ödeme %10 iskonto oranıyla bugün 100 eder.",
+      "İskonto oranı yükselirse bugünkü değer ne olur?",
+      [
+        "Her zaman artar",
+        "Değişmez",
+        "Diğer koşullar sabitken azalır"
+      ],
+      2,
+      "Bugünkü değer = gelecekteki ödeme / (1 + oran)."
+    ],
+    "fund-news": [
+      "Ekonomik takvim ve beklentiler",
+      "İstihdam, enflasyon, GSYH ve merkez bankası kararlarına ilişkin açıklamalar beklentileri değiştirebilir. Referans dönemi, açıklama zamanı, veri revizyonları ve ortak beklentiden sapmalar önemlidir. Tepkinin yönü garanti değildir.",
+      "%3 enflasyon beklenirken %4 açıklanır.",
+      "Beklentiden sapma nedir?",
+      [
+        "1 yüzde puan",
+        "4 yüzde puan",
+        "%7"
+      ],
+      0,
+      "%4 − %3 = 1 yüzde puan."
+    ],
+    "fund-statements": [
+      "Üç finansal tablo",
+      "Bilanço belirli bir tarihteki varlıkları, yükümlülükleri ve öz kaynakları gösterir. Gelir tablosu bir dönemin gelir ve giderlerini gösterir. Nakit akış tablosu nakit hareketlerini gösterir. Kâr ve nakit akışları farklıdır.",
+      "Varlıklar 500, yükümlülükler 300.",
+      "Öz kaynak nedir?",
+      [
+        "800",
+        "200",
+        "300"
+      ],
+      1,
+      "Varlıklar eksi yükümlülükler = 200."
+    ],
+    "fund-margin": [
+      "Gelir, kâr ve marjlar",
+      "Satış gelirleri ticari faaliyetlerden muhasebeleştirilen gelirleri, net kâr ise muhasebeleştirilen giderler ve vergiler sonrasındaki sonucu yansıtır. Net kâr marjı, net kârın gelire bölünmesidir. Karşılaştırmalar benzer dönem ve muhasebe kuralları gerektirir.",
+      "Gelir 1 000; net kâr 80.",
+      "Net kâr marjı nedir?",
+      [
+        "%80",
+        "%0,8",
+        "%8"
+      ],
+      2,
+      "80 / 1 000 × 100 = %8."
+    ],
+    "fund-cashflow": [
+      "Nakit akışları ve borçluluk",
+      "Faaliyetlerden nakit akışı işletme faaliyetlerinin nakit hareketlerini yansıtır. Basitleştirilmiş serbest nakit akışı, faaliyetlerden nakit akışı eksi sermaye harcamalarıdır. Borç analizi vadeleri, faiz oranlarını ve borç ödeme kapasitesini dikkate alır.",
+      "Faaliyetlerden nakit akışı 120; sermaye harcamaları 50.",
+      "Basitleştirilmiş FCF nedir?",
+      [
+        "70",
+        "170",
+        "50"
+      ],
+      0,
+      "120 − 50 = 70."
+    ],
+    "fund-valuation": [
+      "Piyasa değeri ve F/K (P/E)",
+      "Hisse senetlerinin piyasa değeri, hisse fiyatı ile dolaşımdaki hisse sayısının çarpımıdır. F/K oranı piyasa değerini karşılaştırılabilir dönemde adi hisse sahiplerine atfedilen kâra böler. Kâr sıfır veya negatifse F/K genellikle anlamlı değildir. Düşük F/K, düşük değerlemeyi kanıtlamaz.",
+      "Fiyat 20, 100 hisse, yıllık kâr 200.",
+      "F/K oranı nedir?",
+      [
+        "2",
+        "10",
+        "100"
+      ],
+      1,
+      "20 × 100 / 200 = 10."
+    ],
+    "fund-dcf": [
+      "İskonto ve değerleme",
+      "DCF yöntemi beklenen gelecekteki nakit akışlarının bugünkü değerini iskonto oranıyla tahmin eder. Sonuç büyüme, risk ve nihai değer varsayımlarına duyarlıdır. Tek bir doğru piyasa fiyatı belirlemez.",
+      "İki yıl sonra 121 varsayımsal ödeme, yıllık iskonto oranı %10.",
+      "Bugünkü değer nedir?",
+      [
+        "121",
+        "110",
+        "100"
+      ],
+      2,
+      "121 / 1,1² = 100."
+    ],
+    "fund-tokenomics": [
+      "Token ekonomisi ve token arzı",
+      "Token ekonomisi tokenlerin ihracını, dağılımını, kullanım alanlarını, teşviklerini ve kilit açılışlarını inceler. Dolaşımdaki piyasa değeri fiyat × dolaşımdaki arzdır. FDV, toplam arzın mevcut fiyat üzerinden varsayımsal değeridir; para girişlerinin tahmini değildir. Dahili SP ve MV parasal varlık değildir.",
+      "Varsayımsal token fiyatı 2; dolaşımda 100, azami arz 500.",
+      "Dolaşımdaki piyasa değeri nedir?",
+      [
+        "200",
+        "1 000",
+        "500"
+      ],
+      0,
+      "2 × 100 = 200; azami arzla FDV = 1 000."
+    ],
+    "fund-dilution": [
+      "Seyrelme ve kilit açılışları",
+      "Birim sayısının artması, ek alım yapmayan mevcut sahibin payını azaltabilir. Kilit açılışı mutlaka hemen satış demek değildir; arz değişimi fiyatı otomatik olarak belirlemez. İhraç takvimi ve koşulları incelenmelidir.",
+      "Bir sahip 100 birimin 10'una sahiptir. 100 birim daha ihraç edilir; elindeki miktar değişmez.",
+      "Yeni payı nedir?",
+      [
+        "%10",
+        "%5",
+        "%20"
+      ],
+      1,
+      "10 / 200 × 100 = %5."
+    ],
+    "fund-research": [
+      "Kaynaklar ve temel analiz hipotezleri",
+      "Birincil kaynaklar ihraççı raporları, resmî istatistikler ve düzenleyici kurum belgeleridir. Tarihi, referans dönemini, para birimini, yöntemi, çıkar çatışmalarını ve karşıt kanıtları kontrol et. Temel ve teknik analiz farklı yöntemlerdir; hiçbiri sonucu garanti etmez.",
+      "Sosyal medyada kâr artışı vaat edilir, ancak raporlar bunu doğrulamaz.",
+      "Doğrulanabilir olgu hangisidir?",
+      [
+        "Yazarın vaadi",
+        "Gönderinin popülerliği",
+        "Belirli bir dönem için yayımlanmış veriler"
+      ],
+      2,
+      "Birincil veriler iddiaları doğrulamayı sağlar; tahminler hipotez olarak kalır."
+    ],
+    "crypto-ledger": [
+      "Kripto paralar ve blok zinciri",
+      "Kripto para, transfer kuralları ağ protokolüyle belirlenen dijital varlıktır. Blok zinciri, bağımsız düğümlerin kopyalarını tutabildiği birbirine bağlı veri bloklarından oluşan bir kayıt sistemidir. Tüm dijital varlıklar merkeziyetsiz değildir.",
+      "Düğümler bir transferi ağın kurallarına göre doğrular.",
+      "Blok zinciri nedir?",
+      [
+        "İşlem platformu parolası",
+        "Birbirine bağlı verilerin kayıt sistemi",
+        "Fiyat artışı garantisi"
+      ],
+      1,
+      "Blok zinciri getiri vaatlerini değil, bilgileri saklar."
+    ],
+    "crypto-bitcoin": [
+      "Bitcoin, kriptografik hash ve onaylar",
+      "Bitcoin blokları bağlamak için kriptografik hash değerlerini, fonların harcanmasına izin vermek için dijital imzaları kullanır. Düğümler kuralları doğrular; madenciler iş ispatıyla blok oluşturur. Onaylar yeniden yapılanma riskini azaltır, ancak mutlak garanti sağlamaz.",
+      "Bir bloğa dahil edilen işlem ilk onayını alır.",
+      "Dijital imza neyi kanıtlar?",
+      [
+        "İlgili anahtarla yetkilendirmeyi",
+        "Pasaporttaki kimliği",
+        "Garantili kârı"
+      ],
+      0,
+      "İmza kişisel kimliği değil, ilgili anahtarın kontrolünü kanıtlar."
+    ],
+    "crypto-consensus": [
+      "Mutabakat: Proof of Work ve Proof of Stake",
+      "PoW hesaplama gücünü; PoS doğrulayıcıların ekonomik payını ve protokol kurallarını kullanır. Kaynaklar, riskler ve işlemlerin kesinleşmesi farklılık gösterir. Staking fonların kilitlenmesi, fiyat değişimleri ve cezalar içerebilir.",
+      "Bitcoin PoW, Ethereum PoS kullanır.",
+      "PoS ne demektir?",
+      [
+        "Garantili faiz",
+        "İş ispatı",
+        "Proof of Stake (hisse ispatı)"
+      ],
+      2,
+      "Hisse ispatı ekonomik katılımı ve mutabakat kurallarını kullanır."
+    ],
+    "crypto-coins": [
+      "Coin, token ve akıllı sözleşmeler",
+      "Yerel coin ağ protokolüne aittir. Token mevcut bir ağda akıllı sözleşme aracılığıyla ihraç edilebilir. Akıllı sözleşmeler yürütme kuralları olan programlardır; kod hataları ve yönetici yetkileri risk doğurur.",
+      "ETH Ethereum'un yerel varlığıdır; ERC-20 değiştirilebilir tokenler için standarttır.",
+      "Akıllı sözleşme nedir?",
+      [
+        "Yürütme kuralları olan program",
+        "Banka mevduatı",
+        "Kayıplara karşı sigorta"
+      ],
+      0,
+      "Kod kuralları yürütür, ancak güvenliklerini garanti etmez."
+    ],
+    "crypto-wallet": [
+      "Cüzdan, adres ve özel anahtar",
+      "Cüzdan coinleri dosya olarak saklamak yerine anahtarları yönetir. Açık adres fon almaya, özel anahtar imza yetkilendirmeye yarar. Kurtarma ifadesi birçok cüzdanda anahtarları geri yükleyebilir. Asla paylaşma.",
+      "Destek ekibinde çalıştığını söyleyen biri kurtarma ifadesini ister. Bu tehlikelidir.",
+      "Destek ekibiyle bile ne paylaşılmamalıdır?",
+      [
+        "Açık alım adresi",
+        "Özel anahtar veya kurtarma ifadesi",
+        "Ağ adı"
+      ],
+      1,
+      "Gizli anahtarlara sahip olan kişi fonları kontrol edebilir."
+    ],
+    "crypto-custody": [
+      "Üçüncü taraf saklama ve kişisel saklama",
+      "Kişisel saklamada kullanıcı anahtarlardan ve yedeklerden sorumludur. Üçüncü taraf saklamada aracı anahtarları yönetir; siber saldırı, ödeme aczi veya erişimin engellenmesi riskleri eklenir. Donanım cüzdanları bazı riskleri azaltır, ancak tüm hataları önlemez.",
+      "İşlem platformunda bakiye bulunması platformun özel anahtarlarının kontrol edildiği anlamına gelmez.",
+      "Üçüncü taraf saklamanın ek riski nedir?",
+      [
+        "Garantili geri ödeme",
+        "Riskin bulunmaması",
+        "Aracı riski"
+      ],
+      2,
+      "Erişim aracıya bağlıdır."
+    ],
+    "crypto-transfer": [
+      "Ağlar, komisyonlar ve transferler",
+      "Aynı sembol farklı ağlarda bulunabilir. Adres, ağ, varlık ve gerektiğinde memo/tag alıcının bilgileriyle eşleşmelidir. Komisyonlar protokol kurallarına ve ağ yoğunluğuna bağlıdır. Hatalı transferler çoğunlukla geri alınamaz.",
+      "Token adlarının aynı olması ağların uyumlu olduğu anlamına gelmez.",
+      "Transferden önce ne kontrol edilmelidir?",
+      [
+        "Yalnızca fiyat",
+        "Ağ, adres, varlık ve gerekli bilgiler",
+        "Yalnızca logo"
+      ],
+      1,
+      "Tüm transfer bilgileri eşleşmelidir; hatalar geri alınamayabilir."
+    ],
+    "crypto-stable": [
+      "Stablecoin ve sabit değer kaybı",
+      "Stablecoin, fiyatını bir referans değere göre sabit tutmayı amaçlar. Mekanizmalar rezervleri, teminatları ve algoritmik kuralları içerir. Sabit değerin bozulması, geri ödeme, likidite ve karşı taraf sorunları mümkündür.",
+      "Hedef değeri 1 olan varsayımsal token 0,90'dan işlem görür.",
+      "Ne olmuştur?",
+      [
+        "Referans değerden %10 sapma",
+        "Garantili %10 getiri",
+        "Fiyat değişemez"
+      ],
+      0,
+      "Fiyat %10 sapmıştır; sabit değer bir garanti değildir."
+    ],
+    "crypto-exchange": [
+      "CEX, DEX ve spot piyasalar",
+      "Merkezi işlem platformu (CEX) genellikle hesapları ve emirleri yönetir. Merkeziyetsiz işlem platformu (DEX) protokol ve akıllı sözleşmeler kullanır. Spot piyasa, türevlerden farklı olarak varlığın kendisinin takasını içerir. Maliyetler, likidite ve riskler farklıdır.",
+      "DEX üzerinde takas likidite havuzu aracılığıyla gerçekleşebilir.",
+      "DEX'i ne karakterize eder?",
+      [
+        "Her zaman sıfır komisyon",
+        "Her zaman garantili fiyat",
+        "Merkeziyetsiz protokol üzerinden gerçekleşme"
+      ],
+      2,
+      "DEX protokol kullanır; gerçekleşme ve kod riskleri devam eder."
+    ],
+    "crypto-defi": [
+      "DeFi, likidite havuzları ve getiriler",
+      "DeFi, takas ve borç verme gibi blok zinciri tabanlı finans uygulamalarını içerir. Likidite sağlayıcıları havuz bileşiminin değişimi, sözleşme riskleri ve varlıkları yalnızca elde tutmaya kıyasla kayıp riskleriyle karşılaşır. APY bileşik getiriyi içeren tahmini yıllık getiridir, garantili oran değildir.",
+      "Reklamı yapılan yüksek APY geçici teşviklere bağlı olabilir.",
+      "Yüksek APY ne demektir?",
+      [
+        "Garantili ödemeler",
+        "Belirli varsayımlar altında tahmini yıllık getiri",
+        "Riskin bulunmaması"
+      ],
+      1,
+      "Tahminler oranlara ve koşullara bağlıdır; gerçek sonuçlar farklı olabilir."
+    ],
+    "crypto-explorer": [
+      "Blok gezginleri ve şeffaflık",
+      "Blok gezginleri işlemler, bloklar, durumlar ve adresler dahil erişilebilir ağ kayıtlarını gösterir. İşlem hash değeri tanımlayıcıdır, gizli anahtar değildir. Açık ağlar genellikle takma adlıdır, ancak adres etkinliği kişilerle ilişkilendirilebilir. Blok gezgini projenin güvenilirliğini kanıtlamaz.",
+      "Hash değeri ilgili ağdaki işlemi bulmayı sağlar.",
+      "İşlem hash değeri ne sağlar?",
+      [
+        "İşlemin erişilebilir verilerini bulmayı",
+        "Özel anahtarı açığa çıkarmayı",
+        "Gelecekteki fiyatları tahmin etmeyi"
+      ],
+      0,
+      "Hash bir kaydı tanımlar, gizli anahtarı değil."
+    ],
+    "crypto-security": [
+      "Dolandırıcılık ve dijital güvenlik",
+      "Yaygın tehditler kimlik avı, sahte uygulamalar, garantili getiri vaatleri, sahte destek hizmetleri ve tehlikeli akıllı sözleşme izinleridir. Resmî kaynakları doğrula, bilinmeyen sitelere asla gizli ifadeni girme ve anlamadığın işlemleri imzalama. Akademide öğrenmek için gerçek cüzdan veya para yatırma gerekmez.",
+      "Bilinmeyen site cüzdan bağlandıktan sonra fonları ikiye katlamayı vaat eder.",
+      "Uyarı işareti hangisidir?",
+      [
+        "Eğitim metni",
+        "Zorunlu para yatırmanın bulunmaması",
+        "Bilinmeyen sitede garantili iki kat kazanç"
+      ],
+      2,
+      "Garantili getiriler ve cüzdan erişimi talepleri ciddi uyarı işaretleridir."
+    ]
+  },
+  "ui": {
+    "ui": [
+      "Light of the Sun Crypto Academy",
+      "Modül 2 · Finansal piyasaların temelleri",
+      "Ücretsiz giriş kursu · 12 ders",
+      "Tamamlandı",
+      "Ders",
+      "Örnek",
+      "Bilgini test et",
+      "Doğru!",
+      "Tekrar dene.",
+      "Önceki",
+      "Sonraki",
+      "Tüm dersler tamamlandı!",
+      "İlerleme hesabında saklanır. SP verilmez.",
+      "Kurs Türkçe olarak kullanılabilir."
+    ],
+    "extra": [
+      "Eğitim modülü",
+      "Modül 3 · Risk yönetimi",
+      "Ücretsiz kurs",
+      "Eğitim hesaplayıcısı · kaldıraçsız alış",
+      "Varsayımsal sermaye",
+      "Risk bütçesi, %",
+      "Giriş fiyatı",
+      "Stop",
+      "Hedef",
+      "Birim başına giriş maliyeti",
+      "Birim başına çıkış maliyeti",
+      "Kayıp bütçesi",
+      "Tam birimler",
+      "Planlanan kayıp",
+      "Potansiyel sonuç",
+      "Kazanç / risk",
+      "Kullanılan sermaye",
+      "Geçerli değerler gir: stop girişten düşük, hedef girişten yüksek olmalı.",
+      "Varsayımsal hesaplama: stop gerçekleşme fiyatını garanti etmez. İşlem tavsiyesi değildir.",
+      "Sermaye düşüşü, %",
+      "Toparlanmak için gereken artış",
+      "Düşüş %0 dahil, %100 hariç aralıkta olmalıdır."
+    ],
+    "capitalWords": [
+      "Modül 4 · Sermaye yönetimi",
+      "Kursu aç",
+      "Kursu kapat",
+      "Bileşik faiz · varsayımsal senaryo",
+      "Başlangıç sermayesi",
+      "Dönem başına oran, %",
+      "Dönem sayısı",
+      "Son değer",
+      "Sermaye değişimi",
+      "Nominal getiri, %",
+      "Enflasyon, %",
+      "Reel getiri",
+      "A varlığının ağırlığı, %",
+      "A getirisi, %",
+      "B getirisi, %",
+      "Portföy getirisi",
+      "Girilen değerleri kontrol et",
+      "Eğitim hesaplamaları getiri tahmini değildir.",
+      "Resmî Telegram kanalı"
+    ],
+    "psychWords": [
+      "Modül 5 · İşlem psikolojisi",
+      "Eğitim kararları kontrol listesi",
+      "Hipotezi ve doğrulama ölçütlerini açıklayabilirim.",
+      "Hipotezime karşıt kanıtları dikkate aldım.",
+      "Olası kayıpları ve maliyetleri anlıyorum.",
+      "Kayıpları telafi etmeye veya başkalarının işlemlerini kopyalamaya çalışmıyorum.",
+      "Aciliyet hissetmeden işlemden vazgeçebilirim.",
+      "Dikkatim yerinde ve yorgunluk etkisiyle hareket etmiyorum.",
+      "Kontrol edildi",
+      "Tüm maddeler kontrol edildi. Bu bir işlem sinyali veya garanti değildir.",
+      "İşaretlenmeyen maddeler eğitim senaryosunu gözden geçirmeyi gerektirir.",
+      "Listeyi sıfırla"
+    ],
+    "fundWords": [
+      "Modül 6 · Temel analiz",
+      "Eğitim amaçlı şirket değerlemesi",
+      "Hisse fiyatı",
+      "Dolaşımdaki hisse sayısı",
+      "Adi hisse sahiplerine atfedilen yıllık net kâr",
+      "Yıllık gelir",
+      "Piyasa değeri",
+      "F/K (P/E)",
+      "Net kâr marjı, %",
+      "Token ekonomisi · varsayımsal token",
+      "Token fiyatı",
+      "Dolaşımdaki arz",
+      "Azami arz",
+      "Dolaşımdaki piyasa değeri",
+      "FDV",
+      "Dolaşımdaki pay, %",
+      "İskonto",
+      "Gelecekteki ödeme",
+      "Dönem başına oran, %",
+      "Dönem sayısı",
+      "Bugünkü değer",
+      "Geçerli değer yok",
+      "Varsayımsal hesaplamalar gerçek varlık değerlemesi veya tavsiye değildir."
+    ],
+    "cryptoWords": [
+      "Modül 1 · Kripto paraların temelleri",
+      "Ek kaynaklar",
+      "Bitcoin nasıl çalışır?",
+      "Ethereum güvenliği",
+      "Kripto para dolandırıcılığı uyarıları"
+    ],
+    "progressWords": [
+      "İlerleme hesabında saklanır. Misafir ilerlemesi bu tarayıcıda kalır. Sertifika almak için oturum açtıktan sonra soruları yanıtla.",
+      "Eşitleniyor…",
+      "Eşitleme başarısız. Tekrar dene",
+      "Hesaba kaydedildi",
+      "Misafir ilerlemesi"
+    ],
+    "exam": [
+      "Final sınavı",
+      "Sınavın kilidini açmak için 64 dersin tamamını bitir.",
+      "Sınava başla",
+      "Soru",
+      "Önceki",
+      "Sonraki",
+      "Adını ve soyadını sertifikada görünmesini istediğin biçimde gir.",
+      "Ad ve soyad",
+      "Değerlendirmeye gönder",
+      "Sınava girmek ve sertifika almak için oturum aç.",
+      "Sınav başarısız",
+      "Sınav başarılı",
+      "Kurs bitirme sertifikası",
+      "PDF kaydet / yazdır",
+      "Sınavı tekrarla",
+      "Yükleniyor…",
+      "Sunucu bağlantısı başarısız. Tekrar dene.",
+      "64 soru · başarı eşiği 52/64 · ücretsiz · süre sınırı yok. Kaynaklara erişilebilen eğitim sınavıdır, gözetimli akreditasyon değildir.",
+      "Doğru yanıtlar",
+      "Sertifika daha önce düzenlendi",
+      "Sertifika numarası",
+      "Düzenlenme tarihi",
+      "Akademinin dahili sertifikasıdır; mesleki lisans veya akreditasyon değildir. Ad bilgisi öğrenci tarafından sağlanır.",
+      "Düzenlenmeden önce adını ve soyadını kontrol et: sertifikaya kaydedilecektir.",
+      "Yanıt kaydedildi",
+      "Sınavı kapat"
+    ]
+  }
+}
