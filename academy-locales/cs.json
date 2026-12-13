@@ -1,0 +1,980 @@
+{
+  "lessons": {
+    "market": [
+      "Co je trh?",
+      "Trhy spojují kupující a prodávající. Obchod proběhne, když se jejich podmínky shodují. Akcie představují vlastnické podíly, dluhopisy dluh a měnové páry porovnávají dvě měny. SP a MV v SunPoint Markets jsou interní vzdělávací jednotky, nikoli peněžní aktiva.",
+      "Kotace 4 SP/MV znamená 4 SP za jednu MV. Tři MV stojí 12 SP před poplatky.",
+      "Co znamená 4 SP/MV?",
+      [
+        "4 SP za jednu MV",
+        "4 MV za jednu SP",
+        "Zaručený výnos 4 %"
+      ],
+      0,
+      "Kotace vyjadřuje cenu základní jednotky v jednotkách kotační měny."
+    ],
+    "orders": [
+      "Příkazy a jejich provedení",
+      "Tržní příkaz usiluje o okamžité provedení za dostupné ceny bez záruky ceny. Limitní příkaz stanoví nejvyšší nákupní nebo nejnižší prodejní cenu, ale nezaručuje provedení. Stop příkaz se aktivuje při dosažení spouštěcí úrovně; provedení závisí na typu příkazu.",
+      "Nákupní limit 10 vylučuje nákup za 11, ale za 10 nemusí být prodávající.",
+      "Co omezuje nákupní limitní příkaz?",
+      [
+        "Dobu provedení",
+        "Nejvyšší nákupní cenu",
+        "Budoucí zisk"
+      ],
+      1,
+      "Limit určuje přijatelnou cenu, ale nezaručuje provedení."
+    ],
+    "liquidity": [
+      "Likvidita, spread a cenový skluz",
+      "Likvidita je možnost obchodovat s aktivem bez významného ovlivnění jeho ceny. Bid je nejlepší dostupná nákupní nabídka, ask nejlepší prodejní nabídka. Spread je ask minus bid. Cenový skluz (slippage) je rozdíl mezi očekávanou a skutečnou realizační cenou.",
+      "Bid 9,90 a ask 10,10 dávají spread 0,20. Velký příkaz může být proveden za různé ceny.",
+      "Jaký je spread mezi 9,90 a 10,10?",
+      [
+        "0,20",
+        "20",
+        "10"
+      ],
+      0,
+      "Spread = ask − bid = 0,20."
+    ],
+    "ohlc": [
+      "Japonské svíčky: OHLC",
+      "Svíčka ukazuje čtyři ceny za období: O — otevírací, H — nejvyšší, L — nejnižší, C — zavírací. Tělo spojuje otevírací a zavírací cenu, knoty ukazují krajní hodnoty. Je-li C > O, svíčka je růstová; při C < O je klesající. Barvy závisejí na nastavení.",
+      "O=100, H=112, L=96, C=108: tělo 8, horní knot 4, dolní knot 4.",
+      "Která cena je nejvyšší?",
+      [
+        "108",
+        "100",
+        "112"
+      ],
+      2,
+      "H je nejvyšší cena za dané období."
+    ],
+    "timeframes": [
+      "Časové rámce a uzavření svíčky",
+      "Časový rámec určuje délku svíčky: 1m je jedna minuta a 1h jedna hodina. Delší rámce slučují obchody a skrývají část menších pohybů. Neuzavřená svíčka může změnit tvar a nepotvrzuje formaci definitivně. Chybějící obchody se nesmějí nahrazovat smyšlenými cenami.",
+      "Hodinová svíčka může zahrnovat mnoho různých minutových pohybů.",
+      "Co se může změnit před uzavřením svíčky?",
+      [
+        "Pouze její název",
+        "Maximum, minimum a průběžná zavírací cena",
+        "Nic"
+      ],
+      1,
+      "Konečné hodnoty H, L a C jsou známé až na konci období."
+    ],
+    "trend": [
+      "Trend a struktura trhu",
+      "Růstový trend se často popisuje vyššími vrcholy a dny, klesající nižšími vrcholy a dny. Trh pohybující se do strany nemá trvalý směr. Trend závisí na měřítku pozorování a nemusí pokračovat.",
+      "Vrcholy 105, 110, 115 a dna 98, 103, 108 ukazují růstovou strukturu.",
+      "Co charakterizuje růstovou strukturu?",
+      [
+        "Nižší vrcholy a dna",
+        "Stejné ceny",
+        "Vyšší vrcholy a dna"
+      ],
+      2,
+      "Posloupnost rostoucích krajních hodnot popisuje růstovou strukturu."
+    ],
+    "levels": [
+      "Podpora a rezistence",
+      "Podpora je oblast, kde klesající ceny dříve narazily na poptávku; rezistence je oblast, kde rostoucí ceny narazily na nabídku. Jde o pozorované oblasti, nikoli nepřekonatelné překážky. Mohou nastat falešná proražení. Výměna rolí po proražení je možná, ale nejistá.",
+      "Opakované odrazy vzhůru kolem 100 mohou naznačovat oblast podpory.",
+      "Zaručuje podpora obrat směru?",
+      [
+        "Ano, vždy",
+        "Ne",
+        "Pouze při zelené svíčce"
+      ],
+      1,
+      "Úroveň je pozorování, nikoli záruka budoucího pohybu."
+    ],
+    "volume": [
+      "Objem obchodování",
+      "Objem měří zobchodované množství za období, zatímco obrat vyjadřuje jeho hodnotu. Vyšší objem může odrážet vyšší aktivitu, ale sám neurčuje směr ceny. Objem SP na našem demonstračním trhu odráží interní obchody, nikoli objem světových burz.",
+      "Svíčka s objemem 150 při referenčním průměru 100 má relativní objem 1,5×.",
+      "Co znamená relativní objem 1,5×?",
+      [
+        "Cena musí růst",
+        "Objem je o 50 % vyšší než referenční průměr",
+        "Výnos je 150 %"
+      ],
+      1,
+      "150 / 100 = 1,5; porovnává se aktivita, nikoli budoucí ceny."
+    ],
+    "indicators": [
+      "Indikátory a jejich omezení",
+      "SMA a EMA vyhlazují ceny; RSI měří relativní momentum na stupnici 0–100; MACD porovnává dvě EMA; ATR měří volatilitu; Bollingerova pásma zobrazují statistické rozpětí. Indikátory využívají historická data a mohou reagovat se zpožděním. Při nedostatku svíček nejsou výpočty definovány.",
+      "RSI nad 70 se tradičně považuje za překoupenou oblast, ale silný trend v ní může setrvat.",
+      "Co měří ATR?",
+      [
+        "Budoucí směr trendu",
+        "Objem obchodování",
+        "Volatilitu"
+      ],
+      2,
+      "ATR měří průměrné skutečné rozpětí, nikoli směr."
+    ],
+    "patterns": [
+      "Grafické formace a potvrzení",
+      "Grafická formace je opakující se tvar cenového vývoje. Důležitý je kontext, časový rámec a kritéria potvrzení: možný geometrický tvar není potvrzeným proražením. Skóre podobnosti popisuje tvar, nikoli pravděpodobnost úspěchu. I potvrzená proražení mohou selhat.",
+      "Dvojitý vrchol může obsahovat dva podobné vrcholy, ale proražení linie krku se potvrdí až po odpovídajícím uzavření svíčky.",
+      "Co znamená 95% podobnost formace?",
+      [
+        "95% pravděpodobnost zisku",
+        "Vyhodnocení geometrických kritérií",
+        "Zaručený obrat"
+      ],
+      1,
+      "Geometrická podobnost není statistickou pravděpodobností výnosu."
+    ],
+    "returns": [
+      "Cenové změny a transakční náklady",
+      "Procentní změna = (konečná cena − počáteční cena) / počáteční cena × 100 %. Výsledek obchodu závisí také na množství, poplatcích a cenovém skluzu. Stejné procentní zisky a ztráty se navzájem nevyruší.",
+      "100 vzroste o 20 % na 120, poté klesne o 20 % na 96: čistá ztráta 4 %.",
+      "Jaký je výsledek po +20 % a −20 %?",
+      [
+        "0 %",
+        "−4 %",
+        "+4 %"
+      ],
+      1,
+      "1,20 × 0,80 = 0,96 původní hodnoty."
+    ],
+    "demo": [
+      "Demonstrační trhy a testování hypotéz",
+      "Demonstrační trhy umožňují pozorování bez obchodů se skutečnými penězi. Simulace se od skutečných trhů liší likviditou, účastníky, náklady a provedením. Testování hypotéz vyžaduje předem stanovená pravidla a data, která nebyla použita k jejich vytvoření.",
+      "Pozoruj změnu formace před uzavřením svíčky a po něm a porovnej ji s atlasem formací.",
+      "Co dokazuje úspěšný výsledek demonstrace?",
+      [
+        "Zaručený skutečný zisk",
+        "Hypotéza je vždy pravdivá",
+        "Pouze výsledek daného vzdělávacího pozorování"
+      ],
+      2,
+      "Simulace podporuje učení, ale nedokazuje budoucí výnosy."
+    ],
+    "risk-budget": [
+      "Riziko a rozpočet ztráty",
+      "Riziko je možnost nepříznivého výsledku včetně ztráty celé pozice. Rizikový rozpočet určuje plánovanou ztrátu před obchodem. Procento rizika je vzdělávací parametr, nikoli univerzální pravidlo.",
+      "Při hypotetickém kapitálu 10 000 a rozpočtu 0,5 % činí plánovaná ztráta 50.",
+      "Jaký je rozpočet ztráty?",
+      [
+        "500",
+        "50",
+        "5"
+      ],
+      1,
+      "10 000 × 0,005 = 50."
+    ],
+    "risk-stop": [
+      "Stop-loss a zneplatnění hypotézy",
+      "Stop stanoví podmínku výstupu, pokud se cena pohybuje proti hypotéze. Stop-market nezaručuje realizační cenu; stop-limit nemusí být proveden. Cenové mezery a nízká likvidita mohou zvýšit ztráty.",
+      "Hypotetická dlouhá pozice za 100, stop na 95: plánované cenové riziko 5 na jednotku před náklady.",
+      "Zaručuje stop ztrátu přesně 5?",
+      [
+        "Ano",
+        "Pouze v noci",
+        "Ne"
+      ],
+      2,
+      "Skutečná realizační cena se může od úrovně stopu lišit."
+    ],
+    "risk-position": [
+      "Velikost pozice",
+      "Plánovaná velikost pozice se vypočítá vydělením rozpočtu ztráty rizikem na jednotku včetně odhadovaných nákladů. Hypotetický nákup bez páky omezuje dostupný kapitál. Zaokrouhlení dolů snižuje plánované riziko.",
+      "Rozpočet 50, vstup 100, stop 95, náklady 0: 50 / 5 = 10 jednotek.",
+      "Kolik jednotek je v příkladu možné?",
+      [
+        "10",
+        "50",
+        "500"
+      ],
+      0,
+      "50 / (100 − 95) = 10."
+    ],
+    "risk-reward": [
+      "Riziko a potenciální zisk (R)",
+      "R představuje jednotku původně plánovaného rizika. Potenciální čistý zisk dělený plánovanou ztrátou porovnává vzdálenosti od cíle a stopu se zohledněním nákladů. Samotný poměr nezahrnuje pravděpodobnosti výsledků.",
+      "Vstup 100, stop 95, cíl 110, bez nákladů: riziko 5, zisk 10, poměr 2:1.",
+      "Jaký je poměr zisku k riziku?",
+      [
+        "1:2",
+        "2:1",
+        "10:1"
+      ],
+      1,
+      "10 / 5 = 2. Vysoký poměr nezaručuje ziskovost."
+    ],
+    "risk-expectancy": [
+      "Očekávaná hodnota",
+      "Očekávaná hodnota je průměrný výsledek při předpokládaných pravděpodobnostech a velikostech výsledků. V modelu se dvěma výsledky E = p × W − (1 − p) × L, kde W a L jsou průměrné velikosti čistých zisků a ztrát. Odhady ze vzorků mohou být nestabilní.",
+      "40 % pravděpodobnost zisku 2R a 60 % pravděpodobnost ztráty 1R dávají E = 0,2R před dodatečnými náklady.",
+      "Jaká je očekávaná hodnota v příkladu?",
+      [
+        "−0,2R",
+        "0",
+        "0,2R"
+      ],
+      2,
+      "0,4 × 2 − 0,6 × 1 = 0,2R."
+    ],
+    "risk-drawdown": [
+      "Pokles kapitálu (Drawdown)",
+      "Drawdown měří pokles kapitálu od jeho předchozího maxima. Návrat vyžaduje vyšší procentní růst, než byla ztráta: při poklesu d je potřebný růst d/(1−d).",
+      "Kapitál klesne z 10 000 na 8 000: pokles 20 %; k návratu je nutný růst 25 %.",
+      "Jaký růst vyrovná ztrátu 20 %?",
+      [
+        "25 %",
+        "20 %",
+        "10 %"
+      ],
+      0,
+      "2 000 / 8 000 = 25 %."
+    ],
+    "risk-leverage": [
+      "Finanční páka a nucená likvidace",
+      "Páka zvyšuje tržní expozici vzhledem k vlastnímu kapitálu. Zesiluje zisky i ztráty; maržové požadavky mohou vynutit uzavření pozice. Některé produkty mohou vést ke ztrátám převyšujícím vložený kapitál.",
+      "Při expozici 5 000 a kapitálu 1 000 znamená pokles ceny o 10 % ztrátu 500 před náklady.",
+      "Jaké procento kapitálu se ztratí?",
+      [
+        "10 %",
+        "50 %",
+        "5 %"
+      ],
+      1,
+      "500 / 1 000 = 50 %. Zjednodušený příklad není modelem likvidace."
+    ],
+    "risk-correlation": [
+      "Celkové riziko a korelace",
+      "Více pozic nelze hodnotit pouze podle jejich počtu. Aktiva se mohou pohybovat společně, zejména ve stresových podmínkách. Jednotlivé plánované ztráty lze sečíst jako scénář, nikoli jako zaručenou horní mez.",
+      "Tři pozice s rozpočtem ztráty po 100 mohou při cenových mezerách současně ztratit 300 nebo více.",
+      "Zaručují tři různá aktiva nezávislá rizika?",
+      [
+        "Ano",
+        "Pouze při nízkých cenách",
+        "Ne"
+      ],
+      2,
+      "Korelace se mění a společné faktory mohou ovlivnit mnoho aktiv."
+    ],
+    "risk-streak": [
+      "Série ztrát a riziko vyčerpání kapitálu",
+      "I při kladné očekávané hodnotě mohou nastat série ztrát. Při stálém podílu f aktuálního kapitálu zbývá po n stejných poměrných ztrátách (1−f)^n počátečního kapitálu. Model nezahrnuje cenové mezery ani poplatky.",
+      "Pět hypotetických ztrát po 2 % ponechá 0,98⁵ ≈ 90,39 % původního kapitálu.",
+      "Přibližně kolik kapitálu zbývá?",
+      [
+        "90,39 %",
+        "98 %",
+        "50 %"
+      ],
+      0,
+      "0,98⁵ ≈ 0,9039."
+    ],
+    "risk-plan": [
+      "Rizikový plán a stresové scénáře",
+      "Vzdělávací plán zaznamenává hypotézu, přijatelnou ztrátu, podmínky výstupu, odhadované náklady a nepříznivé scénáře provedení. Zátěžové testy zkoumají větší nepříznivé pohyby, aniž by zaručovaly bezpečnost. Výsledky simulace nelze automaticky přenést na skutečné obchody.",
+      "Po vstupu za 100 je stop na 95 proveden za 90 kvůli cenové mezeře: cenová ztráta na jednotku se zdvojnásobí.",
+      "Co tento scénář ukazuje?",
+      [
+        "Stop se vždy provede za 95",
+        "Skutečná ztráta může překročit plánovanou",
+        "Cena se musí vrátit"
+      ],
+      1,
+      "100 − 90 = 10 místo plánovaných 5."
+    ],
+    "capital-allocation": [
+      "Alokace kapitálu",
+      "Kapitál se rozděluje mezi aktiva, peněžní rezervy a další cíle. Váha pozice je její hodnota dělená celkovou hodnotou portfolia. Alokace závisí na časovém horizontu, závazcích a schopnosti nést ztráty.",
+      "V hypotetickém portfoliu 10 000 jednotek má pozice v hodnotě 2 000 váhu 20 %.",
+      "Jaká je váha pozice?",
+      [
+        "2 %",
+        "20 %",
+        "50 %"
+      ],
+      1,
+      "2 000 / 10 000 × 100 = 20 %."
+    ],
+    "capital-diversification": [
+      "Diverzifikace a koncentrace",
+      "Diverzifikace rozkládá expozici mezi různé zdroje rizika. Mnoho aktiv stejného odvětví nemusí být nezávislých. Koncentrace zvyšuje vliv jedné pozice; diverzifikace neodstraňuje ztráty.",
+      "Pět aktiv závislých na stejné společnosti může stále představovat koncentraci.",
+      "Co je důležité pro diverzifikaci?",
+      [
+        "Pouze počet názvů",
+        "Pouze ceny aktiv",
+        "Různé zdroje rizika"
+      ],
+      2,
+      "Různé názvy nezaručují nezávislá rizika."
+    ],
+    "capital-compound": [
+      "Složené úročení",
+      "Reinvestování v každém období mění základ výpočtu pro následující období. Při konstantní sazbě r po n období je výsledek C × (1+r)^n. Jde o matematický scénář, nikoli předpověď výnosu; skutečné sazby se mění.",
+      "1 000 při hypotetické sazbě 10 % za období vzroste po dvou obdobích na 1 210.",
+      "Jaká je konečná hodnota?",
+      [
+        "1 200",
+        "1 210",
+        "2 000"
+      ],
+      1,
+      "1 000 × 1,1² = 1 210."
+    ],
+    "capital-return": [
+      "Výnos portfolia",
+      "Bez externích vkladů a výběrů je výnos portfolia za období součtem počátečních vah aktiv vynásobených jejich výnosy. Peněžní toky vyžadují jiné metody měření, například TWR nebo MWR.",
+      "60 % portfolia vzroste o 10 % a 40 % klesne o 5 %: výnos 4 %.",
+      "Jaký je výnos v příkladu?",
+      [
+        "4 %",
+        "5 %",
+        "15 %"
+      ],
+      0,
+      "0,6 × 10 % + 0,4 × (−5 %) = 4 %."
+    ],
+    "capital-rebalance": [
+      "Rebalancování portfolia",
+      "Cenové změny mění váhy portfolia. Rebalancování obnovuje zvolenou alokaci a může zahrnovat poplatky a daňové náklady. Cílové váhy a četnost nejsou univerzální.",
+      "Aktivum A tvoří 70 ze 100 jednotek při cíli 60 %. Bez nákladů je třeba přerozdělit 10 jednotek.",
+      "Co znamená rebalancování?",
+      [
+        "Zaručený zisk",
+        "Zdvojnásobení každé pozice",
+        "Obnovení cílových vah"
+      ],
+      2,
+      "Rebalancování obnovuje alokaci, ale nezaručuje výnos."
+    ],
+    "capital-inflation": [
+      "Nominální a reálný výnos",
+      "Nominální výnos měří změnu částky, reálný změnu kupní síly. Přesný vzorec je (1 + nominální výnos) / (1 + inflace) − 1.",
+      "Nominální výnos 8 % při inflaci 5 % odpovídá reálnému růstu přibližně 2,86 %.",
+      "Jaký je reálný výnos?",
+      [
+        "13 %",
+        "Přibližně 2,86 %",
+        "8 %"
+      ],
+      1,
+      "1,08 / 1,05 − 1 ≈ 0,02857."
+    ],
+    "capital-reserve": [
+      "Rezervy a ochrana kapitálu",
+      "Rezervy pomáhají plnit závazky bez nutnosti prodávat aktiva v nevhodnou dobu. Likvidita, časový horizont a potenciální ztráty se hodnotí odděleně. Peníze na základní výdaje a vzdělávací kapitál mají různé účely.",
+      "Budoucí platba 1 000 a dostupné rezervy 600 znamenají schodek 400.",
+      "Co příklad ukazuje?",
+      [
+        "Nedostatek likvidity 400",
+        "Zaručenou ztrátu 600",
+        "Zisk 1 000"
+      ],
+      0,
+      "1 000 − 600 = 400: nedostatek likvidity."
+    ],
+    "capital-benchmark": [
+      "Výkonnost a referenční indexy",
+      "Porovnání s vhodným benchmarkem vyžaduje stejné období, stejnou měnu, srovnatelné náklady a zohlednění rozdílů v riziku. Absolutní zisk nedokazuje efektivitu kapitálu. Krátkodobá hodnocení mohou být nespolehlivá.",
+      "Hypotetické portfolio vzroste o 6 % a benchmark o 4 %: rozdíl 2 procentní body před úpravou o riziko.",
+      "Jaký je rozdíl?",
+      [
+        "2 procentní body",
+        "50 procentních bodů",
+        "10 %"
+      ],
+      0,
+      "6 % − 4 % = 2 procentní body."
+    ],
+    "psych-fomo": [
+      "FOMO: strach z promeškání příležitosti",
+      "FOMO vzniká, když růst cen nebo výsledky ostatních vyvolávají pocit naléhavosti. Emoční rozhodování může nahradit předem stanovená kritéria. Promeškaná příležitost není finanční ztrátou.",
+      "Cena rychle roste, ale kritéria vzdělávací hypotézy nejsou splněna. Samotný růst ji nepotvrzuje.",
+      "Co je neuskutečněný obchod?",
+      [
+        "Nevyhnutelná ztráta",
+        "Nevyužitá příležitost, nikoli skutečná ztráta",
+        "Nutnost okamžitě vstoupit"
+      ],
+      1,
+      "Bez obchodu nevzniká obchodní ztráta."
+    ],
+    "psych-loss": [
+      "Averze ke ztrátě",
+      "Averze ke ztrátě je sklon prožívat ztráty silněji než srovnatelné zisky. Může ztěžovat objektivní hodnocení nových informací. Vstupní cena sama neurčuje budoucí cenu.",
+      "Vzdělávací hypotéza byla zneplatněna, ale účastník čeká na návrat k původní ceně jen proto, že nechce uznat chybu.",
+      "Jaké kognitivní zkreslení příklad ukazuje?",
+      [
+        "Diverzifikaci",
+        "Averzi ke ztrátě",
+        "Rebalancování"
+      ],
+      1,
+      "Neochota uznat ztrátu může ztěžovat hodnocení hypotézy."
+    ],
+    "psych-revenge": [
+      "Obchodování z pomsty (Revenge Trading)",
+      "Obchodování z pomsty je impulzivní snaha okamžitě získat zpět ztrátu novým obchodem. Předchozí ztráty nezvyšují pravděpodobnost správnosti další hypotézy. Přestávka a přezkoumání procesu pomáhají oddělit emoce od hodnocení.",
+      "Po dvou simulovaných ztrátách účastník zvětší další pozici jen proto, aby rychle získal ztráty zpět.",
+      "Co motivuje toto rozhodnutí?",
+      [
+        "Nové ověřené informace",
+        "Zaručená grafická formace",
+        "Touha získat zpět ztráty"
+      ],
+      2,
+      "Předchozí ztráty samy nepotvrzují novou hypotézu."
+    ],
+    "psych-overconfidence": [
+      "Přehnaná sebedůvěra a náhoda",
+      "Série zisků může vyvolat přehnanou sebedůvěru. Malý vzorek neumožňuje spolehlivě odlišit schopnosti od náhody. Úspěch v simulaci nedokazuje budoucí ziskovost.",
+      "Tři úspěšné simulované obchody za sebou nedokazují robustnost strategie.",
+      "Co lze vyvodit ze tří výsledků?",
+      [
+        "Pouze výsledek tohoto malého vzorku",
+        "Zaručený úspěch",
+        "Nepřítomnost rizika"
+      ],
+      0,
+      "Hodnocení robustnosti vyžaduje více dat a testů."
+    ],
+    "psych-confirmation": [
+      "Konfirmační zkreslení",
+      "Konfirmační zkreslení je sklon vyhledávat a vykládat důkazy ve prospěch existujícího přesvědčení. Objektivní hodnocení zohledňuje i podmínky, které by mohly hypotézu zneplatnit.",
+      "Byl nalezen možný obrat, ale některá data mu odporují. Jejich ignorování vede k jednostrannému hodnocení.",
+      "Co pomáhá ověřit hypotézu?",
+      [
+        "Hledání pouze potvrzujících důkazů",
+        "Hledání podpůrných i protichůdných důkazů",
+        "Ignorování rozporů"
+      ],
+      1,
+      "Protichůdné důkazy jsou pro hodnocení také důležité."
+    ],
+    "psych-anchoring": [
+      "Efekt ukotvení",
+      "Ukotvení je nadměrná závislost na první pozorované hodnotě nebo odhadu. Dřívější maximum, vstupní cena či předpověď se mohou stát psychologickým referenčním bodem navzdory změně podmínek.",
+      "Aktivum dříve stálo 100. Dnešní cena 50 automaticky neznamená příležitost.",
+      "Co dokazuje dřívější maximum?",
+      [
+        "Nutný návrat ceny",
+        "Zaručené podhodnocení",
+        "Pouze historickou skutečnost"
+      ],
+      2,
+      "Historická cena nezaručuje budoucí hodnotu."
+    ],
+    "psych-recency": [
+      "Zkreslení ve prospěch nedávných událostí",
+      "Toto zkreslení přikládá nadměrnou váhu posledním pozorováním oproti širším informacím. Několik růstových svíček nezaručuje pokračování růstu. Důležité jsou měřítko a kontext.",
+      "Po třech zelených svíčkách účastník považuje pokračování růstu za nevyhnutelné.",
+      "V čem spočívá chyba?",
+      [
+        "V použití OHLC",
+        "V přeceňování posledních pozorování",
+        "Ve výpočtu objemu"
+      ],
+      1,
+      "Krátká posloupnost nezaručuje další výsledek."
+    ],
+    "psych-herd": [
+      "Stádní chování a sociální tlak",
+      "Sociální schválení může vést k napodobování ostatních bez nezávislého hodnocení. Popularita nedokazuje pravdivost. Je třeba rozlišovat pozorování, hypotézy a reklamní tvrzení.",
+      "Mnoho lidí v chatu slibuje zaručené zisky. Počet zpráv není důkazem o trhu.",
+      "Co ukazuje popularita slibu?",
+      [
+        "Zaručené výnosy",
+        "Přesnost předpovědi",
+        "Pouze rozšířenost přesvědčení"
+      ],
+      2,
+      "Popularita a důvěryhodnost jsou odlišné pojmy."
+    ],
+    "psych-overtrade": [
+      "Nadměrné obchodování a únava",
+      "Overtrading je nadměrná obchodní aktivita vzhledem k předem určenému procesu. Časté obchody zvyšují celkové náklady a únava může snižovat pozornost. Je přijatelné, že vhodný scénář neexistuje.",
+      "Deset dalších obchodů s poplatkem 2 jednotky za každý znamená náklady 20 jednotek bez dalších výdajů.",
+      "Jaká je celková výše dodatečných poplatků?",
+      [
+        "20",
+        "2",
+        "200"
+      ],
+      0,
+      "10 × 2 = 20. Samotná četnost nedokazuje kvalitu."
+    ],
+    "psych-process": [
+      "Disciplína a hodnocení procesu",
+      "Kvalita rozhodnutí a jeho náhodný výsledek jsou odlišné věci. Dobře podložené simulované rozhodnutí může vést ke ztrátě a špatně podložené k zisku. Přezkoumání procesu hodnotí dodržování pravidel, náklady a kvalitu dat.",
+      "Účastník poruší vzdělávací plán, ale dosáhne zisku. Jeden výsledek nepotvrzuje proces.",
+      "Co v tomto případě ukazuje zisk?",
+      [
+        "Porušování pravidel je vždy prospěšné",
+        "Pozorovaný výsledek, nikoli důkaz kvality rozhodnutí",
+        "Nepřítomnost rizika"
+      ],
+      1,
+      "Jeden výsledek nenahrazuje hodnocení procesu."
+    ],
+    "fund-macro": [
+      "Makroekonomie a HDP",
+      "Hrubý domácí produkt (HDP) měří hodnotu konečného zboží a služeb vyprodukovaných v ekonomice za určité období. Reálný HDP zohledňuje změny cen. Trhy reagují také na odchylky od očekávání, nikoli pouze na zveřejněné údaje.",
+      "Reálný HDP vzroste ze 100 na 103 hypotetických jednotek.",
+      "Jaký je reálný růst?",
+      [
+        "3 %",
+        "103 %",
+        "0,3 %"
+      ],
+      0,
+      "(103/100 − 1) × 100 = 3 %."
+    ],
+    "fund-inflation": [
+      "Inflace a cenové indexy",
+      "Inflace je růst obecné cenové hladiny. Index spotřebitelských cen sleduje změnu nákladů na koš zboží a služeb. Pokles míry inflace neznamená pokles cen.",
+      "Index za rok vzroste ze 120 na 126.",
+      "Jaká je roční inflace?",
+      [
+        "6 %",
+        "5 %",
+        "26 %"
+      ],
+      1,
+      "(126/120 − 1) × 100 = 5 %."
+    ],
+    "fund-rates": [
+      "Úrokové sazby a centrální banky",
+      "Měnová politika ovlivňuje náklady financování, poptávku a ocenění aktiv. Za jinak stejných podmínek vyšší požadovaný výnos snižuje současnou hodnotu pevných budoucích plateb. Reakce trhu závisí také na očekáváních.",
+      "Platba 110 za rok má dnes hodnotu 100 při diskontní sazbě 10 %.",
+      "Co se stane se současnou hodnotou při zvýšení diskontní sazby?",
+      [
+        "Vždy vzroste",
+        "Nezmění se",
+        "Za jinak stejných podmínek klesne"
+      ],
+      2,
+      "Současná hodnota = budoucí platba / (1 + sazba)."
+    ],
+    "fund-news": [
+      "Ekonomický kalendář a očekávání",
+      "Zveřejnění údajů o zaměstnanosti, inflaci, HDP a rozhodnutí centrálních bank může změnit očekávání. Důležité jsou referenční období, čas zveřejnění, revize údajů a odchylky od konsenzuální předpovědi. Směr reakce není zaručen.",
+      "Očekávala se inflace 3 %, ale zveřejněna je hodnota 4 %.",
+      "Jaká je odchylka od očekávání?",
+      [
+        "1 procentní bod",
+        "4 procentní body",
+        "7 %"
+      ],
+      0,
+      "4 % − 3 % = 1 procentní bod."
+    ],
+    "fund-statements": [
+      "Tři účetní výkazy",
+      "Rozvaha ukazuje aktiva, závazky a vlastní kapitál k určitému datu. Výkaz zisku a ztráty ukazuje výnosy a náklady za období. Výkaz peněžních toků ukazuje pohyby peněžních prostředků. Zisk a peněžní toky jsou odlišné.",
+      "Aktiva 500, závazky 300.",
+      "Jaký je vlastní kapitál?",
+      [
+        "800",
+        "200",
+        "300"
+      ],
+      1,
+      "Aktiva minus závazky = 200."
+    ],
+    "fund-margin": [
+      "Tržby, zisk a marže",
+      "Tržby vyjadřují účetně uznané výnosy z prodeje. Čistý zisk je výsledek po uznaných nákladech a daních. Čistá marže je čistý zisk dělený tržbami. Porovnávání vyžaduje srovnatelná období a účetní pravidla.",
+      "Tržby 1 000; čistý zisk 80.",
+      "Jaká je čistá marže?",
+      [
+        "80 %",
+        "0,8 %",
+        "8 %"
+      ],
+      2,
+      "80 / 1 000 × 100 = 8 %."
+    ],
+    "fund-cashflow": [
+      "Peněžní toky a zadluženost",
+      "Provozní peněžní tok odráží pohyby peněžních prostředků z provozní činnosti. Zjednodušený volný peněžní tok je provozní tok minus kapitálové výdaje. Analýza dluhu zohledňuje splatnosti, úrokové sazby a schopnost obsluhovat dluh.",
+      "Provozní peněžní tok 120; kapitálové výdaje 50.",
+      "Jaký je zjednodušený FCF?",
+      [
+        "70",
+        "170",
+        "50"
+      ],
+      0,
+      "120 − 50 = 70."
+    ],
+    "fund-valuation": [
+      "Tržní kapitalizace a P/E",
+      "Tržní kapitalizace akcií je cena akcie vynásobená počtem akcií v oběhu. P/E dělí kapitalizaci ziskem připadajícím na držitele kmenových akcií za srovnatelné období. Při nulovém nebo záporném zisku bývá P/E málo vypovídající. Nízké P/E nedokazuje podhodnocení.",
+      "Cena 20, 100 akcií, roční zisk 200.",
+      "Jaký je poměr P/E?",
+      [
+        "2",
+        "10",
+        "100"
+      ],
+      1,
+      "20 × 100 / 200 = 10."
+    ],
+    "fund-dcf": [
+      "Diskontování a oceňování",
+      "Metoda DCF odhaduje současnou hodnotu očekávaných budoucích peněžních toků pomocí diskontní sazby. Výsledek je citlivý na předpoklady růstu, rizika a terminální hodnoty. Neurčuje jedinou správnou tržní cenu.",
+      "Hypotetická platba 121 za dva roky, roční diskontní sazba 10 %.",
+      "Jaká je současná hodnota?",
+      [
+        "121",
+        "110",
+        "100"
+      ],
+      2,
+      "121 / 1,1² = 100."
+    ],
+    "fund-tokenomics": [
+      "Tokenomika a nabídka tokenů",
+      "Tokenomika zkoumá emisi, distribuci, užitečnost, pobídky a uvolňování tokenů. Kapitalizace v oběhu je cena × nabídka v oběhu. FDV je hypotetické ocenění celkové nabídky při současné ceně, nikoli předpověď přílivu peněz. Interní SP a MV nejsou peněžní aktiva.",
+      "Hypotetický token stojí 2; v oběhu je 100 a maximální nabídka je 500.",
+      "Jaká je kapitalizace v oběhu?",
+      [
+        "200",
+        "1 000",
+        "500"
+      ],
+      0,
+      "2 × 100 = 200; FDV při maximální nabídce = 1 000."
+    ],
+    "fund-dilution": [
+      "Ředění podílu a uvolňování tokenů",
+      "Zvýšení počtu jednotek může snížit podíl stávajícího držitele, který další jednotky nenakoupí. Uvolnění nemusí znamenat okamžitý prodej a změna nabídky neurčuje automaticky cenu. Je třeba ověřit harmonogram a podmínky emise.",
+      "Držitel vlastní 10 ze 100 jednotek. Je vydáno dalších 100 a jeho množství zůstává stejné.",
+      "Jaký je jeho nový podíl?",
+      [
+        "10 %",
+        "5 %",
+        "20 %"
+      ],
+      1,
+      "10 / 200 × 100 = 5 %."
+    ],
+    "fund-research": [
+      "Zdroje a fundamentální hypotézy",
+      "Primární zdroje zahrnují zprávy emitentů, oficiální statistiky a dokumenty regulátorů. Ověř datum, referenční období, měnu, metodu, střety zájmů a protichůdné důkazy. Fundamentální a technická analýza jsou odlišné metody; žádná nezaručuje výsledky.",
+      "Na sociálních sítích se slibuje růst zisku, ale výkazy jej nepotvrzují.",
+      "Co je ověřitelný fakt?",
+      [
+        "Slib autora",
+        "Popularita příspěvku",
+        "Zveřejněná data za konkrétní období"
+      ],
+      2,
+      "Primární data umožňují ověřovat tvrzení; předpovědi zůstávají hypotézami."
+    ],
+    "crypto-ledger": [
+      "Kryptoměny a blockchain",
+      "Kryptoměna je digitální aktivum, jehož pravidla převodu určuje síťový protokol. Blockchain je evidence propojených bloků dat, jejíž kopie mohou udržovat nezávislé uzly. Ne všechna digitální aktiva jsou decentralizovaná.",
+      "Uzly ověřují převod podle pravidel sítě.",
+      "Co je blockchain?",
+      [
+        "Heslo k burze",
+        "Evidence propojených dat",
+        "Záruka růstu cen"
+      ],
+      1,
+      "Blockchain ukládá informace, nikoli přísliby výnosů."
+    ],
+    "crypto-bitcoin": [
+      "Bitcoin, kryptografické hashe a potvrzení",
+      "Bitcoin využívá kryptografické hashe k propojení bloků a digitální podpisy k autorizaci utrácení prostředků. Uzly ověřují pravidla; těžaři vytvářejí bloky pomocí důkazu práce. Potvrzení snižují riziko reorganizace, ale neposkytují absolutní záruku.",
+      "Transakce zahrnutá do bloku získá první potvrzení.",
+      "Co dokazuje digitální podpis?",
+      [
+        "Autorizaci pomocí odpovídajícího klíče",
+        "Totožnost podle pasu",
+        "Zaručený zisk"
+      ],
+      0,
+      "Podpis dokazuje kontrolu odpovídajícího klíče, nikoli osobní totožnost."
+    ],
+    "crypto-consensus": [
+      "Konsenzus: Proof of Work a Proof of Stake",
+      "PoW využívá výpočetní práci, zatímco PoS ekonomický vklad validátorů a pravidla protokolu. Zdroje, rizika a konečnost transakcí se liší. Staking může zahrnovat uzamčení prostředků, změny cen a sankce.",
+      "Bitcoin používá PoW a Ethereum PoS.",
+      "Co znamená PoS?",
+      [
+        "Zaručený úrok",
+        "Důkaz práce",
+        "Proof of Stake (důkaz podílu)"
+      ],
+      2,
+      "Důkaz podílu využívá ekonomický závazek a pravidla konsenzu."
+    ],
+    "crypto-coins": [
+      "Mince, tokeny a chytré kontrakty",
+      "Nativní mince patří k protokolu sítě. Token lze vydat prostřednictvím chytrého kontraktu v existující síti. Chytré kontrakty jsou programy s pravidly provádění; chyby kódu a oprávnění správce vytvářejí rizika.",
+      "ETH je nativní aktivum Etherea; ERC-20 je standard pro zaměnitelné tokeny.",
+      "Co je chytrý kontrakt?",
+      [
+        "Program s pravidly provádění",
+        "Bankovní vklad",
+        "Pojištění proti ztrátám"
+      ],
+      0,
+      "Kód provádí pravidla, ale nezaručuje jejich bezpečnost."
+    ],
+    "crypto-wallet": [
+      "Peněženka, adresa a soukromý klíč",
+      "Peněženka spravuje klíče, místo aby ukládala mince jako soubory. Veřejná adresa slouží k příjmu prostředků; soukromý klíč autorizuje podpisy. Obnovovací fráze může obnovit klíče v mnoha peněženkách. Nikdy ji nesdílej.",
+      "Osoba vydávající se za pracovníka podpory žádá obnovovací frázi. Je to nebezpečné.",
+      "Co se nesmí sdílet ani s podporou?",
+      [
+        "Veřejná přijímací adresa",
+        "Soukromý klíč nebo obnovovací fráze",
+        "Název sítě"
+      ],
+      1,
+      "Kdo vlastní tajné klíče, může ovládat prostředky."
+    ],
+    "crypto-custody": [
+      "Úschova třetí stranou a vlastní úschova",
+      "Při vlastní úschově odpovídá uživatel za klíče a zálohy. Při úschově třetí stranou spravuje klíče zprostředkovatel, což přidává riziko kybernetických útoků, platební neschopnosti nebo blokace. Hardwarové peněženky snižují některá rizika, ale nezabrání všem chybám.",
+      "Zůstatek na burze neznamená kontrolu nad jejími soukromými klíči.",
+      "Jaké dodatečné riziko přináší úschova třetí stranou?",
+      [
+        "Zaručené vrácení prostředků",
+        "Nepřítomnost rizika",
+        "Riziko zprostředkovatele"
+      ],
+      2,
+      "Přístup závisí na zprostředkovateli."
+    ],
+    "crypto-transfer": [
+      "Sítě, poplatky a převody",
+      "Stejný symbol může existovat v různých sítích. Adresa, síť, aktivum a případně memo/tag musejí odpovídat údajům příjemce. Poplatky závisí na pravidlech protokolu a vytížení sítě. Chybné převody bývají nevratné.",
+      "Shodné názvy tokenů neznamenají kompatibilní sítě.",
+      "Co je třeba ověřit před převodem?",
+      [
+        "Pouze cenu",
+        "Síť, adresu, aktivum a požadované údaje",
+        "Pouze logo"
+      ],
+      1,
+      "Všechny údaje převodu musejí souhlasit; chyby mohou být nevratné."
+    ],
+    "crypto-stable": [
+      "Stablecoiny a ztráta parity",
+      "Stablecoin se snaží udržet cenu vzhledem k referenční hodnotě. Mechanismy zahrnují rezervy, zajištění a algoritmická pravidla. Může dojít ke ztrátě parity i problémům se zpětným odkupem, likviditou či protistranou.",
+      "Hypotetický token s cílovou cenou 1 se obchoduje za 0,90.",
+      "Co se stalo?",
+      [
+        "Odchylka 10 % od referenční hodnoty",
+        "Zaručený výnos 10 %",
+        "Cena se nemůže změnit"
+      ],
+      0,
+      "Cena se odchýlila o 10 %; parita není záruka."
+    ],
+    "crypto-exchange": [
+      "CEX, DEX a spotové trhy",
+      "Centralizovaná burza (CEX) obvykle spravuje účty a příkazy. Decentralizovaná burza (DEX) používá protokol a chytré kontrakty. Spotový trh zahrnuje směnu samotného aktiva na rozdíl od derivátů. Náklady, likvidita a rizika se liší.",
+      "Směna na DEX může proběhnout prostřednictvím fondu likvidity.",
+      "Co charakterizuje DEX?",
+      [
+        "Vždy nulové poplatky",
+        "Vždy zaručená cena",
+        "Provedení prostřednictvím decentralizovaného protokolu"
+      ],
+      2,
+      "DEX využívá protokol; rizika provedení a kódu zůstávají."
+    ],
+    "crypto-defi": [
+      "DeFi, fondy likvidity a výnosy",
+      "DeFi zahrnuje finanční aplikace založené na blockchainu, například směnu a půjčování. Poskytovatelé likvidity čelí změnám složení fondu, rizikům kontraktů a ztrátám oproti prostému držení aktiv. APY je odhadovaný roční výnos se složeným úročením, nikoli zaručená sazba.",
+      "Inzerované vysoké APY může záviset na dočasných pobídkách.",
+      "Co znamená vysoké APY?",
+      [
+        "Zaručené platby",
+        "Odhadovaný roční výnos za určitých předpokladů",
+        "Nepřítomnost rizika"
+      ],
+      1,
+      "Odhady závisejí na sazbách a podmínkách; skutečné výsledky se mohou lišit."
+    ],
+    "crypto-explorer": [
+      "Blockchainové průzkumníky a transparentnost",
+      "Průzkumníky zobrazují dostupné záznamy sítě včetně transakcí, bloků, stavů a adres. Hash transakce je identifikátor, nikoli tajný klíč. Veřejné sítě jsou často pseudonymní, ale aktivitu adres lze spojit s osobami. Průzkumník nedokazuje důvěryhodnost projektu.",
+      "Hash umožňuje najít transakci v příslušné síti.",
+      "Co umožňuje hash transakce?",
+      [
+        "Najít dostupné údaje o transakci",
+        "Odhalit soukromý klíč",
+        "Předpovědět budoucí ceny"
+      ],
+      0,
+      "Hash identifikuje záznam, nikoli tajný klíč."
+    ],
+    "crypto-security": [
+      "Podvody a digitální bezpečnost",
+      "Mezi běžné hrozby patří phishing, falešné aplikace, přísliby zaručených výnosů, falešná podpora a nebezpečná oprávnění chytrých kontraktů. Ověřuj oficiální zdroje, nikdy nezadávej tajné fráze na neznámé weby a nepodepisuj transakce, kterým nerozumíš. Studium v akademii nevyžaduje skutečnou peněženku ani vklad.",
+      "Neznámý web slibuje zdvojnásobení prostředků po připojení peněženky.",
+      "Co je varovný signál?",
+      [
+        "Vzdělávací text",
+        "Nepřítomnost povinného vkladu",
+        "Zaručené zdvojnásobení na neznámém webu"
+      ],
+      2,
+      "Zaručené výnosy a požadavky na přístup k peněžence jsou vážné varovné signály."
+    ]
+  },
+  "ui": {
+    "ui": [
+      "Light of the Sun Crypto Academy",
+      "Modul 2 · Základy finančních trhů",
+      "Bezplatný úvodní kurz · 12 lekcí",
+      "Dokončeno",
+      "Lekce",
+      "Příklad",
+      "Ověř si znalosti",
+      "Správně!",
+      "Zkus to znovu.",
+      "Předchozí",
+      "Další",
+      "Všechny lekce jsou dokončeny!",
+      "Pokrok se ukládá do účtu. SP se nepřidělují.",
+      "Kurz je dostupný v češtině."
+    ],
+    "extra": [
+      "Vzdělávací modul",
+      "Modul 3 · Řízení rizika",
+      "Bezplatný kurz",
+      "Vzdělávací kalkulačka · nákup bez páky",
+      "Hypotetický kapitál",
+      "Rizikový rozpočet, %",
+      "Vstupní cena",
+      "Stop",
+      "Cíl",
+      "Vstupní náklady na jednotku",
+      "Výstupní náklady na jednotku",
+      "Rozpočet ztráty",
+      "Celé jednotky",
+      "Plánovaná ztráta",
+      "Potenciální výsledek",
+      "Zisk / riziko",
+      "Použitý kapitál",
+      "Zadej platné hodnoty: stop pod vstupní cenou, cíl nad ní.",
+      "Hypotetický výpočet: stop nezaručuje realizační cenu. Nejde o obchodní doporučení.",
+      "Pokles kapitálu, %",
+      "Potřebný růst k návratu",
+      "Pokles musí být od 0 % včetně do méně než 100 %."
+    ],
+    "capitalWords": [
+      "Modul 4 · Správa kapitálu",
+      "Otevřít kurz",
+      "Zavřít kurz",
+      "Složené úročení · hypotetický scénář",
+      "Počáteční kapitál",
+      "Sazba za období, %",
+      "Počet období",
+      "Konečná hodnota",
+      "Změna kapitálu",
+      "Nominální výnos, %",
+      "Inflace, %",
+      "Reálný výnos",
+      "Váha aktiva A, %",
+      "Výnos A, %",
+      "Výnos B, %",
+      "Výnos portfolia",
+      "Zkontroluj zadané hodnoty",
+      "Vzdělávací výpočty nejsou předpovědí výnosů.",
+      "Oficiální kanál Telegram"
+    ],
+    "psychWords": [
+      "Modul 5 · Psychologie obchodování",
+      "Kontrolní seznam vzdělávacích rozhodnutí",
+      "Dokážu vysvětlit hypotézu a kritéria jejího ověření.",
+      "Zohlednil jsem protichůdné důkazy.",
+      "Rozumím možným ztrátám a nákladům.",
+      "Nesnažím se získat zpět ztráty ani kopírovat obchody ostatních.",
+      "Dokážu se vzdát obchodu bez pocitu naléhavosti.",
+      "Soustředím se a nejednám pod vlivem únavy.",
+      "Ověřeno",
+      "Všechny body byly ověřeny. Nejde o obchodní signál ani záruku.",
+      "Nezaškrtnuté body jsou důvodem k přezkoumání vzdělávacího scénáře.",
+      "Obnovit seznam"
+    ],
+    "fundWords": [
+      "Modul 6 · Fundamentální analýza",
+      "Vzdělávací ocenění společnosti",
+      "Cena akcie",
+      "Počet akcií v oběhu",
+      "Roční čistý zisk připadající na držitele kmenových akcií",
+      "Roční tržby",
+      "Tržní kapitalizace",
+      "P/E",
+      "Čistá marže, %",
+      "Tokenomika · hypotetický token",
+      "Cena tokenu",
+      "Nabídka v oběhu",
+      "Maximální nabídka",
+      "Kapitalizace v oběhu",
+      "FDV",
+      "Podíl v oběhu, %",
+      "Diskontování",
+      "Budoucí platba",
+      "Sazba za období, %",
+      "Počet období",
+      "Současná hodnota",
+      "Žádná platná hodnota",
+      "Hypotetické výpočty nejsou oceněním skutečných aktiv ani doporučením."
+    ],
+    "cryptoWords": [
+      "Modul 1 · Základy kryptoměn",
+      "Doplňkové zdroje",
+      "Jak funguje Bitcoin",
+      "Bezpečnost Etherea",
+      "Varování před kryptoměnovými podvody"
+    ],
+    "progressWords": [
+      "Pokrok se ukládá do účtu. Pokrok hosta zůstává v tomto prohlížeči. Pro získání certifikátu odpovídej na otázky po přihlášení.",
+      "Synchronizace…",
+      "Synchronizace se nezdařila. Zkus to znovu",
+      "Uloženo do účtu",
+      "Pokrok hosta"
+    ],
+    "exam": [
+      "Závěrečná zkouška",
+      "Dokonči všech 64 lekcí a odemkni zkoušku.",
+      "Zahájit zkoušku",
+      "Otázka",
+      "Předchozí",
+      "Další",
+      "Zadej jméno a příjmení přesně tak, jak se mají zobrazit na certifikátu.",
+      "Jméno a příjmení",
+      "Odeslat k vyhodnocení",
+      "Přihlas se, abys mohl složit zkoušku a získat certifikát.",
+      "Zkouška nesložena",
+      "Zkouška úspěšně složena",
+      "Certifikát o absolvování kurzu",
+      "Uložit / vytisknout PDF",
+      "Opakovat zkoušku",
+      "Načítání…",
+      "Připojení k serveru se nezdařilo. Zkus to znovu.",
+      "64 otázek · hranice úspěšnosti 52/64 · zdarma · bez časového limitu. Vzdělávací zkouška s přístupem k materiálům, nikoli akreditace pod dohledem.",
+      "Správné odpovědi",
+      "Certifikát již byl vydán",
+      "Číslo certifikátu",
+      "Datum vydání",
+      "Interní certifikát akademie, nikoli profesní licence nebo akreditace. Jméno poskytuje student.",
+      "Před vydáním ověř jméno a příjmení: budou uloženy na certifikátu.",
+      "Odpověď zaznamenána",
+      "Zavřít zkoušku"
+    ]
+  }
+}
