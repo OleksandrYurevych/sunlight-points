@@ -6,9 +6,63 @@ const catalog=Object.freeze(Object.fromEntries(definitions.map(([id,en,ru,uk,des
 const avg=a=>a.length?a.reduce((x,y)=>x+y,0)/a.length:0;
 const fit=points=>{const mx=avg(points.map(p=>p.i)),my=avg(points.map(p=>p.p)),den=points.reduce((s,p)=>s+(p.i-mx)**2,0);const slope=den?points.reduce((s,p)=>s+(p.i-mx)*(p.p-my),0)/den:0;return {s:slope,at:i=>my+slope*(i-mx)};};
 const pt=(i,p)=>({i,p});
+// Geometry similarity is a descriptive score, not a calibrated probability.
+// Score only families with an explicit, interpretable metric.
+function patternFit(id,points,data){
+ const clamp=x=>Math.max(0,Math.min(1,x));
+ const similarity=(difference,scale)=>clamp(1-difference/Math.max(scale,1e-12));
+ const symmetry=(a,b)=>Math.min(a,b)/Math.max(a,b,1);
+ let metrics=null;
+ if(['dt','db'].includes(id)&&points.length===3){
+  const [a,b,c]=points,depth=Math.min(Math.abs(a.p-b.p),Math.abs(c.p-b.p));
+  metrics={price:similarity(Math.abs(a.p-c.p),depth),time:symmetry(b.i-a.i,c.i-b.i)};
+ }else if(['tt','tb','hs','ihs'].includes(id)&&points.length===5){
+  const [a,b,c,d,e]=points,depth=Math.min(Math.abs(a.p-b.p),Math.abs(e.p-d.p));
+  const diff=['tt','tb'].includes(id)?Math.max(a.p,c.p,e.p)-Math.min(a.p,c.p,e.p):Math.abs(a.p-e.p);
+  metrics={price:similarity(diff,depth),neck:similarity(Math.abs(b.p-d.p),depth),time:symmetry(c.i-a.i,e.i-c.i)};
+ }else if(['doji','dragon','grave','longdoji','rickshaw','takuri'].includes(id)&&points.length===1){
+  const c=data[points[0].i],range=c.h-c.l;if(range<=0)return null;
+  metrics={body:clamp(1-Math.abs(c.o-c.c)/range)};
+ }else if(['abcd','moveup','movedn'].includes(id)&&points.length===4){
+  const [a,b,c,d]=points,ab=Math.abs(a.p-b.p),cd=Math.abs(c.p-d.p);
+  metrics={price:Math.min(ab,cd)/Math.max(ab,cd,1e-12),time:symmetry(b.i-a.i,d.i-c.i)};
+ }
+ if(!metrics)return null;
+ return {score:Math.round(avg(Object.values(metrics))*100),metrics:Object.fromEntries(Object.entries(metrics).map(([key,v])=>[key,Math.round(v*100)]))};
+}
+// Repeated swing levels from the latest continuous run of closed candles.
+// Two distinct pivots at least three bars apart are required per zone.
+function scanLevels(candles,intervalMs,now=Date.now()){
+ if(!Array.isArray(candles)||!Number.isFinite(intervalMs)||intervalMs<=0||!Number.isFinite(now))return [];
+ let run=[];
+ for(let i=0;i<candles.length;i++){
+  const c=candles[i],valid=c&&Number.isFinite(c.time)&&[c.o,c.h,c.l,c.c].every(Number.isFinite)&&c.h>=Math.max(c.o,c.c)&&c.l<=Math.min(c.o,c.c);
+  if(!valid){run=[];continue;}
+  if(c.time+intervalMs>now)break;
+  if(run.length&&c.time-run.at(-1).time!==intervalMs)run=[];
+  run.push({...c,i});
+ }
+ run=run.slice(-60);
+ if(run.length<7)return [];
+ const last=run.at(-1),atr=avg(run.map((c,i)=>i?Math.max(c.h-c.l,Math.abs(c.h-run[i-1].c),Math.abs(c.l-run[i-1].c)):c.h-c.l));
+ if(!Number.isFinite(atr)||atr<=0)return [];
+ const tolerance=Math.max(atr*.3,Math.abs(last.c)*.0001),clusters=[];
+ for(let i=2;i<run.length-2;i++){
+  const c=run[i],neighbors=run.slice(i-2,i+3).filter(v=>v!==c);
+  for(const [kind,p,match] of [['high',c.h,neighbors.every(v=>c.h>v.h)],['low',c.l,neighbors.every(v=>c.l<v.l)]]){
+   if(!match)continue;
+   const eligible=clusters.filter(z=>z.kind===kind&&Math.abs(p-z.price)<=tolerance&&c.i-z.last>=3&&Math.max(z.max,p)-Math.min(z.min,p)<=2*tolerance).sort((a,b)=>Math.abs(a.price-p)-Math.abs(b.price-p));
+   const z=eligible[0];
+   if(z){z.price=(z.price*z.touches+p)/(z.touches+1);z.touches++;z.last=c.i;z.min=Math.min(z.min,p);z.max=Math.max(z.max,p);}
+   else if(!clusters.some(z=>z.kind===kind&&Math.abs(p-z.price)<=tolerance&&c.i-z.last<3))clusters.push({kind,price:p,touches:1,first:c.i,last:c.i,min:p,max:p});
+  }
+ }
+ const levels=clusters.filter(z=>z.touches>=2&&((z.kind==='high'&&z.price>last.c)||(z.kind==='low'&&z.price<last.c))).map(z=>({...z,type:z.kind==='high'?'resistance':'support',distance:Math.abs(z.price-last.c)}));
+ return ['support','resistance'].flatMap(type=>levels.filter(z=>z.type===type).sort((a,b)=>a.distance-b.distance||b.touches-a.touches).slice(0,3));
+}
 function scanSegment(candles,intervalMs,now){
  const data=candles.map((c,i)=>({...c,i})).filter(c=>Number.isFinite(c.time)&&c.time+intervalMs<=now&&[c.o,c.h,c.l,c.c].every(Number.isFinite)&&c.h>=Math.max(c.o,c.c)&&c.l<=Math.min(c.o,c.c));
- const result=[],add=(id,points,start,end,opts={})=>{if(!catalog[id]||!points.length)return;result.push({id,points,start,end,kind:opts.kind||'candle',confirmed:opts.confirmed??null,geometryOnly:!!opts.geometryOnly,lines:opts.lines||[],level:opts.level??null,breakout:opts.breakout??null});};
+ const result=[],add=(id,points,start,end,opts={})=>{if(!catalog[id]||!points.length)return;result.push({id,points,start,end,kind:opts.kind||'candle',confirmed:opts.confirmed??null,geometryOnly:!!opts.geometryOnly,lines:opts.lines||[],level:opts.level??null,breakout:opts.breakout??null,fit:patternFit(id,points,data)});};
  const shape=c=>{const r=c.h-c.l,b=Math.abs(c.c-c.o);return {r,b,up:c.c>c.o,dn:c.c<c.o,top:Math.max(c.o,c.c),bottom:Math.min(c.o,c.c),u:c.h-Math.max(c.o,c.c),d:Math.min(c.o,c.c)-c.l};};
  function context(i,len=5){const a=data.slice(Math.max(0,i-len),i);if(a.length<3)return 0;const atr=avg(a.map(c=>c.h-c.l));return a.at(-1).c-a[0].o>atr*.6?1:a.at(-1).c-a[0].o<-atr*.6?-1:0}
  for(let i=0;i<data.length;i++){
@@ -277,5 +331,5 @@ function scan(candles,intervalMs,now=Date.now()){
  flush();
  return out.sort((a,b)=>b.end-a.end||(b.kind==='chart')-(a.kind==='chart')||Number(b.confirmed)-Number(a.confirmed));
 }
-global.SunMarketPatterns=Object.freeze({catalog,scan});
+global.SunMarketPatterns=Object.freeze({catalog,scan,scanLevels});
 })(window);
