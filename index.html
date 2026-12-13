@@ -266,13 +266,27 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
 #sm-demo-chart{aspect-ratio:760/420;background:#0c131d;border-radius:0;touch-action:pan-y}
 .sm-terminal-bottom{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;color:#98a5b6;font:11px system-ui;padding:5px 4px}
 @media(max-width:480px){#sunmarket-demo .sm-terminal{padding:4px}#sm-demo-periods button{padding:5px 7px}#sm-demo-ohlc{font-size:10px}.sm-terminal-bottom{font-size:10px}}
+
+#sunmarket-demo .sm-pattern-tools{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:6px 4px;border-top:1px solid #26313e}
+#sunmarket-demo .sm-pattern-tools label{display:flex;align-items:center;gap:5px;font:600 12px system-ui;color:#efcb85}
+#sm-pattern-enabled{width:15px;height:15px;accent-color:#e8ba63;margin:0}
+#sm-pattern-select{min-width:100px;max-width:100%;width:auto;flex:1;padding:5px;border:1px solid #4b5564;background:#151e29;color:#eee4ce;font:12px system-ui;border-radius:6px}
+#sm-candle-clock{font:11px ui-monospace,monospace;color:#a6b3bf;white-space:nowrap}
+#sm-pattern-info{padding:9px;margin:4px;border-top:1px solid #303b49;color:#e4d5b7;font:12px/1.5 system-ui;text-align:start;direction:inherit}
+#sm-pattern-info strong{display:block;font-size:14px;color:#e8ba63}
+#sm-pattern-info p{margin:4px 0}
+#sm-pattern-info small{display:block;margin:5px 0}
+.sm-pattern-disclaimer{color:#9aa8b7}
+.sm-pattern-library{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:4px;padding-top:6px}
+.sm-pattern-library span{padding:3px 6px;border:1px solid #344150;border-radius:4px;font-size:11px}
 </style>
+<script src="./sunmarket-patterns.js?v=1"></script>
 <script id="sunmarket-demo-script">
 (()=>{
  const root=document.getElementById('marketSection'),client=window.sunMarketDemoClient;
  if(!root||!client||document.getElementById('sunmarket-demo'))return;
  const ui=document.createElement('section');ui.id='sunmarket-demo';
- ui.innerHTML='<h3 id="sm-demo-heading"></h3><p class="sm-demo-note" id="sm-demo-note"></p><div class="sm-demo-meta"><strong id="sm-demo-price">—</strong><span id="sm-demo-status" role="status"></span><div id="sm-demo-admin" hidden><button type="button" id="sm-demo-toggle"></button></div></div><div class="sm-terminal" dir="ltr"><div class="sm-terminal-top"><div id="sm-demo-periods" role="group" aria-label="Candle interval"><button type="button" data-min="1" aria-pressed="true">1m</button><button type="button" data-min="5" aria-pressed="false">5m</button><button type="button" data-min="15" aria-pressed="false">15m</button><button type="button" data-min="60" aria-pressed="false">1h</button><button type="button" data-min="240" aria-pressed="false">4h</button></div><span class="sm-chart-demo-tag">DEMO · SP/MV</span></div><div id="sm-demo-ohlc" aria-live="off"></div><div class="sm-ma-legend"><span style="color:#e5b950">MA(7)</span><span style="color:#d887c5">MA(25)</span><span style="color:#a396ed">MA(99)</span></div><svg id="sm-demo-chart" viewBox="0 0 760 420" role="img"></svg><div class="sm-terminal-bottom"><span id="sm-demo-volume"></span><span id="sm-demo-range"></span></div></div><div class="sm-demo-bots" id="sm-demo-bots"></div><p id="sm-demo-trades"></p>';
+ ui.innerHTML='<h3 id="sm-demo-heading"></h3><p class="sm-demo-note" id="sm-demo-note"></p><div class="sm-demo-meta"><strong id="sm-demo-price">—</strong><span id="sm-demo-status" role="status"></span><div id="sm-demo-admin" hidden><button type="button" id="sm-demo-toggle"></button></div></div><div class="sm-terminal" dir="ltr"><div class="sm-terminal-top"><div id="sm-demo-periods" role="group" aria-label="Candle interval"><button type="button" data-min="1" aria-pressed="true">1m</button><button type="button" data-min="5" aria-pressed="false">5m</button><button type="button" data-min="15" aria-pressed="false">15m</button><button type="button" data-min="60" aria-pressed="false">1h</button><button type="button" data-min="240" aria-pressed="false">4h</button></div><span class="sm-chart-demo-tag">DEMO · SP/MV</span></div><div class="sm-pattern-tools"><label><input type="checkbox" id="sm-pattern-enabled" checked><span id="sm-pattern-label">Patterns</span></label><select id="sm-pattern-select" aria-label="Detected patterns"></select><span id="sm-candle-clock" dir="ltr"></span></div><div id="sm-demo-ohlc" aria-live="off"></div><div class="sm-ma-legend"><span style="color:#e5b950">MA(7)</span><span style="color:#d887c5">MA(25)</span><span style="color:#a396ed">MA(99)</span></div><svg id="sm-demo-chart" viewBox="0 0 760 420" role="img"></svg><div class="sm-terminal-bottom"><span id="sm-demo-volume"></span><span id="sm-demo-range"></span></div><div id="sm-pattern-info" aria-live="polite"></div></div><div class="sm-demo-bots" id="sm-demo-bots"></div><p id="sm-demo-trades"></p>';
  const realStats=root.querySelector(':scope > .stat-grid'),realChart=root.querySelector(':scope > .market-wrap');if(!realStats||!realChart)return;
  const switcher=document.createElement('div');switcher.id='sm-market-modes';switcher.setAttribute('role','group');
  switcher.innerHTML='<button type="button" id="sm-mode-demo" aria-pressed="true">DEMO</button><button type="button" id="sm-mode-real" aria-pressed="false">Market</button>';
@@ -291,9 +305,117 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
  ar:['SunMarket Engine · تجريبي SP/MV','محاكاة تعليمية: صفقات بين الروبوتات فقط. الأسعار والأرصدة منفصلة عن سوق المشاركين ولا يمكن سحبها أو تحويلها.','نشط','متوقف','تشغيل','إيقاف','أحدث الصفقات التجريبية','لا صفقات','تعذر التحميل','شموع تجريبية · دقيقة','رصيد تجريبي','جارٍ التحقق…','تعذر التحكم']
  };
  const t=()=>dict[(document.documentElement.lang||'en').split('-')[0]]||dict.en;
- let enabled=null,admin=false,busy=false,trades=[],bots=[],authEpoch=0,interval=1;
+ let enabled=null,admin=false,busy=false,trades=[],bots=[],authEpoch=0,interval=1,selectedPattern="",lastPatternCache="",cachedPatterns=[];
  function labels(){modeLabels();let w=t();$('sm-demo-heading').textContent=w[0];$('sm-demo-note').textContent=w[1];$('sm-demo-toggle').textContent=enabled?w[5]:w[4];$('sm-demo-toggle').disabled=enabled===null||busy;$('sm-demo-admin').hidden=!admin;$('sm-demo-chart').setAttribute('aria-label',w[9].replace('1 minute',interval+' min').replace('1 минута',interval+' мин').replace('1 хвилина',interval+' хв'));}
  const n=(v,d=2)=>Number(v).toLocaleString(undefined,{maximumFractionDigits:d});
+
+ const patternWords={
+ ru:['Паттерны','Найденные модели','Недостаточно закрытых свечей','Подходящих моделей не найдено','Фигура обнаружена · пробой не подтверждён','Пробой подтверждён на закрытой свече','Свечная модель · геометрическое совпадение','Учебная разметка ДЕМО. Не прогноз и не торговый сигнал.','Паттерны отключены','Библиотека моделей','До закрытия','Уровень'],
+ uk:['Патерни','Знайдені моделі','Недостатньо закритих свічок','Відповідних моделей не знайдено','Фігуру знайдено · пробій не підтверджено','Пробій підтверджено на закритій свічці','Свічкова модель · геометричний збіг','Навчальна розмітка ДЕМО. Не прогноз і не торговий сигнал.','Патерни вимкнено','Бібліотека моделей','До закриття','Рівень'],
+ en:['Patterns','Detected patterns','Not enough closed candles','No matching pattern found','Shape detected · breakout not confirmed','Breakout confirmed on a closed candle','Candlestick model · geometric match','DEMO learning overlay. Not a forecast or a trading signal.','Patterns off','Pattern library','Candle closes in','Level'],
+ pl:['Formacje','Wykryte formacje','Za mało zamkniętych świec','Nie wykryto formacji','Formacja · wybicie niepotwierdzone','Wybicie na zamkniętej świecy','Formacja świecowa · dopasowanie','Edukacyjne DEMO. Nie jest sygnałem handlowym.','Formacje wyłączone','Biblioteka formacji','Do zamknięcia','Poziom'],
+ ar:['الأنماط','الأنماط المكتشفة','شموع مغلقة غير كافية','لا يوجد نمط مطابق','نمط دون اختراق مؤكد','اختراق مؤكد بشمعة مغلقة','نموذج شموع · تطابق هندسي','عرض تعليمي تجريبي. ليس إشارة تداول.','الأنماط معطلة','مكتبة الأنماط','وقت الإغلاق','المستوى']
+ };
+ const patternLang=()=>document.documentElement.lang.split('-')[0],pw=()=>patternWords[patternLang()]||patternWords.en;
+ const pname=id=>{const d=window.SunMarketPatterns?.catalog[id];return d?(d[patternLang()]||d.en):id};
+ const expl={
+ hs:['Три вершины, средняя выше соседних. Проверяется пробой линии шеи.','Три вершини, середня вища. Перевіряється пробій лінії шиї.'],
+ ihs:['Три впадины, средняя ниже соседних. Проверяется пробой линии шеи.','Три западини, середня нижча. Перевіряється пробій лінії шиї.'],
+ dt:['Две близкие вершины и промежуточная впадина.','Дві близькі вершини та проміжна западина.'],
+ db:['Две близкие впадины и промежуточная вершина.','Дві близькі западини та проміжна вершина.'],
+ tt:['Три близкие вершины. Проверяется пробой поддержки.','Три близькі вершини. Перевіряється пробій підтримки.'],
+ tb:['Три близкие впадины. Проверяется пробой сопротивления.','Три близькі западини. Перевіряється пробій опору.'],
+ asc:['Горизонтальное сопротивление и растущая поддержка.','Горизонтальний опір і висхідна підтримка.'],
+ desc:['Падающее сопротивление и горизонтальная поддержка.','Низхідний опір і горизонтальна підтримка.'],
+ sym:['Линии поддержки и сопротивления сходятся.','Лінії підтримки й опору зближуються.'],
+ rw:['Обе границы растут и сходятся.','Обидві межі зростають і зближуються.'],
+ fw:['Обе границы снижаются и сходятся.','Обидві межі знижуються і зближуються.'],
+ rect:['Цена колеблется между почти горизонтальными границами.','Ціна коливається між майже горизонтальними межами.'],
+ upch:['Две приблизительно параллельные восходящие линии.','Дві приблизно паралельні висхідні лінії.'],
+ dnch:['Две приблизительно параллельные нисходящие линии.','Дві приблизно паралельні низхідні лінії.'],
+ broad:['Границы расходятся, размах колебаний увеличивается.','Межі розходяться, амплітуда коливань зростає.'],
+ bf:['Импульс вверх и короткая нисходящая либо боковая коррекция.','Імпульс угору і коротка низхідна або бічна корекція.'],
+ sf:['Импульс вниз и короткая восходящая либо боковая коррекция.','Імпульс униз і коротка висхідна або бічна корекція.'],
+ bp:['Импульс вверх и небольшой сходящийся треугольник.','Імпульс угору та малий трикутник, що звужується.'],
+ sp:['Импульс вниз и небольшой сходящийся треугольник.','Імпульс униз та малий трикутник, що звужується.'],
+ cup:['Округлое дно, близкие края и неглубокий откат.','Округлене дно, близькі краї та неглибокий відкат.'],
+ icup:['Округлая вершина, близкие края и небольшой отскок.','Округлена вершина, близькі краї та невеликий відскок.'],
+ roundb:['Широкая U-образная форма.','Широка U-подібна форма.'],roundt:['Широкая перевёрнутая U-образная форма.','Широка перевернута U-подібна форма.'],
+ doji:['Цены открытия и закрытия почти равны.','Ціни відкриття й закриття майже рівні.'],
+ dragon:['Малое тело возле максимума и длинная нижняя тень.','Мале тіло біля максимуму і довга нижня тінь.'],
+ grave:['Малое тело возле минимума и длинная верхняя тень.','Мале тіло біля мінімуму і довга верхня тінь.'],
+ longdoji:['Малое тело и две длинные тени.','Мале тіло і дві довгі тіні.'],
+ spin:['Небольшое тело между заметными тенями.','Невелике тіло між помітними тінями.'],
+ hammer:['Длинная нижняя тень после снижения.','Довга нижня тінь після зниження.'],
+ hang:['Длинная нижняя тень после роста.','Довга нижня тінь після зростання.'],
+ invhammer:['Длинная верхняя тень после снижения.','Довга верхня тінь після зниження.'],
+ shoot:['Длинная верхняя тень после роста.','Довга верхня тінь після зростання.'],
+ marub:['Длинное растущее тело с очень короткими тенями.','Довге висхідне тіло з дуже короткими тінями.'],
+ marus:['Длинное падающее тело с очень короткими тенями.','Довге низхідне тіло з дуже короткими тінями.'],
+ engb:['Растущее тело поглощает предыдущее падающее после снижения.','Висхідне тіло поглинає попереднє низхідне після зниження.'],
+ engs:['Падающее тело поглощает предыдущее растущее после роста.','Низхідне тіло поглинає попереднє висхідне після зростання.'],
+ harb:['Небольшое растущее тело внутри предыдущего падающего.','Мале висхідне тіло всередині попереднього низхідного.'],
+ hars:['Небольшое падающее тело внутри предыдущего растущего.','Мале низхідне тіло всередині попереднього висхідного.'],
+ harcross:['Доджи внутри предыдущего длинного тела.','Доджі всередині попереднього довгого тіла.'],
+ pierce:['Рост после гэпа вниз с закрытием выше середины предыдущего тела.','Зростання після гепу вниз із закриттям вище середини попереднього тіла.'],
+ dark:['Снижение после гэпа вверх с закрытием ниже середины предыдущего тела.','Зниження після гепу вгору із закриттям нижче середини попереднього тіла.'],
+ toptw:['Близкие максимумы и противоположные направления свечей после роста.','Близькі максимуми та протилежні напрямки свічок після зростання.'],
+ bottomtw:['Близкие минимумы и противоположные направления свечей после снижения.','Близькі мінімуми та протилежні напрямки свічок після зниження.'],
+ inside:['Весь диапазон внутри предыдущей свечи.','Увесь діапазон усередині попередньої свічки.'],
+ outside:['Диапазон шире предыдущего с обеих сторон.','Діапазон ширший за попередній з обох боків.'],
+ morning:['Падающая свеча, отделённое малое тело и восходящее восстановление.','Низхідна свічка, відокремлене мале тіло і висхідне відновлення.'],
+ evening:['Растущая свеча, отделённое малое тело и нисходящее восстановление.','Висхідна свічка, відокремлене мале тіло і низхідне відновлення.'],
+ soldiers:['Три сильные растущие свечи с повышающимися закрытиями.','Три сильні висхідні свічки з вищими цінами закриття.'],
+ crows:['Три сильные падающие свечи с понижающимися закрытиями.','Три сильні низхідні свічки з нижчими цінами закриття.'],
+ insideup:['Бычье харами и закрытие выше первого тела.','Бичаче харамі й закриття вище першого тіла.'],
+ insidedn:['Медвежье харами и закрытие ниже первого тела.','Ведмеже харамі й закриття нижче першого тіла.'],
+ outsideup:['Бычье поглощение и следующее более высокое закрытие.','Бичаче поглинання і наступне вище закриття.'],
+ outsidedn:['Медвежье поглощение и следующее более низкое закрытие.','Ведмеже поглинання і наступне нижче закриття.'],
+ rising3:['Растущая свеча, три небольшие коррекционные свечи и новый максимум закрытия.','Висхідна свічка, три малі корекційні свічки й новий максимум закриття.'],
+ falling3:['Падающая свеча, три небольшие коррекционные свечи и новый минимум закрытия.','Низхідна свічка, три малі корекційні свічки й новий мінімум закриття.'],
+ gapup:['Минимум выше предыдущего максимума.','Мінімум вищий за попередній максимум.'],
+ gapdn:['Максимум ниже предыдущего минимума.','Максимум нижчий за попередній мінімум.'],
+ matchlow:['Две падающие свечи с близкими ценами закрытия.','Дві низхідні свічки з близькими цінами закриття.'],
+ beltb:['Длинная растущая свеча открывается около минимума после снижения.','Довга висхідна свічка відкривається біля мінімуму після зниження.'],
+ belts:['Длинная падающая свеча открывается около максимума после роста.','Довга низхідна свічка відкривається біля максимуму після зростання.']
+ };
+ const pdesc=id=>{let v=expl[id];return v&&['ru','uk'].includes(patternLang())?v[patternLang()==='ru'?0:1]:window.SunMarketPatterns?.catalog[id]?.description||''};
+ function showPatterns(candles,add,x,y,body,T,B,L,R){
+ const engine=window.SunMarketPatterns,box=$('sm-pattern-info'),sel=$('sm-pattern-select'),words=pw(),on=$('sm-pattern-enabled').checked;
+ $('sm-pattern-label').textContent=words[0];sel.setAttribute('aria-label',words[1]);
+ if(!engine||!on){sel.disabled=true;box.textContent=on?words[3]:words[8];return;}
+ const ms=interval*60000,closed=candles.filter(c=>c.time+ms<=Date.now()),key=interval+':'+closed.map(c=>[c.time,c.o,c.h,c.l,c.c].join(',')).join(';');
+ if(key!==lastPatternCache){cachedPatterns=engine.scan(candles,ms);lastPatternCache=key;}
+ const keyOf=p=>p.id+':'+candles[p.start]?.time+':'+candles[p.end]?.time;
+ const seen=new Set(),list=cachedPatterns.filter(p=>{const k=keyOf(p);if(seen.has(k))return false;seen.add(k);return true}).slice(0,40);
+ let current=list.find(p=>keyOf(p)===selectedPattern)||list[0];
+ sel.replaceChildren();for(const p of list){const o=document.createElement('option');o.value=keyOf(p);o.textContent=pname(p.id)+' · '+new Date(candles[p.end].time).toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'})+(p.confirmed?' ✓':'');sel.append(o)}
+ sel.disabled=!list.length;if(current)sel.value=keyOf(current);
+ box.replaceChildren();if(!current){box.textContent=closed.length<5?words[2]:words[3];}
+ else{
+ const p=current,accent=p.kind==='chart'?'#e8ba63':'#8ac5ff',status=p.kind==='candle'?words[6]:p.confirmed?words[5]:words[4];
+ const group=add('g',{'pointer-events':'none'}),put=(tag,attrs,txt)=>add(tag,attrs,txt,group);
+ const cy=p=>Math.max(T+1,Math.min(B-1,y(p))),cx=i=>Math.max(L,Math.min(R,x(i)));
+ if(p.kind==='chart'){
+ put('polyline',{points:p.points.map(q=>cx(q.i)+','+cy(q.p)).join(' '),stroke:accent,'stroke-width':1.6,fill:'none','stroke-linejoin':'round'});
+ for(const line of p.lines)put('polyline',{points:line.map(q=>cx(q.i)+','+cy(q.p)).join(' '),stroke:accent,'stroke-width':1.25,fill:'none','stroke-dasharray':'5 3'});
+ p.points.forEach(q=>put('circle',{cx:cx(q.i),cy:cy(q.p),r:2.5,fill:'#101720',stroke:accent,'stroke-width':1.3}));
+ if(['hs','ihs'].includes(p.id)&&p.points.length===5){const names=patternLang()==='ru'?['ЛП','Г','ПП']:patternLang()==='uk'?['ЛП','Г','ПП']:['LS','H','RS'];[0,2,4].forEach((idx,j)=>{const q=p.points[idx];put('text',{x:cx(q.i),y:Math.max(T+10,Math.min(B-5,cy(q.p)+(p.id==='hs'?-8:14))),'text-anchor':'middle','font-size':10,fill:accent,'paint-order':'stroke',stroke:'#0c131d','stroke-width':3},names[j])})}
+ }else{
+ const bars=candles.slice(p.start,p.end+1),top=cy(Math.max(...bars.map(c=>c.h))),bottom=cy(Math.min(...bars.map(c=>c.l)));
+ const left=Math.max(L,cx(p.start)-body/2-3),right=Math.min(R,cx(p.end)+body/2+3);
+ put('rect',{x:left,y:Math.max(T,top-3),width:Math.max(2,right-left),height:Math.max(5,bottom-top+6),rx:3,fill:accent,'fill-opacity':.07,stroke:accent,'stroke-width':1.3,'stroke-dasharray':'3 2'});
+ }
+ const label=document.createElement('strong'),detail=document.createElement('p'),state=document.createElement('small');label.textContent=pname(p.id);detail.textContent=pdesc(p.id);state.textContent=status+(p.level!==null?' · '+words[11]+' '+Number(p.level).toFixed(4):'');box.append(label,detail,state);
+ }
+ const note=document.createElement('small');note.className='sm-pattern-disclaimer';note.textContent=words[7];box.append(note);
+ const lib=document.createElement('details'),summary=document.createElement('summary'),names=document.createElement('div');summary.textContent=words[9]+' · '+Object.keys(engine.catalog).length;names.className='sm-pattern-library';for(const id of Object.keys(engine.catalog)){const row=document.createElement('span');row.textContent=pname(id);row.title=pdesc(id);names.append(row)}lib.append(summary,names);box.append(lib);
+ }
+ $('sm-pattern-enabled').addEventListener('change',()=>{selectedPattern="";draw()});
+ $('sm-pattern-select').addEventListener('change',e=>{selectedPattern=e.target.value;draw()});
+ function candleClock(){const seconds=interval*60,left=seconds-Math.floor(Date.now()/1000)%seconds;$('sm-candle-clock').textContent=pw()[10]+' '+String(Math.floor(left/60)).padStart(2,'0')+':'+String(left%60).padStart(2,'0');}
+ setInterval(candleClock,1000);candleClock();
+
  function draw(){
  const svg=$('sm-demo-chart'),ns='http://www.w3.org/2000/svg',w=760,h=420,L=12,R=675,T=22,B=298,VT=318,VB=382;
  svg.replaceChildren();svg.onpointermove=null;svg.onpointerleave=null;
@@ -303,7 +425,7 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
  const all=[...buckets.values()],candles=all.slice(-60);
  const price=p=>Number(p).toFixed(4),timeLabel=ms=>new Date(ms).toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'}),dateLabel=ms=>new Date(ms).toLocaleString([], {month:'short',day:'numeric',hour:'2-digit',minute:'2-digit'});
  const head=$('sm-demo-ohlc'),vol=$('sm-demo-volume'),range=$('sm-demo-range');
- if(!candles.length){head.textContent='O —  H —  L —  C —';vol.textContent='VOL —';range.textContent='';add('text',{x:w/2,y:200,'text-anchor':'middle',fill:'#9aa9b9','font-size':14},t()[7]);return}
+ if(!candles.length){$('sm-pattern-info').textContent=pw()[2];$('sm-pattern-select').disabled=true;head.textContent='O —  H —  L —  C —';vol.textContent='VOL —';range.textContent='';add('text',{x:w/2,y:200,'text-anchor':'middle',fill:'#9aa9b9','font-size':14},t()[7]);return}
  const last=candles.at(-1),lo=Math.min(...candles.map(c=>c.l)),hi=Math.max(...candles.map(c=>c.h)),pad=Math.max(.015,(hi-lo)*.15),min=lo-pad,max=hi+pad,y=p=>B-(p-min)/(max-min)*(B-T);
  const span=Math.max(32,candles.length),step=(R-L)/span,x0=R-candles.length*step,x=i=>x0+(i+.5)*step,body=Math.min(9,step*.59);
  const maxVol=Math.max(1,...candles.map(c=>c.v));
@@ -324,11 +446,12 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
  const color=last.c>=last.o?green:red,yy=y(last.c);
  add('line',{x1:L,y1:yy,x2:R,y2:yy,stroke:color,'stroke-dasharray':'4 4','stroke-opacity':.75});
  add('rect',{x:R+3,y:yy-10,width:78,height:20,rx:3,fill:color});add('text',{x:R+42,y:yy+3.5,'text-anchor':'middle','font-size':10.5,fill:'#07171c','font-weight':700},price(last.c));
+ showPatterns(candles,add,x,y,body,T,B,L,R);
  const hover=add('g',{visibility:'hidden','pointer-events':'none'}),vline=add('line',{stroke:'#a6b3bf','stroke-dasharray':'3 4',y1:T,y2:VB},undefined,hover),hline=add('line',{stroke:'#a6b3bf','stroke-dasharray':'3 4',x1:L,x2:R},undefined,hover);
  svg.onpointermove=e=>{const matrix=svg.getScreenCTM();if(!matrix)return;const pt=new DOMPoint(e.clientX,e.clientY).matrixTransform(matrix.inverse());if(pt.x<x0||pt.x>R||pt.y<T||pt.y>VB){hover.setAttribute('visibility','hidden');setHeader(last);return}const i=Math.max(0,Math.min(candles.length-1,Math.floor((pt.x-x0)/step)));const xx=x(i),cy=Math.min(B,Math.max(T,pt.y));vline.setAttribute('x1',xx);vline.setAttribute('x2',xx);hline.setAttribute('y1',cy);hline.setAttribute('y2',cy);hover.setAttribute('visibility','visible');setHeader(candles[i]);};
  svg.onpointerleave=()=>{hover.setAttribute('visibility','hidden');setHeader(last)};
  }
- $('sm-demo-periods').addEventListener('click',e=>{const b=e.target.closest('button[data-min]');if(!b)return;interval=Number(b.dataset.min);for(const item of $('sm-demo-periods').querySelectorAll('button'))item.setAttribute('aria-pressed',String(item===b));draw()});
+ $('sm-demo-periods').addEventListener('click',e=>{const b=e.target.closest('button[data-min]');if(!b)return;interval=Number(b.dataset.min);selectedPattern='';lastPatternCache='';candleClock();for(const item of $('sm-demo-periods').querySelectorAll('button'))item.setAttribute('aria-pressed',String(item===b));draw()});
  function render(){labels();$('sm-demo-status').textContent=enabled===null?t()[11]:enabled?t()[2]:t()[3];$('sm-demo-price').textContent=trades.length?n(trades.at(-1).price,4)+' demo SP / MV':'—';const host=$('sm-demo-bots');host.replaceChildren();for(const b of bots){let d=document.createElement('div'),h=document.createElement('strong'),p=document.createElement('small');h.textContent=b.name;p.textContent=n(b.demo_sp,0)+' demo SP · '+n(b.demo_mv,0)+' demo MV';d.append(h,p);host.append(d)}$('sm-demo-trades').textContent=t()[6]+': '+(trades.length?trades.slice(-3).reverse().map(r=>r.buyer+' ← '+r.seller+' · '+r.quantity_mv+' MV / '+r.amount_sp+' SP').join(' | '):t()[7]);draw()}
  let loading=false;
  async function refresh(){if(loading)return;loading=true;try{const [c,b,r]=await Promise.all([client.from('sunmarket_demo_config').select('enabled').eq('id',1).single(),client.from('sunmarket_demo_bots').select('name,demo_sp,demo_mv').order('name'),client.from('sunmarket_demo_trades').select('created_at,buyer,seller,quantity_mv,amount_sp,price').order('id',{ascending:false}).limit(1000)]);if(c.error||b.error||r.error)throw Error();enabled=c.data.enabled;bots=b.data;trades=r.data.reverse();render()}catch{$('sm-demo-status').textContent=t()[8]}finally{loading=false}}
