@@ -415,6 +415,214 @@
       ],
       1,
       "Zararni tan olishni istamaslik gipotezani baholashni qiyinlashtiradi."
+    ],
+    "psych-revenge": [
+      "Qasos savdosi (Revenge Trading)",
+      "Qasos savdosi — zararni yangi bitim bilan darhol qoplashga bo‘lgan impulsiv istak. Avvalgi zararlar keyingi gipotezaning to‘g‘rilik ehtimolini oshirmaydi. Tanaffus va jarayonni qayta ko‘rib chiqish hissiyotlarni baholashdan ajratishga yordam beradi.",
+      "Ikki simulyatsiya zararidan so‘ng ishtirokchi faqat zararni tez qoplash uchun keyingi pozitsiyani kattalashtiradi.",
+      "Bu qarorning sababi nima?",
+      [
+        "Yangi tekshirilgan ma’lumot",
+        "Kafolatlangan grafik model",
+        "Zararni qoplash istagi"
+      ],
+      2,
+      "Avvalgi zararlar yangi gipotezani o‘z-o‘zidan tasdiqlamaydi."
+    ],
+    "psych-overconfidence": [
+      "Haddan tashqari o‘ziga ishonch va tasodif",
+      "Ketma-ket foydalar haddan tashqari ishonchni keltirib chiqarishi mumkin. Kichik tanlama mahoratni tasodifdan ishonchli ajratishga imkon bermaydi. Simulyatsiyadagi muvaffaqiyat kelajakdagi daromadlilikni isbotlamaydi.",
+      "Ketma-ket uchta muvaffaqiyatli simulyatsiya bitimi strategiyaning barqarorligini isbotlamaydi.",
+      "Uch natijadan qanday xulosa chiqarish mumkin?",
+      [
+        "Faqat shu kichik tanlama natijasi haqida",
+        "Kafolatlangan muvaffaqiyat haqida",
+        "Risk yo‘qligi haqida"
+      ],
+      0,
+      "Barqarorlikni baholash uchun ko‘proq ma’lumot va sinov kerak."
+    ],
+    "psych-confirmation": [
+      "Tasdiqlash tarafkashligi",
+      "Tasdiqlash tarafkashligi — mavjud ishonchni qo‘llab-quvvatlovchi dalillarni izlash va talqin qilish moyilligi. Xolis baholash gipotezani bekor qilishi mumkin bo‘lgan shartlarni ham hisobga oladi.",
+      "Ehtimoliy burilish kuzatildi, ammo ayrim ma’lumotlar unga zid. Ularni e’tiborsiz qoldirish bir tomonlama baholashga olib keladi.",
+      "Gipotezani tekshirishga nima yordam beradi?",
+      [
+        "Faqat tasdiqlovchi dalillarni izlash",
+        "Ham tasdiqlovchi, ham zid dalillarni izlash",
+        "Ziddiyatlarni e’tiborsiz qoldirish"
+      ],
+      1,
+      "Zid dalillar ham baholashda muhim."
+    ],
+    "psych-anchoring": [
+      "Langar effekti",
+      "Langar effekti — ilk kuzatilgan qiymat yoki bahoga haddan tashqari bog‘lanish. Oldingi cho‘qqi, kirish narxi yoki prognoz sharoit o‘zgarganiga qaramay psixologik tayanchga aylanishi mumkin.",
+      "Aktiv avval 100 turgan. Bugungi 50 narx avtomatik ravishda imkoniyat degani emas.",
+      "Avvalgi maksimum nimani isbotlaydi?",
+      [
+        "Narx albatta qaytishini",
+        "Kafolatlangan past baholanishni",
+        "Faqat tarixiy faktni"
+      ],
+      2,
+      "Tarixiy narx kelajakdagi qiymatni kafolatlamaydi."
+    ],
+    "psych-recency": [
+      "So‘nggi hodisalarni ortiqcha baholash",
+      "Bu tarafkashlik kengroq ma’lumotga nisbatan eng so‘nggi kuzatuvlarga haddan tashqari ahamiyat beradi. Bir nechta o‘suvchi sham o‘sish davom etishini kafolatlamaydi. Miqyos va kontekst muhim.",
+      "Uch yashil shamdan so‘ng ishtirokchi keyingi o‘sishni muqarrar deb hisoblaydi.",
+      "Xato nimada?",
+      [
+        "OHLCdan foydalanishda",
+        "So‘nggi kuzatuvlarni ortiqcha baholashda",
+        "Hajmni hisoblashda"
+      ],
+      1,
+      "Qisqa ketma-ketlik keyingi natijani kafolatlamaydi."
+    ],
+    "psych-herd": [
+      "Olomon xulqi va ijtimoiy bosim",
+      "Ijtimoiy ma’qullash mustaqil baholashsiz boshqalarga taqlid qilishga undashi mumkin. Ommaboplik haqiqatni isbotlamaydi. Kuzatuvlar, gipotezalar va reklama da’volarini farqlash kerak.",
+      "Chatda ko‘pchilik kafolatlangan foyda va’da qiladi. Xabarlar soni bozor dalili emas.",
+      "Va’daning ommabopligi nimani ko‘rsatadi?",
+      [
+        "Kafolatlangan daromadlilikni",
+        "Prognoz aniqligini",
+        "Faqat ishonchning tarqalganini"
+      ],
+      2,
+      "Ommaboplik va ishonchlilik turli tushunchalar."
+    ],
+    "psych-overtrade": [
+      "Haddan tashqari savdo va charchoq",
+      "Overtrading — oldindan belgilangan jarayonga nisbatan ortiqcha savdo faolligi. Tez-tez bitim qilish jami xarajatlarni oshiradi, charchoq esa e’tiborni kamaytirishi mumkin. Mos ssenariyning yo‘qligi maqbul holat.",
+      "Har biri 2 birlik komissiyali o‘nta qo‘shimcha bitim boshqa xarajatlarsiz 20 birlik xarajat keltiradi.",
+      "Jami qo‘shimcha komissiya qancha?",
+      [
+        "20",
+        "2",
+        "200"
+      ],
+      0,
+      "10 × 2 = 20. Chastotaning o‘zi sifatni isbotlamaydi."
+    ],
+    "psych-process": [
+      "Intizom va jarayonni baholash",
+      "Qaror sifati va uning tasodifiy natijasi turli narsalar. Yaxshi asoslangan simulyatsiya qarori zarar, yomon asoslangan qaror foyda keltirishi mumkin. Jarayon qoidalarga rioya qilish, xarajatlar va ma’lumot sifati bo‘yicha baholanadi.",
+      "Ishtirokchi o‘quv rejasini buzadi, ammo foyda oladi. Bitta natija jarayonni tasdiqlamaydi.",
+      "Bu holatda foyda nimani ko‘rsatadi?",
+      [
+        "Qoidalarni buzish har doim foydali ekanini",
+        "Kuzatilgan natijani, qaror sifati dalilini emas",
+        "Risk yo‘qligini"
+      ],
+      1,
+      "Bitta natija jarayonni baholash o‘rnini bosmaydi."
+    ],
+    "fund-macro": [
+      "Makroiqtisodiyot va YaIM",
+      "Yalpi ichki mahsulot (YaIM) muayyan davrda iqtisodiyotda ishlab chiqarilgan yakuniy tovar va xizmatlar qiymatini o‘lchaydi. Real YaIM narx o‘zgarishini hisobga oladi. Bozorlar nafaqat e’lon qilingan ma’lumotlarga, balki kutilmalardan og‘ishga ham javob beradi.",
+      "Real YaIM 100 dan 103 faraziy birlikka o‘sadi.",
+      "Real o‘sish qancha?",
+      [
+        "3 %",
+        "103 %",
+        "0,3 %"
+      ],
+      0,
+      "(103/100 − 1) × 100 = 3 %."
+    ],
+    "fund-inflation": [
+      "Inflyatsiya va narx indekslari",
+      "Inflyatsiya — umumiy narx darajasining o‘sishi. Iste’mol narxlari indeksi tovar va xizmatlar savati qiymatining o‘zgarishini kuzatadi. Inflyatsiya sur’atining pasayishi narxlar tushishini anglatmaydi.",
+      "Indeks bir yilda 120 dan 126 ga ko‘tariladi.",
+      "Yillik inflyatsiya qancha?",
+      [
+        "6 %",
+        "5 %",
+        "26 %"
+      ],
+      1,
+      "(126/120 − 1) × 100 = 5 %."
+    ],
+    "fund-rates": [
+      "Foiz stavkalari va markaziy banklar",
+      "Pul-kredit siyosati moliyalashtirish xarajatlari, talab va aktivlarni baholashga ta’sir qiladi. Boshqa shartlar o‘zgarmasa, yuqori talab qilinadigan daromadlilik kelajakdagi qat’iy to‘lovlarning joriy qiymatini kamaytiradi. Bozor reaksiyasi kutilmalarga ham bog‘liq.",
+      "Bir yildan keyingi 110 to‘lovning 10 % diskont stavkasida bugungi qiymati 100.",
+      "Diskont stavkasi oshsa joriy qiymat qanday o‘zgaradi?",
+      [
+        "Har doim oshadi",
+        "O‘zgarmaydi",
+        "Boshqa shartlar o‘zgarmasa kamayadi"
+      ],
+      2,
+      "Joriy qiymat = kelajak to‘lovi / (1 + stavka)."
+    ],
+    "fund-news": [
+      "Iqtisodiy taqvim va kutilmalar",
+      "Bandlik, inflyatsiya, YaIM ma’lumotlari va markaziy bank qarorlarining e’lon qilinishi kutilmalarni o‘zgartirishi mumkin. Hisobot davri, e’lon vaqti, ma’lumot tuzatishlari va umumiy prognozdan farqlar muhim. Reaksiya yo‘nalishi kafolatlanmaydi.",
+      "3 % inflyatsiya kutilgan, 4 % e’lon qilingan.",
+      "Kutilmadan farq qancha?",
+      [
+        "1 foiz punkt",
+        "4 foiz punkt",
+        "7 %"
+      ],
+      0,
+      "4 % − 3 % = 1 foiz punkt."
+    ],
+    "fund-statements": [
+      "Uchta moliyaviy hisobot",
+      "Balans muayyan sanadagi aktivlar, majburiyatlar va o‘z kapitalini ko‘rsatadi. Foyda va zarar hisoboti davr daromadlari va xarajatlarini ko‘rsatadi. Pul oqimlari hisoboti pul harakatini ko‘rsatadi. Foyda va pul oqimi bir xil emas.",
+      "Aktivlar 500, majburiyatlar 300.",
+      "O‘z kapitali qancha?",
+      [
+        "800",
+        "200",
+        "300"
+      ],
+      1,
+      "Aktivlar minus majburiyatlar = 200."
+    ],
+    "fund-margin": [
+      "Tushum, foyda va marja",
+      "Savdo tushumi buxgalteriya hisobida tan olingan daromadlarni aks ettiradi. Sof foyda — tan olingan xarajatlar va soliqlardan keyingi natija. Sof marja — sof foydaning savdo tushumiga nisbati. Taqqoslash uchun mos davrlar va hisob qoidalari kerak.",
+      "Savdo tushumi 1 000, sof foyda 80.",
+      "Sof marja qancha?",
+      [
+        "80 %",
+        "0,8 %",
+        "8 %"
+      ],
+      2,
+      "80 / 1 000 × 100 = 8 %."
+    ],
+    "fund-cashflow": [
+      "Pul oqimlari va qarz",
+      "Operatsion pul oqimi biznes faoliyatidagi pul harakatini aks ettiradi. Soddalashtirilgan erkin pul oqimi — operatsion pul oqimi minus kapital xarajatlari. Qarz tahlili to‘lov muddatlari, foiz stavkalari va qarzga xizmat ko‘rsatish qobiliyatini hisobga oladi.",
+      "Operatsion pul oqimi 120, kapital xarajatlari 50.",
+      "Soddalashtirilgan FCF qancha?",
+      [
+        "70",
+        "170",
+        "50"
+      ],
+      0,
+      "120 − 50 = 70."
+    ],
+    "fund-valuation": [
+      "Bozor kapitallashuvi va P/E",
+      "Aksiyalarning bozor kapitallashuvi — aksiya narxining muomaladagi aksiyalar soniga ko‘paytmasi. P/E — kapitallashuvning taqqoslanadigan davrdagi oddiy aksiya egalariga tegishli foydaga nisbati. Nol yoki manfiy foydada P/E odatda yetarli ma’lumot bermaydi. Past P/E aktiv arzon baholanganini isbotlamaydi.",
+      "Narx 20, 100 aksiya, yillik foyda 200.",
+      "P/E nisbati qancha?",
+      [
+        "2",
+        "10",
+        "100"
+      ],
+      1,
+      "20 × 100 / 200 = 10."
     ]
   }
 }
