@@ -1,0 +1,980 @@
+{
+  "lessons": {
+    "market": [
+      "Apa itu pasar?",
+      "Pasar mempertemukan pembeli dan penjual. Transaksi terjadi ketika syarat keduanya cocok. Saham mewakili kepemilikan, obligasi mewakili utang, dan pasangan mata uang membandingkan dua mata uang. SP dan MV di SunPoint Markets adalah unit pembelajaran internal, bukan aset moneter.",
+      "Kuotasi 4 SP/MV berarti 4 SP untuk satu MV. Pembelian 3 MV memerlukan 12 SP sebelum biaya.",
+      "Apa arti 4 SP/MV?",
+      [
+        "4 SP untuk satu MV",
+        "4 MV untuk satu SP",
+        "Imbal hasil terjamin 4%"
+      ],
+      0,
+      "Kuotasi menyatakan harga satu unit dasar dalam unit kuotasi."
+    ],
+    "orders": [
+      "Order dan eksekusi",
+      "Market order berupaya segera dieksekusi pada harga tersedia, tanpa jaminan harga. Limit order menetapkan harga beli maksimum atau harga jual minimum, tanpa jaminan eksekusi. Stop order aktif saat tingkat pemicu tercapai; eksekusinya bergantung pada jenis order.",
+      "Limit beli 10 tidak memungkinkan pembelian pada 11, tetapi mungkin tidak ada penjual pada 10.",
+      "Apa yang dibatasi oleh limit order beli?",
+      [
+        "Waktu eksekusi",
+        "Harga beli maksimum",
+        "Keuntungan masa depan"
+      ],
+      1,
+      "Limit menetapkan harga yang dapat diterima, bukan jaminan eksekusi."
+    ],
+    "liquidity": [
+      "Likuiditas, spread dan slippage",
+      "Likuiditas adalah kemampuan memperdagangkan aset tanpa banyak memengaruhi harganya. Bid adalah penawaran beli terbaik, ask adalah penawaran jual terbaik. Spread = ask − bid. Slippage adalah selisih antara harga eksekusi yang diharapkan dan aktual.",
+      "Bid 9,90 dan ask 10,10 menghasilkan spread 0,20. Order besar dapat dieksekusi pada beberapa harga.",
+      "Berapa spread antara 9,90 dan 10,10?",
+      [
+        "0,20",
+        "20",
+        "10"
+      ],
+      0,
+      "Spread = ask − bid = 0,20."
+    ],
+    "ohlc": [
+      "Candlestick: OHLC",
+      "Candle menunjukkan empat harga dalam suatu periode: O pembukaan, H tertinggi, L terendah, C penutupan. Badan menghubungkan O dan C, sumbu menunjukkan harga ekstrem. C > O berarti candle naik; C < O berarti candle turun. Warna bergantung pada pengaturan.",
+      "O=100, H=112, L=96, C=108: badan 8, sumbu atas 4, sumbu bawah 4.",
+      "Manakah harga tertinggi?",
+      [
+        "108",
+        "100",
+        "112"
+      ],
+      2,
+      "H adalah harga tertinggi selama periode tersebut."
+    ],
+    "timeframes": [
+      "Kerangka waktu dan penutupan candle",
+      "Kerangka waktu menentukan durasi candle: 1m satu menit, 1h satu jam. Kerangka lebih besar menggabungkan transaksi dan menyembunyikan sebagian pergerakan kecil. Candle yang belum ditutup dapat berubah bentuk dan belum menjadi konfirmasi akhir pola. Transaksi yang tidak ada tidak boleh diganti harga fiktif.",
+      "Candle satu jam dapat mencakup berbagai pergerakan satu menit.",
+      "Apa yang dapat berubah sebelum candle ditutup?",
+      [
+        "Hanya namanya",
+        "Harga tertinggi, terendah dan penutupan sementara",
+        "Tidak ada"
+      ],
+      1,
+      "H, L dan C akhir baru diketahui saat periode berakhir."
+    ],
+    "trend": [
+      "Tren dan struktur pasar",
+      "Tren naik sering ditandai puncak dan lembah yang semakin tinggi; tren turun semakin rendah. Konsolidasi tidak memiliki arah yang bertahan. Tren bergantung pada skala pengamatan dan tidak harus berlanjut.",
+      "Puncak 105, 110, 115 dan lembah 98, 103, 108 menunjukkan struktur naik.",
+      "Apa ciri struktur naik?",
+      [
+        "Puncak dan lembah lebih rendah",
+        "Harga identik",
+        "Puncak dan lembah lebih tinggi"
+      ],
+      2,
+      "Urutan ekstrem yang semakin tinggi menggambarkan struktur naik."
+    ],
+    "levels": [
+      "Support dan resistance",
+      "Support adalah zona tempat penurunan harga sebelumnya bertemu permintaan; resistance adalah zona tempat kenaikan bertemu penawaran. Keduanya zona pengamatan, bukan penghalang mutlak. Penembusan dapat palsu. Pertukaran peran setelah penembusan mungkin terjadi, tetapi tidak pasti.",
+      "Pantulan berulang di sekitar 100 dapat menunjukkan zona support.",
+      "Apakah support menjamin pembalikan?",
+      [
+        "Ya, selalu",
+        "Tidak",
+        "Hanya pada candle hijau"
+      ],
+      1,
+      "Level adalah pengamatan, bukan jaminan pergerakan berikutnya."
+    ],
+    "volume": [
+      "Volume perdagangan",
+      "Volume mengukur jumlah yang diperdagangkan dalam periode tertentu, sedangkan nilai transaksi mengukur nilainya. Volume tinggi dapat menunjukkan aktivitas lebih besar, tetapi tidak menentukan arah harga. Volume SP di pasar demo mencerminkan perdagangan internal, bukan volume bursa global.",
+      "Volume candle 150 dengan rata-rata 100 menghasilkan volume relatif 1,5×.",
+      "Apa arti volume relatif 1,5×?",
+      [
+        "Harga pasti naik",
+        "Volume 50% di atas rata-rata pembanding",
+        "Imbal hasil 150%"
+      ],
+      1,
+      "150 / 100 = 1,5; ini perbandingan aktivitas, bukan harga masa depan."
+    ],
+    "indicators": [
+      "Indikator dan keterbatasannya",
+      "SMA dan EMA menghaluskan harga; RSI mengukur momentum relatif pada skala 0–100; MACD membandingkan dua EMA; ATR mengukur volatilitas; Bollinger Bands menunjukkan rentang statistik. Indikator memakai data historis dan dapat tertinggal. Jika jumlah candle kurang, perhitungan tidak terdefinisi.",
+      "RSI di atas 70 lazim disebut area jenuh beli, tetapi tren kuat dapat bertahan di sana.",
+      "Apa yang diukur ATR?",
+      [
+        "Arah tren masa depan",
+        "Volume transaksi",
+        "Volatilitas"
+      ],
+      2,
+      "ATR mengukur rata-rata rentang sebenarnya, bukan arah."
+    ],
+    "patterns": [
+      "Pola dan konfirmasi",
+      "Pola adalah bentuk harga yang berulang. Konteks, kerangka waktu dan kriteria konfirmasi penting: kandidat geometris bukan penembusan terkonfirmasi. Skor kemiripan menggambarkan bentuk, bukan probabilitas keberhasilan. Penembusan terkonfirmasi pun dapat gagal.",
+      "Double top dapat memiliki dua puncak serupa, tetapi penembusan neckline belum terkonfirmasi sampai penutupan yang sesuai.",
+      "Apa arti kemiripan pola 95%?",
+      [
+        "Peluang untung 95%",
+        "Skor kesesuaian kriteria geometris",
+        "Pembalikan terjamin"
+      ],
+      1,
+      "Kemiripan geometris bukan probabilitas statistik pembalikan."
+    ],
+    "returns": [
+      "Perubahan harga dan biaya transaksi",
+      "Perubahan persentase = (harga akhir − harga awal) / harga awal × 100%. Hasil transaksi juga dipengaruhi jumlah, biaya dan slippage. Keuntungan dan kerugian dengan persentase sama tidak saling meniadakan.",
+      "100 naik 20% menjadi 120, lalu turun 20% menjadi 96: rugi bersih 4%.",
+      "Apa hasil setelah +20% dan −20%?",
+      [
+        "0%",
+        "−4%",
+        "+4%"
+      ],
+      1,
+      "1,20 × 0,80 = 0,96 dari nilai awal."
+    ],
+    "demo": [
+      "Pasar demo dan pengujian hipotesis",
+      "Pasar demo memungkinkan pengamatan tanpa transaksi uang. Simulasi berbeda dari pasar nyata dalam likuiditas, peserta, biaya dan eksekusi. Pengujian hipotesis memerlukan aturan yang ditetapkan sebelumnya serta data yang tidak digunakan untuk menyusunnya.",
+      "Amati perubahan pola sebelum dan sesudah candle ditutup, lalu bandingkan dengan atlas pola.",
+      "Apa yang ditunjukkan hasil demo yang sukses?",
+      [
+        "Keuntungan nyata terjamin",
+        "Hipotesis selalu benar",
+        "Hanya hasil pengamatan pembelajaran tersebut"
+      ],
+      2,
+      "Simulasi mendukung pembelajaran, tetapi tidak membuktikan imbal hasil masa depan."
+    ],
+    "risk-budget": [
+      "Risiko dan anggaran kerugian",
+      "Risiko adalah kemungkinan hasil merugikan, termasuk kehilangan seluruh posisi. Anggaran risiko menetapkan kerugian yang direncanakan sebelum transaksi. Persentase risiko adalah parameter pembelajaran, bukan aturan universal.",
+      "Modal hipotetis 10.000 dan anggaran 0,5% menghasilkan kerugian rencana 50.",
+      "Berapa anggaran kerugiannya?",
+      [
+        "500",
+        "50",
+        "5"
+      ],
+      1,
+      "10.000 × 0,005 = 50."
+    ],
+    "risk-stop": [
+      "Stop-loss dan pembatalan hipotesis",
+      "Stop menentukan syarat keluar ketika harga bergerak melawan hipotesis. Stop-market tidak menjamin harga eksekusi; stop-limit mungkin tidak terlaksana. Celah harga dan likuiditas rendah dapat memperbesar kerugian.",
+      "Entry beli hipotetis 100, stop 95: risiko harga rencana 5 per unit sebelum biaya.",
+      "Apakah stop menjamin kerugian tepat 5?",
+      [
+        "Ya",
+        "Hanya malam hari",
+        "Tidak"
+      ],
+      2,
+      "Harga eksekusi aktual dapat berbeda dari level stop."
+    ],
+    "risk-position": [
+      "Ukuran posisi",
+      "Ukuran posisi rencana dihitung dengan membagi anggaran kerugian dengan risiko per unit termasuk perkiraan biaya. Pembelian hipotetis tanpa leverage dibatasi modal tersedia. Pembulatan ke bawah mengurangi risiko rencana.",
+      "Anggaran 50, entry 100, stop 95, biaya 0: 50 / 5 = 10 unit.",
+      "Berapa unit dalam contoh ini?",
+      [
+        "10",
+        "50",
+        "500"
+      ],
+      0,
+      "50 / (100 − 95) = 10."
+    ],
+    "risk-reward": [
+      "Risiko dan potensi keuntungan (R)",
+      "R adalah satuan risiko awal yang direncanakan. Potensi keuntungan bersih dibagi kerugian rencana membandingkan jarak target dan stop dengan memperhitungkan biaya. Rasio ini sendiri tidak memperhitungkan probabilitas hasil.",
+      "Entry 100, stop 95, target 110, tanpa biaya: risiko 5, potensi untung 10, rasio 2:1.",
+      "Berapa rasio keuntungan terhadap risiko?",
+      [
+        "1:2",
+        "2:1",
+        "10:1"
+      ],
+      1,
+      "10 / 5 = 2. Rasio tinggi tidak menjamin profitabilitas."
+    ],
+    "risk-expectancy": [
+      "Nilai harapan",
+      "Nilai harapan adalah hasil rata-rata berdasarkan asumsi probabilitas dan besaran hasil. Dalam model dua hasil E = p × W − (1 − p) × L, W dan L adalah besaran rata-rata keuntungan dan kerugian bersih. Estimasi sampel dapat tidak stabil.",
+      "40% menang sebesar 2R dan 60% rugi sebesar 1R menghasilkan E = 0,2R sebelum biaya tambahan.",
+      "Berapa nilai harapan contoh ini?",
+      [
+        "−0,2R",
+        "0",
+        "0,2R"
+      ],
+      2,
+      "0,4 × 2 − 0,6 × 1 = 0,2R."
+    ],
+    "risk-drawdown": [
+      "Drawdown modal",
+      "Drawdown mengukur penurunan dari puncak modal sebelumnya. Pemulihan membutuhkan persentase kenaikan lebih besar daripada persentase kerugian: untuk drawdown d, kenaikan yang diperlukan d/(1−d).",
+      "Modal turun dari 10.000 menjadi 8.000: drawdown 20%; pemulihan membutuhkan kenaikan 25%.",
+      "Berapa kenaikan untuk memulihkan kerugian 20%?",
+      [
+        "25%",
+        "20%",
+        "10%"
+      ],
+      0,
+      "2.000 / 8.000 = 25%."
+    ],
+    "risk-leverage": [
+      "Leverage dan likuidasi",
+      "Leverage memperbesar eksposur pasar dibanding modal sendiri. Keuntungan dan kerugian membesar; syarat margin dapat memaksa penutupan posisi. Produk tertentu dapat menyebabkan kerugian melebihi modal yang disetor.",
+      "Eksposur 5.000 dan modal 1.000: penurunan harga 10% berarti rugi 500 sebelum biaya.",
+      "Berapa persen modal yang hilang?",
+      [
+        "10%",
+        "50%",
+        "5%"
+      ],
+      1,
+      "500 / 1.000 = 50%. Contoh sederhana ini bukan model likuidasi."
+    ],
+    "risk-correlation": [
+      "Risiko gabungan dan korelasi",
+      "Banyak posisi tidak dapat dinilai hanya dari jumlahnya. Aset dapat bergerak bersama, terutama saat pasar tertekan. Kerugian rencana masing-masing dapat dijumlahkan sebagai skenario, bukan batas yang dijamin.",
+      "Tiga posisi dengan anggaran rugi masing-masing 100 dapat rugi 300 atau lebih secara bersamaan jika terjadi celah harga.",
+      "Apakah tiga aset berbeda menjamin risiko independen?",
+      [
+        "Ya",
+        "Hanya saat harga rendah",
+        "Tidak"
+      ],
+      2,
+      "Korelasi berubah dan faktor bersama dapat memengaruhi banyak aset."
+    ],
+    "risk-streak": [
+      "Rentetan kerugian dan risiko kehancuran modal",
+      "Nilai harapan positif tetap dapat disertai rentetan kerugian. Dengan fraksi tetap f dari modal saat ini, n kerugian proporsional yang sama menyisakan (1−f)^n modal awal. Model ini mengabaikan celah harga dan biaya.",
+      "Lima kerugian hipotetis masing-masing 2% menyisakan 0,98⁵ ≈ 90,39% modal awal.",
+      "Kira-kira berapa modal tersisa?",
+      [
+        "90,39%",
+        "98%",
+        "50%"
+      ],
+      0,
+      "0,98⁵ ≈ 0,9039."
+    ],
+    "risk-plan": [
+      "Rencana risiko dan skenario stres",
+      "Rencana pembelajaran mencatat hipotesis, kerugian yang dapat diterima, syarat keluar, perkiraan biaya dan skenario eksekusi buruk. Uji stres menganalisis pergerakan merugikan yang lebih besar, tanpa menjamin keamanan. Hasil demo tidak otomatis berlaku pada transaksi nyata.",
+      "Stop 95 dengan entry 100 dieksekusi pada 90 setelah celah harga: kerugian harga per unit menjadi dua kali lipat.",
+      "Apa yang ditunjukkan skenario ini?",
+      [
+        "Stop selalu dieksekusi pada 95",
+        "Kerugian aktual dapat melebihi rencana",
+        "Harga pasti kembali"
+      ],
+      1,
+      "100 − 90 = 10, bukan 5 yang direncanakan."
+    ],
+    "capital-allocation": [
+      "Alokasi modal",
+      "Modal dibagi antara aset, cadangan kas dan tujuan lain. Bobot posisi adalah nilainya dibagi nilai total portofolio. Alokasi bergantung pada horizon waktu, kewajiban dan kemampuan menanggung kerugian.",
+      "Dalam portofolio hipotetis 10.000 unit, posisi 2.000 berbobot 20%.",
+      "Berapa bobot posisi?",
+      [
+        "2%",
+        "20%",
+        "50%"
+      ],
+      1,
+      "2.000 / 10.000 × 100 = 20%."
+    ],
+    "capital-diversification": [
+      "Diversifikasi dan konsentrasi",
+      "Diversifikasi menyebarkan eksposur ke berbagai sumber risiko. Banyak aset dalam satu industri belum tentu independen. Konsentrasi memperbesar pengaruh satu posisi; diversifikasi tidak menghilangkan kerugian.",
+      "Lima aset yang bergantung pada satu perusahaan masih dapat merupakan konsentrasi.",
+      "Apa yang penting bagi diversifikasi?",
+      [
+        "Hanya jumlah nama",
+        "Hanya harga aset",
+        "Sumber risiko yang berbeda"
+      ],
+      2,
+      "Nama berbeda tidak menjamin risiko independen."
+    ],
+    "capital-compound": [
+      "Bunga majemuk",
+      "Reinvestasi setiap periode mengubah dasar perhitungan periode berikutnya. Dengan tingkat tetap r selama n periode, hasilnya C × (1+r)^n. Ini skenario matematis, bukan prediksi imbal hasil; tingkat aktual berubah.",
+      "1.000 dengan tingkat hipotetis 10% per periode selama dua periode menjadi 1.210.",
+      "Berapa nilai akhirnya?",
+      [
+        "1.200",
+        "1.210",
+        "2.000"
+      ],
+      1,
+      "1.000 × 1,1² = 1.210."
+    ],
+    "capital-return": [
+      "Imbal hasil portofolio",
+      "Tanpa setoran atau penarikan eksternal, imbal hasil satu periode adalah jumlah bobot awal aset dikalikan imbal hasil masing-masing. Arus dana membutuhkan metode pengukuran lain seperti TWR atau MWR.",
+      "60% portofolio naik 10%, sedangkan 40% turun 5%: imbal hasil 4%.",
+      "Berapa imbal hasil dalam contoh?",
+      [
+        "4%",
+        "5%",
+        "15%"
+      ],
+      0,
+      "0,6 × 10% + 0,4 × (−5%) = 4%."
+    ],
+    "capital-rebalance": [
+      "Penyeimbangan ulang",
+      "Perubahan harga mengubah bobot portofolio. Penyeimbangan ulang mengembalikan alokasi yang dipilih dan dapat menimbulkan biaya serta pajak. Bobot target dan frekuensi tidak berlaku universal.",
+      "Aset A bernilai 70 dari 100 unit dengan target 60%. Tanpa biaya, perlu memindahkan 10 unit.",
+      "Apa arti penyeimbangan ulang?",
+      [
+        "Keuntungan terjamin",
+        "Menggandakan setiap posisi",
+        "Mengembalikan bobot target"
+      ],
+      2,
+      "Penyeimbangan ulang mengembalikan alokasi, bukan menjamin imbal hasil."
+    ],
+    "capital-inflation": [
+      "Imbal hasil nominal dan riil",
+      "Imbal hasil nominal mengukur perubahan jumlah uang, sedangkan imbal hasil riil mengukur daya beli. Rumus tepatnya (1 + tingkat nominal) / (1 + inflasi) − 1.",
+      "Imbal hasil nominal 8% dengan inflasi 5% berarti pertumbuhan riil sekitar 2,86%.",
+      "Berapa imbal hasil riil?",
+      [
+        "13%",
+        "Sekitar 2,86%",
+        "8%"
+      ],
+      1,
+      "1,08 / 1,05 − 1 ≈ 0,02857."
+    ],
+    "capital-reserve": [
+      "Cadangan dan perlindungan modal",
+      "Cadangan membantu memenuhi kewajiban tanpa terpaksa menjual aset pada waktu yang buruk. Likuiditas, horizon waktu dan potensi kerugian dinilai terpisah. Dana kebutuhan pokok dan modal pembelajaran memiliki tujuan berbeda.",
+      "Pembayaran mendatang 1.000 dengan cadangan 600 menyisakan kekurangan 400.",
+      "Apa yang ditunjukkan contoh ini?",
+      [
+        "Kekurangan likuiditas 400",
+        "Kerugian terjamin 600",
+        "Keuntungan 1.000"
+      ],
+      0,
+      "1.000 − 600 = 400: kekurangan likuiditas."
+    ],
+    "capital-benchmark": [
+      "Kinerja dan tolok ukur",
+      "Perbandingan dengan tolok ukur yang tepat memerlukan periode, mata uang, biaya dan perbedaan risiko yang sebanding. Keuntungan absolut tidak membuktikan efisiensi modal. Penilaian jangka pendek tidak andal.",
+      "Portofolio hipotetis naik 6%, tolok ukur naik 4%: selisih 2 poin persentase sebelum penyesuaian risiko.",
+      "Berapa selisihnya?",
+      [
+        "2 poin persentase",
+        "50 poin persentase",
+        "10%"
+      ],
+      0,
+      "6% − 4% = 2 poin persentase."
+    ],
+    "psych-fomo": [
+      "FOMO — takut ketinggalan kesempatan",
+      "FOMO muncul ketika kenaikan harga atau hasil orang lain menimbulkan rasa mendesak. Keputusan emosional dapat menggantikan kriteria yang ditetapkan sebelumnya. Kesempatan yang terlewat bukan kerugian.",
+      "Harga naik tajam, tetapi kriteria hipotesis pembelajaran belum terpenuhi. Kenaikan itu sendiri tidak mengonfirmasinya.",
+      "Apa arti transaksi yang terlewat?",
+      [
+        "Kerugian yang tak terhindarkan",
+        "Kesempatan tidak terealisasi, bukan kerugian aktual",
+        "Keharusan segera masuk"
+      ],
+      1,
+      "Tidak bertransaksi tidak menyebabkan kerugian transaksi."
+    ],
+    "psych-loss": [
+      "Aversion terhadap kerugian",
+      "Aversi kerugian adalah kecenderungan merasakan kerugian lebih kuat daripada keuntungan sebanding. Hal ini dapat menghambat penilaian objektif terhadap informasi baru. Harga masuk tidak menentukan harga berikutnya.",
+      "Hipotesis pembelajaran telah gugur, tetapi peserta menunggu harga lama hanya karena enggan mengakui kesalahan.",
+      "Bias apa yang ditunjukkan?",
+      [
+        "Diversifikasi",
+        "Aversi kerugian",
+        "Penyeimbangan ulang"
+      ],
+      1,
+      "Keengganan mengakui kerugian dapat menghambat evaluasi hipotesis."
+    ],
+    "psych-revenge": [
+      "Revenge trading",
+      "Revenge trading adalah dorongan impulsif untuk segera menutup kerugian melalui transaksi berikutnya. Kerugian sebelumnya tidak meningkatkan peluang hipotesis berikutnya. Jeda dan tinjauan proses dapat memisahkan emosi dari evaluasi.",
+      "Setelah dua kerugian simulasi, peserta memperbesar posisi berikutnya hanya untuk segera mengembalikan kerugian.",
+      "Apa yang mendorong keputusan tersebut?",
+      [
+        "Informasi baru yang terverifikasi",
+        "Pola yang terjamin",
+        "Keinginan menutup kerugian"
+      ],
+      2,
+      "Kerugian sebelumnya tidak mengonfirmasi hipotesis baru."
+    ],
+    "psych-overconfidence": [
+      "Kepercayaan diri berlebihan dan keacakan",
+      "Rentetan kemenangan dapat menimbulkan kepercayaan diri berlebihan. Sampel kecil tidak dapat secara andal membedakan keterampilan dari kebetulan. Sukses dalam demo tidak membuktikan profitabilitas masa depan.",
+      "Tiga transaksi simulasi sukses berturut-turut tidak membuktikan ketahanan strategi.",
+      "Apa yang dapat disimpulkan dari tiga hasil?",
+      [
+        "Hanya hasil sampel kecil tersebut",
+        "Kesuksesan terjamin",
+        "Tidak ada risiko"
+      ],
+      0,
+      "Evaluasi ketahanan membutuhkan lebih banyak data dan pengujian."
+    ],
+    "psych-confirmation": [
+      "Bias konfirmasi",
+      "Bias konfirmasi adalah kecenderungan mencari dan menafsirkan bukti yang mendukung keyakinan yang sudah ada. Evaluasi objektif mencakup kondisi yang dapat menggugurkan hipotesis.",
+      "Kemungkinan pembalikan teridentifikasi, tetapi sebagian data bertentangan. Mengabaikannya membuat evaluasi berat sebelah.",
+      "Apa yang membantu menguji hipotesis?",
+      [
+        "Hanya mencari konfirmasi",
+        "Mencari bukti pendukung dan penyangkal",
+        "Mengabaikan pertentangan"
+      ],
+      1,
+      "Bukti yang bertentangan juga penting untuk menilai hipotesis."
+    ],
+    "psych-anchoring": [
+      "Bias penjangkaran",
+      "Penjangkaran adalah ketergantungan berlebihan pada angka atau estimasi pertama. Puncak lama, harga masuk atau prediksi dapat menjadi acuan psikologis meski keadaan berubah.",
+      "Aset pernah berharga 100. Harga sekarang 50 tidak otomatis merupakan peluang.",
+      "Apa yang dibuktikan puncak lama?",
+      [
+        "Harga wajib kembali",
+        "Valuasi rendah terjamin",
+        "Hanya fakta historis"
+      ],
+      2,
+      "Harga historis tidak menjamin nilai masa depan."
+    ],
+    "psych-recency": [
+      "Bias kebaruan",
+      "Bias kebaruan memberi bobot berlebihan pada kejadian terakhir dibanding informasi yang lebih luas. Beberapa candle naik tidak menjamin kenaikan berikutnya. Skala dan konteks penting.",
+      "Setelah tiga candle hijau, peserta menganggap kenaikan berikutnya pasti.",
+      "Apa kesalahannya?",
+      [
+        "Menggunakan OHLC",
+        "Memberi bobot berlebihan pada pengamatan terkini",
+        "Menghitung volume"
+      ],
+      1,
+      "Urutan pendek tidak menjamin hasil berikutnya."
+    ],
+    "psych-herd": [
+      "Perilaku ikut-ikutan dan tekanan sosial",
+      "Bukti sosial dapat mendorong peniruan tanpa evaluasi independen. Popularitas tidak membuktikan kebenaran. Pengamatan, asumsi dan klaim promosi perlu dibedakan.",
+      "Banyak orang di chat menjanjikan keuntungan pasti. Jumlah pesan bukan bukti pasar.",
+      "Apa yang dibuktikan popularitas janji?",
+      [
+        "Imbal hasil terjamin",
+        "Ketepatan prediksi",
+        "Hanya luasnya kepercayaan tersebut"
+      ],
+      2,
+      "Popularitas dan kredibilitas berbeda."
+    ],
+    "psych-overtrade": [
+      "Overtrading dan kelelahan",
+      "Overtrading berarti aktivitas transaksi berlebihan dibanding proses yang ditetapkan. Transaksi sering meningkatkan biaya total, sedangkan kelelahan dapat menurunkan perhatian. Tidak adanya skenario yang cocok dapat diterima.",
+      "Sepuluh transaksi tambahan dengan biaya 2 unit per transaksi menghasilkan biaya 20 unit, tanpa pengeluaran lain.",
+      "Berapa biaya tambahan?",
+      [
+        "20",
+        "2",
+        "200"
+      ],
+      0,
+      "10 × 2 = 20. Frekuensi tidak membuktikan kualitas."
+    ],
+    "psych-process": [
+      "Disiplin dan evaluasi proses",
+      "Kualitas keputusan berbeda dari hasil acak. Keputusan simulasi yang beralasan dapat berakhir rugi, sedangkan keputusan buruk dapat untung. Tinjauan proses memeriksa kepatuhan aturan, biaya dan kualitas data.",
+      "Peserta melanggar rencana pembelajaran tetapi memperoleh keuntungan. Satu hasil tidak mengonfirmasi proses.",
+      "Apa yang ditunjukkan keuntungan tersebut?",
+      [
+        "Melanggar aturan selalu membantu",
+        "Hasil yang diamati, bukan bukti kualitas keputusan",
+        "Tidak ada risiko"
+      ],
+      1,
+      "Satu hasil tidak menggantikan evaluasi proses."
+    ],
+    "fund-macro": [
+      "Makroekonomi dan PDB",
+      "PDB mengukur nilai barang dan jasa akhir yang diproduksi dalam ekonomi selama periode tertentu. PDB riil memperhitungkan perubahan harga. Pasar bereaksi terhadap penyimpangan dari ekspektasi, bukan hanya angka yang diumumkan.",
+      "PDB riil naik dari 100 menjadi 103 unit hipotetis.",
+      "Berapa pertumbuhan riil?",
+      [
+        "3%",
+        "103%",
+        "0,3%"
+      ],
+      0,
+      "(103/100 − 1) × 100 = 3%."
+    ],
+    "fund-inflation": [
+      "Inflasi dan indeks harga",
+      "Inflasi adalah kenaikan tingkat harga umum. Indeks harga konsumen melacak perubahan biaya sekeranjang barang dan jasa. Inflasi yang melambat tidak berarti harga turun.",
+      "Indeks naik dari 120 menjadi 126 dalam satu tahun.",
+      "Berapa inflasi tahunan?",
+      [
+        "6%",
+        "5%",
+        "26%"
+      ],
+      1,
+      "(126/120 − 1) × 100 = 5%."
+    ],
+    "fund-rates": [
+      "Suku bunga dan bank sentral",
+      "Kebijakan moneter memengaruhi biaya pendanaan, permintaan dan valuasi aset. Jika faktor lain tetap, tingkat imbal hasil yang disyaratkan lebih tinggi menurunkan nilai kini pembayaran tetap masa depan. Reaksi pasar juga bergantung pada ekspektasi.",
+      "Pembayaran 110 satu tahun lagi yang didiskontokan 10% bernilai 100 saat ini.",
+      "Apa yang terjadi pada nilai kini ketika tingkat diskonto naik?",
+      [
+        "Selalu naik",
+        "Tidak berubah",
+        "Turun jika faktor lain tetap"
+      ],
+      2,
+      "PV = pembayaran masa depan / (1 + tingkat diskonto)."
+    ],
+    "fund-news": [
+      "Kalender ekonomi dan ekspektasi",
+      "Rilis ketenagakerjaan, inflasi, PDB dan keputusan bank sentral dapat mengubah ekspektasi. Periode referensi, waktu rilis, revisi dan penyimpangan dari konsensus penting. Arah reaksi tidak dijamin.",
+      "Inflasi diperkirakan 3%, tetapi diumumkan 4%.",
+      "Berapa penyimpangan dari ekspektasi?",
+      [
+        "1 poin persentase",
+        "4 poin persentase",
+        "7%"
+      ],
+      0,
+      "4% − 3% = 1 poin persentase."
+    ],
+    "fund-statements": [
+      "Tiga laporan keuangan",
+      "Neraca menunjukkan aset, liabilitas dan ekuitas pada tanggal tertentu. Laporan laba rugi menunjukkan pendapatan dan beban selama periode. Laporan arus kas menunjukkan arus uang tunai. Laba dan arus kas berbeda.",
+      "Aset 500, liabilitas 300.",
+      "Berapa ekuitas?",
+      [
+        "800",
+        "200",
+        "300"
+      ],
+      1,
+      "Aset dikurangi liabilitas = 200."
+    ],
+    "fund-margin": [
+      "Pendapatan, laba dan margin",
+      "Pendapatan mencerminkan hasil penjualan yang diakui secara akuntansi; laba bersih adalah hasil setelah biaya dan pajak yang diakui. Margin bersih adalah laba bersih dibagi pendapatan. Perbandingan membutuhkan periode dan prinsip akuntansi yang sebanding.",
+      "Pendapatan 1.000; laba bersih 80.",
+      "Berapa margin bersih?",
+      [
+        "80%",
+        "0,8%",
+        "8%"
+      ],
+      2,
+      "80 / 1.000 × 100 = 8%."
+    ],
+    "fund-cashflow": [
+      "Arus kas dan utang",
+      "Arus kas operasi mencerminkan dana dari aktivitas operasional. Arus kas bebas sederhana adalah arus kas operasi dikurangi belanja modal. Analisis utang mempertimbangkan jatuh tempo, suku bunga dan kemampuan membayar utang.",
+      "Arus kas operasi 120; belanja modal 50.",
+      "Berapa FCF sederhana?",
+      [
+        "70",
+        "170",
+        "50"
+      ],
+      0,
+      "120 − 50 = 70."
+    ],
+    "fund-valuation": [
+      "Kapitalisasi pasar dan P/E",
+      "Kapitalisasi saham adalah harga saham dikali jumlah saham beredar. P/E membagi kapitalisasi dengan laba periode yang sebanding bagi pemegang saham biasa. Jika laba tidak positif, P/E biasanya tidak informatif. P/E rendah tidak membuktikan aset undervalued.",
+      "Harga 20, 100 saham, laba tahunan 200.",
+      "Berapa P/E?",
+      [
+        "2",
+        "10",
+        "100"
+      ],
+      1,
+      "20 × 100 / 200 = 10."
+    ],
+    "fund-dcf": [
+      "Diskonto dan valuasi",
+      "DCF memperkirakan nilai kini arus kas masa depan yang diharapkan menggunakan tingkat diskonto. Hasil sensitif terhadap asumsi pertumbuhan, risiko dan nilai terminal. Ini tidak menentukan satu-satunya harga pasar yang benar.",
+      "Pembayaran hipotetis 121 dua tahun lagi, tingkat diskonto tahunan 10%.",
+      "Berapa nilai kini?",
+      [
+        "121",
+        "110",
+        "100"
+      ],
+      2,
+      "121 / 1,1² = 100."
+    ],
+    "fund-tokenomics": [
+      "Tokenomik dan pasokan",
+      "Tokenomik mempelajari penerbitan, distribusi, kegunaan, insentif dan pembukaan kunci token. Kapitalisasi beredar = harga × pasokan beredar. FDV adalah valuasi hipotetis seluruh pasokan pada harga kini, bukan prediksi arus dana. SP dan MV internal bukan aset moneter.",
+      "Token hipotetis berharga 2, pasokan beredar 100, maksimum 500.",
+      "Berapa kapitalisasi beredar?",
+      [
+        "200",
+        "1.000",
+        "500"
+      ],
+      0,
+      "2 × 100 = 200; FDV pada pasokan maksimum = 1.000."
+    ],
+    "fund-dilution": [
+      "Dilusi dan pembukaan kunci",
+      "Kenaikan jumlah unit dapat mengurangi porsi pemegang lama tanpa pembelian tambahan. Pembukaan kunci tidak selalu berarti penjualan segera, dan perubahan pasokan tidak otomatis menentukan harga. Jadwal dan syarat penerbitan perlu diperiksa.",
+      "Pemegang memiliki 10 dari 100 unit. Diterbitkan 100 unit tambahan; kepemilikannya tidak berubah.",
+      "Berapa porsi barunya?",
+      [
+        "10%",
+        "5%",
+        "20%"
+      ],
+      1,
+      "10 / 200 × 100 = 5%."
+    ],
+    "fund-research": [
+      "Sumber dan hipotesis fundamental",
+      "Sumber primer mencakup laporan penerbit, statistik resmi dan dokumen regulator. Periksa tanggal, periode laporan, mata uang, metode, konflik kepentingan dan bukti penyangkal. Analisis fundamental dan teknikal adalah metode berbeda; keduanya tidak menjamin hasil.",
+      "Media sosial menjanjikan pertumbuhan laba, tetapi laporan tidak mendukungnya.",
+      "Manakah fakta yang dapat diverifikasi?",
+      [
+        "Janji penulis",
+        "Popularitas unggahan",
+        "Data yang diterbitkan untuk periode tertentu"
+      ],
+      2,
+      "Data primer memungkinkan pemeriksaan klaim; prediksi tetap hipotesis."
+    ],
+    "crypto-ledger": [
+      "Kripto dan blockchain",
+      "Aset kripto adalah aset digital dengan aturan transfer yang ditetapkan protokol jaringan. Blockchain merupakan buku besar blok catatan yang saling terhubung, dengan salinan yang dapat dipelihara node independen. Tidak semua aset digital terdesentralisasi.",
+      "Node memverifikasi transfer menurut aturan jaringan.",
+      "Apa itu blockchain?",
+      [
+        "Kata sandi bursa",
+        "Buku besar catatan yang terhubung",
+        "Jaminan kenaikan harga"
+      ],
+      1,
+      "Blockchain mencatat informasi, bukan menjanjikan imbal hasil."
+    ],
+    "crypto-bitcoin": [
+      "Bitcoin, hash dan konfirmasi",
+      "Bitcoin memakai hash kriptografis untuk menghubungkan blok serta tanda tangan digital untuk mengotorisasi pengeluaran dana. Node memverifikasi aturan; penambang membuat blok dengan bukti kerja. Konfirmasi mengurangi risiko reorganisasi, tetapi tidak memberi jaminan mutlak.",
+      "Transaksi yang masuk ke blok memperoleh konfirmasi pertama.",
+      "Apa yang dibuktikan tanda tangan digital?",
+      [
+        "Otorisasi dengan kunci yang sesuai",
+        "Identitas paspor",
+        "Keuntungan terjamin"
+      ],
+      0,
+      "Tanda tangan membuktikan kendali atas kunci yang sesuai, bukan identitas pribadi."
+    ],
+    "crypto-consensus": [
+      "Konsensus: Proof of Work dan Proof of Stake",
+      "PoW menggunakan kerja komputasi; PoS menggunakan stake ekonomi validator dan aturan protokol. Keduanya berbeda dalam sumber daya, ancaman dan finalitas. Staking dapat melibatkan penguncian dana, perubahan harga dan penalti.",
+      "Bitcoin menggunakan PoW; Ethereum menggunakan PoS.",
+      "Apa arti PoS?",
+      [
+        "Bunga terjamin",
+        "Bukti kerja",
+        "Bukti kepemilikan stake (Proof of Stake)"
+      ],
+      2,
+      "Proof of Stake menggunakan stake ekonomi dan aturan konsensus."
+    ],
+    "crypto-coins": [
+      "Koin, token dan kontrak pintar",
+      "Koin asli merupakan bagian dari protokol jaringan. Token dapat diterbitkan oleh kontrak pintar pada jaringan yang sudah ada. Kontrak pintar adalah program dengan aturan eksekusi; kesalahan kode dan hak admin menciptakan risiko.",
+      "ETH adalah aset asli Ethereum; ERC-20 adalah standar token fungibel.",
+      "Apa itu kontrak pintar?",
+      [
+        "Program dengan aturan eksekusi",
+        "Deposito bank",
+        "Asuransi kerugian"
+      ],
+      0,
+      "Kode menjalankan aturan, tetapi tidak menjamin keamanannya."
+    ],
+    "crypto-wallet": [
+      "Dompet, alamat dan kunci privat",
+      "Dompet mengelola kunci, bukan menyimpan koin sebagai berkas. Alamat publik digunakan untuk menerima dana; kunci privat mengotorisasi tanda tangan. Frasa pemulihan dapat memulihkan kunci pada banyak dompet. Jangan pernah membagikannya.",
+      "Seseorang yang mengaku petugas dukungan meminta frasa pemulihan. Ini berbahaya.",
+      "Apa yang tidak boleh dibagikan bahkan kepada petugas dukungan?",
+      [
+        "Alamat penerimaan publik",
+        "Kunci privat atau frasa pemulihan",
+        "Nama jaringan"
+      ],
+      1,
+      "Pemilik kunci rahasia dapat mengendalikan dana."
+    ],
+    "crypto-custody": [
+      "Kustodian dan penyimpanan mandiri",
+      "Dalam penyimpanan mandiri, pengguna bertanggung jawab atas kunci dan cadangan. Pada kustodian, perantara mengelola kunci sehingga menambah risiko peretasan, insolvensi atau pemblokiran. Dompet perangkat keras mengurangi beberapa ancaman, tetapi tidak mencegah semua kesalahan.",
+      "Saldo bursa tidak berarti pengguna mengendalikan kunci privatnya.",
+      "Apa risiko tambahan kustodian?",
+      [
+        "Pengembalian dana terjamin",
+        "Tidak ada risiko",
+        "Risiko perantara"
+      ],
+      2,
+      "Akses bergantung pada perantara."
+    ],
+    "crypto-transfer": [
+      "Jaringan, biaya dan transfer",
+      "Ticker yang sama dapat ada di berbagai jaringan. Alamat, jaringan, aset dan terkadang memo/tag harus sesuai dengan data penerima. Biaya bergantung pada protokol dan kepadatan jaringan. Transfer keliru sering tidak dapat dibatalkan.",
+      "Nama token yang sama tidak berarti jaringan kompatibel.",
+      "Apa yang harus diperiksa sebelum transfer?",
+      [
+        "Hanya harga",
+        "Jaringan, alamat, aset dan data yang diperlukan",
+        "Hanya logo"
+      ],
+      1,
+      "Semua data transfer harus cocok; kesalahan dapat tidak terpulihkan."
+    ],
+    "crypto-stable": [
+      "Stablecoin dan depeg",
+      "Stablecoin berupaya menjaga harga terhadap nilai acuan. Mekanismenya mencakup cadangan, agunan dan aturan algoritmis. Risiko mencakup depeg, masalah penebusan, likuiditas dan pihak lawan.",
+      "Token hipotetis dengan target 1 diperdagangkan pada 0,90.",
+      "Apa yang terjadi?",
+      [
+        "Penyimpangan 10% dari acuan",
+        "Pendapatan terjamin 10%",
+        "Harga tidak dapat berubah"
+      ],
+      0,
+      "Harga menyimpang 10%; patokan bukan jaminan."
+    ],
+    "crypto-exchange": [
+      "CEX, DEX dan pasar spot",
+      "Bursa terpusat (CEX) biasanya mengelola akun dan order. Bursa terdesentralisasi (DEX) menggunakan protokol dan kontrak pintar. Spot berarti pertukaran aset itu sendiri, berbeda dari derivatif. Biaya, likuiditas dan risiko berbeda.",
+      "Pertukaran pada DEX dapat berlangsung melalui pool likuiditas.",
+      "Apa ciri DEX?",
+      [
+        "Biaya selalu nol",
+        "Harga selalu terjamin",
+        "Eksekusi melalui protokol terdesentralisasi"
+      ],
+      2,
+      "DEX menggunakan protokol; risiko eksekusi dan kode tetap ada."
+    ],
+    "crypto-defi": [
+      "DeFi, pool dan imbal hasil",
+      "DeFi mencakup aplikasi keuangan berbasis blockchain seperti pertukaran dan pinjaman. Penyedia likuiditas menghadapi perubahan komposisi pool, risiko kontrak dan kerugian relatif terhadap sekadar memegang aset. APY adalah estimasi imbal hasil tahunan dengan pemajemukan, bukan tingkat yang dijamin.",
+      "APY tinggi yang diiklankan dapat bergantung pada insentif sementara.",
+      "Apa arti APY tinggi?",
+      [
+        "Pembayaran terjamin",
+        "Estimasi imbal hasil tahunan dengan asumsi tertentu",
+        "Tidak ada risiko"
+      ],
+      1,
+      "Estimasi bergantung pada tingkat dan kondisi; hasil aktual dapat berbeda."
+    ],
+    "crypto-explorer": [
+      "Penjelajah blok dan transparansi",
+      "Explorer menampilkan catatan jaringan yang tersedia, termasuk transaksi, blok, status dan alamat. Hash transaksi adalah pengenal, bukan kunci rahasia. Jaringan publik sering pseudonim, tetapi aktivitas alamat dapat dikaitkan dengan orang. Explorer tidak membuktikan kredibilitas proyek.",
+      "Hash memungkinkan pencarian transaksi pada jaringan yang tepat.",
+      "Apa yang dimungkinkan hash transaksi?",
+      [
+        "Menemukan data transaksi yang tersedia",
+        "Mengungkap kunci privat",
+        "Memprediksi harga masa depan"
+      ],
+      0,
+      "Hash mengidentifikasi catatan, bukan kunci rahasia."
+    ],
+    "crypto-security": [
+      "Penipuan dan keamanan digital",
+      "Ancaman umum mencakup phishing, aplikasi palsu, janji imbal hasil terjamin, dukungan palsu dan izin kontrak pintar berbahaya. Verifikasi sumber resmi, jangan memasukkan frasa rahasia pada situs tak dikenal, dan hindari menandatangani transaksi yang tidak dipahami. Belajar di akademi tidak membutuhkan dompet nyata atau setoran.",
+      "Situs tak dikenal menjanjikan dana dua kali lipat setelah dompet dihubungkan.",
+      "Apa tanda peringatan?",
+      [
+        "Teks pembelajaran",
+        "Tidak ada setoran wajib",
+        "Janji penggandaan terjamin pada situs tak dikenal"
+      ],
+      2,
+      "Imbal hasil terjamin dan permintaan akses dompet adalah tanda peringatan serius."
+    ]
+  },
+  "ui": {
+    "ui": [
+      "Light of the Sun Crypto Academy",
+      "Modul 2 · Dasar pasar keuangan",
+      "Kursus pengantar gratis · 12 pelajaran",
+      "Selesai",
+      "Pelajaran",
+      "Contoh",
+      "Uji pemahaman Anda",
+      "Benar!",
+      "Coba lagi.",
+      "Sebelumnya",
+      "Berikutnya",
+      "Semua pelajaran selesai!",
+      "Progres disimpan dalam akun Anda. Tidak ada hadiah SP.",
+      "Kursus tersedia dalam bahasa Indonesia."
+    ],
+    "extra": [
+      "Modul pembelajaran",
+      "Modul 3 · Manajemen risiko",
+      "Kursus gratis",
+      "Kalkulator pembelajaran · pembelian tanpa leverage",
+      "Modal hipotetis",
+      "Anggaran risiko, %",
+      "Harga masuk",
+      "Harga stop",
+      "Harga target",
+      "Biaya masuk per unit",
+      "Biaya keluar per unit",
+      "Anggaran kerugian",
+      "Unit utuh",
+      "Kerugian rencana",
+      "Hasil potensial",
+      "Keuntungan / risiko",
+      "Modal terpakai",
+      "Masukkan harga yang valid: stop harus di bawah harga masuk dan target di atasnya.",
+      "Perhitungan hipotetis: stop tidak menjamin harga eksekusi. Ini bukan saran perdagangan.",
+      "Drawdown modal, %",
+      "Kenaikan untuk pemulihan",
+      "Drawdown harus minimal 0% dan kurang dari 100%."
+    ],
+    "capitalWords": [
+      "Modul 4 · Manajemen modal",
+      "Buka kursus",
+      "Tutup kursus",
+      "Bunga majemuk · skenario hipotetis",
+      "Modal awal",
+      "Tingkat per periode, %",
+      "Jumlah periode",
+      "Nilai akhir",
+      "Perubahan modal",
+      "Imbal hasil nominal, %",
+      "Tingkat inflasi, %",
+      "Imbal hasil riil",
+      "Bobot aset A, %",
+      "Imbal hasil A, %",
+      "Imbal hasil B, %",
+      "Imbal hasil portofolio",
+      "Periksa nilai yang dimasukkan",
+      "Perhitungan pembelajaran bukan prediksi imbal hasil.",
+      "Kanal Telegram resmi"
+    ],
+    "psychWords": [
+      "Modul 5 · Psikologi perdagangan",
+      "Daftar periksa keputusan pembelajaran",
+      "Saya dapat menjelaskan hipotesis dan kriteria pengujian.",
+      "Saya telah mempertimbangkan bukti yang bertentangan.",
+      "Saya memahami potensi kerugian dan biaya.",
+      "Saya tidak berusaha segera menutup kerugian atau meniru transaksi orang lain.",
+      "Saya dapat melewatkan transaksi tanpa tergesa-gesa.",
+      "Saya fokus dan tidak bertindak karena kelelahan.",
+      "Pemeriksaan selesai",
+      "Semua poin diperiksa. Ini bukan sinyal perdagangan atau jaminan.",
+      "Evaluasi ulang skenario pembelajaran untuk poin yang belum diperiksa.",
+      "Atur ulang daftar periksa"
+    ],
+    "fundWords": [
+      "Modul 6 · Analisis fundamental",
+      "Valuasi perusahaan untuk pembelajaran",
+      "Harga saham",
+      "Jumlah saham beredar",
+      "Laba bersih tahunan bagi pemegang saham biasa",
+      "Pendapatan tahunan",
+      "Kapitalisasi pasar",
+      "P/E",
+      "Margin laba bersih, %",
+      "Tokenomik · token hipotetis",
+      "Harga token",
+      "Pasokan beredar",
+      "Pasokan maksimum",
+      "Kapitalisasi token beredar",
+      "FDV",
+      "Porsi beredar, %",
+      "Diskonto",
+      "Pembayaran masa depan",
+      "Tingkat per periode, %",
+      "Jumlah periode",
+      "Nilai kini",
+      "Tidak ada nilai valid",
+      "Perhitungan hipotetis bukan valuasi aset nyata atau saran investasi."
+    ],
+    "cryptoWords": [
+      "Modul 1 · Dasar mata uang kripto",
+      "Materi tambahan",
+      "Bagaimana Bitcoin bekerja?",
+      "Keamanan Ethereum",
+      "Peringatan penipuan kripto"
+    ],
+    "progressWords": [
+      "Progres disimpan di akun Anda. Progres tamu tetap di browser ini. Masuk dan jawab pertanyaan untuk mendapatkan sertifikat.",
+      "Menyinkronkan…",
+      "Sinkronisasi gagal. Coba lagi",
+      "Tersimpan di akun",
+      "Progres tamu"
+    ],
+    "exam": [
+      "Ujian akhir",
+      "Selesaikan semua 64 pelajaran untuk membuka ujian.",
+      "Mulai ujian",
+      "Pertanyaan",
+      "Pertanyaan sebelumnya",
+      "Pertanyaan berikutnya",
+      "Masukkan nama lengkap persis seperti yang akan tercantum pada sertifikat.",
+      "Nama lengkap",
+      "Kirim untuk dinilai",
+      "Masuk untuk mengikuti ujian dan memperoleh sertifikat.",
+      "Tidak lulus",
+      "Lulus",
+      "Sertifikat penyelesaian kursus",
+      "Simpan PDF / cetak",
+      "Ulangi ujian",
+      "Memuat…",
+      "Tidak dapat terhubung ke server. Coba lagi.",
+      "64 pertanyaan · batas kelulusan 52/64 · gratis · tanpa batas waktu. Ujian ini mengizinkan penggunaan materi pembelajaran, bukan ujian akreditasi dengan pengawasan.",
+      "Jumlah jawaban benar",
+      "Sertifikat telah diterbitkan",
+      "Nomor sertifikat",
+      "Tanggal penerbitan",
+      "Sertifikat internal akademi, bukan lisensi profesional atau akreditasi resmi. Nama diberikan oleh peserta.",
+      "Periksa nama lengkap sebelum penerbitan. Nama akan disimpan pada sertifikat.",
+      "Jawaban tersimpan",
+      "Tutup ujian"
+    ]
+  }
+}
