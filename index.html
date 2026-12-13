@@ -662,7 +662,7 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
 
  new MutationObserver(()=>render()).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
  setInterval(()=>{if(demoMode&&!document.hidden&&!root.hidden)refresh()},15000);
- labels();setMode(true);role().catch(()=>{});
+ renderAcademy();labels();setMode(true);role().catch(()=>{});
 })();
 </script>
 
