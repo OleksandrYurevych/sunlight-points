@@ -512,5 +512,17 @@ function recentPatterns(patterns,candles,intervalMs,now=Date.now(),count=3){
  const ends=new Set(closed.slice(-Math.max(1,Math.min(10,Math.floor(count)||3))).map(v=>v.i)),seen=new Set();
  return patterns.filter(p=>p&&catalog[p.id]&&ends.has(p.end)&&Number.isInteger(p.start)&&p.start>=0&&p.start<=p.end).sort((a,b)=>b.end-a.end||Number(!!b.confirmed)-Number(!!a.confirmed)||Number(b.kind==='chart')-Number(a.kind==='chart')||a.id.localeCompare(b.id)||b.start-a.start).filter(p=>{const key=[p.id,p.start,p.end].join(':');if(seen.has(key))return false;seen.add(key);return true;});
 }
-global.SunMarketPatterns=Object.freeze({catalog,scan,scanLevels,mergeHistory,evaluateHistory,outcomeStats,modelStats,recentPatterns});
+// A formation's identity survives the transition from candidate to confirmed breakout.
+function formationKey(p,candles){
+ const start=candles[p?.start]?.time,finish=candles[p?.points?.at(-1)?.i??p?.end]?.time;
+ return p&&catalog[p.id]&&Number.isFinite(start)&&Number.isFinite(finish)?[p.id,start,finish].join(':'):'';
+}
+function selectLearningPattern(patterns,candles,intervalMs,now=Date.now(),selected=''){
+ const recent=recentPatterns(patterns,candles,intervalMs,now),seen=new Map();
+ for(const p of [...recent,...patterns]){const k=formationKey(p,candles);if(!k)continue;const old=seen.get(k);if(!old||(!old.confirmed&&p.confirmed)||!!old.confirmed===!!p.confirmed&&p.end>old.end)seen.set(k,p);}
+ const list=[...seen.values()],active=recent.map(p=>seen.get(formationKey(p,candles))).filter((p,i,a)=>p&&a.indexOf(p)===i);
+ const pinned=selected?seen.get(selected):null;
+ return {list,recent:active,current:pinned||active[0]||null,selected:pinned?selected:''};
+}
+global.SunMarketPatterns=Object.freeze({catalog,scan,scanLevels,mergeHistory,evaluateHistory,outcomeStats,modelStats,recentPatterns,formationKey,selectLearningPattern});
 })(window);
