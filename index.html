@@ -278,10 +278,13 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
 #sm-pattern-info small{display:block;margin:5px 0}
 .sm-pattern-disclaimer{color:#9aa8b7}
 .sm-pattern-volume{display:block;margin:5px 0;font-variant-numeric:tabular-nums}
+.sm-pattern-fit,.sm-level-list{display:grid;gap:4px;margin:8px 0;padding:7px 8px;border:1px solid #344150;border-radius:6px;font-variant-numeric:tabular-nums}
+.sm-pattern-fit progress{width:100%;height:6px;accent-color:#e8ba63}
+.sm-pattern-fit small{color:#b4c3d1}
 .sm-pattern-library{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:4px;padding-top:6px}
 .sm-pattern-library span{padding:3px 6px;border:1px solid #344150;border-radius:4px;font-size:11px}
 </style>
-<script src="./sunmarket-patterns.js?v=5"></script>
+<script src="./sunmarket-patterns.js?v=6"></script>
 <script id="sunmarket-demo-script">
 (()=>{
  const root=document.getElementById('marketSection'),client=window.sunMarketDemoClient;
@@ -306,7 +309,7 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
  ar:['SunMarket Engine · تجريبي SP/MV','محاكاة تعليمية: صفقات بين الروبوتات فقط. الأسعار والأرصدة منفصلة عن سوق المشاركين ولا يمكن سحبها أو تحويلها.','نشط','متوقف','تشغيل','إيقاف','أحدث الصفقات التجريبية','لا صفقات','تعذر التحميل','شموع تجريبية · دقيقة','رصيد تجريبي','جارٍ التحقق…','تعذر التحكم']
  };
  const t=()=>dict[(document.documentElement.lang||'en').split('-')[0]]||dict.en;
- let enabled=null,admin=false,busy=false,trades=[],bots=[],authEpoch=0,interval=1,selectedPattern="",lastPatternCache="",cachedPatterns=[];
+ let enabled=null,admin=false,busy=false,trades=[],bots=[],authEpoch=0,interval=1,selectedPattern="",lastPatternCache="",cachedPatterns=[],cachedLevels=[];
  function labels(){modeLabels();let w=t();$('sm-demo-heading').textContent=w[0];$('sm-demo-note').textContent=w[1];$('sm-demo-toggle').textContent=enabled?w[5]:w[4];$('sm-demo-toggle').disabled=enabled===null||busy;$('sm-demo-admin').hidden=!admin;$('sm-demo-chart').setAttribute('aria-label',w[9].replace('1 minute',interval+' min').replace('1 минута',interval+' мин').replace('1 хвилина',interval+' хв'));}
  const n=(v,d=2)=>Number(v).toLocaleString(undefined,{maximumFractionDigits:d});
 
@@ -469,7 +472,7 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
  $('sm-pattern-label').textContent=words[0];sel.setAttribute('aria-label',words[1]);
  if(!engine||!on){sel.disabled=true;box.textContent=on?words[3]:words[8];return;}
  const ms=interval*60000,closed=candles.filter(c=>c.time+ms<=Date.now()),key=interval+':'+closed.map(c=>[c.time,c.o,c.h,c.l,c.c,c.v].join(',')).join(';');
- if(key!==lastPatternCache){cachedPatterns=engine.scan(candles,ms);lastPatternCache=key;}
+ if(key!==lastPatternCache){cachedPatterns=engine.scan(candles,ms);cachedLevels=engine.scanLevels(candles,ms);lastPatternCache=key;}
  const keyOf=p=>p.id+':'+candles[p.start]?.time+':'+candles[p.end]?.time;
  const seen=new Set(),list=cachedPatterns.filter(p=>{const k=keyOf(p);if(seen.has(k))return false;seen.add(k);return true}).slice(0,40);
  let current=list.find(p=>keyOf(p)===selectedPattern)||list[0];
@@ -492,6 +495,12 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
  put('rect',{x:left,y:Math.max(T,top-3),width:Math.max(2,right-left),height:Math.max(5,bottom-top+6),rx:3,fill:accent,'fill-opacity':.07,stroke:accent,'stroke-width':1.3,'stroke-dasharray':'3 2'});
  }
  const label=document.createElement('strong'),detail=document.createElement('p'),state=document.createElement('small');label.textContent=pname(p.id);detail.textContent=pdesc(p.id);state.textContent=status+(p.level!==null?' · '+words[11]+' '+Number(p.level).toFixed(4):'');box.append(label,detail,state);
+ if(p.fit){
+ const f=p.fit,lang=patternLang(),words=({ru:['Сходство по геометрическим метрикам','Уровни цен','Симметрия времени','Линия шеи','Малый размер тела','Не вероятность прибыли'],uk:['Схожість за геометричними метриками','Рівні цін','Симетрія часу','Лінія шиї','Малий розмір тіла','Не ймовірність прибутку'],pl:['Podobieństwo geometryczne','Poziomy cen','Symetria czasu','Linia szyi','Mały korpus','Nie jest to szansa zysku'],ar:['التشابه الهندسي','مستويات الأسعار','التناظر الزمني','خط العنق','جسم صغير','ليس احتمال الربح'],en:['Geometry similarity','Price levels','Time symmetry','Neckline','Small body','Not a probability of profit']})[lang]||['Geometry similarity','Price levels','Time symmetry','Neckline','Small body','Not a probability of profit'];
+ const map={price:words[1],time:words[2],neck:words[3],body:words[4]},wrap=document.createElement('div'),headline=document.createElement('strong'),meter=document.createElement('progress'),detail=document.createElement('small');
+ wrap.className='sm-pattern-fit';headline.textContent=words[0]+': '+f.score+'%';meter.max=100;meter.value=f.score;meter.setAttribute('aria-label',headline.textContent);
+ detail.textContent=Object.entries(f.metrics).map(([k,v])=>(map[k]||k)+' '+v+'%').join(' · ')+' · '+words[5];wrap.append(headline,meter,detail);box.append(wrap);
+ }
  if(p.breakout){
  const b=p.breakout,lang=patternLang(),labels=({
  ru:['Пробой вверх','Пробой вниз','Повышенный объём','Объём не повышен','Недостаточно данных об объёме','среднее предыдущих свечей'],
@@ -504,6 +513,18 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
  row.textContent=(b.direction==='up'?labels[0]:labels[1])+' · '+(b.volumeStatus==='elevated'?labels[2]:b.volumeStatus==='not-elevated'?labels[3]:labels[4])+(b.volumeRatio===null?'':' · '+b.volumeRatio.toFixed(2)+'× ('+labels[5]+': '+b.volumeSamples+'; ≥1.50×)');
  box.append(row);
  }
+ }
+ const levelWords=({ru:['Поддержка','Сопротивление','Касаний','Уровни по закрытым свечам'],uk:['Підтримка','Опір','Дотиків','Рівні за закритими свічками'],pl:['Wsparcie','Opór','Dotknięcia','Poziomy z zamkniętych świec'],ar:['الدعم','المقاومة','اللمسات','مستويات الشموع المغلقة'],en:['Support','Resistance','Touches','Levels from closed candles']})[patternLang()]||['Support','Resistance','Touches','Levels from closed candles'];
+ if(cachedLevels.length){
+ const section=document.createElement('div'),heading=document.createElement('strong');section.className='sm-level-list';heading.textContent=levelWords[3];section.append(heading);
+ for(const z of cachedLevels){
+ const support=z.type==='support',color=support?'#44bfa2':'#ec8491',label=(support?levelWords[0]:levelWords[1])+' '+z.price.toFixed(4),yy=y(z.price),item=document.createElement('small');
+ item.textContent=label+' · '+levelWords[2]+': '+z.touches;item.style.color=color;section.append(item);
+ if(yy>=T+2&&yy<=B-2){
+ const start=Math.max(L,x(z.first)),group=add('g',{'pointer-events':'none'});add('line',{x1:start,x2:R,y1:yy,y2:yy,stroke:color,'stroke-width':1,'stroke-dasharray':'3 5','stroke-opacity':.8},undefined,group);
+ add('text',{x:R-4,y:Math.max(T+10,yy-4),'text-anchor':'end','font-size':9,fill:color,'paint-order':'stroke',stroke:'#0c131d','stroke-width':3},(support?'S':'R')+' '+z.price.toFixed(4),group);
+ }}
+ box.append(section);
  }
  const note=document.createElement('small');note.className='sm-pattern-disclaimer';note.textContent=words[7];box.append(note);
  const lib=document.createElement('details'),summary=document.createElement('summary'),names=document.createElement('div');summary.textContent=words[9]+' · '+Object.keys(engine.catalog).length;names.className='sm-pattern-library';for(const id of Object.keys(engine.catalog)){const row=document.createElement('span');row.textContent=pname(id);row.title=pdesc(id);names.append(row)}lib.open=libraryOpen;lib.append(summary,names);box.append(lib);
