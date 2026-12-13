@@ -51,4 +51,27 @@ const mirror=fixture().map(c=>({...c,o:220-c.o,h:220-c.l,l:220-c.h,c:220-c.c}));
 check(engine.scan(mirror,ms,now).some(p=>p.id==='db'&&p.breakout?.direction==='up'),'upward breakout');
 check(engine.scan(fixture().slice(0,target.end),ms,now).filter(p=>p.id==='dt').every(p=>!p.confirmed&&p.breakout===null),'no future breakout');
 
+
+const scored=engine.scan(fixture(),ms,now).find(p=>p.id==='dt'&&p.confirmed);
+check(scored.fit.score===100&&scored.fit.metrics.price===100&&scored.fit.metrics.time===100,'symmetric double top');
+const uneven=fixture();uneven[13]={...uneven[13],h:110.9,o:110.5,c:110.7,l:110.2};
+const unevenTop=engine.scan(uneven,ms,now).find(p=>p.id==='dt'&&p.start===5);
+check(!!unevenTop&&unevenTop.fit.score<100,'unequal tops reduce similarity');
+const levelPrices=[98,99,101,104,108,112,108,104,100,98,100,104,108,112,109,105,101,97,96,95,96,97,100,103,108,112,107,103,99,98,100,103,105];
+const levelBars=levelPrices.map((p,i)=>({time:i*ms,o:p-.1,h:p+.2,l:p-.2,c:p,v:10}));
+const levels=engine.scanLevels(levelBars,ms,now);
+check(levels.some(z=>z.type==='resistance'&&z.touches===3&&Math.abs(z.price-112.2)<1e-6),'repeated resistance');
+check(levels.some(z=>z.type==='support'&&z.touches===2&&Math.abs(z.price-97.8)<1e-6),'repeated support');
+check(same(engine.scanLevels(levelBars.slice(0,6),ms,now),[]),'insufficient bars for levels');
+const broken=levelBars.map((b,i)=>({...b,time:b.time+(i>=27?3*ms:0)}));
+check(same(engine.scanLevels(broken,ms,now),[]),'levels never bridge missing intervals');
+const open=levelBars.concat({...levelBars.at(-1),time:levelBars.at(-1).time+ms,h:1000});
+check(same(engine.scanLevels(open,ms,open.at(-1).time+ms-1),levels),'open bar cannot affect levels');
+check(same(engine.scanLevels(null,ms,now),[]),'invalid level input');
+for(let k=0;k<200;k++){
+ const x=bars(60),last=x.at(-1).c,found=engine.scan(x,ms,now),zones=engine.scanLevels(x,ms,now);
+ check(found.every(p=>p.fit===null||(Number.isInteger(p.fit.score)&&p.fit.score>=0&&p.fit.score<=100&&Object.values(p.fit.metrics).every(v=>Number.isInteger(v)&&v>=0&&v<=100))),'bounded similarity '+k);
+ check(zones.length<=6&&zones.every(z=>z.touches>=2&&z.first<z.last&&Number.isFinite(z.price)&&(z.type==='support'?z.price<last:z.price>last)),'valid levels '+k);
+}
+
 console.log('PASS: '+checks+' scanner integrity checks');
