@@ -346,7 +346,7 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
 <script src="./sunmarket-viewport.js?v=1"></script>
 <script src="./sunmarket-drawings.js?v=1"></script>
 <script src="./sunmarket-quiz.js?v=2"></script>
-<script src="./sunmarket-course.js?v=3"></script>
+<script src="./sunmarket-course.js?v=4"></script>
 <style>
 #sm-course{margin:15px 0;color:inherit;text-align:start}
 #sm-course .sm-course-card{padding:12px;border:1px solid #806c37;border-radius:10px;display:grid;gap:9px}
@@ -372,6 +372,8 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
 #sm-course .sm-course-result{display:grid;gap:5px;margin:8px 0}
 #sm-course .sm-course-result div{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
 #sm-course .sm-course-channel{display:block;text-align:center;border:1px solid #40647d;border-radius:6px;color:#8ac5ff;padding:9px;text-decoration:none}
+#sm-course .sm-psych-check{display:flex;align-items:flex-start;gap:9px;margin:8px 0;line-height:1.5}
+#sm-course .sm-psych-check input{width:18px;height:18px;flex:none;accent-color:#d8ac5d}
 </style>
 <script id="sunmarket-course-ui">
 (()=>{
@@ -387,6 +389,10 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
  const capitalWords={ru:['Модуль 3 · Управление капиталом','Открыть учебный курс','Закрыть курс','Сложный процент · условный сценарий','Начальный капитал','Ставка за период, %','Количество периодов','Итоговая сумма','Изменение капитала','Номинальная доходность, %','Инфляция, %','Реальная доходность','Вес актива A, %','Доходность A, %','Доходность B, %','Доходность портфеля','Проверьте введённые значения','Учебные расчёты не являются прогнозом доходности.','Официальный Telegram-канал'],
  uk:['Модуль 3 · Управління капіталом','Відкрити навчальний курс','Закрити курс','Складний відсоток · умовний сценарій','Початковий капітал','Ставка за період, %','Кількість періодів','Підсумкова сума','Зміна капіталу','Номінальна дохідність, %','Інфляція, %','Реальна дохідність','Вага активу A, %','Дохідність A, %','Дохідність B, %','Дохідність портфеля','Перевірте введені значення','Навчальні розрахунки не є прогнозом дохідності.','Офіційний Telegram-канал'],
  en:['Module 3 · Money management','Open learning course','Close course','Compounding · hypothetical scenario','Initial capital','Rate per period, %','Number of periods','Ending value','Capital change','Nominal return, %','Inflation, %','Real return','Asset A weight, %','Asset A return, %','Asset B return, %','Portfolio return','Check the entered values','Educational calculations are not return forecasts.','Official Telegram channel']};
+ const psychWords={ru:['Модуль 4 · Психология трейдинга','Чек-лист учебного решения','Я могу объяснить гипотезу и критерии её проверки.','Я рассмотрел данные, противоречащие моей гипотезе.','Я понимаю возможные потери и издержки.','Я не пытаюсь отыграться или повторить чужую сделку.','Я могу отказаться от сделки без ощущения срочности.','Я сосредоточен и не действую под влиянием усталости.','Отмечено','Все пункты рассмотрены. Это не сигнал к сделке и не гарантия результата.','Неотмеченные пункты — повод пересмотреть учебный сценарий.','Сбросить чек-лист'],
+ uk:['Модуль 4 · Психологія трейдингу','Чек-лист навчального рішення','Я можу пояснити гіпотезу та критерії її перевірки.','Я розглянув дані, що суперечать моїй гіпотезі.','Я розумію можливі втрати та витрати.','Я не намагаюся відігратися або повторити чужу угоду.','Я можу відмовитися від угоди без відчуття терміновості.','Я зосереджений і не дію під впливом втоми.','Позначено','Усі пункти розглянуто. Це не сигнал до угоди й не гарантія результату.','Непозначені пункти — привід переглянути навчальний сценарій.','Скинути чек-лист'],
+ en:['Module 4 · Trading psychology','Educational decision checklist','I can explain the hypothesis and its test criteria.','I have considered evidence against my hypothesis.','I understand possible losses and costs.','I am not trying to win losses back or copy another trade.','I can skip the trade without a sense of urgency.','I am focused and not acting under fatigue.','Reviewed','All items reviewed. This is not a trade signal or a guarantee.','Unchecked items are a reason to reconsider the educational scenario.','Reset checklist']};
+ const psychChecks=Array(6).fill(false);
  const capitalState={capital:'1000',rate:'10',periods:'2',nominal:'8',inflation:'5',weight:'60',a:'10',b:'-5'};
  const calcState={capital:'10000',riskPercent:'0.5',entry:'100',stop:'95',target:'110',entryCost:'0',exitCost:'0',drawdown:'20'};
  const el=(tag,txt)=>{const a=document.createElement(tag);if(txt!==undefined)a.textContent=txt;return a;};
@@ -407,8 +413,14 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
  for(const [k,i] of [['capital',4],['rate',5],['periods',6],['nominal',9],['inflation',10],['weight',12],['a',13],['b',14]]){const label=el('label',w[i]),field=el('input');field.type='number';field.step=k==='periods'?'1':'any';field.value=capitalState[k];field.oninput=()=>{capitalState[k]=field.value;update();};label.append(field);fields.append(label);}
  box.append(fields,output,el('small',w[17]));update();return box;
  }
+ function psychologyChecklist(w){
+ const box=el('details');box.className='sm-course-calc';box.open=true;box.append(el('summary',w[1]));const status=el('p');status.setAttribute('role','status');const inputs=[];
+ const update=()=>{const n=psychChecks.filter(Boolean).length;status.textContent=w[8]+': '+n+'/6. '+(n===6?w[9]:w[10]);};
+ for(let i=0;i<6;i++){const label=el('label');label.className='sm-psych-check';const field=el('input');field.type='checkbox';field.checked=psychChecks[i];field.onchange=()=>{psychChecks[i]=field.checked;update();};inputs.push(field);label.append(field,el('span',w[i+2]));box.append(label);}
+ box.append(status,button(w[11],()=>{psychChecks.fill(false);inputs.forEach(f=>f.checked=false);update();}));update();return box;
+ }
  function render(){
- const requested=(document.documentElement.lang||'en').toLowerCase().split('-')[0];lang=ui[requested]?requested:'en';const words=ui[lang],w=extra[lang],cw=capitalWords[lang],lessons=api.lessons(lang,moduleId),l=lessons[index];if(!l)return;const done=lessons.filter(item=>completed.has(item.id)).length,modName=id=>id==='risk'?w[1]:id==='capital'?cw[0]:words[1];
+ const requested=(document.documentElement.lang||'en').toLowerCase().split('-')[0];lang=ui[requested]?requested:'en';const words=ui[lang],w=extra[lang],cw=capitalWords[lang],pw=psychWords[lang],lessons=api.lessons(lang,moduleId),l=lessons[index];if(!l)return;const done=lessons.filter(item=>completed.has(item.id)).length,modName=id=>id==='risk'?w[1]:id==='capital'?cw[0]:id==='psychology'?pw[0]:words[1];
  const card=el('section');card.className='sm-course-card';const title=el('h3',words[0]),module=el('h4',modName(moduleId)),intro=el('small',w[2]+' · '+lessons.length),count=el('span',words[3]+': '+done+'/'+lessons.length);count.className='sm-course-count';
  const launch=button(courseOpen?cw[2]:cw[1],()=>{courseOpen=!courseOpen;render();});launch.setAttribute('aria-expanded',String(courseOpen));
  if(!courseOpen){card.append(title,el('small',w[2]+' · '+completed.size+'/'+ids.size),launch);host.replaceChildren(card);return;}
@@ -421,7 +433,7 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
  l.options.forEach((option,i)=>{const b=button(option,()=>{choice=i;const check=api.checkAnswer(l.id,i,lang);if(check?.correct){completed.add(l.id);try{localStorage.setItem(key,JSON.stringify([...completed]));}catch{}}render();});if(result&&choice===i)b.dataset.result=result.correct?'correct':'wrong';if(result?.correct)b.disabled=true;choices.append(b);});card.append(choices);
  if(result){const status=el('p',result.correct?words[7]+' '+result.explanation:words[8]);status.setAttribute('role','status');card.append(status);}
  const nav=el('div');nav.className='sm-course-nav';const prev=button(words[9],()=>{index--;choice=null;render();}),next=button(words[10],()=>{index++;choice=null;render();});prev.disabled=index===0;next.disabled=index>=lessons.length-1||!completed.has(l.id);nav.append(prev,next);card.append(nav);
- if(done===lessons.length)card.append(el('strong',words[11]));if(moduleId==='risk')card.append(calculator(w));if(moduleId==='capital')card.append(capitalCalculator(cw));card.append(el('small',words[12]),el('small',words[13]));host.replaceChildren(card);
+ if(done===lessons.length)card.append(el('strong',words[11]));if(moduleId==='risk')card.append(calculator(w));if(moduleId==='capital')card.append(capitalCalculator(cw));if(moduleId==='psychology')card.append(psychologyChecklist(pw));card.append(el('small',words[12]),el('small',words[13]));host.replaceChildren(card);
  }
  new MutationObserver(()=>render()).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});render();
 })();
