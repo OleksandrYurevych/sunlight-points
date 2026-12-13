@@ -1,0 +1,17 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
+const html=fs.readFileSync(path.join(__dirname,'..','index.html'),'utf8');let checks=0;const check=(v,m)=>{assert.ok(v,m);checks++};
+const chart=html.indexOf('id="marketChart"'),nav=html.indexOf('<nav class="center-tabs"'),market=html.indexOf('id="pane-market" class="center-pane"'),learning=html.indexOf('id="sm-demo-learning"');
+check(chart>=0&&chart<nav&&nav<market&&market<learning,'chart navigation content order');
+check(html.slice(chart,nav).endsWith('</section>'),'nav immediately follows market section');
+for(const id of ['pane-deals','pane-flow-sun','pane-assets','pane-send','pane-support','pane-exchange'])check(html.indexOf('id="'+id+'"')>nav,'tab panel below nav '+id);
+const terminal=html.slice(html.indexOf("ui.innerHTML='<h3 id=\"sm-demo-heading\""),html.indexOf('const realStats=root.querySelector'));
+check(terminal.indexOf('id="sm-demo-chart"')>=0,'demo chart exists');
+check(terminal.indexOf('id="sm-pattern-info"')>terminal.indexOf('learning.innerHTML'),'pattern content mounted separately');
+check(terminal.indexOf('id="sm-pattern-academy"')>terminal.indexOf('learning.innerHTML'),'atlas mounted separately');
+check(terminal.indexOf('id="sm-pattern-quiz"')>terminal.indexOf('learning.innerHTML'),'quiz mounted separately');
+check(html.includes('ui.hidden=!v;learning.hidden=!v;'),'demo visibility synchronized');
+check(html.includes('demo.hidden=false;if(scroll)'),'chart remains visible on section change');
+check(html.includes("nav.scrollIntoView({block:'start',behavior:'smooth'})"),'tab navigates to shared panel');
+check(html.includes('#sunmarket-demo[hidden],#sm-demo-learning[hidden]{display:none!important}'),'hidden learning respected');
+check(html.indexOf('id="sun-treasury-overview"')>nav,'treasury below nav');
+console.log('PASS: '+checks+' navigation layout checks');
