@@ -332,17 +332,28 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
 .sm-atlas-panel p{margin:0}
 .sm-atlas-panel svg{width:100%;max-height:180px;background:#101720;border-radius:5px}
 .sm-atlas-panel small{color:#9aa8b7}
+.sm-quiz-panel{display:grid;gap:8px;margin-top:9px}
+.sm-quiz-panel svg{width:100%;max-height:180px;background:#101720;border-radius:5px}
+.sm-quiz-panel progress{width:100%;accent-color:#e8ba63;height:8px}
+.sm-quiz-panel button{border:1px solid #405064;background:#151e29;color:#e4d5b7;border-radius:6px;padding:9px;text-align:start;cursor:pointer;font:inherit}
+.sm-quiz-options{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:5px}
+.sm-quiz-options button[data-answer=correct]{border-color:#44bfa2;background:#17382f;color:#a9ead6}
+.sm-quiz-options button[data-answer=wrong]{border-color:#ec8491;background:#3c222a;color:#f5b2bc}
+.sm-quiz-feedback,.sm-quiz-review{padding:8px;border:1px solid #344150;border-radius:5px}
+.sm-quiz-panel p{margin:3px 0}
+.sm-quiz-panel small{color:#a6b3bf}
 </style>
 <script src="./sunmarket-patterns.js?v=12"></script>
 <script src="./sunmarket-indicators.js?v=2"></script>
 <script src="./sunmarket-viewport.js?v=1"></script>
 <script src="./sunmarket-drawings.js?v=1"></script>
+<script src="./sunmarket-quiz.js?v=1"></script>
 <script id="sunmarket-demo-script">
 (()=>{
  const root=document.getElementById('marketSection'),client=window.sunMarketDemoClient;
  if(!root||!client||document.getElementById('sunmarket-demo'))return;
  const ui=document.createElement('section');ui.id='sunmarket-demo';
- ui.innerHTML='<h3 id="sm-demo-heading"></h3><p class="sm-demo-note" id="sm-demo-note"></p><div class="sm-demo-meta"><strong id="sm-demo-price">—</strong><span id="sm-demo-status" role="status"></span><div id="sm-demo-admin" hidden><button type="button" id="sm-demo-toggle"></button></div></div><div class="sm-terminal" dir="ltr"><div class="sm-terminal-top"><div id="sm-demo-periods" role="group" aria-label="Candle interval"><button type="button" data-min="1" aria-pressed="true">1m</button><button type="button" data-min="5" aria-pressed="false">5m</button><button type="button" data-min="15" aria-pressed="false">15m</button><button type="button" data-min="60" aria-pressed="false">1h</button><button type="button" data-min="240" aria-pressed="false">4h</button></div><span class="sm-chart-demo-tag">DEMO · SP/MV</span></div><div class="sm-pattern-tools"><label><input type="checkbox" id="sm-pattern-enabled" checked><span id="sm-pattern-label">Patterns</span></label><select id="sm-pattern-select" aria-label="Detected patterns"></select><span id="sm-candle-clock" dir="ltr"></span></div><div id="sm-demo-ohlc" aria-live="off"></div><div id="sm-chart-navigation"></div><div id="sm-drawing-tools"></div><div id="sm-indicator-tools"></div><div class="sm-ma-legend" id="sm-ma-legend"><span style="color:#e5b950">MA(7)</span><span style="color:#d887c5">MA(25)</span><span style="color:#a396ed">MA(99)</span></div><svg id="sm-demo-chart" viewBox="0 0 760 420" role="img"></svg><div id="sm-indicator-panels"></div><div class="sm-terminal-bottom"><span id="sm-demo-volume"></span><span id="sm-demo-range"></span></div><div id="sm-pattern-info" aria-live="polite"></div><div id="sm-pattern-academy"></div></div><div class="sm-demo-bots" id="sm-demo-bots"></div><p id="sm-demo-trades"></p>';
+ ui.innerHTML='<h3 id="sm-demo-heading"></h3><p class="sm-demo-note" id="sm-demo-note"></p><div class="sm-demo-meta"><strong id="sm-demo-price">—</strong><span id="sm-demo-status" role="status"></span><div id="sm-demo-admin" hidden><button type="button" id="sm-demo-toggle"></button></div></div><div class="sm-terminal" dir="ltr"><div class="sm-terminal-top"><div id="sm-demo-periods" role="group" aria-label="Candle interval"><button type="button" data-min="1" aria-pressed="true">1m</button><button type="button" data-min="5" aria-pressed="false">5m</button><button type="button" data-min="15" aria-pressed="false">15m</button><button type="button" data-min="60" aria-pressed="false">1h</button><button type="button" data-min="240" aria-pressed="false">4h</button></div><span class="sm-chart-demo-tag">DEMO · SP/MV</span></div><div class="sm-pattern-tools"><label><input type="checkbox" id="sm-pattern-enabled" checked><span id="sm-pattern-label">Patterns</span></label><select id="sm-pattern-select" aria-label="Detected patterns"></select><span id="sm-candle-clock" dir="ltr"></span></div><div id="sm-demo-ohlc" aria-live="off"></div><div id="sm-chart-navigation"></div><div id="sm-drawing-tools"></div><div id="sm-indicator-tools"></div><div class="sm-ma-legend" id="sm-ma-legend"><span style="color:#e5b950">MA(7)</span><span style="color:#d887c5">MA(25)</span><span style="color:#a396ed">MA(99)</span></div><svg id="sm-demo-chart" viewBox="0 0 760 420" role="img"></svg><div id="sm-indicator-panels"></div><div class="sm-terminal-bottom"><span id="sm-demo-volume"></span><span id="sm-demo-range"></span></div><div id="sm-pattern-info" aria-live="polite"></div><div id="sm-pattern-academy"></div><div id="sm-pattern-quiz"></div></div><div class="sm-demo-bots" id="sm-demo-bots"></div><p id="sm-demo-trades"></p>';
  const realStats=root.querySelector(':scope > .stat-grid'),realChart=root.querySelector(':scope > .market-wrap');if(!realStats||!realChart)return;
  const switcher=document.createElement('div');switcher.id='sm-market-modes';switcher.setAttribute('role','group');
  switcher.innerHTML='<button type="button" id="sm-mode-demo" aria-pressed="true">DEMO</button><button type="button" id="sm-mode-real" aria-pressed="false">Market</button>';
@@ -666,6 +677,16 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
  keydn:[[30,62,67,25],[72,13,79,9]]
  };
  let lessonId='hs',lessonQuery='',lessonLang='';
+ function lessonSvg(id,ariaLabel){
+ const line=lessonLines[id],bars=lessonCandles[id];if(!line&&!bars)return null;
+ const ns='http://www.w3.org/2000/svg',svg=document.createElementNS(ns,'svg');svg.setAttribute('viewBox','0 0 360 150');svg.setAttribute('role','img');svg.setAttribute('aria-label',ariaLabel);
+ const add=(tag,attrs)=>{const el=document.createElementNS(ns,tag);for(const [k,v] of Object.entries(attrs))el.setAttribute(k,String(v));svg.append(el);};
+ const y=v=>134-v*1.18;for(const v of [20,40,60,80])add('line',{x1:12,x2:348,y1:y(v),y2:y(v),stroke:'#293845','stroke-width':1});
+ if(line){const x=i=>18+i*324/(line.length-1);add('polyline',{points:line.map((p,i)=>x(i)+','+y(p)).join(' '),fill:'none',stroke:'#e8ba63','stroke-width':2.5,'stroke-linejoin':'round'});line.forEach((p,i)=>add('circle',{cx:x(i),cy:y(p),r:3,fill:'#e8ba63'}));}
+ else{const step=Math.min(75,300/bars.length),x=i=>180+(i-(bars.length-1)/2)*step;bars.forEach(([o,c,h,l],i)=>{const color=c>o?'#44bfa2':c<o?'#ec8491':'#e8ba63';add('line',{x1:x(i),x2:x(i),y1:y(h),y2:y(l),stroke:color,'stroke-width':2});add('rect',{x:x(i)-12,y:Math.min(y(o),y(c)),width:24,height:Math.max(2,Math.abs(y(o)-y(c))),rx:1,fill:color});});}
+
+ return svg;
+ }
  function renderAcademy(){
  const engine=window.SunMarketPatterns,host=$('sm-pattern-academy'),lang=patternLang();if(!host||!engine||lessonLang===lang)return;
  lessonLang=lang;
@@ -677,15 +698,31 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
  panel.replaceChildren();const id=select.value;if(!engine.catalog[id])return;lessonId=id;
  const title=document.createElement('strong'),desc=document.createElement('p'),caption=document.createElement('small');title.textContent=pname(id);desc.textContent=pdesc(id);panel.append(title,desc);
  const line=lessonLines[id],bars=lessonCandles[id];if(!line&&!bars){caption.textContent=labels[3];panel.append(caption);return;}
- const ns='http://www.w3.org/2000/svg',svg=document.createElementNS(ns,'svg');svg.setAttribute('viewBox','0 0 360 150');svg.setAttribute('role','img');svg.setAttribute('aria-label',pname(id)+' · '+labels[2]);
- const add=(tag,attrs)=>{const el=document.createElementNS(ns,tag);for(const [k,v] of Object.entries(attrs))el.setAttribute(k,String(v));svg.append(el);};
- const y=v=>134-v*1.18;for(const v of [20,40,60,80])add('line',{x1:12,x2:348,y1:y(v),y2:y(v),stroke:'#293845','stroke-width':1});
- if(line){const x=i=>18+i*324/(line.length-1);add('polyline',{points:line.map((p,i)=>x(i)+','+y(p)).join(' '),fill:'none',stroke:'#e8ba63','stroke-width':2.5,'stroke-linejoin':'round'});line.forEach((p,i)=>add('circle',{cx:x(i),cy:y(p),r:3,fill:'#e8ba63'}));}
- else{const step=Math.min(75,300/bars.length),x=i=>180+(i-(bars.length-1)/2)*step;bars.forEach(([o,c,h,l],i)=>{const color=c>o?'#44bfa2':c<o?'#ec8491':'#e8ba63';add('line',{x1:x(i),x2:x(i),y1:y(h),y2:y(l),stroke:color,'stroke-width':2});add('rect',{x:x(i)-12,y:Math.min(y(o),y(c)),width:24,height:Math.max(2,Math.abs(y(o)-y(c))),rx:1,fill:color});});}
+ const svg=lessonSvg(id,pname(id)+' · '+labels[2]);
  caption.textContent=labels[2];panel.append(svg,caption);
  };
  const filter=()=>{const q=search.value.trim().toLowerCase();lessonQuery=search.value;select.replaceChildren();for(const id of Object.keys(engine.catalog)){const name=pname(id),d=engine.catalog[id];if(q&&![name,d.en,d.ru,d.uk,id].some(v=>v.toLowerCase().includes(q)))continue;const opt=document.createElement('option');opt.value=id;opt.textContent=name+(lessonLines[id]||lessonCandles[id]?' ◇':'');select.append(opt);}if([...select.options].some(o=>o.value===lessonId))select.value=lessonId;renderLesson();};
  search.addEventListener('input',filter);select.addEventListener('change',renderLesson);details.append(summary,search,select,panel);host.append(details);filter();
+ }
+ let quizState=null,quizLang='',quizCount=10;
+ function renderQuiz(force=false){
+ const api=window.SunMarketQuiz,engine=window.SunMarketPatterns,host=$('sm-pattern-quiz'),lang=patternLang();if(!api||!engine||!host||(!force&&quizLang===lang))return;quizLang=lang;
+ const words=({ru:['Тренировка · распознавание паттернов','Начать тренировку','Вопросов','Как называется эта модель?','Вопрос','Верно!','Правильный ответ','Далее','Результат','Правильных ответов','Разбор ошибок','Повторить','Без начисления SP. Учебные схемы, не торговые сигналы.','Схема без названия','Вы выбрали','Завершить тренировку','Отлично, ошибок нет!','Начать заново'],uk:['Тренування · розпізнавання патернів','Почати тренування','Питань','Як називається ця модель?','Питання','Правильно!','Правильна відповідь','Далі','Результат','Правильних відповідей','Розбір помилок','Повторити','Без нарахування SP. Навчальні схеми, не торгові сигнали.','Схема без назви','Ви обрали','Завершити тренування','Чудово, помилок немає!','Почати заново'],pl:['Trening rozpoznawania formacji','Rozpocznij','Pytania','Jak nazywa się ta formacja?','Pytanie','Dobrze!','Poprawna odpowiedź','Dalej','Wynik','Poprawne odpowiedzi','Omówienie błędów','Powtórz','Bez punktów SP. Schematy edukacyjne, nie sygnały.','Schemat bez nazwy','Wybrano','Zakończ trening','Bez błędów!','Zacznij od nowa'],ar:['تدريب التعرف على الأنماط','ابدأ التدريب','الأسئلة','ما اسم هذا النمط؟','السؤال','صحيح!','الإجابة الصحيحة','التالي','النتيجة','الإجابات الصحيحة','مراجعة الأخطاء','إعادة','لا نقاط SP. رسومات تعليمية وليست إشارات تداول.','رسم بلا اسم','اخترت','إنهاء التدريب','لا أخطاء!','ابدأ من جديد'],en:['Pattern recognition practice','Start practice','Questions','What is this pattern called?','Question','Correct!','Correct answer','Next','Result','Correct answers','Review mistakes','Try again','No SP awarded. Educational schematics, not trading signals.','Unnamed schematic','You chose','Finish practice','No mistakes!','Start over']})[lang]||['Pattern recognition practice','Start practice','Questions','What is this pattern called?','Question','Correct!','Correct answer','Next','Result','Correct answers','Review mistakes','Try again','No SP awarded. Educational schematics, not trading signals.','Unnamed schematic','You chose','Finish practice','No mistakes!','Start over'];
+ const open=!!host.querySelector('details[open]');host.replaceChildren();const details=document.createElement('details'),summary=document.createElement('summary'),panel=document.createElement('div');details.className='sm-atlas sm-quiz';details.open=open;summary.textContent=words[0];panel.className='sm-quiz-panel';details.append(summary,panel);host.append(details);
+ const make=(tag,txt)=>{const el=document.createElement(tag);el.textContent=txt;return el;};
+ const button=(txt,fn)=>{const el=make('button',txt);el.type='button';el.onclick=fn;return el;};
+ const reset=()=>{quizState=null;renderQuiz(true);};
+ const launch=()=>{quizState=api.create(lessonLines,lessonCandles,engine.catalog,quizCount);renderQuiz(true);};
+ if(!quizState){const label=make('label',words[2]+' '),select=document.createElement('select');for(const n of [10,20,30]){const o=make('option',String(n));o.value=String(n);select.append(o);}select.value=String(quizCount);select.onchange=()=>{quizCount=Number(select.value);};label.append(select);panel.append(label,button(words[1],launch));}
+ else if(quizState.finished){const r=api.result(quizState),meter=document.createElement('progress');meter.max=Math.max(1,r.total);meter.value=r.correct;panel.append(make('strong',words[8]+' · '+r.percent+'%'),make('p',words[9]+': '+r.correct+'/'+r.total),meter,make('strong',words[10]));
+ if(!r.mistakes.length)panel.append(make('p',words[16]));
+ for(const a of r.mistakes){const row=document.createElement('div');row.className='sm-quiz-review';row.append(make('strong',pname(a.id)),make('small',words[14]+': '+pname(a.chosen)),make('p',pdesc(a.id)));const svg=lessonSvg(a.id,pname(a.id));if(svg)row.append(svg);panel.append(row);}
+ panel.append(button(words[11],reset));}
+ else {const q=quizState.questions[quizState.index],a=quizState.answers[quizState.index],progress=document.createElement('progress');progress.max=quizState.questions.length;progress.value=quizState.answers.length;panel.append(make('small',words[4]+' '+(quizState.index+1)+'/'+quizState.questions.length),progress,make('strong',words[3]));const svg=lessonSvg(q.id,words[13]);if(svg)panel.append(svg);
+ const options=document.createElement('div');options.className='sm-quiz-options';for(const id of q.options){const b=button(pname(id),()=>{quizState=api.answer(quizState,id);renderQuiz(true);});if(a){b.disabled=true;if(id===q.id)b.dataset.answer='correct';else if(id===a.chosen)b.dataset.answer='wrong';}options.append(b);}panel.append(options);
+ if(a){const note=make('div','');note.className='sm-quiz-feedback';note.setAttribute('role','status');note.append(make('strong',a.correct?words[5]:words[6]+': '+pname(q.id)),make('p',pdesc(q.id)));panel.append(note,button(quizState.index+1===quizState.questions.length?words[15]:words[7],()=>{quizState=api.next(quizState);renderQuiz(true);}));}
+ panel.append(button(words[17],reset));}
+ panel.append(make('small',words[12]));
  }
  function showPatterns(candles,add,x,y,body,T,B,L,R,liveCandles=candles){
  const engine=window.SunMarketPatterns,box=$('sm-pattern-info'),sel=$('sm-pattern-select'),words=pw(),on=$('sm-pattern-enabled').checked;
@@ -886,7 +923,7 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
  chartSurface.addEventListener('keydown',e=>{const api=viewportApi();if(!api||!viewportBars.length)return;let v=null;if(e.key==='ArrowLeft'||e.key==='ArrowRight')v=api.move(viewportBars,viewportCount,viewportAnchor,e.key==='ArrowLeft'?-5:5);else if(e.key==='+'||e.key==='=')v=api.zoom(viewportBars,viewportCount,viewportAnchor,.75);else if(e.key==='-')v=api.zoom(viewportBars,viewportCount,viewportAnchor,4/3);if(v){e.preventDefault();applyView(v);}});
  document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(drawingMode!=='pointer'){drawingPending=[];drawingMode='pointer';draw();}else if(expanded)setExpanded(false);}});
  function draw(){
- renderAcademy();indicatorTools();drawingTools();drawingContext=null;
+ renderAcademy();renderQuiz();indicatorTools();drawingTools();drawingContext=null;
  const svg=$('sm-demo-chart'),ns='http://www.w3.org/2000/svg',w=760,h=420,L=12,R=675,T=22,B=298,VT=318,VB=382;
  svg.replaceChildren();svg.onpointermove=null;svg.onpointerleave=null;
  const add=(tag,attrs,txt,parent=svg)=>{const e=document.createElementNS(ns,tag);for(const [k,v] of Object.entries(attrs))e.setAttribute(k,String(v));if(txt!==undefined)e.textContent=txt;parent.append(e);return e};
@@ -943,7 +980,7 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
 
  new MutationObserver(()=>render()).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
  setInterval(()=>{if(demoMode&&!document.hidden&&!root.hidden)refresh()},15000);
- renderAcademy();indicatorTools();navigationTools();drawingTools();labels();setMode(true);role().catch(()=>{});
+ renderAcademy();renderQuiz();indicatorTools();navigationTools();drawingTools();labels();setMode(true);role().catch(()=>{});
 })();
 </script>
 
