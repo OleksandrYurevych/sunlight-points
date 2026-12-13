@@ -1,0 +1,980 @@
+{
+  "lessons": {
+    "market": [
+      "Wat is een markt?",
+      "Markten brengen kopers en verkopers samen. Een transactie vindt plaats wanneer hun voorwaarden overeenkomen. Aandelen vertegenwoordigen eigendomsbelangen, obligaties schulden en valutaparen vergelijken twee valuta's. SP en MV in SunPoint Markets zijn interne educatieve eenheden, geen monetaire activa.",
+      "Een notering van 4 SP/MV betekent 4 SP voor één MV. Drie MV kosten 12 SP vóór transactiekosten.",
+      "Wat betekent 4 SP/MV?",
+      [
+        "4 SP voor één MV",
+        "4 MV voor één SP",
+        "Gegarandeerd rendement van 4%"
+      ],
+      0,
+      "De notering drukt de prijs van de basiseenheid uit in eenheden van de noteringsvaluta."
+    ],
+    "orders": [
+      "Orders en uitvoering",
+      "Een marktorder beoogt onmiddellijke uitvoering tegen beschikbare prijzen, zonder prijsgarantie. Een limietorder bepaalt de maximale aankoopprijs of minimale verkoopprijs, maar garandeert geen uitvoering. Een stoporder wordt geactiveerd zodra het activeringsniveau wordt bereikt; uitvoering hangt af van het ordertype.",
+      "Een kooplimiet van 10 sluit aankoop tegen 11 uit, maar op 10 zijn er mogelijk geen verkopers.",
+      "Wat beperkt een kooplimietorder?",
+      [
+        "De uitvoeringstijd",
+        "De maximale aankoopprijs",
+        "De toekomstige winst"
+      ],
+      1,
+      "De limiet bepaalt de aanvaardbare prijs, maar garandeert geen uitvoering."
+    ],
+    "liquidity": [
+      "Liquiditeit, spread en slippage",
+      "Liquiditeit is de mogelijkheid om een actief te verhandelen zonder de prijs aanzienlijk te beïnvloeden. De bid is het beste beschikbare bod en de ask de beste laatprijs. De spread is ask minus bid. Slippage is het verschil tussen de verwachte en werkelijke uitvoeringsprijs.",
+      "Bid 9,90 en ask 10,10 geven een spread van 0,20. Een grote order kan tegen verschillende prijzen worden uitgevoerd.",
+      "Hoe groot is de spread tussen 9,90 en 10,10?",
+      [
+        "0,20",
+        "20",
+        "10"
+      ],
+      0,
+      "Spread = ask − bid = 0,20."
+    ],
+    "ohlc": [
+      "Japanse kaarsen: OHLC",
+      "Een kaars toont vier prijzen over een periode: O — opening, H — hoogste, L — laagste, C — sluiting. Het lichaam verbindt openings- en slotprijs; de lonten tonen de uitersten. Is C hoger dan O, dan is de kaars stijgend; is C lager, dan is zij dalend. Kleuren hangen af van de instellingen.",
+      "O=100, H=112, L=96, C=108: lichaam 8, bovenste lont 4, onderste lont 4.",
+      "Wat is de hoogste prijs?",
+      [
+        "108",
+        "100",
+        "112"
+      ],
+      2,
+      "H is de hoogste prijs van de periode."
+    ],
+    "timeframes": [
+      "Tijdsintervallen en het sluiten van kaarsen",
+      "Het tijdsinterval bepaalt de duur van een kaars: 1m is één minuut, 1h één uur. Langere intervallen voegen transacties samen en verbergen een deel van de kleinere bewegingen. Een open kaars kan van vorm veranderen en bevestigt een patroon niet definitief. Ontbrekende transacties mogen niet worden vervangen door verzonnen prijzen.",
+      "Een uurkaars kan veel verschillende bewegingen per minuut bevatten.",
+      "Wat kan veranderen voordat de kaars sluit?",
+      [
+        "Alleen de naam",
+        "Het maximum, minimum en de voorlopige slotprijs",
+        "Niets"
+      ],
+      1,
+      "De definitieve waarden van H, L en C zijn pas aan het einde van de periode bekend."
+    ],
+    "trend": [
+      "Trend en marktstructuur",
+      "Een stijgende trend wordt vaak gekenmerkt door hogere toppen en bodems, een dalende trend door lagere toppen en bodems. Een zijwaartse markt heeft geen aanhoudende richting. De trend hangt af van de waarnemingsschaal en hoeft niet door te zetten.",
+      "Toppen 105, 110, 115 en bodems 98, 103, 108 tonen een stijgende structuur.",
+      "Wat kenmerkt een stijgende structuur?",
+      [
+        "Lagere toppen en bodems",
+        "Identieke prijzen",
+        "Hogere toppen en bodems"
+      ],
+      2,
+      "Een reeks stijgende uitersten beschrijft een stijgende structuur."
+    ],
+    "levels": [
+      "Steun en weerstand",
+      "Steun is een zone waar dalende prijzen eerder vraag ontmoetten; weerstand is een zone waar stijgende prijzen aanbod ontmoetten. Dit zijn waargenomen zones, geen ondoordringbare barrières. Valse uitbraken zijn mogelijk. Na een uitbraak kunnen de rollen wisselen, maar dat is onzeker.",
+      "Herhaalde opwaartse reacties rond 100 kunnen wijzen op een steunzone.",
+      "Garandeert steun een ommekeer?",
+      [
+        "Ja, altijd",
+        "Nee",
+        "Alleen bij een groene kaars"
+      ],
+      1,
+      "Een niveau is een waarneming, geen garantie voor een toekomstige beweging."
+    ],
+    "volume": [
+      "Handelsvolume",
+      "Het volume meet de verhandelde hoeveelheid in een periode; de omzet meet de waarde ervan. Een hoger volume kan meer activiteit aangeven, maar bepaalt op zichzelf niet de prijsrichting. Het SP-volume op onze demomarkt weerspiegelt interne transacties, niet het volume van wereldwijde beurzen.",
+      "Een kaars met volume 150 bij een referentiegemiddelde van 100 heeft een relatief volume van 1,5×.",
+      "Wat betekent een relatief volume van 1,5×?",
+      [
+        "De prijs moet stijgen",
+        "Het volume is 50% hoger dan het referentiegemiddelde",
+        "Het rendement is 150%"
+      ],
+      1,
+      "150 / 100 = 1,5; dit vergelijkt activiteit, niet toekomstige prijzen."
+    ],
+    "indicators": [
+      "Indicatoren en hun beperkingen",
+      "SMA en EMA vlakken prijzen af; RSI meet relatief momentum op een schaal van 0–100; MACD vergelijkt twee EMA's; ATR meet volatiliteit; Bollinger Bands tonen een statistische bandbreedte. Indicatoren gebruiken historische gegevens en kunnen achterlopen. Bij te weinig kaarsen zijn berekeningen niet gedefinieerd.",
+      "Een RSI boven 70 geldt traditioneel als overbought, maar een sterke trend kan in die zone blijven.",
+      "Wat meet ATR?",
+      [
+        "De toekomstige trendrichting",
+        "Het handelsvolume",
+        "De volatiliteit"
+      ],
+      2,
+      "ATR meet de gemiddelde werkelijke bandbreedte, niet de richting."
+    ],
+    "patterns": [
+      "Grafiekpatronen en bevestiging",
+      "Een grafiekpatroon is een terugkerende vorm in het prijsverloop. Context, tijdsinterval en bevestigingscriteria zijn belangrijk: een mogelijke geometrische vorm is geen bevestigde uitbraak. Een overeenkomstscore beschrijft de vorm, niet de kans op succes. Ook bevestigde uitbraken kunnen mislukken.",
+      "Een dubbele top kan twee vergelijkbare toppen hebben, maar de doorbraak van de neklijn wordt pas bevestigd na een passende kaarssluiting.",
+      "Wat betekent een patroonovereenkomst van 95%?",
+      [
+        "95% kans op winst",
+        "Beoordeling van geometrische criteria",
+        "Gegarandeerde ommekeer"
+      ],
+      1,
+      "Geometrische overeenkomst is geen statistische kans op rendement."
+    ],
+    "returns": [
+      "Prijsveranderingen en transactiekosten",
+      "Procentuele verandering = (eindprijs − beginprijs) / beginprijs × 100%. Het resultaat van een transactie hangt ook af van hoeveelheid, kosten en slippage. Gelijke procentuele winsten en verliezen heffen elkaar niet op.",
+      "100 stijgt met 20% naar 120 en daalt daarna met 20% naar 96: nettoverlies 4%.",
+      "Wat is het resultaat na +20% en −20%?",
+      [
+        "0%",
+        "−4%",
+        "+4%"
+      ],
+      1,
+      "1,20 × 0,80 = 0,96 van de oorspronkelijke waarde."
+    ],
+    "demo": [
+      "Demomarkten en hypothesen toetsen",
+      "Demomarkten maken waarneming mogelijk zonder transacties met echt geld. Simulaties verschillen van echte markten in liquiditeit, deelnemers, kosten en uitvoering. Hypothesen toetsen vereist vooraf vastgelegde regels en gegevens die niet voor het opstellen ervan zijn gebruikt.",
+      "Bekijk de verandering van een patroon vóór en na het sluiten van de kaars en vergelijk het met de patroonatlas.",
+      "Wat bewijst een succesvol demoresultaat?",
+      [
+        "Gegarandeerde echte winst",
+        "Dat de hypothese altijd klopt",
+        "Alleen het resultaat van die educatieve waarneming"
+      ],
+      2,
+      "Simulatie ondersteunt het leren, maar bewijst geen toekomstige rendementen."
+    ],
+    "risk-budget": [
+      "Risico en verliesbudget",
+      "Risico is de mogelijkheid van een ongunstige uitkomst, waaronder verlies van de volledige positie. Het risicobudget bepaalt het geplande verlies vóór een transactie. Het risicopercentage is een educatieve parameter, geen universele regel.",
+      "Bij hypothetisch kapitaal van 10 000 en een budget van 0,5% is het geplande verlies 50.",
+      "Hoe groot is het verliesbudget?",
+      [
+        "500",
+        "50",
+        "5"
+      ],
+      1,
+      "10 000 × 0,005 = 50."
+    ],
+    "risk-stop": [
+      "Stop-loss en ongeldig worden van een hypothese",
+      "Een stop bepaalt een uitstapvoorwaarde wanneer de prijs tegen de hypothese in beweegt. Een stop-marketorder garandeert geen uitvoeringsprijs; een stop-limitorder kan onuitgevoerd blijven. Prijsgaten en lage liquiditeit kunnen verliezen vergroten.",
+      "Hypothetische longpositie op 100, stop op 95: gepland prijsrisico van 5 per eenheid vóór kosten.",
+      "Garandeert een stop een verlies van precies 5?",
+      [
+        "Ja",
+        "Alleen 's nachts",
+        "Nee"
+      ],
+      2,
+      "De werkelijke uitvoeringsprijs kan afwijken van het stopniveau."
+    ],
+    "risk-position": [
+      "Positiegrootte",
+      "De geplande positiegrootte wordt berekend door het verliesbudget te delen door het risico per eenheid, inclusief geschatte kosten. Een hypothetische aankoop zonder hefboom wordt beperkt door het beschikbare kapitaal. Naar beneden afronden vermindert het geplande risico.",
+      "Budget 50, instap 100, stop 95, kosten 0: 50 / 5 = 10 eenheden.",
+      "Hoeveel eenheden zijn mogelijk in het voorbeeld?",
+      [
+        "10",
+        "50",
+        "500"
+      ],
+      0,
+      "50 / (100 − 95) = 10."
+    ],
+    "risk-reward": [
+      "Risico en potentiële winst (R)",
+      "R is één eenheid van het oorspronkelijk geplande risico. De potentiële nettowinst gedeeld door het geplande verlies vergelijkt de afstanden tot doel en stop, rekening houdend met kosten. De verhouding op zichzelf omvat niet de kansen op de uitkomsten.",
+      "Instap 100, stop 95, doel 110, zonder kosten: risico 5, winst 10, verhouding 2:1.",
+      "Wat is de winst-risicoverhouding?",
+      [
+        "1:2",
+        "2:1",
+        "10:1"
+      ],
+      1,
+      "10 / 5 = 2. Een hoge verhouding garandeert geen winstgevendheid."
+    ],
+    "risk-expectancy": [
+      "Verwachtingswaarde",
+      "De verwachtingswaarde is de gemiddelde uitkomst bij aangenomen kansen en uitkomstgroottes. In een model met twee uitkomsten is E = p × W − (1 − p) × L, waarbij W en L de gemiddelde nettowinst en het gemiddelde nettoverlies zijn. Schattingen uit steekproeven kunnen instabiel zijn.",
+      "40% kans op winst van 2R en 60% kans op verlies van 1R geven E = 0,2R vóór bijkomende kosten.",
+      "Wat is de verwachtingswaarde in het voorbeeld?",
+      [
+        "−0,2R",
+        "0",
+        "0,2R"
+      ],
+      2,
+      "0,4 × 2 − 0,6 × 1 = 0,2R."
+    ],
+    "risk-drawdown": [
+      "Kapitaaldaling (Drawdown)",
+      "Drawdown meet de daling van het kapitaal vanaf de eerdere piek. Herstel vereist een grotere procentuele stijging dan het verlies: bij daling d is de benodigde stijging d/(1−d).",
+      "Kapitaal daalt van 10 000 naar 8 000: daling 20%; herstel vereist 25% stijging.",
+      "Welke stijging compenseert een verlies van 20%?",
+      [
+        "25%",
+        "20%",
+        "10%"
+      ],
+      0,
+      "2 000 / 8 000 = 25%."
+    ],
+    "risk-leverage": [
+      "Hefboomwerking en gedwongen liquidatie",
+      "Hefboomwerking vergroot de marktblootstelling ten opzichte van het eigen kapitaal. Ze versterkt winst en verlies; marginvereisten kunnen sluiting van een positie afdwingen. Sommige producten kunnen leiden tot verliezen boven het ingelegde kapitaal.",
+      "Bij blootstelling 5 000 en kapitaal 1 000 betekent een prijsdaling van 10% een verlies van 500 vóór kosten.",
+      "Welk percentage van het kapitaal gaat verloren?",
+      [
+        "10%",
+        "50%",
+        "5%"
+      ],
+      1,
+      "500 / 1 000 = 50%. Dit vereenvoudigde voorbeeld is geen liquidatiemodel."
+    ],
+    "risk-correlation": [
+      "Totaalrisico en correlatie",
+      "Meerdere posities kunnen niet alleen op basis van hun aantal worden beoordeeld. Activa kunnen samen bewegen, vooral onder stress. Individuele geplande verliezen kunnen als scenario worden opgeteld, maar niet als gegarandeerde bovengrens.",
+      "Drie posities met elk een verliesbudget van 100 kunnen bij prijsgaten gelijktijdig 300 of meer verliezen.",
+      "Garanderen drie verschillende activa onafhankelijke risico's?",
+      [
+        "Ja",
+        "Alleen bij lage prijzen",
+        "Nee"
+      ],
+      2,
+      "Correlaties veranderen en gemeenschappelijke factoren kunnen veel activa beïnvloeden."
+    ],
+    "risk-streak": [
+      "Verliesreeksen en risico op kapitaaluitputting",
+      "Ook bij een positieve verwachtingswaarde kunnen verliesreeksen voorkomen. Met een vast aandeel f van het huidige kapitaal resteert na n gelijke proportionele verliezen (1−f)^n van het beginkapitaal. Het model houdt geen rekening met prijsgaten of kosten.",
+      "Vijf hypothetische verliezen van 2% laten 0,98⁵ ≈ 90,39% van het beginkapitaal over.",
+      "Hoeveel kapitaal resteert ongeveer?",
+      [
+        "90,39%",
+        "98%",
+        "50%"
+      ],
+      0,
+      "0,98⁵ ≈ 0,9039."
+    ],
+    "risk-plan": [
+      "Risicoplan en stressscenario's",
+      "Een educatief plan legt de hypothese, het aanvaardbare verlies, uitstapvoorwaarden, geschatte kosten en ongunstige uitvoeringsscenario's vast. Stresstests onderzoeken grotere ongunstige bewegingen zonder veiligheid te garanderen. Demoresultaten zijn niet automatisch overdraagbaar op echte transacties.",
+      "Na instap op 100 wordt een stop op 95 door een prijsgat uitgevoerd op 90: het prijsverlies per eenheid verdubbelt.",
+      "Wat toont dit scenario?",
+      [
+        "De stop wordt altijd uitgevoerd op 95",
+        "Het werkelijke verlies kan groter zijn dan gepland",
+        "De prijs moet terugkeren"
+      ],
+      1,
+      "100 − 90 = 10 in plaats van de geplande 5."
+    ],
+    "capital-allocation": [
+      "Kapitaalallocatie",
+      "Kapitaal wordt verdeeld over activa, kasreserves en andere doelen. Het gewicht van een positie is haar waarde gedeeld door de totale portefeuillewaarde. Allocatie hangt af van tijdshorizon, verplichtingen en het vermogen verliezen te dragen.",
+      "In een hypothetische portefeuille van 10 000 eenheden heeft een positie van 2 000 een gewicht van 20%.",
+      "Wat is het gewicht van de positie?",
+      [
+        "2%",
+        "20%",
+        "50%"
+      ],
+      1,
+      "2 000 / 10 000 × 100 = 20%."
+    ],
+    "capital-diversification": [
+      "Diversificatie en concentratie",
+      "Diversificatie spreidt de blootstelling over verschillende risicobronnen. Veel activa uit dezelfde sector zijn niet noodzakelijk onafhankelijk. Concentratie vergroot de invloed van één positie; diversificatie neemt verliezen niet weg.",
+      "Vijf activa die afhankelijk zijn van hetzelfde bedrijf kunnen nog steeds concentratie vormen.",
+      "Wat is belangrijk voor diversificatie?",
+      [
+        "Alleen het aantal namen",
+        "Alleen de prijzen van activa",
+        "Verschillende risicobronnen"
+      ],
+      2,
+      "Verschillende namen garanderen geen onafhankelijke risico's."
+    ],
+    "capital-compound": [
+      "Samengestelde rente",
+      "Herbelegging in elke periode verandert de berekeningsbasis voor de volgende periode. Bij een constante rente r gedurende n perioden is de uitkomst C × (1+r)^n. Dit is een wiskundig scenario, geen rendementsvoorspelling; werkelijke rentes veranderen.",
+      "1 000 tegen een hypothetische rente van 10% per periode wordt 1 210 na twee perioden.",
+      "Wat is de eindwaarde?",
+      [
+        "1 200",
+        "1 210",
+        "2 000"
+      ],
+      1,
+      "1 000 × 1,1² = 1 210."
+    ],
+    "capital-return": [
+      "Portefeuillerendement",
+      "Zonder externe stortingen of opnames is het portefeuillerendement over een periode de som van de begingewichten van de activa vermenigvuldigd met hun rendementen. Geldstromen vereisen andere meetmethoden, zoals TWR of MWR.",
+      "60% van de portefeuille stijgt 10% en 40% daalt 5%: rendement 4%.",
+      "Wat is het rendement in het voorbeeld?",
+      [
+        "4%",
+        "5%",
+        "15%"
+      ],
+      0,
+      "0,6 × 10% + 0,4 × (−5%) = 4%."
+    ],
+    "capital-rebalance": [
+      "Herbalanceren van de portefeuille",
+      "Prijsveranderingen wijzigen de portefeuillewegingen. Herbalanceren herstelt de gekozen allocatie en kan transactiekosten en belastingkosten meebrengen. Doelgewichten en frequentie zijn niet universeel.",
+      "Actief A vertegenwoordigt 70 van 100 eenheden bij een doel van 60%. Zonder kosten moeten 10 eenheden worden herverdeeld.",
+      "Wat betekent herbalanceren?",
+      [
+        "Gegarandeerde winst",
+        "Elke positie verdubbelen",
+        "De doelgewichten herstellen"
+      ],
+      2,
+      "Herbalanceren herstelt de allocatie, maar garandeert geen rendement."
+    ],
+    "capital-inflation": [
+      "Nominaal en reëel rendement",
+      "Nominaal rendement meet de verandering van het bedrag, reëel rendement de verandering van koopkracht. De exacte formule is (1 + nominaal rendement) / (1 + inflatie) − 1.",
+      "8% nominaal rendement bij 5% inflatie komt overeen met circa 2,86% reële groei.",
+      "Wat is het reële rendement?",
+      [
+        "13%",
+        "Ongeveer 2,86%",
+        "8%"
+      ],
+      1,
+      "1,08 / 1,05 − 1 ≈ 0,02857."
+    ],
+    "capital-reserve": [
+      "Reserves en kapitaalbehoud",
+      "Reserves helpen verplichtingen na te komen zonder activa op een ongunstig moment te moeten verkopen. Liquiditeit, tijdshorizon en potentiële verliezen worden afzonderlijk beoordeeld. Geld voor essentiële uitgaven en educatief kapitaal hebben verschillende doelen.",
+      "Een toekomstige betaling van 1 000 en beschikbare reserves van 600 laten een tekort van 400.",
+      "Wat toont het voorbeeld?",
+      [
+        "Een liquiditeitstekort van 400",
+        "Een gegarandeerd verlies van 600",
+        "Een winst van 1 000"
+      ],
+      0,
+      "1 000 − 600 = 400: liquiditeitstekort."
+    ],
+    "capital-benchmark": [
+      "Prestaties en referentie-indexen",
+      "Vergelijking met een geschikte benchmark vereist dezelfde periode, dezelfde valuta, vergelijkbare kosten en aandacht voor risicoverschillen. Absolute winst bewijst geen efficiënt kapitaalgebruik. Kortetermijnbeoordelingen kunnen onbetrouwbaar zijn.",
+      "Een hypothetische portefeuille stijgt 6% en de benchmark 4%: verschil 2 procentpunten vóór risicocorrectie.",
+      "Hoe groot is het verschil?",
+      [
+        "2 procentpunten",
+        "50 procentpunten",
+        "10%"
+      ],
+      0,
+      "6% − 4% = 2 procentpunten."
+    ],
+    "psych-fomo": [
+      "FOMO: angst om een kans te missen",
+      "FOMO ontstaat wanneer prijsstijgingen of resultaten van anderen een gevoel van urgentie oproepen. Emotionele beslissingen kunnen vooraf vastgelegde criteria vervangen. Een gemiste kans is geen financieel verlies.",
+      "De prijs stijgt snel, maar de criteria van de educatieve hypothese zijn niet vervuld. De stijging op zichzelf bevestigt haar niet.",
+      "Wat is een niet-uitgevoerde transactie?",
+      [
+        "Een onvermijdelijk verlies",
+        "Een onbenutte kans, geen werkelijk verlies",
+        "De noodzaak onmiddellijk in te stappen"
+      ],
+      1,
+      "Zonder transactie ontstaat geen handelsverlies."
+    ],
+    "psych-loss": [
+      "Verliesaversie",
+      "Verliesaversie is de neiging verliezen sterker te ervaren dan vergelijkbare winsten. Dit kan objectieve beoordeling van nieuwe informatie bemoeilijken. De instapprijs bepaalt op zichzelf de toekomstige prijs niet.",
+      "Een educatieve hypothese is ongeldig geworden, maar een deelnemer wacht op terugkeer naar de oude prijs, alleen omdat hij de fout niet wil erkennen.",
+      "Welke cognitieve vertekening wordt geïllustreerd?",
+      [
+        "Diversificatie",
+        "Verliesaversie",
+        "Herbalanceren"
+      ],
+      1,
+      "Onwil om verlies te erkennen kan beoordeling van de hypothese bemoeilijken."
+    ],
+    "psych-revenge": [
+      "Wraakhandel (Revenge Trading)",
+      "Wraakhandel is de impulsieve drang om een verlies onmiddellijk met een nieuwe transactie goed te maken. Eerdere verliezen vergroten de kans niet dat de volgende hypothese klopt. Een pauze en evaluatie van het proces helpen emoties te scheiden van de beoordeling.",
+      "Na twee gesimuleerde verliezen vergroot een deelnemer de volgende positie alleen om de verliezen snel goed te maken.",
+      "Wat motiveert deze beslissing?",
+      [
+        "Nieuwe geverifieerde informatie",
+        "Een gegarandeerd grafiekpatroon",
+        "De wens om verliezen goed te maken"
+      ],
+      2,
+      "Eerdere verliezen bevestigen op zichzelf geen nieuwe hypothese."
+    ],
+    "psych-overconfidence": [
+      "Overmoed en toeval",
+      "Een reeks winsten kan overmoed veroorzaken. Een kleine steekproef maakt het niet mogelijk om vaardigheden betrouwbaar van toeval te onderscheiden. Succes in een simulatie bewijst geen toekomstige winstgevendheid.",
+      "Drie opeenvolgende succesvolle gesimuleerde transacties bewijzen niet de robuustheid van een strategie.",
+      "Wat kan uit drie resultaten worden afgeleid?",
+      [
+        "Alleen het resultaat van deze kleine steekproef",
+        "Gegarandeerd succes",
+        "Afwezigheid van risico"
+      ],
+      0,
+      "Beoordeling van robuustheid vereist meer gegevens en tests."
+    ],
+    "psych-confirmation": [
+      "Bevestigingsvooroordeel",
+      "Het bevestigingsvooroordeel is de neiging om bewijs te zoeken en te interpreteren dat een bestaande overtuiging ondersteunt. Een objectieve beoordeling houdt ook rekening met omstandigheden die de hypothese ongeldig kunnen maken.",
+      "Een mogelijke ommekeer wordt vastgesteld, maar sommige gegevens spreken die tegen. Het negeren daarvan leidt tot een eenzijdige beoordeling.",
+      "Wat helpt bij het toetsen van een hypothese?",
+      [
+        "Alleen bevestigend bewijs zoeken",
+        "Zowel ondersteunend als tegenstrijdig bewijs zoeken",
+        "Tegenstrijdigheden negeren"
+      ],
+      1,
+      "Tegenstrijdig bewijs is eveneens belangrijk voor de beoordeling."
+    ],
+    "psych-anchoring": [
+      "Verankeringseffect",
+      "Verankering is een overmatige afhankelijkheid van de eerste waargenomen waarde of schatting. Een eerdere piek, instapprijs of voorspelling kan een psychologisch referentiepunt worden ondanks veranderde omstandigheden.",
+      "Een actief kostte eerder 100. De huidige prijs van 50 betekent niet automatisch een kans.",
+      "Wat bewijst een eerdere piek?",
+      [
+        "Een noodzakelijke terugkeer van de prijs",
+        "Gegarandeerde onderwaardering",
+        "Alleen een historisch feit"
+      ],
+      2,
+      "Een historische prijs garandeert geen toekomstige waarde."
+    ],
+    "psych-recency": [
+      "Overwaardering van recente gebeurtenissen",
+      "Deze vertekening kent te veel gewicht toe aan de laatste waarnemingen ten opzichte van bredere informatie. Enkele stijgende kaarsen garanderen niet dat de stijging doorgaat. Schaal en context zijn belangrijk.",
+      "Na drie groene kaarsen beschouwt een deelnemer verdere stijging als onvermijdelijk.",
+      "Waarin bestaat de fout?",
+      [
+        "Het gebruik van OHLC",
+        "Het overwaarderen van recente waarnemingen",
+        "Het berekenen van volume"
+      ],
+      1,
+      "Een korte reeks garandeert geen volgende uitkomst."
+    ],
+    "psych-herd": [
+      "Kuddegedrag en sociale druk",
+      "Sociale goedkeuring kan ertoe leiden dat mensen anderen imiteren zonder onafhankelijke beoordeling. Populariteit bewijst geen waarheid. Waarnemingen, hypothesen en reclameclaims moeten worden onderscheiden.",
+      "Veel mensen in een chat beloven gegarandeerde winsten. Het aantal berichten is geen marktbewijs.",
+      "Wat toont de populariteit van een belofte?",
+      [
+        "Gegarandeerde rendementen",
+        "De nauwkeurigheid van de voorspelling",
+        "Alleen de verspreiding van de overtuiging"
+      ],
+      2,
+      "Populariteit en geloofwaardigheid zijn verschillende begrippen."
+    ],
+    "psych-overtrade": [
+      "Overmatig handelen en vermoeidheid",
+      "Overtrading is overmatige handelsactiviteit ten opzichte van een vooraf bepaald proces. Veel transacties verhogen de totale kosten; vermoeidheid kan de aandacht verminderen. Het is aanvaardbaar dat er geen geschikt scenario is.",
+      "Tien extra transacties met elk 2 eenheden aan kosten leiden tot 20 eenheden aan kosten zonder andere uitgaven.",
+      "Hoe hoog zijn de totale extra kosten?",
+      [
+        "20",
+        "2",
+        "200"
+      ],
+      0,
+      "10 × 2 = 20. Frequentie op zichzelf bewijst geen kwaliteit."
+    ],
+    "psych-process": [
+      "Discipline en evaluatie van het proces",
+      "De kwaliteit van een beslissing en haar toevallige uitkomst zijn verschillende zaken. Een goed onderbouwde gesimuleerde beslissing kan tot verlies leiden en een slecht onderbouwde tot winst. Procesevaluatie beoordeelt naleving van regels, kosten en gegevenskwaliteit.",
+      "Een deelnemer wijkt af van het educatieve plan, maar maakt winst. Eén resultaat valideert het proces niet.",
+      "Wat toont de winst in dit geval?",
+      [
+        "Regels overtreden is altijd voordelig",
+        "Het waargenomen resultaat, geen bewijs van de kwaliteit van de beslissing",
+        "Afwezigheid van risico"
+      ],
+      1,
+      "Eén resultaat vervangt geen procesevaluatie."
+    ],
+    "fund-macro": [
+      "Macro-economie en bbp",
+      "Het bruto binnenlands product (bbp) meet de waarde van finale goederen en diensten die gedurende een bepaalde periode in een economie worden geproduceerd. Het reële bbp houdt rekening met prijsveranderingen. Markten reageren ook op afwijkingen van verwachtingen, niet alleen op gepubliceerde gegevens.",
+      "Het reële bbp stijgt van 100 naar 103 hypothetische eenheden.",
+      "Hoe groot is de reële groei?",
+      [
+        "3%",
+        "103%",
+        "0,3%"
+      ],
+      0,
+      "(103/100 − 1) × 100 = 3%."
+    ],
+    "fund-inflation": [
+      "Inflatie en prijsindexen",
+      "Inflatie is een stijging van het algemene prijsniveau. De consumentenprijsindex volgt de kostenverandering van een mandje goederen en diensten. Een lagere inflatie betekent niet dat prijzen dalen.",
+      "De index stijgt in een jaar van 120 naar 126.",
+      "Hoe hoog is de jaarlijkse inflatie?",
+      [
+        "6%",
+        "5%",
+        "26%"
+      ],
+      1,
+      "(126/120 − 1) × 100 = 5%."
+    ],
+    "fund-rates": [
+      "Rentetarieven en centrale banken",
+      "Monetair beleid beïnvloedt financieringskosten, vraag en waardering van activa. Bij gelijkblijvende overige omstandigheden verlaagt een hoger vereist rendement de huidige waarde van vaste toekomstige betalingen. Marktreacties hangen ook af van verwachtingen.",
+      "Een betaling van 110 over een jaar is vandaag 100 waard bij een discontovoet van 10%.",
+      "Wat gebeurt er met de huidige waarde als de discontovoet stijgt?",
+      [
+        "Ze stijgt altijd",
+        "Ze verandert niet",
+        "Ze daalt bij gelijkblijvende overige omstandigheden"
+      ],
+      2,
+      "Huidige waarde = toekomstige betaling / (1 + discontovoet)."
+    ],
+    "fund-news": [
+      "Economische kalender en verwachtingen",
+      "Publicaties over werkgelegenheid, inflatie, bbp en besluiten van centrale banken kunnen verwachtingen veranderen. De referentieperiode, publicatietijd, gegevensrevisies en afwijkingen van consensusverwachtingen zijn belangrijk. De richting van de reactie is niet gegarandeerd.",
+      "Er werd 3% inflatie verwacht, maar er wordt 4% gepubliceerd.",
+      "Wat is de afwijking van de verwachting?",
+      [
+        "1 procentpunt",
+        "4 procentpunten",
+        "7%"
+      ],
+      0,
+      "4% − 3% = 1 procentpunt."
+    ],
+    "fund-statements": [
+      "Drie financiële overzichten",
+      "De balans toont activa, verplichtingen en eigen vermogen op een bepaalde datum. De winst-en-verliesrekening toont opbrengsten en kosten over een periode. Het kasstroomoverzicht toont geldbewegingen. Winst en kasstromen zijn verschillend.",
+      "Activa 500, verplichtingen 300.",
+      "Hoe groot is het eigen vermogen?",
+      [
+        "800",
+        "200",
+        "300"
+      ],
+      1,
+      "Activa minus verplichtingen = 200."
+    ],
+    "fund-margin": [
+      "Omzet, winst en marges",
+      "Omzet weerspiegelt de boekhoudkundig verantwoorde verkoopopbrengsten. Nettowinst is het resultaat na verantwoorde kosten en belastingen. De nettomarge is nettowinst gedeeld door omzet. Vergelijkingen vereisen vergelijkbare perioden en boekhoudregels.",
+      "Omzet 1 000; nettowinst 80.",
+      "Hoe groot is de nettomarge?",
+      [
+        "80%",
+        "0,8%",
+        "8%"
+      ],
+      2,
+      "80 / 1 000 × 100 = 8%."
+    ],
+    "fund-cashflow": [
+      "Kasstromen en schulden",
+      "De operationele kasstroom weerspiegelt geldbewegingen uit bedrijfsactiviteiten. De vereenvoudigde vrije kasstroom is de operationele kasstroom minus investeringsuitgaven. Schuldanalyse houdt rekening met looptijden, rentetarieven en het vermogen schulden te bedienen.",
+      "Operationele kasstroom 120; investeringsuitgaven 50.",
+      "Wat is de vereenvoudigde FCF?",
+      [
+        "70",
+        "170",
+        "50"
+      ],
+      0,
+      "120 − 50 = 70."
+    ],
+    "fund-valuation": [
+      "Marktkapitalisatie en P/E",
+      "De marktkapitalisatie van aandelen is de aandelenprijs vermenigvuldigd met het aantal uitstaande aandelen. De P/E deelt de kapitalisatie door de winst die aan gewone aandeelhouders toekomt over een vergelijkbare periode. Bij nul of negatieve winst is P/E meestal weinig informatief. Een lage P/E bewijst geen onderwaardering.",
+      "Prijs 20, 100 aandelen, jaarwinst 200.",
+      "Wat is de P/E-verhouding?",
+      [
+        "2",
+        "10",
+        "100"
+      ],
+      1,
+      "20 × 100 / 200 = 10."
+    ],
+    "fund-dcf": [
+      "Discontering en waardering",
+      "De DCF-methode schat de huidige waarde van verwachte toekomstige kasstromen met een discontovoet. Het resultaat is gevoelig voor aannames over groei, risico en eindwaarde. De methode bepaalt niet één juiste marktprijs.",
+      "Hypothetische betaling van 121 over twee jaar, jaarlijkse discontovoet 10%.",
+      "Wat is de huidige waarde?",
+      [
+        "121",
+        "110",
+        "100"
+      ],
+      2,
+      "121 / 1,1² = 100."
+    ],
+    "fund-tokenomics": [
+      "Tokenomics en tokenaanbod",
+      "Tokenomics bestudeert de uitgifte, distributie, bruikbaarheid, prikkels en vrijgave van tokens. De circulerende marktkapitalisatie is prijs × circulerend aanbod. FDV is een hypothetische waardering van het totale aanbod tegen de huidige prijs, geen voorspelling van geldinstroom. De interne SP en MV zijn geen monetaire activa.",
+      "Een hypothetisch token kost 2; er zijn 100 in omloop en het maximale aanbod is 500.",
+      "Wat is de circulerende marktkapitalisatie?",
+      [
+        "200",
+        "1 000",
+        "500"
+      ],
+      0,
+      "2 × 100 = 200; FDV bij maximaal aanbod = 1 000."
+    ],
+    "fund-dilution": [
+      "Verwatering en vrijgave van tokens",
+      "Een toename van het aantal eenheden kan het aandeel van een bestaande houder verkleinen als die geen extra eenheden koopt. Vrijgave betekent niet noodzakelijk onmiddellijke verkoop en veranderingen in het aanbod bepalen de prijs niet automatisch. Controleer het uitgifteschema en de voorwaarden.",
+      "Een houder bezit 10 van 100 eenheden. Er worden 100 extra uitgegeven; zijn hoeveelheid blijft gelijk.",
+      "Wat is zijn nieuwe aandeel?",
+      [
+        "10%",
+        "5%",
+        "20%"
+      ],
+      1,
+      "10 / 200 × 100 = 5%."
+    ],
+    "fund-research": [
+      "Bronnen en fundamentele hypothesen",
+      "Primaire bronnen omvatten rapporten van uitgevende instellingen, officiële statistieken en documenten van toezichthouders. Controleer datum, referentieperiode, valuta, methode, belangenconflicten en tegenstrijdig bewijs. Fundamentele en technische analyse zijn verschillende methoden; geen van beide garandeert resultaten.",
+      "Op sociale media wordt winstgroei beloofd, maar de rapporten bevestigen dit niet.",
+      "Wat is een verifieerbaar feit?",
+      [
+        "De belofte van de auteur",
+        "De populariteit van het bericht",
+        "Gepubliceerde gegevens over een bepaalde periode"
+      ],
+      2,
+      "Primaire gegevens maken verificatie van claims mogelijk; voorspellingen blijven hypothesen."
+    ],
+    "crypto-ledger": [
+      "Cryptovaluta en blockchain",
+      "Een cryptovaluta is een digitaal actief waarvan de overdrachtsregels door een netwerkprotocol worden bepaald. Een blockchain is een register van gekoppelde gegevensblokken waarvan onafhankelijke nodes kopieën kunnen bijhouden. Niet alle digitale activa zijn gedecentraliseerd.",
+      "Nodes verifiëren een overdracht volgens de netwerkregels.",
+      "Wat is een blockchain?",
+      [
+        "Een wachtwoord voor een beurs",
+        "Een register van gekoppelde gegevens",
+        "Een garantie op prijsstijging"
+      ],
+      1,
+      "Een blockchain bewaart informatie, geen rendementsbeloften."
+    ],
+    "crypto-bitcoin": [
+      "Bitcoin, cryptografische hashes en bevestigingen",
+      "Bitcoin gebruikt cryptografische hashes om blokken te verbinden en digitale handtekeningen om het uitgeven van middelen te autoriseren. Nodes verifiëren de regels; miners creëren blokken met proof of work. Bevestigingen verminderen het reorganisatierisico, maar bieden geen absolute garantie.",
+      "Een transactie die in een blok is opgenomen, krijgt haar eerste bevestiging.",
+      "Wat bewijst een digitale handtekening?",
+      [
+        "Autorisatie met de bijbehorende sleutel",
+        "De identiteit volgens een paspoort",
+        "Gegarandeerde winst"
+      ],
+      0,
+      "De handtekening bewijst controle over de bijbehorende sleutel, niet de persoonlijke identiteit."
+    ],
+    "crypto-consensus": [
+      "Consensus: Proof of Work en Proof of Stake",
+      "PoW gebruikt rekenwerk; PoS gebruikt de economische inzet van validators en de protocolregels. Middelen, risico's en de finaliteit van transacties verschillen. Staking kan gepaard gaan met vergrendeling van middelen, prijsveranderingen en sancties.",
+      "Bitcoin gebruikt PoW en Ethereum PoS.",
+      "Wat betekent PoS?",
+      [
+        "Gegarandeerde rente",
+        "Proof of Work",
+        "Proof of Stake (bewijs van inzet)"
+      ],
+      2,
+      "Proof of Stake gebruikt economische inzet en consensusregels."
+    ],
+    "crypto-coins": [
+      "Coins, tokens en slimme contracten",
+      "Een native coin hoort bij het protocol van een netwerk. Een token kan via een slim contract op een bestaand netwerk worden uitgegeven. Slimme contracten zijn programma's met uitvoeringsregels; codefouten en beheerdersrechten veroorzaken risico's.",
+      "ETH is het native actief van Ethereum; ERC-20 is een standaard voor fungibele tokens.",
+      "Wat is een slim contract?",
+      [
+        "Een programma met uitvoeringsregels",
+        "Een bankdeposito",
+        "Een verzekering tegen verliezen"
+      ],
+      0,
+      "Code voert regels uit, maar garandeert de veiligheid ervan niet."
+    ],
+    "crypto-wallet": [
+      "Wallet, adres en privésleutel",
+      "Een wallet beheert sleutels in plaats van coins als bestanden op te slaan. Een openbaar adres dient om middelen te ontvangen; een privésleutel autoriseert handtekeningen. Een herstelzin kan bij veel wallets de sleutels herstellen. Deel die nooit.",
+      "Iemand die beweert bij de klantenservice te werken vraagt om de herstelzin. Dit is gevaarlijk.",
+      "Wat mag zelfs met de klantenservice niet worden gedeeld?",
+      [
+        "Een openbaar ontvangstadres",
+        "Een privésleutel of herstelzin",
+        "De netwerknaam"
+      ],
+      1,
+      "Wie de geheime sleutels bezit, kan de middelen beheren."
+    ],
+    "crypto-custody": [
+      "Bewaring door derden en zelfbewaring",
+      "Bij zelfbewaring is de gebruiker verantwoordelijk voor sleutels en back-ups. Bij bewaring door derden beheert een tussenpersoon de sleutels, wat risico's van cyberaanvallen, insolventie of blokkering toevoegt. Hardwarewallets verminderen sommige risico's, maar voorkomen niet alle fouten.",
+      "Een saldo op een beurs betekent niet dat je de privésleutels van de beurs beheert.",
+      "Welk extra risico brengt bewaring door derden mee?",
+      [
+        "Gegarandeerde terugbetaling",
+        "Afwezigheid van risico",
+        "Risico van de tussenpersoon"
+      ],
+      2,
+      "De toegang is afhankelijk van de tussenpersoon."
+    ],
+    "crypto-transfer": [
+      "Netwerken, kosten en overdrachten",
+      "Hetzelfde symbool kan op verschillende netwerken bestaan. Adres, netwerk, actief en indien nodig memo/tag moeten overeenkomen met de gegevens van de ontvanger. Kosten hangen af van protocolregels en netwerkbelasting. Foutieve overdrachten zijn vaak onomkeerbaar.",
+      "Identieke tokennamen betekenen niet dat netwerken compatibel zijn.",
+      "Wat moet vóór een overdracht worden gecontroleerd?",
+      [
+        "Alleen de prijs",
+        "Netwerk, adres, actief en vereiste gegevens",
+        "Alleen het logo"
+      ],
+      1,
+      "Alle overdrachtsgegevens moeten overeenkomen; fouten kunnen onomkeerbaar zijn."
+    ],
+    "crypto-stable": [
+      "Stablecoins en verlies van de koppeling",
+      "Een stablecoin probeert zijn prijs ten opzichte van een referentiewaarde te handhaven. Mechanismen omvatten reserves, onderpand en algoritmische regels. Verlies van de koppeling en problemen met terugbetaling, liquiditeit of tegenpartijen zijn mogelijk.",
+      "Een hypothetisch token met doelprijs 1 wordt verhandeld tegen 0,90.",
+      "Wat is er gebeurd?",
+      [
+        "Een afwijking van 10% van de referentiewaarde",
+        "Gegarandeerd rendement van 10%",
+        "De prijs kan niet veranderen"
+      ],
+      0,
+      "De prijs is 10% afgeweken; de koppeling is geen garantie."
+    ],
+    "crypto-exchange": [
+      "CEX, DEX en spotmarkten",
+      "Een gecentraliseerde beurs (CEX) beheert doorgaans accounts en orders. Een gedecentraliseerde beurs (DEX) gebruikt een protocol en slimme contracten. Op de spotmarkt wordt het actief zelf uitgewisseld, in tegenstelling tot derivaten. Kosten, liquiditeit en risico's verschillen.",
+      "Een uitwisseling op een DEX kan via een liquiditeitspool plaatsvinden.",
+      "Wat kenmerkt een DEX?",
+      [
+        "Altijd nul kosten",
+        "Altijd een gegarandeerde prijs",
+        "Uitvoering via een gedecentraliseerd protocol"
+      ],
+      2,
+      "Een DEX gebruikt een protocol; uitvoerings- en coderisico's blijven bestaan."
+    ],
+    "crypto-defi": [
+      "DeFi, liquiditeitspools en rendementen",
+      "DeFi omvat financiële toepassingen op basis van blockchain, zoals uitwisseling en kredietverlening. Liquiditeitsverschaffers lopen risico's door wijzigingen in de poolsamenstelling, contracten en verliezen ten opzichte van het simpelweg aanhouden van activa. APY is een geschat jaarlijks rendement met samengestelde rente, geen gegarandeerd tarief.",
+      "Een geadverteerde hoge APY kan afhankelijk zijn van tijdelijke prikkels.",
+      "Wat betekent een hoge APY?",
+      [
+        "Gegarandeerde betalingen",
+        "Geschat jaarlijks rendement onder bepaalde aannames",
+        "Afwezigheid van risico"
+      ],
+      1,
+      "Schattingen hangen af van tarieven en voorwaarden; werkelijke resultaten kunnen afwijken."
+    ],
+    "crypto-explorer": [
+      "Blockchainverkenners en transparantie",
+      "Verkenners tonen toegankelijke netwerkgegevens, waaronder transacties, blokken, toestanden en adressen. Een transactiehash is een identificatiemiddel, geen geheime sleutel. Openbare netwerken zijn vaak pseudoniem, maar adresactiviteiten kunnen aan personen worden gekoppeld. Een verkenner bewijst niet de betrouwbaarheid van een project.",
+      "Met een hash kan een transactie op het betreffende netwerk worden gevonden.",
+      "Wat maakt een transactiehash mogelijk?",
+      [
+        "De toegankelijke transactiegegevens vinden",
+        "De privésleutel onthullen",
+        "Toekomstige prijzen voorspellen"
+      ],
+      0,
+      "Een hash identificeert een record, geen geheime sleutel."
+    ],
+    "crypto-security": [
+      "Fraude en digitale veiligheid",
+      "Veelvoorkomende bedreigingen zijn phishing, nepapps, beloften van gegarandeerde rendementen, valse klantenservice en gevaarlijke machtigingen voor slimme contracten. Controleer officiële bronnen, voer nooit geheime herstelzinnen in op onbekende websites en onderteken geen transacties die je niet begrijpt. Studeren aan de academie vereist geen echte wallet of storting.",
+      "Een onbekende website belooft je middelen te verdubbelen nadat je een wallet hebt verbonden.",
+      "Wat is een waarschuwingssignaal?",
+      [
+        "Een educatieve tekst",
+        "Afwezigheid van een verplichte storting",
+        "Gegarandeerde verdubbeling op een onbekende website"
+      ],
+      2,
+      "Gegarandeerde rendementen en verzoeken om toegang tot je wallet zijn ernstige waarschuwingssignalen."
+    ]
+  },
+  "ui": {
+    "ui": [
+      "Light of the Sun Crypto Academy",
+      "Module 2 · Basisprincipes van financiële markten",
+      "Gratis introductiecursus · 12 lessen",
+      "Voltooid",
+      "Les",
+      "Voorbeeld",
+      "Test je kennis",
+      "Correct!",
+      "Probeer opnieuw.",
+      "Vorige",
+      "Volgende",
+      "Alle lessen zijn voltooid!",
+      "Voortgang wordt opgeslagen in je account. Er worden geen SP toegekend.",
+      "De cursus is beschikbaar in het Nederlands."
+    ],
+    "extra": [
+      "Educatieve module",
+      "Module 3 · Risicobeheer",
+      "Gratis cursus",
+      "Educatieve calculator · aankoop zonder hefboom",
+      "Hypothetisch kapitaal",
+      "Risicobudget, %",
+      "Instapprijs",
+      "Stop",
+      "Doel",
+      "Instapkosten per eenheid",
+      "Uitstapkosten per eenheid",
+      "Verliesbudget",
+      "Hele eenheden",
+      "Gepland verlies",
+      "Potentieel resultaat",
+      "Winst / risico",
+      "Gebruikt kapitaal",
+      "Voer geldige waarden in: stop onder de instapprijs, doel erboven.",
+      "Hypothetische berekening: een stop garandeert geen uitvoeringsprijs. Geen handelsaanbeveling.",
+      "Kapitaaldaling, %",
+      "Benodigde stijging voor herstel",
+      "De daling moet minimaal 0% en minder dan 100% zijn."
+    ],
+    "capitalWords": [
+      "Module 4 · Kapitaalbeheer",
+      "Cursus openen",
+      "Cursus sluiten",
+      "Samengestelde rente · hypothetisch scenario",
+      "Beginkapitaal",
+      "Rente per periode, %",
+      "Aantal perioden",
+      "Eindwaarde",
+      "Kapitaalverandering",
+      "Nominaal rendement, %",
+      "Inflatie, %",
+      "Reëel rendement",
+      "Gewicht van actief A, %",
+      "Rendement A, %",
+      "Rendement B, %",
+      "Portefeuillerendement",
+      "Controleer de ingevoerde waarden",
+      "Educatieve berekeningen zijn geen rendementsvoorspellingen.",
+      "Officieel Telegram-kanaal"
+    ],
+    "psychWords": [
+      "Module 5 · Handelspsychologie",
+      "Checklist voor educatieve beslissingen",
+      "Ik kan de hypothese en de toetsingscriteria uitleggen.",
+      "Ik heb rekening gehouden met tegenstrijdig bewijs.",
+      "Ik begrijp de mogelijke verliezen en kosten.",
+      "Ik probeer geen verliezen goed te maken of transacties van anderen te kopiëren.",
+      "Ik kan afzien van een transactie zonder een gevoel van urgentie.",
+      "Ik ben geconcentreerd en handel niet uit vermoeidheid.",
+      "Gecontroleerd",
+      "Alle punten zijn gecontroleerd. Dit is geen handelssignaal of garantie.",
+      "Niet-aangevinkte punten zijn aanleiding om het educatieve scenario te herzien.",
+      "Checklist resetten"
+    ],
+    "fundWords": [
+      "Module 6 · Fundamentele analyse",
+      "Educatieve bedrijfswaardering",
+      "Aandelenprijs",
+      "Aantal uitstaande aandelen",
+      "Jaarlijkse nettowinst toekomend aan gewone aandeelhouders",
+      "Jaaromzet",
+      "Marktkapitalisatie",
+      "P/E",
+      "Nettomarge, %",
+      "Tokenomics · hypothetisch token",
+      "Tokenprijs",
+      "Circulerend aanbod",
+      "Maximaal aanbod",
+      "Circulerende marktkapitalisatie",
+      "FDV",
+      "Circulerend aandeel, %",
+      "Discontering",
+      "Toekomstige betaling",
+      "Rente per periode, %",
+      "Aantal perioden",
+      "Huidige waarde",
+      "Geen geldige waarde",
+      "Hypothetische berekeningen zijn geen waarderingen van echte activa of aanbevelingen."
+    ],
+    "cryptoWords": [
+      "Module 1 · Basisprincipes van cryptovaluta",
+      "Aanvullende bronnen",
+      "Hoe werkt Bitcoin?",
+      "Veiligheid van Ethereum",
+      "Waarschuwingen voor cryptofraude"
+    ],
+    "progressWords": [
+      "Voortgang wordt opgeslagen in je account. Gastvoortgang blijft in deze browser. Beantwoord de vragen nadat je bent ingelogd om een certificaat te ontvangen.",
+      "Synchroniseren…",
+      "Synchronisatie mislukt. Probeer opnieuw",
+      "Opgeslagen in account",
+      "Gastvoortgang"
+    ],
+    "exam": [
+      "Eindexamen",
+      "Voltooi alle 64 lessen om het examen te ontgrendelen.",
+      "Examen starten",
+      "Vraag",
+      "Vorige",
+      "Volgende",
+      "Voer je voor- en achternaam precies in zoals ze op het certificaat moeten staan.",
+      "Voor- en achternaam",
+      "Insturen ter beoordeling",
+      "Log in om examen te doen en het certificaat te ontvangen.",
+      "Niet geslaagd",
+      "Geslaagd",
+      "Certificaat van cursusvoltooiing",
+      "PDF opslaan / afdrukken",
+      "Examen herhalen",
+      "Laden…",
+      "Verbinding met server mislukt. Probeer opnieuw.",
+      "64 vragen · slagingsgrens 52/64 · gratis · geen tijdslimiet. Educatief examen met toegang tot lesmateriaal, geen accreditatie onder toezicht.",
+      "Juiste antwoorden",
+      "Het certificaat is al uitgegeven",
+      "Certificaatnummer",
+      "Uitgiftedatum",
+      "Intern certificaat van de academie, geen beroepslicentie of accreditatie. De naam wordt door de cursist opgegeven.",
+      "Controleer je voor- en achternaam vóór uitgifte: deze worden op het certificaat opgeslagen.",
+      "Antwoord geregistreerd",
+      "Examen sluiten"
+    ]
+  }
+}
