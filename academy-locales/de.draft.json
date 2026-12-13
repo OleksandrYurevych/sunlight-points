@@ -1,0 +1,420 @@
+{
+  "lessons": {
+    "market": [
+      "Was ist ein Markt?",
+      "Märkte bringen Käufer und Verkäufer zusammen. Ein Geschäft kommt zustande, wenn ihre Bedingungen übereinstimmen. Aktien stehen für Eigentum, Anleihen für Schulden; Währungspaare vergleichen zwei Währungen. SP und MV in SunPoint Markets sind interne Lerneinheiten, keine Geldanlagen.",
+      "Ein Kurs von 4 SP/MV bedeutet 4 SP je MV. Drei MV kosten vor Gebühren 12 SP.",
+      "Was bedeutet 4 SP/MV?",
+      [
+        "4 SP je MV",
+        "4 MV je SP",
+        "Garantierte Rendite von 4 %"
+      ],
+      0,
+      "Der Kurs drückt den Preis einer Basiseinheit in Einheiten der Kurswährung aus."
+    ],
+    "orders": [
+      "Aufträge und Ausführung",
+      "Eine Market-Order strebt eine sofortige Ausführung zu verfügbaren Preisen an, ohne Preisgarantie. Eine Limit-Order begrenzt den Kaufpreis nach oben oder den Verkaufspreis nach unten; ihre Ausführung ist nicht garantiert. Eine Stop-Order wird beim Erreichen des Auslöseniveaus aktiviert; die Ausführung hängt vom Auftragstyp ab.",
+      "Ein Kauflimit von 10 erlaubt keinen Kauf zu 11; bei 10 fehlen möglicherweise Verkäufer.",
+      "Was begrenzt eine Kauf-Limit-Order?",
+      [
+        "Ausführungszeit",
+        "Höchsten Kaufpreis",
+        "Künftigen Gewinn"
+      ],
+      1,
+      "Das Limit bestimmt den zulässigen Preis, garantiert aber keine Ausführung."
+    ],
+    "liquidity": [
+      "Liquidität, Spread und Slippage",
+      "Liquidität bezeichnet die Möglichkeit, einen Vermögenswert ohne erhebliche Preiswirkung zu handeln. Bid ist das beste verfügbare Kaufangebot, Ask das beste Verkaufsangebot. Der Spread ist Ask minus Bid. Slippage ist die Differenz zwischen erwartetem und tatsächlichem Ausführungspreis.",
+      "Bid 9,90 und Ask 10,10 ergeben einen Spread von 0,20. Große Aufträge können zu mehreren Preisen ausgeführt werden.",
+      "Wie groß ist der Spread zwischen 9,90 und 10,10?",
+      [
+        "0,20",
+        "20",
+        "10"
+      ],
+      0,
+      "Spread = Ask − Bid = 0,20."
+    ],
+    "ohlc": [
+      "Kerzen: OHLC",
+      "Eine Kerze zeigt vier Preise eines Zeitraums: O = Eröffnung, H = Hoch, L = Tief, C = Schluss. Der Körper verbindet Eröffnung und Schluss, die Dochte zeigen die Extrempreise. C über O bedeutet eine steigende Kerze, C unter O eine fallende. Die Farben hängen von den Einstellungen ab.",
+      "O=100, H=112, L=96, C=108: Körper 8, oberer Docht 4, unterer Docht 4.",
+      "Welcher Preis ist das Hoch?",
+      [
+        "108",
+        "100",
+        "112"
+      ],
+      2,
+      "H ist der höchste Preis des Zeitraums."
+    ],
+    "timeframes": [
+      "Zeiteinheiten und Kerzenschluss",
+      "Die Zeiteinheit bestimmt die Dauer einer Kerze: 1m bedeutet eine Minute, 1h eine Stunde. Größere Zeiteinheiten fassen Geschäfte zusammen und verbergen einen Teil kleinerer Bewegungen. Eine offene Kerze kann ihre Form ändern und bestätigt ein Muster noch nicht endgültig. Fehlende Geschäfte dürfen nicht durch erfundene Preise ersetzt werden.",
+      "Eine Stundenkerze kann viele unterschiedliche Minutenbewegungen umfassen.",
+      "Was kann sich vor Kerzenschluss ändern?",
+      [
+        "Nur ihr Name",
+        "Hoch, Tief und aktueller Schlusskurs",
+        "Nichts"
+      ],
+      1,
+      "Die endgültigen Werte H, L und C sind erst am Ende des Zeitraums bekannt."
+    ],
+    "trend": [
+      "Trend und Marktstruktur",
+      "Ein Aufwärtstrend wird häufig durch höhere Hochs und Tiefs beschrieben, ein Abwärtstrend durch niedrigere. Eine Seitwärtsphase hat keine dauerhafte Richtung. Ein Trend hängt vom Beobachtungsmaßstab ab und muss sich nicht fortsetzen.",
+      "Hochs von 105, 110, 115 und Tiefs von 98, 103, 108 veranschaulichen eine Aufwärtsstruktur.",
+      "Was kennzeichnet eine Aufwärtsstruktur?",
+      [
+        "Niedrigere Hochs und Tiefs",
+        "Identische Preise",
+        "Höhere Hochs und Tiefs"
+      ],
+      2,
+      "Eine Folge steigender Extrempunkte beschreibt eine Aufwärtsstruktur."
+    ],
+    "levels": [
+      "Unterstützung und Widerstand",
+      "Unterstützung ist eine Zone, in der fallende Preise zuvor auf Nachfrage trafen; Widerstand ist eine Zone, in der steigende Preise auf Angebot trafen. Es sind Beobachtungszonen, keine unüberwindbaren Grenzen. Fehlausbrüche sind möglich. Ein Rollenwechsel nach einem Ausbruch ist möglich, aber unsicher.",
+      "Wiederholte Erholungen um 100 können auf eine Unterstützungszone hinweisen.",
+      "Garantiert Unterstützung eine Umkehr?",
+      [
+        "Ja, immer",
+        "Nein",
+        "Nur bei einer grünen Kerze"
+      ],
+      1,
+      "Ein Niveau ist eine Beobachtung, keine Garantie für künftige Bewegungen."
+    ],
+    "volume": [
+      "Handelsvolumen",
+      "Das Volumen misst die gehandelte Menge in einem Zeitraum, der Umsatz ihren Wert. Höheres Volumen kann höhere Aktivität anzeigen, bestimmt allein aber nicht die Preisrichtung. Das SP-Volumen unseres Demomarkts spiegelt interne Geschäfte wider, nicht das Volumen weltweiter Börsen.",
+      "Ein Kerzenvolumen von 150 bei einem Durchschnitt von 100 ergibt ein relatives Volumen von 1,5×.",
+      "Was bedeutet ein relatives Volumen von 1,5×?",
+      [
+        "Der Preis muss steigen",
+        "Das Volumen liegt 50 % über dem Vergleichsdurchschnitt",
+        "Die Rendite beträgt 150 %"
+      ],
+      1,
+      "150 / 100 = 1,5; dies vergleicht Aktivität, nicht künftige Preise."
+    ],
+    "indicators": [
+      "Indikatoren und ihre Grenzen",
+      "SMA und EMA glätten Preise; RSI misst relatives Momentum auf einer Skala von 0 bis 100; MACD vergleicht zwei EMA; ATR misst Volatilität; Bollinger-Bänder zeigen einen statistischen Bereich. Indikatoren nutzen historische Daten und können verzögert reagieren. Bei zu wenigen Kerzen sind Berechnungen nicht definiert.",
+      "RSI über 70 wird traditionell als überkaufter Bereich bezeichnet; ein starker Trend kann dort jedoch anhalten.",
+      "Was misst ATR?",
+      [
+        "Künftige Trendrichtung",
+        "Handelsvolumen",
+        "Volatilität"
+      ],
+      2,
+      "ATR misst die durchschnittliche wahre Handelsspanne, nicht die Richtung."
+    ],
+    "patterns": [
+      "Chartmuster und Bestätigung",
+      "Ein Chartmuster ist eine wiederkehrende Preisform. Kontext, Zeiteinheit und Bestätigungskriterien sind wichtig: Ein geometrischer Kandidat ist kein bestätigter Ausbruch. Ein Ähnlichkeitswert beschreibt die Form, nicht die Erfolgswahrscheinlichkeit. Auch bestätigte Ausbrüche können scheitern.",
+      "Ein Doppeltop kann zwei ähnliche Hochs haben, doch der Bruch der Nackenlinie ist erst nach einem entsprechenden Kerzenschluss bestätigt.",
+      "Was bedeutet eine Musterähnlichkeit von 95 %?",
+      [
+        "95 % Gewinnwahrscheinlichkeit",
+        "Bewertung geometrischer Kriterien",
+        "Garantierte Umkehr"
+      ],
+      1,
+      "Geometrische Ähnlichkeit ist keine statistische Wahrscheinlichkeit einer Rendite."
+    ],
+    "returns": [
+      "Preisänderungen und Transaktionskosten",
+      "Prozentuale Änderung = (Endpreis − Anfangspreis) / Anfangspreis × 100 %. Das Geschäftsergebnis hängt auch von Menge, Gebühren und Slippage ab. Gleich große prozentuale Gewinne und Verluste heben sich nicht auf.",
+      "100 steigt um 20 % auf 120 und fällt dann um 20 % auf 96: netto 4 % Verlust.",
+      "Wie lautet das Ergebnis nach +20 % und −20 %?",
+      [
+        "0 %",
+        "−4 %",
+        "+4 %"
+      ],
+      1,
+      "1,20 × 0,80 = 0,96 des Anfangswerts."
+    ],
+    "demo": [
+      "Demomärkte und Hypothesenprüfung",
+      "Demomärkte erlauben Beobachtung ohne Geldgeschäfte. Simulationen unterscheiden sich von echten Märkten hinsichtlich Liquidität, Teilnehmern, Kosten und Ausführung. Hypothesenprüfungen erfordern vorab festgelegte Regeln und Daten, die nicht zu deren Entwicklung verwendet wurden.",
+      "Beobachte die Änderung eines Musters vor und nach Kerzenschluss und vergleiche es anschließend mit dem Musteratlas.",
+      "Was zeigt ein erfolgreiches Demoergebnis?",
+      [
+        "Garantierten realen Gewinn",
+        "Die Hypothese ist immer wahr",
+        "Nur das Ergebnis dieser Lernbeobachtung"
+      ],
+      2,
+      "Simulation unterstützt das Lernen, beweist aber keine künftigen Renditen."
+    ],
+    "risk-budget": [
+      "Risiko und Verlustbudget",
+      "Risiko ist die Möglichkeit eines ungünstigen Ergebnisses bis hin zum Verlust der gesamten Position. Das Risikobudget legt den geplanten Verlust vor einem Geschäft fest. Der Risikoprozentsatz ist ein Lernparameter, keine allgemeingültige Regel.",
+      "Bei einem hypothetischen Kapital von 10.000 und einem Budget von 0,5 % beträgt der geplante Verlust 50.",
+      "Wie hoch ist das Verlustbudget?",
+      [
+        "500",
+        "50",
+        "5"
+      ],
+      1,
+      "10.000 × 0,005 = 50."
+    ],
+    "risk-stop": [
+      "Stop-Loss und Widerlegung der Hypothese",
+      "Ein Stop definiert eine Ausstiegsbedingung, wenn sich der Preis entgegen der Hypothese bewegt. Eine Stop-Market-Order garantiert keinen Ausführungspreis; eine Stop-Limit-Order kann unausgeführt bleiben. Kurslücken und geringe Liquidität können Verluste erhöhen.",
+      "Hypothetischer Long-Einstieg 100, Stop 95: geplantes Preisrisiko 5 je Einheit vor Kosten.",
+      "Garantiert der Stop genau 5 Verlust?",
+      [
+        "Ja",
+        "Nur nachts",
+        "Nein"
+      ],
+      2,
+      "Der tatsächliche Ausführungspreis kann vom Stop-Niveau abweichen."
+    ],
+    "risk-position": [
+      "Positionsgröße",
+      "Die geplante Positionsgröße ergibt sich aus dem Verlustbudget geteilt durch das Risiko je Einheit einschließlich geschätzter Kosten. Ein hypothetischer Kauf ohne Hebel ist durch das verfügbare Kapital begrenzt. Abrunden senkt das geplante Risiko.",
+      "Budget 50, Einstieg 100, Stop 95, Kosten 0: 50 / 5 = 10 Einheiten.",
+      "Wie viele Einheiten sind im Beispiel möglich?",
+      [
+        "10",
+        "50",
+        "500"
+      ],
+      0,
+      "50 / (100 − 95) = 10."
+    ],
+    "risk-reward": [
+      "Risiko und potenzieller Gewinn (R)",
+      "R bezeichnet eine Einheit des ursprünglich geplanten Risikos. Potenzieller Nettogewinn geteilt durch geplanten Verlust vergleicht die Abstände zu Ziel und Stop unter Berücksichtigung der Kosten. Das Verhältnis allein berücksichtigt keine Ergebniswahrscheinlichkeiten.",
+      "Einstieg 100, Stop 95, Ziel 110, ohne Kosten: Risiko 5, Gewinn 10, Verhältnis 2:1.",
+      "Wie lautet das Chance-Risiko-Verhältnis?",
+      [
+        "1:2",
+        "2:1",
+        "10:1"
+      ],
+      1,
+      "10 / 5 = 2. Ein hohes Verhältnis garantiert keine Rentabilität."
+    ],
+    "risk-expectancy": [
+      "Erwartungswert",
+      "Der Erwartungswert ist das durchschnittliche Ergebnis unter angenommenen Wahrscheinlichkeiten und Ergebnisgrößen. Im Modell mit zwei Ergebnissen gilt E = p × W − (1 − p) × L, wobei W und L die durchschnittlichen Nettogewinne und Nettoverluste bezeichnen. Stichprobenschätzungen können instabil sein.",
+      "40 % Gewinne zu 2R und 60 % Verluste zu 1R ergeben E = 0,2R vor zusätzlichen Kosten.",
+      "Wie hoch ist der Erwartungswert im Beispiel?",
+      [
+        "−0,2R",
+        "0",
+        "0,2R"
+      ],
+      2,
+      "0,4 × 2 − 0,6 × 1 = 0,2R."
+    ],
+    "risk-drawdown": [
+      "Kapitalrückgang (Drawdown)",
+      "Ein Drawdown misst den Rückgang vom vorherigen Kapitalhöchststand. Zur Erholung ist ein größerer prozentualer Anstieg als der Verlust erforderlich: Bei einem Rückgang d beträgt der nötige Anstieg d/(1−d).",
+      "Kapital fällt von 10.000 auf 8.000: Drawdown 20 %; Erholung erfordert 25 % Anstieg.",
+      "Welcher Anstieg gleicht 20 % Verlust aus?",
+      [
+        "25 %",
+        "20 %",
+        "10 %"
+      ],
+      0,
+      "2.000 / 8.000 = 25 %."
+    ],
+    "risk-leverage": [
+      "Hebel und Liquidation",
+      "Ein Hebel vergrößert das Marktengagement im Verhältnis zum Eigenkapital. Er verstärkt Gewinne und Verluste; Margin-Anforderungen können eine Positionsschließung erzwingen. Manche Produkte können Verluste über das eingezahlte Kapital hinaus verursachen.",
+      "Bei einem Engagement von 5.000 und Kapital von 1.000 bedeutet ein Preisrückgang um 10 % einen Verlust von 500 vor Kosten.",
+      "Wie viel Prozent des Kapitals gehen verloren?",
+      [
+        "10 %",
+        "50 %",
+        "5 %"
+      ],
+      1,
+      "500 / 1.000 = 50 %. Das vereinfachte Beispiel ist kein Liquidationsmodell."
+    ],
+    "risk-correlation": [
+      "Gesamtrisiko und Korrelation",
+      "Mehrere Positionen lassen sich nicht allein anhand ihrer Anzahl bewerten. Vermögenswerte können sich gemeinsam bewegen, besonders unter Stress. Einzelne geplante Verluste können als Szenario addiert werden, nicht als garantierte Obergrenze.",
+      "Drei Positionen mit Verlustbudgets von je 100 können gleichzeitig 300 oder bei Kurslücken mehr verlieren.",
+      "Garantieren drei verschiedene Vermögenswerte unabhängige Risiken?",
+      [
+        "Ja",
+        "Nur bei niedrigen Preisen",
+        "Nein"
+      ],
+      2,
+      "Korrelationen ändern sich; gemeinsame Faktoren können viele Vermögenswerte beeinflussen."
+    ],
+    "risk-streak": [
+      "Verlustserien und Ruinrisiko",
+      "Auch bei positivem Erwartungswert können Verlustserien auftreten. Bei einem festen Anteil f des aktuellen Kapitals verbleiben nach n gleich großen proportionalen Verlusten (1−f)^n des Anfangskapitals. Das Modell berücksichtigt keine Kurslücken oder Gebühren.",
+      "Fünf hypothetische Verluste von je 2 % lassen 0,98⁵ ≈ 90,39 % des Anfangskapitals übrig.",
+      "Wie viel Kapital bleibt ungefähr?",
+      [
+        "90,39 %",
+        "98 %",
+        "50 %"
+      ],
+      0,
+      "0,98⁵ ≈ 0,9039."
+    ],
+    "risk-plan": [
+      "Risikoplan und Stressszenarien",
+      "Ein Lernplan dokumentiert Hypothese, zulässigen Verlust, Ausstiegsbedingungen, geschätzte Kosten und ungünstige Ausführungsszenarien. Stresstests analysieren größere ungünstige Bewegungen, garantieren aber keine Sicherheit. Demoergebnisse lassen sich nicht automatisch auf reale Geschäfte übertragen.",
+      "Ein Stop bei 95 nach Einstieg bei 100 wird nach einer Kurslücke bei 90 ausgeführt: Der Preisverlust je Einheit verdoppelt sich.",
+      "Was zeigt dieses Szenario?",
+      [
+        "Der Stop wird immer bei 95 ausgeführt",
+        "Der tatsächliche Verlust kann den geplanten übersteigen",
+        "Der Preis muss zurückkehren"
+      ],
+      1,
+      "100 − 90 = 10 statt der geplanten 5."
+    ],
+    "capital-allocation": [
+      "Kapitalallokation",
+      "Kapital wird auf Vermögenswerte, Barreserven und andere Ziele verteilt. Das Positionsgewicht ist ihr Wert geteilt durch den Gesamtportfoliowert. Die Allokation hängt vom Zeithorizont, Verpflichtungen und der Verlusttragfähigkeit ab.",
+      "In einem hypothetischen Portfolio von 10.000 Einheiten hat eine Position von 2.000 ein Gewicht von 20 %.",
+      "Wie hoch ist das Positionsgewicht?",
+      [
+        "2 %",
+        "20 %",
+        "50 %"
+      ],
+      1,
+      "2.000 / 10.000 × 100 = 20 %."
+    ],
+    "capital-diversification": [
+      "Diversifikation und Konzentration",
+      "Diversifikation verteilt das Engagement auf unterschiedliche Risikoquellen. Viele Vermögenswerte derselben Branche müssen nicht unabhängig sein. Konzentration erhöht den Einfluss einer Position; Diversifikation beseitigt Verluste nicht.",
+      "Fünf Vermögenswerte, die von einem Unternehmen abhängen, können weiterhin eine Konzentration darstellen.",
+      "Was ist für Diversifikation wichtig?",
+      [
+        "Nur die Anzahl der Namen",
+        "Nur die Preise der Vermögenswerte",
+        "Unterschiedliche Risikoquellen"
+      ],
+      2,
+      "Unterschiedliche Namen garantieren keine unabhängigen Risiken."
+    ],
+    "capital-compound": [
+      "Zinseszins",
+      "Die Wiederanlage in jeder Periode verändert die Grundlage der nächsten Periode. Bei konstanter Rate r über n Perioden gilt C × (1+r)^n. Das ist ein mathematisches Szenario, keine Renditeprognose; tatsächliche Raten ändern sich.",
+      "1.000 bei hypothetischen 10 % je Periode ergeben nach zwei Perioden 1.210.",
+      "Wie hoch ist der Endwert?",
+      [
+        "1.200",
+        "1.210",
+        "2.000"
+      ],
+      1,
+      "1.000 × 1,1² = 1.210."
+    ],
+    "capital-return": [
+      "Portfoliorendite",
+      "Ohne externe Ein- und Auszahlungen ist die Portfoliorendite einer Periode die Summe der anfänglichen Vermögensgewichte multipliziert mit ihren Renditen. Geldflüsse erfordern andere Messverfahren wie TWR oder MWR.",
+      "60 % des Portfolios steigen um 10 %, 40 % fallen um 5 %: Rendite 4 %.",
+      "Wie hoch ist die Rendite im Beispiel?",
+      [
+        "4 %",
+        "5 %",
+        "15 %"
+      ],
+      0,
+      "0,6 × 10 % + 0,4 × (−5 %) = 4 %."
+    ],
+    "capital-rebalance": [
+      "Rebalancing",
+      "Preisänderungen verändern die Portfoliogewichte. Rebalancing stellt die gewählte Allokation wieder her und kann Gebühren und Steuerkosten verursachen. Zielgewichte und Häufigkeit sind nicht allgemeingültig.",
+      "Vermögenswert A umfasst 70 von 100 Einheiten bei einem Ziel von 60 %. Ohne Kosten sind 10 Einheiten umzuschichten.",
+      "Was bedeutet Rebalancing?",
+      [
+        "Garantierter Gewinn",
+        "Verdopplung jeder Position",
+        "Wiederherstellung der Zielgewichte"
+      ],
+      2,
+      "Rebalancing stellt die Allokation wieder her, garantiert aber keine Rendite."
+    ],
+    "capital-inflation": [
+      "Nominale und reale Rendite",
+      "Die nominale Rendite misst die Betragsänderung, die reale Rendite die Kaufkraft. Die genaue Formel lautet (1 + nominale Rendite) / (1 + Inflation) − 1.",
+      "8 % nominale Rendite bei 5 % Inflation bedeuten ungefähr 2,86 % realen Zuwachs.",
+      "Wie hoch ist die reale Rendite?",
+      [
+        "13 %",
+        "Etwa 2,86 %",
+        "8 %"
+      ],
+      1,
+      "1,08 / 1,05 − 1 ≈ 0,02857."
+    ],
+    "capital-reserve": [
+      "Reserven und Kapitalerhalt",
+      "Reserven helfen, Verpflichtungen zu erfüllen, ohne Vermögenswerte zu ungünstigen Zeiten verkaufen zu müssen. Liquidität, Zeithorizont und mögliche Verluste werden getrennt bewertet. Geld für notwendige Ausgaben und Lernkapital haben unterschiedliche Zwecke.",
+      "Eine künftige Zahlung von 1.000 bei verfügbaren Reserven von 600 lässt eine Lücke von 400.",
+      "Was zeigt das Beispiel?",
+      [
+        "Eine Liquiditätslücke von 400",
+        "Garantierten Verlust von 600",
+        "Gewinn von 1.000"
+      ],
+      0,
+      "1.000 − 600 = 400: Liquiditätsdefizit."
+    ],
+    "capital-benchmark": [
+      "Ergebnisse und Benchmarks",
+      "Der Vergleich mit einer geeigneten Benchmark erfordert denselben Zeitraum, dieselbe Währung, vergleichbare Kosten und die Berücksichtigung unterschiedlicher Risiken. Absoluter Gewinn beweist keine Kapitaleffizienz. Kurzfristige Bewertungen sind unzuverlässig.",
+      "Ein hypothetisches Portfolio steigt um 6 %, die Benchmark um 4 %: Differenz 2 Prozentpunkte vor Risikoanpassung.",
+      "Wie groß ist die Differenz?",
+      [
+        "2 Prozentpunkte",
+        "50 Prozentpunkte",
+        "10 %"
+      ],
+      0,
+      "6 % − 4 % = 2 Prozentpunkte."
+    ],
+    "psych-fomo": [
+      "FOMO – Angst, eine Gelegenheit zu verpassen",
+      "FOMO entsteht, wenn steigende Preise oder Ergebnisse anderer Menschen ein Gefühl der Dringlichkeit auslösen. Emotionale Entscheidungen können vorher festgelegte Kriterien verdrängen. Eine verpasste Gelegenheit ist kein Verlust.",
+      "Der Preis steigt stark, aber die Kriterien der Lernhypothese sind nicht erfüllt. Der Anstieg allein bestätigt sie nicht.",
+      "Was ist ein verpasstes Geschäft?",
+      [
+        "Ein unvermeidbarer Verlust",
+        "Eine nicht genutzte Gelegenheit, kein tatsächlicher Verlust",
+        "Die Notwendigkeit eines sofortigen Einstiegs"
+      ],
+      1,
+      "Ohne Geschäft entsteht kein Handelsverlust."
+    ],
+    "psych-loss": [
+      "Verlustaversion",
+      "Verlustaversion ist die Neigung, Verluste stärker zu empfinden als vergleichbare Gewinne. Sie kann die objektive Bewertung neuer Informationen erschweren. Der Einstiegspreis allein bestimmt den künftigen Preis nicht.",
+      "Eine Lernhypothese wurde widerlegt, doch der Teilnehmer will nur deshalb auf den früheren Preis warten, weil er keinen Fehler eingestehen möchte.",
+      "Welche kognitive Verzerrung wird gezeigt?",
+      [
+        "Diversifikation",
+        "Verlustaversion",
+        "Rebalancing"
+      ],
+      1,
+      "Die Abneigung, einen Verlust anzuerkennen, kann die Bewertung der Hypothese erschweren."
+    ]
+  }
+}
