@@ -1,0 +1,392 @@
+{
+ "market": [
+  "Czym jest rynek?",
+  "Rynki łączą kupujących i sprzedających. Transakcja dochodzi do skutku, gdy ich warunki są zgodne. Akcje reprezentują własność, obligacje dług, a pary walutowe porównują dwie waluty. SP i MV w SunPoint Markets są wewnętrznymi jednostkami edukacyjnymi, nie aktywami pieniężnymi.",
+  "Notowanie 4 SP/MV oznacza 4 SP za MV. Zakup 3 MV kosztuje 12 SP przed opłatami.",
+  "Co oznacza 4 SP/MV?",
+  [
+   "4 SP za MV",
+   "4 MV za SP",
+   "Gwarantowany zwrot 4%"
+  ],
+  0,
+  "Notowanie wyraża cenę jednej jednostki bazowej w jednostkach kwotowanych."
+ ],
+ "orders": [
+  "Zlecenia i ich realizacja",
+  "Zlecenie rynkowe dąży do natychmiastowej realizacji po dostępnych cenach, ale cena nie jest gwarantowana. Zlecenie z limitem określa maksymalną cenę kupna lub minimalną cenę sprzedaży; realizacja nie jest gwarantowana. Zlecenie stop aktywuje się po osiągnięciu poziomu wyzwalającego, a realizacja zależy od jego rodzaju.",
+  "Limit kupna 10 nie pozwala kupić po 11, lecz przy 10 może nie być sprzedających.",
+  "Co ogranicza zlecenie kupna z limitem?",
+  [
+   "Czas realizacji",
+   "Maksymalną cenę kupna",
+   "Przyszły zysk"
+  ],
+  1,
+  "Limit określa dopuszczalną cenę, nie gwarantuje realizacji."
+ ],
+ "liquidity": [
+  "Płynność, spread i poślizg cenowy",
+  "Płynność oznacza możliwość wymiany aktywa bez znacznego wpływu na jego cenę. Bid to najlepsza dostępna oferta kupna, ask — sprzedaży. Spread to ask minus bid. Poślizg cenowy to różnica między oczekiwaną a rzeczywistą ceną realizacji.",
+  "Bid 9,90 i ask 10,10 oznaczają spread 0,20. Duże zlecenie może zostać zrealizowane po kilku cenach.",
+  "Jaki jest spread między 9,90 a 10,10?",
+  [
+   "0,20",
+   "20",
+   "10"
+  ],
+  0,
+  "Spread = ask − bid = 0,20."
+ ],
+ "ohlc": [
+  "Świece: OHLC",
+  "Świeca przedstawia cztery ceny w danym okresie: O — otwarcie, H — maksimum, L — minimum, C — zamknięcie. Korpus łączy otwarcie z zamknięciem, a knoty pokazują skrajne ceny. C powyżej O oznacza świecę wzrostową, poniżej O — spadkową. Kolory zależą od ustawień.",
+  "O=100, H=112, L=96, C=108: korpus 8, górny knot 4, dolny knot 4.",
+  "Która cena jest maksimum?",
+  [
+   "108",
+   "100",
+   "112"
+  ],
+  2,
+  "H to najwyższa cena w danym okresie."
+ ],
+ "timeframes": [
+  "Interwały i zamknięcie świecy",
+  "Interwał określa czas trwania świecy: 1m to minuta, 1h to godzina. Większe interwały agregują transakcje i ukrywają część mniejszych ruchów. Niezamknięta świeca może zmieniać kształt i nie stanowi ostatecznego potwierdzenia formacji. Brakujących transakcji nie należy zastępować fikcyjnymi cenami.",
+  "Świeca godzinowa może obejmować wiele różnych ruchów minutowych.",
+  "Co może zmienić się przed zamknięciem świecy?",
+  [
+   "Tylko jej nazwa",
+   "Maksimum, minimum i bieżące zamknięcie",
+   "Nic"
+  ],
+  1,
+  "Ostateczne H, L i C są nieznane do końca interwału."
+ ],
+ "trend": [
+  "Trend i struktura rynku",
+  "Trend wzrostowy często opisuje się jako coraz wyższe szczyty i dołki, a spadkowy jako coraz niższe. Konsolidacja nie ma trwałego kierunku. Trend zależy od skali obserwacji i nie musi się utrzymać.",
+  "Szczyty 105, 110, 115 i dołki 98, 103, 108 ilustrują strukturę wzrostową.",
+  "Co charakteryzuje strukturę wzrostową?",
+  [
+   "Niższe szczyty i dołki",
+   "Identyczne ceny",
+   "Wyższe szczyty i dołki"
+  ],
+  2,
+  "Sekwencja coraz wyższych ekstremów opisuje strukturę wzrostową."
+ ],
+ "levels": [
+  "Wsparcie i opór",
+  "Wsparcie to strefa, w której spadające ceny wcześniej napotkały popyt; opór to strefa, w której rosnące ceny napotkały podaż. Są to strefy obserwacji, a nie nieprzekraczalne bariery. Wybicia mogą być fałszywe. Zamiana ról po wybiciu jest możliwa, lecz niepewna.",
+  "Powtarzające się odbicia w okolicy 100 mogą wskazywać strefę wsparcia.",
+  "Czy wsparcie gwarantuje odwrócenie?",
+  [
+   "Tak, zawsze",
+   "Nie",
+   "Tylko przy zielonej świecy"
+  ],
+  1,
+  "Poziom jest obserwacją, nie gwarancją przyszłego ruchu."
+ ],
+ "volume": [
+  "Wolumen obrotu",
+  "Wolumen mierzy ilość wymienioną w danym okresie, a obrót — jej wartość. Wyższy wolumen może odzwierciedlać większą aktywność, ale sam nie określa kierunku ceny. Wolumen SP na naszym rynku demonstracyjnym odzwierciedla wewnętrzny obrót, a nie wolumen globalnych giełd.",
+  "Wolumen świecy 150 przy średniej 100 daje wolumen względny 1,5×.",
+  "Co oznacza wolumen względny 1,5×?",
+  [
+   "Cena musi wzrosnąć",
+   "Wolumen jest o 50% wyższy od średniej porównawczej",
+   "Stopa zwrotu wynosi 150%"
+  ],
+  1,
+  "150 / 100 = 1,5; jest to porównanie aktywności, nie przyszłych cen."
+ ],
+ "indicators": [
+  "Wskaźniki i ich ograniczenia",
+  "SMA i EMA wygładzają ceny; RSI mierzy względne momentum w skali od 0 do 100; MACD porównuje dwie EMA; ATR mierzy zmienność; wstęgi Bollingera pokazują zakres statystyczny. Wskaźniki wykorzystują dane historyczne i mogą być opóźnione. Przy zbyt małej liczbie świec obliczenia są niezdefiniowane.",
+  "RSI powyżej 70 tradycyjnie opisuje obszar wykupienia, ale silny trend może się w nim utrzymywać.",
+  "Co mierzy ATR?",
+  [
+   "Przyszły kierunek trendu",
+   "Wolumen transakcji",
+   "Zmienność"
+  ],
+  2,
+  "ATR mierzy średni rzeczywisty zakres, nie kierunek."
+ ],
+ "patterns": [
+  "Formacje i potwierdzenie",
+  "Formacja to powtarzający się kształt cen. Ważne są kontekst, interwał i kryteria potwierdzenia: kandydat geometryczny nie jest potwierdzonym wybiciem. Ocena podobieństwa opisuje kształt, nie prawdopodobieństwo sukcesu. Nawet potwierdzone wybicia mogą zawieść.",
+  "Podwójny szczyt może mieć dwa podobne wierzchołki, ale wybicie linii szyi nie jest potwierdzone do właściwego zamknięcia.",
+  "Co oznacza podobieństwo formacji 95%?",
+  [
+   "95% prawdopodobieństwa zysku",
+   "Wynik oceny kryteriów geometrycznych",
+   "Gwarantowane odwrócenie"
+  ],
+  1,
+  "Podobieństwo geometryczne nie jest statystycznym prawdopodobieństwem zwrotu."
+ ],
+ "returns": [
+  "Zmiany cen i koszty transakcji",
+  "Zmiana procentowa = (cena końcowa − cena początkowa) / cena początkowa × 100%. Wynik transakcji zależy również od ilości, opłat i poślizgu. Równe procentowo zyski i straty nie znoszą się wzajemnie.",
+  "100 rośnie o 20% do 120, następnie spada o 20% do 96: strata netto 4%.",
+  "Jaki jest wynik po +20% i −20%?",
+  [
+   "0%",
+   "−4%",
+   "+4%"
+  ],
+  1,
+  "1,20 × 0,80 = 0,96 wartości początkowej."
+ ],
+ "demo": [
+  "Rynki demonstracyjne i testowanie hipotez",
+  "Rynki demonstracyjne umożliwiają obserwację bez transakcji pieniężnych. Wyniki symulacji różnią się od realnych rynków pod względem płynności, uczestników, kosztów i realizacji. Testowanie hipotez wymaga wcześniej określonych reguł i danych niewykorzystanych do ich opracowania.",
+  "Obserwuj zmianę formacji przed i po zamknięciu świecy, a następnie porównaj ją z atlasem.",
+  "Co wykazuje udany wynik demonstracyjny?",
+  [
+   "Gwarantowany rzeczywisty zysk",
+   "Hipoteza jest zawsze prawdziwa",
+   "Tylko wynik danej obserwacji edukacyjnej"
+  ],
+  2,
+  "Symulacja wspiera naukę, ale nie dowodzi przyszłych zwrotów."
+ ],
+ "risk-budget": [
+  "Ryzyko i budżet strat",
+  "Ryzyko to możliwość niekorzystnego wyniku, w tym utraty całej pozycji. Budżet ryzyka określa planowaną stratę przed transakcją. Procent ryzyka jest parametrem edukacyjnym, nie uniwersalną regułą.",
+  "Przy hipotetycznym kapitale 10 000 i budżecie 0,5% planowana strata wynosi 50.",
+  "Ile wynosi budżet strat?",
+  [
+   "500",
+   "50",
+   "5"
+  ],
+  1,
+  "10 000 × 0,005 = 50."
+ ],
+ "risk-stop": [
+  "Stop-loss i unieważnienie hipotezy",
+  "Stop określa warunek wyjścia, gdy cena porusza się wbrew hipotezie. Zlecenie stop-market nie gwarantuje ceny wykonania; stop-limit może nie zostać zrealizowane. Luki cenowe i słaba płynność mogą zwiększyć straty.",
+  "Hipotetyczne wejście długie 100, stop 95: planowane ryzyko cenowe 5 na jednostkę przed kosztami.",
+  "Czy stop gwarantuje stratę dokładnie 5?",
+  [
+   "Tak",
+   "Tylko nocą",
+   "Nie"
+  ],
+  2,
+  "Rzeczywista cena wykonania może różnić się od poziomu stop."
+ ],
+ "risk-position": [
+  "Wielkość pozycji",
+  "Planowaną wielkość pozycji oblicza się, dzieląc budżet strat przez ryzyko jednostkowe wraz z szacowanymi kosztami. Hipotetyczny zakup bez dźwigni jest ograniczony dostępnym kapitałem. Zaokrąglenie w dół zmniejsza planowane ryzyko.",
+  "Budżet 50, wejście 100, stop 95, koszty 0: 50 / 5 = 10 jednostek.",
+  "Ile jednostek mieści się w tym przykładzie?",
+  [
+   "10",
+   "50",
+   "500"
+  ],
+  0,
+  "50 / (100 − 95) = 10."
+ ],
+ "risk-reward": [
+  "Ryzyko i potencjalny zysk (R)",
+  "R oznacza jednostkę początkowego planowanego ryzyka. Potencjalny zysk netto podzielony przez planowaną stratę porównuje odległości od celu i stopu z uwzględnieniem kosztów. Sam wskaźnik nie uwzględnia prawdopodobieństw wyników.",
+  "Wejście 100, stop 95, cel 110, bez kosztów: ryzyko 5, zysk 10, stosunek 2:1.",
+  "Jaki jest stosunek zysku do ryzyka?",
+  [
+   "1:2",
+   "2:1",
+   "10:1"
+  ],
+  1,
+  "10 / 5 = 2. Wysoki stosunek nie gwarantuje rentowności."
+ ],
+ "risk-expectancy": [
+  "Wartość oczekiwana",
+  "Wartość oczekiwana to średni wynik przy założonych prawdopodobieństwach i wielkościach wyników. W modelu dwóch wyników E = p × W − (1 − p) × L, gdzie W i L to wielkości średnich zysków i strat netto. Szacunki z próby mogą być niestabilne.",
+  "40% wygranych po 2R i 60% strat po 1R daje E = 0,2R przed dodatkowymi kosztami.",
+  "Jaka jest wartość oczekiwana w przykładzie?",
+  [
+   "−0,2R",
+   "0",
+   "0,2R"
+  ],
+  2,
+  "0,4 × 2 − 0,6 × 1 = 0,2R."
+ ],
+ "risk-drawdown": [
+  "Obsunięcie kapitału",
+  "Obsunięcie mierzy spadek od poprzedniego szczytu kapitału. Odbudowa wymaga większego procentowego wzrostu niż strata: przy obsunięciu d wymagany wzrost to d/(1−d).",
+  "Kapitał spada z 10 000 do 8 000: obsunięcie 20%; odbudowa wymaga wzrostu o 25%.",
+  "Jaki wzrost odrabia stratę 20%?",
+  [
+   "25%",
+   "20%",
+   "10%"
+  ],
+  0,
+  "2 000 / 8 000 = 25%."
+ ],
+ "risk-leverage": [
+  "Dźwignia i likwidacja",
+  "Dźwignia zwiększa ekspozycję rynkową względem kapitału własnego. Potęguje zyski i straty; wymogi depozytu zabezpieczającego mogą wymusić zamknięcie pozycji. Niektóre produkty mogą powodować straty przekraczające wpłacony kapitał.",
+  "Przy ekspozycji 5 000 i kapitale 1 000 spadek ceny o 10% oznacza stratę 500 przed kosztami.",
+  "Jaki procent kapitału zostaje utracony?",
+  [
+   "10%",
+   "50%",
+   "5%"
+  ],
+  1,
+  "500 / 1 000 = 50%. Uproszczony przykład nie jest modelem likwidacji."
+ ],
+ "risk-correlation": [
+  "Ryzyko łączne i korelacja",
+  "Wielu pozycji nie można ocenić wyłącznie przez ich liczbę. Aktywa mogą poruszać się razem, zwłaszcza w warunkach stresu. Indywidualne planowane straty można sumować jako scenariusz, ale nie jako gwarantowany limit.",
+  "Trzy pozycje z budżetami strat po 100 mogą jednocześnie stracić 300 lub więcej przy lukach.",
+  "Czy trzy różne aktywa gwarantują niezależne ryzyka?",
+  [
+   "Tak",
+   "Tylko przy niskich cenach",
+   "Nie"
+  ],
+  2,
+  "Korelacje się zmieniają, a wspólne czynniki mogą wpływać na wiele aktywów."
+ ],
+ "risk-streak": [
+  "Serie strat i ryzyko ruiny",
+  "Nawet dodatnia wartość oczekiwana może współistnieć z seriami strat. Przy stałym ułamku f bieżącego kapitału n równych proporcjonalnych strat pozostawia (1−f)^n kapitału początkowego. Model nie uwzględnia luk ani opłat.",
+  "Pięć hipotetycznych strat po 2% pozostawia 0,98⁵ ≈ 90,39% kapitału początkowego.",
+  "Ile w przybliżeniu pozostaje kapitału?",
+  [
+   "90,39%",
+   "98%",
+   "50%"
+  ],
+  0,
+  "0,98⁵ ≈ 0,9039."
+ ],
+ "risk-plan": [
+  "Plan ryzyka i scenariusze stresowe",
+  "Plan edukacyjny zapisuje hipotezę, dopuszczalną stratę, warunki wyjścia, szacowane koszty i niekorzystne scenariusze realizacji. Testy stresowe analizują większe niekorzystne ruchy, nie gwarantują bezpieczeństwa. Wyniki demonstracyjne nie przenoszą się automatycznie na realne transakcje.",
+  "Stop 95 przy wejściu 100 wykonuje się po 90 po luce: strata cenowa na jednostkę podwaja się.",
+  "Co pokazuje ten scenariusz?",
+  [
+   "Stop zawsze wykonuje się po 95",
+   "Rzeczywista strata może przekroczyć planowaną",
+   "Cena musi wrócić"
+  ],
+  1,
+  "100 − 90 = 10 zamiast planowanych 5."
+ ],
+ "capital-allocation": [
+  "Alokacja kapitału",
+  "Kapitał rozdziela się między aktywa, rezerwy gotówkowe i inne cele. Waga pozycji to jej wartość podzielona przez całkowitą wartość portfela. Alokacja zależy od horyzontu, zobowiązań i zdolności ponoszenia strat.",
+  "W hipotetycznym portfelu 10 000 jednostek pozycja 2 000 waży 20%.",
+  "Jaka jest waga pozycji?",
+  [
+   "2%",
+   "20%",
+   "50%"
+  ],
+  1,
+  "2 000 / 10 000 × 100 = 20%."
+ ],
+ "capital-diversification": [
+  "Dywersyfikacja i koncentracja",
+  "Dywersyfikacja rozkłada ekspozycję na różne źródła ryzyka. Wiele aktywów jednej branży nie musi zapewniać niezależności. Koncentracja zwiększa wpływ jednej pozycji; dywersyfikacja nie eliminuje strat.",
+  "Pięć aktywów zależnych od jednej firmy może nadal stanowić koncentrację.",
+  "Co ma znaczenie dla dywersyfikacji?",
+  [
+   "Tylko liczba nazw",
+   "Tylko ceny aktywów",
+   "Różne źródła ryzyka"
+  ],
+  2,
+  "Różne nazwy nie gwarantują niezależnych ryzyk."
+ ],
+ "capital-compound": [
+  "Procent składany",
+  "Reinwestowanie w każdym okresie zmienia podstawę kolejnego okresu. Przy stałej stopie r przez n okresów wynik to C × (1+r)^n. To scenariusz matematyczny, nie prognoza zwrotu; rzeczywiste stopy się zmieniają.",
+  "1 000 przy hipotetycznej stopie 10% na okres przez dwa okresy daje 1 210.",
+  "Jaka jest wartość końcowa?",
+  [
+   "1 200",
+   "1 210",
+   "2 000"
+  ],
+  1,
+  "1 000 × 1,1² = 1 210."
+ ],
+ "capital-return": [
+  "Stopa zwrotu portfela",
+  "Bez zewnętrznych wpłat i wypłat stopa zwrotu portfela za jeden okres to suma początkowych wag aktywów pomnożonych przez ich stopy zwrotu. Przepływy pieniężne wymagają innych metod pomiaru, takich jak TWR lub MWR.",
+  "60% portfela rośnie o 10%, a 40% spada o 5%: zwrot wynosi 4%.",
+  "Jaki jest zwrot w przykładzie?",
+  [
+   "4%",
+   "5%",
+   "15%"
+  ],
+  0,
+  "0,6 × 10% + 0,4 × (−5%) = 4%."
+ ],
+ "capital-rebalance": [
+  "Rebalansowanie",
+  "Zmiany cen zmieniają wagi portfela. Rebalansowanie przywraca wybraną alokację i może wiązać się z opłatami i kosztami podatkowymi. Docelowe wagi i częstotliwość nie są uniwersalne.",
+  "Aktywo A ma 70 ze 100 jednostek przy celu 60%. Pomijając koszty, trzeba przesunąć 10 jednostek.",
+  "Co oznacza rebalansowanie?",
+  [
+   "Gwarantowany zysk",
+   "Podwojenie każdej pozycji",
+   "Przywrócenie docelowych wag"
+  ],
+  2,
+  "Rebalansowanie przywraca alokację, nie gwarantuje zwrotu."
+ ],
+ "capital-inflation": [
+  "Nominalna i realna stopa zwrotu",
+  "Nominalna stopa zwrotu mierzy zmianę kwoty, realna — siłę nabywczą. Dokładny wzór to (1 + stopa nominalna) / (1 + inflacja) − 1.",
+  "Nominalny zwrot 8% przy inflacji 5% oznacza około 2,86% realnego wzrostu.",
+  "Jaka jest realna stopa zwrotu?",
+  [
+   "13%",
+   "Około 2,86%",
+   "8%"
+  ],
+  1,
+  "1,08 / 1,05 − 1 ≈ 0,02857."
+ ],
+ "capital-reserve": [
+  "Rezerwy i ochrona kapitału",
+  "Rezerwy pomagają realizować zobowiązania bez przymusowej sprzedaży aktywów w niekorzystnym momencie. Płynność, horyzont czasowy i potencjalne straty ocenia się osobno. Pieniądze na niezbędne wydatki i kapitał edukacyjny mają różne cele.",
+  "Przyszła płatność 1 000 przy dostępnych rezerwach 600 pozostawia lukę 400.",
+  "Co pokazuje przykład?",
+  [
+   "Lukę płynności 400",
+   "Gwarantowaną stratę 600",
+   "Zysk 1 000"
+  ],
+  0,
+  "1 000 − 600 = 400: niedobór płynności."
+ ],
+ "capital-benchmark": [
+  "Wyniki i benchmarki",
+  "Porównanie z odpowiednim benchmarkiem wymaga zgodnego okresu, waluty, kosztów i uwzględnienia różnic ryzyka. Bezwzględny zysk nie dowodzi efektywności kapitału. Oceny krótkookresowe są niewiarygodne.",
+  "Hipotetyczny portfel rośnie o 6%, benchmark o 4%: różnica 2 punkty procentowe przed korektą o ryzyko.",
+  "Jaka jest różnica?",
+  [
+   "2 punkty procentowe",
+   "50 punktów procentowych",
+   "10%"
+  ],
+  0,
+  "6% − 4% = 2 punkty procentowe."
+ ]
+}
