@@ -1,0 +1,980 @@
+{
+  "lessons": {
+    "market": [
+      "Qu’est-ce qu’un marché ?",
+      "Les marchés réunissent acheteurs et vendeurs. Une transaction a lieu lorsque leurs conditions concordent. Les actions représentent des parts de propriété, les obligations des créances, et les paires de devises comparent deux monnaies. Les SP et MV de SunPoint Markets sont des unités pédagogiques internes, non des actifs monétaires.",
+      "Une cotation de 4 SP/MV signifie 4 SP pour un MV. L’achat de 3 MV coûte 12 SP avant commissions.",
+      "Que signifie 4 SP/MV ?",
+      [
+        "4 SP pour un MV",
+        "4 MV pour un SP",
+        "Rendement garanti de 4 %"
+      ],
+      0,
+      "La cotation exprime le prix d’une unité de base en unités de la devise de cotation."
+    ],
+    "orders": [
+      "Ordres et exécution",
+      "Un ordre au marché vise une exécution immédiate aux prix disponibles, sans garantie de prix. Un ordre à cours limité fixe le prix maximal d’achat ou minimal de vente ; son exécution n’est pas garantie. Un ordre stop s’active lorsque le seuil de déclenchement est atteint ; son exécution dépend du type d’ordre.",
+      "Une limite d’achat à 10 interdit un achat à 11, mais il peut ne pas y avoir de vendeur à 10.",
+      "Que limite un ordre d’achat à cours limité ?",
+      [
+        "Le délai d’exécution",
+        "Le prix maximal d’achat",
+        "Le bénéfice futur"
+      ],
+      1,
+      "La limite fixe le prix acceptable, sans garantir l’exécution."
+    ],
+    "liquidity": [
+      "Liquidité, spread et glissement de prix",
+      "La liquidité désigne la possibilité d’échanger un actif sans influencer sensiblement son prix. Le bid est la meilleure offre d’achat disponible et l’ask la meilleure offre de vente. Le spread est la différence ask moins bid. Le glissement de prix (slippage) est l’écart entre le prix attendu et le prix d’exécution effectif.",
+      "Un bid à 9,90 et un ask à 10,10 donnent un spread de 0,20. Un ordre important peut être exécuté à plusieurs prix.",
+      "Quel est le spread entre 9,90 et 10,10 ?",
+      [
+        "0,20",
+        "20",
+        "10"
+      ],
+      0,
+      "Spread = ask − bid = 0,20."
+    ],
+    "ohlc": [
+      "Chandeliers japonais : OHLC",
+      "Un chandelier présente quatre prix sur une période : O, ouverture ; H, plus haut ; L, plus bas ; C, clôture. Le corps relie les prix d’ouverture et de clôture, tandis que les mèches montrent les extrêmes. Si C est supérieur à O, le chandelier est haussier ; dans le cas inverse, il est baissier. Les couleurs dépendent des réglages.",
+      "O=100, H=112, L=96, C=108 : corps de 8, mèche supérieure de 4, mèche inférieure de 4.",
+      "Quel prix correspond au plus haut ?",
+      [
+        "108",
+        "100",
+        "112"
+      ],
+      2,
+      "H est le prix le plus élevé de la période."
+    ],
+    "timeframes": [
+      "Unités de temps et clôture du chandelier",
+      "L’unité de temps définit la durée d’un chandelier : 1m correspond à une minute et 1h à une heure. Les unités plus longues agrègent les transactions et masquent une partie des petits mouvements. Un chandelier non clôturé peut changer de forme et ne confirme pas définitivement une figure. Les transactions manquantes ne doivent pas être remplacées par des prix inventés.",
+      "Un chandelier horaire peut regrouper de nombreux mouvements différents à la minute.",
+      "Qu’est-ce qui peut changer avant la clôture du chandelier ?",
+      [
+        "Uniquement son nom",
+        "Le plus haut, le plus bas et le cours de clôture provisoire",
+        "Rien"
+      ],
+      1,
+      "Les valeurs définitives H, L et C ne sont connues qu’à la fin de la période."
+    ],
+    "trend": [
+      "Tendance et structure du marché",
+      "Une tendance haussière se décrit souvent par des sommets et des creux de plus en plus élevés, une tendance baissière par des sommets et des creux de plus en plus bas. Une consolidation n’a pas de direction persistante. La tendance dépend de l’échelle d’observation et ne se poursuit pas nécessairement.",
+      "Les sommets 105, 110, 115 et les creux 98, 103, 108 illustrent une structure haussière.",
+      "Qu’est-ce qui caractérise une structure haussière ?",
+      [
+        "Des sommets et creux plus bas",
+        "Des prix identiques",
+        "Des sommets et creux plus élevés"
+      ],
+      2,
+      "Une succession d’extrêmes croissants décrit une structure haussière."
+    ],
+    "levels": [
+      "Support et résistance",
+      "Un support est une zone où des prix en baisse ont précédemment rencontré de la demande ; une résistance est une zone où des prix en hausse ont rencontré de l’offre. Ce sont des zones d’observation, non des barrières infranchissables. De fausses cassures sont possibles. L’inversion des rôles après une cassure est possible, mais incertaine.",
+      "Des rebonds répétés autour de 100 peuvent indiquer une zone de support.",
+      "Un support garantit-il un retournement ?",
+      [
+        "Oui, toujours",
+        "Non",
+        "Uniquement avec un chandelier vert"
+      ],
+      1,
+      "Un niveau est une observation, non une garantie de mouvements futurs."
+    ],
+    "volume": [
+      "Volume des échanges",
+      "Le volume mesure la quantité échangée pendant une période, tandis que le montant des transactions mesure sa valeur. Un volume plus élevé peut refléter une activité accrue, mais ne détermine pas à lui seul le sens des prix. Le volume de SP sur notre marché de démonstration reflète les échanges internes, et non le volume des bourses mondiales.",
+      "Un chandelier de volume 150 pour une moyenne de 100 donne un volume relatif de 1,5×.",
+      "Que signifie un volume relatif de 1,5× ?",
+      [
+        "Le prix doit augmenter",
+        "Le volume dépasse de 50 % la moyenne de référence",
+        "Le rendement est de 150 %"
+      ],
+      1,
+      "150 / 100 = 1,5 ; il s’agit d’une comparaison d’activité, non d’une prévision des prix futurs."
+    ],
+    "indicators": [
+      "Indicateurs et leurs limites",
+      "Les SMA et EMA lissent les prix ; le RSI mesure le momentum relatif sur une échelle de 0 à 100 ; le MACD compare deux EMA ; l’ATR mesure la volatilité ; les bandes de Bollinger indiquent un intervalle statistique. Les indicateurs utilisent des données historiques et peuvent réagir avec retard. Si le nombre de chandeliers est insuffisant, les calculs ne sont pas définis.",
+      "Un RSI supérieur à 70 est traditionnellement associé à une zone de surachat, mais une tendance forte peut s’y maintenir.",
+      "Que mesure l’ATR ?",
+      [
+        "La direction future de la tendance",
+        "Le volume des transactions",
+        "La volatilité"
+      ],
+      2,
+      "L’ATR mesure l’amplitude réelle moyenne, non la direction."
+    ],
+    "patterns": [
+      "Figures graphiques et confirmation",
+      "Une figure graphique est une forme récurrente des prix. Le contexte, l’unité de temps et les critères de confirmation sont importants : une figure géométrique potentielle n’est pas une cassure confirmée. Un score de similitude décrit la forme, non la probabilité de réussite. Même une cassure confirmée peut échouer.",
+      "Un double sommet peut présenter deux sommets similaires, mais la cassure de la ligne de cou n’est confirmée qu’après une clôture appropriée.",
+      "Que signifie une similitude de figure de 95 % ?",
+      [
+        "Une probabilité de bénéfice de 95 %",
+        "Une évaluation des critères géométriques",
+        "Un retournement garanti"
+      ],
+      1,
+      "La similitude géométrique ne représente pas une probabilité statistique de rendement."
+    ],
+    "returns": [
+      "Variations des prix et coûts des transactions",
+      "Variation en pourcentage = (prix final − prix initial) / prix initial × 100 %. Le résultat d’une transaction dépend également de la quantité, des commissions et du glissement de prix. Des gains et pertes de même pourcentage ne s’annulent pas mutuellement.",
+      "100 augmente de 20 % pour atteindre 120, puis baisse de 20 % pour atteindre 96 : la perte nette est de 4 %.",
+      "Quel est le résultat après +20 % et −20 % ?",
+      [
+        "0 %",
+        "−4 %",
+        "+4 %"
+      ],
+      1,
+      "1,20 × 0,80 = 0,96 de la valeur initiale."
+    ],
+    "demo": [
+      "Marchés de démonstration et test des hypothèses",
+      "Les marchés de démonstration permettent l’observation sans transactions monétaires réelles. Les simulations diffèrent des marchés réels par leur liquidité, leurs participants, leurs coûts et leur exécution. Tester une hypothèse exige des règles définies à l’avance et des données qui n’ont pas servi à élaborer ces règles.",
+      "Observe l’évolution d’une figure avant et après la clôture du chandelier, puis compare-la à l’atlas des figures.",
+      "Que démontre un résultat de démonstration réussi ?",
+      [
+        "Un bénéfice réel garanti",
+        "L’hypothèse est toujours vraie",
+        "Uniquement le résultat de cette observation pédagogique"
+      ],
+      2,
+      "La simulation facilite l’apprentissage, mais ne prouve pas les rendements futurs."
+    ],
+    "risk-budget": [
+      "Risque et budget de perte",
+      "Le risque est la possibilité d’un résultat défavorable, y compris la perte de toute la position. Le budget de risque fixe la perte prévue avant une transaction. Le pourcentage de risque est un paramètre pédagogique, non une règle universelle.",
+      "Avec un capital hypothétique de 10 000 et un budget de 0,5 %, la perte prévue est de 50.",
+      "Quel est le budget de perte ?",
+      [
+        "500",
+        "50",
+        "5"
+      ],
+      1,
+      "10 000 × 0,005 = 50."
+    ],
+    "risk-stop": [
+      "Stop-loss et invalidation de l’hypothèse",
+      "Un stop définit une condition de sortie lorsque le prix évolue à l’encontre de l’hypothèse. Un ordre stop au marché ne garantit pas le prix d’exécution ; un ordre stop à cours limité peut rester inexécuté. Les écarts de cotation et une faible liquidité peuvent augmenter les pertes.",
+      "Entrée hypothétique en position longue à 100, stop à 95 : risque de prix prévu de 5 par unité avant coûts.",
+      "Le stop garantit-il une perte de 5 exactement ?",
+      [
+        "Oui",
+        "Uniquement la nuit",
+        "Non"
+      ],
+      2,
+      "Le prix d’exécution effectif peut différer du niveau du stop."
+    ],
+    "risk-position": [
+      "Taille de la position",
+      "La taille prévue d’une position se calcule en divisant le budget de perte par le risque unitaire, coûts estimés compris. Un achat hypothétique sans levier est limité par le capital disponible. Arrondir à l’entier inférieur réduit le risque prévu.",
+      "Budget 50, entrée 100, stop 95, coûts 0 : 50 / 5 = 10 unités.",
+      "Combien d’unités sont possibles dans cet exemple ?",
+      [
+        "10",
+        "50",
+        "500"
+      ],
+      0,
+      "50 / (100 − 95) = 10."
+    ],
+    "risk-reward": [
+      "Risque et gain potentiel (R)",
+      "R représente une unité du risque initialement prévu. Le gain net potentiel divisé par la perte prévue compare les distances jusqu’à l’objectif et au stop, en tenant compte des coûts. Ce ratio ne tient pas compte à lui seul des probabilités des résultats.",
+      "Entrée 100, stop 95, objectif 110, sans coûts : risque 5, gain 10, ratio 2:1.",
+      "Quel est le ratio gain/risque ?",
+      [
+        "1:2",
+        "2:1",
+        "10:1"
+      ],
+      1,
+      "10 / 5 = 2. Un ratio élevé ne garantit pas la rentabilité."
+    ],
+    "risk-expectancy": [
+      "Espérance mathématique",
+      "L’espérance est le résultat moyen pour des probabilités et des amplitudes de résultats supposées. Dans un modèle à deux résultats, E = p × W − (1 − p) × L, où W et L représentent les montants moyens des gains et pertes nets. Les estimations sur échantillon peuvent être instables.",
+      "40 % de gains de 2R et 60 % de pertes de 1R donnent E = 0,2R avant coûts supplémentaires.",
+      "Quelle est l’espérance dans cet exemple ?",
+      [
+        "−0,2R",
+        "0",
+        "0,2R"
+      ],
+      2,
+      "0,4 × 2 − 0,6 × 1 = 0,2R."
+    ],
+    "risk-drawdown": [
+      "Baisse du capital (Drawdown)",
+      "Le drawdown mesure la baisse par rapport au précédent sommet du capital. La récupération exige une hausse en pourcentage supérieure à la perte : pour une baisse d, la hausse nécessaire est d/(1−d).",
+      "Le capital passe de 10 000 à 8 000 : baisse de 20 % ; la récupération nécessite une hausse de 25 %.",
+      "Quelle hausse compense une perte de 20 % ?",
+      [
+        "25 %",
+        "20 %",
+        "10 %"
+      ],
+      0,
+      "2 000 / 8 000 = 25 %."
+    ],
+    "risk-leverage": [
+      "Effet de levier et liquidation",
+      "Le levier augmente l’exposition au marché par rapport aux fonds propres. Il amplifie les gains et les pertes ; les exigences de marge peuvent imposer la clôture d’une position. Certains produits peuvent entraîner des pertes supérieures au capital déposé.",
+      "Avec une exposition de 5 000 et un capital de 1 000, une baisse du prix de 10 % entraîne une perte de 500 avant coûts.",
+      "Quel pourcentage du capital est perdu ?",
+      [
+        "10 %",
+        "50 %",
+        "5 %"
+      ],
+      1,
+      "500 / 1 000 = 50 %. Cet exemple simplifié n’est pas un modèle de liquidation."
+    ],
+    "risk-correlation": [
+      "Risque global et corrélation",
+      "Plusieurs positions ne peuvent pas être évaluées uniquement selon leur nombre. Les actifs peuvent évoluer ensemble, notamment en période de tension. Les pertes individuelles prévues peuvent être additionnées comme scénario, mais non comme plafond garanti.",
+      "Trois positions ayant chacune un budget de perte de 100 peuvent perdre simultanément 300 ou davantage en cas d’écarts de cotation.",
+      "Trois actifs différents garantissent-ils des risques indépendants ?",
+      [
+        "Oui",
+        "Uniquement à bas prix",
+        "Non"
+      ],
+      2,
+      "Les corrélations évoluent et des facteurs communs peuvent affecter plusieurs actifs."
+    ],
+    "risk-streak": [
+      "Séries de pertes et risque de ruine",
+      "Même une espérance positive peut s’accompagner de séries de pertes. Avec une fraction fixe f du capital courant, n pertes proportionnelles identiques laissent (1−f)^n du capital initial. Ce modèle ne tient pas compte des écarts de cotation ni des commissions.",
+      "Cinq pertes hypothétiques de 2 % laissent 0,98⁵ ≈ 90,39 % du capital initial.",
+      "Quel capital reste-t-il approximativement ?",
+      [
+        "90,39 %",
+        "98 %",
+        "50 %"
+      ],
+      0,
+      "0,98⁵ ≈ 0,9039."
+    ],
+    "risk-plan": [
+      "Plan de risque et scénarios de stress",
+      "Un plan pédagogique consigne l’hypothèse, la perte acceptable, les conditions de sortie, les coûts estimés et les scénarios d’exécution défavorables. Les tests de résistance analysent des mouvements défavorables plus importants sans garantir la sécurité. Les résultats de démonstration ne se transposent pas automatiquement aux transactions réelles.",
+      "Après une entrée à 100, un stop à 95 est exécuté à 90 à la suite d’un écart de cotation : la perte de prix par unité double.",
+      "Que montre ce scénario ?",
+      [
+        "Le stop est toujours exécuté à 95",
+        "La perte réelle peut dépasser la perte prévue",
+        "Le prix doit revenir"
+      ],
+      1,
+      "100 − 90 = 10 au lieu des 5 prévus."
+    ],
+    "capital-allocation": [
+      "Allocation du capital",
+      "Le capital est réparti entre les actifs, les réserves de liquidités et d’autres objectifs. Le poids d’une position correspond à sa valeur divisée par la valeur totale du portefeuille. L’allocation dépend de l’horizon temporel, des obligations et de la capacité à supporter des pertes.",
+      "Dans un portefeuille hypothétique de 10 000 unités, une position de 2 000 représente un poids de 20 %.",
+      "Quel est le poids de la position ?",
+      [
+        "2 %",
+        "20 %",
+        "50 %"
+      ],
+      1,
+      "2 000 / 10 000 × 100 = 20 %."
+    ],
+    "capital-diversification": [
+      "Diversification et concentration",
+      "La diversification répartit l’exposition entre différentes sources de risque. De nombreux actifs du même secteur ne sont pas nécessairement indépendants. La concentration augmente l’influence d’une seule position ; la diversification n’élimine pas les pertes.",
+      "Cinq actifs dépendant d’une même entreprise peuvent toujours représenter une concentration.",
+      "Qu’est-ce qui compte pour la diversification ?",
+      [
+        "Uniquement le nombre de noms",
+        "Uniquement les prix des actifs",
+        "Des sources de risque différentes"
+      ],
+      2,
+      "Des noms différents ne garantissent pas des risques indépendants."
+    ],
+    "capital-compound": [
+      "Intérêts composés",
+      "Le réinvestissement à chaque période modifie la base de calcul de la période suivante. Avec un taux constant r sur n périodes, le résultat est C × (1+r)^n. Il s’agit d’un scénario mathématique, non d’une prévision de rendement ; les taux réels varient.",
+      "1 000 à un taux hypothétique de 10 % par période deviennent 1 210 après deux périodes.",
+      "Quelle est la valeur finale ?",
+      [
+        "1 200",
+        "1 210",
+        "2 000"
+      ],
+      1,
+      "1 000 × 1,1² = 1 210."
+    ],
+    "capital-return": [
+      "Rendement du portefeuille",
+      "Sans apports ni retraits externes, le rendement du portefeuille sur une période est la somme des poids initiaux des actifs multipliés par leurs rendements respectifs. Les flux de trésorerie nécessitent d’autres méthodes de mesure, comme le TWR ou le MWR.",
+      "60 % du portefeuille progressent de 10 % et 40 % baissent de 5 % : le rendement est de 4 %.",
+      "Quel est le rendement de cet exemple ?",
+      [
+        "4 %",
+        "5 %",
+        "15 %"
+      ],
+      0,
+      "0,6 × 10 % + 0,4 × (−5 %) = 4 %."
+    ],
+    "capital-rebalance": [
+      "Rééquilibrage du portefeuille",
+      "Les variations de prix modifient les poids du portefeuille. Le rééquilibrage rétablit l’allocation choisie et peut entraîner des commissions et des coûts fiscaux. Les poids cibles et la fréquence ne sont pas universels.",
+      "L’actif A représente 70 unités sur 100 pour un objectif de 60 %. Hors coûts, il faut réallouer 10 unités.",
+      "Que signifie le rééquilibrage ?",
+      [
+        "Un bénéfice garanti",
+        "Le doublement de chaque position",
+        "Le rétablissement des poids cibles"
+      ],
+      2,
+      "Le rééquilibrage rétablit l’allocation, mais ne garantit pas le rendement."
+    ],
+    "capital-inflation": [
+      "Rendement nominal et réel",
+      "Le rendement nominal mesure la variation du montant, tandis que le rendement réel mesure la variation du pouvoir d’achat. La formule exacte est (1 + rendement nominal) / (1 + inflation) − 1.",
+      "Un rendement nominal de 8 % avec une inflation de 5 % correspond à une croissance réelle d’environ 2,86 %.",
+      "Quel est le rendement réel ?",
+      [
+        "13 %",
+        "Environ 2,86 %",
+        "8 %"
+      ],
+      1,
+      "1,08 / 1,05 − 1 ≈ 0,02857."
+    ],
+    "capital-reserve": [
+      "Réserves et préservation du capital",
+      "Les réserves aident à honorer les obligations sans devoir vendre des actifs à un moment défavorable. La liquidité, l’horizon temporel et les pertes potentielles sont évalués séparément. L’argent destiné aux dépenses essentielles et le capital pédagogique ont des objectifs différents.",
+      "Un paiement futur de 1 000 avec des réserves disponibles de 600 laisse un déficit de 400.",
+      "Que montre cet exemple ?",
+      [
+        "Un déficit de liquidités de 400",
+        "Une perte garantie de 600",
+        "Un gain de 1 000"
+      ],
+      0,
+      "1 000 − 600 = 400 : déficit de liquidités."
+    ],
+    "capital-benchmark": [
+      "Performance et indices de référence",
+      "La comparaison avec un indice de référence approprié exige des périodes, des devises et des coûts comparables, ainsi que la prise en compte des différences de risque. Un gain absolu ne démontre pas l’efficacité du capital. Les évaluations à court terme sont peu fiables.",
+      "Un portefeuille hypothétique progresse de 6 % et l’indice de référence de 4 % : l’écart est de 2 points de pourcentage avant ajustement du risque.",
+      "Quel est l’écart ?",
+      [
+        "2 points de pourcentage",
+        "50 points de pourcentage",
+        "10 %"
+      ],
+      0,
+      "6 % − 4 % = 2 points de pourcentage."
+    ],
+    "psych-fomo": [
+      "FOMO — peur de manquer une occasion",
+      "Le FOMO apparaît lorsque la hausse des prix ou les résultats d’autres personnes suscitent un sentiment d’urgence. Les décisions émotionnelles peuvent remplacer les critères fixés à l’avance. Une occasion manquée n’est pas une perte.",
+      "Le prix monte brusquement, mais les critères de l’hypothèse pédagogique ne sont pas satisfaits. La hausse seule ne confirme pas l’hypothèse.",
+      "Qu’est-ce qu’une transaction manquée ?",
+      [
+        "Une perte inévitable",
+        "Une occasion non saisie, et non une perte effective",
+        "La nécessité d’entrer immédiatement"
+      ],
+      1,
+      "L’absence de transaction n’entraîne pas de perte de négociation."
+    ],
+    "psych-loss": [
+      "Aversion aux pertes",
+      "L’aversion aux pertes est la tendance à ressentir les pertes plus intensément que des gains comparables. Elle peut rendre difficile l’évaluation objective d’informations nouvelles. Le prix d’entrée ne détermine pas à lui seul le prix futur.",
+      "Une hypothèse pédagogique a été invalidée, mais un participant veut attendre le retour à l’ancien prix uniquement parce qu’il ne souhaite pas reconnaître son erreur.",
+      "Quel biais cognitif est illustré ?",
+      [
+        "La diversification",
+        "L’aversion aux pertes",
+        "Le rééquilibrage"
+      ],
+      1,
+      "La réticence à reconnaître une perte peut rendre difficile l’évaluation de l’hypothèse."
+    ],
+    "psych-revenge": [
+      "Trading de revanche (Revenge Trading)",
+      "Le trading de revanche est le désir impulsif de récupérer immédiatement une perte par une nouvelle transaction. Les pertes précédentes n’augmentent pas la probabilité que l’hypothèse suivante soit correcte. Une pause et un examen du processus peuvent aider à séparer les émotions de l’évaluation.",
+      "Après deux pertes simulées, un participant augmente la taille de sa prochaine position uniquement pour récupérer rapidement ses pertes.",
+      "Qu’est-ce qui motive cette décision ?",
+      [
+        "De nouvelles informations vérifiées",
+        "Une figure graphique garantie",
+        "Le désir de récupérer les pertes"
+      ],
+      2,
+      "Les pertes précédentes ne confirment pas à elles seules une nouvelle hypothèse."
+    ],
+    "psych-overconfidence": [
+      "Excès de confiance et hasard",
+      "Une série de gains peut susciter un excès de confiance. Un petit échantillon ne permet pas de distinguer de manière fiable la compétence du hasard. La réussite en mode démonstration ne prouve pas la rentabilité future.",
+      "Trois transactions simulées réussies consécutivement ne démontrent pas la robustesse d’une stratégie.",
+      "Que peut-on déduire de trois résultats ?",
+      [
+        "Uniquement le résultat de ce petit échantillon",
+        "Une réussite garantie",
+        "L’absence de risque"
+      ],
+      0,
+      "L’évaluation de la robustesse exige davantage de données et de tests."
+    ],
+    "psych-confirmation": [
+      "Biais de confirmation",
+      "Le biais de confirmation est la tendance à rechercher et interpréter des éléments en faveur d’une conviction existante. Une évaluation objective tient également compte des conditions susceptibles d’invalider l’hypothèse.",
+      "Un retournement possible a été identifié, mais certaines données le contredisent. Ignorer ces données rend l’évaluation partiale.",
+      "Qu’est-ce qui aide à vérifier une hypothèse ?",
+      [
+        "Rechercher uniquement les confirmations",
+        "Rechercher les éléments favorables et contradictoires",
+        "Ignorer les contradictions"
+      ],
+      1,
+      "Les éléments contradictoires sont également importants pour évaluer une hypothèse."
+    ],
+    "psych-anchoring": [
+      "Effet d’ancrage",
+      "L’effet d’ancrage désigne une dépendance excessive au premier chiffre ou à la première estimation observés. Un ancien sommet, un prix d’entrée ou une prévision peuvent devenir des repères psychologiques malgré l’évolution des conditions.",
+      "Un actif valait auparavant 100. Son prix actuel de 50 ne représente pas automatiquement une occasion.",
+      "Que démontre un ancien sommet ?",
+      [
+        "Le retour obligatoire du prix",
+        "Une sous-évaluation garantie",
+        "Uniquement un fait historique"
+      ],
+      2,
+      "Un prix historique ne garantit pas la valeur future."
+    ],
+    "psych-recency": [
+      "Biais de récence",
+      "Le biais de récence accorde une importance excessive aux événements récents par rapport à des informations plus larges. Quelques chandeliers haussiers ne garantissent pas la poursuite de la hausse. L’échelle et le contexte sont importants.",
+      "Après trois chandeliers verts, un participant considère la poursuite de la hausse comme inévitable.",
+      "En quoi consiste l’erreur ?",
+      [
+        "L’utilisation de l’OHLC",
+        "La surestimation des observations récentes",
+        "Le calcul du volume"
+      ],
+      1,
+      "Une courte succession de résultats ne garantit pas le suivant."
+    ],
+    "psych-herd": [
+      "Comportement moutonnier et pression sociale",
+      "La validation sociale peut inciter à imiter les autres sans évaluation indépendante. La popularité ne prouve pas la vérité. Il faut distinguer les observations, les hypothèses et les affirmations publicitaires.",
+      "De nombreuses personnes dans un chat promettent des bénéfices garantis. Le nombre de messages ne constitue pas une preuve de marché.",
+      "Que démontre la popularité d’une promesse ?",
+      [
+        "Des rendements garantis",
+        "L’exactitude de la prévision",
+        "Uniquement la diffusion de cette conviction"
+      ],
+      2,
+      "La popularité et la crédibilité sont deux notions différentes."
+    ],
+    "psych-overtrade": [
+      "Suractivité de trading et fatigue",
+      "Le surtrading désigne une activité de négociation excessive par rapport à un processus défini à l’avance. Des transactions fréquentes augmentent les coûts totaux, et la fatigue peut nuire à l’attention. L’absence de scénario approprié est acceptable.",
+      "Dix transactions supplémentaires facturées chacune 2 unités génèrent 20 unités de coûts, hors autres dépenses.",
+      "Quel est le montant des commissions supplémentaires ?",
+      [
+        "20",
+        "2",
+        "200"
+      ],
+      0,
+      "10 × 2 = 20. La fréquence seule ne démontre pas la qualité."
+    ],
+    "psych-process": [
+      "Discipline et évaluation du processus",
+      "La qualité d’une décision et son résultat aléatoire sont deux choses différentes. Une décision simulée bien fondée peut entraîner une perte, et une décision mal fondée un gain. L’examen du processus porte sur le respect des règles, les coûts et la qualité des données.",
+      "Un participant enfreint le plan pédagogique, mais obtient un gain. Un seul résultat ne valide pas le processus.",
+      "Que montre le gain dans ce cas ?",
+      [
+        "Enfreindre les règles est toujours bénéfique",
+        "Le résultat observé, et non une preuve de la qualité de la décision",
+        "L’absence de risque"
+      ],
+      1,
+      "Un seul résultat ne remplace pas l’évaluation du processus."
+    ],
+    "fund-macro": [
+      "Macroéconomie et PIB",
+      "Le produit intérieur brut (PIB) mesure la valeur des biens et services finaux produits dans une économie pendant une période donnée. Le PIB réel tient compte de l’évolution des prix. Les marchés réagissent aux écarts par rapport aux attentes, et pas uniquement aux chiffres publiés.",
+      "Le PIB réel passe de 100 à 103 unités hypothétiques.",
+      "Quelle est la croissance réelle ?",
+      [
+        "3 %",
+        "103 %",
+        "0,3 %"
+      ],
+      0,
+      "(103/100 − 1) × 100 = 3 %."
+    ],
+    "fund-inflation": [
+      "Inflation et indices des prix",
+      "L’inflation est la hausse du niveau général des prix. Un indice des prix à la consommation suit l’évolution du coût d’un panier de biens et services. Une baisse du taux d’inflation ne signifie pas une baisse des prix.",
+      "L’indice passe de 120 à 126 en un an.",
+      "Quelle est l’inflation annuelle ?",
+      [
+        "6 %",
+        "5 %",
+        "26 %"
+      ],
+      1,
+      "(126/120 − 1) × 100 = 5 %."
+    ],
+    "fund-rates": [
+      "Taux d’intérêt et banques centrales",
+      "La politique monétaire influence les coûts de financement, la demande et la valorisation des actifs. Toutes choses égales par ailleurs, un rendement exigé plus élevé réduit la valeur actuelle des paiements futurs fixes. La réaction des marchés dépend aussi des attentes.",
+      "Un paiement de 110 dans un an vaut aujourd’hui 100 avec un taux d’actualisation de 10 %.",
+      "Que devient la valeur actuelle si le taux d’actualisation augmente ?",
+      [
+        "Elle augmente toujours",
+        "Elle reste inchangée",
+        "Elle baisse, toutes choses égales par ailleurs"
+      ],
+      2,
+      "Valeur actuelle = paiement futur / (1 + taux)."
+    ],
+    "fund-news": [
+      "Calendrier économique et attentes",
+      "Les publications concernant l’emploi, l’inflation, le PIB et les décisions des banques centrales peuvent modifier les attentes. La période de référence, l’heure de publication, les révisions des données et les écarts par rapport au consensus sont importants. Le sens de la réaction n’est pas garanti.",
+      "Une inflation de 3 % était attendue, mais le chiffre publié est de 4 %.",
+      "Quel est l’écart par rapport aux attentes ?",
+      [
+        "1 point de pourcentage",
+        "4 points de pourcentage",
+        "7 %"
+      ],
+      0,
+      "4 % − 3 % = 1 point de pourcentage."
+    ],
+    "fund-statements": [
+      "Trois états financiers",
+      "Le bilan présente les actifs, les passifs et les capitaux propres à une date donnée. Le compte de résultat présente les produits et les charges d’une période. Le tableau des flux de trésorerie montre les mouvements de trésorerie. Le bénéfice et les flux de trésorerie sont différents.",
+      "Actifs : 500 ; passifs : 300.",
+      "Quel est le montant des capitaux propres ?",
+      [
+        "800",
+        "200",
+        "300"
+      ],
+      1,
+      "Actifs moins passifs = 200."
+    ],
+    "fund-margin": [
+      "Chiffre d’affaires, bénéfice et marges",
+      "Le chiffre d’affaires reflète les produits des ventes comptabilisés, tandis que le bénéfice net est le résultat après les charges et les impôts comptabilisés. La marge nette est le bénéfice net divisé par le chiffre d’affaires. Les comparaisons exigent des périodes et des règles comptables comparables.",
+      "Chiffre d’affaires : 1 000 ; bénéfice net : 80.",
+      "Quelle est la marge nette ?",
+      [
+        "80 %",
+        "0,8 %",
+        "8 %"
+      ],
+      2,
+      "80 / 1 000 × 100 = 8 %."
+    ],
+    "fund-cashflow": [
+      "Flux de trésorerie et endettement",
+      "Le flux de trésorerie d’exploitation reflète les mouvements de trésorerie liés à l’activité opérationnelle. Le flux de trésorerie disponible simplifié correspond au flux d’exploitation moins les dépenses d’investissement. L’analyse de la dette tient compte des échéances, des taux d’intérêt et de la capacité à assurer le service de la dette.",
+      "Flux de trésorerie d’exploitation : 120 ; dépenses d’investissement : 50.",
+      "Quel est le FCF simplifié ?",
+      [
+        "70",
+        "170",
+        "50"
+      ],
+      0,
+      "120 − 50 = 70."
+    ],
+    "fund-valuation": [
+      "Capitalisation boursière et PER (P/E)",
+      "La capitalisation boursière des actions est le cours de l’action multiplié par le nombre d’actions en circulation. Le PER divise la capitalisation par le bénéfice attribuable aux actionnaires ordinaires sur une période comparable. Si le bénéfice est nul ou négatif, le PER est généralement peu pertinent. Un PER faible ne prouve pas une sous-évaluation.",
+      "Cours : 20 ; 100 actions ; bénéfice annuel : 200.",
+      "Quel est le PER ?",
+      [
+        "2",
+        "10",
+        "100"
+      ],
+      1,
+      "20 × 100 / 200 = 10."
+    ],
+    "fund-dcf": [
+      "Actualisation et valorisation",
+      "La méthode DCF estime la valeur actuelle des flux de trésorerie futurs attendus à l’aide d’un taux d’actualisation. Le résultat est sensible aux hypothèses de croissance, de risque et de valeur terminale. Elle ne détermine pas un unique prix de marché correct.",
+      "Paiement hypothétique de 121 dans deux ans, taux d’actualisation annuel de 10 %.",
+      "Quelle est la valeur actuelle ?",
+      [
+        "121",
+        "110",
+        "100"
+      ],
+      2,
+      "121 / 1,1² = 100."
+    ],
+    "fund-tokenomics": [
+      "Tokenomics et offre de jetons",
+      "La tokenomics étudie l’émission, la distribution, l’utilité, les incitations et le déblocage des jetons. La capitalisation en circulation est le prix × l’offre en circulation. La FDV est une valorisation hypothétique de l’offre totale au prix actuel, et non une prévision d’entrées de capitaux. Les SP et MV internes ne sont pas des actifs monétaires.",
+      "Un jeton hypothétique coûte 2 ; 100 sont en circulation et l’offre maximale est de 500.",
+      "Quelle est la capitalisation en circulation ?",
+      [
+        "200",
+        "1 000",
+        "500"
+      ],
+      0,
+      "2 × 100 = 200 ; FDV selon l’offre maximale = 1 000."
+    ],
+    "fund-dilution": [
+      "Dilution et déblocage des jetons",
+      "L’augmentation du nombre d’unités peut réduire la part d’un détenteur existant s’il n’en achète pas davantage. Le déblocage n’implique pas nécessairement une vente immédiate, et une variation de l’offre ne détermine pas automatiquement le prix. Il faut vérifier le calendrier et les conditions d’émission.",
+      "Un détenteur possède 10 unités sur 100. Cent unités supplémentaires sont émises ; sa quantité reste inchangée.",
+      "Quelle est sa nouvelle part ?",
+      [
+        "10 %",
+        "5 %",
+        "20 %"
+      ],
+      1,
+      "10 / 200 × 100 = 5 %."
+    ],
+    "fund-research": [
+      "Sources et hypothèses fondamentales",
+      "Les sources primaires comprennent les rapports des émetteurs, les statistiques officielles et les documents des autorités de régulation. Vérifie la date, la période de référence, la devise, la méthode, les conflits d’intérêts et les éléments contradictoires. L’analyse fondamentale et l’analyse technique sont des méthodes différentes ; aucune ne garantit les résultats.",
+      "Une hausse des bénéfices est promise sur les réseaux sociaux, mais les rapports ne la confirment pas.",
+      "Quel élément constitue un fait vérifiable ?",
+      [
+        "La promesse de l’auteur",
+        "La popularité de la publication",
+        "Les données publiées pour une période déterminée"
+      ],
+      2,
+      "Les données primaires permettent de vérifier les affirmations ; les prévisions restent des hypothèses."
+    ],
+    "crypto-ledger": [
+      "Cryptomonnaies et blockchain",
+      "Une cryptomonnaie est un actif numérique dont les règles de transfert sont définies par un protocole de réseau. Une blockchain est un registre de blocs de données interconnectés dont des copies peuvent être conservées par des nœuds indépendants. Tous les actifs numériques ne sont pas décentralisés.",
+      "Les nœuds vérifient un transfert conformément aux règles du réseau.",
+      "Qu’est-ce qu’une blockchain ?",
+      [
+        "Un mot de passe de plateforme d’échange",
+        "Un registre de données interconnectées",
+        "Une garantie de hausse des prix"
+      ],
+      1,
+      "Une blockchain conserve des informations, et non des promesses de rendement."
+    ],
+    "crypto-bitcoin": [
+      "Bitcoin, hachage cryptographique et confirmations",
+      "Bitcoin utilise des empreintes cryptographiques pour relier les blocs et des signatures numériques pour autoriser la dépense de fonds. Les nœuds vérifient les règles ; les mineurs créent des blocs avec une preuve de travail. Les confirmations réduisent le risque de réorganisation, sans offrir de garantie absolue.",
+      "Une transaction incluse dans un bloc reçoit sa première confirmation.",
+      "Que démontre une signature numérique ?",
+      [
+        "Une autorisation avec la clé correspondante",
+        "L’identité figurant sur le passeport",
+        "Un bénéfice garanti"
+      ],
+      0,
+      "La signature démontre le contrôle de la clé correspondante, et non l’identité personnelle."
+    ],
+    "crypto-consensus": [
+      "Consensus : Proof of Work et Proof of Stake",
+      "La PoW utilise du travail de calcul ; la PoS utilise l’engagement économique des validateurs et les règles du protocole. Les ressources, les risques et la finalité des transactions diffèrent. Le staking peut entraîner des périodes de blocage, des variations de prix et des pénalités.",
+      "Bitcoin utilise la PoW ; Ethereum utilise la PoS.",
+      "Que signifie PoS ?",
+      [
+        "Des intérêts garantis",
+        "La preuve de travail",
+        "Proof of Stake (preuve d’enjeu)"
+      ],
+      2,
+      "La preuve d’enjeu utilise un engagement économique et des règles de consensus."
+    ],
+    "crypto-coins": [
+      "Monnaies, jetons et contrats intelligents",
+      "Une monnaie native appartient au protocole du réseau. Un jeton peut être émis par un contrat intelligent sur un réseau existant. Les contrats intelligents sont des programmes dotés de règles d’exécution ; les erreurs de code et les droits des administrateurs créent des risques.",
+      "ETH est l’actif natif d’Ethereum ; ERC-20 est une norme pour les jetons fongibles.",
+      "Qu’est-ce qu’un contrat intelligent ?",
+      [
+        "Un programme doté de règles d’exécution",
+        "Un dépôt bancaire",
+        "Une assurance contre les pertes"
+      ],
+      0,
+      "Le code exécute des règles, mais ne garantit pas leur sécurité."
+    ],
+    "crypto-wallet": [
+      "Portefeuille, adresse et clé privée",
+      "Un portefeuille gère des clés plutôt que de stocker des monnaies sous forme de fichiers. Une adresse publique sert à recevoir des fonds ; une clé privée autorise les signatures. Une phrase de récupération permet de restaurer les clés dans de nombreux portefeuilles. Ne la communique jamais à autrui.",
+      "Une personne se présentant comme membre du support demande la phrase de récupération. Cette demande est dangereuse.",
+      "Que ne faut-il communiquer à personne, même au support ?",
+      [
+        "L’adresse publique de réception",
+        "La clé privée ou la phrase de récupération",
+        "Le nom du réseau"
+      ],
+      1,
+      "Quiconque détient les clés secrètes peut contrôler les fonds."
+    ],
+    "crypto-custody": [
+      "Conservation par un tiers et autoconservation",
+      "En autoconservation, l’utilisateur est responsable des clés et des sauvegardes. En conservation par un tiers, un intermédiaire gère les clés, ce qui ajoute des risques de piratage, d’insolvabilité ou de blocage. Les portefeuilles matériels réduisent certains risques, mais n’empêchent pas toutes les erreurs.",
+      "Un solde sur une plateforme d’échange ne signifie pas que l’utilisateur contrôle les clés privées de cette plateforme.",
+      "Quel risque supplémentaire apparaît en conservation par un tiers ?",
+      [
+        "Un remboursement garanti",
+        "L’absence de risque",
+        "Le risque lié à l’intermédiaire"
+      ],
+      2,
+      "L’accès dépend de l’intermédiaire."
+    ],
+    "crypto-transfer": [
+      "Réseaux, frais et transferts",
+      "Un même symbole peut exister sur différents réseaux. L’adresse, le réseau, l’actif et, le cas échéant, le memo/tag doivent correspondre aux données du destinataire. Les frais dépendent des règles du protocole et de la congestion du réseau. Les transferts erronés sont souvent irréversibles.",
+      "Des noms de jetons identiques ne signifient pas que les réseaux sont compatibles.",
+      "Que faut-il vérifier avant un transfert ?",
+      [
+        "Uniquement le prix",
+        "Le réseau, l’adresse, l’actif et les informations nécessaires",
+        "Uniquement le logo"
+      ],
+      1,
+      "Toutes les données du transfert doivent correspondre ; les erreurs peuvent être irréversibles."
+    ],
+    "crypto-stable": [
+      "Stablecoins et perte de parité",
+      "Un stablecoin vise à maintenir un prix par rapport à une valeur de référence. Les mécanismes peuvent inclure des réserves, des garanties et des règles algorithmiques. Une perte de parité ainsi que des problèmes de remboursement, de liquidité ou de contrepartie sont possibles.",
+      "Un jeton hypothétique dont la valeur cible est de 1 s’échange à 0,90.",
+      "Que s’est-il passé ?",
+      [
+        "Un écart de 10 % par rapport à la valeur de référence",
+        "Un rendement garanti de 10 %",
+        "Le prix ne peut pas changer"
+      ],
+      0,
+      "Le prix s’est écarté de 10 % ; la parité n’est pas une garantie."
+    ],
+    "crypto-exchange": [
+      "CEX, DEX et marchés au comptant",
+      "Une plateforme d’échange centralisée (CEX) gère généralement les comptes et les ordres. Une plateforme décentralisée (DEX) utilise un protocole et des contrats intelligents. Le marché au comptant (spot) concerne l’échange de l’actif lui-même, contrairement aux produits dérivés. Les coûts, la liquidité et les risques diffèrent.",
+      "Un échange sur une DEX peut s’effectuer au moyen d’un pool de liquidité.",
+      "Qu’est-ce qui caractérise une DEX ?",
+      [
+        "Des frais toujours nuls",
+        "Un prix toujours garanti",
+        "Une exécution par un protocole décentralisé"
+      ],
+      2,
+      "Une DEX utilise un protocole ; les risques liés à l’exécution et au code subsistent."
+    ],
+    "crypto-defi": [
+      "DeFi, pools de liquidité et rendements",
+      "La DeFi regroupe des applications financières fondées sur la blockchain, comme l’échange et le prêt. Les fournisseurs de liquidité sont exposés aux changements de composition des pools, aux risques des contrats et aux pertes par rapport à la simple détention des actifs. L’APY est un rendement annuel estimé avec capitalisation, non un taux garanti.",
+      "Un APY élevé annoncé dans une publicité peut dépendre d’incitations temporaires.",
+      "Que signifie un APY élevé ?",
+      [
+        "Des paiements garantis",
+        "Un rendement annuel estimé selon certaines hypothèses",
+        "L’absence de risque"
+      ],
+      1,
+      "Les estimations dépendent des taux et des conditions ; les résultats réels peuvent différer."
+    ],
+    "crypto-explorer": [
+      "Explorateurs de blocs et transparence",
+      "Les explorateurs affichent les enregistrements accessibles du réseau, notamment les transactions, les blocs, les statuts et les adresses. L’empreinte d’une transaction est un identifiant, non une clé secrète. Les réseaux publics sont souvent pseudonymes, mais l’activité des adresses peut être reliée à des personnes. Un explorateur ne prouve pas la fiabilité d’un projet.",
+      "Une empreinte permet de retrouver une transaction sur le réseau correspondant.",
+      "Que permet l’empreinte d’une transaction ?",
+      [
+        "Retrouver les données accessibles de la transaction",
+        "Révéler la clé privée",
+        "Prévoir les prix futurs"
+      ],
+      0,
+      "L’empreinte identifie un enregistrement, et non une clé secrète."
+    ],
+    "crypto-security": [
+      "Fraudes et sécurité numérique",
+      "Les menaces courantes comprennent l’hameçonnage, les fausses applications, les promesses de rendements garantis, les faux services d’assistance et les autorisations dangereuses de contrats intelligents. Vérifie les sources officielles, ne saisis jamais de phrase secrète sur un site inconnu et ne signe pas de transaction incomprise. Étudier à l’académie ne nécessite ni portefeuille réel ni dépôt.",
+      "Un site inconnu promet de doubler les fonds après connexion du portefeuille.",
+      "Quel est le signal d’alerte ?",
+      [
+        "Un texte pédagogique",
+        "L’absence de dépôt obligatoire",
+        "Un doublement garanti sur un site inconnu"
+      ],
+      2,
+      "Les rendements garantis et les demandes d’accès au portefeuille sont de sérieux signaux d’alerte."
+    ]
+  },
+  "ui": {
+    "ui": [
+      "Light of the Sun Crypto Academy",
+      "Module 2 · Fondamentaux des marchés financiers",
+      "Cours d’introduction gratuit · 12 leçons",
+      "Terminé",
+      "Leçon",
+      "Exemple",
+      "Teste tes connaissances",
+      "Correct !",
+      "Réessaie.",
+      "Précédent",
+      "Suivant",
+      "Toutes les leçons sont terminées !",
+      "La progression est enregistrée dans le compte. Aucun SP n’est attribué.",
+      "Le cours est disponible en français."
+    ],
+    "extra": [
+      "Module pédagogique",
+      "Module 3 · Gestion du risque",
+      "Cours gratuit",
+      "Calculateur pédagogique · achat sans levier",
+      "Capital hypothétique",
+      "Budget de risque, %",
+      "Prix d’entrée",
+      "Stop",
+      "Objectif",
+      "Coût d’entrée par unité",
+      "Coût de sortie par unité",
+      "Budget de perte",
+      "Unités entières",
+      "Perte prévue",
+      "Résultat potentiel",
+      "Gain / risque",
+      "Capital mobilisé",
+      "Saisis des valeurs valides : stop inférieur à l’entrée, objectif supérieur à l’entrée.",
+      "Calcul hypothétique : un stop ne garantit pas le prix d’exécution. Il ne s’agit pas d’une recommandation de trading.",
+      "Baisse du capital, %",
+      "Hausse nécessaire pour récupérer",
+      "La baisse doit être comprise entre 0 % inclus et 100 % exclu."
+    ],
+    "capitalWords": [
+      "Module 4 · Gestion du capital",
+      "Ouvrir le cours",
+      "Fermer le cours",
+      "Intérêts composés · scénario hypothétique",
+      "Capital initial",
+      "Taux par période, %",
+      "Nombre de périodes",
+      "Valeur finale",
+      "Variation du capital",
+      "Rendement nominal, %",
+      "Inflation, %",
+      "Rendement réel",
+      "Poids de l’actif A, %",
+      "Rendement A, %",
+      "Rendement B, %",
+      "Rendement du portefeuille",
+      "Vérifie les valeurs saisies",
+      "Les calculs pédagogiques ne constituent pas des prévisions de rendement.",
+      "Canal Telegram officiel"
+    ],
+    "psychWords": [
+      "Module 5 · Psychologie du trading",
+      "Liste de contrôle des décisions pédagogiques",
+      "Je peux expliquer l’hypothèse et ses critères de vérification.",
+      "J’ai pris en compte les éléments qui contredisent mon hypothèse.",
+      "Je comprends les pertes et les coûts possibles.",
+      "Je n’essaie pas de récupérer mes pertes ni de copier les transactions des autres.",
+      "Je peux renoncer à une transaction sans sentiment d’urgence.",
+      "Je suis concentré et n’agis pas sous l’effet de la fatigue.",
+      "Vérifié",
+      "Tous les points ont été vérifiés. Ceci n’est ni un signal de trading ni une garantie.",
+      "Les points non cochés justifient de réexaminer le scénario pédagogique.",
+      "Réinitialiser la liste"
+    ],
+    "fundWords": [
+      "Module 6 · Analyse fondamentale",
+      "Valorisation pédagogique d’une entreprise",
+      "Cours de l’action",
+      "Nombre d’actions en circulation",
+      "Bénéfice net annuel attribuable aux actionnaires ordinaires",
+      "Chiffre d’affaires annuel",
+      "Capitalisation boursière",
+      "PER (P/E)",
+      "Marge nette, %",
+      "Tokenomics · jeton hypothétique",
+      "Prix du jeton",
+      "Offre en circulation",
+      "Offre maximale",
+      "Capitalisation en circulation",
+      "FDV",
+      "Part en circulation, %",
+      "Actualisation",
+      "Paiement futur",
+      "Taux par période, %",
+      "Nombre de périodes",
+      "Valeur actuelle",
+      "Aucune valeur valide",
+      "Les calculs hypothétiques ne sont ni des valorisations d’actifs réels ni des recommandations."
+    ],
+    "cryptoWords": [
+      "Module 1 · Fondamentaux des cryptomonnaies",
+      "Ressources complémentaires",
+      "Comment fonctionne Bitcoin",
+      "Sécurité d’Ethereum",
+      "Alertes sur les fraudes liées aux cryptomonnaies"
+    ],
+    "progressWords": [
+      "La progression est enregistrée dans le compte. La progression des visiteurs reste dans ce navigateur. Pour obtenir un certificat, réponds aux questions après connexion.",
+      "Synchronisation…",
+      "Échec de la synchronisation. Réessaie",
+      "Enregistré dans le compte",
+      "Progression du visiteur"
+    ],
+    "exam": [
+      "Examen final",
+      "Termine les 64 leçons pour débloquer l’examen.",
+      "Commencer l’examen",
+      "Question",
+      "Précédent",
+      "Suivant",
+      "Saisis ton prénom et ton nom exactement comme ils doivent apparaître sur le certificat.",
+      "Prénom et nom",
+      "Soumettre pour évaluation",
+      "Connecte-toi pour passer l’examen et recevoir le certificat.",
+      "Examen non réussi",
+      "Examen réussi",
+      "Certificat de fin de cours",
+      "Enregistrer / imprimer le PDF",
+      "Repasser l’examen",
+      "Chargement…",
+      "Échec de la connexion au serveur. Réessaie.",
+      "64 questions · seuil de réussite 52/64 · gratuit · sans limite de temps. Examen pédagogique avec accès aux ressources, et non accréditation supervisée.",
+      "Réponses correctes",
+      "Le certificat a déjà été délivré",
+      "Numéro du certificat",
+      "Date de délivrance",
+      "Certificat interne de l’académie, et non licence professionnelle ou accréditation. Le nom est fourni par l’apprenant.",
+      "Vérifie ton prénom et ton nom avant la délivrance : ils seront enregistrés sur le certificat.",
+      "Réponse enregistrée",
+      "Fermer l’examen"
+    ]
+  }
+}
