@@ -158,4 +158,33 @@ for(let k=0;k<200;k++){
 }
 console.log('Latest random fixture scored IDs: '+scoredIds.size);
 
+
+const source=fs.readFileSync(path.join(__dirname,'..','sunmarket-patterns.js'),'utf8');
+const fitSource=source.slice(source.indexOf('function patternFit'),source.indexOf('// Repeated swing levels'));
+for(const id of Object.keys(engine.catalog))check(fitSource.includes("'"+id+"'"),'explicit metric family '+id);
+let gapSeed=527;
+const gapRandom=()=>((gapSeed=(Math.imul(gapSeed,1664525)+1013904223)>>>0)/4294967296);
+const allSeen=new Set();
+for(let k=0;k<1000;k++){
+ let price=100;
+ const candles=Array.from({length:60},(_,i)=>{const o=price+(gapRandom()-.5)*(k%2?8:1),c=o+(gapRandom()-.5)*8,h=Math.max(o,c)+gapRandom()*2,l=Math.min(o,c)-gapRandom()*2;price=c;return {time:i*ms,o,h,l,c};});
+ const found=engine.scan(candles,ms,now);
+ for(const p of found)if(p.fit)allSeen.add(p.id);
+ check(found.every(p=>p.fit&&Number.isInteger(p.fit.score)&&p.fit.score>=0&&p.fit.score<=100&&Object.values(p.fit.metrics).every(v=>Number.isInteger(v)&&v>=0&&v<=100)),'every detected formation has bounded metrics '+k);
+}
+const island=[{time:0,o:100,c:101,h:102,l:99},{time:ms,o:110,c:111,h:112,l:109},{time:2*ms,o:101,c:100,h:102,l:99}];
+check(engine.scan(island,ms,now).some(p=>p.id==='islandtop'&&p.fit?.metrics.gap>0),'island top metric');
+const islandMirror=island.map(c=>({...c,o:220-c.o,c:220-c.c,h:220-c.l,l:220-c.h}));
+check(engine.scan(islandMirror,ms,now).some(p=>p.id==='islandbottom'&&p.fit?.metrics.gap>0),'island bottom metric');
+const kick=[{time:0,o:110,c:100,h:110,l:100},{time:ms,o:115,c:125,h:125,l:115}];
+const kickMirror=kick.map(c=>({...c,o:240-c.o,c:240-c.c,h:240-c.l,l:240-c.h}));
+for(const [series,id] of [[kick,'kickb'],[kickMirror,'kicks']]){
+ const found=engine.scan(series,ms,now);
+ check(found.some(p=>p.id===id&&p.fit?.metrics.gap>0),'kicking metric '+id);
+ check(found.some(p=>p.id==='kicklen'&&p.fit),'kicking length metric '+id);
+ for(const p of found)if(p.fit)allSeen.add(p.id);
+}
+console.log('Final score IDs exercised by gap fixtures and kicking cases: '+allSeen.size);
+console.log('Not exercised by these fixtures: '+Object.keys(engine.catalog).filter(id=>!allSeen.has(id)).join(', '));
+
 console.log('PASS: '+checks+' scanner integrity checks');
