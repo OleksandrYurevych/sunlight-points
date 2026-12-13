@@ -134,4 +134,28 @@ for(let k=0;k<200;k++){
 }
 console.log('New random fixture scored IDs: '+moreCovered.size);
 
+
+const observations=(id,n,wins,interval=ms)=>Array.from({length:n},(_,i)=>({id,intervalMs:interval,confirmed:true,breakout:{direction:'up'},live:true,outcome:{status:i<wins?'aligned':'opposed'}}));
+const sample=[...observations('dt',20,16),...observations('db',2,2),...observations('hs',100,80),...observations('ihs',25,0),...observations('dt',10,10,ms*5),{id:'dt',intervalMs:ms,live:false,confirmed:true,breakout:{direction:'up'},outcome:{status:'aligned'}}];
+const rank=engine.modelStats(sample,ms),model=id=>rank.find(v=>v.id===id);
+check(rank.length===141&&new Set(rank.map(v=>v.id)).size===141,'all models included');
+check(model('dt').evaluated===20&&model('dt').detected===21,'only eligible observations counted');
+check(model('db').rate===100&&!model('db').ranked,'small sample excluded from ranking');
+check(rank[0].id==='hs'&&model('hs').lower>model('dt').lower,'larger sample wins equal rate');
+check(model('ihs').ranked&&model('ihs').lower===0,'zero aligned lower bound');
+check(model('doji').rate===null&&model('doji').lower===null,'no fabricated empty statistics');
+check(engine.modelStats(sample,ms*5).find(v=>v.id==='dt').evaluated===10,'isolated timeframe');
+check(engine.modelStats(sample,ms,101).every(v=>!v.ranked),'minimum sample configurable');
+const gapBars=[{time:0,o:100,c:101,h:102,l:99},{time:ms,o:105,c:106,h:107,l:104}];
+check(engine.scan(gapBars,ms,now).some(p=>p.id==='gapup'&&p.fit?.metrics.gap>0),'gap-up metric');
+const reflected=gapBars.map(c=>({...c,o:210-c.o,c:210-c.c,h:210-c.l,l:210-c.h}));
+check(engine.scan(reflected,ms,now).some(p=>p.id==='gapdn'&&p.fit?.metrics.gap>0),'gap-down metric');
+const scoredIds=new Set();
+for(let k=0;k<200;k++){
+ const found=engine.scan(bars(60),ms,now);
+ for(const p of found)if(p.fit)scoredIds.add(p.id);
+ check(found.every(p=>p.fit===null||(Number.isInteger(p.fit.score)&&p.fit.score>=0&&p.fit.score<=100&&Object.values(p.fit.metrics).every(v=>Number.isInteger(v)&&v>=0&&v<=100))),'additional bounded metrics '+k);
+}
+console.log('Latest random fixture scored IDs: '+scoredIds.size);
+
 console.log('PASS: '+checks+' scanner integrity checks');
