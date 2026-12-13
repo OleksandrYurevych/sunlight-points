@@ -1,0 +1,420 @@
+{
+  "lessons": {
+    "market": [
+      "Ce este o piață?",
+      "Piețele reunesc cumpărătorii și vânzătorii. O tranzacție are loc atunci când condițiile lor coincid. Acțiunile reprezintă participații la capital, obligațiunile reprezintă datorii, iar perechile valutare compară două monede. SP și MV din SunPoint Markets sunt unități educaționale interne, nu active monetare.",
+      "O cotație de 4 SP/MV înseamnă 4 SP pentru un MV. Cumpărarea a 3 MV costă 12 SP înainte de comisioane.",
+      "Ce înseamnă 4 SP/MV?",
+      [
+        "4 SP pentru un MV",
+        "4 MV pentru un SP",
+        "Randament garantat de 4%"
+      ],
+      0,
+      "Cotația exprimă prețul unei unități de bază în unități ale monedei de cotare."
+    ],
+    "orders": [
+      "Ordine și executarea lor",
+      "Un ordin la piață urmărește executarea imediată la prețurile disponibile, fără a garanta prețul. Un ordin limită stabilește prețul maxim de cumpărare sau minim de vânzare; executarea nu este garantată. Un ordin stop se activează la atingerea nivelului de declanșare, iar executarea depinde de tipul ordinului.",
+      "O limită de cumpărare de 10 nu permite cumpărarea la 11, dar la 10 este posibil să nu existe vânzători.",
+      "Ce limitează un ordin limită de cumpărare?",
+      [
+        "Timpul de executare",
+        "Prețul maxim de cumpărare",
+        "Profitul viitor"
+      ],
+      1,
+      "Limita stabilește prețul acceptabil, dar nu garantează executarea."
+    ],
+    "liquidity": [
+      "Lichiditate, spread și derapaj de preț",
+      "Lichiditatea este posibilitatea de a tranzacționa un activ fără a-i influența semnificativ prețul. Bid este cea mai bună ofertă disponibilă de cumpărare, iar Ask cea mai bună ofertă de vânzare. Spread-ul este diferența Ask minus Bid. Derapajul de preț (slippage) este diferența dintre prețul așteptat și cel efectiv de executare.",
+      "Bid 9,90 și Ask 10,10 înseamnă un spread de 0,20. Un ordin mare poate fi executat la mai multe prețuri.",
+      "Care este spread-ul dintre 9,90 și 10,10?",
+      [
+        "0,20",
+        "20",
+        "10"
+      ],
+      0,
+      "Spread = Ask − Bid = 0,20."
+    ],
+    "ohlc": [
+      "Lumânări japoneze: OHLC",
+      "O lumânare arată patru prețuri ale unui interval: O — deschidere, H — maxim, L — minim, C — închidere. Corpul unește prețurile de deschidere și închidere, iar umbrele arată extremele. Dacă C este peste O, lumânarea este ascendentă; dacă este sub O, este descendentă. Culorile depind de setări.",
+      "O=100, H=112, L=96, C=108: corp 8, umbră superioară 4, umbră inferioară 4.",
+      "Care preț este maximul?",
+      [
+        "108",
+        "100",
+        "112"
+      ],
+      2,
+      "H este cel mai mare preț din interval."
+    ],
+    "timeframes": [
+      "Intervale de timp și închiderea lumânării",
+      "Intervalul temporal stabilește durata unei lumânări: 1m înseamnă un minut, iar 1h o oră. Intervalele mai mari agregă tranzacțiile și ascund o parte dintre mișcările mai mici. O lumânare neînchisă își poate schimba forma și nu confirmă definitiv o configurație grafică. Tranzacțiile lipsă nu trebuie înlocuite cu prețuri inventate.",
+      "O lumânare orară poate cuprinde numeroase mișcări diferite la nivel de minut.",
+      "Ce se poate schimba înainte de închiderea lumânării?",
+      [
+        "Doar denumirea ei",
+        "Maximul, minimul și prețul curent de închidere",
+        "Nimic"
+      ],
+      1,
+      "Valorile finale H, L și C sunt cunoscute abia la sfârșitul intervalului."
+    ],
+    "trend": [
+      "Tendința și structura pieței",
+      "O tendință ascendentă este descrisă adesea prin maxime și minime tot mai ridicate, iar una descendentă prin maxime și minime tot mai joase. Consolidarea nu are o direcție persistentă. Tendința depinde de scara observației și nu este obligatoriu să continue.",
+      "Maximele 105, 110, 115 și minimele 98, 103, 108 ilustrează o structură ascendentă.",
+      "Ce caracterizează o structură ascendentă?",
+      [
+        "Maxime și minime mai joase",
+        "Prețuri identice",
+        "Maxime și minime mai ridicate"
+      ],
+      2,
+      "O succesiune de extreme tot mai ridicate descrie o structură ascendentă."
+    ],
+    "levels": [
+      "Suport și rezistență",
+      "Suportul este o zonă în care prețurile în scădere au întâlnit anterior cerere; rezistența este o zonă în care prețurile în creștere au întâlnit ofertă. Sunt zone de observație, nu bariere de netrecut. Străpungerile false sunt posibile. Inversarea rolurilor după străpungere este posibilă, dar incertă.",
+      "Revenirile repetate în jurul nivelului 100 pot indica o zonă de suport.",
+      "Suportul garantează inversarea tendinței?",
+      [
+        "Da, întotdeauna",
+        "Nu",
+        "Doar în cazul unei lumânări verzi"
+      ],
+      1,
+      "Un nivel este o observație, nu o garanție a mișcărilor viitoare."
+    ],
+    "volume": [
+      "Volumul tranzacțiilor",
+      "Volumul măsoară cantitatea tranzacționată într-un interval, iar valoarea tranzacțiilor măsoară contravaloarea acesteia. Un volum mai mare poate reflecta o activitate mai intensă, dar nu determină singur direcția prețului. Volumul SP din piața noastră demonstrativă reflectă tranzacțiile interne, nu volumul burselor mondiale.",
+      "Un volum al lumânării de 150 față de o medie de 100 înseamnă un volum relativ de 1,5×.",
+      "Ce înseamnă un volum relativ de 1,5×?",
+      [
+        "Prețul trebuie să crească",
+        "Volumul este cu 50% peste media de referință",
+        "Randamentul este de 150%"
+      ],
+      1,
+      "150 / 100 = 1,5; aceasta este o comparație a activității, nu a prețurilor viitoare."
+    ],
+    "indicators": [
+      "Indicatori și limitele lor",
+      "SMA și EMA netezesc prețurile; RSI măsoară impulsul relativ pe o scară de la 0 la 100; MACD compară două EMA; ATR măsoară volatilitatea; benzile Bollinger indică un interval statistic. Indicatorii folosesc date istorice și pot reacționa cu întârziere. Dacă există prea puține lumânări, calculele nu sunt definite.",
+      "Un RSI peste 70 este descris tradițional drept zonă de supracumpărare, dar o tendință puternică poate persista în această zonă.",
+      "Ce măsoară ATR?",
+      [
+        "Direcția viitoare a tendinței",
+        "Volumul tranzacțiilor",
+        "Volatilitatea"
+      ],
+      2,
+      "ATR măsoară intervalul real mediu, nu direcția."
+    ],
+    "patterns": [
+      "Configurații grafice și confirmare",
+      "O configurație grafică este o formă recurentă a prețurilor. Contextul, intervalul temporal și criteriile de confirmare sunt importante: o configurație geometrică posibilă nu reprezintă o străpungere confirmată. Scorul de similitudine descrie forma, nu probabilitatea succesului. Chiar și străpungerile confirmate pot eșua.",
+      "Un dublu vârf poate avea două maxime asemănătoare, dar străpungerea liniei gâtului se confirmă abia după închiderea corespunzătoare a lumânării.",
+      "Ce înseamnă o similitudine de 95% a configurației?",
+      [
+        "Probabilitate de profit de 95%",
+        "Evaluarea criteriilor geometrice",
+        "Inversare garantată"
+      ],
+      1,
+      "Similitudinea geometrică nu reprezintă o probabilitate statistică a randamentului."
+    ],
+    "returns": [
+      "Variația prețurilor și costurile tranzacțiilor",
+      "Variația procentuală = (preț final − preț inițial) / preț inițial × 100%. Rezultatul unei tranzacții depinde și de cantitate, comisioane și derapajul de preț. Câștigurile și pierderile procentuale egale nu se anulează reciproc.",
+      "100 crește cu 20% până la 120, apoi scade cu 20% până la 96: pierderea netă este de 4%.",
+      "Care este rezultatul după +20% și −20%?",
+      [
+        "0%",
+        "−4%",
+        "+4%"
+      ],
+      1,
+      "1,20 × 0,80 = 0,96 din valoarea inițială."
+    ],
+    "demo": [
+      "Piețe demonstrative și testarea ipotezelor",
+      "Piețele demonstrative permit observația fără tranzacții cu bani reali. Simulările diferă de piețele reale prin lichiditate, participanți, costuri și executare. Testarea ipotezelor necesită reguli stabilite în prealabil și date care nu au fost folosite la elaborarea acestora.",
+      "Observă schimbarea unei configurații înainte și după închiderea lumânării, apoi compar-o cu atlasul de configurații.",
+      "Ce demonstrează un rezultat demonstrativ reușit?",
+      [
+        "Profit real garantat",
+        "Ipoteza este întotdeauna adevărată",
+        "Doar rezultatul observației educaționale respective"
+      ],
+      2,
+      "Simularea sprijină învățarea, dar nu dovedește randamente viitoare."
+    ],
+    "risk-budget": [
+      "Riscul și bugetul de pierdere",
+      "Riscul reprezintă posibilitatea unui rezultat nefavorabil, inclusiv pierderea întregii poziții. Bugetul de risc stabilește pierderea planificată înaintea unei tranzacții. Procentul de risc este un parametru educațional, nu o regulă universală.",
+      "La un capital ipotetic de 10 000 și un buget de 0,5%, pierderea planificată este de 50.",
+      "Care este bugetul de pierdere?",
+      [
+        "500",
+        "50",
+        "5"
+      ],
+      1,
+      "10 000 × 0,005 = 50."
+    ],
+    "risk-stop": [
+      "Stop-loss și invalidarea ipotezei",
+      "Un stop definește condiția de ieșire atunci când prețul se mișcă împotriva ipotezei. Un ordin stop-market nu garantează prețul de executare; un ordin stop-limit poate rămâne neexecutat. Golurile de preț și lichiditatea redusă pot mări pierderile.",
+      "Intrare ipotetică într-o poziție long la 100, stop la 95: riscul de preț planificat este de 5 pe unitate, înainte de costuri.",
+      "Garantează stopul o pierdere de exact 5?",
+      [
+        "Da",
+        "Doar noaptea",
+        "Nu"
+      ],
+      2,
+      "Prețul efectiv de executare poate diferi de nivelul stopului."
+    ],
+    "risk-position": [
+      "Dimensiunea poziției",
+      "Dimensiunea planificată a poziției se calculează împărțind bugetul de pierdere la riscul pe unitate, inclusiv costurile estimate. O cumpărare ipotetică fără levier este limitată de capitalul disponibil. Rotunjirea în jos reduce riscul planificat.",
+      "Buget 50, intrare 100, stop 95, costuri 0: 50 / 5 = 10 unități.",
+      "Câte unități sunt posibile în acest exemplu?",
+      [
+        "10",
+        "50",
+        "500"
+      ],
+      0,
+      "50 / (100 − 95) = 10."
+    ],
+    "risk-reward": [
+      "Risc și câștig potențial (R)",
+      "R reprezintă o unitate a riscului planificat inițial. Împărțirea câștigului net potențial la pierderea planificată compară distanțele până la țintă și stop, ținând cont de costuri. Raportul singur nu include probabilitățile rezultatelor.",
+      "Intrare 100, stop 95, țintă 110, fără costuri: risc 5, câștig 10, raport 2:1.",
+      "Care este raportul dintre câștig și risc?",
+      [
+        "1:2",
+        "2:1",
+        "10:1"
+      ],
+      1,
+      "10 / 5 = 2. Un raport ridicat nu garantează profitabilitatea."
+    ],
+    "risk-expectancy": [
+      "Valoarea așteptată",
+      "Valoarea așteptată este rezultatul mediu în condițiile unor probabilități și mărimi ale rezultatelor presupuse. În modelul cu două rezultate, E = p × W − (1 − p) × L, unde W și L sunt mărimile câștigurilor și pierderilor nete medii. Estimările bazate pe eșantioane pot fi instabile.",
+      "40% câștiguri de 2R și 60% pierderi de 1R dau E = 0,2R înaintea costurilor suplimentare.",
+      "Care este valoarea așteptată în exemplu?",
+      [
+        "−0,2R",
+        "0",
+        "0,2R"
+      ],
+      2,
+      "0,4 × 2 − 0,6 × 1 = 0,2R."
+    ],
+    "risk-drawdown": [
+      "Declinul capitalului (Drawdown)",
+      "Drawdown măsoară scăderea față de maximul anterior al capitalului. Pentru recuperare este necesară o creștere procentuală mai mare decât pierderea: la un declin d, creșterea necesară este d/(1−d).",
+      "Capitalul scade de la 10 000 la 8 000: declin de 20%; recuperarea necesită o creștere de 25%.",
+      "Ce creștere compensează o pierdere de 20%?",
+      [
+        "25%",
+        "20%",
+        "10%"
+      ],
+      0,
+      "2 000 / 8 000 = 25%."
+    ],
+    "risk-leverage": [
+      "Efectul de levier și lichidarea",
+      "Levierul mărește expunerea la piață în raport cu capitalul propriu. Amplifică atât câștigurile, cât și pierderile; cerințele de marjă pot impune închiderea poziției. Unele produse pot genera pierderi care depășesc capitalul depus.",
+      "La o expunere de 5 000 și un capital de 1 000, o scădere a prețului cu 10% înseamnă o pierdere de 500 înainte de costuri.",
+      "Ce procent din capital se pierde?",
+      [
+        "10%",
+        "50%",
+        "5%"
+      ],
+      1,
+      "500 / 1 000 = 50%. Exemplul simplificat nu este un model de lichidare."
+    ],
+    "risk-correlation": [
+      "Riscul total și corelația",
+      "Mai multe poziții nu pot fi evaluate doar după numărul lor. Activele se pot mișca împreună, mai ales în condiții de stres. Pierderile planificate individual pot fi însumate ca scenariu, dar nu ca limită maximă garantată.",
+      "Trei poziții cu bugete de pierdere de câte 100 pot pierde simultan 300 sau mai mult în cazul golurilor de preț.",
+      "Trei active diferite garantează riscuri independente?",
+      [
+        "Da",
+        "Doar la prețuri mici",
+        "Nu"
+      ],
+      2,
+      "Corelațiile se schimbă, iar factorii comuni pot afecta numeroase active."
+    ],
+    "risk-streak": [
+      "Serii de pierderi și riscul de ruină",
+      "Chiar și o valoare așteptată pozitivă poate fi însoțită de serii de pierderi. La o fracțiune fixă f din capitalul curent, după n pierderi proporționale egale rămâne (1−f)^n din capitalul inițial. Modelul nu include golurile de preț sau comisioanele.",
+      "Cinci pierderi ipotetice de câte 2% lasă 0,98⁵ ≈ 90,39% din capitalul inițial.",
+      "Aproximativ cât capital rămâne?",
+      [
+        "90,39%",
+        "98%",
+        "50%"
+      ],
+      0,
+      "0,98⁵ ≈ 0,9039."
+    ],
+    "risk-plan": [
+      "Planul de risc și scenarii de stres",
+      "Un plan educațional consemnează ipoteza, pierderea acceptabilă, condițiile de ieșire, costurile estimate și scenariile nefavorabile de executare. Testele de stres analizează mișcări nefavorabile mai mari, fără a garanta siguranța. Rezultatele demonstrative nu se transferă automat asupra tranzacțiilor reale.",
+      "Un stop la 95 după intrarea la 100 este executat la 90 în urma unui gol de preț: pierderea de preț pe unitate se dublează.",
+      "Ce arată acest scenariu?",
+      [
+        "Stopul este executat întotdeauna la 95",
+        "Pierderea efectivă poate depăși pierderea planificată",
+        "Prețul trebuie să revină"
+      ],
+      1,
+      "100 − 90 = 10 în loc de 5, cât era planificat."
+    ],
+    "capital-allocation": [
+      "Alocarea capitalului",
+      "Capitalul se distribuie între active, rezerve de numerar și alte obiective. Ponderea unei poziții este valoarea ei împărțită la valoarea totală a portofoliului. Alocarea depinde de orizontul temporal, obligații și capacitatea de a suporta pierderi.",
+      "Într-un portofoliu ipotetic de 10 000 de unități, o poziție de 2 000 are o pondere de 20%.",
+      "Care este ponderea poziției?",
+      [
+        "2%",
+        "20%",
+        "50%"
+      ],
+      1,
+      "2 000 / 10 000 × 100 = 20%."
+    ],
+    "capital-diversification": [
+      "Diversificare și concentrare",
+      "Diversificarea distribuie expunerea între surse diferite de risc. Numeroase active din același sector nu sunt neapărat independente. Concentrarea mărește influența unei singure poziții; diversificarea nu elimină pierderile.",
+      "Cinci active care depind de aceeași companie pot reprezenta în continuare o concentrare.",
+      "Ce contează pentru diversificare?",
+      [
+        "Doar numărul de denumiri",
+        "Doar prețurile activelor",
+        "Surse diferite de risc"
+      ],
+      2,
+      "Denumirile diferite nu garantează riscuri independente."
+    ],
+    "capital-compound": [
+      "Dobânda compusă",
+      "Reinvestirea în fiecare perioadă modifică baza de calcul a perioadei următoare. La o rată constantă r pe parcursul a n perioade, rezultatul este C × (1+r)^n. Acesta este un scenariu matematic, nu o prognoză a randamentului; ratele reale se schimbă.",
+      "1 000 la o rată ipotetică de 10% pe perioadă, timp de două perioade, devin 1 210.",
+      "Care este valoarea finală?",
+      [
+        "1 200",
+        "1 210",
+        "2 000"
+      ],
+      1,
+      "1 000 × 1,1² = 1 210."
+    ],
+    "capital-return": [
+      "Randamentul portofoliului",
+      "În absența depunerilor și retragerilor externe, randamentul portofoliului pentru o perioadă este suma ponderilor inițiale ale activelor înmulțite cu randamentele lor. Fluxurile de numerar necesită alte metode de măsurare, precum TWR sau MWR.",
+      "60% din portofoliu crește cu 10%, iar 40% scade cu 5%: randamentul este de 4%.",
+      "Care este randamentul în exemplu?",
+      [
+        "4%",
+        "5%",
+        "15%"
+      ],
+      0,
+      "0,6 × 10% + 0,4 × (−5%) = 4%."
+    ],
+    "capital-rebalance": [
+      "Reechilibrarea portofoliului",
+      "Modificările prețurilor schimbă ponderile portofoliului. Reechilibrarea restabilește alocarea aleasă și poate implica comisioane și costuri fiscale. Ponderile țintă și frecvența nu sunt universale.",
+      "Activul A reprezintă 70 din 100 de unități, iar ținta este de 60%. Fără a lua în calcul costurile, trebuie realocate 10 unități.",
+      "Ce înseamnă reechilibrarea?",
+      [
+        "Profit garantat",
+        "Dublarea fiecărei poziții",
+        "Restabilirea ponderilor țintă"
+      ],
+      2,
+      "Reechilibrarea restabilește alocarea, dar nu garantează randamentul."
+    ],
+    "capital-inflation": [
+      "Randament nominal și real",
+      "Randamentul nominal măsoară variația sumei, iar cel real variația puterii de cumpărare. Formula exactă este (1 + randament nominal) / (1 + inflație) − 1.",
+      "Un randament nominal de 8% la o inflație de 5% înseamnă o creștere reală de aproximativ 2,86%.",
+      "Care este randamentul real?",
+      [
+        "13%",
+        "Aproximativ 2,86%",
+        "8%"
+      ],
+      1,
+      "1,08 / 1,05 − 1 ≈ 0,02857."
+    ],
+    "capital-reserve": [
+      "Rezerve și conservarea capitalului",
+      "Rezervele ajută la îndeplinirea obligațiilor fără vânzarea forțată a activelor într-un moment nefavorabil. Lichiditatea, orizontul temporal și pierderile potențiale se evaluează separat. Banii pentru cheltuieli esențiale și capitalul educațional au scopuri diferite.",
+      "O plată viitoare de 1 000, în condițiile unor rezerve disponibile de 600, lasă un deficit de 400.",
+      "Ce arată exemplul?",
+      [
+        "Un deficit de lichiditate de 400",
+        "O pierdere garantată de 600",
+        "Un câștig de 1 000"
+      ],
+      0,
+      "1 000 − 600 = 400: deficit de lichiditate."
+    ],
+    "capital-benchmark": [
+      "Performanță și indici de referință",
+      "Comparația cu un indice de referință (benchmark) adecvat necesită aceeași perioadă, aceeași monedă, costuri comparabile și luarea în considerare a diferențelor de risc. Profitul absolut nu dovedește eficiența capitalului. Evaluările pe termen scurt sunt nesigure.",
+      "Un portofoliu ipotetic crește cu 6%, iar indicele de referință cu 4%: diferența este de 2 puncte procentuale înaintea ajustării la risc.",
+      "Care este diferența?",
+      [
+        "2 puncte procentuale",
+        "50 de puncte procentuale",
+        "10%"
+      ],
+      0,
+      "6% − 4% = 2 puncte procentuale."
+    ],
+    "psych-fomo": [
+      "FOMO — teama de a rata o oportunitate",
+      "FOMO apare atunci când creșterea prețurilor sau rezultatele altor persoane creează senzația de urgență. Deciziile emoționale pot înlocui criteriile stabilite în prealabil. O oportunitate ratată nu este o pierdere.",
+      "Prețul crește brusc, însă criteriile ipotezei educaționale nu sunt îndeplinite. Creșterea singură nu confirmă ipoteza.",
+      "Ce reprezintă o tranzacție ratată?",
+      [
+        "O pierdere inevitabilă",
+        "O oportunitate nevalorificată, nu o pierdere efectivă",
+        "Necesitatea intrării imediate"
+      ],
+      1,
+      "Absența unei tranzacții nu generează o pierdere de tranzacționare."
+    ],
+    "psych-loss": [
+      "Aversiunea față de pierdere",
+      "Aversiunea față de pierdere este tendința de a resimți pierderile mai intens decât câștigurile comparabile. Aceasta poate îngreuna evaluarea obiectivă a informațiilor noi. Prețul de intrare nu determină singur prețul viitor.",
+      "O ipoteză educațională a fost invalidată, însă participantul vrea să aștepte revenirea la prețul anterior doar pentru că nu dorește să recunoască o greșeală.",
+      "Ce distorsiune cognitivă este ilustrată?",
+      [
+        "Diversificarea",
+        "Aversiunea față de pierdere",
+        "Reechilibrarea"
+      ],
+      1,
+      "Reticența de a recunoaște o pierdere poate îngreuna evaluarea ipotezei."
+    ]
+  }
+}
