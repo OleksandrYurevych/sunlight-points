@@ -54,6 +54,29 @@ function patternFit(id,points,data){
    else if(['hammer','hang','invhammer','shoot'].includes(id)){const down=['hammer','hang'].includes(id);metrics={shadow:clamp((down?lower:upper)/range),opposite:clamp(1-(down?upper:lower)/range)};}
    else metrics={body:clamp(1-body/range),shadow:similarity(Math.abs(upper-lower),range)};
   }
+ }else if(['closemarub','longline','shortline','beltb','belts'].includes(id)&&points.length===1){
+  const c=data[points[0].i],r=c.h-c.l,b=Math.abs(c.o-c.c),u=c.h-Math.max(c.o,c.c),d=Math.min(c.o,c.c)-c.l;
+  if(r>0){
+   if(id==='closemarub')metrics={shadow:clamp(1-(c.c>c.o?u:d)/r),body:clamp(b/r)};
+   else if(id==='beltb'||id==='belts')metrics={shadow:clamp(1-(id==='beltb'?d:u)/r),body:clamp(b/r)};
+   else {const n=avg(data.slice(Math.max(0,c.i-10),c.i).map(v=>v.h-v.l));if(n>0)metrics=id==='longline'?{body:clamp(b/n),shadow:clamp(1-(u+d)/r)}:{body:clamp(1-b/n),range:clamp(1-r/n)};}
+  }
+ }else if(['engb','engs','harb','hars','harcross','toptw','bottomtw','matchlow','inside','outside'].includes(id)&&points.length===2){
+  const a=data[points[0].i],b=data[points[1].i],r=Math.max(a.h-a.l,b.h-b.l),ab=Math.abs(a.c-a.o),bb=Math.abs(b.c-b.o);
+  if(r>0){
+   if(['engb','engs'].includes(id)&&bb>0)metrics={coverage:clamp((bb-ab)/Math.max(ab,1e-12)+.5),body:clamp(bb/(b.h-b.l||r))};
+   else if(['harb','hars','harcross'].includes(id)&&ab>0)metrics={body:clamp(1-bb/ab),coverage:similarity(Math.abs((a.o+a.c-b.o-b.c)/2),ab)};
+   else if(id==='toptw'||id==='bottomtw'||id==='matchlow')metrics={price:similarity(Math.abs(id==='toptw'?a.h-b.h:id==='bottomtw'?a.l-b.l:a.c-b.c),r)};
+   else if(id==='inside')metrics={coverage:clamp(1-(b.h-b.l)/(a.h-a.l||r))};
+   else if(id==='outside')metrics={coverage:clamp(1-(a.h-a.l)/(b.h-b.l||r))};
+  }
+ }else if(['morning','evening','morningdoji','eveningdoji','soldiers','crows'].includes(id)&&points.length===3){
+  const bars=points.map(p=>data[p.i]),[a,b,c]=bars,body=v=>Math.abs(v.c-v.o),ab=body(a),bb=body(b),cb=body(c);
+  if(['soldiers','crows'].includes(id)){metrics={body:avg(bars.map(v=>clamp(body(v)/(v.h-v.l||1)))),price:Math.min(ab,bb,cb)/Math.max(ab,bb,cb,1e-12)};}
+  else if(ab>0)metrics={body:clamp(1-bb/ab),recovery:clamp(Math.abs(c.c-a.c)/ab)};
+ }else if(['vbottom','vtop','zigzagup','zigzagdn'].includes(id)){
+  if(points.length===3){const [a,b,c]=points,ab=Math.abs(a.p-b.p),bc=Math.abs(b.p-c.p);metrics={price:Math.min(ab,bc)/Math.max(ab,bc,1e-12),time:symmetry(b.i-a.i,c.i-b.i)};}
+  else if(points.length===4){const [a,b,c,d]=points,ab=Math.abs(a.p-b.p),bc=Math.abs(b.p-c.p),cd=Math.abs(c.p-d.p);if(ab>0)metrics={ratioB:similarity(Math.abs(bc/ab-.618),.618),ratioD:similarity(Math.abs(cd/ab-1),1)};}
  }
  if(!metrics)return null;
  return {score:Math.round(avg(Object.values(metrics))*100),metrics:Object.fromEntries(Object.entries(metrics).map(([key,v])=>[key,Math.round(v*100)]))};
@@ -369,9 +392,31 @@ function mergeHistory(previous,patterns,candles,intervalMs,observedAt,limit=150)
   const key=[intervalMs,p.id,start,formation].join(':');
   const old=map.get(key);
   if(old?.confirmed&&!p.confirmed)continue;
-  map.set(key,{key,id:p.id,intervalMs,start,formation,end,firstSeen:old?.firstSeen??observedAt,kind:p.kind,geometryOnly:p.geometryOnly,confirmed:p.confirmed,fit:p.fit,breakout:p.breakout});
+  const confirmedAt=p.confirmed?(old?.confirmedAt??observedAt):null;
+  const live=p.confirmed&&((old?.confirmed?old.live:undefined)??(confirmedAt>=end+intervalMs&&confirmedAt<=end+2*intervalMs));
+  map.set(key,{key,id:p.id,intervalMs,start,formation,end,firstSeen:old?.firstSeen??observedAt,kind:p.kind,geometryOnly:p.geometryOnly,confirmed:p.confirmed,fit:p.fit,breakout:p.breakout,confirmedAt,live,outcome:old?.outcome??null});
  }
  return [...map.values()].sort((a,b)=>b.formation-a.formation||b.end-a.end||a.key.localeCompare(b.key)).slice(0,limit);
 }
-global.SunMarketPatterns=Object.freeze({catalog,scan,scanLevels,mergeHistory});
+// Prospective demo outcome: first full candle after live confirmation, five closed
+// consecutive bars, open-to-close directional move. No synthetic gap filling.
+function evaluateHistory(history,candles,intervalMs,now=Date.now()){
+ const byTime=new Map(candles.filter(c=>c&&Number.isFinite(c.time)&&c.time+intervalMs<=now&&[c.o,c.h,c.l,c.c].every(Number.isFinite)&&c.o>0&&c.c>0&&c.h>=Math.max(c.o,c.c)&&c.l<=Math.min(c.o,c.c)).map(c=>[c.time,c]));
+ return history.map(z=>{
+  if(z.intervalMs!==intervalMs||!z.confirmed||!z.breakout||!z.live||z.outcome)return z;
+  const start=Math.ceil(z.confirmedAt/intervalMs)*intervalMs,horizon=5,finish=start+horizon*intervalMs;
+  if(now<finish)return z;
+  const bars=Array.from({length:horizon},(_,i)=>byTime.get(start+i*intervalMs));
+  if(bars.some(c=>!c))return {...z,outcome:{status:'missing',horizon}};
+  const raw=(bars.at(-1).c-bars[0].o)/bars[0].o*100,move=raw*(z.breakout.direction==='up'?1:-1);
+  return {...z,outcome:{status:Math.abs(move)<1e-9?'flat':move>0?'aligned':'opposed',horizon,move,start,finish}};
+ });
+}
+function outcomeStats(history,intervalMs){
+ const rows=history.filter(z=>z.intervalMs===intervalMs&&z.confirmed&&z.breakout&&z.live),counts={aligned:0,opposed:0,flat:0,missing:0,pending:0};
+ for(const z of rows)counts[z.outcome?.status??'pending']++;
+ const evaluated=counts.aligned+counts.opposed+counts.flat;
+ return {...counts,evaluated,rate:evaluated?100*counts.aligned/evaluated:null};
+}
+global.SunMarketPatterns=Object.freeze({catalog,scan,scanLevels,mergeHistory,evaluateHistory,outcomeStats});
 })(window);
