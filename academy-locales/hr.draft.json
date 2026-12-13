@@ -1,0 +1,420 @@
+{
+  "lessons": {
+    "market": [
+      "Što je tržište?",
+      "Tržišta povezuju kupce i prodavatelje. Transakcija se izvršava kada se njihovi uvjeti podudaraju. Dionice predstavljaju vlasničke udjele, obveznice dug, a valutni parovi uspoređuju dvije valute. SP i MV u SunPoint Marketsu interne su obrazovne jedinice, a ne monetarna imovina.",
+      "Kotacija 4 SP/MV znači 4 SP za jedan MV. Tri MV stoje 12 SP prije naknada.",
+      "Što znači 4 SP/MV?",
+      [
+        "4 SP za jedan MV",
+        "4 MV za jedan SP",
+        "Zajamčeni prinos od 4 %"
+      ],
+      0,
+      "Kotacija izražava cijenu bazne jedinice u jedinicama kotirane valute."
+    ],
+    "orders": [
+      "Nalozi i izvršenje",
+      "Tržišni nalog teži trenutnom izvršenju po dostupnim cijenama bez jamstva cijene. Limitirani nalog određuje najvišu kupovnu ili najnižu prodajnu cijenu, ali ne jamči izvršenje. Stop nalog aktivira se na određenoj razini; izvršenje ovisi o vrsti naloga.",
+      "Kupovni limit 10 isključuje kupnju po 11, ali po 10 možda nema prodavatelja.",
+      "Što ograničava kupovni limitirani nalog?",
+      [
+        "Vrijeme izvršenja",
+        "Najvišu kupovnu cijenu",
+        "Buduću dobit"
+      ],
+      1,
+      "Limit određuje prihvatljivu cijenu, ali ne jamči izvršenje."
+    ],
+    "liquidity": [
+      "Likvidnost, spread i odstupanje cijene",
+      "Likvidnost je mogućnost trgovanja imovinom bez znatnog utjecaja na cijenu. Bid je najbolja dostupna kupovna ponuda, a ask najbolja prodajna ponuda. Spread je ask minus bid. Odstupanje cijene (slippage) razlika je između očekivane i stvarne izvršne cijene.",
+      "Bid 9,90 i ask 10,10 daju spread 0,20. Veliki nalog može se izvršiti po više cijena.",
+      "Koliki je spread između 9,90 i 10,10?",
+      [
+        "0,20",
+        "20",
+        "10"
+      ],
+      0,
+      "Spread = ask − bid = 0,20."
+    ],
+    "ohlc": [
+      "Japanske svijeće: OHLC",
+      "Svijeća prikazuje četiri cijene razdoblja: O — otvaranje, H — najviša, L — najniža, C — zatvaranje. Tijelo povezuje početnu i završnu cijenu, a sjene prikazuju krajnosti. Ako je C > O, svijeća je rastuća, ako je C < O, padajuća. Boje ovise o postavkama.",
+      "O=100, H=112, L=96, C=108: tijelo 8, gornja sjena 4, donja sjena 4.",
+      "Koja je cijena najviša?",
+      [
+        "108",
+        "100",
+        "112"
+      ],
+      2,
+      "H je najviša cijena razdoblja."
+    ],
+    "timeframes": [
+      "Vremenski intervali i zatvaranje svijeće",
+      "Interval određuje trajanje svijeće: 1m je minuta, 1h sat. Dulji intervali objedinjuju transakcije i skrivaju dio manjih kretanja. Otvorena svijeća može promijeniti oblik i ne potvrđuje konačno obrazac. Transakcije koje nedostaju ne smiju se zamijeniti izmišljenim cijenama.",
+      "Satna svijeća može sadržavati mnogo različitih minutnih kretanja.",
+      "Što se može promijeniti prije zatvaranja svijeće?",
+      [
+        "Samo naziv",
+        "Najviša, najniža i privremena završna cijena",
+        "Ništa"
+      ],
+      1,
+      "Konačne vrijednosti H, L i C poznate su tek na kraju razdoblja."
+    ],
+    "trend": [
+      "Trend i tržišna struktura",
+      "Rastući trend često obilježavaju viši vrhovi i dna, a padajući niži vrhovi i dna. Bočno tržište nema trajni smjer. Trend ovisi o mjerilu promatranja i ne mora se nastaviti.",
+      "Vrhovi 105, 110, 115 i dna 98, 103, 108 pokazuju rastuću strukturu.",
+      "Što obilježava rastuću strukturu?",
+      [
+        "Niži vrhovi i dna",
+        "Jednake cijene",
+        "Viši vrhovi i dna"
+      ],
+      2,
+      "Niz rastućih krajnosti opisuje rastuću strukturu."
+    ],
+    "levels": [
+      "Podrška i otpor",
+      "Podrška je zona u kojoj su padajuće cijene ranije nailazile na potražnju; otpor je zona u kojoj su rastuće cijene nailazile na ponudu. To su uočene zone, a ne neprobojne prepreke. Mogući su lažni proboji. Nakon proboja uloge se mogu zamijeniti, ali to nije sigurno.",
+      "Ponovljeni odskoci prema gore oko 100 mogu upućivati na zonu podrške.",
+      "Jamči li podrška preokret?",
+      [
+        "Da, uvijek",
+        "Ne",
+        "Samo uz zelenu svijeću"
+      ],
+      1,
+      "Razina je opažanje, a ne jamstvo budućeg kretanja."
+    ],
+    "volume": [
+      "Obujam trgovanja",
+      "Obujam mjeri količinu kojom se trgovalo u razdoblju, a promet njezinu vrijednost. Veći obujam može ukazivati na veću aktivnost, ali sam ne određuje smjer cijene. Obujam SP na našem demo tržištu odražava interne transakcije, ne obujam svjetskih burzi.",
+      "Svijeća s obujmom 150 i referentnim prosjekom 100 ima relativni obujam 1,5×.",
+      "Što znači relativni obujam 1,5×?",
+      [
+        "Cijena mora rasti",
+        "Obujam je 50 % veći od referentnog prosjeka",
+        "Prinos je 150 %"
+      ],
+      1,
+      "150 / 100 = 1,5; uspoređuje se aktivnost, a ne buduće cijene."
+    ],
+    "indicators": [
+      "Pokazatelji i njihova ograničenja",
+      "SMA i EMA zaglađuju cijene; RSI mjeri relativni moment na ljestvici 0–100; MACD uspoređuje dvije EMA; ATR mjeri volatilnost; Bollingerove trake prikazuju statistički raspon. Pokazatelji koriste povijesne podatke i mogu kasniti. S premalo svijeća izračuni nisu definirani.",
+      "RSI iznad 70 tradicionalno se smatra zonom prekupljenosti, no snažan trend može ostati u njoj.",
+      "Što mjeri ATR?",
+      [
+        "Budući smjer trenda",
+        "Obujam trgovanja",
+        "Volatilnost"
+      ],
+      2,
+      "ATR mjeri prosječni stvarni raspon cijene, a ne smjer."
+    ],
+    "patterns": [
+      "Grafički obrasci i potvrda",
+      "Grafički obrazac ponavljajući je oblik kretanja cijene. Važni su kontekst, interval i kriteriji potvrde: mogući geometrijski oblik nije potvrđeni proboj. Ocjena sličnosti opisuje oblik, ne vjerojatnost uspjeha. I potvrđeni proboji mogu propasti.",
+      "Dvostruki vrh može imati dva slična vrha, ali proboj linije vrata potvrđuje se tek odgovarajućim zatvaranjem svijeće.",
+      "Što znači 95 % sličnosti obrasca?",
+      [
+        "95 % vjerojatnosti dobiti",
+        "Ocjenu geometrijskih kriterija",
+        "Zajamčeni preokret"
+      ],
+      1,
+      "Geometrijska sličnost nije statistička vjerojatnost prinosa."
+    ],
+    "returns": [
+      "Promjene cijena i troškovi transakcija",
+      "Postotna promjena = (završna cijena − početna cijena) / početna cijena × 100 %. Rezultat transakcije ovisi i o količini, naknadama i odstupanju cijene. Jednaki postotni dobici i gubici ne poništavaju se.",
+      "100 raste za 20 % na 120, potom pada za 20 % na 96: neto gubitak 4 %.",
+      "Koji je rezultat nakon +20 % i −20 %?",
+      [
+        "0 %",
+        "−4 %",
+        "+4 %"
+      ],
+      1,
+      "1,20 × 0,80 = 0,96 početne vrijednosti."
+    ],
+    "demo": [
+      "Demo tržišta i provjera hipoteza",
+      "Demo tržišta omogućuju promatranje bez trgovanja pravim novcem. Simulacije se razlikuju od stvarnih tržišta po likvidnosti, sudionicima, troškovima i izvršenju. Provjera hipoteza zahtijeva unaprijed određena pravila i podatke koji nisu korišteni za njihovu izradu.",
+      "Promatraj promjene obrasca prije i nakon zatvaranja svijeće i usporedi ih s atlasom obrazaca.",
+      "Što dokazuje uspješan demo rezultat?",
+      [
+        "Zajamčenu stvarnu dobit",
+        "Da je hipoteza uvijek točna",
+        "Samo rezultat tog obrazovnog opažanja"
+      ],
+      2,
+      "Simulacija pomaže učenju, ali ne dokazuje budući prinos."
+    ],
+    "risk-budget": [
+      "Rizik i proračun gubitka",
+      "Rizik je mogućnost nepovoljnog ishoda, uključujući gubitak cijele pozicije. Proračun rizika određuje planirani gubitak prije transakcije. Postotak rizika obrazovni je parametar, ne univerzalno pravilo.",
+      "Uz hipotetski kapital 10 000 i proračun 0,5 % planirani gubitak iznosi 50.",
+      "Koliki je proračun gubitka?",
+      [
+        "500",
+        "50",
+        "5"
+      ],
+      1,
+      "10 000 × 0,005 = 50."
+    ],
+    "risk-stop": [
+      "Stop-loss i poništenje hipoteze",
+      "Stop određuje uvjet izlaska kada se cijena kreće protiv hipoteze. Stop-market ne jamči izvršnu cijenu; stop-limit može ostati neizvršen. Cjenovni jazovi i niska likvidnost mogu povećati gubitke.",
+      "Hipotetska duga pozicija po 100, stop 95: planirani cjenovni rizik 5 po jedinici prije troškova.",
+      "Jamči li stop gubitak od točno 5?",
+      [
+        "Da",
+        "Samo noću",
+        "Ne"
+      ],
+      2,
+      "Stvarna izvršna cijena može odstupati od stop razine."
+    ],
+    "risk-position": [
+      "Veličina pozicije",
+      "Planirana veličina pozicije računa se dijeljenjem proračuna gubitka rizikom po jedinici, uključujući procijenjene troškove. Hipotetska kupnja bez poluge ograničena je raspoloživim kapitalom. Zaokruživanje naniže smanjuje planirani rizik.",
+      "Proračun 50, ulaz 100, stop 95, troškovi 0: 50 / 5 = 10 jedinica.",
+      "Koliko se jedinica može kupiti u primjeru?",
+      [
+        "10",
+        "50",
+        "500"
+      ],
+      0,
+      "50 / (100 − 95) = 10."
+    ],
+    "risk-reward": [
+      "Rizik i moguća dobit (R)",
+      "R je jedinica prvotno planiranog rizika. Omjer moguće neto dobiti i planiranog gubitka uspoređuje udaljenosti do cilja i stopa uz troškove. Sam omjer ne uključuje vjerojatnosti ishoda.",
+      "Ulaz 100, stop 95, cilj 110, bez troškova: rizik 5, dobit 10, omjer 2:1.",
+      "Koliki je omjer dobiti i rizika?",
+      [
+        "1:2",
+        "2:1",
+        "10:1"
+      ],
+      1,
+      "10 / 5 = 2. Visok omjer ne jamči profitabilnost."
+    ],
+    "risk-expectancy": [
+      "Očekivana vrijednost",
+      "Očekivana vrijednost prosječan je ishod uz pretpostavljene vjerojatnosti i veličine ishoda. U modelu s dva ishoda E = p × W − (1 − p) × L, gdje su W i L prosječna neto dobit i neto gubitak. Procjene iz uzoraka mogu biti nestabilne.",
+      "40 % vjerojatnosti dobiti 2R i 60 % vjerojatnosti gubitka 1R daje E = 0,2R prije dodatnih troškova.",
+      "Kolika je očekivana vrijednost u primjeru?",
+      [
+        "−0,2R",
+        "0",
+        "0,2R"
+      ],
+      2,
+      "0,4 × 2 − 0,6 × 1 = 0,2R."
+    ],
+    "risk-drawdown": [
+      "Pad kapitala (Drawdown)",
+      "Drawdown mjeri pad kapitala od prethodnog vrhunca. Oporavak zahtijeva veći postotni rast od gubitka: za pad d potreban je rast d/(1−d).",
+      "Kapital pada s 10 000 na 8 000: pad 20 %, za oporavak treba rast 25 %.",
+      "Koji rast nadoknađuje gubitak od 20 %?",
+      [
+        "25 %",
+        "20 %",
+        "10 %"
+      ],
+      0,
+      "2 000 / 8 000 = 25 %."
+    ],
+    "risk-leverage": [
+      "Financijska poluga i prisilna likvidacija",
+      "Poluga povećava tržišnu izloženost u odnosu na vlastiti kapital. Pojačava dobit i gubitak; zahtjevi za maržu mogu prisiliti na zatvaranje pozicije. Gubici nekih proizvoda mogu premašiti uloženi kapital.",
+      "Uz izloženost 5 000 i kapital 1 000 pad cijene od 10 % znači gubitak 500 prije troškova.",
+      "Koji se udio kapitala gubi?",
+      [
+        "10 %",
+        "50 %",
+        "5 %"
+      ],
+      1,
+      "500 / 1 000 = 50 %. Pojednostavljeni primjer nije model likvidacije."
+    ],
+    "risk-correlation": [
+      "Ukupni rizik i korelacija",
+      "Više pozicija ne može se procijeniti samo prema broju. Imovina se može kretati zajedno, osobito u stresnim uvjetima. Pojedinačni planirani gubici mogu se zbrojiti kao scenarij, ali ne kao zajamčena gornja granica.",
+      "Tri pozicije s proračunom gubitka 100 svaka mogu pri cjenovnim jazovima istodobno izgubiti 300 ili više.",
+      "Jamče li tri različite imovine neovisne rizike?",
+      [
+        "Da",
+        "Samo pri niskim cijenama",
+        "Ne"
+      ],
+      2,
+      "Korelacije se mijenjaju, a zajednički čimbenici mogu utjecati na mnoge vrste imovine."
+    ],
+    "risk-streak": [
+      "Nizovi gubitaka i rizik iscrpljivanja kapitala",
+      "I uz pozitivnu očekivanu vrijednost mogu nastati nizovi gubitaka. Ako se svaki put gubi stalni udio f tekućeg kapitala, nakon n jednakih razmjernih gubitaka ostaje (1−f)^n početnog kapitala. Model ne uzima u obzir cjenovne jazove ni naknade.",
+      "Nakon pet hipotetskih gubitaka od 2 % ostaje 0,98⁵ ≈ 90,39 % početnog kapitala.",
+      "Koliko približno kapitala ostaje?",
+      [
+        "90,39 %",
+        "98 %",
+        "50 %"
+      ],
+      0,
+      "0,98⁵ ≈ 0,9039."
+    ],
+    "risk-plan": [
+      "Plan rizika i stresni scenariji",
+      "Obrazovni plan bilježi hipotezu, prihvatljiv gubitak, uvjete izlaska, procijenjene troškove i nepovoljne scenarije izvršenja. Stresni testovi ispituju veća nepovoljna kretanja bez jamstva sigurnosti. Demo rezultati ne prenose se automatski na stvarno trgovanje.",
+      "Nakon ulaza po 100 stop 95 zbog cjenovnog jaza izvršava se po 90: gubitak po jedinici udvostručuje se.",
+      "Što pokazuje scenarij?",
+      [
+        "Stop se uvijek izvršava po 95",
+        "Stvarni gubitak može premašiti planirani",
+        "Cijena se mora vratiti"
+      ],
+      1,
+      "100 − 90 = 10 umjesto planiranih 5."
+    ],
+    "capital-allocation": [
+      "Raspodjela kapitala",
+      "Kapital se raspodjeljuje između imovine, likvidnih rezervi i drugih ciljeva. Težina pozicije njezina je vrijednost podijeljena ukupnom vrijednošću portfelja. Raspodjela ovisi o vremenskom horizontu, obvezama i sposobnosti podnošenja gubitaka.",
+      "U hipotetskom portfelju od 10 000 jedinica pozicija vrijedna 2 000 ima težinu 20 %.",
+      "Kolika je težina pozicije?",
+      [
+        "2 %",
+        "20 %",
+        "50 %"
+      ],
+      1,
+      "2 000 / 10 000 × 100 = 20 %."
+    ],
+    "capital-diversification": [
+      "Diverzifikacija i koncentracija",
+      "Diverzifikacija raspoređuje izloženost među različite izvore rizika. Mnoge vrste imovine iz istog sektora nisu nužno neovisne. Koncentracija povećava utjecaj jedne pozicije; diverzifikacija ne uklanja gubitke.",
+      "Pet vrsta imovine ovisnih o istom poduzeću i dalje može značiti koncentraciju.",
+      "Što je važno za diverzifikaciju?",
+      [
+        "Samo broj naziva",
+        "Samo cijene imovine",
+        "Različiti izvori rizika"
+      ],
+      2,
+      "Različiti nazivi ne jamče neovisne rizike."
+    ],
+    "capital-compound": [
+      "Složeno ukamaćivanje",
+      "Reinvestiranje svakog razdoblja mijenja osnovicu izračuna za sljedeće razdoblje. Uz stalnu stopu r tijekom n razdoblja rezultat je C × (1+r)^n. To je matematički scenarij, a ne prognoza prinosa; stvarne stope se mijenjaju.",
+      "1 000 uz hipotetsku stopu 10 % po razdoblju raste na 1 210 nakon dva razdoblja.",
+      "Kolika je završna vrijednost?",
+      [
+        "1 200",
+        "1 210",
+        "2 000"
+      ],
+      1,
+      "1 000 × 1,1² = 1 210."
+    ],
+    "capital-return": [
+      "Prinos portfelja",
+      "Bez vanjskih uplata i isplata prinos portfelja u razdoblju zbroj je umnožaka početnih težina imovine i odgovarajućih prinosa. Novčani tokovi zahtijevaju druge metode mjerenja, poput TWR ili MWR.",
+      "60 % portfelja raste 10 %, a 40 % pada 5 %: prinos 4 %.",
+      "Koliki je prinos u primjeru?",
+      [
+        "4 %",
+        "5 %",
+        "15 %"
+      ],
+      0,
+      "0,6 × 10 % + 0,4 × (−5 %) = 4 %."
+    ],
+    "capital-rebalance": [
+      "Rebalansiranje portfelja",
+      "Promjene cijena mijenjaju težine portfelja. Rebalansiranje obnavlja odabranu raspodjelu i može uzrokovati transakcijske i porezne troškove. Ciljne težine i učestalost nisu univerzalni.",
+      "Imovina A čini 70 od 100 jedinica uz cilj 60 %. Bez troškova treba preraspodijeliti 10 jedinica.",
+      "Što znači rebalansiranje?",
+      [
+        "Zajamčenu dobit",
+        "Udvostručenje svake pozicije",
+        "Obnavljanje ciljnih težina"
+      ],
+      2,
+      "Rebalansiranje obnavlja raspodjelu, ali ne jamči prinos."
+    ],
+    "capital-inflation": [
+      "Nominalni i realni prinos",
+      "Nominalni prinos mjeri promjenu iznosa, a realni promjenu kupovne moći. Točna formula je (1 + nominalni prinos) / (1 + inflacija) − 1.",
+      "Nominalni prinos 8 % uz inflaciju 5 % odgovara realnom rastu od približno 2,86 %.",
+      "Koliki je realni prinos?",
+      [
+        "13 %",
+        "Približno 2,86 %",
+        "8 %"
+      ],
+      1,
+      "1,08 / 1,05 − 1 ≈ 0,02857."
+    ],
+    "capital-reserve": [
+      "Rezerve i očuvanje kapitala",
+      "Rezerve pomažu ispuniti obveze bez prodaje imovine u nepovoljno vrijeme. Likvidnost, vremenski horizont i mogući gubici procjenjuju se zasebno. Novac za nužne troškove i obrazovni kapital imaju različite svrhe.",
+      "Buduće plaćanje 1 000 i raspoložive rezerve 600 ostavljaju manjak 400.",
+      "Što pokazuje primjer?",
+      [
+        "Manjak likvidnosti 400",
+        "Zajamčeni gubitak 600",
+        "Dobit 1 000"
+      ],
+      0,
+      "1 000 − 600 = 400: manjak likvidnosti."
+    ],
+    "capital-benchmark": [
+      "Rezultati i referentni indeksi",
+      "Usporedba s prikladnim indeksom zahtijeva isto razdoblje, valutu, usporedive troškove i uvažavanje razlika u riziku. Apsolutna dobit ne dokazuje učinkovito korištenje kapitala. Kratkoročne procjene mogu biti nepouzdane.",
+      "Hipotetski portfelj raste 6 %, referentni indeks 4 %: razlika prije prilagodbe rizika iznosi 2 postotna boda.",
+      "Kolika je razlika?",
+      [
+        "2 postotna boda",
+        "50 postotnih bodova",
+        "10 %"
+      ],
+      0,
+      "6 % − 4 % = 2 postotna boda."
+    ],
+    "psych-fomo": [
+      "FOMO: strah od propuštanja prilike",
+      "FOMO nastaje kada rast cijena ili tuđi rezultati stvaraju osjećaj hitnosti. Emocionalne odluke mogu zamijeniti unaprijed utvrđene kriterije. Propuštena prilika nije financijski gubitak.",
+      "Cijena brzo raste, ali kriteriji obrazovne hipoteze nisu ispunjeni. Rast sam ne potvrđuje hipotezu.",
+      "Što je neizvršena transakcija?",
+      [
+        "Neizbježan gubitak",
+        "Neiskorištena prilika, ne stvarni gubitak",
+        "Potreba za trenutnim ulaskom"
+      ],
+      1,
+      "Bez transakcije nema gubitka od trgovanja."
+    ],
+    "psych-loss": [
+      "Averzija prema gubitku",
+      "Averzija prema gubitku sklonost je snažnijem doživljavanju gubitaka nego jednakih dobitaka. To može otežati objektivnu procjenu novih informacija. Ulazna cijena sama ne određuje buduću cijenu.",
+      "Obrazovna hipoteza je poništena, ali sudionik čeka povratak stare cijene samo da ne prizna pogrešku.",
+      "Koju kognitivnu pristranost pokazuje primjer?",
+      [
+        "Diverzifikaciju",
+        "Averziju prema gubitku",
+        "Rebalansiranje"
+      ],
+      1,
+      "Nespremnost priznati gubitak može otežati procjenu hipoteze."
+    ]
+  }
+}
