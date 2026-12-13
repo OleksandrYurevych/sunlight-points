@@ -1,0 +1,980 @@
+{
+  "lessons": {
+    "market": [
+      "Kaj je trg?",
+      "Trgi povezujejo kupce in prodajalce. Posel se izvede, ko se njihovi pogoji ujemajo. Delnice predstavljajo lastniške deleže, obveznice dolg, valutni pari pa primerjajo dve valuti. SP in MV v SunPoint Markets sta notranji učni enoti, ne denarno premoženje.",
+      "Kotacija 4 SP/MV pomeni 4 SP za eno MV. Tri MV stanejo 12 SP pred provizijami.",
+      "Kaj pomeni 4 SP/MV?",
+      [
+        "4 SP za eno MV",
+        "4 MV za eno SP",
+        "Zagotovljen 4-odstotni donos"
+      ],
+      0,
+      "Kotacija izraža ceno osnovne enote v enotah kotirane valute."
+    ],
+    "orders": [
+      "Naročila in izvršitev",
+      "Tržno naročilo si prizadeva za takojšnjo izvršitev po razpoložljivih cenah brez jamstva cene. Limitno naročilo določi najvišjo nakupno ali najnižjo prodajno ceno, vendar ne zagotavlja izvršitve. Stop naročilo se aktivira ob doseženi ravni; izvršitev je odvisna od vrste naročila.",
+      "Nakupni limit 10 izključuje nakup po 11, vendar pri 10 morda ni prodajalcev.",
+      "Kaj omejuje nakupno limitno naročilo?",
+      [
+        "Čas izvršitve",
+        "Najvišjo nakupno ceno",
+        "Prihodnji dobiček"
+      ],
+      1,
+      "Limit določa sprejemljivo ceno, ne zagotavlja pa izvršitve."
+    ],
+    "liquidity": [
+      "Likvidnost, razmik in zdrs cene",
+      "Likvidnost je možnost trgovanja s sredstvom brez bistvenega vpliva na ceno. Bid je najboljša razpoložljiva nakupna ponudba, ask najboljša prodajna ponudba. Razmik je ask minus bid. Zdrs (slippage) je razlika med pričakovano in dejansko ceno izvršitve.",
+      "Bid 9,90 in ask 10,10 pomenita razmik 0,20. Veliko naročilo se lahko izvede po več cenah.",
+      "Kolikšen je razmik med 9,90 in 10,10?",
+      [
+        "0,20",
+        "20",
+        "10"
+      ],
+      0,
+      "Razmik = ask − bid = 0,20."
+    ],
+    "ohlc": [
+      "Japonske sveče: OHLC",
+      "Sveča prikazuje štiri cene obdobja: O – odprtje, H – najvišja, L – najnižja, C – zaprtje. Telo povezuje začetno in končno ceno, sence prikazujejo skrajnosti. Če je C > O, sveča raste, če je C < O, pada. Barve so odvisne od nastavitev.",
+      "O=100, H=112, L=96, C=108: telo 8, zgornja senca 4, spodnja senca 4.",
+      "Katera cena je najvišja?",
+      [
+        "108",
+        "100",
+        "112"
+      ],
+      2,
+      "H je najvišja cena obdobja."
+    ],
+    "timeframes": [
+      "Časovni intervali in zaprtje sveče",
+      "Interval določa trajanje sveče: 1m je minuta, 1h ura. Daljši intervali združujejo posle in skrijejo del manjših gibanj. Odprta sveča lahko spremeni obliko in vzorca dokončno ne potrjuje. Manjkajočih poslov ni dovoljeno nadomestiti z izmišljenimi cenami.",
+      "Urna sveča lahko vsebuje številna različna minutna gibanja.",
+      "Kaj se lahko spremeni pred zaprtjem sveče?",
+      [
+        "Samo ime",
+        "Najvišja, najnižja in začasna zaključna cena",
+        "Nič"
+      ],
+      1,
+      "Končne vrednosti H, L in C so znane šele ob koncu obdobja."
+    ],
+    "trend": [
+      "Trend in tržna struktura",
+      "Naraščajoči trend pogosto označujejo višji vrhovi in dna, padajočega nižji vrhovi in dna. Bočni trg nima trajne smeri. Trend je odvisen od merila opazovanja in se ne nadaljuje nujno.",
+      "Vrhovi 105, 110, 115 in dna 98, 103, 108 kažejo naraščajočo strukturo.",
+      "Kaj označuje naraščajočo strukturo?",
+      [
+        "Nižji vrhovi in dna",
+        "Enake cene",
+        "Višji vrhovi in dna"
+      ],
+      2,
+      "Zaporedje naraščajočih skrajnosti opisuje naraščajočo strukturo."
+    ],
+    "levels": [
+      "Podpora in odpor",
+      "Podpora je območje, kjer so padajoče cene prej naletele na povpraševanje; odpor je območje, kjer so naraščajoče cene naletele na ponudbo. Gre za opazovana območja, ne neprebojne ovire. Možni so lažni preboji. Po preboju se vlogi lahko zamenjata, vendar to ni gotovo.",
+      "Ponavljajoči se odboji navzgor okoli 100 lahko kažejo območje podpore.",
+      "Ali podpora zagotavlja obrat?",
+      [
+        "Da, vedno",
+        "Ne",
+        "Samo pri zeleni sveči"
+      ],
+      1,
+      "Raven je opažanje, ne jamstvo prihodnjega gibanja."
+    ],
+    "volume": [
+      "Obseg trgovanja",
+      "Obseg meri količino, s katero se je trgovalo v obdobju, promet pa njeno vrednost. Večji obseg lahko kaže večjo dejavnost, vendar sam ne določa smeri cene. Obseg SP na našem demo trgu odraža notranje posle, ne obsega svetovnih borz.",
+      "Sveča z obsegom 150 in referenčnim povprečjem 100 ima relativni obseg 1,5×.",
+      "Kaj pomeni relativni obseg 1,5×?",
+      [
+        "Cena mora rasti",
+        "Obseg je 50 % večji od referenčnega povprečja",
+        "Donos je 150 %"
+      ],
+      1,
+      "150 / 100 = 1,5; primerja se dejavnost, ne prihodnje cene."
+    ],
+    "indicators": [
+      "Kazalniki in njihove omejitve",
+      "SMA in EMA gladita cene; RSI meri relativni zagon na lestvici 0–100; MACD primerja dve EMA; ATR meri volatilnost; Bollingerjevi pasovi kažejo statistični razpon. Kazalniki uporabljajo zgodovinske podatke in lahko zaostajajo. Pri premalo svečah izračuni niso določeni.",
+      "RSI nad 70 tradicionalno velja za območje prekupljenosti, toda močan trend lahko ostane v njem.",
+      "Kaj meri ATR?",
+      [
+        "Prihodnjo smer trenda",
+        "Obseg trgovanja",
+        "Volatilnost"
+      ],
+      2,
+      "ATR meri povprečni dejanski razpon cene, ne smeri."
+    ],
+    "patterns": [
+      "Grafični vzorci in potrditev",
+      "Grafični vzorec je ponavljajoča se oblika gibanja cen. Pomembni so kontekst, interval in merila potrditve: možna geometrijska oblika ni potrjen preboj. Ocena podobnosti opisuje obliko, ne verjetnosti uspeha. Tudi potrjeni preboji lahko spodletijo.",
+      "Dvojni vrh ima lahko dva podobna vrhova, preboj vratne linije pa se potrdi šele z ustreznim zaprtjem sveče.",
+      "Kaj pomeni 95 % podobnost vzorca?",
+      [
+        "95 % verjetnost dobička",
+        "Oceno geometrijskih meril",
+        "Zagotovljen obrat"
+      ],
+      1,
+      "Geometrijska podobnost ni statistična verjetnost donosa."
+    ],
+    "returns": [
+      "Spremembe cen in stroški poslov",
+      "Odstotna sprememba = (končna cena − začetna cena) / začetna cena × 100 %. Rezultat posla je odvisen tudi od količine, provizij in zdrsa cene. Enaki odstotni dobički in izgube se ne izničijo.",
+      "100 zraste za 20 % na 120, nato pade za 20 % na 96: neto izguba 4 %.",
+      "Kakšen je rezultat po +20 % in −20 %?",
+      [
+        "0 %",
+        "−4 %",
+        "+4 %"
+      ],
+      1,
+      "1,20 × 0,80 = 0,96 začetne vrednosti."
+    ],
+    "demo": [
+      "Demo trgi in preverjanje hipotez",
+      "Demo trgi omogočajo opazovanje brez trgovanja s pravim denarjem. Simulacije se od resničnih trgov razlikujejo po likvidnosti, udeležencih, stroških in izvršitvi. Preverjanje hipotez zahteva vnaprej določena pravila in podatke, ki niso bili uporabljeni pri njihovi izdelavi.",
+      "Opazuj spremembe vzorca pred zaprtjem sveče in po njem ter jih primerjaj z atlasom vzorcev.",
+      "Kaj dokazuje uspešen demo rezultat?",
+      [
+        "Zagotovljen resnični dobiček",
+        "Da je hipoteza vedno pravilna",
+        "Samo rezultat tega učnega opazovanja"
+      ],
+      2,
+      "Simulacija pomaga pri učenju, vendar ne dokazuje prihodnjega donosa."
+    ],
+    "risk-budget": [
+      "Tveganje in proračun izgube",
+      "Tveganje je možnost neugodnega izida, vključno z izgubo celotne pozicije. Proračun tveganja določa načrtovano izgubo pred poslom. Odstotek tveganja je učni parameter, ne splošno pravilo.",
+      "Pri hipotetičnem kapitalu 10 000 in proračunu 0,5 % je načrtovana izguba 50.",
+      "Kolikšen je proračun izgube?",
+      [
+        "500",
+        "50",
+        "5"
+      ],
+      1,
+      "10 000 × 0,005 = 50."
+    ],
+    "risk-stop": [
+      "Stop-loss in razveljavitev hipoteze",
+      "Stop določa pogoj izstopa, ko se cena giblje proti hipotezi. Stop-market ne zagotavlja cene izvršitve; stop-limit lahko ostane neizvršen. Cenovne vrzeli in nizka likvidnost lahko povečajo izgube.",
+      "Hipotetična dolga pozicija pri 100, stop 95: načrtovano cenovno tveganje 5 na enoto pred stroški.",
+      "Ali stop zagotavlja izgubo natanko 5?",
+      [
+        "Da",
+        "Samo ponoči",
+        "Ne"
+      ],
+      2,
+      "Dejanska cena izvršitve lahko odstopa od ravni stop."
+    ],
+    "risk-position": [
+      "Velikost pozicije",
+      "Načrtovano velikost pozicije izračunamo tako, da proračun izgube delimo s tveganjem na enoto, vključno z ocenjenimi stroški. Hipotetični nakup brez vzvoda omejuje razpoložljivi kapital. Zaokroževanje navzdol zmanjšuje načrtovano tveganje.",
+      "Proračun 50, vstop 100, stop 95, stroški 0: 50 / 5 = 10 enot.",
+      "Koliko enot lahko kupimo v primeru?",
+      [
+        "10",
+        "50",
+        "500"
+      ],
+      0,
+      "50 / (100 − 95) = 10."
+    ],
+    "risk-reward": [
+      "Tveganje in možni dobiček (R)",
+      "R je enota prvotno načrtovanega tveganja. Razmerje možnega neto dobička in načrtovane izgube primerja oddaljenost cilja in stopa ob upoštevanju stroškov. Samo razmerje ne vključuje verjetnosti izidov.",
+      "Vstop 100, stop 95, cilj 110, brez stroškov: tveganje 5, dobiček 10, razmerje 2:1.",
+      "Kolikšno je razmerje dobička in tveganja?",
+      [
+        "1:2",
+        "2:1",
+        "10:1"
+      ],
+      1,
+      "10 / 5 = 2. Visoko razmerje ne zagotavlja dobičkonosnosti."
+    ],
+    "risk-expectancy": [
+      "Pričakovana vrednost",
+      "Pričakovana vrednost je povprečen izid ob predpostavljenih verjetnostih in velikostih izidov. V modelu z dvema izidoma E = p × W − (1 − p) × L, kjer sta W in L povprečni neto dobiček in neto izguba. Ocene iz vzorcev so lahko nestabilne.",
+      "40 % verjetnost dobička 2R in 60 % verjetnost izgube 1R dajeta E = 0,2R pred dodatnimi stroški.",
+      "Kolikšna je pričakovana vrednost v primeru?",
+      [
+        "−0,2R",
+        "0",
+        "0,2R"
+      ],
+      2,
+      "0,4 × 2 − 0,6 × 1 = 0,2R."
+    ],
+    "risk-drawdown": [
+      "Upad kapitala (Drawdown)",
+      "Drawdown meri upad kapitala od prejšnjega vrha. Okrevanje zahteva večjo odstotno rast od izgube: pri upadu d je potrebna rast d/(1−d).",
+      "Kapital pade z 10 000 na 8 000: upad 20 %, za okrevanje je potrebna rast 25 %.",
+      "Kakšna rast nadomesti izgubo 20 %?",
+      [
+        "25 %",
+        "20 %",
+        "10 %"
+      ],
+      0,
+      "2 000 / 8 000 = 25 %."
+    ],
+    "risk-leverage": [
+      "Finančni vzvod in prisilna likvidacija",
+      "Vzvod povečuje tržno izpostavljenost glede na lastni kapital. Poveča dobičke in izgube; zahteve po kritju lahko prisilijo v zaprtje pozicije. Izgube nekaterih produktov lahko presežejo vloženi kapital.",
+      "Pri izpostavljenosti 5 000 in kapitalu 1 000 padec cene za 10 % pomeni izgubo 500 pred stroški.",
+      "Kolikšen delež kapitala izgubimo?",
+      [
+        "10 %",
+        "50 %",
+        "5 %"
+      ],
+      1,
+      "500 / 1 000 = 50 %. Poenostavljeni primer ni model likvidacije."
+    ],
+    "risk-correlation": [
+      "Skupno tveganje in korelacija",
+      "Več pozicij ni mogoče oceniti samo po številu. Sredstva se lahko gibljejo skupaj, zlasti v stresnih razmerah. Posamezne načrtovane izgube lahko seštejemo kot scenarij, ne pa kot zagotovljeno zgornjo mejo.",
+      "Tri pozicije s proračunom izgube 100 vsaka lahko ob cenovnih vrzelih hkrati izgubijo 300 ali več.",
+      "Ali tri različna sredstva zagotavljajo neodvisna tveganja?",
+      [
+        "Da",
+        "Samo pri nizkih cenah",
+        "Ne"
+      ],
+      2,
+      "Korelacije se spreminjajo, skupni dejavniki pa lahko vplivajo na številna sredstva."
+    ],
+    "risk-streak": [
+      "Nizi izgub in tveganje izčrpanja kapitala",
+      "Tudi pri pozitivni pričakovani vrednosti lahko nastanejo nizi izgub. Če vsakič izgubimo stalni delež f trenutnega kapitala, po n enakih sorazmernih izgubah ostane (1−f)^n začetnega kapitala. Model ne upošteva cenovnih vrzeli in provizij.",
+      "Po petih hipotetičnih izgubah po 2 % ostane 0,98⁵ ≈ 90,39 % začetnega kapitala.",
+      "Približno koliko kapitala ostane?",
+      [
+        "90,39 %",
+        "98 %",
+        "50 %"
+      ],
+      0,
+      "0,98⁵ ≈ 0,9039."
+    ],
+    "risk-plan": [
+      "Načrt tveganja in stresni scenariji",
+      "Učni načrt zabeleži hipotezo, sprejemljivo izgubo, pogoje izstopa, ocenjene stroške in neugodne scenarije izvršitve. Stresni testi preučujejo večja neugodna gibanja brez jamstva varnosti. Demo rezultatov ni mogoče samodejno prenesti v resnično trgovanje.",
+      "Po vstopu pri 100 se stop 95 zaradi cenovne vrzeli izvede pri 90: izguba na enoto se podvoji.",
+      "Kaj kaže scenarij?",
+      [
+        "Stop se vedno izvede pri 95",
+        "Dejanska izguba lahko preseže načrtovano",
+        "Cena se mora vrniti"
+      ],
+      1,
+      "100 − 90 = 10 namesto načrtovanih 5."
+    ],
+    "capital-allocation": [
+      "Razporeditev kapitala",
+      "Kapital se razporedi med sredstva, likvidne rezerve in druge cilje. Utež pozicije je njena vrednost, deljena s skupno vrednostjo portfelja. Razporeditev je odvisna od časovnega horizonta, obveznosti in sposobnosti prenašanja izgub.",
+      "V hipotetičnem portfelju 10 000 enot ima pozicija vrednosti 2 000 utež 20 %.",
+      "Kolikšna je utež pozicije?",
+      [
+        "2 %",
+        "20 %",
+        "50 %"
+      ],
+      1,
+      "2 000 / 10 000 × 100 = 20 %."
+    ],
+    "capital-diversification": [
+      "Diverzifikacija in koncentracija",
+      "Diverzifikacija porazdeli izpostavljenost med različne vire tveganja. Številna sredstva iz istega sektorja niso nujno neodvisna. Koncentracija poveča vpliv ene pozicije; diverzifikacija ne odpravi izgub.",
+      "Pet sredstev, odvisnih od istega podjetja, še vedno lahko pomeni koncentracijo.",
+      "Kaj je pomembno za diverzifikacijo?",
+      [
+        "Samo število imen",
+        "Samo cene sredstev",
+        "Različni viri tveganja"
+      ],
+      2,
+      "Različna imena ne zagotavljajo neodvisnih tveganj."
+    ],
+    "capital-compound": [
+      "Obrestno obrestovanje",
+      "Ponovno vlaganje vsako obdobje spremeni osnovo izračuna za naslednje obdobje. Pri stalni stopnji r v n obdobjih je rezultat C × (1+r)^n. To je matematični scenarij, ne napoved donosa; dejanske stopnje se spreminjajo.",
+      "1 000 s hipotetično stopnjo 10 % na obdobje zraste na 1 210 po dveh obdobjih.",
+      "Kolikšna je končna vrednost?",
+      [
+        "1 200",
+        "1 210",
+        "2 000"
+      ],
+      1,
+      "1 000 × 1,1² = 1 210."
+    ],
+    "capital-return": [
+      "Donos portfelja",
+      "Brez zunanjih vplačil in izplačil je donos portfelja v obdobju vsota produktov začetnih uteži sredstev in ustreznih donosov. Denarni tokovi zahtevajo druge metode merjenja, kot sta TWR ali MWR.",
+      "60 % portfelja zraste za 10 %, 40 % pade za 5 %: donos 4 %.",
+      "Kolikšen je donos v primeru?",
+      [
+        "4 %",
+        "5 %",
+        "15 %"
+      ],
+      0,
+      "0,6 × 10 % + 0,4 × (−5 %) = 4 %."
+    ],
+    "capital-rebalance": [
+      "Ponovno uravnoteženje portfelja",
+      "Spremembe cen spreminjajo uteži portfelja. Ponovno uravnoteženje obnovi izbrano razporeditev in lahko povzroči transakcijske in davčne stroške. Ciljne uteži in pogostost niso univerzalne.",
+      "Sredstvo A predstavlja 70 od 100 enot, cilj pa je 60 %. Brez stroškov je treba prerazporediti 10 enot.",
+      "Kaj pomeni ponovno uravnoteženje?",
+      [
+        "Zagotovljen dobiček",
+        "Podvojitev vsake pozicije",
+        "Obnovitev ciljnih uteži"
+      ],
+      2,
+      "Ponovno uravnoteženje obnovi razporeditev, vendar ne zagotavlja donosa."
+    ],
+    "capital-inflation": [
+      "Nominalni in realni donos",
+      "Nominalni donos meri spremembo zneska, realni pa spremembo kupne moči. Natančna formula je (1 + nominalni donos) / (1 + inflacija) − 1.",
+      "Nominalni donos 8 % ob inflaciji 5 % ustreza približno 2,86 % realne rasti.",
+      "Kolikšen je realni donos?",
+      [
+        "13 %",
+        "Približno 2,86 %",
+        "8 %"
+      ],
+      1,
+      "1,08 / 1,05 − 1 ≈ 0,02857."
+    ],
+    "capital-reserve": [
+      "Rezerve in ohranjanje kapitala",
+      "Rezerve pomagajo izpolnjevati obveznosti brez prodaje sredstev v neugodnem času. Likvidnost, časovni horizont in možne izgube se ocenjujejo ločeno. Denar za nujne izdatke in učni kapital imata različna namena.",
+      "Prihodnje plačilo 1 000 in razpoložljive rezerve 600 pomenijo primanjkljaj 400.",
+      "Kaj kaže primer?",
+      [
+        "Likvidnostni primanjkljaj 400",
+        "Zagotovljeno izgubo 600",
+        "Dobiček 1 000"
+      ],
+      0,
+      "1 000 − 600 = 400: likvidnostni primanjkljaj."
+    ],
+    "capital-benchmark": [
+      "Rezultati in referenčni indeksi",
+      "Primerjava z ustreznim indeksom zahteva enako obdobje, valuto, primerljive stroške in upoštevanje razlik v tveganju. Absolutni dobiček ne dokazuje učinkovite uporabe kapitala. Kratkoročne ocene so lahko nezanesljive.",
+      "Hipotetični portfelj zraste za 6 %, referenčni indeks za 4 %: razlika pred prilagoditvijo tveganju je 2 odstotni točki.",
+      "Kolikšna je razlika?",
+      [
+        "2 odstotni točki",
+        "50 odstotnih točk",
+        "10 %"
+      ],
+      0,
+      "6 % − 4 % = 2 odstotni točki."
+    ],
+    "psych-fomo": [
+      "FOMO: strah pred zamujeno priložnostjo",
+      "FOMO nastane, ko rast cen ali rezultati drugih ustvarijo občutek nujnosti. Čustvene odločitve lahko nadomestijo vnaprej določena merila. Zamujena priložnost ni finančna izguba.",
+      "Cena hitro raste, toda merila učne hipoteze niso izpolnjena. Rast sama hipoteze ne potrjuje.",
+      "Kaj je neizveden posel?",
+      [
+        "Neizogibna izguba",
+        "Neizkoriščena priložnost, ne dejanska izguba",
+        "Potreba po takojšnjem vstopu"
+      ],
+      1,
+      "Brez posla ni izgube iz trgovanja."
+    ],
+    "psych-loss": [
+      "Odpor do izgub",
+      "Odpor do izgub je težnja, da izgube občutimo močneje kot enakovredne dobičke. To lahko oteži objektivno presojo novih informacij. Vstopna cena sama ne določa prihodnje cene.",
+      "Učna hipoteza je razveljavljena, vendar udeleženec čaka na vrnitev stare cene samo zato, da ne bi priznal napake.",
+      "Katero kognitivno pristranskost kaže primer?",
+      [
+        "Diverzifikacijo",
+        "Odpor do izgub",
+        "Ponovno uravnoteženje"
+      ],
+      1,
+      "Nepripravljenost priznati izgubo lahko oteži presojo hipoteze."
+    ],
+    "psych-revenge": [
+      "Maščevalno trgovanje (Revenge Trading)",
+      "Maščevalno trgovanje je impulzivna želja takoj nadomestiti izgubo z novim poslom. Prejšnje izgube ne povečajo verjetnosti pravilnosti naslednje hipoteze. Odmor in pregled procesa pomagata ločiti čustva od presoje.",
+      "Po dveh simuliranih izgubah udeleženec poveča naslednjo pozicijo samo zato, da bi hitro nadomestil izgubi.",
+      "Kaj spodbuja to odločitev?",
+      [
+        "Nove preverjene informacije",
+        "Zagotovljen grafični vzorec",
+        "Želja nadomestiti izgube"
+      ],
+      2,
+      "Prejšnje izgube same ne potrjujejo nove hipoteze."
+    ],
+    "psych-overconfidence": [
+      "Pretirana samozavest in naključje",
+      "Niz dobičkov lahko povzroči pretirano samozavest. Majhen vzorec ne omogoča zanesljivega razlikovanja spretnosti od naključja. Uspeh v simulaciji ne dokazuje prihodnje dobičkonosnosti.",
+      "Trije zaporedni uspešni simulirani posli ne dokazujejo robustnosti strategije.",
+      "Kaj lahko sklepamo iz treh rezultatov?",
+      [
+        "Samo rezultat tega majhnega vzorca",
+        "Zagotovljen uspeh",
+        "Odsotnost tveganja"
+      ],
+      0,
+      "Za presojo robustnosti je potrebnih več podatkov in preizkusov."
+    ],
+    "psych-confirmation": [
+      "Potrditvena pristranskost",
+      "Potrditvena pristranskost je težnja iskati in razlagati dokaze, ki podpirajo obstoječe prepričanje. Objektivna presoja upošteva tudi pogoje, ki bi lahko razveljavili hipotezo.",
+      "Opazimo možen obrat, vendar mu nekateri podatki nasprotujejo. Njihovo prezrtje vodi do enostranske presoje.",
+      "Kaj pomaga preverjati hipotezo?",
+      [
+        "Iskanje samo potrditvenih dokazov",
+        "Iskanje podpornih in nasprotujočih dokazov",
+        "Prezrtje nasprotij"
+      ],
+      1,
+      "Nasprotujoči dokazi so prav tako pomembni za presojo."
+    ],
+    "psych-anchoring": [
+      "Učinek sidranja",
+      "Sidranje je pretirana odvisnost od prve opažene vrednosti ali ocene. Prejšnji vrh, vstopna cena ali napoved lahko postanejo psihološka oporna točka kljub spremenjenim razmeram.",
+      "Sredstvo je prej stalo 100. Današnja cena 50 ne pomeni samodejno priložnosti.",
+      "Kaj dokazuje prejšnji vrh?",
+      [
+        "Nujno vrnitev cene",
+        "Zagotovljeno podcenjenost",
+        "Samo zgodovinsko dejstvo"
+      ],
+      2,
+      "Zgodovinska cena ne zagotavlja prihodnje vrednosti."
+    ],
+    "psych-recency": [
+      "Precenjevanje nedavnih dogodkov",
+      "Ta pristranskost pripisuje preveliko težo najnovejšim opažanjem v primerjavi s širšimi informacijami. Nekaj rastočih sveč ne zagotavlja nadaljevanja rasti. Pomembna sta merilo in kontekst.",
+      "Po treh zelenih svečah udeleženec meni, da je nadaljnja rast neizogibna.",
+      "Kje je napaka?",
+      [
+        "Uporaba OHLC",
+        "Precenjevanje najnovejših opažanj",
+        "Izračun obsega"
+      ],
+      1,
+      "Kratek niz ne zagotavlja naslednjega izida."
+    ],
+    "psych-herd": [
+      "Čredno vedenje in družbeni pritisk",
+      "Družbeno odobravanje lahko spodbuja posnemanje drugih brez neodvisne presoje. Priljubljenost ne dokazuje resničnosti. Razlikovati je treba opažanja, hipoteze in oglasne trditve.",
+      "Mnogi v klepetu obljubljajo zagotovljen dobiček. Število sporočil ni tržni dokaz.",
+      "Kaj kaže priljubljenost obljube?",
+      [
+        "Zagotovljen donos",
+        "Točnost napovedi",
+        "Samo razširjenost prepričanja"
+      ],
+      2,
+      "Priljubljenost in verodostojnost sta različna pojma."
+    ],
+    "psych-overtrade": [
+      "Pretirano trgovanje in utrujenost",
+      "Overtrading pomeni pretirano trgovanje glede na vnaprej določen proces. Pogosti posli povečujejo skupne stroške, utrujenost pa lahko zmanjša pozornost. Sprejemljivo je, da ni primernega scenarija.",
+      "Deset dodatnih poslov s provizijo 2 enoti na posel povzroči 20 enot stroškov brez drugih izdatkov.",
+      "Kolikšne so skupne dodatne provizije?",
+      [
+        "20",
+        "2",
+        "200"
+      ],
+      0,
+      "10 × 2 = 20. Pogostost sama ne dokazuje kakovosti."
+    ],
+    "psych-process": [
+      "Disciplina in presoja procesa",
+      "Kakovost odločitve in njen naključni izid sta različni stvari. Dobro utemeljena simulirana odločitev lahko prinese izgubo, slabo utemeljena pa dobiček. Presoja procesa vključuje spoštovanje pravil, stroške in kakovost podatkov.",
+      "Udeleženec krši učni načrt, a doseže dobiček. En rezultat ne potrjuje procesa.",
+      "Kaj v tem primeru kaže dobiček?",
+      [
+        "Kršitev pravil je vedno koristna",
+        "Opaženi izid, ne dokaz kakovosti odločitve",
+        "Odsotnost tveganja"
+      ],
+      1,
+      "En rezultat ne nadomesti presoje procesa."
+    ],
+    "fund-macro": [
+      "Makroekonomija in BDP",
+      "Bruto domači proizvod (BDP) meri vrednost končnih dobrin in storitev, proizvedenih v gospodarstvu v določenem obdobju. Realni BDP upošteva spremembe cen. Trgi se odzivajo tudi na odstopanja od pričakovanj, ne le na objavljene podatke.",
+      "Realni BDP zraste s 100 na 103 hipotetične enote.",
+      "Kolikšna je realna rast?",
+      [
+        "3 %",
+        "103 %",
+        "0,3 %"
+      ],
+      0,
+      "(103/100 − 1) × 100 = 3 %."
+    ],
+    "fund-inflation": [
+      "Inflacija in indeksi cen",
+      "Inflacija je rast splošne ravni cen. Indeks cen življenjskih potrebščin spremlja spremembo stroška košarice dobrin in storitev. Znižanje stopnje inflacije ne pomeni padca cen.",
+      "Indeks v letu zraste s 120 na 126.",
+      "Kolikšna je letna inflacija?",
+      [
+        "6 %",
+        "5 %",
+        "26 %"
+      ],
+      1,
+      "(126/120 − 1) × 100 = 5 %."
+    ],
+    "fund-rates": [
+      "Obrestne mere in centralne banke",
+      "Denarna politika vpliva na stroške financiranja, povpraševanje in vrednotenje sredstev. Ob nespremenjenih drugih pogojih višji zahtevani donos znižuje sedanjo vrednost fiksnih prihodnjih plačil. Odzivi trgov so odvisni tudi od pričakovanj.",
+      "Plačilo 110 čez leto je danes vredno 100 pri diskontni stopnji 10 %.",
+      "Kaj se zgodi s sedanjo vrednostjo ob rasti diskontne stopnje?",
+      [
+        "Vedno zraste",
+        "Se ne spremeni",
+        "Pade ob nespremenjenih drugih pogojih"
+      ],
+      2,
+      "Sedanja vrednost = prihodnje plačilo / (1 + stopnja)."
+    ],
+    "fund-news": [
+      "Gospodarski koledar in pričakovanja",
+      "Objave podatkov o zaposlenosti, inflaciji, BDP in odločitvah centralnih bank lahko spremenijo pričakovanja. Pomembni so referenčno obdobje, čas objave, popravki podatkov in odstopanja od soglasne napovedi. Smer odziva ni zagotovljena.",
+      "Pričakovana inflacija je 3 %, objavljena pa 4 %.",
+      "Kolikšno je odstopanje od pričakovanj?",
+      [
+        "1 odstotna točka",
+        "4 odstotne točke",
+        "7 %"
+      ],
+      0,
+      "4 % − 3 % = 1 odstotna točka."
+    ],
+    "fund-statements": [
+      "Trije računovodski izkazi",
+      "Bilanca stanja prikazuje sredstva, obveznosti in kapital na določen datum. Izkaz poslovnega izida prikazuje prihodke in odhodke v obdobju. Izkaz denarnih tokov prikazuje gibanje denarja. Dobiček in denarni tok nista isto.",
+      "Sredstva 500, obveznosti 300.",
+      "Kolikšen je lastni kapital?",
+      [
+        "800",
+        "200",
+        "300"
+      ],
+      1,
+      "Sredstva minus obveznosti = 200."
+    ],
+    "fund-margin": [
+      "Prihodki, dobiček in marže",
+      "Prihodki od prodaje odražajo računovodsko pripoznane prihodke. Čisti dobiček je rezultat po pripoznanih odhodkih in davkih. Čista marža je čisti dobiček, deljen s prihodki od prodaje. Primerjava zahteva primerljiva obdobja in računovodska pravila.",
+      "Prihodki 1 000, čisti dobiček 80.",
+      "Kolikšna je čista marža?",
+      [
+        "80 %",
+        "0,8 %",
+        "8 %"
+      ],
+      2,
+      "80 / 1 000 × 100 = 8 %."
+    ],
+    "fund-cashflow": [
+      "Denarni tokovi in dolg",
+      "Denarni tok iz poslovanja odraža denarna gibanja iz poslovne dejavnosti. Poenostavljeni prosti denarni tok je tok iz poslovanja minus kapitalski izdatki. Analiza dolga upošteva zapadlost, obrestne mere in sposobnost odplačevanja dolga.",
+      "Denarni tok iz poslovanja 120, kapitalski izdatki 50.",
+      "Kolikšen je poenostavljeni FCF?",
+      [
+        "70",
+        "170",
+        "50"
+      ],
+      0,
+      "120 − 50 = 70."
+    ],
+    "fund-valuation": [
+      "Tržna kapitalizacija in P/E",
+      "Tržna kapitalizacija delnic je cena delnice, pomnožena s številom delnic v obtoku. P/E je kapitalizacija, deljena z dobičkom, ki pripada lastnikom navadnih delnic v primerljivem obdobju. Pri ničelnem ali negativnem dobičku P/E navadno ni informativen. Nizek P/E ne dokazuje podcenjenosti.",
+      "Cena 20, 100 delnic, letni dobiček 200.",
+      "Kolikšno je razmerje P/E?",
+      [
+        "2",
+        "10",
+        "100"
+      ],
+      1,
+      "20 × 100 / 200 = 10."
+    ],
+    "fund-dcf": [
+      "Diskontiranje in vrednotenje",
+      "Metoda DCF oceni sedanjo vrednost pričakovanih prihodnjih denarnih tokov z diskontno stopnjo. Rezultat je občutljiv na predpostavke o rasti, tveganju in končni vrednosti. Metoda ne določa ene pravilne tržne cene.",
+      "Hipotetično plačilo 121 čez dve leti, letna diskontna stopnja 10 %.",
+      "Kolikšna je sedanja vrednost?",
+      [
+        "121",
+        "110",
+        "100"
+      ],
+      2,
+      "121 / 1,1² = 100."
+    ],
+    "fund-tokenomics": [
+      "Tokenomika in ponudba žetonov",
+      "Tokenomika proučuje izdajo, razdelitev, uporabnost, spodbude in odklepanje žetonov. Kapitalizacija žetonov v obtoku = cena × količina v obtoku. FDV je hipotetično vrednotenje celotne ponudbe po trenutni ceni, ne napoved pritoka kapitala. Notranji SP in MV nista denarno premoženje.",
+      "Hipotetični žeton stane 2, v obtoku jih je 100, največja ponudba je 500.",
+      "Kolikšna je kapitalizacija žetonov v obtoku?",
+      [
+        "200",
+        "1 000",
+        "500"
+      ],
+      0,
+      "2 × 100 = 200; FDV pri največji ponudbi = 1 000."
+    ],
+    "fund-dilution": [
+      "Razredčenje deleža in odklepanje žetonov",
+      "Povečanje števila enot lahko zmanjša delež obstoječega lastnika, če ne kupi dodatnih enot. Odklepanje ne pomeni nujno takojšnje prodaje, sprememba ponudbe pa ne določa samodejno cene. Preveri načrt izdaje in pogoje.",
+      "Lastnik ima 10 od 100 enot. Izdanih je še 100, njegova količina ostane enaka.",
+      "Kolikšen je njegov novi delež?",
+      [
+        "10 %",
+        "5 %",
+        "20 %"
+      ],
+      1,
+      "10 / 200 × 100 = 5 %."
+    ],
+    "fund-research": [
+      "Viri in temeljne hipoteze",
+      "Primarni viri vključujejo poročila izdajateljev, uradno statistiko in dokumente nadzornih organov. Preveri datum, referenčno obdobje, valuto, metodo, nasprotja interesov in nasprotujoče dokaze. Temeljna in tehnična analiza sta različni metodi; nobena ne zagotavlja rezultatov.",
+      "Na družbenih omrežjih obljubljajo rast dobička, vendar je poročila ne potrjujejo.",
+      "Kaj je preverljivo dejstvo?",
+      [
+        "Avtorjeva obljuba",
+        "Priljubljenost objave",
+        "Objavljeni podatki za določeno obdobje"
+      ],
+      2,
+      "Primarni podatki omogočajo preverjanje trditev; napovedi ostajajo hipoteze."
+    ],
+    "crypto-ledger": [
+      "Kriptovalute in veriženje blokov",
+      "Kriptovaluta je digitalno sredstvo, katerega pravila prenosa določa omrežni protokol. Veriga blokov je register povezanih podatkovnih blokov, katerega kopije lahko vzdržujejo neodvisna vozlišča. Vsa digitalna sredstva niso decentralizirana.",
+      "Vozlišča preverjajo prenos po pravilih omrežja.",
+      "Kaj je veriga blokov?",
+      [
+        "Geslo borze",
+        "Register povezanih podatkov",
+        "Jamstvo rasti cene"
+      ],
+      1,
+      "Veriga blokov shranjuje informacije, ne obljub donosa."
+    ],
+    "crypto-bitcoin": [
+      "Bitcoin, kriptografske zgoščene vrednosti in potrditve",
+      "Bitcoin povezuje bloke s kriptografskimi zgoščenimi vrednostmi in dovoljuje porabo sredstev z digitalnimi podpisi. Vozlišča preverjajo pravila; rudarji ustvarjajo bloke z dokazom o delu. Potrditve zmanjšujejo tveganje reorganizacije, vendar ne dajejo absolutnega jamstva.",
+      "Posel, vključen v blok, prejme prvo potrditev.",
+      "Kaj dokazuje digitalni podpis?",
+      [
+        "Pooblastilo z ustreznim ključem",
+        "Identiteto po potnem listu",
+        "Zagotovljen dobiček"
+      ],
+      0,
+      "Podpis dokazuje nadzor ustreznega ključa, ne osebne identitete."
+    ],
+    "crypto-consensus": [
+      "Soglasje: Proof of Work in Proof of Stake",
+      "PoW uporablja računsko delo; PoS uporablja ekonomski vložek validatorjev in pravila protokola. Viri, tveganja in dokončnost poslov se razlikujejo. Staking lahko vključuje zaklepanje sredstev, spremembe cen in kazni.",
+      "Bitcoin uporablja PoW, Ethereum PoS.",
+      "Kaj pomeni PoS?",
+      [
+        "Zagotovljene obresti",
+        "Proof of Work",
+        "Proof of Stake (dokaz o deležu)"
+      ],
+      2,
+      "Proof of Stake uporablja ekonomski vložek in pravila soglasja."
+    ],
+    "crypto-coins": [
+      "Kovanci, žetoni in pametne pogodbe",
+      "Izvorni kovanec pripada protokolu omrežja. Žeton se lahko izda v obstoječem omrežju s pametno pogodbo. Pametne pogodbe so programi s pravili izvajanja; napake kode in skrbniške pravice povzročajo tveganja.",
+      "ETH je izvorno sredstvo Ethereuma; ERC-20 je standard zamenljivih žetonov.",
+      "Kaj je pametna pogodba?",
+      [
+        "Program s pravili izvajanja",
+        "Bančni depozit",
+        "Zavarovanje pred izgubo"
+      ],
+      0,
+      "Koda izvaja pravila, vendar ne zagotavlja njihove varnosti."
+    ],
+    "crypto-wallet": [
+      "Denarnica, naslov in zasebni ključ",
+      "Denarnica upravlja ključe, ne shranjuje kovancev kot datotek. Javni naslov služi prejemanju sredstev; zasebni ključ omogoča podpise. Obnovitvena fraza lahko obnovi ključe številnih denarnic. Nikoli je ne deli.",
+      "Oseba, ki se izdaja za podporo uporabnikom, zahteva obnovitveno frazo. To je nevarno.",
+      "Česa ne smeš deliti niti s podporo?",
+      [
+        "Javnega naslova za prejem",
+        "Zasebnega ključa ali obnovitvene fraze",
+        "Imena omrežja"
+      ],
+      1,
+      "Imetnik tajnih ključev lahko nadzoruje sredstva."
+    ],
+    "crypto-custody": [
+      "Skrbništvo tretje strani in samostojna hramba",
+      "Pri samostojni hrambi uporabnik odgovarja za ključe in varnostne kopije. Pri skrbništvu tretje strani ključe upravlja posrednik, kar prinaša tveganje kibernetskih napadov, insolventnosti ali blokade. Strojne denarnice zmanjšajo nekatera tveganja, ne preprečijo pa vseh napak.",
+      "Stanje računa na borzi ne pomeni nadzora zasebnih ključev borze.",
+      "Katero dodatno tveganje prinaša skrbništvo tretje strani?",
+      [
+        "Zagotovljeno vračilo",
+        "Odsotnost tveganja",
+        "Tveganje posrednika"
+      ],
+      2,
+      "Dostop do sredstev je odvisen od posrednika."
+    ],
+    "crypto-transfer": [
+      "Omrežja, provizije in prenosi",
+      "Isti simbol lahko obstaja v različnih omrežjih. Naslov, omrežje, sredstvo in po potrebi memo/tag se morajo ujemati s podatki prejemnika. Provizije so odvisne od pravil protokola in obremenitve omrežja. Napačni prenosi so pogosto nepovratni.",
+      "Enaka imena žetonov ne pomenijo združljivih omrežij.",
+      "Kaj je treba preveriti pred prenosom?",
+      [
+        "Samo ceno",
+        "Omrežje, naslov, sredstvo in potrebne podatke",
+        "Samo logotip"
+      ],
+      1,
+      "Vsi podatki prenosa se morajo ujemati; napake so lahko nepovratne."
+    ],
+    "crypto-stable": [
+      "Stabilni kovanci in izguba cenovne vezave",
+      "Stabilni kovanec si prizadeva ohranjati ceno blizu referenčne vrednosti. Mehanizmi vključujejo rezerve, zavarovanje in algoritmična pravila. Cenovna vezava se lahko izgubi, nastanejo pa lahko težave z unovčenjem, likvidnostjo ali nasprotno stranko.",
+      "S hipotetičnim žetonom s ciljno ceno 1 se trguje po 0,90.",
+      "Kaj se je zgodilo?",
+      [
+        "Odstopanje 10 % od referenčne vrednosti",
+        "Zagotovljen donos 10 %",
+        "Cena se ne more spreminjati"
+      ],
+      0,
+      "Cena je odstopila za 10 %; vezava ni jamstvo."
+    ],
+    "crypto-exchange": [
+      "CEX, DEX in promptni trgi",
+      "Centralizirana borza (CEX) običajno upravlja račune in naročila. Decentralizirana borza (DEX) uporablja protokol in pametne pogodbe. Na promptnem trgu se izmenjuje samo sredstvo, v nasprotju z izvedenimi instrumenti. Stroški, likvidnost in tveganja se razlikujejo.",
+      "Menjava na DEX lahko poteka prek likvidnostnega sklada.",
+      "Kaj označuje DEX?",
+      [
+        "Vedno ničelne provizije",
+        "Vedno zagotovljena cena",
+        "Izvajanje prek decentraliziranega protokola"
+      ],
+      2,
+      "DEX uporablja protokol; tveganja izvedbe in kode ostajajo."
+    ],
+    "crypto-defi": [
+      "DeFi, likvidnostni skladi in donos",
+      "DeFi vključuje finančne aplikacije na verigi blokov, npr. menjavo in posojanje. Ponudniki likvidnosti so izpostavljeni spremembam sestave sklada, tveganju pogodb in izgubam v primerjavi z zgolj držanjem sredstev. APY je ocenjen letni donos z obrestnim obrestovanjem, ne zagotovljena stopnja.",
+      "Oglaševani visoki APY je lahko odvisen od začasnih spodbud.",
+      "Kaj pomeni visoki APY?",
+      [
+        "Zagotovljena plačila",
+        "Ocenjen letni donos ob določenih predpostavkah",
+        "Odsotnost tveganja"
+      ],
+      1,
+      "Ocene so odvisne od stopenj in pogojev; dejanski rezultati se lahko razlikujejo."
+    ],
+    "crypto-explorer": [
+      "Raziskovalci verig blokov in preglednost",
+      "Raziskovalci prikazujejo dostopne omrežne podatke, vključno s posli, bloki, stanji in naslovi. Zgoščena vrednost posla je identifikator, ne tajni ključ. Javna omrežja so pogosto psevdonimna, vendar je dejavnost naslovov mogoče povezati z osebami. Raziskovalec ne dokazuje zanesljivosti projekta.",
+      "Z zgoščeno vrednostjo je mogoče najti posel v ustreznem omrežju.",
+      "Kaj omogoča zgoščena vrednost posla?",
+      [
+        "Iskanje dostopnih podatkov posla",
+        "Razkritje zasebnega ključa",
+        "Napoved prihodnjih cen"
+      ],
+      0,
+      "Zgoščena vrednost identificira zapis, ne tajnega ključa."
+    ],
+    "crypto-security": [
+      "Prevare in digitalna varnost",
+      "Pogoste grožnje so ribarjenje, lažne aplikacije, obljube zagotovljenih donosov, lažna podpora in nevarna dovoljenja pametnih pogodb. Preverjaj uradne vire, nikoli ne vnašaj tajnih obnovitvenih fraz na neznanih straneh in ne podpisuj poslov, ki jih ne razumeš. Učenje na akademiji ne zahteva prave denarnice ali vplačila.",
+      "Neznana stran obljublja podvojitev sredstev po povezavi denarnice.",
+      "Kaj je opozorilni znak?",
+      [
+        "Učno besedilo",
+        "Odsotnost obveznega vplačila",
+        "Zagotovljena podvojitev na neznani strani"
+      ],
+      2,
+      "Zagotovljeni donosi in zahteve za dostop do denarnice so resni opozorilni znaki."
+    ]
+  },
+  "ui": {
+    "ui": [
+      "Light of the Sun Crypto Academy",
+      "Modul 2 · Osnove finančnih trgov",
+      "Brezplačni uvodni tečaj · 12 lekcij",
+      "Končano",
+      "Lekcija",
+      "Primer",
+      "Preveri znanje",
+      "Pravilno!",
+      "Poskusi znova.",
+      "Prejšnja",
+      "Naslednja",
+      "Vse lekcije so končane!",
+      "Napredek se shrani v tvoj račun. SP se ne dodeljujejo.",
+      "Tečaj je na voljo v slovenščini."
+    ],
+    "extra": [
+      "Učni modul",
+      "Modul 3 · Upravljanje tveganja",
+      "Brezplačni tečaj",
+      "Učni kalkulator · nakup brez vzvoda",
+      "Hipotetični kapital",
+      "Proračun tveganja, %",
+      "Vstopna cena",
+      "Stop",
+      "Cilj",
+      "Vstopni strošek na enoto",
+      "Izstopni strošek na enoto",
+      "Proračun izgube",
+      "Cele enote",
+      "Načrtovana izguba",
+      "Možni rezultat",
+      "Dobiček / tveganje",
+      "Uporabljeni kapital",
+      "Vnesi veljavne vrednosti: stop pod vstopno ceno, cilj nad njo.",
+      "Hipotetični izračun: stop ne zagotavlja cene izvršitve. To ni priporočilo za trgovanje.",
+      "Upad kapitala, %",
+      "Rast, potrebna za okrevanje",
+      "Upad mora biti najmanj 0 % in manjši od 100 %."
+    ],
+    "capitalWords": [
+      "Modul 4 · Upravljanje kapitala",
+      "Odpri tečaj",
+      "Zapri tečaj",
+      "Obrestno obrestovanje · hipotetični scenarij",
+      "Začetni kapital",
+      "Stopnja na obdobje, %",
+      "Število obdobij",
+      "Končna vrednost",
+      "Sprememba kapitala",
+      "Nominalni donos, %",
+      "Inflacija, %",
+      "Realni donos",
+      "Utež sredstva A, %",
+      "Donos A, %",
+      "Donos B, %",
+      "Donos portfelja",
+      "Preveri vnesene vrednosti",
+      "Učni izračuni niso napovedi donosov.",
+      "Uradni kanal Telegram"
+    ],
+    "psychWords": [
+      "Modul 5 · Psihologija trgovanja",
+      "Kontrolni seznam učnih odločitev",
+      "Znam pojasniti hipotezo in merila za njeno preverjanje.",
+      "Upoštevam nasprotujoče dokaze.",
+      "Razumem možne izgube in stroške.",
+      "Ne poskušam nadomestiti izgub ali posnemati tujih poslov.",
+      "Poslu se lahko odpovem brez občutka nujnosti.",
+      "Sem osredotočen in ne delujem pod vplivom utrujenosti.",
+      "Preverjeno",
+      "Vse točke so preverjene. To ni signal za trgovanje ali jamstvo.",
+      "Neoznačene točke so razlog za ponovno presojo učnega scenarija.",
+      "Ponastavi kontrolni seznam"
+    ],
+    "fundWords": [
+      "Modul 6 · Temeljna analiza",
+      "Učno vrednotenje podjetja",
+      "Cena delnice",
+      "Število delnic v obtoku",
+      "Letni čisti dobiček lastnikov navadnih delnic",
+      "Letni prihodki",
+      "Tržna kapitalizacija",
+      "P/E",
+      "Čista marža, %",
+      "Tokenomika · hipotetični žeton",
+      "Cena žetona",
+      "Ponudba v obtoku",
+      "Največja ponudba",
+      "Kapitalizacija žetonov v obtoku",
+      "FDV",
+      "Delež v obtoku, %",
+      "Diskontiranje",
+      "Prihodnje plačilo",
+      "Stopnja na obdobje, %",
+      "Število obdobij",
+      "Sedanja vrednost",
+      "Ni veljavne vrednosti",
+      "Hipotetični izračuni niso vrednotenja resničnih sredstev ali priporočila."
+    ],
+    "cryptoWords": [
+      "Modul 1 · Osnove kriptovalut",
+      "Dodatni viri",
+      "Kako deluje Bitcoin?",
+      "Varnost Ethereuma",
+      "Opozorila o kriptoprevarah"
+    ],
+    "progressWords": [
+      "Napredek se shrani v tvoj račun. Napredek gosta ostane v tem brskalniku. Za potrdilo odgovori na vprašanja po prijavi.",
+      "Sinhronizacija…",
+      "Sinhronizacija ni uspela. Poskusi znova",
+      "Shranjeno v račun",
+      "Napredek gosta"
+    ],
+    "exam": [
+      "Zaključni izpit",
+      "Končaj vseh 64 lekcij, da odkleneš izpit.",
+      "Začni izpit",
+      "Vprašanje",
+      "Prejšnje",
+      "Naslednje",
+      "Vnesi ime in priimek natančno tako, kot morata biti prikazana na potrdilu.",
+      "Ime in priimek",
+      "Pošlji v ocenjevanje",
+      "Prijavi se za opravljanje izpita in pridobitev potrdila.",
+      "Ni opravljeno",
+      "Opravljeno",
+      "Potrdilo o zaključenem tečaju",
+      "Shrani / natisni PDF",
+      "Ponovi izpit",
+      "Nalaganje…",
+      "Povezava s strežnikom ni uspela. Poskusi znova.",
+      "64 vprašanj · prag uspešnosti 52/64 · brezplačno · brez časovne omejitve. Učni izpit z dostopom do gradiva, ne nadzorovana akreditacija.",
+      "Pravilni odgovori",
+      "Potrdilo je že izdano",
+      "Številka potrdila",
+      "Datum izdaje",
+      "Notranje potrdilo akademije, ne poklicna licenca ali akreditacija. Ime navede udeleženec.",
+      "Pred izdajo preveri ime in priimek: shranjena bosta na potrdilu.",
+      "Odgovor zabeležen",
+      "Zapri izpit"
+    ]
+  }
+}
