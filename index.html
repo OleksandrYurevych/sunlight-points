@@ -308,6 +308,11 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
 .sm-learning-item{display:grid;gap:2px;text-align:start;color:#e4d5b7;background:#151e29;border:1px solid #344150;border-radius:6px;padding:7px;cursor:pointer;font:12px/1.4 system-ui}
 .sm-learning-item[aria-pressed=true]{border-color:#e8ba63;background:#30271c}
 .sm-learning-item span{font-weight:600;color:#e8ba63}
+.sm-learning-control{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:5px 0}
+.sm-learning-control button{border:1px solid #405064;border-radius:5px;background:#151e29;color:#e4d5b7;padding:6px 9px;cursor:pointer;font:600 11px system-ui}
+.sm-learning-control button[aria-pressed=true]{border-color:#58bda3;color:#83d9ac;background:#17312e}
+.sm-learning-mode{font-size:11px;color:#83d9ac}
+.sm-learning-mode[data-pinned=true]{color:#e8ba63}
 #sm-pattern-info .sm-learning-item small{margin:0;color:#b4c3d1}
 .sm-pattern-stats,.sm-pattern-ranking{margin:8px 0;border:1px solid #344150;border-radius:6px;padding:7px 8px}
 .sm-pattern-stats>small,.sm-pattern-ranking>small{display:block;color:#aab7c5;margin-top:5px}
@@ -328,7 +333,7 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
 .sm-atlas-panel svg{width:100%;max-height:180px;background:#101720;border-radius:5px}
 .sm-atlas-panel small{color:#9aa8b7}
 </style>
-<script src="./sunmarket-patterns.js?v=11"></script>
+<script src="./sunmarket-patterns.js?v=12"></script>
 <script src="./sunmarket-indicators.js?v=2"></script>
 <script src="./sunmarket-viewport.js?v=1"></script>
 <script src="./sunmarket-drawings.js?v=1"></script>
@@ -575,22 +580,24 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
  const liveKey=interval+':'+liveCandles.filter(c=>c.time+ms<=Date.now()).map(c=>[c.time,c.o,c.h,c.l,c.c,c.v].join(',')).join(';');
  if(liveKey!==lastLivePatternCache){const latest=engine.scan(liveCandles,ms);patternHistory=engine.mergeHistory(patternHistory,latest,liveCandles,ms,Date.now(),500);lastLivePatternCache=liveKey;}
  patternHistory=engine.evaluateHistory(patternHistory,liveCandles,ms,Date.now());
- const keyOf=p=>p.id+':'+candles[p.start]?.time+':'+candles[p.end]?.time;
- const recent=engine.recentPatterns(cachedPatterns,candles,ms),seen=new Set(),list=[...recent,...cachedPatterns].filter(p=>{const k=keyOf(p);if(seen.has(k))return false;seen.add(k);return true});
- let current=list.find(p=>keyOf(p)===selectedPattern)||recent[0]||list[0];
+ const keyOf=p=>engine.formationKey(p,candles);
+ const selection=engine.selectLearningPattern(cachedPatterns,candles,ms,Date.now(),selectedPattern),{recent,list,current}=selection;selectedPattern=selection.selected;
  const learningWords=({ru:['Паттерны последних 3 закрытых свечей','Автоматический выбор','Сейчас новых паттернов нет','Свечная модель','Геометрический кандидат','Ожидание пробоя','Пробой вверх','Пробой вниз','Сходство','Выбранная модель','На графике выделена одна модель; нажмите на другую для изучения.','Просмотр предыдущих свечей','Подтверждённый пробой'],uk:['Патерни останніх 3 закритих свічок','Автоматичний вибір','Наразі нових патернів немає','Свічкова модель','Геометричний кандидат','Очікування пробою','Пробій угору','Пробій униз','Схожість','Обрана модель','На графіку виділено одну модель; натисніть іншу для вивчення.','Перегляд попередніх свічок','Підтверджений пробій'],pl:['Formacje z 3 ostatnich zamkniętych świec','Wybór automatyczny','Brak nowych formacji','Formacja świecowa','Kandydat geometryczny','Oczekiwanie na wybicie','Wybicie w górę','Wybicie w dół','Podobieństwo','Wybrana formacja','Na wykresie zaznaczono jedną formację; wybierz inną.','Wcześniejsze świece','Potwierdzone wybicie'],ar:['أنماط آخر 3 شموع مغلقة','اختيار تلقائي','لا أنماط جديدة','نمط شموع','نمط هندسي محتمل','انتظار الاختراق','اختراق صاعد','اختراق هابط','التشابه','النمط المختار','يظهر نمط واحد على الرسم؛ اختر غيره للدراسة.','الشموع السابقة','اختراق مؤكد'],en:['Patterns from last 3 closed candles','Auto select','No new patterns','Candlestick pattern','Geometry candidate','Awaiting breakout','Upward breakout','Downward breakout','Similarity','Selected pattern','One pattern is highlighted; select another to study it.','Viewing earlier candles','Confirmed breakout']})[patternLang()]||['Patterns from last 3 closed candles','Auto select','No new patterns','Candlestick pattern','Geometry candidate','Awaiting breakout','Upward breakout','Downward breakout','Similarity','Selected pattern','One pattern is highlighted; select another to study it.','Viewing earlier candles','Confirmed breakout'];
  sel.replaceChildren();const autoOption=document.createElement('option');autoOption.value='';autoOption.textContent=learningWords[1];sel.append(autoOption);for(const p of list){const o=document.createElement('option');o.value=keyOf(p);o.textContent=pname(p.id)+' · '+new Date(candles[p.end].time).toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'})+(p.confirmed?' ✓':'');sel.append(o)}
  sel.disabled=!list.length;sel.value=selectedPattern&&list.some(p=>keyOf(p)===selectedPattern)?selectedPattern:'';
- const statsOpen=!!box.querySelector('.sm-pattern-stats[open]'),rankingOpen=!!box.querySelector('.sm-pattern-ranking[open]');box.replaceChildren();if(!current){const empty=document.createElement('p');empty.textContent=closed.length<5?words[2]:words[3];box.append(empty);}
+ const statsOpen=!!box.querySelector('.sm-pattern-stats[open]'),rankingOpen=!!box.querySelector('.sm-pattern-ranking[open]');box.replaceChildren();if(!current){const empty=document.createElement('p');empty.textContent=closed.length<5?words[2]:learningWords[2];box.append(empty);}
  else{
  const p=current,accent=p.kind==='chart'?'#e8ba63':'#8ac5ff',status=p.kind==='candle'?words[6]:p.geometryOnly?({ru:'Геометрический кандидат · без оценки пробоя',uk:'Геометричний кандидат · без оцінки пробою',pl:'Kandydat geometryczny · bez oceny wybicia',ar:'نمط هندسي محتمل دون تقييم الاختراق',en:'Geometric candidate · breakout not assessed'}[patternLang()]||'Geometric candidate · breakout not assessed'):p.confirmed?words[5]:words[4];
  const group=add('g',{'pointer-events':'none'}),put=(tag,attrs,txt)=>add(tag,attrs,txt,group);
+ const modeWords=({ru:['Авто','Закреплено'],uk:['Авто','Закріплено'],pl:['Auto','Przypięto'],ar:['تلقائي','مثبت'],en:['Auto','Pinned']})[patternLang()]||['Auto','Pinned'];
+ const chartLabel=(selectedPattern?modeWords[1]:modeWords[0])+' · '+pname(p.id)+(p.breakout?.direction==='up'?' ↑':p.breakout?.direction==='down'?' ↓':'');
+ put('text',{x:L+5,y:T-7,fill:accent,'font-size':11,'font-weight':'600','paint-order':'stroke',stroke:'#0c131d','stroke-width':3},chartLabel.length>64?chartLabel.slice(0,61)+'…':chartLabel);
  const cy=p=>Math.max(T+1,Math.min(B-1,y(p))),cx=i=>Math.max(L,Math.min(R,x(i)));
  if(p.kind==='chart'){
  put('polyline',{points:p.points.map(q=>cx(q.i)+','+cy(q.p)).join(' '),stroke:accent,'stroke-width':1.6,fill:'none','stroke-linejoin':'round'});
  for(const line of p.lines)put('polyline',{points:line.map(q=>cx(q.i)+','+cy(q.p)).join(' '),stroke:accent,'stroke-width':1.25,fill:'none','stroke-dasharray':'5 3'});
  p.points.forEach(q=>put('circle',{cx:cx(q.i),cy:cy(q.p),r:2.5,fill:'#101720',stroke:accent,'stroke-width':1.3}));
- if(['gartley','bat','butterfly','crab','deepcrab','cypher','abcd','shark','fivezero','altbat','threedrives','impulseup','impulsedn','zigzagup','zigzagdn'].includes(p.id)){const names=p.id==='abcd'||p.id.startsWith('zigzag')?['0','A','B','C']:p.id==='shark'?['O','X','A','B','C']:p.id==='fivezero'?['O','X','A','B','C','D']:p.id==='threedrives'?['0','1','A','2','B','3']:p.id.startsWith('impulse')?['0','1','2','3','4','5']:['X','A','B','C','D'];p.points.forEach((q,j)=>put('text',{x:cx(q.i),y:Math.max(T+10,Math.min(B-5,cy(q.p)+(q.type===1?-8:14))),'text-anchor':'middle','font-size':10,fill:accent,'paint-order':'stroke',stroke:'#0c131d','stroke-width':3},names[j]));}
+ if(['gartley','bat','butterfly','crab','deepcrab','cypher','abcd','shark','fivezero','altbat','threedrives','impulseup','impulsedn','zigzagup','zigzagdn'].includes(p.id)){const names=p.id==='abcd'?['A','B','C','D']:p.id.startsWith('zigzag')?['0','A','B','C']:p.id==='shark'?['O','X','A','B','C']:p.id==='fivezero'?['O','X','A','B','C','D']:p.id==='threedrives'?['0','1','A','2','B','3']:p.id.startsWith('impulse')?['0','1','2','3','4','5']:['X','A','B','C','D'];p.points.forEach((q,j)=>put('text',{x:cx(q.i),y:Math.max(T+10,Math.min(B-5,cy(q.p)+(q.type===1?-8:14))),'text-anchor':'middle','font-size':10,fill:accent,'paint-order':'stroke',stroke:'#0c131d','stroke-width':3},names[j]));}
  if(['hs','ihs'].includes(p.id)&&p.points.length===5){const names=patternLang()==='ru'?['ЛП','Г','ПП']:patternLang()==='uk'?['ЛП','Г','ПП']:['LS','H','RS'];[0,2,4].forEach((idx,j)=>{const q=p.points[idx];put('text',{x:cx(q.i),y:Math.max(T+10,Math.min(B-5,cy(q.p)+(p.id==='hs'?-8:14))),'text-anchor':'middle','font-size':10,fill:accent,'paint-order':'stroke',stroke:'#0c131d','stroke-width':3},names[j])})}
  }else{
  const bars=candles.slice(p.start,p.end+1),top=cy(Math.max(...bars.map(c=>c.h))),bottom=cy(Math.min(...bars.map(c=>c.l)));
@@ -629,7 +636,9 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
  }}
  box.append(section);
  }
- const feed=document.createElement('section'),feedHeader=document.createElement('strong'),feedHint=document.createElement('small'),feedList=document.createElement('div');feed.className='sm-learning-feed';feedHeader.textContent=learningWords[0]+' · '+recent.length+(viewportAnchor!==null?' · '+learningWords[11]:'');feedHint.textContent=learningWords[10];feedList.className='sm-learning-list';feed.append(feedHeader,feedHint,feedList);
+ const feed=document.createElement('section'),feedHeader=document.createElement('strong'),feedHint=document.createElement('small'),feedList=document.createElement('div'),control=document.createElement('div'),auto=document.createElement('button'),mode=document.createElement('span');feed.className='sm-learning-feed';feedHeader.textContent=learningWords[0]+' · '+recent.length+(viewportAnchor!==null?' · '+learningWords[11]:'');feedHint.textContent=learningWords[10];feedList.className='sm-learning-list';
+ const controlWords=({ru:['Автоматическое наблюдение','Модель закреплена','Нажмите для автоматического выбора новых фигур'],uk:['Автоматичне спостереження','Модель закріплена','Натисніть для автоматичного вибору нових фігур'],pl:['Automatyczna obserwacja','Formacja przypięta','Kliknij, by wybierać nowe formacje automatycznie'],ar:['مراقبة تلقائية','النمط مثبت','اضغط للاختيار التلقائي للأنماط الجديدة'],en:['Automatic observation','Pattern pinned','Click to automatically select new patterns']})[patternLang()]||['Automatic observation','Pattern pinned','Click to automatically select new patterns'];
+ control.className='sm-learning-control';auto.type='button';auto.textContent=controlWords[0];auto.setAttribute('aria-pressed',String(!selectedPattern));auto.title=controlWords[2];auto.onclick=()=>{selectedPattern='';draw();};mode.textContent=selectedPattern?controlWords[1]:controlWords[0];mode.className='sm-learning-mode';mode.dataset.pinned=String(!!selectedPattern);control.append(auto,mode);feed.append(feedHeader,control,feedHint,feedList);
  if(!recent.length){const empty=document.createElement('p');empty.textContent=learningWords[2];feedList.append(empty);}
  for(const p of recent){
  const b=document.createElement('button'),name=document.createElement('span'),status=document.createElement('small'),description=document.createElement('small');b.type='button';b.className='sm-learning-item';b.setAttribute('aria-pressed',String(current===p));name.textContent=pname(p.id);
