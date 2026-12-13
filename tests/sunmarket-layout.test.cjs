@@ -13,5 +13,7 @@ check(html.includes('ui.hidden=!v;learning.hidden=!v;'),'demo visibility synchro
 check(html.includes('demo.hidden=false;if(scroll)'),'chart remains visible on section change');
 check(html.includes("nav.scrollIntoView({block:'start',behavior:'smooth'})"),'tab navigates to shared panel');
 check(html.includes('#sunmarket-demo[hidden],#sm-demo-learning[hidden]{display:none!important}'),'hidden learning respected');
-check(html.indexOf('id="sun-treasury-overview"')>nav,'treasury below nav');
+check(!html.includes('id="sun-treasury-overview"'),'public treasury removed');
+check(!html.includes("client.rpc('sun_treasury_status')"),'public treasury polling removed');
+check(html.includes('id="lp-commission-total"'),'admin commissions retained');
 console.log('PASS: '+checks+' navigation layout checks');
