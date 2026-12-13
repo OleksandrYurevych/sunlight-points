@@ -237,14 +237,10 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
 #sunmarket-demo summary{cursor:pointer;font-weight:750;color:#f2cf89}
 #sunmarket-demo [hidden]{display:none!important}
 #sunmarket-demo .sm-demo-meta{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin:10px 0}
-#sm-demo-learning .sm-demo-bots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:10px 0}
-#sm-demo-learning .sm-demo-bots>div{padding:8px;border:1px solid #61563f;border-radius:9px;overflow-wrap:anywhere}
-#sm-demo-learning .sm-demo-bots strong,#sm-demo-learning .sm-demo-bots small{display:block}
 #sm-demo-chart{display:block;width:100%;height:auto;background:#0a111a;border-radius:8px}
 #sm-demo-trades{font-size:12px;overflow-wrap:anywhere}
 #sunmarket-demo .sm-demo-note{font-size:12px;color:#d9cdb4}
 #sm-demo-admin{display:flex;gap:8px;flex-wrap:wrap}
-@media(max-width:450px){#sm-demo-learning .sm-demo-bots{grid-template-columns:1fr}#sm-demo-learning .sm-demo-bots>div{display:flex;justify-content:space-between;gap:8px}}
 
 #sm-market-modes{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
 #sm-market-modes button{padding:9px 14px;border:1px solid #5d6371;border-radius:9px;background:#252e3a;color:#e7e9ed;font-weight:700}
@@ -436,7 +432,7 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
  if(!root||!client||document.getElementById('sunmarket-demo'))return;
  const ui=document.createElement('section');ui.id='sunmarket-demo';
  ui.innerHTML='<h3 id="sm-demo-heading"></h3><p class="sm-demo-note" id="sm-demo-note"></p><div class="sm-demo-meta"><strong id="sm-demo-price">—</strong><span id="sm-demo-status" role="status"></span><div id="sm-demo-admin" hidden><button type="button" id="sm-demo-toggle"></button></div></div><div class="sm-terminal" dir="ltr"><div class="sm-terminal-top"><div id="sm-demo-periods" role="group" aria-label="Candle interval"><button type="button" data-min="1" aria-pressed="true">1m</button><button type="button" data-min="5" aria-pressed="false">5m</button><button type="button" data-min="15" aria-pressed="false">15m</button><button type="button" data-min="60" aria-pressed="false">1h</button><button type="button" data-min="240" aria-pressed="false">4h</button></div><span class="sm-chart-demo-tag">DEMO · SP/MV</span></div><div class="sm-pattern-tools"><label><input type="checkbox" id="sm-pattern-enabled" checked><span id="sm-pattern-label">Patterns</span></label><select id="sm-pattern-select" aria-label="Detected patterns"></select><span id="sm-candle-clock" dir="ltr"></span></div><div id="sm-demo-ohlc" aria-live="off"></div><div id="sm-chart-navigation"></div><div id="sm-drawing-tools"></div><div id="sm-indicator-tools"></div><div class="sm-ma-legend" id="sm-ma-legend"><span style="color:#e5b950">MA(7)</span><span style="color:#d887c5">MA(25)</span><span style="color:#a396ed">MA(99)</span></div><svg id="sm-demo-chart" viewBox="0 0 760 420" role="img"></svg><div id="sm-indicator-panels"></div><div class="sm-terminal-bottom"><span id="sm-demo-volume"></span><span id="sm-demo-range"></span></div></div>';
- const learning=document.getElementById("sm-demo-learning");learning.innerHTML='<div id="sm-pattern-info" aria-live="polite"></div><div id="sm-pattern-academy"></div><div id="sm-pattern-quiz"></div><div class="sm-demo-bots" id="sm-demo-bots"></div><p id="sm-demo-trades"></p>';
+ const learning=document.getElementById("sm-demo-learning");learning.innerHTML='<div id="sm-pattern-info" aria-live="polite"></div><div id="sm-pattern-academy"></div><div id="sm-pattern-quiz"></div><p id="sm-demo-trades"></p>';
  const realStats=root.querySelector(':scope > .stat-grid'),realChart=root.querySelector(':scope > .market-wrap');if(!realStats||!realChart)return;
  const switcher=document.createElement('div');switcher.id='sm-market-modes';switcher.setAttribute('role','group');
  switcher.innerHTML='<button type="button" id="sm-mode-demo" aria-pressed="true">DEMO</button><button type="button" id="sm-mode-real" aria-pressed="false">Market</button>';
@@ -455,7 +451,7 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
  ar:['SunMarket Engine · تجريبي SP/MV','محاكاة تعليمية: صفقات بين الروبوتات فقط. الأسعار والأرصدة منفصلة عن سوق المشاركين ولا يمكن سحبها أو تحويلها.','نشط','متوقف','تشغيل','إيقاف','أحدث الصفقات التجريبية','لا صفقات','تعذر التحميل','شموع تجريبية · دقيقة','رصيد تجريبي','جارٍ التحقق…','تعذر التحكم']
  };
  const t=()=>dict[(document.documentElement.lang||'en').split('-')[0]]||dict.en;
- let enabled=null,admin=false,busy=false,trades=[],bots=[],authEpoch=0,interval=1,selectedPattern="",lastPatternCache="",cachedPatterns=[],cachedLevels=[],patternHistory=[],lastLivePatternCache="";
+ let enabled=null,admin=false,busy=false,trades=[],authEpoch=0,interval=1,selectedPattern="",lastPatternCache="",cachedPatterns=[],cachedLevels=[],patternHistory=[],lastLivePatternCache="";
  function labels(){modeLabels();let w=t();$('sm-demo-heading').textContent=w[0];$('sm-demo-note').textContent=w[1];$('sm-demo-toggle').textContent=enabled?w[5]:w[4];$('sm-demo-toggle').disabled=enabled===null||busy;$('sm-demo-admin').hidden=!admin;$('sm-demo-chart').setAttribute('aria-label',w[9].replace('1 minute',interval+' min').replace('1 минута',interval+' мин').replace('1 хвилина',interval+' хв'));}
  const n=(v,d=2)=>Number(v).toLocaleString(undefined,{maximumFractionDigits:d});
 
@@ -1062,9 +1058,9 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
  svg.onpointerleave=()=>{hover.setAttribute('visibility','hidden');setHeader(last)};
  }
  $('sm-demo-periods').addEventListener('click',e=>{const b=e.target.closest('button[data-min]');if(!b)return;interval=Number(b.dataset.min);drawingPending=[];viewportAnchor=null;viewportCount=60;selectedPattern='';lastPatternCache='';lastLivePatternCache='';candleClock();for(const item of $('sm-demo-periods').querySelectorAll('button'))item.setAttribute('aria-pressed',String(item===b));draw()});
- function render(){labels();$('sm-demo-status').textContent=enabled===null?t()[11]:enabled?t()[2]:t()[3];$('sm-demo-price').textContent=trades.length?n(trades.at(-1).price,4)+' demo SP / MV':'—';const host=$('sm-demo-bots');host.replaceChildren();for(const b of bots){let d=document.createElement('div'),h=document.createElement('strong'),p=document.createElement('small');h.textContent=b.name;p.textContent=n(b.demo_sp,0)+' demo SP · '+n(b.demo_mv,0)+' demo MV';d.append(h,p);host.append(d)}$('sm-demo-trades').textContent=t()[6]+': '+(trades.length?trades.slice(-3).reverse().map(r=>r.buyer+' ← '+r.seller+' · '+r.quantity_mv+' MV / '+r.amount_sp+' SP').join(' | '):t()[7]);draw()}
+ function render(){labels();$('sm-demo-status').textContent=enabled===null?t()[11]:enabled?t()[2]:t()[3];$('sm-demo-price').textContent=trades.length?n(trades.at(-1).price,4)+' demo SP / MV':'—';$('sm-demo-trades').textContent=t()[6]+': '+(trades.length?trades.slice(-3).reverse().map(r=>r.buyer+' ← '+r.seller+' · '+r.quantity_mv+' MV / '+r.amount_sp+' SP').join(' | '):t()[7]);draw()}
  let loading=false;
- async function refresh(){if(loading)return;loading=true;try{const [c,b,r]=await Promise.all([client.from('sunmarket_demo_config').select('enabled').eq('id',1).single(),client.from('sunmarket_demo_bots').select('name,demo_sp,demo_mv').order('name'),client.from('sunmarket_demo_trades').select('created_at,buyer,seller,quantity_mv,amount_sp,price').order('id',{ascending:false}).limit(1000)]);if(c.error||b.error||r.error)throw Error();enabled=c.data.enabled;bots=b.data;trades=r.data.reverse();render()}catch{$('sm-demo-status').textContent=t()[8]}finally{loading=false}}
+ async function refresh(){if(loading)return;loading=true;try{const [c,r]=await Promise.all([client.from('sunmarket_demo_config').select('enabled').eq('id',1).single(),client.from('sunmarket_demo_trades').select('created_at,buyer,seller,quantity_mv,amount_sp,price').order('id',{ascending:false}).limit(1000)]);if(c.error||r.error)throw Error();enabled=c.data.enabled;trades=r.data.reverse();render()}catch{$('sm-demo-status').textContent=t()[8]}finally{loading=false}}
  async function role(){const e=++authEpoch;admin=false;labels();const a=await client.auth.getSession();if(e!==authEpoch||!a.data?.session)return;const r=await client.rpc('lp_my_account_badges');if(e!==authEpoch)return;admin=!r.error&&r.data?.role==='admin';labels()}
  $('sm-demo-toggle').addEventListener('click',async()=>{if(!admin||busy||enabled===null)return;busy=true;labels();try{const r=await client.from('sunmarket_demo_config').update({enabled:!enabled}).eq('id',1).select('enabled').single();if(r.error)throw Error();enabled=r.data.enabled;render()}catch{$('sm-demo-status').textContent=t()[12]}finally{busy=false;labels()}});
  client.auth.onAuthStateChange(()=>{++authEpoch;admin=false;labels();setTimeout(()=>role().catch(()=>{}),0)});
