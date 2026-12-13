@@ -346,7 +346,7 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
 <script src="./sunmarket-viewport.js?v=1"></script>
 <script src="./sunmarket-drawings.js?v=1"></script>
 <script src="./sunmarket-quiz.js?v=2"></script>
-<script src="./sunmarket-course.js?v=4"></script>
+<script src="./sunmarket-course.js?v=5"></script>
 <style>
 #sm-course{margin:15px 0;color:inherit;text-align:start}
 #sm-course .sm-course-card{padding:12px;border:1px solid #806c37;border-radius:10px;display:grid;gap:9px}
@@ -392,6 +392,10 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
  const psychWords={ru:['Модуль 4 · Психология трейдинга','Чек-лист учебного решения','Я могу объяснить гипотезу и критерии её проверки.','Я рассмотрел данные, противоречащие моей гипотезе.','Я понимаю возможные потери и издержки.','Я не пытаюсь отыграться или повторить чужую сделку.','Я могу отказаться от сделки без ощущения срочности.','Я сосредоточен и не действую под влиянием усталости.','Отмечено','Все пункты рассмотрены. Это не сигнал к сделке и не гарантия результата.','Неотмеченные пункты — повод пересмотреть учебный сценарий.','Сбросить чек-лист'],
  uk:['Модуль 4 · Психологія трейдингу','Чек-лист навчального рішення','Я можу пояснити гіпотезу та критерії її перевірки.','Я розглянув дані, що суперечать моїй гіпотезі.','Я розумію можливі втрати та витрати.','Я не намагаюся відігратися або повторити чужу угоду.','Я можу відмовитися від угоди без відчуття терміновості.','Я зосереджений і не дію під впливом втоми.','Позначено','Усі пункти розглянуто. Це не сигнал до угоди й не гарантія результату.','Непозначені пункти — привід переглянути навчальний сценарій.','Скинути чек-лист'],
  en:['Module 4 · Trading psychology','Educational decision checklist','I can explain the hypothesis and its test criteria.','I have considered evidence against my hypothesis.','I understand possible losses and costs.','I am not trying to win losses back or copy another trade.','I can skip the trade without a sense of urgency.','I am focused and not acting under fatigue.','Reviewed','All items reviewed. This is not a trade signal or a guarantee.','Unchecked items are a reason to reconsider the educational scenario.','Reset checklist']};
+ const fundWords={ru:['Модуль 5 · Фундаментальный анализ','Учебная оценка компании','Цена акции','Акций в обращении','Годовая чистая прибыль акционеров','Годовая выручка','Капитализация','P/E','Чистая маржа, %','Токеномика · условный токен','Цена токена','Предложение в обращении','Максимальное предложение','Капитализация в обращении','FDV','Доля в обращении, %','Дисконтирование','Будущий платёж','Ставка за период, %','Количество периодов','Текущая стоимость','Нет корректного значения','Условные расчёты не являются оценкой реальных активов или рекомендацией.'],
+ uk:['Модуль 5 · Фундаментальний аналіз','Навчальна оцінка компанії','Ціна акції','Акцій в обігу','Річний чистий прибуток акціонерів','Річна виручка','Капіталізація','P/E','Чиста маржа, %','Токеноміка · умовний токен','Ціна токена','Пропозиція в обігу','Максимальна пропозиція','Капіталізація в обігу','FDV','Частка в обігу, %','Дисконтування','Майбутній платіж','Ставка за період, %','Кількість періодів','Поточна вартість','Немає коректного значення','Умовні розрахунки не є оцінкою реальних активів або рекомендацією.'],
+ en:['Module 5 · Fundamental analysis','Educational company valuation','Share price','Outstanding shares','Annual net earnings attributable to common shareholders','Annual revenue','Market capitalization','P/E','Net margin, %','Tokenomics · hypothetical token','Token price','Circulating supply','Maximum supply','Circulating market cap','FDV','Circulating share, %','Discounting','Future payment','Rate per period, %','Number of periods','Present value','No valid value','Hypothetical calculations are not valuations of actual assets or recommendations.']};
+ const fundState={price:'20',shares:'100',earnings:'200',revenue:'1000',tokenPrice:'2',circulating:'100',maximum:'500',payment:'121',rate:'10',periods:'2'};
  const psychChecks=Array(6).fill(false);
  const capitalState={capital:'1000',rate:'10',periods:'2',nominal:'8',inflation:'5',weight:'60',a:'10',b:'-5'};
  const calcState={capital:'10000',riskPercent:'0.5',entry:'100',stop:'95',target:'110',entryCost:'0',exitCost:'0',drawdown:'20'};
@@ -419,8 +423,21 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
  for(let i=0;i<6;i++){const label=el('label');label.className='sm-psych-check';const field=el('input');field.type='checkbox';field.checked=psychChecks[i];field.onchange=()=>{psychChecks[i]=field.checked;update();};inputs.push(field);label.append(field,el('span',w[i+2]));box.append(label);}
  box.append(status,button(w[11],()=>{psychChecks.fill(false);inputs.forEach(f=>f.checked=false);update();}));update();return box;
  }
+ function fundamentalCalculators(w){
+ const wrap=el('div'),value=k=>fundState[k].trim()===''?NaN:Number(fundState[k]),fmt=v=>Number.isFinite(v)?Number(v).toLocaleString(lang,{maximumFractionDigits:4}):w[21];
+ const section=(title,fields,compute)=>{
+ const box=el('details');box.className='sm-course-calc';box.open=true;box.append(el('summary',w[title]));const grid=el('div');grid.className='sm-course-fields';const output=el('div');output.className='sm-course-result';output.setAttribute('aria-live','polite');
+ const update=()=>{output.replaceChildren();for(const [i,v] of compute()){const row=el('div');row.append(el('span',w[i]),el('strong',fmt(v)));output.append(row);}};
+ for(const [k,i] of fields){const label=el('label',w[i]),field=el('input');field.type='number';field.step=k==='periods'?'1':'any';field.value=fundState[k];field.oninput=()=>{fundState[k]=field.value;update();};label.append(field);grid.append(label);}
+ box.append(grid,output);update();wrap.append(box);
+ };
+ section(1,[['price',2],['shares',3],['earnings',4],['revenue',5]],()=>{const r=api.equityMetrics({price:value('price'),shares:value('shares'),earnings:value('earnings'),revenue:value('revenue')});return [[6,r?.cap],[7,r?.pe],[8,r?.margin]];});
+ section(9,[['tokenPrice',10],['circulating',11],['maximum',12]],()=>{const r=api.tokenMetrics({price:value('tokenPrice'),circulating:value('circulating'),maximum:value('maximum')});return [[13,r?.cap],[14,r?.fdv],[15,r?.circulatingPercent]];});
+ section(16,[['payment',17],['rate',18],['periods',19]],()=>[[20,api.presentValue({payment:value('payment'),rate:value('rate'),periods:value('periods')})]]);
+ wrap.append(el('small',w[22]));return wrap;
+ }
  function render(){
- const requested=(document.documentElement.lang||'en').toLowerCase().split('-')[0];lang=ui[requested]?requested:'en';const words=ui[lang],w=extra[lang],cw=capitalWords[lang],pw=psychWords[lang],lessons=api.lessons(lang,moduleId),l=lessons[index];if(!l)return;const done=lessons.filter(item=>completed.has(item.id)).length,modName=id=>id==='risk'?w[1]:id==='capital'?cw[0]:id==='psychology'?pw[0]:words[1];
+ const requested=(document.documentElement.lang||'en').toLowerCase().split('-')[0];lang=ui[requested]?requested:'en';const words=ui[lang],w=extra[lang],cw=capitalWords[lang],pw=psychWords[lang],fw=fundWords[lang],lessons=api.lessons(lang,moduleId),l=lessons[index];if(!l)return;const done=lessons.filter(item=>completed.has(item.id)).length,modName=id=>id==='risk'?w[1]:id==='capital'?cw[0]:id==='psychology'?pw[0]:id==='fundamental'?fw[0]:words[1];
  const card=el('section');card.className='sm-course-card';const title=el('h3',words[0]),module=el('h4',modName(moduleId)),intro=el('small',w[2]+' · '+lessons.length),count=el('span',words[3]+': '+done+'/'+lessons.length);count.className='sm-course-count';
  const launch=button(courseOpen?cw[2]:cw[1],()=>{courseOpen=!courseOpen;render();});launch.setAttribute('aria-expanded',String(courseOpen));
  if(!courseOpen){card.append(title,el('small',w[2]+' · '+completed.size+'/'+ids.size),launch);host.replaceChildren(card);return;}
@@ -433,7 +450,7 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
  l.options.forEach((option,i)=>{const b=button(option,()=>{choice=i;const check=api.checkAnswer(l.id,i,lang);if(check?.correct){completed.add(l.id);try{localStorage.setItem(key,JSON.stringify([...completed]));}catch{}}render();});if(result&&choice===i)b.dataset.result=result.correct?'correct':'wrong';if(result?.correct)b.disabled=true;choices.append(b);});card.append(choices);
  if(result){const status=el('p',result.correct?words[7]+' '+result.explanation:words[8]);status.setAttribute('role','status');card.append(status);}
  const nav=el('div');nav.className='sm-course-nav';const prev=button(words[9],()=>{index--;choice=null;render();}),next=button(words[10],()=>{index++;choice=null;render();});prev.disabled=index===0;next.disabled=index>=lessons.length-1||!completed.has(l.id);nav.append(prev,next);card.append(nav);
- if(done===lessons.length)card.append(el('strong',words[11]));if(moduleId==='risk')card.append(calculator(w));if(moduleId==='capital')card.append(capitalCalculator(cw));if(moduleId==='psychology')card.append(psychologyChecklist(pw));card.append(el('small',words[12]),el('small',words[13]));host.replaceChildren(card);
+ if(done===lessons.length)card.append(el('strong',words[11]));if(moduleId==='risk')card.append(calculator(w));if(moduleId==='capital')card.append(capitalCalculator(cw));if(moduleId==='psychology')card.append(psychologyChecklist(pw));if(moduleId==='fundamental')card.append(fundamentalCalculators(fw));card.append(el('small',words[12]),el('small',words[13]));host.replaceChildren(card);
  }
  new MutationObserver(()=>render()).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});render();
 })();
