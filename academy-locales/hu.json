@@ -1,0 +1,980 @@
+{
+  "lessons": {
+    "market": [
+      "Mi a piac?",
+      "A piacok összekapcsolják a vevőket és az eladókat. Ügylet akkor jön létre, amikor a feltételeik egyeznek. A részvény tulajdonrészt, a kötvény adósságot testesít meg, a devizapár két pénznemet hasonlít össze. A SunPoint Markets SP és MV egységei belső oktatási egységek, nem pénzügyi eszközök.",
+      "A 4 SP/MV jegyzés egy MV-ért 4 SP-t jelent. Három MV díjak nélkül 12 SP-be kerül.",
+      "Mit jelent a 4 SP/MV?",
+      [
+        "4 SP egy MV-ért",
+        "4 MV egy SP-ért",
+        "Garantált 4%-os hozam"
+      ],
+      0,
+      "A jegyzés a bázisegység árát a jegyzett pénznem egységeiben fejezi ki."
+    ],
+    "orders": [
+      "Megbízások és teljesítésük",
+      "A piaci megbízás azonnali teljesítésre törekszik az elérhető árakon, árgarancia nélkül. A limitáras megbízás maximális vételi vagy minimális eladási árat rögzít, de a teljesítést nem garantálja. A stop megbízás a kiváltási szint elérésekor aktiválódik; teljesítése a típustól függ.",
+      "A 10-es vételi limit kizárja a 11-es vételárat, de 10-en lehet, hogy nincs eladó.",
+      "Mit korlátoz a vételi limitáras megbízás?",
+      [
+        "A teljesítés idejét",
+        "A maximális vételárat",
+        "A jövőbeli nyereséget"
+      ],
+      1,
+      "A limit az elfogadható árat határozza meg, de nem garantálja a teljesítést."
+    ],
+    "liquidity": [
+      "Likviditás, spread és árfolyamcsúszás",
+      "A likviditás azt mutatja, mennyire lehet egy eszközzel kereskedni az ár jelentős befolyásolása nélkül. A bid a legjobb elérhető vételi, az ask a legjobb eladási ajánlat. A spread az ask és a bid különbsége. Az árfolyamcsúszás (slippage) a várt és a tényleges teljesítési ár különbsége.",
+      "9,90 bid és 10,10 ask mellett a spread 0,20. Egy nagy megbízás több áron is teljesülhet.",
+      "Mekkora a spread 9,90 és 10,10 között?",
+      [
+        "0,20",
+        "20",
+        "10"
+      ],
+      0,
+      "Spread = ask − bid = 0,20."
+    ],
+    "ohlc": [
+      "Japán gyertyák: OHLC",
+      "A gyertya egy időszak négy árát ábrázolja: O — nyitóár, H — maximum, L — minimum, C — záróár. A test a nyitó- és záróárat köti össze, a kanócok a szélsőértékeket mutatják. Ha C nagyobb O-nál, a gyertya emelkedő, ha kisebb, csökkenő. A színek a beállításoktól függenek.",
+      "O=100, H=112, L=96, C=108: test 8, felső kanóc 4, alsó kanóc 4.",
+      "Melyik a legmagasabb ár?",
+      [
+        "108",
+        "100",
+        "112"
+      ],
+      2,
+      "H az időszak legmagasabb ára."
+    ],
+    "timeframes": [
+      "Idősíkok és a gyertya zárása",
+      "Az idősík meghatározza a gyertya időtartamát: 1m egy perc, 1h egy óra. A hosszabb idősíkok összevonják az ügyleteket és elfedik a kisebb mozgások egy részét. A nyitott gyertya alakja változhat, és nem erősít meg véglegesen egy alakzatot. A hiányzó ügyleteket nem szabad kitalált árakkal helyettesíteni.",
+      "Egy órás gyertya számos különböző perces mozgást tartalmazhat.",
+      "Mi változhat a gyertya zárása előtt?",
+      [
+        "Csak a neve",
+        "A maximum, a minimum és az aktuális záróár",
+        "Semmi"
+      ],
+      1,
+      "H, L és C végleges értéke csak az időszak végén ismert."
+    ],
+    "trend": [
+      "Trend és piaci szerkezet",
+      "Az emelkedő trendet gyakran egyre magasabb csúcsok és mélypontok, a csökkenőt egyre alacsonyabbak jellemzik. Az oldalazó piacnak nincs tartós iránya. A trend a megfigyelés léptékétől függ, és nem szükségszerűen folytatódik.",
+      "A 105, 110, 115 csúcsok és a 98, 103, 108 mélypontok emelkedő szerkezetet mutatnak.",
+      "Mi jellemzi az emelkedő szerkezetet?",
+      [
+        "Alacsonyabb csúcsok és mélypontok",
+        "Azonos árak",
+        "Magasabb csúcsok és mélypontok"
+      ],
+      2,
+      "Az emelkedő szélsőértékek sorozata emelkedő szerkezetet ír le."
+    ],
+    "levels": [
+      "Támasz és ellenállás",
+      "A támasz olyan zóna, ahol az eső ár korábban kereslettel találkozott; az ellenállás olyan zóna, ahol az emelkedő ár kínálattal találkozott. Megfigyelt zónák, nem áthatolhatatlan akadályok. Hamis kitörés is előfordulhat. Kitörés után a szerepek felcserélődhetnek, de ez bizonytalan.",
+      "A 100 körüli ismételt felfelé pattanások támaszzónát jelezhetnek.",
+      "Garantálja a támasz a fordulatot?",
+      [
+        "Igen, mindig",
+        "Nem",
+        "Csak zöld gyertya esetén"
+      ],
+      1,
+      "A szint megfigyelés, nem a jövőbeli mozgás garanciája."
+    ],
+    "volume": [
+      "Kereskedési volumen",
+      "A volumen az adott időszakban kereskedett mennyiséget, a forgalmi érték pedig annak értékét méri. A nagyobb volumen fokozott aktivitást jelezhet, de önmagában nem határozza meg az ár irányát. Demópiacunk SP-volumene belső ügyleteket tükröz, nem a világ tőzsdéinek forgalmát.",
+      "150-es volumenű gyertya 100-as referenciaátlag mellett 1,5-szeres relatív volumennel rendelkezik.",
+      "Mit jelent az 1,5-szeres relatív volumen?",
+      [
+        "Az árnak emelkednie kell",
+        "A volumen 50%-kal magasabb a referenciaátlagnál",
+        "A hozam 150%"
+      ],
+      1,
+      "150 / 100 = 1,5; az aktivitást hasonlítjuk össze, nem a jövőbeli árakat."
+    ],
+    "indicators": [
+      "Indikátorok és korlátaik",
+      "Az SMA és az EMA simítja az árakat; az RSI 0–100 skálán méri a relatív momentumot; a MACD két EMA-t hasonlít össze; az ATR a volatilitást méri; a Bollinger-szalagok statisztikai tartományt mutatnak. Az indikátorok múltbeli adatokat használnak, és késhetnek. Túl kevés gyertya esetén a számítások nem értelmezhetők.",
+      "A 70 feletti RSI hagyományosan túlvett tartománynak számít, de erős trend esetén ott maradhat.",
+      "Mit mér az ATR?",
+      [
+        "A trend jövőbeli irányát",
+        "A kereskedési volument",
+        "A volatilitást"
+      ],
+      2,
+      "Az ATR az átlagos valós tartományt méri, nem az irányt."
+    ],
+    "patterns": [
+      "Grafikon alakzatok és megerősítés",
+      "A grafikon alakzata az ármozgás ismétlődő formája. Fontos a kontextus, az idősík és a megerősítési kritérium: egy lehetséges geometriai alakzat még nem megerősített kitörés. A hasonlósági pontszám az alakot, nem a siker valószínűségét jellemzi. Megerősített kitörés is kudarcot vallhat.",
+      "A dupla csúcs két hasonló csúcsot tartalmazhat, de a nyakvonal áttörését csak a megfelelő gyertyazárás erősíti meg.",
+      "Mit jelent az alakzat 95%-os hasonlósága?",
+      [
+        "95%-os nyereségvalószínűség",
+        "A geometriai kritériumok értékelése",
+        "Garantált fordulat"
+      ],
+      1,
+      "A geometriai hasonlóság nem statisztikai hozamvalószínűség."
+    ],
+    "returns": [
+      "Árváltozások és tranzakciós költségek",
+      "Százalékos változás = (végső ár − kezdeti ár) / kezdeti ár × 100%. Az ügylet eredménye a mennyiségtől, díjaktól és árfolyamcsúszástól is függ. Azonos százalékú nyereség és veszteség nem egyenlíti ki egymást.",
+      "100 20%-kal 120-ra nő, majd 20%-kal 96-ra esik: nettó veszteség 4%.",
+      "Mi az eredmény +20% és −20% után?",
+      [
+        "0%",
+        "−4%",
+        "+4%"
+      ],
+      1,
+      "1,20 × 0,80 = az eredeti érték 0,96-szorosa."
+    ],
+    "demo": [
+      "Demópiacok és hipotézisek tesztelése",
+      "A demópiacok valódi pénzzel végzett ügyletek nélkül teszik lehetővé a megfigyelést. A szimulációk likviditás, résztvevők, költségek és teljesítés tekintetében eltérnek a valódi piacoktól. A hipotézis teszteléséhez előre meghatározott szabályok és a kialakításukhoz nem használt adatok szükségesek.",
+      "Figyeld meg az alakzat változását a gyertyazárás előtt és után, majd hasonlítsd össze az alakzatok atlaszával.",
+      "Mit bizonyít a sikeres demóeredmény?",
+      [
+        "Garantált valódi nyereséget",
+        "A hipotézis mindig igaz",
+        "Csak az adott oktatási megfigyelés eredményét"
+      ],
+      2,
+      "A szimuláció segíti a tanulást, de nem bizonyít jövőbeli hozamot."
+    ],
+    "risk-budget": [
+      "Kockázat és veszteségkeret",
+      "A kockázat kedvezőtlen eredmény lehetősége, beleértve az egész pozíció elvesztését. A kockázati keret az ügylet előtt meghatározza a tervezett veszteséget. A kockázati százalék oktatási paraméter, nem általános szabály.",
+      "10 000 hipotetikus tőke és 0,5%-os keret mellett a tervezett veszteség 50.",
+      "Mekkora a veszteségkeret?",
+      [
+        "500",
+        "50",
+        "5"
+      ],
+      1,
+      "10 000 × 0,005 = 50."
+    ],
+    "risk-stop": [
+      "Stop-loss és a hipotézis érvénytelenítése",
+      "A stop kilépési feltételt határoz meg, ha az ár a hipotézissel ellentétesen mozog. A stop-market nem garantál teljesítési árat; a stop-limit teljesítetlen maradhat. Az árrések és az alacsony likviditás növelhetik a veszteséget.",
+      "Hipotetikus long pozíció 100-on, stop 95-ön: egységenként 5 tervezett árkockázat költségek előtt.",
+      "Garantálja a stop a pontosan 5 egységnyi veszteséget?",
+      [
+        "Igen",
+        "Csak éjszaka",
+        "Nem"
+      ],
+      2,
+      "A tényleges teljesítési ár eltérhet a stop szintjétől."
+    ],
+    "risk-position": [
+      "Pozícióméret",
+      "A tervezett pozícióméret a veszteségkeret és az egységnyi kockázat hányadosa, a becsült költségekkel együtt. A tőkeáttétel nélküli hipotetikus vételt a rendelkezésre álló tőke korlátozza. A lefelé kerekítés csökkenti a tervezett kockázatot.",
+      "Keret 50, belépés 100, stop 95, költség 0: 50 / 5 = 10 egység.",
+      "Hány egység lehetséges a példában?",
+      [
+        "10",
+        "50",
+        "500"
+      ],
+      0,
+      "50 / (100 − 95) = 10."
+    ],
+    "risk-reward": [
+      "Kockázat és lehetséges nyereség (R)",
+      "R az eredetileg tervezett kockázat egy egysége. A lehetséges nettó nyereség és a tervezett veszteség hányadosa a cél és a stop távolságát hasonlítja össze a költségekkel együtt. A hányados önmagában nem tartalmazza az eredmények valószínűségét.",
+      "Belépés 100, stop 95, cél 110, költség nélkül: kockázat 5, nyereség 10, arány 2:1.",
+      "Mekkora a nyereség/kockázat arány?",
+      [
+        "1:2",
+        "2:1",
+        "10:1"
+      ],
+      1,
+      "10 / 5 = 2. A magas arány nem garantál nyereségességet."
+    ],
+    "risk-expectancy": [
+      "Várható érték",
+      "A várható érték a feltételezett valószínűségek és eredménynagyságok melletti átlagos eredmény. Két kimenetel esetén E = p × W − (1 − p) × L, ahol W és L az átlagos nettó nyereség és veszteség nagysága. A mintákból származó becslések bizonytalanok lehetnek.",
+      "40% esély 2R nyereségre és 60% esély 1R veszteségre: E = 0,2R a további költségek előtt.",
+      "Mekkora a várható érték a példában?",
+      [
+        "−0,2R",
+        "0",
+        "0,2R"
+      ],
+      2,
+      "0,4 × 2 − 0,6 × 1 = 0,2R."
+    ],
+    "risk-drawdown": [
+      "Tőkevisszaesés (Drawdown)",
+      "A drawdown a tőke korábbi maximumához viszonyított csökkenését méri. A helyreállításhoz a veszteségnél nagyobb százalékos emelkedés kell: d visszaesés esetén d/(1−d).",
+      "A tőke 10 000-ről 8 000-re esik: 20% visszaesés; a helyreállításhoz 25% növekedés kell.",
+      "Mekkora növekedés egyenlíti ki a 20%-os veszteséget?",
+      [
+        "25%",
+        "20%",
+        "10%"
+      ],
+      0,
+      "2 000 / 8 000 = 25%."
+    ],
+    "risk-leverage": [
+      "Tőkeáttétel és kényszerlikvidálás",
+      "A tőkeáttétel a saját tőkéhez viszonyított piaci kitettséget növeli. Felerősíti a nyereségeket és a veszteségeket; a fedezeti követelmények kikényszeríthetik a pozíció lezárását. Egyes termékek a befizetett tőkét meghaladó veszteséget okozhatnak.",
+      "5 000 kitettség és 1 000 tőke esetén 10%-os áresés 500 veszteséget jelent a költségek előtt.",
+      "A tőke hány százaléka vész el?",
+      [
+        "10%",
+        "50%",
+        "5%"
+      ],
+      1,
+      "500 / 1 000 = 50%. Az egyszerűsített példa nem likvidálási modell."
+    ],
+    "risk-correlation": [
+      "Összesített kockázat és korreláció",
+      "Több pozíció nem értékelhető pusztán a számuk alapján. Az eszközök együtt mozoghatnak, különösen stresszhelyzetben. Az egyedi tervezett veszteségek összeadhatók forgatókönyvként, de nem garantált felső korlátként.",
+      "Három, egyenként 100-as veszteségkeretű pozíció árugrások esetén egyszerre 300-at vagy többet veszíthet.",
+      "Garantál három különböző eszköz független kockázatot?",
+      [
+        "Igen",
+        "Csak alacsony áraknál",
+        "Nem"
+      ],
+      2,
+      "A korreláció változik, közös tényezők sok eszközre hathatnak."
+    ],
+    "risk-streak": [
+      "Veszteségsorozatok és a tőke kimerülésének kockázata",
+      "Pozitív várható érték mellett is előfordulhat veszteségsorozat. Az aktuális tőke állandó f hányadával n azonos arányú veszteség után a kezdeti tőke (1−f)^n része marad. A modell nem tartalmaz árugrásokat és díjakat.",
+      "Öt hipotetikus 2%-os veszteség után a kezdeti tőke 0,98⁵ ≈ 90,39%-a marad.",
+      "Körülbelül mennyi tőke marad?",
+      [
+        "90,39%",
+        "98%",
+        "50%"
+      ],
+      0,
+      "0,98⁵ ≈ 0,9039."
+    ],
+    "risk-plan": [
+      "Kockázati terv és stresszforgatókönyvek",
+      "Az oktatási terv rögzíti a hipotézist, az elfogadható veszteséget, a kilépési feltételeket, a becsült költségeket és a kedvezőtlen teljesítési forgatókönyveket. A stresszteszt nagyobb kedvezőtlen mozgásokat vizsgál, de nem garantál biztonságot. A demóeredmény nem vihető át automatikusan valódi ügyletekre.",
+      "100-as belépés után a 95-ös stop árugrás miatt 90-en teljesül: az egységenkénti árveszteség megduplázódik.",
+      "Mit mutat ez a forgatókönyv?",
+      [
+        "A stop mindig 95-ön teljesül",
+        "A tényleges veszteség meghaladhatja a tervezettet",
+        "Az árnak vissza kell térnie"
+      ],
+      1,
+      "100 − 90 = 10 a tervezett 5 helyett."
+    ],
+    "capital-allocation": [
+      "Tőkeallokáció",
+      "A tőke eszközök, készpénztartalékok és más célok között oszlik meg. Egy pozíció súlya az értéke osztva a portfólió teljes értékével. Az allokáció az időtávtól, kötelezettségektől és veszteségviselő képességtől függ.",
+      "10 000 egységnyi hipotetikus portfólióban a 2 000 értékű pozíció súlya 20%.",
+      "Mekkora a pozíció súlya?",
+      [
+        "2%",
+        "20%",
+        "50%"
+      ],
+      1,
+      "2 000 / 10 000 × 100 = 20%."
+    ],
+    "capital-diversification": [
+      "Diverzifikáció és koncentráció",
+      "A diverzifikáció különböző kockázati források között osztja meg a kitettséget. Egy ágazat számos eszköze nem feltétlenül független. A koncentráció növeli egyetlen pozíció hatását; a diverzifikáció nem szünteti meg a veszteségeket.",
+      "Öt, ugyanazon vállalattól függő eszköz továbbra is koncentrációt jelenthet.",
+      "Mi fontos a diverzifikációhoz?",
+      [
+        "Csak a nevek száma",
+        "Csak az eszközök ára",
+        "Különböző kockázati források"
+      ],
+      2,
+      "Különböző nevek nem garantálnak független kockázatokat."
+    ],
+    "capital-compound": [
+      "Kamatos kamat",
+      "Az időszakonkénti újrabefektetés megváltoztatja a következő időszak számítási alapját. Állandó r kamatláb és n időszak mellett az eredmény C × (1+r)^n. Ez matematikai forgatókönyv, nem hozam-előrejelzés; a tényleges kamatláb változik.",
+      "1 000 egység hipotetikus időszakonkénti 10%-os kamattal két időszak után 1 210 lesz.",
+      "Mekkora a végső érték?",
+      [
+        "1 200",
+        "1 210",
+        "2 000"
+      ],
+      1,
+      "1 000 × 1,1² = 1 210."
+    ],
+    "capital-return": [
+      "Portfólióhozam",
+      "Külső befizetés és kivét nélkül az időszaki portfólióhozam a kezdeti eszközsúlyok és a hozzájuk tartozó hozamok szorzatainak összege. Pénzáramlás esetén más mérési módszer, például TWR vagy MWR szükséges.",
+      "A portfólió 60%-a 10%-kal nő, 40%-a 5%-kal csökken: hozam 4%.",
+      "Mekkora a hozam a példában?",
+      [
+        "4%",
+        "5%",
+        "15%"
+      ],
+      0,
+      "0,6 × 10% + 0,4 × (−5%) = 4%."
+    ],
+    "capital-rebalance": [
+      "A portfólió újrasúlyozása",
+      "Az árváltozások módosítják a portfólió súlyait. Az újrasúlyozás visszaállítja a kiválasztott allokációt, és díjakkal, adóköltségekkel járhat. A célsúlyok és a gyakoriság nem általános érvényűek.",
+      "A eszköz 100 egységből 70-et képvisel, a cél 60%. Költségek nélkül 10 egységet kell átcsoportosítani.",
+      "Mit jelent az újrasúlyozás?",
+      [
+        "Garantált nyereséget",
+        "Minden pozíció megduplázását",
+        "A célsúlyok visszaállítását"
+      ],
+      2,
+      "Az újrasúlyozás visszaállítja az allokációt, de nem garantál hozamot."
+    ],
+    "capital-inflation": [
+      "Nominális és reálhozam",
+      "A nominális hozam az összeg változását, a reálhozam a vásárlóerő változását méri. A pontos képlet (1 + nominális hozam) / (1 + infláció) − 1.",
+      "8% nominális hozam 5% infláció mellett körülbelül 2,86% reálnövekedést jelent.",
+      "Mekkora a reálhozam?",
+      [
+        "13%",
+        "Körülbelül 2,86%",
+        "8%"
+      ],
+      1,
+      "1,08 / 1,05 − 1 ≈ 0,02857."
+    ],
+    "capital-reserve": [
+      "Tartalékok és tőkevédelem",
+      "A tartalékok segítik a kötelezettségek teljesítését anélkül, hogy kedvezőtlen időpontban kellene eszközöket eladni. A likviditást, időtávot és lehetséges veszteséget külön értékeljük. Az alapvető kiadásokra szánt pénz és az oktatási tőke különböző célú.",
+      "1 000 jövőbeli fizetési kötelezettség és 600 elérhető tartalék mellett a hiány 400.",
+      "Mit mutat a példa?",
+      [
+        "400 likviditási hiányt",
+        "600 garantált veszteséget",
+        "1 000 nyereséget"
+      ],
+      0,
+      "1 000 − 600 = 400: likviditási hiány."
+    ],
+    "capital-benchmark": [
+      "Teljesítmény és referenciaindexek",
+      "A megfelelő benchmarkkal való összehasonlítás azonos időszakot, pénznemet, összehasonlítható költségeket és a kockázati eltérések figyelembevételét igényli. Az abszolút nyereség nem bizonyítja a tőke hatékonyságát. A rövid távú értékelés megbízhatatlan lehet.",
+      "A hipotetikus portfólió 6%-kal, a benchmark 4%-kal nő: a kockázati korrekció előtt a különbség 2 százalékpont.",
+      "Mekkora a különbség?",
+      [
+        "2 százalékpont",
+        "50 százalékpont",
+        "10%"
+      ],
+      0,
+      "6% − 4% = 2 százalékpont."
+    ],
+    "psych-fomo": [
+      "FOMO: félelem a lehetőség elszalasztásától",
+      "A FOMO akkor jelentkezik, amikor az áremelkedés vagy mások eredményei sürgető érzést keltenek. Az érzelmi döntés felválthatja az előre rögzített kritériumokat. Az elszalasztott lehetőség nem pénzügyi veszteség.",
+      "Az ár gyorsan nő, de az oktatási hipotézis kritériumai nem teljesülnek. Az emelkedés önmagában nem erősíti meg.",
+      "Mi a meg nem kötött ügylet?",
+      [
+        "Elkerülhetetlen veszteség",
+        "Kihasználatlan lehetőség, nem tényleges veszteség",
+        "Azonnali belépési kényszer"
+      ],
+      1,
+      "Ügylet nélkül nincs kereskedési veszteség."
+    ],
+    "psych-loss": [
+      "Veszteségkerülés",
+      "A veszteségkerülés az a hajlam, hogy a veszteséget erősebben éljük meg, mint az azonos nagyságú nyereséget. Nehezítheti az új információ objektív értékelését. A belépési ár önmagában nem határozza meg a jövőbeli árat.",
+      "Az oktatási hipotézis érvényét vesztette, de a résztvevő csak azért várja a korábbi ár visszatérését, mert nem akarja elismerni a hibáját.",
+      "Melyik kognitív torzítást mutatja a példa?",
+      [
+        "Diverzifikáció",
+        "Veszteségkerülés",
+        "Újrasúlyozás"
+      ],
+      1,
+      "A veszteség elismerésének elutasítása nehezítheti a hipotézis értékelését."
+    ],
+    "psych-revenge": [
+      "Bosszúkereskedés (Revenge Trading)",
+      "A bosszúkereskedés impulzív törekvés arra, hogy egy új ügylettel azonnal visszanyerjük a veszteséget. A korábbi veszteségek nem növelik a következő hipotézis helyességének valószínűségét. A szünet és a folyamat felülvizsgálata segít elkülöníteni az érzelmeket az értékeléstől.",
+      "Két szimulált veszteség után a résztvevő csak azért növeli a következő pozíciót, hogy gyorsan visszanyerje a veszteségeket.",
+      "Mi motiválja ezt a döntést?",
+      [
+        "Új, ellenőrzött információk",
+        "Garantált grafikon alakzat",
+        "A veszteségek visszanyerésének vágya"
+      ],
+      2,
+      "A korábbi veszteségek önmagukban nem igazolnak új hipotézist."
+    ],
+    "psych-overconfidence": [
+      "Túlzott önbizalom és véletlen",
+      "Egy nyereségsorozat túlzott önbizalmat válthat ki. Kis mintából nem lehet megbízhatóan elkülöníteni a képességet a véletlentől. A szimuláció sikere nem bizonyítja a jövőbeli nyereségességet.",
+      "Három egymást követő sikeres szimulált ügylet nem bizonyítja a stratégia robusztusságát.",
+      "Mi következtethető ki három eredményből?",
+      [
+        "Csak ennek a kis mintának az eredménye",
+        "Garantált siker",
+        "A kockázat hiánya"
+      ],
+      0,
+      "A robusztusság értékeléséhez több adat és teszt szükséges."
+    ],
+    "psych-confirmation": [
+      "Megerősítési torzítás",
+      "A megerősítési torzítás hajlam arra, hogy a meglévő meggyőződést támogató bizonyítékokat keressük és így értelmezzük. Az objektív értékelés a hipotézist érvénytelenítő feltételeket is figyelembe veszi.",
+      "Lehetséges fordulatot azonosítanak, de egyes adatok ellentmondanak neki. Figyelmen kívül hagyásuk egyoldalú értékeléshez vezet.",
+      "Mi segít ellenőrizni a hipotézist?",
+      [
+        "Csak megerősítő bizonyítékok keresése",
+        "Támogató és ellentmondó bizonyítékok keresése",
+        "Az ellentmondások figyelmen kívül hagyása"
+      ],
+      1,
+      "Az ellentmondó bizonyítékok is fontosak az értékeléshez."
+    ],
+    "psych-anchoring": [
+      "Horgonyhatás",
+      "A horgonyzás az első megfigyelt értéktől vagy becsléstől való túlzott függés. Korábbi maximum, belépési ár vagy előrejelzés pszichológiai viszonyítási ponttá válhat a körülmények változása ellenére.",
+      "Egy eszköz korábban 100-ba került. A jelenlegi 50-es ár nem jelent automatikusan lehetőséget.",
+      "Mit bizonyít a korábbi maximum?",
+      [
+        "Az ár szükségszerű visszatérését",
+        "Garantált alulértékeltséget",
+        "Csak egy múltbeli tényt"
+      ],
+      2,
+      "A múltbeli ár nem garantálja a jövőbeli értéket."
+    ],
+    "psych-recency": [
+      "A közelmúlt túlértékelése",
+      "Ez a torzítás túlzott súlyt ad a legutóbbi megfigyeléseknek a tágabb információkhoz képest. Néhány emelkedő gyertya nem garantálja az emelkedés folytatódását. A lépték és a kontextus fontos.",
+      "Három zöld gyertya után a résztvevő elkerülhetetlennek tartja a további emelkedést.",
+      "Miben áll a hiba?",
+      [
+        "Az OHLC használatában",
+        "A legutóbbi megfigyelések túlértékelésében",
+        "A volumen kiszámításában"
+      ],
+      1,
+      "A rövid sorozat nem garantálja a következő eredményt."
+    ],
+    "psych-herd": [
+      "Csordaszellem és társadalmi nyomás",
+      "A társadalmi jóváhagyás mások utánzására ösztönözhet független értékelés nélkül. A népszerűség nem bizonyítja az igazságot. A megfigyeléseket, hipotéziseket és reklámállításokat meg kell különböztetni.",
+      "A csevegésben sokan garantált nyereséget ígérnek. Az üzenetek száma nem piaci bizonyíték.",
+      "Mit mutat egy ígéret népszerűsége?",
+      [
+        "Garantált hozamokat",
+        "Az előrejelzés pontosságát",
+        "Csak a meggyőződés elterjedtségét"
+      ],
+      2,
+      "A népszerűség és a hitelesség különböző fogalmak."
+    ],
+    "psych-overtrade": [
+      "Túlzott kereskedés és fáradtság",
+      "Az overtrading az előre meghatározott folyamathoz képest túlzott kereskedési aktivitás. A gyakori ügyletek növelik az összköltséget, a fáradtság csökkentheti a figyelmet. Elfogadható, ha nincs megfelelő forgatókönyv.",
+      "Tíz további ügylet egyenként 2 egységnyi díjjal 20 egység költséget jelent egyéb kiadások nélkül.",
+      "Mennyi a további díjak összege?",
+      [
+        "20",
+        "2",
+        "200"
+      ],
+      0,
+      "10 × 2 = 20. A gyakoriság önmagában nem bizonyítja a minőséget."
+    ],
+    "psych-process": [
+      "Fegyelem és a folyamat értékelése",
+      "A döntés minősége és véletlenszerű eredménye különböző dolgok. A jól megalapozott szimulált döntés veszteséghez, a rosszul megalapozott nyereséghez is vezethet. A folyamat felülvizsgálata a szabályok betartását, a költségeket és az adatminőséget értékeli.",
+      "A résztvevő megszegi az oktatási tervet, de nyereséget ér el. Egyetlen eredmény nem igazolja a folyamatot.",
+      "Mit mutat ebben az esetben a nyereség?",
+      [
+        "A szabályszegés mindig előnyös",
+        "A megfigyelt eredményt, nem a döntés minőségének bizonyítékát",
+        "A kockázat hiányát"
+      ],
+      1,
+      "Egy eredmény nem helyettesíti a folyamat értékelését."
+    ],
+    "fund-macro": [
+      "Makroökonómia és GDP",
+      "A bruttó hazai termék (GDP) az adott időszakban a gazdaságban előállított végső áruk és szolgáltatások értékét méri. A reál-GDP figyelembe veszi az árváltozásokat. A piacok a várakozásoktól való eltérésre is reagálnak, nem csak a közzétett adatokra.",
+      "A reál-GDP 100-ról 103 hipotetikus egységre nő.",
+      "Mekkora a reálnövekedés?",
+      [
+        "3%",
+        "103%",
+        "0,3%"
+      ],
+      0,
+      "(103/100 − 1) × 100 = 3%."
+    ],
+    "fund-inflation": [
+      "Infláció és árindexek",
+      "Az infláció az általános árszínvonal emelkedése. A fogyasztói árindex egy áru- és szolgáltatáskosár költségének változását követi. Az inflációs ráta csökkenése nem jelenti az árak csökkenését.",
+      "Az index egy év alatt 120-ról 126-ra nő.",
+      "Mekkora az éves infláció?",
+      [
+        "6%",
+        "5%",
+        "26%"
+      ],
+      1,
+      "(126/120 − 1) × 100 = 5%."
+    ],
+    "fund-rates": [
+      "Kamatlábak és központi bankok",
+      "A monetáris politika befolyásolja a finanszírozási költségeket, a keresletet és az eszközök értékelését. Egyébként változatlan feltételek mellett a magasabb elvárt hozam csökkenti a rögzített jövőbeli fizetések jelenértékét. A piaci reakció a várakozásoktól is függ.",
+      "Egy év múlva esedékes 110-es fizetés jelenértéke 10%-os diszkontrátával 100.",
+      "Mi történik a jelenértékkel a diszkontráta emelkedésekor?",
+      [
+        "Mindig nő",
+        "Nem változik",
+        "Egyébként változatlan feltételek mellett csökken"
+      ],
+      2,
+      "Jelenérték = jövőbeli fizetés / (1 + ráta)."
+    ],
+    "fund-news": [
+      "Gazdasági naptár és várakozások",
+      "A foglalkoztatási, inflációs és GDP-adatok, valamint a jegybanki döntések közzététele megváltoztathatja a várakozásokat. Fontos a referencia-időszak, a közzététel ideje, az adatrevízió és a konszenzusos előrejelzéstől való eltérés. A reakció iránya nem garantált.",
+      "3%-os inflációt vártak, de 4%-ot tesznek közzé.",
+      "Mekkora az eltérés a várakozástól?",
+      [
+        "1 százalékpont",
+        "4 százalékpont",
+        "7%"
+      ],
+      0,
+      "4% − 3% = 1 százalékpont."
+    ],
+    "fund-statements": [
+      "Három pénzügyi kimutatás",
+      "A mérleg egy adott időpontban mutatja az eszközöket, kötelezettségeket és saját tőkét. Az eredménykimutatás egy időszak bevételeit és ráfordításait mutatja. A cash flow-kimutatás a pénzeszközök mozgását ábrázolja. A nyereség és a pénzáramlás különböző.",
+      "Eszközök 500, kötelezettségek 300.",
+      "Mekkora a saját tőke?",
+      [
+        "800",
+        "200",
+        "300"
+      ],
+      1,
+      "Eszközök mínusz kötelezettségek = 200."
+    ],
+    "fund-margin": [
+      "Árbevétel, nyereség és marzsok",
+      "Az árbevétel az értékesítés számvitelileg elszámolt bevétele. A nettó nyereség az elszámolt költségek és adók utáni eredmény. A nettó marzs a nettó nyereség és az árbevétel hányadosa. Az összehasonlításhoz összevethető időszakok és számviteli szabályok kellenek.",
+      "Árbevétel 1 000; nettó nyereség 80.",
+      "Mekkora a nettó marzs?",
+      [
+        "80%",
+        "0,8%",
+        "8%"
+      ],
+      2,
+      "80 / 1 000 × 100 = 8%."
+    ],
+    "fund-cashflow": [
+      "Pénzáramlás és eladósodottság",
+      "A működési cash flow az üzleti tevékenység pénzmozgását tükrözi. Az egyszerűsített szabad cash flow a működési pénzáramlás mínusz a beruházási kiadások. Az adósságelemzés figyelembe veszi a lejáratokat, kamatlábakat és az adósságszolgálati képességet.",
+      "Működési cash flow 120; beruházási kiadások 50.",
+      "Mekkora az egyszerűsített FCF?",
+      [
+        "70",
+        "170",
+        "50"
+      ],
+      0,
+      "120 − 50 = 70."
+    ],
+    "fund-valuation": [
+      "Piaci kapitalizáció és P/E",
+      "A részvények piaci kapitalizációja a részvényár és a forgalomban lévő részvények számának szorzata. A P/E a kapitalizáció és a törzsrészvényesekre jutó, összehasonlítható időszaki nyereség hányadosa. Nulla vagy negatív nyereség esetén a P/E általában nem informatív. Az alacsony P/E nem bizonyít alulértékeltséget.",
+      "Ár 20, 100 részvény, éves nyereség 200.",
+      "Mekkora a P/E?",
+      [
+        "2",
+        "10",
+        "100"
+      ],
+      1,
+      "20 × 100 / 200 = 10."
+    ],
+    "fund-dcf": [
+      "Diszkontálás és értékelés",
+      "A DCF módszer a várható jövőbeli pénzáramlások jelenértékét becsüli diszkontrátával. Az eredmény érzékeny a növekedési, kockázati és maradványérték-feltételezésekre. Nem határoz meg egyetlen helyes piaci árat.",
+      "Hipotetikus 121-es fizetés két év múlva, éves diszkontráta 10%.",
+      "Mekkora a jelenérték?",
+      [
+        "121",
+        "110",
+        "100"
+      ],
+      2,
+      "121 / 1,1² = 100."
+    ],
+    "fund-tokenomics": [
+      "Tokenomika és tokenkínálat",
+      "A tokenomika a tokenek kibocsátását, elosztását, hasznosságát, ösztönzőit és feloldását vizsgálja. A forgalomban lévő kapitalizáció = ár × forgalomban lévő kínálat. Az FDV a teljes kínálat hipotetikus értéke az aktuális áron, nem pénzbeáramlási előrejelzés. A belső SP és MV nem pénzügyi eszközök.",
+      "Egy hipotetikus token ára 2; forgalomban 100, a maximális kínálat 500.",
+      "Mekkora a forgalomban lévő kapitalizáció?",
+      [
+        "200",
+        "1 000",
+        "500"
+      ],
+      0,
+      "2 × 100 = 200; FDV maximális kínálattal = 1 000."
+    ],
+    "fund-dilution": [
+      "Részesedés hígulása és tokenfeloldás",
+      "Az egységek számának növelése csökkentheti annak a meglévő tulajdonosnak a részesedését, aki nem vásárol további egységeket. A feloldás nem feltétlenül jelent azonnali eladást, a kínálat változása pedig nem határozza meg automatikusan az árat. Ellenőrizni kell a kibocsátási ütemtervet és feltételeket.",
+      "Egy tulajdonos 100 egységből 10-et birtokol. További 100-at bocsátanak ki, a tulajdonos mennyisége változatlan.",
+      "Mekkora az új részesedése?",
+      [
+        "10%",
+        "5%",
+        "20%"
+      ],
+      1,
+      "10 / 200 × 100 = 5%."
+    ],
+    "fund-research": [
+      "Források és fundamentális hipotézisek",
+      "Az elsődleges források közé tartoznak a kibocsátói jelentések, hivatalos statisztikák és szabályozói dokumentumok. Ellenőrizd a dátumot, referencia-időszakot, pénznemet, módszert, összeférhetetlenséget és az ellentmondó bizonyítékokat. A fundamentális és a technikai elemzés különböző módszerek; egyik sem garantál eredményt.",
+      "A közösségi médiában nyereségnövekedést ígérnek, de a beszámolók ezt nem erősítik meg.",
+      "Mi az ellenőrizhető tény?",
+      [
+        "A szerző ígérete",
+        "A bejegyzés népszerűsége",
+        "Egy adott időszak közzétett adatai"
+      ],
+      2,
+      "Az elsődleges adatok lehetővé teszik az állítások ellenőrzését; az előrejelzések hipotézisek maradnak."
+    ],
+    "crypto-ledger": [
+      "Kriptovaluták és blokklánc",
+      "A kriptovaluta digitális eszköz, amelynek átviteli szabályait hálózati protokoll határozza meg. A blokklánc összekapcsolt adatblokkok nyilvántartása, amelynek másolatait független csomópontok tarthatják fenn. Nem minden digitális eszköz decentralizált.",
+      "A csomópontok a hálózat szabályai szerint ellenőrzik az átutalást.",
+      "Mi a blokklánc?",
+      [
+        "Tőzsdei jelszó",
+        "Összekapcsolt adatok nyilvántartása",
+        "Áremelkedési garancia"
+      ],
+      1,
+      "A blokklánc információkat tárol, nem hozamígéreteket."
+    ],
+    "crypto-bitcoin": [
+      "Bitcoin, kriptográfiai hash-ek és megerősítések",
+      "A Bitcoin kriptográfiai hash-ekkel kapcsolja össze a blokkokat, digitális aláírásokkal engedélyezi a pénzeszközök elköltését. A csomópontok ellenőrzik a szabályokat; a bányászok munkabizonyítékkal hoznak létre blokkokat. A megerősítések csökkentik az átszerveződés kockázatát, de nem adnak abszolút garanciát.",
+      "A blokkba foglalt tranzakció megkapja első megerősítését.",
+      "Mit bizonyít a digitális aláírás?",
+      [
+        "A megfelelő kulccsal történő engedélyezést",
+        "Az útlevél szerinti személyazonosságot",
+        "Garantált nyereséget"
+      ],
+      0,
+      "Az aláírás a megfelelő kulcs feletti ellenőrzést bizonyítja, nem a személyazonosságot."
+    ],
+    "crypto-consensus": [
+      "Konszenzus: Proof of Work és Proof of Stake",
+      "A PoW számítási munkát, a PoS a validátorok gazdasági letétjét és a protokoll szabályait használja. Az erőforrások, kockázatok és a tranzakciók véglegessége eltérnek. A staking pénzeszközök zárolásával, árváltozással és szankciókkal járhat.",
+      "A Bitcoin PoW-t, az Ethereum PoS-t használ.",
+      "Mit jelent a PoS?",
+      [
+        "Garantált kamatot",
+        "Munkabizonyítékot",
+        "Proof of Stake (részesedésbizonyíték)"
+      ],
+      2,
+      "A részesedésbizonyíték gazdasági elkötelezettséget és konszenzusszabályokat használ."
+    ],
+    "crypto-coins": [
+      "Coinok, tokenek és okosszerződések",
+      "A natív coin a hálózat protokolljához tartozik. Token meglévő hálózaton okosszerződéssel bocsátható ki. Az okosszerződés végrehajtási szabályokkal rendelkező program; a kódhibák és adminisztrátori jogosultságok kockázatot jelentenek.",
+      "Az ETH az Ethereum natív eszköze; az ERC-20 a helyettesíthető tokenek szabványa.",
+      "Mi az okosszerződés?",
+      [
+        "Végrehajtási szabályokkal rendelkező program",
+        "Bankbetét",
+        "Veszteség elleni biztosítás"
+      ],
+      0,
+      "A kód végrehajtja a szabályokat, de nem garantálja azok biztonságát."
+    ],
+    "crypto-wallet": [
+      "Tárca, cím és privát kulcs",
+      "A tárca kulcsokat kezel, nem fájlként tárolja az érméket. A nyilvános cím pénzeszközök fogadására, a privát kulcs aláírások engedélyezésére szolgál. A helyreállító kifejezés sok tárcában visszaállíthatja a kulcsokat. Soha ne oszd meg.",
+      "Egy magát ügyfélszolgálatosnak kiadó személy a helyreállító kifejezést kéri. Ez veszélyes.",
+      "Mit nem szabad még az ügyfélszolgálattal sem megosztani?",
+      [
+        "Nyilvános fogadási címet",
+        "Privát kulcsot vagy helyreállító kifejezést",
+        "Hálózatnevet"
+      ],
+      1,
+      "Aki a titkos kulcsokat birtokolja, ellenőrizheti a pénzeszközöket."
+    ],
+    "crypto-custody": [
+      "Harmadik fél általi letétkezelés és önálló tárolás",
+      "Önálló tárolásnál a felhasználó felel a kulcsokért és a biztonsági mentésekért. Harmadik fél általi letétkezelésnél közvetítő kezeli a kulcsokat, ami kibertámadási, fizetésképtelenségi vagy zárolási kockázattal jár. A hardvertárcák bizonyos kockázatokat csökkentenek, de nem előznek meg minden hibát.",
+      "A tőzsdei egyenleg nem jelenti a tőzsde privát kulcsai feletti ellenőrzést.",
+      "Milyen további kockázattal jár a harmadik fél általi letétkezelés?",
+      [
+        "Garantált visszatérítés",
+        "Kockázat hiánya",
+        "Közvetítői kockázat"
+      ],
+      2,
+      "A hozzáférés a közvetítőtől függ."
+    ],
+    "crypto-transfer": [
+      "Hálózatok, díjak és átutalások",
+      "Azonos szimbólum több hálózatban is létezhet. A címnek, hálózatnak, eszköznek és szükség esetén a memo/tag adatnak egyeznie kell a címzett adataival. A díjak a protokoll szabályaitól és a hálózat terheltségétől függenek. A hibás átutalások gyakran visszafordíthatatlanok.",
+      "Azonos tokennevek nem jelentenek kompatibilis hálózatokat.",
+      "Mit kell ellenőrizni átutalás előtt?",
+      [
+        "Csak az árat",
+        "A hálózatot, címet, eszközt és szükséges adatokat",
+        "Csak a logót"
+      ],
+      1,
+      "Minden átutalási adatnak egyeznie kell; a hibák visszafordíthatatlanok lehetnek."
+    ],
+    "crypto-stable": [
+      "Stablecoinok és az árfolyamrögzítés elvesztése",
+      "A stablecoin egy referenciaértékhez képest igyekszik fenntartani az árát. A mechanizmusok tartalékokat, fedezetet és algoritmikus szabályokat alkalmazhatnak. Előfordulhat az árfolyamrögzítés elvesztése, valamint visszaváltási, likviditási vagy partnerkockázat.",
+      "Egy hipotetikus, 1-es célárú token 0,90-en forog.",
+      "Mi történt?",
+      [
+        "10%-os eltérés a referenciaértéktől",
+        "Garantált 10%-os hozam",
+        "Az ár nem változhat"
+      ],
+      0,
+      "Az ár 10%-kal eltért; az árfolyamrögzítés nem garancia."
+    ],
+    "crypto-exchange": [
+      "CEX, DEX és azonnali piacok",
+      "A centralizált tőzsde (CEX) általában számlákat és megbízásokat kezel. A decentralizált tőzsde (DEX) protokollt és okosszerződéseket használ. Az azonnali (spot) piacon magát az eszközt cserélik, a származtatott termékektől eltérően. A költségek, likviditás és kockázatok különböznek.",
+      "A DEX-en a csere likviditási poolon keresztül is megtörténhet.",
+      "Mi jellemzi a DEX-et?",
+      [
+        "Mindig nulla díj",
+        "Mindig garantált ár",
+        "Decentralizált protokollon keresztüli végrehajtás"
+      ],
+      2,
+      "A DEX protokollt használ; a végrehajtási és kódkockázatok megmaradnak."
+    ],
+    "crypto-defi": [
+      "DeFi, likviditási poolok és hozamok",
+      "A DeFi blokkláncalapú pénzügyi alkalmazásokat foglal magában, például cserét és hitelezést. A likviditásszolgáltatók a pool összetételének változásával, szerződéskockázattal és az egyszerű eszköztartáshoz képest veszteséggel szembesülhetnek. Az APY kamatos kamattal számolt becsült éves hozam, nem garantált ráta.",
+      "A reklámozott magas APY átmeneti ösztönzőktől függhet.",
+      "Mit jelent a magas APY?",
+      [
+        "Garantált kifizetéseket",
+        "Becsült éves hozamot meghatározott feltételezések mellett",
+        "A kockázat hiányát"
+      ],
+      1,
+      "A becslések a rátáktól és feltételektől függenek; a tényleges eredmények eltérhetnek."
+    ],
+    "crypto-explorer": [
+      "Blokkláncböngészők és átláthatóság",
+      "A böngészők megjelenítik a hálózat elérhető rekordjait, beleértve a tranzakciókat, blokkokat, állapotokat és címeket. A tranzakció hash-e azonosító, nem titkos kulcs. A nyilvános hálózatok gyakran álnevesek, de a címek aktivitása személyekhez kapcsolható. A böngésző nem bizonyítja egy projekt megbízhatóságát.",
+      "A hash segítségével megkereshető a tranzakció a megfelelő hálózatban.",
+      "Mit tesz lehetővé a tranzakció hash-e?",
+      [
+        "A tranzakció elérhető adatainak megkeresését",
+        "A privát kulcs felfedését",
+        "A jövőbeli árak előrejelzését"
+      ],
+      0,
+      "A hash egy rekordot azonosít, nem titkos kulcsot."
+    ],
+    "crypto-security": [
+      "Csalások és digitális biztonság",
+      "Gyakori fenyegetés az adathalászat, hamis alkalmazások, garantált hozamígéretek, hamis ügyfélszolgálat és veszélyes okosszerződés-jogosultságok. Ellenőrizd a hivatalos forrásokat, ismeretlen oldalon soha ne add meg a titkos kifejezést, és ne írj alá olyan tranzakciót, amelyet nem értesz. Az akadémiai tanuláshoz nem kell valódi tárca vagy befizetés.",
+      "Egy ismeretlen webhely a tárca csatlakoztatása után a pénzeszközök megduplázását ígéri.",
+      "Mi a figyelmeztető jel?",
+      [
+        "Oktatási szöveg",
+        "A kötelező befizetés hiánya",
+        "Garantált megduplázás ismeretlen webhelyen"
+      ],
+      2,
+      "A garantált hozam és a tárcahozzáférés kérése komoly figyelmeztető jel."
+    ]
+  },
+  "ui": {
+    "ui": [
+      "Light of the Sun Crypto Academy",
+      "2. modul · A pénzügyi piacok alapjai",
+      "Ingyenes bevezető tanfolyam · 12 lecke",
+      "Befejezve",
+      "Lecke",
+      "Példa",
+      "Teszteld tudásodat",
+      "Helyes!",
+      "Próbáld újra.",
+      "Előző",
+      "Következő",
+      "Minden lecke befejezve!",
+      "A haladás a fiókban tárolódik. SP nem jár.",
+      "A tanfolyam magyarul érhető el."
+    ],
+    "extra": [
+      "Oktatási modul",
+      "3. modul · Kockázatkezelés",
+      "Ingyenes tanfolyam",
+      "Oktatási kalkulátor · vétel tőkeáttétel nélkül",
+      "Hipotetikus tőke",
+      "Kockázati keret, %",
+      "Belépési ár",
+      "Stop",
+      "Cél",
+      "Belépési költség egységenként",
+      "Kilépési költség egységenként",
+      "Veszteségkeret",
+      "Egész egységek",
+      "Tervezett veszteség",
+      "Lehetséges eredmény",
+      "Nyereség / kockázat",
+      "Felhasznált tőke",
+      "Adj meg érvényes értékeket: a stop a belépési ár alatt, a cél fölötte legyen.",
+      "Hipotetikus számítás: a stop nem garantál teljesítési árat. Nem kereskedési ajánlás.",
+      "Tőkevisszaesés, %",
+      "A helyreállításhoz szükséges növekedés",
+      "A visszaesés legalább 0%, de 100%-nál kisebb legyen."
+    ],
+    "capitalWords": [
+      "4. modul · Tőkekezelés",
+      "Tanfolyam megnyitása",
+      "Tanfolyam bezárása",
+      "Kamatos kamat · hipotetikus forgatókönyv",
+      "Kezdeti tőke",
+      "Időszaki ráta, %",
+      "Időszakok száma",
+      "Végső érték",
+      "Tőkeváltozás",
+      "Nominális hozam, %",
+      "Infláció, %",
+      "Reálhozam",
+      "A eszköz súlya, %",
+      "A hozama, %",
+      "B hozama, %",
+      "Portfólióhozam",
+      "Ellenőrizd a megadott értékeket",
+      "Az oktatási számítások nem hozam-előrejelzések.",
+      "Hivatalos Telegram-csatorna"
+    ],
+    "psychWords": [
+      "5. modul · Kereskedéspszichológia",
+      "Oktatási döntések ellenőrzőlistája",
+      "El tudom magyarázni a hipotézist és ellenőrzésének kritériumait.",
+      "Figyelembe vettem az ellentmondó bizonyítékokat.",
+      "Értem a lehetséges veszteségeket és költségeket.",
+      "Nem próbálom visszanyerni a veszteségeket vagy mások ügyleteit lemásolni.",
+      "Sürgető érzés nélkül le tudok mondani egy ügyletről.",
+      "Összpontosítok, és nem a fáradtság hatása alatt cselekszem.",
+      "Ellenőrizve",
+      "Minden pont ellenőrizve. Ez nem kereskedési jelzés vagy garancia.",
+      "A nem bejelölt pontok indokolják az oktatási forgatókönyv felülvizsgálatát.",
+      "Lista visszaállítása"
+    ],
+    "fundWords": [
+      "6. modul · Fundamentális elemzés",
+      "Oktatási vállalatértékelés",
+      "Részvényár",
+      "Forgalomban lévő részvények száma",
+      "Törzsrészvényesekre jutó éves nettó nyereség",
+      "Éves árbevétel",
+      "Piaci kapitalizáció",
+      "P/E",
+      "Nettó marzs, %",
+      "Tokenomika · hipotetikus token",
+      "Tokenár",
+      "Forgalomban lévő kínálat",
+      "Maximális kínálat",
+      "Forgalomban lévő kapitalizáció",
+      "FDV",
+      "Forgalomban lévő arány, %",
+      "Diszkontálás",
+      "Jövőbeli fizetés",
+      "Időszaki ráta, %",
+      "Időszakok száma",
+      "Jelenérték",
+      "Nincs érvényes érték",
+      "A hipotetikus számítások nem valódi eszközértékelések vagy ajánlások."
+    ],
+    "cryptoWords": [
+      "1. modul · A kriptovaluták alapjai",
+      "Kiegészítő források",
+      "Hogyan működik a Bitcoin?",
+      "Az Ethereum biztonsága",
+      "Figyelmeztetések kriptovalutás csalásokra"
+    ],
+    "progressWords": [
+      "A haladás a fiókban tárolódik. A vendég haladása ebben a böngészőben marad. A tanúsítvány megszerzéséhez bejelentkezés után válaszolj a kérdésekre.",
+      "Szinkronizálás…",
+      "A szinkronizálás sikertelen. Próbáld újra",
+      "Fiókba mentve",
+      "Vendég haladása"
+    ],
+    "exam": [
+      "Záróvizsga",
+      "Fejezd be mind a 64 leckét a vizsga feloldásához.",
+      "Vizsga indítása",
+      "Kérdés",
+      "Előző",
+      "Következő",
+      "Add meg a vezeték- és keresztneved pontosan úgy, ahogy a tanúsítványon szerepeljen.",
+      "Vezeték- és keresztnév",
+      "Beküldés értékelésre",
+      "Jelentkezz be a vizsgához és a tanúsítvány megszerzéséhez.",
+      "Sikertelen vizsga",
+      "Sikeres vizsga",
+      "Tanfolyam elvégzéséről szóló tanúsítvány",
+      "PDF mentése / nyomtatása",
+      "Vizsga megismétlése",
+      "Betöltés…",
+      "Sikertelen szerverkapcsolat. Próbáld újra.",
+      "64 kérdés · sikerességi küszöb 52/64 · ingyenes · időkorlát nélkül. Tananyag-hozzáféréssel végzett oktatási vizsga, nem felügyelt akkreditáció.",
+      "Helyes válaszok",
+      "A tanúsítványt már kiállították",
+      "Tanúsítvány száma",
+      "Kiállítás dátuma",
+      "Az akadémia belső tanúsítványa, nem szakmai engedély vagy akkreditáció. A nevet a tanuló adja meg.",
+      "Kiállítás előtt ellenőrizd a vezeték- és keresztneved: ezek kerülnek a tanúsítványra.",
+      "Válasz rögzítve",
+      "Vizsga bezárása"
+    ]
+  }
+}
