@@ -2298,9 +2298,539 @@ const fundamentalRaw=[
   ]
  ]
 ];
+const cryptoRaw=[
+ [
+  "crypto-ledger",
+  [
+   [
+    "Криптовалюта и блокчейн",
+    "Криптовалюта — цифровой актив, правила передачи которого определяются протоколом сети. Блокчейн — реестр связанных блоков записей, копии которого могут поддерживать независимые узлы. Не все цифровые активы децентрализованы.",
+    "Запись перевода проверяется узлами по правилам сети.",
+    "Что представляет собой блокчейн?",
+    [
+     "Пароль от биржи",
+     "Связанный реестр записей",
+     "Гарантию роста цены"
+    ],
+    1,
+    "Блокчейн хранит упорядоченные записи, а не обещание дохода."
+   ],
+   [
+    "Криптовалюта і блокчейн",
+    "Криптовалюта — цифровий актив, правила передавання якого визначає протокол мережі. Блокчейн — реєстр пов’язаних блоків записів, копії якого можуть підтримувати незалежні вузли. Не всі цифрові активи децентралізовані.",
+    "Запис переказу перевіряють вузли за правилами мережі.",
+    "Що таке блокчейн?",
+    [
+     "Пароль від біржі",
+     "Пов’язаний реєстр записів",
+     "Гарантія зростання ціни"
+    ],
+    1,
+    "Блокчейн зберігає впорядковані записи, а не обіцянку доходу."
+   ],
+   [
+    "Cryptocurrency and blockchain",
+    "A cryptocurrency is a digital asset whose transfer rules are defined by a network protocol. A blockchain is a ledger of linked blocks of records that independent nodes may maintain. Not all digital assets are decentralized.",
+    "Nodes validate a transfer according to network rules.",
+    "What is a blockchain?",
+    [
+     "An exchange password",
+     "A linked ledger of records",
+     "A guarantee of rising prices"
+    ],
+    1,
+    "A blockchain records information, not promised returns."
+   ]
+  ]
+ ],
+ [
+  "crypto-bitcoin",
+  [
+   [
+    "Bitcoin, хеши и подтверждения",
+    "Bitcoin использует криптографические хеши для связывания блоков и цифровые подписи для авторизации расходования. Узлы проверяют правила; майнеры формируют блоки с доказательством работы. Подтверждения снижают риск реорганизации, но не дают абсолютной гарантии.",
+    "Включённая в блок транзакция получает первое подтверждение.",
+    "Что подтверждает цифровая подпись?",
+    [
+     "Право авторизовать расходование соответствующим ключом",
+     "Личность по паспорту",
+     "Гарантию прибыли"
+    ],
+    0,
+    "Подпись доказывает владение необходимым ключом, а не личность человека."
+   ],
+   [
+    "Bitcoin, хеші й підтвердження",
+    "Bitcoin використовує криптографічні хеші для зв’язування блоків і цифрові підписи для авторизації витрачання. Вузли перевіряють правила; майнери формують блоки з доказом роботи. Підтвердження зменшують ризик реорганізації, але не дають абсолютної гарантії.",
+    "Включена до блоку транзакція отримує перше підтвердження.",
+    "Що підтверджує цифровий підпис?",
+    [
+     "Право авторизувати витрачання відповідним ключем",
+     "Особу за паспортом",
+     "Гарантію прибутку"
+    ],
+    0,
+    "Підпис доводить володіння потрібним ключем, а не особу людини."
+   ],
+   [
+    "Bitcoin, hashes and confirmations",
+    "Bitcoin uses cryptographic hashes to link blocks and digital signatures to authorize spending. Nodes validate rules; miners produce proof-of-work blocks. Confirmations reduce reorganization risk but do not offer absolute guarantees.",
+    "A transaction included in a block gains its first confirmation.",
+    "What does a digital signature establish?",
+    [
+     "Authorization using the relevant key",
+     "Passport identity",
+     "Guaranteed profit"
+    ],
+    0,
+    "A signature proves control of the relevant key, not personal identity."
+   ]
+  ]
+ ],
+ [
+  "crypto-consensus",
+  [
+   [
+    "Консенсус: Proof of Work и Proof of Stake",
+    "PoW использует вычислительную работу, PoS — экономический залог валидаторов и правила протокола. Механизмы различаются по ресурсам, угрозам и финальности. Стейкинг может сопровождаться блокировкой, изменением цены и штрафами.",
+    "Bitcoin применяет PoW, Ethereum — PoS.",
+    "Что означает PoS?",
+    [
+     "Гарантированный процент",
+     "Доказательство работы",
+     "Доказательство доли"
+    ],
+    2,
+    "Proof of Stake использует залог и правила консенсуса."
+   ],
+   [
+    "Консенсус: Proof of Work і Proof of Stake",
+    "PoW використовує обчислювальну роботу, PoS — економічну заставу валідаторів і правила протоколу. Механізми різняться ресурсами, загрозами й фінальністю. Стейкінг може супроводжуватися блокуванням, зміною ціни та штрафами.",
+    "Bitcoin застосовує PoW, Ethereum — PoS.",
+    "Що означає PoS?",
+    [
+     "Гарантований відсоток",
+     "Доказ роботи",
+     "Доказ частки"
+    ],
+    2,
+    "Proof of Stake використовує заставу та правила консенсусу."
+   ],
+   [
+    "Consensus: proof of work and proof of stake",
+    "PoW uses computational work; PoS uses validator stake and protocol rules. They differ in resources, threats and finality. Staking can involve lockups, price changes and penalties.",
+    "Bitcoin uses PoW; Ethereum uses PoS.",
+    "What does PoS mean?",
+    [
+     "Guaranteed interest",
+     "Proof of work",
+     "Proof of stake"
+    ],
+    2,
+    "Proof of stake uses economic stake and consensus rules."
+   ]
+  ]
+ ],
+ [
+  "crypto-coins",
+  [
+   [
+    "Монеты, токены и смарт-контракты",
+    "Нативная монета относится к собственному протоколу сети. Токен может выпускаться смарт-контрактом на существующей сети. Смарт-контракт — программа с правилами исполнения; ошибки кода и права администратора создают риски.",
+    "ETH — нативный актив Ethereum, ERC-20 — стандарт взаимозаменяемых токенов.",
+    "Что такое смарт-контракт?",
+    [
+     "Программа с правилами исполнения",
+     "Банковский вклад",
+     "Страховка от убытков"
+    ],
+    0,
+    "Код исполняет правила, но не гарантирует их безопасность."
+   ],
+   [
+    "Монети, токени й смартконтракти",
+    "Нативна монета належить власному протоколу мережі. Токен може випускатися смартконтрактом у наявній мережі. Смартконтракт — програма з правилами виконання; помилки коду та права адміністратора створюють ризики.",
+    "ETH — нативний актив Ethereum, ERC-20 — стандарт взаємозамінних токенів.",
+    "Що таке смартконтракт?",
+    [
+     "Програма з правилами виконання",
+     "Банківський вклад",
+     "Страхування від збитків"
+    ],
+    0,
+    "Код виконує правила, але не гарантує їх безпечність."
+   ],
+   [
+    "Coins, tokens and smart contracts",
+    "A native coin belongs to a network protocol. A token may be issued by a smart contract on an existing network. Smart contracts are programs with execution rules; bugs and administrator powers create risks.",
+    "ETH is Ethereum's native asset; ERC-20 is a fungible token standard.",
+    "What is a smart contract?",
+    [
+     "A program with execution rules",
+     "A bank deposit",
+     "Insurance against losses"
+    ],
+    0,
+    "Code executes rules but does not guarantee their safety."
+   ]
+  ]
+ ],
+ [
+  "crypto-wallet",
+  [
+   [
+    "Кошелёк, адрес и приватный ключ",
+    "Кошелёк управляет ключами, а не хранит монеты как файл. Публичный адрес используется для получения средств; приватный ключ позволяет подписывать операции. Восстановительная фраза во многих кошельках позволяет восстановить ключи. Её нельзя передавать другим.",
+    "Сервис поддержки просит фразу восстановления. Это опасный запрос.",
+    "Что нельзя сообщать даже поддержке?",
+    [
+     "Публичный адрес для получения",
+     "Приватный ключ или фразу восстановления",
+     "Название сети"
+    ],
+    1,
+    "Обладатель секретных ключей может распоряжаться средствами."
+   ],
+   [
+    "Гаманець, адреса й приватний ключ",
+    "Гаманець керує ключами, а не зберігає монети як файл. Публічну адресу використовують для отримання коштів; приватний ключ підписує операції. Фраза відновлення в багатьох гаманцях відновлює ключі. Її не можна передавати іншим.",
+    "Підтримка просить фразу відновлення. Це небезпечний запит.",
+    "Що не можна повідомляти навіть підтримці?",
+    [
+     "Публічну адресу для отримання",
+     "Приватний ключ або фразу відновлення",
+     "Назву мережі"
+    ],
+    1,
+    "Власник секретних ключів може розпоряджатися коштами."
+   ],
+   [
+    "Wallet, address and private key",
+    "A wallet manages keys rather than storing coins as files. A public address receives funds; a private key authorizes signatures. A recovery phrase can restore keys in many wallets. Never share it.",
+    "A supposed support agent requests a recovery phrase. This is dangerous.",
+    "What must never be shared even with support?",
+    [
+     "Public receiving address",
+     "Private key or recovery phrase",
+     "Network name"
+    ],
+    1,
+    "A person with secret keys may control the funds."
+   ]
+  ]
+ ],
+ [
+  "crypto-custody",
+  [
+   [
+    "Хранение: самостоятельное и кастодиальное",
+    "При самостоятельном хранении пользователь отвечает за ключи и резервные копии. При кастодиальном хранении ключи контролирует посредник, появляется риск его взлома, банкротства или блокировки. Аппаратный кошелёк уменьшает некоторые угрозы, но не исключает ошибок.",
+    "Баланс на бирже не означает, что пользователь владеет её приватными ключами.",
+    "Что добавляет кастодиальное хранение?",
+    [
+     "Гарантированное возмещение",
+     "Отсутствие рисков",
+     "Риск посредника"
+    ],
+    2,
+    "Доступ к активам зависит от посредника."
+   ],
+   [
+    "Зберігання: самостійне й кастодіальне",
+    "За самостійного зберігання користувач відповідає за ключі та резервні копії. За кастодіального зберігання ключі контролює посередник, виникає ризик злому, банкрутства чи блокування. Апаратний гаманець зменшує окремі загрози, але не усуває помилок.",
+    "Баланс на біржі не означає володіння її приватними ключами.",
+    "Що додає кастодіальне зберігання?",
+    [
+     "Гарантоване відшкодування",
+     "Відсутність ризиків",
+     "Ризик посередника"
+    ],
+    2,
+    "Доступ до активів залежить від посередника."
+   ],
+   [
+    "Custodial and self-custody",
+    "In self-custody the user is responsible for keys and backups. With a custodian, an intermediary controls keys, adding risks of hacks, insolvency or freezes. Hardware wallets reduce some threats but do not prevent all mistakes.",
+    "An exchange balance does not imply control of its private keys.",
+    "What additional risk does custody create?",
+    [
+     "Guaranteed reimbursement",
+     "No risk",
+     "Intermediary risk"
+    ],
+    2,
+    "Access depends on the intermediary."
+   ]
+  ]
+ ],
+ [
+  "crypto-transfer",
+  [
+   [
+    "Сети, комиссии и переводы",
+    "Одинаковый тикер может существовать в разных сетях. Адрес, сеть, актив и иногда memo/tag должны соответствовать получателю. Комиссия зависит от правил сети и нагрузки. Ошибочные переводы часто невозможно отменить.",
+    "Одинаковое название токена не означает совместимость сетей.",
+    "Что проверяют перед переводом?",
+    [
+     "Только цену",
+     "Сеть, адрес, актив и необходимые реквизиты",
+     "Только логотип"
+    ],
+    1,
+    "Совместимость всех реквизитов критична; ошибки могут быть необратимы."
+   ],
+   [
+    "Мережі, комісії та перекази",
+    "Однаковий тикер може існувати в різних мережах. Адреса, мережа, актив та іноді memo/tag мають відповідати отримувачу. Комісія залежить від правил і навантаження. Помилкові перекази часто неможливо скасувати.",
+    "Однакова назва токена не означає сумісності мереж.",
+    "Що перевіряють перед переказом?",
+    [
+     "Лише ціну",
+     "Мережу, адресу, актив і потрібні реквізити",
+     "Лише логотип"
+    ],
+    1,
+    "Сумісність реквізитів критична; помилки можуть бути незворотними."
+   ],
+   [
+    "Networks, fees and transfers",
+    "The same ticker can exist on different networks. Address, network, asset and sometimes memo/tag must match the recipient. Fees depend on protocol rules and congestion. Mistaken transfers are often irreversible.",
+    "Matching token names do not mean compatible networks.",
+    "What must be checked before a transfer?",
+    [
+     "Only price",
+     "Network, address, asset and required details",
+     "Only the logo"
+    ],
+    1,
+    "All transfer details must be compatible; mistakes can be irreversible."
+   ]
+  ]
+ ],
+ [
+  "crypto-stable",
+  [
+   [
+    "Стейблкоины и риск отклонения курса",
+    "Стейблкоин стремится поддерживать цену относительно ориентира. Механизмы включают резервы, обеспечение и алгоритмические правила. Возможны отклонения курса, проблемы погашения, ликвидности и контрагента.",
+    "Условный токен с целью 1 стоит 0,90.",
+    "Что произошло?",
+    [
+     "Отклонение от привязки на 10%",
+     "Гарантированный доход 10%",
+     "Изменение курса невозможно"
+    ],
+    0,
+    "Цена отклонилась на 10%; привязка не является гарантией."
+   ],
+   [
+    "Стейблкоїни та ризик відхилення курсу",
+    "Стейблкоїн прагне підтримувати ціну відносно орієнтира. Механізми включають резерви, забезпечення й алгоритмічні правила. Можливі відхилення курсу, проблеми погашення, ліквідності та контрагента.",
+    "Умовний токен із ціллю 1 коштує 0,90.",
+    "Що сталося?",
+    [
+     "Відхилення від прив’язки на 10%",
+     "Гарантований дохід 10%",
+     "Зміна курсу неможлива"
+    ],
+    0,
+    "Ціна відхилилася на 10%; прив’язка не гарантується."
+   ],
+   [
+    "Stablecoins and depegging",
+    "A stablecoin aims to track a reference value. Mechanisms include reserves, collateral and algorithmic rules. Depegging, redemption, liquidity and counterparty problems are possible.",
+    "A hypothetical token targeting 1 trades at 0.90.",
+    "What happened?",
+    [
+     "A 10% deviation from the peg",
+     "Guaranteed 10% income",
+     "Price cannot change"
+    ],
+    0,
+    "The price deviated 10%; a peg is not a guarantee."
+   ]
+  ]
+ ],
+ [
+  "crypto-exchange",
+  [
+   [
+    "CEX, DEX и спотовый рынок",
+    "Централизованная биржа (CEX) обычно управляет счетами и заявками. Децентрализованная биржа (DEX) использует протокол и смарт-контракты. Спот означает обмен самим активом, в отличие от производных контрактов. Комиссии, ликвидность и риски отличаются.",
+    "В DEX обмен может выполняться через пул ликвидности.",
+    "Что отличает DEX?",
+    [
+     "Всегда нулевые комиссии",
+     "Всегда гарантированная цена",
+     "Исполнение через децентрализованный протокол"
+    ],
+    2,
+    "DEX использует протокол; риски исполнения и кода сохраняются."
+   ],
+   [
+    "CEX, DEX і спотовий ринок",
+    "Централізована біржа (CEX) зазвичай керує рахунками та заявками. Децентралізована біржа (DEX) використовує протокол і смартконтракти. Спот означає обмін самим активом, на відміну від похідних контрактів. Комісії, ліквідність і ризики різняться.",
+    "У DEX обмін може виконуватися через пул ліквідності.",
+    "Що відрізняє DEX?",
+    [
+     "Завжди нульові комісії",
+     "Завжди гарантована ціна",
+     "Виконання через децентралізований протокол"
+    ],
+    2,
+    "DEX використовує протокол; ризики виконання й коду залишаються."
+   ],
+   [
+    "CEX, DEX and spot markets",
+    "A centralized exchange (CEX) typically manages accounts and orders. A decentralized exchange (DEX) uses a protocol and smart contracts. Spot exchanges the asset itself, unlike derivatives. Costs, liquidity and risks differ.",
+    "A DEX swap may execute through a liquidity pool.",
+    "What distinguishes a DEX?",
+    [
+     "Always zero fees",
+     "Always a guaranteed price",
+     "Execution through a decentralized protocol"
+    ],
+    2,
+    "A DEX uses a protocol; execution and code risks remain."
+   ]
+  ]
+ ],
+ [
+  "crypto-defi",
+  [
+   [
+    "DeFi, пулы и доходность",
+    "DeFi включает финансовые приложения на блокчейнах: обмен, кредитование и другие услуги. Поставщик ликвидности может сталкиваться с изменением состава пула, риском контракта и убытками относительно простого хранения. APY — годовая оценка с капитализацией, не гарантированная ставка.",
+    "Высокий объявленный APY может зависеть от временных стимулов.",
+    "Что означает высокий APY?",
+    [
+     "Гарантию выплат",
+     "Расчётную годовую доходность при допущениях",
+     "Отсутствие риска"
+    ],
+    1,
+    "Расчёт зависит от ставок и условий; фактический результат может отличаться."
+   ],
+   [
+    "DeFi, пули та дохідність",
+    "DeFi включає фінансові застосунки на блокчейнах: обмін, кредитування та інші послуги. Постачальник ліквідності може зіткнутися зі зміною складу пулу, ризиком контракту та втратами порівняно з простим зберіганням. APY — річна оцінка з капіталізацією, не гарантована ставка.",
+    "Високий APY може залежати від тимчасових стимулів.",
+    "Що означає високий APY?",
+    [
+     "Гарантію виплат",
+     "Розрахункову річну дохідність за припущень",
+     "Відсутність ризику"
+    ],
+    1,
+    "Розрахунок залежить від ставок і умов; фактичний результат може відрізнятися."
+   ],
+   [
+    "DeFi, pools and yields",
+    "DeFi includes blockchain-based financial applications such as swaps and lending. Liquidity providers face changes in pool composition, contract risks and losses relative to holding. APY is an annualized compounding estimate, not a guaranteed rate.",
+    "A high advertised APY may depend on temporary incentives.",
+    "What does a high APY represent?",
+    [
+     "Guaranteed payouts",
+     "Estimated annual yield under assumptions",
+     "Absence of risk"
+    ],
+    1,
+    "Estimates depend on rates and conditions; actual outcomes may differ."
+   ]
+  ]
+ ],
+ [
+  "crypto-explorer",
+  [
+   [
+    "Обозреватели блокчейна и прозрачность",
+    "Обозреватель показывает доступные данные сети: транзакции, блоки, статусы и адреса. Хеш транзакции — идентификатор, а не секретный ключ. Публичные сети часто псевдонимны, но активность адресов может связываться с личностью. Обозреватель не подтверждает законность проекта.",
+    "По хешу можно найти запись транзакции в соответствующей сети.",
+    "Что позволяет узнать хеш транзакции?",
+    [
+     "Проверить доступные данные операции",
+     "Получить приватный ключ",
+     "Узнать будущий курс"
+    ],
+    0,
+    "Хеш идентифицирует запись, а не раскрывает секретный ключ."
+   ],
+   [
+    "Оглядачі блокчейна та прозорість",
+    "Оглядач показує доступні дані мережі: транзакції, блоки, статуси й адреси. Хеш транзакції — ідентифікатор, а не секретний ключ. Публічні мережі часто псевдонімні, але активність адрес може пов’язуватися з особою. Оглядач не підтверджує законність проєкту.",
+    "За хешем можна знайти запис транзакції у відповідній мережі.",
+    "Що дозволяє хеш транзакції?",
+    [
+     "Перевірити доступні дані операції",
+     "Отримати приватний ключ",
+     "Дізнатися майбутній курс"
+    ],
+    0,
+    "Хеш ідентифікує запис, а не розкриває секретний ключ."
+   ],
+   [
+    "Block explorers and transparency",
+    "Explorers show available network records, including transactions, blocks, statuses and addresses. A transaction hash is an identifier, not a secret key. Public networks are often pseudonymous, but address activity may be linked to people. Explorers do not establish project legitimacy.",
+    "A hash can locate a transaction in the relevant network.",
+    "What can a transaction hash do?",
+    [
+     "Locate available transaction data",
+     "Reveal a private key",
+     "Predict future prices"
+    ],
+    0,
+    "A hash identifies a record, not a secret key."
+   ]
+  ]
+ ],
+ [
+  "crypto-security",
+  [
+   [
+    "Мошенничество и цифровая безопасность",
+    "Типичные угрозы — фишинг, поддельные приложения, обещания гарантированного дохода, ложная поддержка и опасные разрешения смарт-контрактов. Проверяйте официальный источник, не вводите секретную фразу на чужих сайтах и не подписывайте непонятные операции. В академии не требуется реальный кошелёк или депозит.",
+    "Неизвестный сайт обещает удвоить средства за подключение кошелька.",
+    "Какой признак является тревожным?",
+    [
+     "Наличие учебного текста",
+     "Отсутствие обязательного депозита",
+     "Гарантированное удвоение и неизвестный сайт"
+    ],
+    2,
+    "Гарантированный доход и запросы на доступ к кошельку — серьёзные признаки риска."
+   ],
+   [
+    "Шахрайство й цифрова безпека",
+    "Типові загрози — фішинг, підроблені застосунки, обіцянки гарантованого доходу, фальшива підтримка й небезпечні дозволи смартконтрактів. Перевіряйте офіційне джерело, не вводьте секретну фразу на чужих сайтах і не підписуйте незрозумілі операції. Академія не потребує реального гаманця чи депозиту.",
+    "Невідомий сайт обіцяє подвоїти кошти за підключення гаманця.",
+    "Яка ознака тривожна?",
+    [
+     "Наявність навчального тексту",
+     "Відсутність обов’язкового депозиту",
+     "Гарантоване подвоєння й невідомий сайт"
+    ],
+    2,
+    "Гарантований дохід і запити доступу до гаманця — серйозні ознаки ризику."
+   ],
+   [
+    "Scams and digital security",
+    "Common threats include phishing, fake apps, guaranteed-return claims, fake support and dangerous smart-contract permissions. Verify official sources, never enter a secret phrase on unfamiliar sites and avoid signing unclear transactions. Academy study requires no real wallet or deposit.",
+    "An unknown website promises to double funds if a wallet is connected.",
+    "What is a red flag?",
+    [
+     "Educational text",
+     "No mandatory deposit",
+     "Guaranteed doubling on an unknown site"
+    ],
+    2,
+    "Guaranteed returns and wallet-access requests are serious warning signs."
+   ]
+  ]
+ ]
+];
 const languages=['ru','uk','en'];
-const modules=Object.freeze(['foundations','risk','capital','psychology','fundamental']);
-function lessons(lang,module='foundations'){const i=languages.includes(lang)?languages.indexOf(lang):2;return (module==='risk'?riskRaw:module==='capital'?capitalRaw:module==='psychology'?psychologyRaw:module==='fundamental'?fundamentalRaw:module==='all'?[...raw,...riskRaw,...capitalRaw,...psychologyRaw,...fundamentalRaw]:raw).map(([id,translations])=>{const [title,theory,example,question,options,correct,explanation]=translations[i];return {id,title,theory,example,question,options,correct,explanation};});}
+const modules=Object.freeze(['foundations','risk','capital','psychology','fundamental','crypto']);
+function lessons(lang,module='foundations'){const i=languages.includes(lang)?languages.indexOf(lang):2;return (module==='risk'?riskRaw:module==='capital'?capitalRaw:module==='psychology'?psychologyRaw:module==='fundamental'?fundamentalRaw:module==='crypto'?cryptoRaw:module==='all'?[...raw,...riskRaw,...capitalRaw,...psychologyRaw,...fundamentalRaw,...cryptoRaw]:raw).map(([id,translations])=>{const [title,theory,example,question,options,correct,explanation]=translations[i];return {id,title,theory,example,question,options,correct,explanation};});}
 function checkAnswer(id,choice,lang){const l=lessons(lang,'all').find(l=>l.id===id);return l&&Number.isInteger(choice)&&choice>=0&&choice<l.options.length?{correct:choice===l.correct,answer:l.correct,explanation:l.explanation}:null;}
 // Hypothetical cash-only long position, no leverage. Costs are estimated per unit.
 function riskCalc({capital,riskPercent,entry,stop,target,entryCost=0,exitCost=0}={}){
