@@ -22,5 +22,5 @@ async function record(id,choice){
  catch{if(e===epoch)failed=true;return null;}
  finally{if(e===epoch){pending=false;notify();}}
 }
-root.SunCryptoProgress=Object.freeze({state,record,refresh});client.auth.onAuthStateChange(()=>setTimeout(refresh,0));refresh();
+root.SunCryptoProgress=Object.freeze({state,record,refresh});client.auth.onAuthStateChange((_event,session)=>{const uid=session?.user?.id||null;if(uid!==account){epoch++;request++;account=uid;saved=new Set();ready=false;pending=false;failed=false;notify();}setTimeout(refresh,0);});refresh();
 })(window);
