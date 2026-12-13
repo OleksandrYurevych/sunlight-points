@@ -1,0 +1,980 @@
+{
+  "lessons": {
+    "market": [
+      "Bazar nədir?",
+      "Bazarlar alıcı və satıcıları birləşdirir. Şərtlər uyğun gəldikdə əməliyyat baş tutur. Səhmlər mülkiyyət payını, istiqrazlar borcu ifadə edir, valyuta cütləri iki valyutanı müqayisə edir. SunPoint Markets-də SP və MV daxili tədris vahidləridir, pul aktivləri deyil.",
+      "4 SP/MV kotirovkası bir MV üçün 4 SP deməkdir. Üç MV komissiyadan əvvəl 12 SP-yə başa gəlir.",
+      "4 SP/MV nə deməkdir?",
+      [
+        "Bir MV üçün 4 SP",
+        "Bir SP üçün 4 MV",
+        "Zəmanətli 4 % gəlirlilik"
+      ],
+      0,
+      "Kotirovka baza vahidinin qiymətini kotirovka valyutası ilə ifadə edir."
+    ],
+    "orders": [
+      "Sifarişlər və icra",
+      "Bazar sifarişi qiymət zəmanəti olmadan mövcud qiymətlərlə dərhal icranı hədəfləyir. Limit sifarişi maksimum alış və ya minimum satış qiymətini müəyyən edir, lakin icraya zəmanət vermir. Stop sifarişi müəyyən səviyyəyə çatdıqda aktivləşir; icra sifarişin növündən asılıdır.",
+      "10 alış limiti 11 qiymətinə alışı istisna edir, lakin 10 qiymətinə satıcı olmaya bilər.",
+      "Alış limit sifarişi nəyi məhdudlaşdırır?",
+      [
+        "İcra vaxtını",
+        "Maksimum alış qiymətini",
+        "Gələcək mənfəəti"
+      ],
+      1,
+      "Limit məqbul qiyməti müəyyən edir, lakin icraya zəmanət vermir."
+    ],
+    "liquidity": [
+      "Likvidlik, spred və qiymət sürüşməsi",
+      "Likvidlik qiymətə əhəmiyyətli təsir etmədən aktivlə ticarət etmək imkanıdır. Bid ən yaxşı alış, ask ən yaxşı satış təklifidir. Spred ask minus bid-dir. Sürüşmə (slippage) gözlənilən və faktiki icra qiymətinin fərqidir.",
+      "Bid 9,90 və ask 10,10 olduqda spred 0,20-dir. Böyük sifariş bir neçə qiymətlə icra oluna bilər.",
+      "9,90 və 10,10 arasındakı spred nə qədərdir?",
+      [
+        "0,20",
+        "20",
+        "10"
+      ],
+      0,
+      "Spred = ask − bid = 0,20."
+    ],
+    "ohlc": [
+      "Yapon şamları: OHLC",
+      "Şam dövrün dörd qiymətini göstərir: O — açılış, H — maksimum, L — minimum, C — bağlanış. Gövdə açılış və bağlanışı birləşdirir, kölgələr ekstremumları göstərir. C > O olduqda şam yüksələn, C < O olduqda enəndir. Rənglər parametrlərdən asılıdır.",
+      "O=100, H=112, L=96, C=108: gövdə 8, yuxarı kölgə 4, aşağı kölgə 4.",
+      "Ən yüksək qiymət hansıdır?",
+      [
+        "108",
+        "100",
+        "112"
+      ],
+      2,
+      "H dövrün ən yüksək qiymətidir."
+    ],
+    "timeframes": [
+      "Zaman intervalları və şamın bağlanması",
+      "İnterval şamın müddətini müəyyən edir: 1m bir dəqiqə, 1h bir saatdır. Uzun intervallar əməliyyatları birləşdirir və kiçik hərəkətlərin bir hissəsini gizlədir. Açıq şam formasını dəyişə bilər və modeli yekun təsdiqləmir. Çatışmayan əməliyyatları uydurma qiymətlərlə əvəz etmək olmaz.",
+      "Saatlıq şam çoxlu müxtəlif dəqiqəlik hərəkətləri əhatə edə bilər.",
+      "Şam bağlanana qədər nə dəyişə bilər?",
+      [
+        "Yalnız ad",
+        "Maksimum, minimum və müvəqqəti bağlanış qiyməti",
+        "Heç nə"
+      ],
+      1,
+      "H, L və C-nin yekun qiymətləri yalnız dövrün sonunda məlum olur."
+    ],
+    "trend": [
+      "Trend və bazar strukturu",
+      "Yüksələn trend daha yüksək zirvə və diblərlə, enən trend daha aşağı zirvə və diblərlə səciyyələnir. Yan bazarda davamlı istiqamət yoxdur. Trend müşahidə miqyasından asılıdır və mütləq davam etmir.",
+      "105, 110, 115 zirvələri və 98, 103, 108 dibləri yüksələn strukturu göstərir.",
+      "Yüksələn strukturu nə səciyyələndirir?",
+      [
+        "Daha aşağı zirvələr və diblər",
+        "Eyni qiymətlər",
+        "Daha yüksək zirvələr və diblər"
+      ],
+      2,
+      "Yüksələn ekstremumların ardıcıllığı yüksələn strukturu təsvir edir."
+    ],
+    "levels": [
+      "Dəstək və müqavimət",
+      "Dəstək enən qiymətlərin əvvəllər tələblə, müqavimət isə yüksələn qiymətlərin təkliflə qarşılaşdığı zonadır. Bunlar müşahidə olunan zonalardır, keçilməz maneələr deyil. Saxta qırılmalar mümkündür. Qırılmadan sonra rollar dəyişə bilər, lakin bu qəti deyil.",
+      "100 ətrafında təkrarlanan yuxarı sıçrayışlar dəstək zonasını göstərə bilər.",
+      "Dəstək dönüşə zəmanət verirmi?",
+      [
+        "Bəli, həmişə",
+        "Xeyr",
+        "Yalnız yaşıl şamla"
+      ],
+      1,
+      "Səviyyə müşahidədir, gələcək hərəkətin zəmanəti deyil."
+    ],
+    "volume": [
+      "Ticarət həcmi",
+      "Həcm dövr ərzində alınıb-satılan miqdarı, dövriyyə isə onun dəyərini ölçür. Böyük həcm fəallığın artmasını göstərə bilər, lakin qiymətin istiqamətini müəyyən etmir. Demo bazarımızdakı SP həcmi dünya birjalarını deyil, daxili əməliyyatları əks etdirir.",
+      "150 həcmli şam və 100 istinad ortalaması nisbi həcmin 1,5× olduğunu göstərir.",
+      "1,5× nisbi həcm nə deməkdir?",
+      [
+        "Qiymət mütləq artmalıdır",
+        "Həcm istinad ortalamasından 50 % çoxdur",
+        "Gəlirlilik 150 %-dir"
+      ],
+      1,
+      "150 / 100 = 1,5; gələcək qiymətlər deyil, fəallıq müqayisə olunur."
+    ],
+    "indicators": [
+      "İndikatorlar və məhdudiyyətləri",
+      "SMA və EMA qiymətləri hamarlayır; RSI nisbi momentumu 0–100 şkalasında ölçür; MACD iki EMA-nı müqayisə edir; ATR volatilliyi ölçür; Bollinger zolaqları statistik intervalı göstərir. İndikatorlar tarixi məlumatlardan istifadə edir və gecikə bilər. Şamlar çox az olduqda hesablamalar müəyyən edilmir.",
+      "70-dən yuxarı RSI ənənəvi olaraq həddindən artıq alış zonası sayılır, lakin güclü trend orada qala bilər.",
+      "ATR nəyi ölçür?",
+      [
+        "Trendin gələcək istiqamətini",
+        "Ticarət həcmini",
+        "Volatilliyi"
+      ],
+      2,
+      "ATR istiqaməti deyil, orta həqiqi qiymət diapazonunu ölçür."
+    ],
+    "patterns": [
+      "Qrafik modellər və təsdiq",
+      "Qrafik model qiymət hərəkətinin təkrarlanan formasıdır. Kontekst, interval və təsdiq meyarları vacibdir: mümkün həndəsi forma təsdiqlənmiş qırılma deyil. Oxşarlıq balı uğur ehtimalını deyil, formanı təsvir edir. Təsdiqlənmiş qırılmalar da uğursuz ola bilər.",
+      "İkiqat zirvənin iki oxşar zirvəsi ola bilər, lakin boyun xəttinin qırılması yalnız müvafiq şam bağlandıqda təsdiqlənir.",
+      "Modelin 95 % oxşarlığı nə deməkdir?",
+      [
+        "95 % mənfəət ehtimalı",
+        "Həndəsi meyarların qiymətləndirilməsi",
+        "Zəmanətli dönüş"
+      ],
+      1,
+      "Həndəsi oxşarlıq statistik gəlirlilik ehtimalı deyil."
+    ],
+    "returns": [
+      "Qiymət dəyişiklikləri və əməliyyat xərcləri",
+      "Faiz dəyişməsi = (son qiymət − ilkin qiymət) / ilkin qiymət × 100 %. Nəticə miqdardan, komissiyalardan və qiymət sürüşməsindən də asılıdır. Bərabər faizli qazanc və zərərlər bir-birini ləğv etmir.",
+      "100 20 % artaraq 120 olur, sonra 20 % azalaraq 96 olur: xalis zərər 4 %.",
+      "+20 % və −20 %-dən sonra nəticə nədir?",
+      [
+        "0 %",
+        "−4 %",
+        "+4 %"
+      ],
+      1,
+      "1,20 × 0,80 = ilkin dəyərin 0,96 hissəsi."
+    ],
+    "demo": [
+      "Demo bazarlar və fərziyyələrin yoxlanılması",
+      "Demo bazarlar real pulla ticarət etmədən müşahidəyə imkan verir. Simulyasiyalar real bazarlardan likvidlik, iştirakçılar, xərclər və icra baxımından fərqlənir. Fərziyyələrin yoxlanılması əvvəlcədən müəyyən edilmiş qaydalar və onların hazırlanmasında istifadə olunmamış məlumatlar tələb edir.",
+      "Şam bağlanmazdan əvvəl və sonra modelin dəyişikliklərini müşahidə et və modellər atlası ilə müqayisə et.",
+      "Uğurlu demo nəticəsi nəyi sübut edir?",
+      [
+        "Zəmanətli real mənfəəti",
+        "Fərziyyənin həmişə doğru olduğunu",
+        "Yalnız həmin tədris müşahidəsinin nəticəsini"
+      ],
+      2,
+      "Simulyasiya öyrənməyə kömək edir, lakin gələcək gəlirliliyi sübut etmir."
+    ],
+    "risk-budget": [
+      "Risk və zərər büdcəsi",
+      "Risk bütün mövqenin itirilməsi də daxil olmaqla əlverişsiz nəticə ehtimalıdır. Risk büdcəsi əməliyyatdan əvvəl planlaşdırılmış zərəri müəyyən edir. Risk faizi universal qayda deyil, tədris parametridir.",
+      "10 000 hipotetik kapital və 0,5 % büdcə ilə planlaşdırılmış zərər 50-dir.",
+      "Zərər büdcəsi nə qədərdir?",
+      [
+        "500",
+        "50",
+        "5"
+      ],
+      1,
+      "10 000 × 0,005 = 50."
+    ],
+    "risk-stop": [
+      "Stop-loss və fərziyyənin qüvvədən düşməsi",
+      "Stop qiymət fərziyyənin əksinə hərəkət etdikdə çıxış şərtini müəyyən edir. Stop-market icra qiymətinə zəmanət vermir; stop-limit icra edilməyə bilər. Qiymət boşluqları və aşağı likvidlik zərərləri artıra bilər.",
+      "100 qiymətində hipotetik uzun mövqe, stop 95: xərclərdən əvvəl vahid üzrə risk 5-dir.",
+      "Stop dəqiq 5 zərərə zəmanət verirmi?",
+      [
+        "Bəli",
+        "Yalnız gecə",
+        "Xeyr"
+      ],
+      2,
+      "Faktiki icra qiyməti stop səviyyəsindən fərqlənə bilər."
+    ],
+    "risk-position": [
+      "Mövqenin ölçüsü",
+      "Planlaşdırılmış mövqe ölçüsü zərər büdcəsini təxmini xərclər daxil olmaqla vahid üzrə riskə bölməklə hesablanır. Maliyyə çiyni olmadan hipotetik alış mövcud kapitalla məhdudlaşır. Aşağı yuvarlaqlaşdırma planlaşdırılmış riski azaldır.",
+      "Büdcə 50, giriş 100, stop 95, xərc 0: 50 / 5 = 10 vahid.",
+      "Nümunədə neçə vahid almaq olar?",
+      [
+        "10",
+        "50",
+        "500"
+      ],
+      0,
+      "50 / (100 − 95) = 10."
+    ],
+    "risk-reward": [
+      "Risk və mümkün mənfəət (R)",
+      "R ilkin planlaşdırılmış risk vahididir. Mümkün xalis mənfəətin planlaşdırılmış zərərə nisbəti xərcləri nəzərə alaraq hədəf və stop məsafələrini müqayisə edir. Nisbət nəticələrin ehtimallarını əhatə etmir.",
+      "Giriş 100, stop 95, hədəf 110, xərcsiz: risk 5, mənfəət 10, nisbət 2:1.",
+      "Mənfəətin riskə nisbəti nədir?",
+      [
+        "1:2",
+        "2:1",
+        "10:1"
+      ],
+      1,
+      "10 / 5 = 2. Yüksək nisbət gəlirliliyə zəmanət vermir."
+    ],
+    "risk-expectancy": [
+      "Gözlənilən dəyər",
+      "Gözlənilən dəyər ehtimal və nəticə ölçüləri əsasında orta nəticədir. İki nəticəli modeldə E = p × W − (1 − p) × L, burada W və L orta xalis mənfəət və zərərdir. Seçmə üzrə qiymətləndirmələr qeyri-sabit ola bilər.",
+      "40 % ehtimalla 2R qazanc və 60 % ehtimalla 1R zərər əlavə xərclərdən əvvəl E = 0,2R verir.",
+      "Nümunədə gözlənilən dəyər nədir?",
+      [
+        "−0,2R",
+        "0",
+        "0,2R"
+      ],
+      2,
+      "0,4 × 2 − 0,6 × 1 = 0,2R."
+    ],
+    "risk-drawdown": [
+      "Kapitalın azalması (Drawdown)",
+      "Drawdown kapitalın əvvəlki zirvədən azalmasını ölçür. Bərpa üçün zərər faizindən daha böyük artım tələb olunur: d azalması üçün d/(1−d) artımı lazımdır.",
+      "Kapital 10 000-dən 8 000-ə düşür: azalma 20 %, bərpa üçün 25 % artım lazımdır.",
+      "20 % zərəri hansı artım kompensasiya edir?",
+      [
+        "25 %",
+        "20 %",
+        "10 %"
+      ],
+      0,
+      "2 000 / 8 000 = 25 %."
+    ],
+    "risk-leverage": [
+      "Maliyyə çiyni və məcburi likvidasiya",
+      "Maliyyə çiyni öz kapitalına nisbətən bazar mövqeyini böyüdür, mənfəət və zərərləri artırır. Marja tələbləri mövqenin məcburi bağlanmasına səbəb ola bilər. Bəzi məhsullarda zərər yatırılmış kapitalı aşa bilər.",
+      "5 000 mövqe və 1 000 kapital olduqda 10 % qiymət azalması xərclərdən əvvəl 500 zərər deməkdir.",
+      "Kapitalın hansı hissəsi itirilir?",
+      [
+        "10 %",
+        "50 %",
+        "5 %"
+      ],
+      1,
+      "500 / 1 000 = 50 %. Sadələşdirilmiş nümunə likvidasiya modeli deyil."
+    ],
+    "risk-correlation": [
+      "Ümumi risk və korrelyasiya",
+      "Bir neçə mövqe yalnız sayına görə qiymətləndirilə bilməz. Aktivlər xüsusilə gərgin şəraitdə birlikdə hərəkət edə bilər. Fərdi planlaşdırılmış zərərlər ssenari kimi toplana bilər, lakin zəmanətli yuxarı hədd deyil.",
+      "Hər biri 100 zərər büdcəsi olan üç mövqe qiymət boşluqlarında eyni vaxtda 300 və ya daha çox itirə bilər.",
+      "Üç müxtəlif aktiv müstəqil risklərə zəmanət verirmi?",
+      [
+        "Bəli",
+        "Yalnız aşağı qiymətlərdə",
+        "Xeyr"
+      ],
+      2,
+      "Korrelyasiyalar dəyişir, ortaq amillər çoxlu aktivə təsir edə bilər."
+    ],
+    "risk-streak": [
+      "Ardıcıl zərərlər və kapitalın tükənməsi riski",
+      "Müsbət gözlənilən dəyər olduqda belə ardıcıl zərərlər mümkündür. Hər dəfə cari kapitalın sabit f hissəsi itirilərsə, n eyni nisbi zərərdən sonra ilkin kapitalın (1−f)^n hissəsi qalır. Model qiymət boşluqlarını və komissiyaları nəzərə almır.",
+      "Beş hipotetik 2 % zərərdən sonra ilkin kapitalın 0,98⁵ ≈ 90,39 %-i qalır.",
+      "Təxminən nə qədər kapital qalır?",
+      [
+        "90,39 %",
+        "98 %",
+        "50 %"
+      ],
+      0,
+      "0,98⁵ ≈ 0,9039."
+    ],
+    "risk-plan": [
+      "Risk planı və stress ssenariləri",
+      "Tədris planında fərziyyə, məqbul zərər, çıxış şərtləri, təxmini xərclər və əlverişsiz icra ssenariləri qeyd edilir. Stress testləri təhlükəsizliyə zəmanət vermədən daha böyük mənfi hərəkətləri araşdırır. Demo nəticələrini avtomatik real ticarətə aid etmək olmaz.",
+      "100 girişindən sonra qiymət boşluğu səbəbindən stop 95 deyil, 90 qiymətində icra olunur: vahid üzrə zərər ikiqat artır.",
+      "Ssenari nəyi göstərir?",
+      [
+        "Stop həmişə 95-də icra olunur",
+        "Faktiki zərər planlaşdırılmış zərəri aşa bilər",
+        "Qiymət mütləq geri qayıtmalıdır"
+      ],
+      1,
+      "100 − 90 = 10, planlaşdırılan 5 əvəzinə."
+    ],
+    "capital-allocation": [
+      "Kapitalın bölüşdürülməsi",
+      "Kapital aktivlər, likvid ehtiyatlar və digər məqsədlər arasında bölüşdürülür. Mövqenin çəkisi onun dəyərinin portfelin ümumi dəyərinə nisbətidir. Bölgü müddətdən, öhdəliklərdən və zərərə dözmək qabiliyyətindən asılıdır.",
+      "10 000 vahidlik hipotetik portfeldə 2 000 dəyərində mövqenin çəkisi 20 %-dir.",
+      "Mövqenin çəkisi nə qədərdir?",
+      [
+        "2 %",
+        "20 %",
+        "50 %"
+      ],
+      1,
+      "2 000 / 10 000 × 100 = 20 %."
+    ],
+    "capital-diversification": [
+      "Diversifikasiya və konsentrasiya",
+      "Diversifikasiya məruzqalmanı müxtəlif risk mənbələri arasında bölüşdürür. Eyni sektordakı çoxlu aktiv müstəqil olmaya bilər. Konsentrasiya bir mövqenin təsirini artırır; diversifikasiya zərərləri aradan qaldırmır.",
+      "Eyni şirkətdən asılı beş aktiv yenə konsentrasiya demək ola bilər.",
+      "Diversifikasiyada nə vacibdir?",
+      [
+        "Yalnız adların sayı",
+        "Yalnız aktiv qiymətləri",
+        "Müxtəlif risk mənbələri"
+      ],
+      2,
+      "Müxtəlif adlar müstəqil risklərə zəmanət vermir."
+    ],
+    "capital-compound": [
+      "Mürəkkəb faiz",
+      "Hər dövrdə yenidən investisiya növbəti dövrün hesablama bazasını dəyişir. n dövr ərzində sabit r dərəcəsi ilə nəticə C × (1+r)^n olur. Bu riyazi ssenaridir, gəlirlilik proqnozu deyil; faktiki dərəcələr dəyişir.",
+      "1 000 kapital dövr üzrə hipotetik 10 % dərəcə ilə iki dövrdən sonra 1 210 olur.",
+      "Son dəyər nə qədərdir?",
+      [
+        "1 200",
+        "1 210",
+        "2 000"
+      ],
+      1,
+      "1 000 × 1,1² = 1 210."
+    ],
+    "capital-return": [
+      "Portfelin gəlirliliyi",
+      "Xarici vəsait yatırılması və çıxarılması olmadan dövr üzrə portfel gəlirliliyi aktivlərin ilkin çəkilərinin müvafiq gəlirliliklərə hasillərinin cəmidir. Pul axınları TWR və MWR kimi başqa ölçmə üsulları tələb edir.",
+      "Portfelin 60 %-i 10 % artır, 40 %-i 5 % azalır: gəlirlilik 4 %.",
+      "Nümunədə gəlirlilik nədir?",
+      [
+        "4 %",
+        "5 %",
+        "15 %"
+      ],
+      0,
+      "0,6 × 10 % + 0,4 × (−5 %) = 4 %."
+    ],
+    "capital-rebalance": [
+      "Portfelin yenidən balanslaşdırılması",
+      "Qiymət dəyişiklikləri portfel çəkilərini dəyişir. Yenidən balanslaşdırma seçilmiş bölgünü bərpa edir və əməliyyat və vergi xərcləri yarada bilər. Hədəf çəkiləri və tezlik universal deyil.",
+      "A aktivi 100 vahiddən 70-ni təşkil edir, hədəf 60 %-dir. Xərcsiz 10 vahidi yenidən bölüşdürmək lazımdır.",
+      "Yenidən balanslaşdırma nə deməkdir?",
+      [
+        "Zəmanətli mənfəət",
+        "Hər mövqenin ikiqat artırılması",
+        "Hədəf çəkilərinin bərpası"
+      ],
+      2,
+      "Bölgü bərpa olunur, lakin gəlirlilik zəmanətli deyil."
+    ],
+    "capital-inflation": [
+      "Nominal və real gəlirlilik",
+      "Nominal gəlirlilik məbləğin, real gəlirlilik alıcılıq qabiliyyətinin dəyişməsini ölçür. Dəqiq düstur (1 + nominal gəlirlilik) / (1 + inflyasiya) − 1.",
+      "8 % nominal gəlirlilik və 5 % inflyasiya təxminən 2,86 % real artıma uyğundur.",
+      "Real gəlirlilik nə qədərdir?",
+      [
+        "13 %",
+        "Təxminən 2,86 %",
+        "8 %"
+      ],
+      1,
+      "1,08 / 1,05 − 1 ≈ 0,02857."
+    ],
+    "capital-reserve": [
+      "Ehtiyatlar və kapitalın qorunması",
+      "Ehtiyatlar aktivləri əlverişsiz vaxtda satmadan öhdəlikləri yerinə yetirməyə kömək edir. Likvidlik, zaman üfüqü və mümkün zərərlər ayrı qiymətləndirilir. Zəruri xərclər üçün pul və tədris kapitalı fərqli məqsədlərə xidmət edir.",
+      "Gələcək ödəniş 1 000, mövcud ehtiyatlar 600: çatışmazlıq 400.",
+      "Nümunə nəyi göstərir?",
+      [
+        "400 likvidlik çatışmazlığını",
+        "Zəmanətli 600 zərəri",
+        "1 000 mənfəəti"
+      ],
+      0,
+      "1 000 − 600 = 400: likvidlik çatışmazlığı."
+    ],
+    "capital-benchmark": [
+      "Nəticələr və müqayisə indeksləri",
+      "Uyğun indekslə müqayisə eyni dövr, valyuta, müqayisə edilə bilən xərclər və risk fərqlərinin nəzərə alınmasını tələb edir. Mütləq mənfəət kapitalın səmərəli istifadəsini sübut etmir. Qısamüddətli qiymətləndirmələr etibarsız ola bilər.",
+      "Hipotetik portfel 6 %, istinad indeksi 4 % artır: risk düzəlişindən əvvəl fərq 2 faiz bəndidir.",
+      "Fərq nə qədərdir?",
+      [
+        "2 faiz bəndi",
+        "50 faiz bəndi",
+        "10 %"
+      ],
+      0,
+      "6 % − 4 % = 2 faiz bəndi."
+    ],
+    "psych-fomo": [
+      "FOMO: fürsəti qaçırmaq qorxusu",
+      "Qiymət artımı və ya başqalarının nəticələri tələskənlik yaratdıqda FOMO yaranır. Emosional qərarlar əvvəlcədən müəyyən olunmuş meyarları əvəz edə bilər. Qaçırılmış fürsət maliyyə zərəri deyil.",
+      "Qiymət sürətlə artır, lakin tədris fərziyyəsinin meyarları yerinə yetirilmir. Artım özü fərziyyəni təsdiqləmir.",
+      "Baş tutmayan əməliyyat nədir?",
+      [
+        "Qaçılmaz zərər",
+        "İstifadə edilməmiş fürsət, faktiki zərər deyil",
+        "Dərhal bazara daxil olmaq zərurəti"
+      ],
+      1,
+      "Əməliyyat olmadıqda ticarət zərəri yaranmır."
+    ],
+    "psych-loss": [
+      "Zərərdən yayınma meyli",
+      "Zərərdən yayınma bərabər qazancdan daha güclü zərər hiss etmək meylidir. Bu, yeni məlumatı obyektiv qiymətləndirməyi çətinləşdirə bilər. Giriş qiyməti gələcək qiyməti müəyyən etmir.",
+      "Tədris fərziyyəsi qüvvədən düşüb, lakin iştirakçı səhvi etiraf etməmək üçün köhnə qiymətin qayıtmasını gözləyir.",
+      "Nümunə hansı koqnitiv qərəzi göstərir?",
+      [
+        "Diversifikasiyanı",
+        "Zərərdən yayınma meylini",
+        "Yenidən balanslaşdırmanı"
+      ],
+      1,
+      "Zərəri etiraf etmək istəməmək fərziyyənin qiymətləndirilməsini çətinləşdirə bilər."
+    ],
+    "psych-revenge": [
+      "Qisas ticarəti (Revenge Trading)",
+      "Qisas ticarəti yeni əməliyyatla zərəri dərhal bərpa etmək üçün impulsiv istəkdir. Əvvəlki zərərlər növbəti fərziyyənin doğruluq ehtimalını artırmır. Fasilə və prosesin nəzərdən keçirilməsi emosiyaları qiymətləndirmədən ayırmağa kömək edir.",
+      "İki simulyasiya edilmiş zərərdən sonra iştirakçı yalnız zərəri tez qaytarmaq üçün növbəti mövqeni böyüdür.",
+      "Bu qərarı nə motivasiya edir?",
+      [
+        "Yeni yoxlanılmış məlumat",
+        "Zəmanətli qrafik model",
+        "Zərəri bərpa etmək istəyi"
+      ],
+      2,
+      "Əvvəlki zərərlər özlüyündə yeni fərziyyəni təsdiqləmir."
+    ],
+    "psych-overconfidence": [
+      "Həddindən artıq özünəinam və təsadüf",
+      "Ardıcıl mənfəət həddindən artıq özünəinam yarada bilər. Kiçik seçmə bacarığı təsadüfdən etibarlı şəkildə ayırmağa imkan vermir. Simulyasiyadakı uğur gələcək gəlirliliyi sübut etmir.",
+      "Ardıcıl üç uğurlu simulyasiya əməliyyatı strategiyanın dayanıqlığını sübut etmir.",
+      "Üç nəticədən hansı qənaətə gəlmək olar?",
+      [
+        "Yalnız bu kiçik seçmənin nəticəsi haqqında",
+        "Zəmanətli uğur haqqında",
+        "Riskin olmaması haqqında"
+      ],
+      0,
+      "Dayanıqlığın qiymətləndirilməsi üçün daha çox məlumat və sınaq lazımdır."
+    ],
+    "psych-confirmation": [
+      "Təsdiqləmə qərəzi",
+      "Təsdiqləmə qərəzi mövcud inancı dəstəkləyən dəlilləri axtarmaq və şərh etmək meylidir. Obyektiv qiymətləndirmə fərziyyəni qüvvədən sala biləcək şərtləri də nəzərə alır.",
+      "Mümkün dönüş müşahidə edilir, lakin bəzi məlumatlar ona ziddir. Onları nəzərə almamaq birtərəfli qiymətləndirmə yaradır.",
+      "Fərziyyənin yoxlanılmasına nə kömək edir?",
+      [
+        "Yalnız təsdiqləyən dəlilləri axtarmaq",
+        "Həm dəstəkləyən, həm zidd dəlilləri axtarmaq",
+        "Ziddiyyətlərə məhəl qoymamaq"
+      ],
+      1,
+      "Zidd dəlillər də qiymətləndirmə üçün vacibdir."
+    ],
+    "psych-anchoring": [
+      "Lövbərlənmə effekti",
+      "Lövbərlənmə ilk müşahidə edilən dəyərdən və ya qiymətləndirmədən həddindən artıq asılılıqdır. Əvvəlki zirvə, giriş qiyməti və ya proqnoz dəyişən şərtlərə baxmayaraq psixoloji istinad nöqtəsinə çevrilə bilər.",
+      "Aktiv əvvəllər 100 idi. Bugünkü 50 qiyməti avtomatik fürsət demək deyil.",
+      "Əvvəlki maksimum nəyi sübut edir?",
+      [
+        "Qiymətin mütləq geri qayıtmasını",
+        "Zəmanətli aşağı qiymətləndirilməni",
+        "Yalnız tarixi faktı"
+      ],
+      2,
+      "Tarixi qiymət gələcək dəyərə zəmanət vermir."
+    ],
+    "psych-recency": [
+      "Son hadisələrə həddindən artıq əhəmiyyət vermək",
+      "Bu qərəz daha geniş məlumatla müqayisədə son müşahidələrə həddindən artıq çəki verir. Bir neçə yüksələn şam artımın davamına zəmanət vermir. Miqyas və kontekst vacibdir.",
+      "Üç yaşıl şamdan sonra iştirakçı sonrakı artımı qaçılmaz sayır.",
+      "Səhv nədədir?",
+      [
+        "OHLC-dən istifadədə",
+        "Son müşahidələrə həddindən artıq əhəmiyyət verməkdə",
+        "Həcmin hesablanmasında"
+      ],
+      1,
+      "Qısa ardıcıllıq növbəti nəticəyə zəmanət vermir."
+    ],
+    "psych-herd": [
+      "Sürü davranışı və sosial təzyiq",
+      "Sosial təsdiq müstəqil qiymətləndirmə olmadan başqalarını təqlid etməyə sövq edə bilər. Populyarlıq doğruluğu sübut etmir. Müşahidələri, fərziyyələri və reklam iddialarını fərqləndirmək lazımdır.",
+      "Söhbətdə çoxları zəmanətli mənfəət vəd edir. Mesajların sayı bazar dəlili deyil.",
+      "Vədin populyarlığı nəyi göstərir?",
+      [
+        "Zəmanətli gəlirliliyi",
+        "Proqnozun dəqiqliyini",
+        "Yalnız inancın yayılmasını"
+      ],
+      2,
+      "Populyarlıq və etibarlılıq fərqli anlayışlardır."
+    ],
+    "psych-overtrade": [
+      "Həddindən artıq ticarət və yorğunluq",
+      "Overtrading əvvəlcədən müəyyən edilmiş prosesə nisbətən həddindən artıq ticarət fəallığıdır. Tez-tez əməliyyatlar ümumi xərcləri artırır, yorğunluq diqqəti azalda bilər. Uyğun ssenarinin olmaması məqbuldur.",
+      "Hər biri 2 vahid komissiyalı on əlavə əməliyyat digər xərclərsiz 20 vahid xərc yaradır.",
+      "Ümumi əlavə komissiya nə qədərdir?",
+      [
+        "20",
+        "2",
+        "200"
+      ],
+      0,
+      "10 × 2 = 20. Tezlik özü keyfiyyəti sübut etmir."
+    ],
+    "psych-process": [
+      "İntizam və prosesin qiymətləndirilməsi",
+      "Qərarın keyfiyyəti və onun təsadüfi nəticəsi fərqli anlayışlardır. Yaxşı əsaslandırılmış simulyasiya qərarı zərər, zəif əsaslandırılmış qərar isə mənfəət gətirə bilər. Proses qaydalara riayət, xərclər və məlumat keyfiyyəti üzrə qiymətləndirilir.",
+      "İştirakçı tədris planını pozur, lakin mənfəət əldə edir. Bir nəticə prosesi təsdiqləmir.",
+      "Bu halda mənfəət nəyi göstərir?",
+      [
+        "Qaydaları pozmağın həmişə faydalı olduğunu",
+        "Müşahidə olunan nəticəni, qərarın keyfiyyətinin sübutunu deyil",
+        "Riskin olmamasını"
+      ],
+      1,
+      "Bir nəticə prosesin qiymətləndirilməsini əvəz etmir."
+    ],
+    "fund-macro": [
+      "Makroiqtisadiyyat və ÜDM",
+      "Ümumi daxili məhsul (ÜDM) müəyyən dövrdə iqtisadiyyatda istehsal olunan son məhsul və xidmətlərin dəyərini ölçür. Real ÜDM qiymət dəyişikliklərini nəzərə alır. Bazarlar yalnız açıqlanan məlumatlara deyil, gözləntilərdən kənarlaşmalara da reaksiya verir.",
+      "Real ÜDM 100-dən 103 hipotetik vahidə yüksəlir.",
+      "Real artım nə qədərdir?",
+      [
+        "3 %",
+        "103 %",
+        "0,3 %"
+      ],
+      0,
+      "(103/100 − 1) × 100 = 3 %."
+    ],
+    "fund-inflation": [
+      "İnflyasiya və qiymət indeksləri",
+      "İnflyasiya ümumi qiymət səviyyəsinin artmasıdır. İstehlak qiymətləri indeksi mal və xidmət səbətinin dəyərindəki dəyişiklikləri izləyir. İnflyasiya tempinin azalması qiymətlərin düşməsi demək deyil.",
+      "İndeks bir il ərzində 120-dən 126-ya yüksəlir.",
+      "İllik inflyasiya nə qədərdir?",
+      [
+        "6 %",
+        "5 %",
+        "26 %"
+      ],
+      1,
+      "(126/120 − 1) × 100 = 5 %."
+    ],
+    "fund-rates": [
+      "Faiz dərəcələri və mərkəzi banklar",
+      "Pul siyasəti maliyyələşdirmə xərclərinə, tələbə və aktivlərin qiymətləndirilməsinə təsir göstərir. Digər şərtlər sabit qalarsa, daha yüksək tələb olunan gəlirlilik sabit gələcək ödənişlərin cari dəyərini azaldır. Bazar reaksiyaları gözləntilərdən də asılıdır.",
+      "Bir ildən sonra 110 ödənişin 10 % diskont dərəcəsi ilə bugünkü dəyəri 100-dür.",
+      "Diskont dərəcəsi artdıqda cari dəyər necə dəyişir?",
+      [
+        "Həmişə artır",
+        "Dəyişmir",
+        "Digər şərtlər sabit qalarsa azalır"
+      ],
+      2,
+      "Cari dəyər = gələcək ödəniş / (1 + dərəcə)."
+    ],
+    "fund-news": [
+      "İqtisadi təqvim və gözləntilər",
+      "Məşğulluq, inflyasiya, ÜDM məlumatlarının və mərkəzi bank qərarlarının açıqlanması gözləntiləri dəyişə bilər. Hesabat dövrü, açıqlama vaxtı, məlumat düzəlişləri və konsensus proqnozundan fərqlər vacibdir. Reaksiyanın istiqaməti zəmanətli deyil.",
+      "3 % inflyasiya gözlənilir, lakin 4 % açıqlanır.",
+      "Gözləntidən fərq nə qədərdir?",
+      [
+        "1 faiz bəndi",
+        "4 faiz bəndi",
+        "7 %"
+      ],
+      0,
+      "4 % − 3 % = 1 faiz bəndi."
+    ],
+    "fund-statements": [
+      "Üç maliyyə hesabatı",
+      "Balans müəyyən tarixdə aktivləri, öhdəlikləri və öz kapitalını göstərir. Mənfəət və zərər hesabatı dövr üzrə gəlir və xərcləri göstərir. Pul vəsaitlərinin hərəkəti hesabatı pul axınlarını göstərir. Mənfəət və pul axını eyni deyil.",
+      "Aktivlər 500, öhdəliklər 300.",
+      "Öz kapitalı nə qədərdir?",
+      [
+        "800",
+        "200",
+        "300"
+      ],
+      1,
+      "Aktivlər minus öhdəliklər = 200."
+    ],
+    "fund-margin": [
+      "Gəlirlər, mənfəət və marjalar",
+      "Satış gəliri mühasibat uçotunda tanınan gəlirləri əks etdirir. Xalis mənfəət tanınan xərclər və vergilər çıxıldıqdan sonra qalan nəticədir. Xalis marja xalis mənfəətin satış gəlirinə nisbətidir. Müqayisə üçün uyğun dövrlər və uçot qaydaları lazımdır.",
+      "Satış gəliri 1 000, xalis mənfəət 80.",
+      "Xalis marja nə qədərdir?",
+      [
+        "80 %",
+        "0,8 %",
+        "8 %"
+      ],
+      2,
+      "80 / 1 000 × 100 = 8 %."
+    ],
+    "fund-cashflow": [
+      "Pul axınları və borc",
+      "Əməliyyat pul axını biznes fəaliyyətindən yaranan pul hərəkətini əks etdirir. Sadələşdirilmiş sərbəst pul axını əməliyyat pul axınından kapital xərclərinin çıxılmasıdır. Borc təhlilində ödəmə müddətləri, faiz dərəcələri və borca xidmət qabiliyyəti nəzərə alınır.",
+      "Əməliyyat pul axını 120, kapital xərcləri 50.",
+      "Sadələşdirilmiş FCF nə qədərdir?",
+      [
+        "70",
+        "170",
+        "50"
+      ],
+      0,
+      "120 − 50 = 70."
+    ],
+    "fund-valuation": [
+      "Bazar kapitallaşması və P/E",
+      "Səhmlərin bazar kapitallaşması səhmin qiymətinin dövriyyədə olan səhmlərin sayına hasilidir. P/E kapitallaşmanın müqayisə edilə bilən dövrdə adi səhm sahiblərinə aid mənfəətə nisbətidir. Sıfır və ya mənfi mənfəətdə P/E adətən informativ deyil. Aşağı P/E aktivin ucuz qiymətləndirildiyini sübut etmir.",
+      "Qiymət 20, 100 səhm, illik mənfəət 200.",
+      "P/E nisbəti nə qədərdir?",
+      [
+        "2",
+        "10",
+        "100"
+      ],
+      1,
+      "20 × 100 / 200 = 10."
+    ],
+    "fund-dcf": [
+      "Diskontlaşdırma və dəyərləndirmə",
+      "DCF üsulu diskont dərəcəsi ilə gözlənilən gələcək pul axınlarının cari dəyərini hesablayır. Nəticə artım, risk və terminal dəyər fərziyyələrinə həssasdır. Üsul yeganə düzgün bazar qiymətini müəyyən etmir.",
+      "İki ildən sonra hipotetik 121 ödəniş, illik diskont dərəcəsi 10 %.",
+      "Cari dəyər nə qədərdir?",
+      [
+        "121",
+        "110",
+        "100"
+      ],
+      2,
+      "121 / 1,1² = 100."
+    ],
+    "fund-tokenomics": [
+      "Tokenomika və token təklifi",
+      "Tokenomika tokenlərin buraxılışını, bölgüsünü, faydalılığını, stimullarını və kiliddən çıxarılmasını öyrənir. Dövriyyədəki tokenlərin kapitallaşması = qiymət × dövriyyədəki miqdar. FDV bütün təklifin cari qiymətlə hipotetik dəyəridir, kapital axını proqnozu deyil. Daxili SP və MV pul aktivləri deyil.",
+      "Hipotetik token 2-dir, dövriyyədə 100 token var, maksimum təklif 500-dür.",
+      "Dövriyyədəki tokenlərin kapitallaşması nə qədərdir?",
+      [
+        "200",
+        "1 000",
+        "500"
+      ],
+      0,
+      "2 × 100 = 200; maksimum təklif üzrə FDV = 1 000."
+    ],
+    "fund-dilution": [
+      "Payın azalması və tokenlərin kiliddən çıxarılması",
+      "Vahidlərin sayının artması əlavə vahid almayan mövcud sahibin payını azalda bilər. Kiliddən çıxarılma mütləq dərhal satış demək deyil və təklif dəyişikliyi qiyməti avtomatik müəyyən etmir. Buraxılış cədvəlini və şərtlərini yoxla.",
+      "Sahib 100 vahiddən 10-na malikdir. Daha 100 vahid buraxılır, onun miqdarı dəyişmir.",
+      "Onun yeni payı nə qədərdir?",
+      [
+        "10 %",
+        "5 %",
+        "20 %"
+      ],
+      1,
+      "10 / 200 × 100 = 5 %."
+    ],
+    "fund-research": [
+      "Mənbələr və fundamental fərziyyələr",
+      "İlkin mənbələrə emitent hesabatları, rəsmi statistika və nəzarət orqanlarının sənədləri daxildir. Tarixi, hesabat dövrünü, valyutanı, metodu, maraqların toqquşmasını və zidd dəlilləri yoxla. Fundamental və texniki təhlil fərqli üsullardır; heç biri nəticəyə zəmanət vermir.",
+      "Sosial şəbəkələrdə mənfəət artımı vəd edilir, lakin hesabatlar bunu təsdiqləmir.",
+      "Yoxlanıla bilən fakt hansıdır?",
+      [
+        "Müəllifin vədi",
+        "Paylaşımın populyarlığı",
+        "Müəyyən dövr üçün açıqlanmış məlumatlar"
+      ],
+      2,
+      "İlkin məlumatlar iddiaları yoxlamağa imkan verir; proqnozlar fərziyyə olaraq qalır."
+    ],
+    "crypto-ledger": [
+      "Kriptovalyutalar və blokçeyn",
+      "Kriptovalyuta köçürmə qaydaları şəbəkə protokolu ilə müəyyən edilən rəqəmsal aktivdir. Blokçeyn bir-birinə bağlı məlumat bloklarının reyestridir; nüsxələri müstəqil qovşaqlar tərəfindən saxlanıla bilər. Bütün rəqəmsal aktivlər mərkəzləşdirilməmiş deyil.",
+      "Qovşaqlar köçürməni şəbəkə qaydalarına uyğun yoxlayır.",
+      "Blokçeyn nədir?",
+      [
+        "Birja parolu",
+        "Bir-birinə bağlı məlumatların reyestri",
+        "Qiymət artımı zəmanəti"
+      ],
+      1,
+      "Blokçeyn gəlir vədlərini deyil, məlumatı saxlayır."
+    ],
+    "crypto-bitcoin": [
+      "Bitcoin, kriptoqrafik heşlər və təsdiqlər",
+      "Bitcoin blokları kriptoqrafik heşlərlə əlaqələndirir və vəsait xərclənməsinə rəqəmsal imzalarla icazə verir. Qovşaqlar qaydaları yoxlayır; maynerlər iş sübutu ilə blok yaradır. Təsdiqlər yenidən təşkil riskini azaldır, lakin mütləq zəmanət vermir.",
+      "Bloka daxil edilmiş əməliyyat ilk təsdiqini alır.",
+      "Rəqəmsal imza nəyi sübut edir?",
+      [
+        "Müvafiq açarla avtorizasiyanı",
+        "Pasport üzrə şəxsiyyəti",
+        "Zəmanətli mənfəəti"
+      ],
+      0,
+      "İmza şəxsi kimliyi deyil, müvafiq açara nəzarəti sübut edir."
+    ],
+    "crypto-consensus": [
+      "Konsensus: Proof of Work və Proof of Stake",
+      "PoW hesablama işindən, PoS isə validatorların iqtisadi payından və protokol qaydalarından istifadə edir. Resurslar, risklər və əməliyyatların yekunluğu fərqlənir. Steykinq vəsaitin kilidlənməsini, qiymət dəyişikliklərini və cərimələri əhatə edə bilər.",
+      "Bitcoin PoW, Ethereum PoS istifadə edir.",
+      "PoS nə deməkdir?",
+      [
+        "Zəmanətli faiz",
+        "Proof of Work",
+        "Proof of Stake (pay sübutu)"
+      ],
+      2,
+      "Proof of Stake iqtisadi paydan və konsensus qaydalarından istifadə edir."
+    ],
+    "crypto-coins": [
+      "Koinlər, tokenlər və ağıllı müqavilələr",
+      "Şəbəkənin yerli koini onun protokoluna aiddir. Token mövcud şəbəkədə ağıllı müqavilə vasitəsilə buraxıla bilər. Ağıllı müqavilələr icra qaydaları olan proqramlardır; kod səhvləri və administrator səlahiyyətləri risk yaradır.",
+      "ETH Ethereum-un yerli aktividir; ERC-20 əvəz edilə bilən tokenlər üçün standartdır.",
+      "Ağıllı müqavilə nədir?",
+      [
+        "İcra qaydaları olan proqram",
+        "Bank depoziti",
+        "Zərərdən sığorta"
+      ],
+      0,
+      "Kod qaydaları icra edir, lakin onların təhlükəsizliyinə zəmanət vermir."
+    ],
+    "crypto-wallet": [
+      "Pul kisəsi, ünvan və məxfi açar",
+      "Pul kisəsi açarları idarə edir, koinləri fayl kimi saxlamır. Açıq ünvan vəsait almaq, məxfi açar isə imzanı avtorizasiya etmək üçündür. Bərpa ifadəsi bir çox pul kisəsinin açarlarını bərpa edə bilər. Onu heç vaxt paylaşma.",
+      "Özünü dəstək xidməti kimi təqdim edən şəxs bərpa ifadəsini istəyir. Bu təhlükəlidir.",
+      "Hətta dəstək xidməti ilə nəyi paylaşmaq olmaz?",
+      [
+        "Açıq qəbul ünvanını",
+        "Məxfi açarı və ya bərpa ifadəsini",
+        "Şəbəkənin adını"
+      ],
+      1,
+      "Gizli açarlara sahib olan şəxs vəsaitə nəzarət edə bilər."
+    ],
+    "crypto-custody": [
+      "Üçüncü tərəfin saxlaması və müstəqil saxlama",
+      "Müstəqil saxlamada istifadəçi açarlara və ehtiyat nüsxələrə cavabdehdir. Üçüncü tərəfin saxlamasında açarları vasitəçi idarə edir, bu isə kiberhücum, ödəmə qabiliyyətsizliyi və bloklanma riski yaradır. Aparat pul kisələri bəzi riskləri azaldır, lakin bütün səhvlərin qarşısını almır.",
+      "Birja hesabındakı balans birjanın məxfi açarlarına nəzarət demək deyil.",
+      "Üçüncü tərəfin saxlaması hansı əlavə riski yaradır?",
+      [
+        "Zəmanətli qaytarılmanı",
+        "Riskin olmamasını",
+        "Vasitəçi riskini"
+      ],
+      2,
+      "Vəsaitə çıxış vasitəçidən asılıdır."
+    ],
+    "crypto-transfer": [
+      "Şəbəkələr, komissiyalar və köçürmələr",
+      "Eyni simvol müxtəlif şəbəkələrdə ola bilər. Ünvan, şəbəkə, aktiv və lazım gəldikdə memo/tag alıcının məlumatlarına uyğun olmalıdır. Komissiyalar protokol qaydalarından və şəbəkə yükündən asılıdır. Səhv köçürmələr çox vaxt geri qaytarılmır.",
+      "Eyni token adları uyğun şəbəkələr demək deyil.",
+      "Köçürmədən əvvəl nə yoxlanmalıdır?",
+      [
+        "Yalnız qiymət",
+        "Şəbəkə, ünvan, aktiv və tələb olunan məlumatlar",
+        "Yalnız loqo"
+      ],
+      1,
+      "Bütün köçürmə məlumatları uyğun olmalıdır; səhvlər geri dönməz ola bilər."
+    ],
+    "crypto-stable": [
+      "Steyblkoinlər və qiymət bağlılığının itirilməsi",
+      "Steyblkoin qiymətini istinad dəyərinə yaxın saxlamağa çalışır. Mexanizmlər ehtiyatları, təminatı və alqoritmik qaydaları əhatə edir. Qiymət bağlılığı itə bilər və geri alış, likvidlik və qarşı tərəflə bağlı problemlər yarana bilər.",
+      "Hədəf qiyməti 1 olan hipotetik token 0,90 qiymətinə satılır.",
+      "Nə baş verdi?",
+      [
+        "İstinad dəyərindən 10 % kənarlaşma",
+        "Zəmanətli 10 % gəlirlilik",
+        "Qiymət dəyişə bilməz"
+      ],
+      0,
+      "Qiymət 10 % kənarlaşdı; qiymət bağlılığı zəmanət deyil."
+    ],
+    "crypto-exchange": [
+      "CEX, DEX və spot bazarlar",
+      "Mərkəzləşdirilmiş birja (CEX) adətən hesabları və sifarişləri idarə edir. Mərkəzləşdirilməmiş birja (DEX) protokol və ağıllı müqavilələrdən istifadə edir. Spot bazarda törəmə alətlərdən fərqli olaraq aktivin özü dəyişdirilir. Xərclər, likvidlik və risklər fərqlənir.",
+      "DEX-də mübadilə likvidlik hovuzu vasitəsilə həyata keçirilə bilər.",
+      "DEX-i nə səciyyələndirir?",
+      [
+        "Həmişə sıfır komissiya",
+        "Həmişə zəmanətli qiymət",
+        "Mərkəzləşdirilməmiş protokol vasitəsilə icra"
+      ],
+      2,
+      "DEX protokoldan istifadə edir; icra və kod riskləri qalır."
+    ],
+    "crypto-defi": [
+      "DeFi, likvidlik hovuzları və gəlirlilik",
+      "DeFi blokçeyn üzərində mübadilə və borcvermə kimi maliyyə tətbiqlərini əhatə edir. Likvidlik təminatçıları hovuz tərkibinin dəyişməsi, müqavilə riski və aktivləri sadəcə saxlamaqla müqayisədə mümkün zərərlərlə üzləşirlər. APY mürəkkəb faiz nəzərə alınmaqla təxmini illik gəlirlilikdir, zəmanətli dərəcə deyil.",
+      "Reklam olunan yüksək APY müvəqqəti stimullardan asılı ola bilər.",
+      "Yüksək APY nə deməkdir?",
+      [
+        "Zəmanətli ödənişlər",
+        "Müəyyən fərziyyələr əsasında təxmini illik gəlirlilik",
+        "Riskin olmaması"
+      ],
+      1,
+      "Qiymətləndirmələr dərəcə və şərtlərdən asılıdır; faktiki nəticələr fərqlənə bilər."
+    ],
+    "crypto-explorer": [
+      "Blokçeyn tədqiqatçıları və şəffaflıq",
+      "Blokçeyn tədqiqatçıları əməliyyatlar, bloklar, vəziyyətlər və ünvanlar daxil olmaqla mövcud şəbəkə məlumatlarını göstərir. Əməliyyat heşi identifikatordur, gizli açar deyil. Açıq şəbəkələr çox vaxt psevdonimlidir, lakin ünvanların fəaliyyəti şəxslərlə əlaqələndirilə bilər. Tədqiqatçı layihənin etibarlılığını sübut etmir.",
+      "Heş vasitəsilə müvafiq şəbəkədə əməliyyatı tapmaq olar.",
+      "Əməliyyat heşi nəyə imkan verir?",
+      [
+        "Mövcud əməliyyat məlumatlarını tapmağa",
+        "Məxfi açarı üzə çıxarmağa",
+        "Gələcək qiymətləri proqnozlaşdırmağa"
+      ],
+      0,
+      "Heş gizli açarı deyil, qeydi müəyyən edir."
+    ],
+    "crypto-security": [
+      "Fırıldaqçılıq və rəqəmsal təhlükəsizlik",
+      "Yayılmış təhdidlərə fişinq, saxta tətbiqlər, zəmanətli gəlir vədləri, saxta dəstək və ağıllı müqavilələrin təhlükəli icazələri daxildir. Rəsmi mənbələri yoxla, naməlum saytlarda gizli bərpa ifadələrini heç vaxt daxil etmə və anlamadığın əməliyyatları imzalama. Akademiyada təhsil real pul kisəsi və ya depozit tələb etmir.",
+      "Naməlum sayt pul kisəsi qoşulduqdan sonra vəsaiti ikiqat artırmağı vəd edir.",
+      "Xəbərdarlıq əlaməti hansıdır?",
+      [
+        "Tədris mətni",
+        "Məcburi depozitin olmaması",
+        "Naməlum saytda zəmanətli ikiqat artım"
+      ],
+      2,
+      "Zəmanətli gəlir vədləri və pul kisəsinə giriş tələbləri ciddi xəbərdarlıq əlamətləridir."
+    ]
+  },
+  "ui": {
+    "ui": [
+      "Light of the Sun Crypto Academy",
+      "Modul 2 · Maliyyə bazarlarının əsasları",
+      "Pulsuz giriş kursu · 12 dərs",
+      "Tamamlandı",
+      "Dərs",
+      "Nümunə",
+      "Biliklərini yoxla",
+      "Doğrudur!",
+      "Yenidən cəhd et.",
+      "Əvvəlki",
+      "Növbəti",
+      "Bütün dərslər tamamlandı!",
+      "İrəliləyiş hesabında saxlanılır. SP verilmir.",
+      "Kurs Azərbaycan dilində mövcuddur."
+    ],
+    "extra": [
+      "Tədris modulu",
+      "Modul 3 · Risklərin idarə edilməsi",
+      "Pulsuz kurs",
+      "Tədris kalkulyatoru · maliyyə çiyni olmadan alış",
+      "Hipotetik kapital",
+      "Risk büdcəsi, %",
+      "Giriş qiyməti",
+      "Stop",
+      "Hədəf",
+      "Vahid üzrə giriş xərci",
+      "Vahid üzrə çıxış xərci",
+      "Zərər büdcəsi",
+      "Tam vahidlər",
+      "Planlaşdırılmış zərər",
+      "Mümkün nəticə",
+      "Mənfəət / risk",
+      "İstifadə olunan kapital",
+      "Düzgün qiymətlər daxil et: stop giriş qiymətindən aşağı, hədəf yuxarı olmalıdır.",
+      "Hipotetik hesablama: stop icra qiymətinə zəmanət vermir. Bu, ticarət tövsiyəsi deyil.",
+      "Kapitalın azalması, %",
+      "Bərpa üçün tələb olunan artım",
+      "Azalma ən azı 0 %, 100 %-dən az olmalıdır."
+    ],
+    "capitalWords": [
+      "Modul 4 · Kapitalın idarə edilməsi",
+      "Kursu aç",
+      "Kursu bağla",
+      "Mürəkkəb faiz · hipotetik ssenari",
+      "İlkin kapital",
+      "Dövr üzrə dərəcə, %",
+      "Dövrlərin sayı",
+      "Son dəyər",
+      "Kapitalın dəyişməsi",
+      "Nominal gəlirlilik, %",
+      "İnflyasiya, %",
+      "Real gəlirlilik",
+      "A aktivinin çəkisi, %",
+      "A gəlirliliyi, %",
+      "B gəlirliliyi, %",
+      "Portfelin gəlirliliyi",
+      "Daxil edilən qiymətləri yoxla",
+      "Tədris hesablamaları gəlirlilik proqnozu deyil.",
+      "Rəsmi Telegram kanalı"
+    ],
+    "psychWords": [
+      "Modul 5 · Ticarət psixologiyası",
+      "Tədris qərarlarının yoxlama siyahısı",
+      "Fərziyyəni və onun yoxlanılması meyarlarını izah edə bilirəm.",
+      "Zidd dəlilləri nəzərə almışam.",
+      "Mümkün zərərləri və xərcləri anlayıram.",
+      "Zərərləri dərhal bərpa etməyə və ya başqalarının əməliyyatlarını təkrarlamağa çalışmıram.",
+      "Tələskənlik hiss etmədən əməliyyatdan imtina edə bilərəm.",
+      "Diqqətimi cəmləmişəm və yorğunluğun təsiri ilə hərəkət etmirəm.",
+      "Yoxlanıldı",
+      "Bütün bəndlər yoxlanıldı. Bu, ticarət siqnalı və ya zəmanət deyil.",
+      "İşarələnməmiş bəndlər tədris ssenarisini yenidən qiymətləndirmək üçün səbəbdir.",
+      "Yoxlama siyahısını sıfırla"
+    ],
+    "fundWords": [
+      "Modul 6 · Fundamental təhlil",
+      "Şirkətin tədris məqsədli qiymətləndirilməsi",
+      "Səhmin qiyməti",
+      "Dövriyyədəki səhmlərin sayı",
+      "Adi səhm sahiblərinə aid illik xalis mənfəət",
+      "İllik satış gəliri",
+      "Bazar kapitallaşması",
+      "P/E",
+      "Xalis marja, %",
+      "Tokenomika · hipotetik token",
+      "Tokenin qiyməti",
+      "Dövriyyədəki təklif",
+      "Maksimum təklif",
+      "Dövriyyədəki tokenlərin kapitallaşması",
+      "FDV",
+      "Dövriyyədəki pay, %",
+      "Diskontlaşdırma",
+      "Gələcək ödəniş",
+      "Dövr üzrə dərəcə, %",
+      "Dövrlərin sayı",
+      "Cari dəyər",
+      "Etibarlı qiymət yoxdur",
+      "Hipotetik hesablamalar real aktivlərin qiymətləndirilməsi və ya tövsiyə deyil."
+    ],
+    "cryptoWords": [
+      "Modul 1 · Kriptovalyutaların əsasları",
+      "Əlavə mənbələr",
+      "Bitcoin necə işləyir?",
+      "Ethereum təhlükəsizliyi",
+      "Kripto fırıldaqları barədə xəbərdarlıqlar"
+    ],
+    "progressWords": [
+      "İrəliləyiş hesabında saxlanılır. Qonağın irəliləyişi bu brauzerdə qalır. Sertifikat almaq üçün hesaba daxil olduqdan sonra sualları cavablandır.",
+      "Sinxronlaşdırılır…",
+      "Sinxronlaşdırma uğursuz oldu. Yenidən cəhd et",
+      "Hesabda saxlanıldı",
+      "Qonağın irəliləyişi"
+    ],
+    "exam": [
+      "Yekun imtahan",
+      "İmtahanı açmaq üçün bütün 64 dərsi tamamla.",
+      "İmtahana başla",
+      "Sual",
+      "Əvvəlki",
+      "Növbəti",
+      "Adını və soyadını sertifikatda göstərilməli olduğu kimi daxil et.",
+      "Ad və soyad",
+      "Qiymətləndirməyə göndər",
+      "İmtahan vermək və sertifikat almaq üçün hesabına daxil ol.",
+      "Keçilmədi",
+      "Keçildi",
+      "Kursu bitirmə sertifikatı",
+      "PDF saxla / çap et",
+      "İmtahanı təkrar ver",
+      "Yüklənir…",
+      "Serverə qoşulmaq mümkün olmadı. Yenidən cəhd et.",
+      "64 sual · keçid həddi 52/64 · pulsuz · vaxt məhdudiyyəti yoxdur. Tədris materiallarına çıxış olan imtahandır, nəzarətli akkreditasiya deyil.",
+      "Düzgün cavablar",
+      "Sertifikat artıq verilib",
+      "Sertifikatın nömrəsi",
+      "Verilmə tarixi",
+      "Akademiyanın daxili sertifikatıdır, peşə lisenziyası və ya akkreditasiya deyil. Adı kurs iştirakçısı təqdim edir.",
+      "Sertifikat verilməzdən əvvəl ad və soyadı yoxla: onlar sertifikatda saxlanılacaq.",
+      "Cavab qeydə alındı",
+      "İmtahanı bağla"
+    ]
+  }
+}
