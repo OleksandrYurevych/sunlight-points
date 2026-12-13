@@ -1,0 +1,420 @@
+{
+  "lessons": {
+    "market": [
+      "Bozor nima?",
+      "Bozorlar xaridorlar va sotuvchilarni birlashtiradi. Shartlar mos kelganda bitim amalga oshadi. Aksiyalar mulk ulushini, obligatsiyalar qarzni ifodalaydi, valyuta juftliklari ikki valyutani taqqoslaydi. SunPoint Markets tizimidagi SP va MV pul aktivlari emas, ichki o‘quv birliklaridir.",
+      "4 SP/MV kotirovkasi bir MV uchun 4 SP degani. Uch MV komissiyalardan oldin 12 SP turadi.",
+      "4 SP/MV nimani anglatadi?",
+      [
+        "Bir MV uchun 4 SP",
+        "Bir SP uchun 4 MV",
+        "Kafolatlangan 4 % daromadlilik"
+      ],
+      0,
+      "Kotirovka bazaviy birlik narxini kotirovka valyutasi birliklarida ifodalaydi."
+    ],
+    "orders": [
+      "Buyurtmalar va ijro",
+      "Bozor buyurtmasi narx kafolatisiz mavjud narxlarda darhol ijro etilishga qaratilgan. Limit buyurtmasi eng yuqori xarid yoki eng past sotuv narxini belgilaydi, ammo ijroni kafolatlamaydi. Stop buyurtmasi belgilangan darajaga yetganda faollashadi; ijro buyurtma turiga bog‘liq.",
+      "10 xarid limiti 11 narxda xaridni istisno qiladi, ammo 10 narxda sotuvchi bo‘lmasligi mumkin.",
+      "Xarid limit buyurtmasi nimani cheklaydi?",
+      [
+        "Ijro vaqtini",
+        "Eng yuqori xarid narxini",
+        "Kelajakdagi foydani"
+      ],
+      1,
+      "Limit maqbul narxni belgilaydi, ammo ijroni kafolatlamaydi."
+    ],
+    "liquidity": [
+      "Likvidlik, spred va narx sirpanishi",
+      "Likvidlik — aktivni narxga sezilarli ta’sir qilmasdan sotish yoki xarid qilish imkoniyati. Bid eng yaxshi xarid, ask eng yaxshi sotuv taklifidir. Spred — ask minus bid. Sirpanish (slippage) kutilgan va haqiqiy ijro narxlari farqidir.",
+      "Bid 9,90 va ask 10,10 bo‘lsa, spred 0,20. Katta buyurtma bir nechta narxda bajarilishi mumkin.",
+      "9,90 va 10,10 orasidagi spred qancha?",
+      [
+        "0,20",
+        "20",
+        "10"
+      ],
+      0,
+      "Spred = ask − bid = 0,20."
+    ],
+    "ohlc": [
+      "Yapon shamlari: OHLC",
+      "Sham davrning to‘rtta narxini ko‘rsatadi: O — ochilish, H — maksimum, L — minimum, C — yopilish. Tana ochilish va yopilishni birlashtiradi, soyalar chekka qiymatlarni ko‘rsatadi. C > O bo‘lsa sham o‘suvchi, C < O bo‘lsa pasayuvchidir. Ranglar sozlamalarga bog‘liq.",
+      "O=100, H=112, L=96, C=108: tana 8, yuqori soya 4, pastki soya 4.",
+      "Eng yuqori narx qaysi?",
+      [
+        "108",
+        "100",
+        "112"
+      ],
+      2,
+      "H — davrning eng yuqori narxi."
+    ],
+    "timeframes": [
+      "Vaqt oralig‘i va shamning yopilishi",
+      "Oraliq sham davomiyligini belgilaydi: 1m — bir daqiqa, 1h — bir soat. Uzunroq oraliqlar bitimlarni birlashtiradi va kichik harakatlarning bir qismini yashiradi. Ochiq sham shaklini o‘zgartirishi mumkin va modelni yakuniy tasdiqlamaydi. Yetishmagan bitimlarni uydirma narxlar bilan almashtirish mumkin emas.",
+      "Soatlik sham ko‘plab turli daqiqalik harakatlarni qamrab olishi mumkin.",
+      "Sham yopilguncha nima o‘zgarishi mumkin?",
+      [
+        "Faqat nomi",
+        "Maksimum, minimum va vaqtinchalik yopilish narxi",
+        "Hech narsa"
+      ],
+      1,
+      "H, L va C yakuniy qiymatlari faqat davr oxirida ma’lum bo‘ladi."
+    ],
+    "trend": [
+      "Trend va bozor tuzilishi",
+      "O‘suvchi trend ko‘pincha yuqorilab boruvchi cho‘qqilar va pastliklar, pasayuvchi trend esa pasayib boruvchi cho‘qqilar va pastliklar bilan tavsiflanadi. Yonlama bozorda barqaror yo‘nalish yo‘q. Trend kuzatuv miqyosiga bog‘liq va albatta davom etmaydi.",
+      "105, 110, 115 cho‘qqilari va 98, 103, 108 pastliklari o‘suvchi tuzilmani ko‘rsatadi.",
+      "O‘suvchi tuzilmani nima tavsiflaydi?",
+      [
+        "Pastroq cho‘qqilar va pastliklar",
+        "Bir xil narxlar",
+        "Yuqoriroq cho‘qqilar va pastliklar"
+      ],
+      2,
+      "O‘sib boruvchi chekka qiymatlar ketma-ketligi o‘suvchi tuzilmani ifodalaydi."
+    ],
+    "levels": [
+      "Qo‘llab-quvvatlash va qarshilik",
+      "Qo‘llab-quvvatlash — pasayuvchi narxlar ilgari talabga duch kelgan zona; qarshilik — o‘suvchi narxlar taklifga duch kelgan zona. Bular kuzatilgan zonalar, o‘tib bo‘lmas to‘siqlar emas. Soxta yorib o‘tishlar mumkin. Yorib o‘tishdan so‘ng rollar almashishi mumkin, ammo bu aniq emas.",
+      "100 atrofidagi takroriy yuqoriga qaytishlar qo‘llab-quvvatlash zonasini ko‘rsatishi mumkin.",
+      "Qo‘llab-quvvatlash burilishni kafolatlaydimi?",
+      [
+        "Ha, har doim",
+        "Yo‘q",
+        "Faqat yashil shamda"
+      ],
+      1,
+      "Daraja — kuzatuv, kelajakdagi harakat kafolati emas."
+    ],
+    "volume": [
+      "Savdo hajmi",
+      "Hajm davrda sotilgan va xarid qilingan miqdorni, aylanma esa uning qiymatini o‘lchaydi. Katta hajm yuqori faollikni ko‘rsatishi mumkin, ammo narx yo‘nalishini o‘zi belgilamaydi. Demo bozorimizdagi SP hajmi jahon birjalarini emas, ichki bitimlarni aks ettiradi.",
+      "150 hajmli sham va 100 taqqoslash o‘rtachasi 1,5× nisbiy hajm beradi.",
+      "1,5× nisbiy hajm nimani anglatadi?",
+      [
+        "Narx albatta o‘sishi kerak",
+        "Hajm taqqoslash o‘rtachasidan 50 % yuqori",
+        "Daromadlilik 150 %"
+      ],
+      1,
+      "150 / 100 = 1,5; kelajak narxlari emas, faollik taqqoslanadi."
+    ],
+    "indicators": [
+      "Indikatorlar va ularning cheklovlari",
+      "SMA va EMA narxlarni silliqlaydi; RSI nisbiy momentumni 0–100 shkalada o‘lchaydi; MACD ikki EMAni taqqoslaydi; ATR o‘zgaruvchanlikni o‘lchaydi; Bollinger tasmalari statistik diapazonni ko‘rsatadi. Indikatorlar tarixiy ma’lumotlardan foydalanadi va kechikishi mumkin. Shamlar juda kam bo‘lsa, hisoblar aniqlanmaydi.",
+      "70 dan yuqori RSI an’anaviy ravishda ortiqcha xarid zonasi hisoblanadi, ammo kuchli trend unda qolishi mumkin.",
+      "ATR nimani o‘lchaydi?",
+      [
+        "Trendning kelajak yo‘nalishini",
+        "Savdo hajmini",
+        "O‘zgaruvchanlikni"
+      ],
+      2,
+      "ATR yo‘nalishni emas, o‘rtacha haqiqiy narx diapazonini o‘lchaydi."
+    ],
+    "patterns": [
+      "Grafik modellar va tasdiqlash",
+      "Grafik model — narx harakatining takrorlanuvchi shakli. Kontekst, oraliq va tasdiqlash mezonlari muhim: ehtimoliy geometrik shakl tasdiqlangan yorib o‘tish emas. O‘xshashlik bahosi muvaffaqiyat ehtimolini emas, shaklni tavsiflaydi. Tasdiqlangan yorib o‘tish ham muvaffaqiyatsiz bo‘lishi mumkin.",
+      "Ikki cho‘qqili modelda o‘xshash ikki cho‘qqi bo‘lishi mumkin, ammo bo‘yin chizig‘i yorib o‘tilgani tegishli sham yopilgandagina tasdiqlanadi.",
+      "Modelning 95 % o‘xshashligi nimani anglatadi?",
+      [
+        "95 % foyda ehtimolini",
+        "Geometrik mezonlar bahosini",
+        "Kafolatlangan burilishni"
+      ],
+      1,
+      "Geometrik o‘xshashlik daromadlilikning statistik ehtimoli emas."
+    ],
+    "returns": [
+      "Narx o‘zgarishi va bitim xarajatlari",
+      "Foiz o‘zgarishi = (yakuniy narx − boshlang‘ich narx) / boshlang‘ich narx × 100 %. Natija miqdor, komissiya va narx sirpanishiga ham bog‘liq. Bir xil foizdagi foyda va zarar bir-birini bekor qilmaydi.",
+      "100 qiymati 20 % o‘sib 120 bo‘ladi, so‘ng 20 % pasayib 96 bo‘ladi: sof zarar 4 %.",
+      "+20 % va −20 % dan keyingi natija qanday?",
+      [
+        "0 %",
+        "−4 %",
+        "+4 %"
+      ],
+      1,
+      "1,20 × 0,80 = boshlang‘ich qiymatning 0,96 qismi."
+    ],
+    "demo": [
+      "Demo bozorlar va gipotezalarni tekshirish",
+      "Demo bozorlar haqiqiy pul bilan savdo qilmasdan kuzatish imkonini beradi. Simulyatsiyalar haqiqiy bozordan likvidlik, ishtirokchilar, xarajatlar va ijro jihatidan farqlanadi. Gipotezalarni tekshirish uchun oldindan belgilangan qoidalar va ularni tuzishda ishlatilmagan ma’lumotlar kerak.",
+      "Sham yopilishidan oldin va keyin model o‘zgarishini kuzat, modellar atlasi bilan taqqosla.",
+      "Muvaffaqiyatli demo natija nimani isbotlaydi?",
+      [
+        "Kafolatlangan haqiqiy foydani",
+        "Gipoteza har doim to‘g‘riligini",
+        "Faqat shu o‘quv kuzatuvi natijasini"
+      ],
+      2,
+      "Simulyatsiya o‘rganishga yordam beradi, ammo kelajak daromadliligini isbotlamaydi."
+    ],
+    "risk-budget": [
+      "Risk va zarar budjeti",
+      "Risk — noqulay natija, jumladan butun pozitsiyani yo‘qotish ehtimoli. Risk budjeti bitimdan oldin rejalashtirilgan zararni belgilaydi. Risk foizi universal qoida emas, o‘quv parametridir.",
+      "10 000 faraziy kapital va 0,5 % budjet bilan rejalashtirilgan zarar 50.",
+      "Zarar budjeti qancha?",
+      [
+        "500",
+        "50",
+        "5"
+      ],
+      1,
+      "10 000 × 0,005 = 50."
+    ],
+    "risk-stop": [
+      "Stop-loss va gipotezaning bekor bo‘lishi",
+      "Stop narx gipotezaga qarshi harakatlanganda chiqish shartini belgilaydi. Stop-market ijro narxini kafolatlamaydi; stop-limit bajarilmay qolishi mumkin. Narx uzilishlari va past likvidlik zararni oshirishi mumkin.",
+      "100 narxda faraziy uzun pozitsiya, stop 95: xarajatlardan oldin birlik uchun risk 5.",
+      "Stop aniq 5 zarar bo‘lishini kafolatlaydimi?",
+      [
+        "Ha",
+        "Faqat tunda",
+        "Yo‘q"
+      ],
+      2,
+      "Haqiqiy ijro narxi stop darajasidan farq qilishi mumkin."
+    ],
+    "risk-position": [
+      "Pozitsiya hajmi",
+      "Rejalashtirilgan hajm zarar budjetini taxminiy xarajatlar bilan birga birlik riskiga bo‘lish orqali hisoblanadi. Moliyaviy yelkasiz faraziy xarid mavjud kapital bilan cheklanadi. Pastga yaxlitlash rejalashtirilgan riskni kamaytiradi.",
+      "Budjet 50, kirish 100, stop 95, xarajat 0: 50 / 5 = 10 birlik.",
+      "Misolda nechta birlik xarid qilish mumkin?",
+      [
+        "10",
+        "50",
+        "500"
+      ],
+      0,
+      "50 / (100 − 95) = 10."
+    ],
+    "risk-reward": [
+      "Risk va mumkin bo‘lgan foyda (R)",
+      "R — dastlab rejalashtirilgan risk birligi. Mumkin bo‘lgan sof foydaning rejalashtirilgan zararga nisbati maqsad va stopgacha masofalarni xarajatlar bilan taqqoslaydi. Nisbat natijalar ehtimollarini qamrab olmaydi.",
+      "Kirish 100, stop 95, maqsad 110, xarajatsiz: risk 5, foyda 10, nisbat 2:1.",
+      "Foydaning riskka nisbati qanday?",
+      [
+        "1:2",
+        "2:1",
+        "10:1"
+      ],
+      1,
+      "10 / 5 = 2. Yuqori nisbat daromadlilikni kafolatlamaydi."
+    ],
+    "risk-expectancy": [
+      "Matematik kutilma",
+      "Matematik kutilma — faraz qilingan ehtimollar va natija miqdorlari asosidagi o‘rtacha natija. Ikki natijali modelda E = p × W − (1 − p) × L, W va L — o‘rtacha sof foyda va zarar. Tanlama baholari beqaror bo‘lishi mumkin.",
+      "40 % ehtimol bilan 2R foyda va 60 % ehtimol bilan 1R zarar qo‘shimcha xarajatlardan oldin E = 0,2R beradi.",
+      "Misolda matematik kutilma qancha?",
+      [
+        "−0,2R",
+        "0",
+        "0,2R"
+      ],
+      2,
+      "0,4 × 2 − 0,6 × 1 = 0,2R."
+    ],
+    "risk-drawdown": [
+      "Kapitalning pasayishi (Drawdown)",
+      "Drawdown kapitalning oldingi cho‘qqidan pasayishini o‘lchaydi. Tiklanish uchun zarar foizidan kattaroq o‘sish zarur: d pasayish uchun d/(1−d) o‘sish kerak.",
+      "Kapital 10 000 dan 8 000 ga tushadi: pasayish 20 %, tiklanish uchun 25 % o‘sish zarur.",
+      "20 % zararni qanday o‘sish qoplaydi?",
+      [
+        "25 %",
+        "20 %",
+        "10 %"
+      ],
+      0,
+      "2 000 / 8 000 = 25 %."
+    ],
+    "risk-leverage": [
+      "Moliyaviy yelka va majburiy likvidatsiya",
+      "Yelka bozor pozitsiyasini o‘z kapitaliga nisbatan kattalashtiradi, foyda va zararni kuchaytiradi. Marja talablari pozitsiyani majburiy yopishga olib kelishi mumkin. Ayrim mahsulotlarda zarar kiritilgan kapitaldan oshishi mumkin.",
+      "5 000 pozitsiya va 1 000 kapitalda narxning 10 % pasayishi xarajatlardan oldin 500 zarar demakdir.",
+      "Kapitalning qancha qismi yo‘qoladi?",
+      [
+        "10 %",
+        "50 %",
+        "5 %"
+      ],
+      1,
+      "500 / 1 000 = 50 %. Soddalashtirilgan misol likvidatsiya modeli emas."
+    ],
+    "risk-correlation": [
+      "Umumiy risk va korrelyatsiya",
+      "Bir nechta pozitsiyani faqat soniga qarab baholash mumkin emas. Aktivlar, ayniqsa tanglik sharoitida, birga harakatlanishi mumkin. Alohida rejalashtirilgan zararlarni ssenariy sifatida qo‘shish mumkin, ammo bu kafolatlangan yuqori chegara emas.",
+      "Har birining zarar budjeti 100 bo‘lgan uch pozitsiya narx uzilishida bir vaqtda 300 yoki undan ko‘p yo‘qotishi mumkin.",
+      "Uch xil aktiv mustaqil risklarni kafolatlaydimi?",
+      [
+        "Ha",
+        "Faqat past narxlarda",
+        "Yo‘q"
+      ],
+      2,
+      "Korrelyatsiyalar o‘zgaradi, umumiy omillar ko‘plab aktivlarga ta’sir qilishi mumkin."
+    ],
+    "risk-streak": [
+      "Ketma-ket zararlar va kapital tugashi riski",
+      "Ijobiy matematik kutilmada ham ketma-ket zararlar bo‘lishi mumkin. Har safar joriy kapitalning doimiy f qismi yo‘qotilsa, n teng nisbiy zarardan so‘ng boshlang‘ich kapitalning (1−f)^n qismi qoladi. Model narx uzilishlari va komissiyalarni hisobga olmaydi.",
+      "Besh faraziy 2 % zarardan keyin boshlang‘ich kapitalning 0,98⁵ ≈ 90,39 % qismi qoladi.",
+      "Taxminan qancha kapital qoladi?",
+      [
+        "90,39 %",
+        "98 %",
+        "50 %"
+      ],
+      0,
+      "0,98⁵ ≈ 0,9039."
+    ],
+    "risk-plan": [
+      "Risk rejasi va stress ssenariylari",
+      "O‘quv rejasi gipoteza, maqbul zarar, chiqish shartlari, taxminiy xarajatlar va noqulay ijro ssenariylarini qayd etadi. Stress sinovlari xavfsizlikni kafolatlamasdan kattaroq noqulay harakatlarni o‘rganadi. Demo natijalarni haqiqiy savdoga avtomatik ko‘chirib bo‘lmaydi.",
+      "100 narxda kirishdan so‘ng narx uzilishi sababli stop 95 emas, 90 narxda bajariladi: birlik zarari ikki barobar oshadi.",
+      "Ssenariy nimani ko‘rsatadi?",
+      [
+        "Stop har doim 95 da bajariladi",
+        "Haqiqiy zarar rejalashtirilganidan oshishi mumkin",
+        "Narx albatta qaytishi kerak"
+      ],
+      1,
+      "100 − 90 = 10, rejalashtirilgan 5 o‘rniga."
+    ],
+    "capital-allocation": [
+      "Kapitalni taqsimlash",
+      "Kapital aktivlar, likvid zaxiralar va boshqa maqsadlar orasida taqsimlanadi. Pozitsiya ulushi uning qiymatining portfel umumiy qiymatiga nisbatidir. Taqsimot vaqt ufqi, majburiyatlar va zararga bardosh berish qobiliyatiga bog‘liq.",
+      "10 000 birlikli faraziy portfelda 2 000 qiymatli pozitsiya ulushi 20 %.",
+      "Pozitsiya ulushi qancha?",
+      [
+        "2 %",
+        "20 %",
+        "50 %"
+      ],
+      1,
+      "2 000 / 10 000 × 100 = 20 %."
+    ],
+    "capital-diversification": [
+      "Diversifikatsiya va konsentratsiya",
+      "Diversifikatsiya risk ta’sirini turli manbalar orasida taqsimlaydi. Bir sektordagi ko‘plab aktivlar mustaqil bo‘lmasligi mumkin. Konsentratsiya bir pozitsiya ta’sirini oshiradi; diversifikatsiya zararni yo‘q qilmaydi.",
+      "Bir kompaniyaga bog‘liq besh aktiv ham konsentratsiyani anglatishi mumkin.",
+      "Diversifikatsiyada nima muhim?",
+      [
+        "Faqat nomlar soni",
+        "Faqat aktiv narxlari",
+        "Turli risk manbalari"
+      ],
+      2,
+      "Turli nomlar mustaqil risklarni kafolatlamaydi."
+    ],
+    "capital-compound": [
+      "Murakkab foiz",
+      "Har davrda qayta investitsiyalash keyingi davr hisoblash asosini o‘zgartiradi. n davr uchun doimiy r stavkada natija C × (1+r)^n. Bu matematik ssenariy, daromad prognozi emas; haqiqiy stavkalar o‘zgaradi.",
+      "1 000 kapital faraziy 10 % davriy stavkada ikki davrdan so‘ng 1 210 bo‘ladi.",
+      "Yakuniy qiymat qancha?",
+      [
+        "1 200",
+        "1 210",
+        "2 000"
+      ],
+      1,
+      "1 000 × 1,1² = 1 210."
+    ],
+    "capital-return": [
+      "Portfel daromadliligi",
+      "Tashqi pul kiritish va yechish bo‘lmasa, davriy portfel daromadliligi aktivlarning boshlang‘ich ulushlari va tegishli daromadliliklari ko‘paytmalari yig‘indisidir. Pul oqimlari TWR yoki MWR kabi boshqa o‘lchash usullarini talab qiladi.",
+      "Portfelning 60 % qismi 10 % o‘sadi, 40 % qismi 5 % pasayadi: daromadlilik 4 %.",
+      "Misoldagi daromadlilik qancha?",
+      [
+        "4 %",
+        "5 %",
+        "15 %"
+      ],
+      0,
+      "0,6 × 10 % + 0,4 × (−5 %) = 4 %."
+    ],
+    "capital-rebalance": [
+      "Portfelni qayta muvozanatlash",
+      "Narx o‘zgarishi portfel ulushlarini o‘zgartiradi. Qayta muvozanatlash tanlangan taqsimotni tiklaydi va bitim hamda soliq xarajatlarini keltirib chiqarishi mumkin. Maqsadli ulushlar va davriylik universal emas.",
+      "A aktivi 100 birlikdan 70 tasini tashkil qiladi, maqsad 60 %. Xarajatsiz 10 birlikni qayta taqsimlash kerak.",
+      "Qayta muvozanatlash nimani anglatadi?",
+      [
+        "Kafolatlangan foydani",
+        "Har bir pozitsiyani ikki barobar oshirishni",
+        "Maqsadli ulushlarni tiklashni"
+      ],
+      2,
+      "Taqsimot tiklanadi, ammo daromadlilik kafolatlanmaydi."
+    ],
+    "capital-inflation": [
+      "Nominal va real daromadlilik",
+      "Nominal daromadlilik summaning, real daromadlilik xarid qobiliyatining o‘zgarishini o‘lchaydi. Aniq formula (1 + nominal daromadlilik) / (1 + inflyatsiya) − 1.",
+      "8 % nominal daromadlilik va 5 % inflyatsiya taxminan 2,86 % real o‘sishga mos.",
+      "Real daromadlilik qancha?",
+      [
+        "13 %",
+        "Taxminan 2,86 %",
+        "8 %"
+      ],
+      1,
+      "1,08 / 1,05 − 1 ≈ 0,02857."
+    ],
+    "capital-reserve": [
+      "Zaxiralar va kapitalni saqlash",
+      "Zaxiralar aktivlarni noqulay vaqtda sotmasdan majburiyatlarni bajarishga yordam beradi. Likvidlik, vaqt ufqi va ehtimoliy zararlar alohida baholanadi. Zarur xarajatlar uchun pul va o‘quv kapitali turli maqsadlarga xizmat qiladi.",
+      "Kelajak to‘lovi 1 000, mavjud zaxira 600: yetishmovchilik 400.",
+      "Misol nimani ko‘rsatadi?",
+      [
+        "400 likvidlik yetishmovchiligini",
+        "Kafolatlangan 600 zararni",
+        "1 000 foydani"
+      ],
+      0,
+      "1 000 − 600 = 400: likvidlik yetishmovchiligi."
+    ],
+    "capital-benchmark": [
+      "Natijalar va taqqoslash indekslari",
+      "Mos indeks bilan taqqoslash bir xil davr, valyuta, taqqoslanadigan xarajatlar va risk farqlarini hisobga olishni talab qiladi. Mutlaq foyda kapital samarali ishlatilganini isbotlamaydi. Qisqa muddatli baholar ishonchsiz bo‘lishi mumkin.",
+      "Faraziy portfel 6 %, taqqoslash indeksi 4 % o‘sadi: risk tuzatishidan oldin farq 2 foiz punkt.",
+      "Farq qancha?",
+      [
+        "2 foiz punkt",
+        "50 foiz punkt",
+        "10 %"
+      ],
+      0,
+      "6 % − 4 % = 2 foiz punkt."
+    ],
+    "psych-fomo": [
+      "FOMO: imkoniyatni boy berish qo‘rquvi",
+      "Narx o‘sishi yoki boshqalarning natijalari shoshilinchlik hissini tug‘dirganda FOMO paydo bo‘ladi. Hissiy qarorlar oldindan belgilangan mezonlarni almashtirishi mumkin. Boy berilgan imkoniyat moliyaviy zarar emas.",
+      "Narx tez o‘smoqda, ammo o‘quv gipotezasining mezonlari bajarilmagan. O‘sishning o‘zi gipotezani tasdiqlamaydi.",
+      "Amalga oshmagan bitim nima?",
+      [
+        "Muqarrar zarar",
+        "Foydalanilmagan imkoniyat, haqiqiy zarar emas",
+        "Bozorga darhol kirish zarurati"
+      ],
+      1,
+      "Bitim bo‘lmasa, savdo zarari yuzaga kelmaydi."
+    ],
+    "psych-loss": [
+      "Zarardan qochish moyilligi",
+      "Zarardan qochish — teng miqdordagi foydaga qaraganda zararni kuchliroq his qilish moyilligi. Bu yangi ma’lumotni xolis baholashni qiyinlashtirishi mumkin. Kirish narxi kelajak narxini belgilamaydi.",
+      "O‘quv gipotezasi bekor bo‘lgan, ammo ishtirokchi xatoni tan olmaslik uchun eski narx qaytishini kutadi.",
+      "Misol qanday kognitiv tarafkashlikni ko‘rsatadi?",
+      [
+        "Diversifikatsiyani",
+        "Zarardan qochish moyilligini",
+        "Qayta muvozanatlashni"
+      ],
+      1,
+      "Zararni tan olishni istamaslik gipotezani baholashni qiyinlashtiradi."
+    ]
+  }
+}
