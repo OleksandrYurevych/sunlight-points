@@ -8,7 +8,7 @@ const fit=points=>{const mx=avg(points.map(p=>p.i)),my=avg(points.map(p=>p.p)),d
 const pt=(i,p)=>({i,p});
 function scanSegment(candles,intervalMs,now){
  const data=candles.map((c,i)=>({...c,i})).filter(c=>Number.isFinite(c.time)&&c.time+intervalMs<=now&&[c.o,c.h,c.l,c.c].every(Number.isFinite)&&c.h>=Math.max(c.o,c.c)&&c.l<=Math.min(c.o,c.c));
- const result=[],add=(id,points,start,end,opts={})=>{if(!catalog[id]||!points.length)return;result.push({id,points,start,end,kind:opts.kind||'candle',confirmed:opts.confirmed??null,geometryOnly:!!opts.geometryOnly,lines:opts.lines||[],level:opts.level??null});};
+ const result=[],add=(id,points,start,end,opts={})=>{if(!catalog[id]||!points.length)return;result.push({id,points,start,end,kind:opts.kind||'candle',confirmed:opts.confirmed??null,geometryOnly:!!opts.geometryOnly,lines:opts.lines||[],level:opts.level??null,breakout:opts.breakout??null});};
  const shape=c=>{const r=c.h-c.l,b=Math.abs(c.c-c.o);return {r,b,up:c.c>c.o,dn:c.c<c.o,top:Math.max(c.o,c.c),bottom:Math.min(c.o,c.c),u:c.h-Math.max(c.o,c.c),d:Math.min(c.o,c.c)-c.l};};
  function context(i,len=5){const a=data.slice(Math.max(0,i-len),i);if(a.length<3)return 0;const atr=avg(a.map(c=>c.h-c.l));return a.at(-1).c-a[0].o>atr*.6?1:a.at(-1).c-a[0].o<-atr*.6?-1:0}
  for(let i=0;i<data.length;i++){
@@ -110,9 +110,27 @@ function scanSegment(candles,intervalMs,now){
  if(!tail)return result;
  const barByIndex=new Map(data.map(v=>[v.i,v])),closedAfter=i=>data.filter(v=>v.i>i);
  function emitGeometry(id,points,lines,side,end,levelAt){
- const start=points[0].i,after=closedAfter(end),lastCheck=after.slice(0,12),cross=side===0?lastCheck.find(v=>v.c>levelAt(v.i,1)||v.c<levelAt(v.i,-1)):lastCheck.find(v=>side*(v.c-levelAt(v.i,side))>0);
+ const start=points[0].i,lastCheck=closedAfter(end).slice(0,12);
+ // For converging two-sided patterns, stop assessing after the boundaries intersect.
+ let cross=null,direction=side;
+ for(const v of lastCheck){
+  const upper=levelAt(v.i,1),lower=levelAt(v.i,-1);
+  if(side===0&&upper<=lower)break;
+  const dir=side===0?(v.c>upper?1:v.c<lower?-1:0):(side*(v.c-levelAt(v.i,side))>0?side:0);
+  if(dir){cross=v;direction=dir;break;}
+ }
  const confirmed=!!cross,finish=cross?.i??end;
- add(id,points,start,finish,{kind:'chart',confirmed,lines,level:levelAt(finish,side||1)});
+ // Compare the breakout bar with up to 20 preceding contiguous, closed bars.
+ // Missing or invalid volume is not zero. Require five valid preceding bars.
+ let breakout=null;
+ if(cross){
+  const prior=data.slice(Math.max(0,cross.i-20),cross.i).filter(v=>Number.isFinite(v.v)&&v.v>=0);
+  const mean=prior.length>=5?avg(prior.map(v=>v.v)):0;
+  const ratio=mean>0&&Number.isFinite(cross.v)&&cross.v>=0?cross.v/mean:null;
+  const usable=Number.isFinite(ratio);
+  breakout={direction:direction>0?'up':'down',volumeRatio:usable?ratio:null,volumeStatus:!usable?'unavailable':ratio>=1.5?'elevated':'not-elevated',volumeSamples:prior.length};
+ }
+ add(id,points,start,finish,{kind:'chart',confirmed,lines,level:levelAt(finish,direction||1),breakout});
  }
  for(let j=2;j<piv.length;j++){
  const three=piv.slice(j-2,j+1),[a,b,c]=three,side=-a.type,amp=Math.min(Math.abs(a.p-b.p),Math.abs(c.p-b.p));
