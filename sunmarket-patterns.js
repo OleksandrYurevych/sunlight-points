@@ -504,5 +504,13 @@ function modelStats(history,intervalMs,minSamples=20){
   return {id,detected:rows.length,...stats,lower:lower===null?null:Math.max(0,lower*100),ranked:n>=minSamples&&n>0};
  }).sort((a,b)=>Number(b.ranked)-Number(a.ranked)||(a.ranked?(b.lower-a.lower||b.evaluated-a.evaluated):b.evaluated-a.evaluated||b.detected-a.detected)||a.id.localeCompare(b.id));
 }
-global.SunMarketPatterns=Object.freeze({catalog,scan,scanLevels,mergeHistory,evaluateHistory,outcomeStats,modelStats});
+// Current learning feed: all distinct detections ending in the latest three
+// closed candles of the displayed viewport, not a persistent signal history.
+function recentPatterns(patterns,candles,intervalMs,now=Date.now(),count=3){
+ if(!Array.isArray(patterns)||!Array.isArray(candles)||!Number.isFinite(intervalMs)||intervalMs<=0||!Number.isFinite(now))return [];
+ const closed=candles.map((c,i)=>({c,i})).filter(({c})=>c&&Number.isFinite(c.time)&&c.time+intervalMs<=now);
+ const ends=new Set(closed.slice(-Math.max(1,Math.min(10,Math.floor(count)||3))).map(v=>v.i)),seen=new Set();
+ return patterns.filter(p=>p&&catalog[p.id]&&ends.has(p.end)&&Number.isInteger(p.start)&&p.start>=0&&p.start<=p.end).sort((a,b)=>b.end-a.end||Number(!!b.confirmed)-Number(!!a.confirmed)||Number(b.kind==='chart')-Number(a.kind==='chart')||a.id.localeCompare(b.id)||b.start-a.start).filter(p=>{const key=[p.id,p.start,p.end].join(':');if(seen.has(key))return false;seen.add(key);return true;});
+}
+global.SunMarketPatterns=Object.freeze({catalog,scan,scanLevels,mergeHistory,evaluateHistory,outcomeStats,modelStats,recentPatterns});
 })(window);
