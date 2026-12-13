@@ -1,0 +1,980 @@
+{
+  "lessons": {
+    "market": [
+      "Hva er et marked?",
+      "Markeder bringer kjøpere og selgere sammen. En handel gjennomføres når vilkårene deres samsvarer. Aksjer representerer eierandeler, obligasjoner gjeld, og valutapar sammenligner to valutaer. SP og MV i SunPoint Markets er interne opplæringsenheter, ikke monetære eiendeler.",
+      "En kurs på 4 SP/MV betyr 4 SP for én MV. Tre MV koster 12 SP før gebyrer.",
+      "Hva betyr 4 SP/MV?",
+      [
+        "4 SP for én MV",
+        "4 MV for én SP",
+        "Garantert avkastning på 4 %"
+      ],
+      0,
+      "Kursen uttrykker prisen på basisenheten i enheter av noteringsvalutaen."
+    ],
+    "orders": [
+      "Ordre og utførelse",
+      "En markedsordre tar sikte på umiddelbar utførelse til tilgjengelige priser, uten prisgaranti. En limitordre fastsetter høyeste kjøpspris eller laveste salgspris, men garanterer ikke utførelse. En stoppordre aktiveres når utløsningsnivået nås; utførelsen avhenger av ordretypen.",
+      "En kjøpsgrense på 10 utelukker kjøp til 11, men det er ikke sikkert at det finnes selgere til 10.",
+      "Hva begrenser en limitordre for kjøp?",
+      [
+        "Utførelsestiden",
+        "Høyeste kjøpspris",
+        "Fremtidig gevinst"
+      ],
+      1,
+      "Grensen angir akseptabel pris, men garanterer ikke utførelse."
+    ],
+    "liquidity": [
+      "Likviditet, spread og prisglidning",
+      "Likviditet er muligheten til å handle en eiendel uten å påvirke prisen vesentlig. Bid er beste tilgjengelige kjøpsbud, og ask er beste salgstilbud. Spread er ask minus bid. Prisglidning (slippage) er forskjellen mellom forventet og faktisk utførelsespris.",
+      "Bid 9,90 og ask 10,10 gir en spread på 0,20. En stor ordre kan utføres til flere priser.",
+      "Hvor stor er spreaden mellom 9,90 og 10,10?",
+      [
+        "0,20",
+        "20",
+        "10"
+      ],
+      0,
+      "Spread = ask − bid = 0,20."
+    ],
+    "ohlc": [
+      "Japanske lysestaker: OHLC",
+      "En lysestake viser fire priser for en periode: O — åpning, H — høyeste, L — laveste, C — sluttkurs. Kroppen forbinder åpnings- og sluttkursen; vekene viser ytterverdiene. Hvis C er høyere enn O, er lysestaken stigende, og hvis C er lavere, er den fallende. Fargene avhenger av innstillingene.",
+      "O=100, H=112, L=96, C=108: kropp 8, øvre veke 4, nedre veke 4.",
+      "Hvilken pris er høyest?",
+      [
+        "108",
+        "100",
+        "112"
+      ],
+      2,
+      "H er periodens høyeste pris."
+    ],
+    "timeframes": [
+      "Tidsintervaller og lukking av lysestaker",
+      "Tidsintervallet bestemmer lysestakens varighet: 1m er ett minutt og 1h én time. Lengre intervaller slår sammen handler og skjuler noen mindre bevegelser. En åpen lysestake kan endre form og bekrefter ikke et mønster endelig. Manglende handler skal ikke erstattes med oppdiktede priser.",
+      "En timeslysestake kan inneholde mange forskjellige bevegelser per minutt.",
+      "Hva kan endres før lysestaken lukkes?",
+      [
+        "Bare navnet",
+        "Høyeste, laveste og foreløpige sluttkurs",
+        "Ingenting"
+      ],
+      1,
+      "Endelige verdier for H, L og C er først kjent ved periodens slutt."
+    ],
+    "trend": [
+      "Trend og markedsstruktur",
+      "En opptrend kjennetegnes ofte av høyere topper og bunner, en nedtrend av lavere topper og bunner. Et sidelengs marked har ingen vedvarende retning. Trenden avhenger av observasjonsskalaen og trenger ikke fortsette.",
+      "Toppene 105, 110, 115 og bunnene 98, 103, 108 viser en stigende struktur.",
+      "Hva kjennetegner en stigende struktur?",
+      [
+        "Lavere topper og bunner",
+        "Identiske priser",
+        "Høyere topper og bunner"
+      ],
+      2,
+      "En serie stigende ytterverdier beskriver en stigende struktur."
+    ],
+    "levels": [
+      "Støtte og motstand",
+      "Støtte er en sone der fallende priser tidligere møtte etterspørsel; motstand er en sone der stigende priser møtte tilbud. Dette er observerte soner, ikke uoverstigelige barrierer. Falske brudd kan forekomme. Etter et brudd kan rollene byttes, men det er usikkert.",
+      "Gjentatte oppadgående reaksjoner rundt 100 kan tyde på en støttesone.",
+      "Garanterer støtte en vending?",
+      [
+        "Ja, alltid",
+        "Nei",
+        "Bare ved en grønn lysestake"
+      ],
+      1,
+      "Et nivå er en observasjon, ikke en garanti for fremtidige bevegelser."
+    ],
+    "volume": [
+      "Handelsvolum",
+      "Volum måler omsatt mengde i en periode, mens omsetning måler verdien. Høyere volum kan indikere mer aktivitet, men bestemmer ikke alene prisretningen. SP-volumet i vårt demomarked gjenspeiler interne handler, ikke volumet på verdens børser.",
+      "En lysestake med volum 150 og referansegjennomsnitt 100 har relativt volum på 1,5×.",
+      "Hva betyr relativt volum på 1,5×?",
+      [
+        "Prisen må stige",
+        "Volumet er 50 % høyere enn referansegjennomsnittet",
+        "Avkastningen er 150 %"
+      ],
+      1,
+      "150 / 100 = 1,5; dette sammenligner aktivitet, ikke fremtidige priser."
+    ],
+    "indicators": [
+      "Indikatorer og begrensningene deres",
+      "SMA og EMA jevner ut priser; RSI måler relativt momentum på en skala fra 0 til 100; MACD sammenligner to EMA-er; ATR måler volatilitet; Bollinger-bånd viser et statistisk intervall. Indikatorer bruker historiske data og kan ligge etter. Med for få lysestaker er beregningene ikke definert.",
+      "RSI over 70 regnes tradisjonelt som overkjøpt, men en sterk trend kan bli værende i sonen.",
+      "Hva måler ATR?",
+      [
+        "Trendens fremtidige retning",
+        "Handelsvolumet",
+        "Volatiliteten"
+      ],
+      2,
+      "ATR måler gjennomsnittlig faktisk prisintervall, ikke retningen."
+    ],
+    "patterns": [
+      "Diagrammønstre og bekreftelse",
+      "Et diagrammønster er en tilbakevendende form i prisutviklingen. Kontekst, tidsintervall og bekreftelseskriterier er viktige: en mulig geometrisk form er ikke et bekreftet brudd. En likhetsskår beskriver formen, ikke sannsynligheten for suksess. Også bekreftede brudd kan mislykkes.",
+      "En dobbelttopp kan ha to lignende topper, men bruddet på halslinjen bekreftes først etter passende lukking av lysestaken.",
+      "Hva betyr 95 % mønsterlikhet?",
+      [
+        "95 % sannsynlighet for gevinst",
+        "Vurdering av geometriske kriterier",
+        "Garantert vending"
+      ],
+      1,
+      "Geometrisk likhet er ikke en statistisk sannsynlighet for avkastning."
+    ],
+    "returns": [
+      "Prisendringer og transaksjonskostnader",
+      "Prosentvis endring = (sluttpris − startpris) / startpris × 100 %. Resultatet av en handel avhenger også av mengde, gebyrer og prisglidning. Like store prosentvise gevinster og tap opphever ikke hverandre.",
+      "100 stiger 20 % til 120 og faller deretter 20 % til 96: nettotap 4 %.",
+      "Hva blir resultatet etter +20 % og −20 %?",
+      [
+        "0 %",
+        "−4 %",
+        "+4 %"
+      ],
+      1,
+      "1,20 × 0,80 = 0,96 av opprinnelig verdi."
+    ],
+    "demo": [
+      "Demomarkeder og hypotesetesting",
+      "Demomarkeder muliggjør observasjon uten handel med ekte penger. Simuleringer skiller seg fra virkelige markeder når det gjelder likviditet, deltakere, kostnader og utførelse. Hypotesetesting krever forhåndsbestemte regler og data som ikke er brukt til å utforme dem.",
+      "Observer hvordan et mønster endres før og etter at lysestaken lukkes, og sammenlign med mønsteratlaset.",
+      "Hva viser et vellykket demoresultat?",
+      [
+        "Garantert virkelig gevinst",
+        "At hypotesen alltid stemmer",
+        "Bare resultatet av den aktuelle opplæringsobservasjonen"
+      ],
+      2,
+      "Simulering støtter læring, men beviser ikke fremtidig avkastning."
+    ],
+    "risk-budget": [
+      "Risiko og tapsbudsjett",
+      "Risiko er muligheten for et ugunstig utfall, inkludert tap av hele posisjonen. Risikobudsjettet fastsetter planlagt tap før en handel. Risikoprosenten er en opplæringsparameter, ikke en universell regel.",
+      "Med hypotetisk kapital på 10 000 og et budsjett på 0,5 % er planlagt tap 50.",
+      "Hvor stort er tapsbudsjettet?",
+      [
+        "500",
+        "50",
+        "5"
+      ],
+      1,
+      "10 000 × 0,005 = 50."
+    ],
+    "risk-stop": [
+      "Stop-loss og ugyldiggjøring av hypotesen",
+      "En stoppordre fastsetter en utgangsbetingelse når prisen beveger seg mot hypotesen. En stop-market-ordre garanterer ikke utførelsesprisen; en stop-limit-ordre kan forbli uutført. Prisgap og lav likviditet kan øke tapene.",
+      "Hypotetisk lang posisjon ved 100, stopp ved 95: planlagt prisrisiko 5 per enhet før kostnader.",
+      "Garanterer stoppordren et tap på nøyaktig 5?",
+      [
+        "Ja",
+        "Bare om natten",
+        "Nei"
+      ],
+      2,
+      "Den faktiske utførelsesprisen kan avvike fra stoppnivået."
+    ],
+    "risk-position": [
+      "Posisjonsstørrelse",
+      "Planlagt posisjonsstørrelse beregnes ved å dele tapsbudsjettet på risikoen per enhet, inkludert anslåtte kostnader. Et hypotetisk kjøp uten giring begrenses av tilgjengelig kapital. Avrunding nedover reduserer planlagt risiko.",
+      "Budsjett 50, inngang 100, stopp 95, kostnad 0: 50 / 5 = 10 enheter.",
+      "Hvor mange enheter er mulige i eksempelet?",
+      [
+        "10",
+        "50",
+        "500"
+      ],
+      0,
+      "50 / (100 − 95) = 10."
+    ],
+    "risk-reward": [
+      "Risiko og potensiell gevinst (R)",
+      "R er én enhet av den opprinnelig planlagte risikoen. Potensiell nettogevinst delt på planlagt tap sammenligner avstanden til mål og stopp, med hensyn til kostnader. Forholdet alene omfatter ikke sannsynlighetene for utfallene.",
+      "Inngang 100, stopp 95, mål 110, uten kostnader: risiko 5, gevinst 10, forhold 2:1.",
+      "Hva er forholdet mellom gevinst og risiko?",
+      [
+        "1:2",
+        "2:1",
+        "10:1"
+      ],
+      1,
+      "10 / 5 = 2. Et høyt forhold garanterer ikke lønnsomhet."
+    ],
+    "risk-expectancy": [
+      "Forventningsverdi",
+      "Forventningsverdi er gjennomsnittlig utfall ved antatte sannsynligheter og utfallsstørrelser. I en modell med to utfall er E = p × W − (1 − p) × L, der W og L er gjennomsnittlig nettogevinst og nettotap. Estimater fra små utvalg kan være ustabile.",
+      "40 % sannsynlighet for gevinst på 2R og 60 % for tap på 1R gir E = 0,2R før ytterligere kostnader.",
+      "Hva er forventningsverdien i eksempelet?",
+      [
+        "−0,2R",
+        "0",
+        "0,2R"
+      ],
+      2,
+      "0,4 × 2 − 0,6 × 1 = 0,2R."
+    ],
+    "risk-drawdown": [
+      "Kapitalnedgang (Drawdown)",
+      "Drawdown måler kapitalens nedgang fra en tidligere topp. Gjenoppretting krever en større prosentvis økning enn tapet: ved nedgang d kreves økningen d/(1−d).",
+      "Kapitalen faller fra 10 000 til 8 000: nedgang 20 %; gjenoppretting krever 25 % økning.",
+      "Hvilken økning kompenserer et tap på 20 %?",
+      [
+        "25 %",
+        "20 %",
+        "10 %"
+      ],
+      0,
+      "2 000 / 8 000 = 25 %."
+    ],
+    "risk-leverage": [
+      "Giring og tvangslikvidering",
+      "Giring øker markedseksponeringen i forhold til egenkapitalen. Den forsterker gevinster og tap; marginkrav kan tvinge frem lukking av posisjonen. Enkelte produkter kan føre til tap som overstiger innskutt kapital.",
+      "Ved eksponering 5 000 og kapital 1 000 betyr et prisfall på 10 % et tap på 500 før kostnader.",
+      "Hvor stor andel av kapitalen går tapt?",
+      [
+        "10 %",
+        "50 %",
+        "5 %"
+      ],
+      1,
+      "500 / 1 000 = 50 %. Dette forenklede eksempelet er ingen likvideringsmodell."
+    ],
+    "risk-correlation": [
+      "Samlet risiko og korrelasjon",
+      "Flere posisjoner kan ikke vurderes bare ut fra antallet. Eiendeler kan bevege seg sammen, særlig under stress. Planlagte enkelttap kan summeres som scenario, men ikke som en garantert øvre grense.",
+      "Tre posisjoner med tapsbudsjett på 100 hver kan ved prisgap samtidig tape 300 eller mer.",
+      "Garanterer tre ulike eiendeler uavhengige risikoer?",
+      [
+        "Ja",
+        "Bare ved lave priser",
+        "Nei"
+      ],
+      2,
+      "Korrelasjoner endrer seg, og felles faktorer kan påvirke mange eiendeler."
+    ],
+    "risk-streak": [
+      "Tapsrekker og risiko for kapitaluttømming",
+      "Selv med positiv forventningsverdi kan tapsrekker forekomme. Med en fast andel f av gjeldende kapital gjenstår etter n like proporsjonale tap (1−f)^n av startkapitalen. Modellen tar ikke hensyn til prisgap eller gebyrer.",
+      "Fem hypotetiske tap på 2 % etterlater 0,98⁵ ≈ 90,39 % av startkapitalen.",
+      "Omtrent hvor mye kapital gjenstår?",
+      [
+        "90,39 %",
+        "98 %",
+        "50 %"
+      ],
+      0,
+      "0,98⁵ ≈ 0,9039."
+    ],
+    "risk-plan": [
+      "Risikoplan og stresscenarioer",
+      "En opplæringsplan dokumenterer hypotesen, akseptabelt tap, utgangsbetingelser, anslåtte kostnader og ugunstige utførelsesscenarioer. Stresstester undersøker større ugunstige bevegelser uten å garantere sikkerhet. Demoresultater kan ikke automatisk overføres til virkelig handel.",
+      "Etter inngang ved 100 utføres en stopp på 95 ved 90 på grunn av et prisgap: pristapet per enhet dobles.",
+      "Hva viser scenarioet?",
+      [
+        "Stoppen utføres alltid ved 95",
+        "Faktisk tap kan overstige planlagt tap",
+        "Prisen må vende tilbake"
+      ],
+      1,
+      "100 − 90 = 10 i stedet for planlagte 5."
+    ],
+    "capital-allocation": [
+      "Kapitalallokering",
+      "Kapital fordeles mellom eiendeler, likvide reserver og andre mål. En posisjons vekt er dens verdi delt på porteføljens samlede verdi. Allokeringen avhenger av tidshorisont, forpliktelser og evne til å tåle tap.",
+      "I en hypotetisk portefølje på 10 000 enheter har en posisjon verdt 2 000 en vekt på 20 %.",
+      "Hvilken vekt har posisjonen?",
+      [
+        "2 %",
+        "20 %",
+        "50 %"
+      ],
+      1,
+      "2 000 / 10 000 × 100 = 20 %."
+    ],
+    "capital-diversification": [
+      "Diversifisering og konsentrasjon",
+      "Diversifisering sprer eksponeringen over ulike risikokilder. Mange eiendeler i samme sektor er ikke nødvendigvis uavhengige. Konsentrasjon øker virkningen av én posisjon; diversifisering fjerner ikke tap.",
+      "Fem eiendeler som er avhengige av samme selskap kan fortsatt innebære konsentrasjon.",
+      "Hva er viktig for diversifisering?",
+      [
+        "Bare antallet navn",
+        "Bare eiendelenes priser",
+        "Ulike risikokilder"
+      ],
+      2,
+      "Ulike navn garanterer ikke uavhengige risikoer."
+    ],
+    "capital-compound": [
+      "Rentes rente",
+      "Reinvestering hver periode endrer beregningsgrunnlaget for neste periode. Ved konstant rente r i n perioder er resultatet C × (1+r)^n. Dette er et matematisk scenario, ikke en avkastningsprognose; virkelige renter varierer.",
+      "1 000 med hypotetisk rente på 10 % per periode blir 1 210 etter to perioder.",
+      "Hva er sluttverdien?",
+      [
+        "1 200",
+        "1 210",
+        "2 000"
+      ],
+      1,
+      "1 000 × 1,1² = 1 210."
+    ],
+    "capital-return": [
+      "Porteføljeavkastning",
+      "Uten eksterne innskudd eller uttak er porteføljens avkastning i en periode summen av eiendelenes opprinnelige vekter multiplisert med tilhørende avkastning. Kontantstrømmer krever andre målemetoder, for eksempel TWR eller MWR.",
+      "60 % av porteføljen stiger 10 % og 40 % faller 5 %: avkastning 4 %.",
+      "Hva er avkastningen i eksempelet?",
+      [
+        "4 %",
+        "5 %",
+        "15 %"
+      ],
+      0,
+      "0,6 × 10 % + 0,4 × (−5 %) = 4 %."
+    ],
+    "capital-rebalance": [
+      "Rebalansering av porteføljen",
+      "Prisendringer endrer porteføljevektene. Rebalansering gjenoppretter valgt allokering og kan medføre gebyrer og skattekostnader. Målvekter og hyppighet er ikke universelle.",
+      "Eiendel A utgjør 70 av 100 enheter med mål på 60 %. Uten kostnader må 10 enheter omfordeles.",
+      "Hva betyr rebalansering?",
+      [
+        "Garantert gevinst",
+        "Å doble hver posisjon",
+        "Å gjenopprette målvektene"
+      ],
+      2,
+      "Rebalansering gjenoppretter allokeringen, men garanterer ikke avkastning."
+    ],
+    "capital-inflation": [
+      "Nominell og reell avkastning",
+      "Nominell avkastning måler endringen i beløpet, reell avkastning måler endringen i kjøpekraft. Den nøyaktige formelen er (1 + nominell avkastning) / (1 + inflasjon) − 1.",
+      "8 % nominell avkastning ved 5 % inflasjon tilsvarer omtrent 2,86 % reell vekst.",
+      "Hva er den reelle avkastningen?",
+      [
+        "13 %",
+        "Omtrent 2,86 %",
+        "8 %"
+      ],
+      1,
+      "1,08 / 1,05 − 1 ≈ 0,02857."
+    ],
+    "capital-reserve": [
+      "Reserver og kapitalbevaring",
+      "Reserver bidrar til å oppfylle forpliktelser uten å måtte selge eiendeler på ugunstige tidspunkter. Likviditet, tidshorisont og potensielle tap vurderes separat. Penger til nødvendige utgifter og opplæringskapital har ulike formål.",
+      "En fremtidig betaling på 1 000 og tilgjengelige reserver på 600 gir et underskudd på 400.",
+      "Hva viser eksempelet?",
+      [
+        "Et likviditetsunderskudd på 400",
+        "Et garantert tap på 600",
+        "En gevinst på 1 000"
+      ],
+      0,
+      "1 000 − 600 = 400: likviditetsunderskudd."
+    ],
+    "capital-benchmark": [
+      "Resultater og referanseindekser",
+      "Sammenligning med en egnet referanseindeks krever samme periode, valuta, sammenlignbare kostnader og hensyn til risikoforskjeller. Absolutt gevinst beviser ikke effektiv kapitalbruk. Kortsiktige vurderinger kan være upålitelige.",
+      "En hypotetisk portefølje stiger 6 % og referanseindeksen 4 %: forskjellen er 2 prosentpoeng før risikojustering.",
+      "Hvor stor er forskjellen?",
+      [
+        "2 prosentpoeng",
+        "50 prosentpoeng",
+        "10 %"
+      ],
+      0,
+      "6 % − 4 % = 2 prosentpoeng."
+    ],
+    "psych-fomo": [
+      "FOMO: frykt for å gå glipp av en mulighet",
+      "FOMO oppstår når prisøkninger eller andres resultater skaper en følelse av hastverk. Følelsesstyrte beslutninger kan erstatte forhåndsbestemte kriterier. En tapt mulighet er ikke et økonomisk tap.",
+      "Prisen stiger raskt, men kriteriene for opplæringshypotesen er ikke oppfylt. Økningen alene bekrefter ikke hypotesen.",
+      "Hva er en handel som ikke ble gjennomført?",
+      [
+        "Et uunngåelig tap",
+        "En ubrukt mulighet, ikke et faktisk tap",
+        "Et behov for å gå inn umiddelbart"
+      ],
+      1,
+      "Uten handel oppstår det ikke handelstap."
+    ],
+    "psych-loss": [
+      "Tapsaversjon",
+      "Tapsaversjon er tendensen til å oppleve tap sterkere enn tilsvarende gevinster. Det kan gjøre objektiv vurdering av ny informasjon vanskeligere. Inngangsprisen avgjør ikke alene fremtidig pris.",
+      "En opplæringshypotese er blitt ugyldig, men en deltaker venter på at den gamle prisen skal komme tilbake bare for å slippe å erkjenne feilen.",
+      "Hvilken kognitiv skjevhet illustreres?",
+      [
+        "Diversifisering",
+        "Tapsaversjon",
+        "Rebalansering"
+      ],
+      1,
+      "Motvilje mot å erkjenne tap kan gjøre vurderingen av hypotesen vanskeligere."
+    ],
+    "psych-revenge": [
+      "Hevnhandel (Revenge Trading)",
+      "Hevnhandel er en impulsiv trang til å ta igjen et tap umiddelbart med en ny handel. Tidligere tap øker ikke sannsynligheten for at neste hypotese stemmer. En pause og gjennomgang av prosessen bidrar til å skille følelser fra vurderingen.",
+      "Etter to simulerte tap øker en deltaker neste posisjon bare for å ta igjen tapene raskt.",
+      "Hva motiverer denne beslutningen?",
+      [
+        "Ny verifisert informasjon",
+        "Et garantert diagrammønster",
+        "Ønsket om å ta igjen tapene"
+      ],
+      2,
+      "Tidligere tap bekrefter ikke i seg selv en ny hypotese."
+    ],
+    "psych-overconfidence": [
+      "Overdreven selvtillit og tilfeldigheter",
+      "En rekke gevinster kan skape overdreven selvtillit. Et lite utvalg er ikke nok til å skille ferdigheter fra tilfeldigheter pålitelig. Suksess i simulering beviser ikke fremtidig lønnsomhet.",
+      "Tre vellykkede simulerte handler på rad beviser ikke at en strategi er robust.",
+      "Hva kan utledes av tre resultater?",
+      [
+        "Bare resultatet av dette lille utvalget",
+        "Garantert suksess",
+        "Fravær av risiko"
+      ],
+      0,
+      "Vurdering av robusthet krever flere data og tester."
+    ],
+    "psych-confirmation": [
+      "Bekreftelsesskjevhet",
+      "Bekreftelsesskjevhet er tendensen til å søke og tolke bevis som støtter en eksisterende overbevisning. En objektiv vurdering tar også hensyn til forhold som kan ugyldiggjøre hypotesen.",
+      "En mulig vending identifiseres, men enkelte data motsier den. Å ignorere dem fører til en ensidig vurdering.",
+      "Hva hjelper ved testing av en hypotese?",
+      [
+        "Å søke bare bekreftende bevis",
+        "Å søke både støttende og motstridende bevis",
+        "Å ignorere motsetninger"
+      ],
+      1,
+      "Motstridende bevis er også viktige for vurderingen."
+    ],
+    "psych-anchoring": [
+      "Forankringseffekten",
+      "Forankring innebærer overdreven avhengighet av den første observerte verdien eller vurderingen. En tidligere topp, inngangspris eller prognose kan bli et psykologisk referansepunkt til tross for endrede forhold.",
+      "En eiendel kostet tidligere 100. Dagens pris på 50 innebærer ikke automatisk en mulighet.",
+      "Hva beviser en tidligere topp?",
+      [
+        "At prisen må vende tilbake",
+        "Garantert undervurdering",
+        "Bare et historisk faktum"
+      ],
+      2,
+      "En historisk pris garanterer ikke fremtidig verdi."
+    ],
+    "psych-recency": [
+      "Overvurdering av nylige hendelser",
+      "Denne skjevheten legger for stor vekt på de siste observasjonene sammenlignet med bredere informasjon. Noen stigende lysestaker garanterer ikke fortsatt oppgang. Skala og kontekst er viktige.",
+      "Etter tre grønne lysestaker anser en deltaker videre oppgang som uunngåelig.",
+      "Hva er feilen?",
+      [
+        "Bruken av OHLC",
+        "Overvurderingen av de siste observasjonene",
+        "Beregningen av volum"
+      ],
+      1,
+      "En kort rekke garanterer ikke neste utfall."
+    ],
+    "psych-herd": [
+      "Flokkatferd og sosialt press",
+      "Sosial bekreftelse kan få mennesker til å etterligne andre uten selvstendig vurdering. Popularitet beviser ikke sannhet. Observasjoner, hypoteser og reklamepåstander må skilles fra hverandre.",
+      "Mange i en chat lover garanterte gevinster. Antallet meldinger er ikke et markedsbevis.",
+      "Hva viser populariteten til et løfte?",
+      [
+        "Garantert avkastning",
+        "Prognosens nøyaktighet",
+        "Bare hvor utbredt overbevisningen er"
+      ],
+      2,
+      "Popularitet og troverdighet er forskjellige begreper."
+    ],
+    "psych-overtrade": [
+      "Overdreven handel og tretthet",
+      "Overtrading er overdreven handelsaktivitet i forhold til en forhåndsbestemt prosess. Mange handler øker totalkostnaden; tretthet kan redusere oppmerksomheten. Det er akseptabelt at et egnet scenario mangler.",
+      "Ti ekstra handler med gebyr på 2 enheter hver gir kostnader på 20 enheter uten andre utgifter.",
+      "Hvor store er de ekstra gebyrene totalt?",
+      [
+        "20",
+        "2",
+        "200"
+      ],
+      0,
+      "10 × 2 = 20. Hyppighet alene beviser ikke kvalitet."
+    ],
+    "psych-process": [
+      "Disiplin og evaluering av prosessen",
+      "Kvaliteten på en beslutning og dens tilfeldige utfall er forskjellige ting. En godt begrunnet simulert beslutning kan føre til tap, og en dårlig begrunnet til gevinst. Prosessevaluering vurderer etterlevelse av regler, kostnader og datakvalitet.",
+      "En deltaker bryter opplæringsplanen, men oppnår gevinst. Ett resultat validerer ikke prosessen.",
+      "Hva viser gevinsten i dette tilfellet?",
+      [
+        "At regelbrudd alltid er fordelaktige",
+        "Det observerte utfallet, ikke bevis på beslutningens kvalitet",
+        "Fravær av risiko"
+      ],
+      1,
+      "Ett resultat erstatter ikke en prosessevaluering."
+    ],
+    "fund-macro": [
+      "Makroøkonomi og BNP",
+      "Bruttonasjonalproduktet (BNP) måler verdien av sluttprodukter og tjenester som produseres i en økonomi i en bestemt periode. Reelt BNP tar hensyn til prisendringer. Markeder reagerer også på avvik fra forventningene, ikke bare publiserte data.",
+      "Reelt BNP stiger fra 100 til 103 hypotetiske enheter.",
+      "Hvor stor er den reelle veksten?",
+      [
+        "3 %",
+        "103 %",
+        "0,3 %"
+      ],
+      0,
+      "(103/100 − 1) × 100 = 3 %."
+    ],
+    "fund-inflation": [
+      "Inflasjon og prisindekser",
+      "Inflasjon er en økning i det generelle prisnivået. Konsumprisindeksen følger kostnadsendringen for en kurv av varer og tjenester. Lavere inflasjonstakt betyr ikke at prisene faller.",
+      "Indeksen stiger fra 120 til 126 på ett år.",
+      "Hvor høy er den årlige inflasjonen?",
+      [
+        "6 %",
+        "5 %",
+        "26 %"
+      ],
+      1,
+      "(126/120 − 1) × 100 = 5 %."
+    ],
+    "fund-rates": [
+      "Renter og sentralbanker",
+      "Pengepolitikken påvirker finansieringskostnader, etterspørsel og verdsettelse av eiendeler. Alt annet likt reduserer et høyere avkastningskrav nåverdien av faste fremtidige betalinger. Markedsreaksjoner avhenger også av forventningene.",
+      "En betaling på 110 om ett år er verdt 100 i dag ved en diskonteringsrente på 10 %.",
+      "Hva skjer med nåverdien når diskonteringsrenten stiger?",
+      [
+        "Den stiger alltid",
+        "Den endres ikke",
+        "Den synker, alt annet likt"
+      ],
+      2,
+      "Nåverdi = fremtidig betaling / (1 + rente)."
+    ],
+    "fund-news": [
+      "Økonomisk kalender og forventninger",
+      "Publisering av tall om sysselsetting, inflasjon, BNP og sentralbankbeslutninger kan endre forventningene. Referanseperioden, publiseringstidspunktet, datarevisjoner og avvik fra konsensusprognosen er viktige. Reaksjonens retning er ikke garantert.",
+      "Inflasjon på 3 % var ventet, men 4 % publiseres.",
+      "Hvor stort er avviket fra forventningene?",
+      [
+        "1 prosentpoeng",
+        "4 prosentpoeng",
+        "7 %"
+      ],
+      0,
+      "4 % − 3 % = 1 prosentpoeng."
+    ],
+    "fund-statements": [
+      "Tre finansielle rapporter",
+      "Balansen viser eiendeler, gjeld og egenkapital på et bestemt tidspunkt. Resultatregnskapet viser inntekter og kostnader i en periode. Kontantstrømoppstillingen viser betalingsstrømmer. Overskudd og kontantstrøm er forskjellige ting.",
+      "Eiendeler 500, gjeld 300.",
+      "Hvor stor er egenkapitalen?",
+      [
+        "800",
+        "200",
+        "300"
+      ],
+      1,
+      "Eiendeler minus gjeld = 200."
+    ],
+    "fund-margin": [
+      "Omsetning, overskudd og marginer",
+      "Omsetningen gjenspeiler regnskapsførte salgsinntekter. Nettooverskuddet er resultatet etter regnskapsførte kostnader og skatt. Nettomarginen er nettooverskudd delt på omsetning. Sammenligninger krever sammenlignbare perioder og regnskapsregler.",
+      "Omsetning 1 000; nettooverskudd 80.",
+      "Hvor stor er nettomarginen?",
+      [
+        "80 %",
+        "0,8 %",
+        "8 %"
+      ],
+      2,
+      "80 / 1 000 × 100 = 8 %."
+    ],
+    "fund-cashflow": [
+      "Kontantstrømmer og gjeld",
+      "Operasjonell kontantstrøm gjenspeiler betalingsstrømmer fra den løpende virksomheten. Forenklet fri kontantstrøm er operasjonell kontantstrøm minus investeringsutgifter. Gjeldsanalyse tar hensyn til forfall, renter og evnen til å betjene gjeld.",
+      "Operasjonell kontantstrøm 120; investeringsutgifter 50.",
+      "Hva er forenklet FCF?",
+      [
+        "70",
+        "170",
+        "50"
+      ],
+      0,
+      "120 − 50 = 70."
+    ],
+    "fund-valuation": [
+      "Markedsverdi og P/E",
+      "Aksjenes markedsverdi er aksjekursen multiplisert med antallet utestående aksjer. P/E deler markedsverdien på overskuddet som tilfaller ordinære aksjonærer i en sammenlignbar periode. Ved null eller negativt overskudd er P/E vanligvis lite informativt. Et lavt P/E-tall beviser ikke undervurdering.",
+      "Kurs 20, 100 aksjer, årsoverskudd 200.",
+      "Hva er P/E-tallet?",
+      [
+        "2",
+        "10",
+        "100"
+      ],
+      1,
+      "20 × 100 / 200 = 10."
+    ],
+    "fund-dcf": [
+      "Diskontering og verdsettelse",
+      "DCF-metoden anslår nåverdien av forventede fremtidige kontantstrømmer ved hjelp av en diskonteringsrente. Resultatet er følsomt for antakelser om vekst, risiko og terminalverdi. Metoden fastsetter ikke én riktig markedspris.",
+      "Hypotetisk betaling på 121 om to år, årlig diskonteringsrente 10 %.",
+      "Hva er nåverdien?",
+      [
+        "121",
+        "110",
+        "100"
+      ],
+      2,
+      "121 / 1,1² = 100."
+    ],
+    "fund-tokenomics": [
+      "Tokenomics og tokentilbud",
+      "Tokenomics studerer utstedelse, fordeling, nytte, insentiver og frigivelse av tokens. Markedsverdien av sirkulerende tokens er pris × sirkulerende tilbud. FDV er en hypotetisk verdsettelse av hele tilbudet til dagens pris, ikke en prognose for kapitalinnstrømning. Interne SP og MV er ikke monetære eiendeler.",
+      "Et hypotetisk token koster 2; 100 sirkulerer og maksimalt tilbud er 500.",
+      "Hva er markedsverdien av sirkulerende tokens?",
+      [
+        "200",
+        "1 000",
+        "500"
+      ],
+      0,
+      "2 × 100 = 200; FDV ved maksimalt tilbud = 1 000."
+    ],
+    "fund-dilution": [
+      "Utvanning og frigivelse av tokens",
+      "Et økt antall enheter kan redusere andelen til en eksisterende innehaver som ikke kjøper flere enheter. Frigivelse betyr ikke nødvendigvis umiddelbart salg, og endringer i tilbudet bestemmer ikke prisen automatisk. Kontroller utstedelsesplanen og vilkårene.",
+      "En innehaver eier 10 av 100 enheter. Ytterligere 100 utstedes, og innehaverens antall er uendret.",
+      "Hvor stor er den nye andelen?",
+      [
+        "10 %",
+        "5 %",
+        "20 %"
+      ],
+      1,
+      "10 / 200 × 100 = 5 %."
+    ],
+    "fund-research": [
+      "Kilder og fundamentale hypoteser",
+      "Primærkilder omfatter utstederrapporter, offisiell statistikk og dokumenter fra tilsynsmyndigheter. Kontroller dato, referanseperiode, valuta, metode, interessekonflikter og motstridende bevis. Fundamental og teknisk analyse er forskjellige metoder; ingen av dem garanterer resultater.",
+      "På sosiale medier loves overskuddsvekst, men rapportene bekrefter den ikke.",
+      "Hva er et verifiserbart faktum?",
+      [
+        "Forfatterens løfte",
+        "Innleggets popularitet",
+        "Publiserte data for en bestemt periode"
+      ],
+      2,
+      "Primærdata gjør det mulig å verifisere påstander; prognoser forblir hypoteser."
+    ],
+    "crypto-ledger": [
+      "Kryptovalutaer og blokkjeder",
+      "En kryptovaluta er en digital eiendel der overføringsreglene bestemmes av en nettverksprotokoll. En blokkjede er et register over sammenkoblede datablokker, der kopier kan vedlikeholdes av uavhengige noder. Ikke alle digitale eiendeler er desentraliserte.",
+      "Noder verifiserer en overføring i henhold til nettverkets regler.",
+      "Hva er en blokkjede?",
+      [
+        "Et passord til en børs",
+        "Et register over sammenkoblede data",
+        "En garanti for prisøkning"
+      ],
+      1,
+      "En blokkjede lagrer informasjon, ikke løfter om avkastning."
+    ],
+    "crypto-bitcoin": [
+      "Bitcoin, kryptografiske hashverdier og bekreftelser",
+      "Bitcoin bruker kryptografiske hashverdier til å koble blokker og digitale signaturer til å autorisere bruk av midler. Noder verifiserer reglene; utvinnere oppretter blokker med proof of work. Bekreftelser reduserer risikoen for reorganisering, men gir ingen absolutt garanti.",
+      "En transaksjon som inngår i en blokk, får sin første bekreftelse.",
+      "Hva beviser en digital signatur?",
+      [
+        "Autorisasjon med den tilhørende nøkkelen",
+        "Identiteten ifølge et pass",
+        "Garantert gevinst"
+      ],
+      0,
+      "Signaturen beviser kontroll over den tilhørende nøkkelen, ikke personlig identitet."
+    ],
+    "crypto-consensus": [
+      "Konsensus: Proof of Work og Proof of Stake",
+      "PoW bruker beregningsarbeid; PoS bruker validatorenes økonomiske innsats og protokollens regler. Ressurser, risikoer og transaksjonenes endelighet varierer. Staking kan innebære låsing av midler, prisendringer og sanksjoner.",
+      "Bitcoin bruker PoW og Ethereum PoS.",
+      "Hva betyr PoS?",
+      [
+        "Garantert rente",
+        "Proof of Work",
+        "Proof of Stake (innsatsbevis)"
+      ],
+      2,
+      "Proof of Stake bruker økonomisk innsats og konsensusregler."
+    ],
+    "crypto-coins": [
+      "Coins, tokens og smarte kontrakter",
+      "En innebygd coin tilhører nettverkets protokoll. Et token kan utstedes gjennom en smart kontrakt på et eksisterende nettverk. Smarte kontrakter er programmer med utførelsesregler; kodefeil og administratorrettigheter skaper risiko.",
+      "ETH er Ethereums innebygde eiendel; ERC-20 er en standard for fungible tokens.",
+      "Hva er en smart kontrakt?",
+      [
+        "Et program med utførelsesregler",
+        "Et bankinnskudd",
+        "En forsikring mot tap"
+      ],
+      0,
+      "Koden utfører regler, men garanterer ikke sikkerheten deres."
+    ],
+    "crypto-wallet": [
+      "Lommebok, adresse og privat nøkkel",
+      "En lommebok håndterer nøkler i stedet for å lagre coins som filer. En offentlig adresse brukes til å motta midler; en privat nøkkel autoriserer signaturer. En gjenopprettingsfrase kan gjenopprette nøkler i mange lommebøker. Del den aldri.",
+      "Noen som hevder å jobbe i kundeservice, ber om gjenopprettingsfrasen. Det er farlig.",
+      "Hva skal ikke deles, selv med kundeservice?",
+      [
+        "Offentlig mottakeradresse",
+        "Privat nøkkel eller gjenopprettingsfrase",
+        "Nettverkets navn"
+      ],
+      1,
+      "Den som har de hemmelige nøklene, kan kontrollere midlene."
+    ],
+    "crypto-custody": [
+      "Oppbevaring hos tredjepart og egen oppbevaring",
+      "Ved egen oppbevaring har brukeren ansvar for nøkler og sikkerhetskopier. Ved oppbevaring hos tredjepart håndterer en mellommann nøklene, noe som medfører risiko for cyberangrep, insolvens eller blokkering. Maskinvarelommebøker reduserer enkelte risikoer, men hindrer ikke alle feil.",
+      "En saldo på en børs betyr ikke at du kontrollerer børsens private nøkler.",
+      "Hvilken ekstra risiko innebærer oppbevaring hos tredjepart?",
+      [
+        "Garantert tilbakebetaling",
+        "Fravær av risiko",
+        "Risiko knyttet til mellommannen"
+      ],
+      2,
+      "Tilgangen til midlene avhenger av mellommannen."
+    ],
+    "crypto-transfer": [
+      "Nettverk, gebyrer og overføringer",
+      "Samme symbol kan finnes på ulike nettverk. Adresse, nettverk, eiendel og ved behov memo/tag må samsvare med mottakerens opplysninger. Gebyrer avhenger av protokollregler og nettverksbelastning. Feilaktige overføringer er ofte irreversible.",
+      "Identiske tokennavn betyr ikke at nettverkene er kompatible.",
+      "Hva må kontrolleres før en overføring?",
+      [
+        "Bare prisen",
+        "Nettverk, adresse, eiendel og nødvendige opplysninger",
+        "Bare logoen"
+      ],
+      1,
+      "Alle overføringsopplysninger må stemme; feil kan være irreversible."
+    ],
+    "crypto-stable": [
+      "Stablecoins og tapt prisforankring",
+      "En stablecoin forsøker å holde prisen nær en referanseverdi. Mekanismene omfatter reserver, sikkerhetsstillelse og algoritmiske regler. Prisforankringen kan gå tapt, og problemer med innløsning, likviditet eller motparter kan oppstå.",
+      "Et hypotetisk token med målpris 1 handles til 0,90.",
+      "Hva har skjedd?",
+      [
+        "Et avvik på 10 % fra referanseverdien",
+        "Garantert avkastning på 10 %",
+        "Prisen kan ikke endres"
+      ],
+      0,
+      "Prisen har avveket med 10 %; prisforankringen er ingen garanti."
+    ],
+    "crypto-exchange": [
+      "CEX, DEX og spotmarkeder",
+      "En sentralisert børs (CEX) håndterer vanligvis kontoer og ordre. En desentralisert børs (DEX) bruker protokoller og smarte kontrakter. I spotmarkedet veksles selve eiendelen, i motsetning til derivater. Kostnader, likviditet og risikoer varierer.",
+      "En veksling på DEX kan skje via en likviditetspool.",
+      "Hva kjennetegner en DEX?",
+      [
+        "Alltid null gebyrer",
+        "Alltid garantert pris",
+        "Utførelse via en desentralisert protokoll"
+      ],
+      2,
+      "DEX bruker en protokoll; utførelses- og koderisiko består."
+    ],
+    "crypto-defi": [
+      "DeFi, likviditetspooler og avkastning",
+      "DeFi omfatter blokkjedebaserte finansielle applikasjoner, for eksempel veksling og utlån. Likviditetstilbydere er utsatt for endringer i poolens sammensetning, kontraktsrisiko og tap sammenlignet med bare å beholde eiendelene. APY er anslått årlig avkastning med rentes rente, ikke en garantert sats.",
+      "En annonsert høy APY kan avhenge av midlertidige insentiver.",
+      "Hva betyr en høy APY?",
+      [
+        "Garanterte utbetalinger",
+        "Anslått årlig avkastning under bestemte antakelser",
+        "Fravær av risiko"
+      ],
+      1,
+      "Estimater avhenger av satser og vilkår; faktiske resultater kan avvike."
+    ],
+    "crypto-explorer": [
+      "Blokkjedeutforskere og åpenhet",
+      "Utforskere viser tilgjengelige nettverksopplysninger, inkludert transaksjoner, blokker, tilstander og adresser. En transaksjonshash er en identifikator, ikke en hemmelig nøkkel. Offentlige nettverk er ofte pseudonyme, men adresseaktivitet kan knyttes til personer. En utforsker beviser ikke at et prosjekt er pålitelig.",
+      "Med en hashverdi kan en transaksjon finnes på det aktuelle nettverket.",
+      "Hva gjør en transaksjonshash mulig?",
+      [
+        "Å finne tilgjengelige transaksjonsopplysninger",
+        "Å avsløre den private nøkkelen",
+        "Å forutsi fremtidige priser"
+      ],
+      0,
+      "Hashverdien identifiserer en post, ikke en hemmelig nøkkel."
+    ],
+    "crypto-security": [
+      "Svindel og digital sikkerhet",
+      "Vanlige trusler er nettfisking, falske apper, løfter om garantert avkastning, falsk kundeservice og farlige tillatelser i smarte kontrakter. Kontroller offisielle kilder, oppgi aldri hemmelige gjenopprettingsfraser på ukjente nettsteder, og signer ikke transaksjoner du ikke forstår. Studier ved akademiet krever ingen ekte lommebok eller innskudd.",
+      "Et ukjent nettsted lover å doble midlene dine når du kobler til en lommebok.",
+      "Hva er et varselsignal?",
+      [
+        "En opplæringstekst",
+        "Fravær av obligatorisk innskudd",
+        "Garantert dobling på et ukjent nettsted"
+      ],
+      2,
+      "Garantert avkastning og forespørsler om tilgang til lommeboken er alvorlige varselsignaler."
+    ]
+  },
+  "ui": {
+    "ui": [
+      "Light of the Sun Crypto Academy",
+      "Modul 2 · Grunnleggende om finansmarkeder",
+      "Gratis introduksjonskurs · 12 leksjoner",
+      "Fullført",
+      "Leksjon",
+      "Eksempel",
+      "Test kunnskapene dine",
+      "Riktig!",
+      "Prøv igjen.",
+      "Forrige",
+      "Neste",
+      "Alle leksjoner er fullført!",
+      "Fremdriften lagres på kontoen din. Ingen SP tildeles.",
+      "Kurset er tilgjengelig på norsk."
+    ],
+    "extra": [
+      "Opplæringsmodul",
+      "Modul 3 · Risikostyring",
+      "Gratis kurs",
+      "Opplæringskalkulator · kjøp uten giring",
+      "Hypotetisk kapital",
+      "Risikobudsjett, %",
+      "Inngangspris",
+      "Stopp",
+      "Mål",
+      "Inngangskostnad per enhet",
+      "Utgangskostnad per enhet",
+      "Tapsbudsjett",
+      "Hele enheter",
+      "Planlagt tap",
+      "Potensielt resultat",
+      "Gevinst / risiko",
+      "Brukt kapital",
+      "Angi gyldige verdier: stopp under inngangsprisen, mål over den.",
+      "Hypotetisk beregning: en stoppordre garanterer ikke utførelsesprisen. Ingen handelsanbefaling.",
+      "Kapitalnedgang, %",
+      "Nødvendig økning for gjenoppretting",
+      "Nedgangen må være minst 0 % og mindre enn 100 %."
+    ],
+    "capitalWords": [
+      "Modul 4 · Kapitalforvaltning",
+      "Åpne kurs",
+      "Lukk kurs",
+      "Rentes rente · hypotetisk scenario",
+      "Startkapital",
+      "Rente per periode, %",
+      "Antall perioder",
+      "Sluttverdi",
+      "Kapitalendring",
+      "Nominell avkastning, %",
+      "Inflasjon, %",
+      "Reell avkastning",
+      "Vekt for eiendel A, %",
+      "Avkastning A, %",
+      "Avkastning B, %",
+      "Porteføljeavkastning",
+      "Kontroller angitte verdier",
+      "Opplæringsberegninger er ikke avkastningsprognoser.",
+      "Offisiell Telegram-kanal"
+    ],
+    "psychWords": [
+      "Modul 5 · Handelspsykologi",
+      "Sjekkliste for opplæringsbeslutninger",
+      "Jeg kan forklare hypotesen og kriteriene for å teste den.",
+      "Jeg har tatt hensyn til motstridende bevis.",
+      "Jeg forstår mulige tap og kostnader.",
+      "Jeg prøver ikke å ta igjen tap eller kopiere andres handler.",
+      "Jeg kan avstå fra en handel uten å føle hastverk.",
+      "Jeg er konsentrert og handler ikke på grunn av tretthet.",
+      "Kontrollert",
+      "Alle punktene er kontrollert. Dette er ikke et handelssignal eller en garanti.",
+      "Punkter som ikke er krysset av, er grunn til å revurdere opplæringsscenarioet.",
+      "Tilbakestill sjekklisten"
+    ],
+    "fundWords": [
+      "Modul 6 · Fundamental analyse",
+      "Opplæringsverdsettelse av selskap",
+      "Aksjekurs",
+      "Antall utestående aksjer",
+      "Årlig nettooverskudd som tilfaller ordinære aksjonærer",
+      "Årsomsetning",
+      "Markedsverdi",
+      "P/E",
+      "Nettomargin, %",
+      "Tokenomics · hypotetisk token",
+      "Tokenpris",
+      "Sirkulerende tilbud",
+      "Maksimalt tilbud",
+      "Markedsverdi av sirkulerende tokens",
+      "FDV",
+      "Sirkulerende andel, %",
+      "Diskontering",
+      "Fremtidig betaling",
+      "Rente per periode, %",
+      "Antall perioder",
+      "Nåverdi",
+      "Ingen gyldig verdi",
+      "Hypotetiske beregninger er ikke verdsettelser av virkelige eiendeler eller anbefalinger."
+    ],
+    "cryptoWords": [
+      "Modul 1 · Grunnleggende om kryptovalutaer",
+      "Supplerende kilder",
+      "Hvordan fungerer Bitcoin?",
+      "Ethereums sikkerhet",
+      "Advarsler om kryptosvindel"
+    ],
+    "progressWords": [
+      "Fremdriften lagres på kontoen din. Gjestens fremdrift lagres i denne nettleseren. Svar på spørsmålene etter innlogging for å få et sertifikat.",
+      "Synkroniserer…",
+      "Synkronisering mislyktes. Prøv igjen",
+      "Lagret på kontoen",
+      "Gjestens fremdrift"
+    ],
+    "exam": [
+      "Avsluttende eksamen",
+      "Fullfør alle 64 leksjoner for å låse opp eksamen.",
+      "Start eksamen",
+      "Spørsmål",
+      "Forrige",
+      "Neste",
+      "Oppgi for- og etternavn nøyaktig slik de skal vises på sertifikatet.",
+      "For- og etternavn",
+      "Send inn til vurdering",
+      "Logg inn for å ta eksamen og motta sertifikatet.",
+      "Ikke bestått",
+      "Bestått",
+      "Sertifikat for fullført kurs",
+      "Lagre / skriv ut PDF",
+      "Ta eksamen på nytt",
+      "Laster…",
+      "Tilkobling til serveren mislyktes. Prøv igjen.",
+      "64 spørsmål · beståttgrense 52/64 · gratis · ingen tidsgrense. Opplæringseksamen med tilgang til kursmateriell, ikke overvåket akkreditering.",
+      "Riktige svar",
+      "Sertifikatet er allerede utstedt",
+      "Sertifikatnummer",
+      "Utstedelsesdato",
+      "Akademiets interne sertifikat, ikke en yrkeslisens eller akkreditering. Navnet oppgis av deltakeren.",
+      "Kontroller for- og etternavn før utstedelse: de lagres på sertifikatet.",
+      "Svar registrert",
+      "Lukk eksamen"
+    ]
+  }
+}
