@@ -281,10 +281,16 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
 .sm-pattern-fit,.sm-level-list{display:grid;gap:4px;margin:8px 0;padding:7px 8px;border:1px solid #344150;border-radius:6px;font-variant-numeric:tabular-nums}
 .sm-pattern-fit progress{width:100%;height:6px;accent-color:#e8ba63}
 .sm-pattern-fit small{color:#b4c3d1}
+.sm-pattern-history{margin:8px 0;border:1px solid #344150;border-radius:6px;padding:7px 8px}
+.sm-pattern-history>small{display:block;color:#aab7c5;margin-top:5px}
+.sm-history-list{display:grid;gap:5px;max-height:300px;overflow:auto;margin-top:6px}
+.sm-history-row{display:grid;gap:2px;padding:6px;border-bottom:1px solid #344150}
+.sm-history-row small{color:#b4c3d1}
+.sm-history-row button{color:#e8ba63;background:transparent;border:0;padding:0;text-align:start;font:inherit;font-weight:600;cursor:pointer}
 .sm-pattern-library{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:4px;padding-top:6px}
 .sm-pattern-library span{padding:3px 6px;border:1px solid #344150;border-radius:4px;font-size:11px}
 </style>
-<script src="./sunmarket-patterns.js?v=6"></script>
+<script src="./sunmarket-patterns.js?v=7"></script>
 <script id="sunmarket-demo-script">
 (()=>{
  const root=document.getElementById('marketSection'),client=window.sunMarketDemoClient;
@@ -309,7 +315,7 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
  ar:['SunMarket Engine · تجريبي SP/MV','محاكاة تعليمية: صفقات بين الروبوتات فقط. الأسعار والأرصدة منفصلة عن سوق المشاركين ولا يمكن سحبها أو تحويلها.','نشط','متوقف','تشغيل','إيقاف','أحدث الصفقات التجريبية','لا صفقات','تعذر التحميل','شموع تجريبية · دقيقة','رصيد تجريبي','جارٍ التحقق…','تعذر التحكم']
  };
  const t=()=>dict[(document.documentElement.lang||'en').split('-')[0]]||dict.en;
- let enabled=null,admin=false,busy=false,trades=[],bots=[],authEpoch=0,interval=1,selectedPattern="",lastPatternCache="",cachedPatterns=[],cachedLevels=[];
+ let enabled=null,admin=false,busy=false,trades=[],bots=[],authEpoch=0,interval=1,selectedPattern="",lastPatternCache="",cachedPatterns=[],cachedLevels=[],patternHistory=[];
  function labels(){modeLabels();let w=t();$('sm-demo-heading').textContent=w[0];$('sm-demo-note').textContent=w[1];$('sm-demo-toggle').textContent=enabled?w[5]:w[4];$('sm-demo-toggle').disabled=enabled===null||busy;$('sm-demo-admin').hidden=!admin;$('sm-demo-chart').setAttribute('aria-label',w[9].replace('1 minute',interval+' min').replace('1 минута',interval+' мин').replace('1 хвилина',interval+' хв'));}
  const n=(v,d=2)=>Number(v).toLocaleString(undefined,{maximumFractionDigits:d});
 
@@ -472,13 +478,13 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
  $('sm-pattern-label').textContent=words[0];sel.setAttribute('aria-label',words[1]);
  if(!engine||!on){sel.disabled=true;box.textContent=on?words[3]:words[8];return;}
  const ms=interval*60000,closed=candles.filter(c=>c.time+ms<=Date.now()),key=interval+':'+closed.map(c=>[c.time,c.o,c.h,c.l,c.c,c.v].join(',')).join(';');
- if(key!==lastPatternCache){cachedPatterns=engine.scan(candles,ms);cachedLevels=engine.scanLevels(candles,ms);lastPatternCache=key;}
+ if(key!==lastPatternCache){cachedPatterns=engine.scan(candles,ms);cachedLevels=engine.scanLevels(candles,ms);patternHistory=engine.mergeHistory(patternHistory,cachedPatterns,candles,ms,Date.now(),500);lastPatternCache=key;}
  const keyOf=p=>p.id+':'+candles[p.start]?.time+':'+candles[p.end]?.time;
  const seen=new Set(),list=cachedPatterns.filter(p=>{const k=keyOf(p);if(seen.has(k))return false;seen.add(k);return true}).slice(0,40);
  let current=list.find(p=>keyOf(p)===selectedPattern)||list[0];
  sel.replaceChildren();for(const p of list){const o=document.createElement('option');o.value=keyOf(p);o.textContent=pname(p.id)+' · '+new Date(candles[p.end].time).toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'})+(p.confirmed?' ✓':'');sel.append(o)}
  sel.disabled=!list.length;if(current)sel.value=keyOf(current);
- const libraryOpen=!!box.querySelector('details[open]');box.replaceChildren();if(!current){box.textContent=closed.length<5?words[2]:words[3];}
+ const libraryOpen=!!box.querySelector('.sm-pattern-catalog[open]'),historyOpen=!!box.querySelector('.sm-pattern-history[open]');box.replaceChildren();if(!current){box.textContent=closed.length<5?words[2]:words[3];}
  else{
  const p=current,accent=p.kind==='chart'?'#e8ba63':'#8ac5ff',status=p.kind==='candle'?words[6]:p.geometryOnly?({ru:'Геометрический кандидат · без оценки пробоя',uk:'Геометричний кандидат · без оцінки пробою',pl:'Kandydat geometryczny · bez oceny wybicia',ar:'نمط هندسي محتمل دون تقييم الاختراق',en:'Geometric candidate · breakout not assessed'}[patternLang()]||'Geometric candidate · breakout not assessed'):p.confirmed?words[5]:words[4];
  const group=add('g',{'pointer-events':'none'}),put=(tag,attrs,txt)=>add(tag,attrs,txt,group);
@@ -497,7 +503,7 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
  const label=document.createElement('strong'),detail=document.createElement('p'),state=document.createElement('small');label.textContent=pname(p.id);detail.textContent=pdesc(p.id);state.textContent=status+(p.level!==null?' · '+words[11]+' '+Number(p.level).toFixed(4):'');box.append(label,detail,state);
  if(p.fit){
  const f=p.fit,lang=patternLang(),words=({ru:['Сходство по геометрическим метрикам','Уровни цен','Симметрия времени','Линия шеи','Малый размер тела','Не вероятность прибыли'],uk:['Схожість за геометричними метриками','Рівні цін','Симетрія часу','Лінія шиї','Малий розмір тіла','Не ймовірність прибутку'],pl:['Podobieństwo geometryczne','Poziomy cen','Symetria czasu','Linia szyi','Mały korpus','Nie jest to szansa zysku'],ar:['التشابه الهندسي','مستويات الأسعار','التناظر الزمني','خط العنق','جسم صغير','ليس احتمال الربح'],en:['Geometry similarity','Price levels','Time symmetry','Neckline','Small body','Not a probability of profit']})[lang]||['Geometry similarity','Price levels','Time symmetry','Neckline','Small body','Not a probability of profit'];
- const map={price:words[1],time:words[2],neck:words[3],body:words[4]},wrap=document.createElement('div'),headline=document.createElement('strong'),meter=document.createElement('progress'),detail=document.createElement('small');
+ const extra=({ru:['Границы','Тень','Противоположная тень'],uk:['Межі','Тінь','Протилежна тінь'],pl:['Granice','Cień','Przeciwny cień'],ar:['الحدود','الظل','الظل المقابل'],en:['Boundaries','Shadow','Opposite shadow']})[lang]||['Boundaries','Shadow','Opposite shadow'];const map={price:words[1],time:words[2],neck:words[3],body:words[4],boundary:extra[0],shadow:extra[1],opposite:extra[2],ratioB:'Fib B',ratioC:'Fib C',ratioD:'Fib D',extension:'Fib ext.'},wrap=document.createElement('div'),headline=document.createElement('strong'),meter=document.createElement('progress'),detail=document.createElement('small');
  wrap.className='sm-pattern-fit';headline.textContent=words[0]+': '+f.score+'%';meter.max=100;meter.value=f.score;meter.setAttribute('aria-label',headline.textContent);
  detail.textContent=Object.entries(f.metrics).map(([k,v])=>(map[k]||k)+' '+v+'%').join(' · ')+' · '+words[5];wrap.append(headline,meter,detail);box.append(wrap);
  }
@@ -527,7 +533,23 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
  box.append(section);
  }
  const note=document.createElement('small');note.className='sm-pattern-disclaimer';note.textContent=words[7];box.append(note);
- const lib=document.createElement('details'),summary=document.createElement('summary'),names=document.createElement('div');summary.textContent=words[9]+' · '+Object.keys(engine.catalog).length;names.className='sm-pattern-library';for(const id of Object.keys(engine.catalog)){const row=document.createElement('span');row.textContent=pname(id);row.title=pdesc(id);names.append(row)}lib.open=libraryOpen;lib.append(summary,names);box.append(lib);
+ const historyLabels=({ru:['Журнал паттернов','За текущий сеанс · деморынок','Нет обнаружений','Свечная модель','Геометрический кандидат','Пробой не подтверждён','Пробой вверх','Пробой вниз','Пробой подтверждён','Сходство','Относительный объём'],uk:['Журнал патернів','За поточний сеанс · деморинок','Немає виявлень','Свічкова модель','Геометричний кандидат','Пробій не підтверджено','Пробій угору','Пробій униз','Пробій підтверджено','Схожість','Відносний обсяг'],pl:['Dziennik formacji','Bieżąca sesja · rynek demo','Brak formacji','Formacja świecowa','Kandydat geometryczny','Wybicie niepotwierdzone','Wybicie w górę','Wybicie w dół','Wybicie potwierdzone','Podobieństwo','Wolumen względny'],ar:['سجل الأنماط','الجلسة الحالية · سوق تجريبي','لا نتائج','نمط شموع','نمط هندسي محتمل','اختراق غير مؤكد','اختراق صاعد','اختراق هابط','اختراق مؤكد','التشابه','الحجم النسبي'],en:['Pattern journal','Current session · demo market','No detections','Candlestick pattern','Geometry candidate','Breakout unconfirmed','Upward breakout','Downward breakout','Breakout confirmed','Similarity','Relative volume']})[patternLang()]||['Pattern journal','Current session · demo market','No detections','Candlestick pattern','Geometry candidate','Breakout unconfirmed','Upward breakout','Downward breakout','Breakout confirmed','Similarity','Relative volume'];
+ const history=document.createElement('details'),hs=document.createElement('summary'),hl=document.createElement('div'),hn=document.createElement('small');
+ const entries=patternHistory.filter(z=>z.intervalMs===ms).slice(0,150);
+ history.className='sm-pattern-history';hs.textContent=historyLabels[0]+' · '+entries.length;hn.textContent=historyLabels[1];hl.className='sm-history-list';
+ if(!entries.length)hl.textContent=historyLabels[2];
+ for(const z of entries){
+ const row=document.createElement('div'),title=document.createElement('strong'),meta=document.createElement('small'),status=document.createElement('small');
+ const match=list.find(p=>[ms,p.id,candles[p.start]?.time,candles[p.points.at(-1)?.i]?.time].join(':')===z.key);
+ row.className='sm-history-row';title.textContent=pname(z.id);
+ meta.textContent=new Date(z.formation).toLocaleString()+' · '+(ms/60000)+'m';
+ const state=z.kind==='candle'?historyLabels[3]:z.geometryOnly?historyLabels[4]:!z.confirmed?historyLabels[5]:z.breakout?.direction==='up'?historyLabels[6]:z.breakout?.direction==='down'?historyLabels[7]:historyLabels[8];
+ status.textContent=state+(z.fit?' · '+historyLabels[9]+' '+z.fit.score+'%':'')+(Number.isFinite(z.breakout?.volumeRatio)?' · '+historyLabels[10]+' '+z.breakout.volumeRatio.toFixed(2)+'×':'');if(z.confirmed)status.style.color='#83d9ac';
+ if(match){const button=document.createElement('button');button.type='button';button.textContent=title.textContent;button.addEventListener('click',()=>{selectedPattern=keyOf(match);draw()});row.append(button);}else row.append(title);
+ row.append(meta,status);hl.append(row);
+ }
+ history.open=historyOpen;history.append(hs,hn,hl);box.append(history);
+ const lib=document.createElement('details'),summary=document.createElement('summary'),names=document.createElement('div');lib.className='sm-pattern-catalog';summary.textContent=words[9]+' · '+Object.keys(engine.catalog).length;names.className='sm-pattern-library';for(const id of Object.keys(engine.catalog)){const row=document.createElement('span');row.textContent=pname(id);row.title=pdesc(id);names.append(row)}lib.open=libraryOpen;lib.append(summary,names);box.append(lib);
  }
  $('sm-pattern-enabled').addEventListener('change',()=>{selectedPattern="";draw()});
  $('sm-pattern-select').addEventListener('change',e=>{selectedPattern=e.target.value;draw()});
