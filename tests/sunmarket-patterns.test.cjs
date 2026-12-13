@@ -31,4 +31,24 @@ for(let k=0;k<200;k++){
  check(engine.scan(x,ms,x.at(-1).time+ms-1).every(p=>p.end<x.length-1),'open candle '+k);
  check(engine.scan(x,ms,now).every(p=>p.points.every(q=>Number.isFinite(q.p)&&Number.isInteger(q.i)&&q.i>=p.start&&q.i<=p.end)&&p.lines.every(l=>l.every(q=>Number.isFinite(q.p)&&Number.isInteger(q.i)&&q.i>=0&&q.i<x.length))),'finite geometry '+k);
 }
+
+// Deterministic double top/bottom and relative-volume boundary tests.
+const prices=[98,99,101,104,108,112,108,104,100,98,100,104,108,112,109,105,101,97,96,95,96,97];
+const fixture=(v=10)=>prices.map((p,i)=>({time:i*ms,o:p-.1,h:p+.2,l:p-.2,c:p,v}));
+const target=engine.scan(fixture(),ms,now).find(p=>p.id==='dt'&&p.confirmed);
+check(!!target,'double top confirmation');
+check(target.breakout.direction==='down','downward breakout');
+const get=x=>engine.scan(x,ms,now).find(p=>p.id==='dt'&&p.end===target.end);
+check(target.breakout.volumeRatio===1&&target.breakout.volumeStatus==='not-elevated','ordinary volume');
+for(const [v,expected] of [[14.99,'not-elevated'],[15,'elevated'],[20,'elevated'],[0,'not-elevated'],[-1,'unavailable'],[NaN,'unavailable']]){
+ const x=fixture();x[target.end].v=v;check(get(x).breakout.volumeStatus===expected,'volume threshold '+v);
+}
+const missing=fixture();delete missing[target.end].v;check(get(missing).breakout.volumeStatus==='unavailable','missing volume');
+check(get(fixture(0)).breakout.volumeRatio===null,'zero reference volume');
+const insufficient=fixture();for(let i=0;i<target.end-4;i++)delete insufficient[i].v;
+check(get(insufficient).breakout.volumeStatus==='unavailable','fewer than five samples');
+const mirror=fixture().map(c=>({...c,o:220-c.o,h:220-c.l,l:220-c.h,c:220-c.c}));
+check(engine.scan(mirror,ms,now).some(p=>p.id==='db'&&p.breakout?.direction==='up'),'upward breakout');
+check(engine.scan(fixture().slice(0,target.end),ms,now).filter(p=>p.id==='dt').every(p=>!p.confirmed&&p.breakout===null),'no future breakout');
+
 console.log('PASS: '+checks+' scanner integrity checks');
