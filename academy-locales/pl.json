@@ -1,834 +1,980 @@
 {
- "market": [
-  "Czym jest rynek?",
-  "Rynki łączą kupujących i sprzedających. Transakcja dochodzi do skutku, gdy ich warunki są zgodne. Akcje reprezentują własność, obligacje dług, a pary walutowe porównują dwie waluty. SP i MV w SunPoint Markets są wewnętrznymi jednostkami edukacyjnymi, nie aktywami pieniężnymi.",
-  "Notowanie 4 SP/MV oznacza 4 SP za MV. Zakup 3 MV kosztuje 12 SP przed opłatami.",
-  "Co oznacza 4 SP/MV?",
-  [
-   "4 SP za MV",
-   "4 MV za SP",
-   "Gwarantowany zwrot 4%"
-  ],
-  0,
-  "Notowanie wyraża cenę jednej jednostki bazowej w jednostkach kwotowanych."
- ],
- "orders": [
-  "Zlecenia i ich realizacja",
-  "Zlecenie rynkowe dąży do natychmiastowej realizacji po dostępnych cenach, ale cena nie jest gwarantowana. Zlecenie z limitem określa maksymalną cenę kupna lub minimalną cenę sprzedaży; realizacja nie jest gwarantowana. Zlecenie stop aktywuje się po osiągnięciu poziomu wyzwalającego, a realizacja zależy od jego rodzaju.",
-  "Limit kupna 10 nie pozwala kupić po 11, lecz przy 10 może nie być sprzedających.",
-  "Co ogranicza zlecenie kupna z limitem?",
-  [
-   "Czas realizacji",
-   "Maksymalną cenę kupna",
-   "Przyszły zysk"
-  ],
-  1,
-  "Limit określa dopuszczalną cenę, nie gwarantuje realizacji."
- ],
- "liquidity": [
-  "Płynność, spread i poślizg cenowy",
-  "Płynność oznacza możliwość wymiany aktywa bez znacznego wpływu na jego cenę. Bid to najlepsza dostępna oferta kupna, ask — sprzedaży. Spread to ask minus bid. Poślizg cenowy to różnica między oczekiwaną a rzeczywistą ceną realizacji.",
-  "Bid 9,90 i ask 10,10 oznaczają spread 0,20. Duże zlecenie może zostać zrealizowane po kilku cenach.",
-  "Jaki jest spread między 9,90 a 10,10?",
-  [
-   "0,20",
-   "20",
-   "10"
-  ],
-  0,
-  "Spread = ask − bid = 0,20."
- ],
- "ohlc": [
-  "Świece: OHLC",
-  "Świeca przedstawia cztery ceny w danym okresie: O — otwarcie, H — maksimum, L — minimum, C — zamknięcie. Korpus łączy otwarcie z zamknięciem, a knoty pokazują skrajne ceny. C powyżej O oznacza świecę wzrostową, poniżej O — spadkową. Kolory zależą od ustawień.",
-  "O=100, H=112, L=96, C=108: korpus 8, górny knot 4, dolny knot 4.",
-  "Która cena jest maksimum?",
-  [
-   "108",
-   "100",
-   "112"
-  ],
-  2,
-  "H to najwyższa cena w danym okresie."
- ],
- "timeframes": [
-  "Interwały i zamknięcie świecy",
-  "Interwał określa czas trwania świecy: 1m to minuta, 1h to godzina. Większe interwały agregują transakcje i ukrywają część mniejszych ruchów. Niezamknięta świeca może zmieniać kształt i nie stanowi ostatecznego potwierdzenia formacji. Brakujących transakcji nie należy zastępować fikcyjnymi cenami.",
-  "Świeca godzinowa może obejmować wiele różnych ruchów minutowych.",
-  "Co może zmienić się przed zamknięciem świecy?",
-  [
-   "Tylko jej nazwa",
-   "Maksimum, minimum i bieżące zamknięcie",
-   "Nic"
-  ],
-  1,
-  "Ostateczne H, L i C są nieznane do końca interwału."
- ],
- "trend": [
-  "Trend i struktura rynku",
-  "Trend wzrostowy często opisuje się jako coraz wyższe szczyty i dołki, a spadkowy jako coraz niższe. Konsolidacja nie ma trwałego kierunku. Trend zależy od skali obserwacji i nie musi się utrzymać.",
-  "Szczyty 105, 110, 115 i dołki 98, 103, 108 ilustrują strukturę wzrostową.",
-  "Co charakteryzuje strukturę wzrostową?",
-  [
-   "Niższe szczyty i dołki",
-   "Identyczne ceny",
-   "Wyższe szczyty i dołki"
-  ],
-  2,
-  "Sekwencja coraz wyższych ekstremów opisuje strukturę wzrostową."
- ],
- "levels": [
-  "Wsparcie i opór",
-  "Wsparcie to strefa, w której spadające ceny wcześniej napotkały popyt; opór to strefa, w której rosnące ceny napotkały podaż. Są to strefy obserwacji, a nie nieprzekraczalne bariery. Wybicia mogą być fałszywe. Zamiana ról po wybiciu jest możliwa, lecz niepewna.",
-  "Powtarzające się odbicia w okolicy 100 mogą wskazywać strefę wsparcia.",
-  "Czy wsparcie gwarantuje odwrócenie?",
-  [
-   "Tak, zawsze",
-   "Nie",
-   "Tylko przy zielonej świecy"
-  ],
-  1,
-  "Poziom jest obserwacją, nie gwarancją przyszłego ruchu."
- ],
- "volume": [
-  "Wolumen obrotu",
-  "Wolumen mierzy ilość wymienioną w danym okresie, a obrót — jej wartość. Wyższy wolumen może odzwierciedlać większą aktywność, ale sam nie określa kierunku ceny. Wolumen SP na naszym rynku demonstracyjnym odzwierciedla wewnętrzny obrót, a nie wolumen globalnych giełd.",
-  "Wolumen świecy 150 przy średniej 100 daje wolumen względny 1,5×.",
-  "Co oznacza wolumen względny 1,5×?",
-  [
-   "Cena musi wzrosnąć",
-   "Wolumen jest o 50% wyższy od średniej porównawczej",
-   "Stopa zwrotu wynosi 150%"
-  ],
-  1,
-  "150 / 100 = 1,5; jest to porównanie aktywności, nie przyszłych cen."
- ],
- "indicators": [
-  "Wskaźniki i ich ograniczenia",
-  "SMA i EMA wygładzają ceny; RSI mierzy względne momentum w skali od 0 do 100; MACD porównuje dwie EMA; ATR mierzy zmienność; wstęgi Bollingera pokazują zakres statystyczny. Wskaźniki wykorzystują dane historyczne i mogą być opóźnione. Przy zbyt małej liczbie świec obliczenia są niezdefiniowane.",
-  "RSI powyżej 70 tradycyjnie opisuje obszar wykupienia, ale silny trend może się w nim utrzymywać.",
-  "Co mierzy ATR?",
-  [
-   "Przyszły kierunek trendu",
-   "Wolumen transakcji",
-   "Zmienność"
-  ],
-  2,
-  "ATR mierzy średni rzeczywisty zakres, nie kierunek."
- ],
- "patterns": [
-  "Formacje i potwierdzenie",
-  "Formacja to powtarzający się kształt cen. Ważne są kontekst, interwał i kryteria potwierdzenia: kandydat geometryczny nie jest potwierdzonym wybiciem. Ocena podobieństwa opisuje kształt, nie prawdopodobieństwo sukcesu. Nawet potwierdzone wybicia mogą zawieść.",
-  "Podwójny szczyt może mieć dwa podobne wierzchołki, ale wybicie linii szyi nie jest potwierdzone do właściwego zamknięcia.",
-  "Co oznacza podobieństwo formacji 95%?",
-  [
-   "95% prawdopodobieństwa zysku",
-   "Wynik oceny kryteriów geometrycznych",
-   "Gwarantowane odwrócenie"
-  ],
-  1,
-  "Podobieństwo geometryczne nie jest statystycznym prawdopodobieństwem zwrotu."
- ],
- "returns": [
-  "Zmiany cen i koszty transakcji",
-  "Zmiana procentowa = (cena końcowa − cena początkowa) / cena początkowa × 100%. Wynik transakcji zależy również od ilości, opłat i poślizgu. Równe procentowo zyski i straty nie znoszą się wzajemnie.",
-  "100 rośnie o 20% do 120, następnie spada o 20% do 96: strata netto 4%.",
-  "Jaki jest wynik po +20% i −20%?",
-  [
-   "0%",
-   "−4%",
-   "+4%"
-  ],
-  1,
-  "1,20 × 0,80 = 0,96 wartości początkowej."
- ],
- "demo": [
-  "Rynki demonstracyjne i testowanie hipotez",
-  "Rynki demonstracyjne umożliwiają obserwację bez transakcji pieniężnych. Wyniki symulacji różnią się od realnych rynków pod względem płynności, uczestników, kosztów i realizacji. Testowanie hipotez wymaga wcześniej określonych reguł i danych niewykorzystanych do ich opracowania.",
-  "Obserwuj zmianę formacji przed i po zamknięciu świecy, a następnie porównaj ją z atlasem.",
-  "Co wykazuje udany wynik demonstracyjny?",
-  [
-   "Gwarantowany rzeczywisty zysk",
-   "Hipoteza jest zawsze prawdziwa",
-   "Tylko wynik danej obserwacji edukacyjnej"
-  ],
-  2,
-  "Symulacja wspiera naukę, ale nie dowodzi przyszłych zwrotów."
- ],
- "risk-budget": [
-  "Ryzyko i budżet strat",
-  "Ryzyko to możliwość niekorzystnego wyniku, w tym utraty całej pozycji. Budżet ryzyka określa planowaną stratę przed transakcją. Procent ryzyka jest parametrem edukacyjnym, nie uniwersalną regułą.",
-  "Przy hipotetycznym kapitale 10 000 i budżecie 0,5% planowana strata wynosi 50.",
-  "Ile wynosi budżet strat?",
-  [
-   "500",
-   "50",
-   "5"
-  ],
-  1,
-  "10 000 × 0,005 = 50."
- ],
- "risk-stop": [
-  "Stop-loss i unieważnienie hipotezy",
-  "Stop określa warunek wyjścia, gdy cena porusza się wbrew hipotezie. Zlecenie stop-market nie gwarantuje ceny wykonania; stop-limit może nie zostać zrealizowane. Luki cenowe i słaba płynność mogą zwiększyć straty.",
-  "Hipotetyczne wejście długie 100, stop 95: planowane ryzyko cenowe 5 na jednostkę przed kosztami.",
-  "Czy stop gwarantuje stratę dokładnie 5?",
-  [
-   "Tak",
-   "Tylko nocą",
-   "Nie"
-  ],
-  2,
-  "Rzeczywista cena wykonania może różnić się od poziomu stop."
- ],
- "risk-position": [
-  "Wielkość pozycji",
-  "Planowaną wielkość pozycji oblicza się, dzieląc budżet strat przez ryzyko jednostkowe wraz z szacowanymi kosztami. Hipotetyczny zakup bez dźwigni jest ograniczony dostępnym kapitałem. Zaokrąglenie w dół zmniejsza planowane ryzyko.",
-  "Budżet 50, wejście 100, stop 95, koszty 0: 50 / 5 = 10 jednostek.",
-  "Ile jednostek mieści się w tym przykładzie?",
-  [
-   "10",
-   "50",
-   "500"
-  ],
-  0,
-  "50 / (100 − 95) = 10."
- ],
- "risk-reward": [
-  "Ryzyko i potencjalny zysk (R)",
-  "R oznacza jednostkę początkowego planowanego ryzyka. Potencjalny zysk netto podzielony przez planowaną stratę porównuje odległości od celu i stopu z uwzględnieniem kosztów. Sam wskaźnik nie uwzględnia prawdopodobieństw wyników.",
-  "Wejście 100, stop 95, cel 110, bez kosztów: ryzyko 5, zysk 10, stosunek 2:1.",
-  "Jaki jest stosunek zysku do ryzyka?",
-  [
-   "1:2",
-   "2:1",
-   "10:1"
-  ],
-  1,
-  "10 / 5 = 2. Wysoki stosunek nie gwarantuje rentowności."
- ],
- "risk-expectancy": [
-  "Wartość oczekiwana",
-  "Wartość oczekiwana to średni wynik przy założonych prawdopodobieństwach i wielkościach wyników. W modelu dwóch wyników E = p × W − (1 − p) × L, gdzie W i L to wielkości średnich zysków i strat netto. Szacunki z próby mogą być niestabilne.",
-  "40% wygranych po 2R i 60% strat po 1R daje E = 0,2R przed dodatkowymi kosztami.",
-  "Jaka jest wartość oczekiwana w przykładzie?",
-  [
-   "−0,2R",
-   "0",
-   "0,2R"
-  ],
-  2,
-  "0,4 × 2 − 0,6 × 1 = 0,2R."
- ],
- "risk-drawdown": [
-  "Obsunięcie kapitału",
-  "Obsunięcie mierzy spadek od poprzedniego szczytu kapitału. Odbudowa wymaga większego procentowego wzrostu niż strata: przy obsunięciu d wymagany wzrost to d/(1−d).",
-  "Kapitał spada z 10 000 do 8 000: obsunięcie 20%; odbudowa wymaga wzrostu o 25%.",
-  "Jaki wzrost odrabia stratę 20%?",
-  [
-   "25%",
-   "20%",
-   "10%"
-  ],
-  0,
-  "2 000 / 8 000 = 25%."
- ],
- "risk-leverage": [
-  "Dźwignia i likwidacja",
-  "Dźwignia zwiększa ekspozycję rynkową względem kapitału własnego. Potęguje zyski i straty; wymogi depozytu zabezpieczającego mogą wymusić zamknięcie pozycji. Niektóre produkty mogą powodować straty przekraczające wpłacony kapitał.",
-  "Przy ekspozycji 5 000 i kapitale 1 000 spadek ceny o 10% oznacza stratę 500 przed kosztami.",
-  "Jaki procent kapitału zostaje utracony?",
-  [
-   "10%",
-   "50%",
-   "5%"
-  ],
-  1,
-  "500 / 1 000 = 50%. Uproszczony przykład nie jest modelem likwidacji."
- ],
- "risk-correlation": [
-  "Ryzyko łączne i korelacja",
-  "Wielu pozycji nie można ocenić wyłącznie przez ich liczbę. Aktywa mogą poruszać się razem, zwłaszcza w warunkach stresu. Indywidualne planowane straty można sumować jako scenariusz, ale nie jako gwarantowany limit.",
-  "Trzy pozycje z budżetami strat po 100 mogą jednocześnie stracić 300 lub więcej przy lukach.",
-  "Czy trzy różne aktywa gwarantują niezależne ryzyka?",
-  [
-   "Tak",
-   "Tylko przy niskich cenach",
-   "Nie"
-  ],
-  2,
-  "Korelacje się zmieniają, a wspólne czynniki mogą wpływać na wiele aktywów."
- ],
- "risk-streak": [
-  "Serie strat i ryzyko ruiny",
-  "Nawet dodatnia wartość oczekiwana może współistnieć z seriami strat. Przy stałym ułamku f bieżącego kapitału n równych proporcjonalnych strat pozostawia (1−f)^n kapitału początkowego. Model nie uwzględnia luk ani opłat.",
-  "Pięć hipotetycznych strat po 2% pozostawia 0,98⁵ ≈ 90,39% kapitału początkowego.",
-  "Ile w przybliżeniu pozostaje kapitału?",
-  [
-   "90,39%",
-   "98%",
-   "50%"
-  ],
-  0,
-  "0,98⁵ ≈ 0,9039."
- ],
- "risk-plan": [
-  "Plan ryzyka i scenariusze stresowe",
-  "Plan edukacyjny zapisuje hipotezę, dopuszczalną stratę, warunki wyjścia, szacowane koszty i niekorzystne scenariusze realizacji. Testy stresowe analizują większe niekorzystne ruchy, nie gwarantują bezpieczeństwa. Wyniki demonstracyjne nie przenoszą się automatycznie na realne transakcje.",
-  "Stop 95 przy wejściu 100 wykonuje się po 90 po luce: strata cenowa na jednostkę podwaja się.",
-  "Co pokazuje ten scenariusz?",
-  [
-   "Stop zawsze wykonuje się po 95",
-   "Rzeczywista strata może przekroczyć planowaną",
-   "Cena musi wrócić"
-  ],
-  1,
-  "100 − 90 = 10 zamiast planowanych 5."
- ],
- "capital-allocation": [
-  "Alokacja kapitału",
-  "Kapitał rozdziela się między aktywa, rezerwy gotówkowe i inne cele. Waga pozycji to jej wartość podzielona przez całkowitą wartość portfela. Alokacja zależy od horyzontu, zobowiązań i zdolności ponoszenia strat.",
-  "W hipotetycznym portfelu 10 000 jednostek pozycja 2 000 waży 20%.",
-  "Jaka jest waga pozycji?",
-  [
-   "2%",
-   "20%",
-   "50%"
-  ],
-  1,
-  "2 000 / 10 000 × 100 = 20%."
- ],
- "capital-diversification": [
-  "Dywersyfikacja i koncentracja",
-  "Dywersyfikacja rozkłada ekspozycję na różne źródła ryzyka. Wiele aktywów jednej branży nie musi zapewniać niezależności. Koncentracja zwiększa wpływ jednej pozycji; dywersyfikacja nie eliminuje strat.",
-  "Pięć aktywów zależnych od jednej firmy może nadal stanowić koncentrację.",
-  "Co ma znaczenie dla dywersyfikacji?",
-  [
-   "Tylko liczba nazw",
-   "Tylko ceny aktywów",
-   "Różne źródła ryzyka"
-  ],
-  2,
-  "Różne nazwy nie gwarantują niezależnych ryzyk."
- ],
- "capital-compound": [
-  "Procent składany",
-  "Reinwestowanie w każdym okresie zmienia podstawę kolejnego okresu. Przy stałej stopie r przez n okresów wynik to C × (1+r)^n. To scenariusz matematyczny, nie prognoza zwrotu; rzeczywiste stopy się zmieniają.",
-  "1 000 przy hipotetycznej stopie 10% na okres przez dwa okresy daje 1 210.",
-  "Jaka jest wartość końcowa?",
-  [
-   "1 200",
-   "1 210",
-   "2 000"
-  ],
-  1,
-  "1 000 × 1,1² = 1 210."
- ],
- "capital-return": [
-  "Stopa zwrotu portfela",
-  "Bez zewnętrznych wpłat i wypłat stopa zwrotu portfela za jeden okres to suma początkowych wag aktywów pomnożonych przez ich stopy zwrotu. Przepływy pieniężne wymagają innych metod pomiaru, takich jak TWR lub MWR.",
-  "60% portfela rośnie o 10%, a 40% spada o 5%: zwrot wynosi 4%.",
-  "Jaki jest zwrot w przykładzie?",
-  [
-   "4%",
-   "5%",
-   "15%"
-  ],
-  0,
-  "0,6 × 10% + 0,4 × (−5%) = 4%."
- ],
- "capital-rebalance": [
-  "Rebalansowanie",
-  "Zmiany cen zmieniają wagi portfela. Rebalansowanie przywraca wybraną alokację i może wiązać się z opłatami i kosztami podatkowymi. Docelowe wagi i częstotliwość nie są uniwersalne.",
-  "Aktywo A ma 70 ze 100 jednostek przy celu 60%. Pomijając koszty, trzeba przesunąć 10 jednostek.",
-  "Co oznacza rebalansowanie?",
-  [
-   "Gwarantowany zysk",
-   "Podwojenie każdej pozycji",
-   "Przywrócenie docelowych wag"
-  ],
-  2,
-  "Rebalansowanie przywraca alokację, nie gwarantuje zwrotu."
- ],
- "capital-inflation": [
-  "Nominalna i realna stopa zwrotu",
-  "Nominalna stopa zwrotu mierzy zmianę kwoty, realna — siłę nabywczą. Dokładny wzór to (1 + stopa nominalna) / (1 + inflacja) − 1.",
-  "Nominalny zwrot 8% przy inflacji 5% oznacza około 2,86% realnego wzrostu.",
-  "Jaka jest realna stopa zwrotu?",
-  [
-   "13%",
-   "Około 2,86%",
-   "8%"
-  ],
-  1,
-  "1,08 / 1,05 − 1 ≈ 0,02857."
- ],
- "capital-reserve": [
-  "Rezerwy i ochrona kapitału",
-  "Rezerwy pomagają realizować zobowiązania bez przymusowej sprzedaży aktywów w niekorzystnym momencie. Płynność, horyzont czasowy i potencjalne straty ocenia się osobno. Pieniądze na niezbędne wydatki i kapitał edukacyjny mają różne cele.",
-  "Przyszła płatność 1 000 przy dostępnych rezerwach 600 pozostawia lukę 400.",
-  "Co pokazuje przykład?",
-  [
-   "Lukę płynności 400",
-   "Gwarantowaną stratę 600",
-   "Zysk 1 000"
-  ],
-  0,
-  "1 000 − 600 = 400: niedobór płynności."
- ],
- "capital-benchmark": [
-  "Wyniki i benchmarki",
-  "Porównanie z odpowiednim benchmarkiem wymaga zgodnego okresu, waluty, kosztów i uwzględnienia różnic ryzyka. Bezwzględny zysk nie dowodzi efektywności kapitału. Oceny krótkookresowe są niewiarygodne.",
-  "Hipotetyczny portfel rośnie o 6%, benchmark o 4%: różnica 2 punkty procentowe przed korektą o ryzyko.",
-  "Jaka jest różnica?",
-  [
-   "2 punkty procentowe",
-   "50 punktów procentowych",
-   "10%"
-  ],
-  0,
-  "6% − 4% = 2 punkty procentowe."
- ],
- "psych-fomo": [
-  "FOMO — lęk przed przegapieniem okazji",
-  "FOMO pojawia się, gdy wzrost cen lub wyniki innych osób wywołują poczucie pilności. Emocjonalne decyzje mogą zastąpić wcześniej ustalone kryteria. Przegapiona okazja nie jest stratą.",
-  "Cena gwałtownie rośnie, lecz kryteria hipotezy edukacyjnej nie są spełnione. Sam wzrost jej nie potwierdza.",
-  "Czym jest przegapiona transakcja?",
-  [
-   "Nieuniknioną stratą",
-   "Niezrealizowaną okazją, a nie faktyczną stratą",
-   "Koniecznością natychmiastowego wejścia"
-  ],
-  1,
-  "Brak transakcji nie powoduje straty transakcyjnej."
- ],
- "psych-loss": [
-  "Awersja do strat",
-  "Awersja do strat to tendencja do silniejszego przeżywania strat niż porównywalnych zysków. Może utrudniać obiektywną ocenę nowych informacji. Sama cena wejścia nie determinuje przyszłej ceny.",
-  "Hipoteza edukacyjna została unieważniona, ale uczestnik chce zaczekać na poprzednią cenę wyłącznie dlatego, że nie chce przyznać się do błędu.",
-  "Jakie zniekształcenie poznawcze przedstawiono?",
-  [
-   "Dywersyfikację",
-   "Awersję do strat",
-   "Rebalansowanie"
-  ],
-  1,
-  "Niechęć do uznania straty może utrudniać ocenę hipotezy."
- ],
- "psych-revenge": [
-  "Handel odwetowy (revenge trading)",
-  "Handel odwetowy to impulsywna chęć natychmiastowego odrobienia straty kolejną transakcją. Poprzednie straty nie zwiększają prawdopodobieństwa kolejnej hipotezy. Przerwa i przegląd procesu mogą oddzielić emocje od oceny.",
-  "Po dwóch symulowanych stratach uczestnik zwiększa następną pozycję wyłącznie po to, by szybko odrobić straty.",
-  "Co napędza tę decyzję?",
-  [
-   "Nowe zweryfikowane informacje",
-   "Gwarantowana formacja",
-   "Chęć odrobienia strat"
-  ],
-  2,
-  "Same wcześniejsze straty nie potwierdzają nowej hipotezy."
- ],
- "psych-overconfidence": [
-  "Nadmierna pewność siebie i losowość",
-  "Seria wygranych może wywołać nadmierną pewność siebie. Mała próba nie pozwala wiarygodnie oddzielić umiejętności od przypadku. Sukces w trybie demo nie dowodzi przyszłej rentowności.",
-  "Trzy udane symulowane transakcje z rzędu nie dowodzą odporności strategii.",
-  "Co można ustalić na podstawie trzech wyników?",
-  [
-   "Tylko wynik tej małej próby",
-   "Gwarantowany sukces",
-   "Brak ryzyka"
-  ],
-  0,
-  "Ocena odporności wymaga więcej danych i testów."
- ],
- "psych-confirmation": [
-  "Efekt potwierdzenia",
-  "Efekt potwierdzenia to tendencja do poszukiwania i interpretowania dowodów na korzyść istniejącego przekonania. Obiektywna ocena obejmuje warunki, które mogłyby unieważnić hipotezę.",
-  "Wskazano możliwe odwrócenie, ale część danych mu przeczy. Ignorowanie tych danych czyni ocenę jednostronną.",
-  "Co pomaga sprawdzić hipotezę?",
-  [
-   "Szukanie wyłącznie potwierdzeń",
-   "Szukanie dowodów potwierdzających i sprzecznych",
-   "Ignorowanie sprzeczności"
-  ],
-  1,
-  "Dowody sprzeczne również są ważne dla oceny hipotezy."
- ],
- "psych-anchoring": [
-  "Efekt zakotwiczenia",
-  "Zakotwiczenie to nadmierne poleganie na pierwszej zaobserwowanej liczbie lub szacunku. Dawny szczyt, cena wejścia lub prognoza mogą stać się psychologicznym punktem odniesienia mimo zmiany warunków.",
-  "Aktywo kiedyś kosztowało 100. Obecna cena 50 nie oznacza automatycznie okazji.",
-  "Co dowodzi dawny szczyt?",
-  [
-   "Obowiązkowego powrotu ceny",
-   "Gwarantowanego niedowartościowania",
-   "Tylko faktu historycznego"
-  ],
-  2,
-  "Cena historyczna nie gwarantuje przyszłej wartości."
- ],
- "psych-recency": [
-  "Efekt świeżości",
-  "Efekt świeżości nadaje nadmierną wagę ostatnim zdarzeniom względem szerszych informacji. Kilka rosnących świec nie gwarantuje dalszego wzrostu. Liczą się skala i kontekst.",
-  "Po trzech zielonych świecach uczestnik uważa dalszy wzrost za nieunikniony.",
-  "Na czym polega błąd?",
-  [
-   "Na stosowaniu OHLC",
-   "Na przecenianiu ostatnich obserwacji",
-   "Na obliczaniu wolumenu"
-  ],
-  1,
-  "Krótka sekwencja nie gwarantuje następnego wyniku."
- ],
- "psych-herd": [
-  "Zachowania stadne i presja społeczna",
-  "Społeczny dowód słuszności może zachęcać do naśladowania innych bez niezależnej oceny. Popularność nie dowodzi prawdziwości. Należy odróżniać obserwacje, założenia i twierdzenia reklamowe.",
-  "Wiele osób na czacie obiecuje gwarantowane zyski. Liczba wiadomości nie jest dowodem rynkowym.",
-  "Co dowodzi popularność obietnicy?",
-  [
-   "Gwarantowanych zwrotów",
-   "Trafności prognozy",
-   "Tylko powszechności przekonania"
-  ],
-  2,
-  "Popularność i wiarygodność to różne pojęcia."
- ],
- "psych-overtrade": [
-  "Nadmierna aktywność transakcyjna i zmęczenie",
-  "Overtrading oznacza nadmierną aktywność względem wcześniej określonego procesu. Częste transakcje zwiększają łączne koszty, a zmęczenie może osłabić uwagę. Brak odpowiedniego scenariusza jest dopuszczalny.",
-  "Dziesięć dodatkowych transakcji z opłatą 2 jednostki każda tworzy 20 jednostek kosztów, bez innych wydatków.",
-  "Ile wynoszą dodatkowe opłaty?",
-  [
-   "20",
-   "2",
-   "200"
-  ],
-  0,
-  "10 × 2 = 20. Sama częstotliwość nie dowodzi jakości."
- ],
- "psych-process": [
-  "Dyscyplina i ocena procesu",
-  "Jakość decyzji i losowy wynik to różne rzeczy. Dobrze uzasadniona symulowana decyzja może zakończyć się stratą, a źle uzasadniona zyskiem. Przegląd procesu sprawdza przestrzeganie reguł, koszty i jakość danych.",
-  "Uczestnik narusza plan edukacyjny, ale osiąga zysk. Jeden wynik nie potwierdza procesu.",
-  "Co wykazuje zysk w tym przypadku?",
-  [
-   "Łamanie zasad zawsze pomaga",
-   "Zaobserwowany wynik, nie dowód jakości decyzji",
-   "Brak ryzyka"
-  ],
-  1,
-  "Pojedynczy wynik nie zastąpi oceny procesu."
- ],
- "fund-macro": [
-  "Makroekonomia i PKB",
-  "PKB mierzy wartość dóbr i usług finalnych wytworzonych w gospodarce w danym okresie. Realny PKB uwzględnia zmiany cen. Rynki reagują na odchylenia od oczekiwań, nie tylko na opublikowane liczby.",
-  "Realny PKB rośnie ze 100 do 103 hipotetycznych jednostek.",
-  "Ile wynosi realny wzrost?",
-  [
-   "3%",
-   "103%",
-   "0,3%"
-  ],
-  0,
-  "(103/100 − 1) × 100 = 3%."
- ],
- "fund-inflation": [
-  "Inflacja i indeksy cen",
-  "Inflacja oznacza wzrost ogólnego poziomu cen. Indeks cen konsumpcyjnych śledzi zmiany kosztu koszyka. Wolniejsza inflacja nie oznacza spadających cen.",
-  "Indeks rośnie ze 120 do 126 w ciągu roku.",
-  "Ile wynosi roczna inflacja?",
-  [
-   "6%",
-   "5%",
-   "26%"
-  ],
-  1,
-  "(126/120 − 1) × 100 = 5%."
- ],
- "fund-rates": [
-  "Stopy procentowe i banki centralne",
-  "Polityka pieniężna wpływa na koszt finansowania, popyt i wycenę aktywów. Przy pozostałych warunkach niezmienionych wyższa wymagana stopa zwrotu zmniejsza wartość bieżącą stałych przyszłych płatności. Reakcje rynku zależą także od oczekiwań.",
-  "Płatność 110 za rok zdyskontowana stopą 10% ma dziś wartość 100.",
-  "Co dzieje się z wartością bieżącą przy wzroście stopy dyskontowej?",
-  [
-   "Zawsze rośnie",
-   "Nie zmienia się",
-   "Spada przy innych warunkach niezmienionych"
-  ],
-  2,
-  "PV = przyszła płatność / (1 + stopa)."
- ],
- "fund-news": [
-  "Kalendarz ekonomiczny i oczekiwania",
-  "Publikacje dotyczące zatrudnienia, inflacji, PKB i decyzji banków centralnych mogą zmieniać oczekiwania. Ważne są okres odniesienia, czas publikacji, rewizje danych i odchylenia od konsensusu. Kierunek reakcji nie jest gwarantowany.",
-  "Oczekiwano inflacji 3%, a opublikowano 4%.",
-  "Ile wynosi odchylenie od oczekiwań?",
-  [
-   "1 punkt procentowy",
-   "4 punkty procentowe",
-   "7%"
-  ],
-  0,
-  "4% − 3% = 1 punkt procentowy."
- ],
- "fund-statements": [
-  "Trzy sprawozdania finansowe",
-  "Bilans przedstawia aktywa, zobowiązania i kapitał własny na określony dzień. Rachunek zysków i strat przedstawia przychody i koszty za okres. Rachunek przepływów pieniężnych pokazuje przepływy gotówki. Zysk i przepływy pieniężne różnią się.",
-  "Aktywa 500, zobowiązania 300.",
-  "Ile wynosi kapitał własny?",
-  [
-   "800",
-   "200",
-   "300"
-  ],
-  1,
-  "Aktywa minus zobowiązania = 200."
- ],
- "fund-margin": [
-  "Przychody, zysk i marże",
-  "Przychody odzwierciedlają wpływy z działalności sprzedażowej ujęte w rachunkowości; zysk netto jest wynikiem po ujętych kosztach i podatkach. Marża netto to zysk netto podzielony przez przychody. Porównania wymagają zgodnych okresów i zasad rachunkowości.",
-  "Przychody 1 000; zysk netto 80.",
-  "Ile wynosi marża netto?",
-  [
-   "80%",
-   "0,8%",
-   "8%"
-  ],
-  2,
-  "80 / 1 000 × 100 = 8%."
- ],
- "fund-cashflow": [
-  "Przepływy pieniężne i zadłużenie",
-  "Przepływy operacyjne odzwierciedlają środki z działalności operacyjnej. Uproszczone wolne przepływy pieniężne to przepływy operacyjne minus nakłady inwestycyjne. Analiza długu uwzględnia terminy zapadalności, stopy procentowe i zdolność obsługi zadłużenia.",
-  "Przepływy operacyjne 120; nakłady inwestycyjne 50.",
-  "Ile wynosi uproszczony FCF?",
-  [
-   "70",
-   "170",
-   "50"
-  ],
-  0,
-  "120 − 50 = 70."
- ],
- "fund-valuation": [
-  "Kapitalizacja rynkowa i P/E",
-  "Kapitalizacja giełdowa akcji to cena akcji pomnożona przez liczbę akcji w obrocie. P/E dzieli kapitalizację przez zysk za porównywalny okres przypadający akcjonariuszom zwykłym. Przy zysku niedodatnim P/E jest zwykle nieinformatywny. Niski P/E nie dowodzi niedowartościowania.",
-  "Cena 20, 100 akcji, roczny zysk 200.",
-  "Ile wynosi P/E?",
-  [
-   "2",
-   "10",
-   "100"
-  ],
-  1,
-  "20 × 100 / 200 = 10."
- ],
- "fund-dcf": [
-  "Dyskontowanie i wycena",
-  "DCF szacuje wartość bieżącą oczekiwanych przyszłych przepływów pieniężnych za pomocą stopy dyskontowej. Wynik jest wrażliwy na założenia dotyczące wzrostu, ryzyka i wartości rezydualnej. Nie wyznacza jedynej prawidłowej ceny rynkowej.",
-  "Hipotetyczna płatność 121 za dwa lata, roczna stopa dyskontowa 10%.",
-  "Ile wynosi wartość bieżąca?",
-  [
-   "121",
-   "110",
-   "100"
-  ],
-  2,
-  "121 / 1,1² = 100."
- ],
- "fund-tokenomics": [
-  "Tokenomika i podaż",
-  "Tokenomika bada emisję, dystrybucję, użyteczność, bodźce i odblokowania tokenów. Kapitalizacja w obiegu to cena × podaż w obiegu. FDV to hipotetyczna wycena pełnej podaży po bieżącej cenie, nie prognoza napływu pieniędzy. Wewnętrzne SP i MV nie są aktywami pieniężnymi.",
-  "Hipotetyczny token kosztuje 2, w obiegu jest 100, maksymalna podaż 500.",
-  "Ile wynosi kapitalizacja w obiegu?",
-  [
-   "200",
-   "1 000",
-   "500"
-  ],
-  0,
-  "2 × 100 = 200; FDV przy maksymalnej podaży = 1 000."
- ],
- "fund-dilution": [
-  "Rozwodnienie i odblokowania",
-  "Wzrost liczby jednostek może zmniejszyć udział dotychczasowego posiadacza bez dodatkowych zakupów. Odblokowanie nie musi oznaczać natychmiastowej sprzedaży, a zmiana podaży nie determinuje automatycznie ceny. Należy sprawdzać harmonogram i warunki emisji.",
-  "Posiadacz ma 10 jednostek ze 100. Wyemitowano kolejne 100, jego stan się nie zmienił.",
-  "Jaki jest nowy udział?",
-  [
-   "10%",
-   "5%",
-   "20%"
-  ],
-  1,
-  "10 / 200 × 100 = 5%."
- ],
- "fund-research": [
-  "Źródła i hipotezy fundamentalne",
-  "Źródła pierwotne obejmują raporty emitentów, oficjalne statystyki i dokumenty regulatorów. Sprawdzaj datę, okres sprawozdawczy, walutę, metodę, konflikty interesów i sprzeczne dowody. Analiza fundamentalna i techniczna to odrębne metody; żadna nie gwarantuje wyników.",
-  "Media społecznościowe obiecują wzrost zysków, ale raporty tego nie potwierdzają.",
-  "Co jest weryfikowalnym faktem?",
-  [
-   "Obietnica autora",
-   "Popularność wpisu",
-   "Opublikowane dane za określony okres"
-  ],
-  2,
-  "Dane pierwotne umożliwiają sprawdzanie twierdzeń; prognozy pozostają hipotezami."
- ],
- "crypto-ledger": [
-  "Kryptowaluty i blockchain",
-  "Kryptowaluta jest aktywem cyfrowym, którego zasady transferu określa protokół sieci. Blockchain to rejestr połączonych bloków zapisów, którego kopie mogą utrzymywać niezależne węzły. Nie wszystkie aktywa cyfrowe są zdecentralizowane.",
-  "Węzły weryfikują transfer według zasad sieci.",
-  "Czym jest blockchain?",
-  [
-   "Hasłem do giełdy",
-   "Połączonym rejestrem zapisów",
-   "Gwarancją wzrostu cen"
-  ],
-  1,
-  "Blockchain zapisuje informacje, a nie obiecane zwroty."
- ],
- "crypto-bitcoin": [
-  "Bitcoin, skróty kryptograficzne i potwierdzenia",
-  "Bitcoin używa skrótów kryptograficznych do łączenia bloków, a podpisów cyfrowych do autoryzacji wydawania środków. Węzły weryfikują zasady; górnicy tworzą bloki z dowodem pracy. Potwierdzenia zmniejszają ryzyko reorganizacji, lecz nie dają absolutnych gwarancji.",
-  "Transakcja włączona do bloku uzyskuje pierwsze potwierdzenie.",
-  "Co wykazuje podpis cyfrowy?",
-  [
-   "Autoryzację odpowiednim kluczem",
-   "Tożsamość paszportową",
-   "Gwarantowany zysk"
-  ],
-  0,
-  "Podpis dowodzi kontroli odpowiedniego klucza, nie tożsamości osobistej."
- ],
- "crypto-consensus": [
-  "Konsensus: Proof of Work i Proof of Stake",
-  "PoW wykorzystuje pracę obliczeniową; PoS wykorzystuje stawkę ekonomiczną walidatorów i zasady protokołu. Różnią się zasobami, zagrożeniami i ostatecznością transakcji. Staking może wiązać się z blokadą środków, zmianami cen i karami.",
-  "Bitcoin używa PoW; Ethereum używa PoS.",
-  "Co oznacza PoS?",
-  [
-   "Gwarantowane odsetki",
-   "Dowód pracy",
-   "Dowód stawki (Proof of Stake)"
-  ],
-  2,
-  "Proof of Stake wykorzystuje stawkę ekonomiczną i reguły konsensusu."
- ],
- "crypto-coins": [
-  "Monety, tokeny i inteligentne kontrakty",
-  "Natywna moneta należy do protokołu sieci. Token może być emitowany przez inteligentny kontrakt w istniejącej sieci. Inteligentne kontrakty są programami z regułami wykonania; błędy kodu i uprawnienia administratorów tworzą ryzyka.",
-  "ETH to natywne aktywo Ethereum; ERC-20 to standard tokenów zamiennych.",
-  "Czym jest inteligentny kontrakt?",
-  [
-   "Programem z regułami wykonania",
-   "Lokatą bankową",
-   "Ubezpieczeniem od strat"
-  ],
-  0,
-  "Kod wykonuje reguły, ale nie gwarantuje ich bezpieczeństwa."
- ],
- "crypto-wallet": [
-  "Portfel, adres i klucz prywatny",
-  "Portfel zarządza kluczami, zamiast przechowywać monety jako pliki. Adres publiczny służy do odbioru środków; klucz prywatny autoryzuje podpisy. Fraza odzyskiwania może odtworzyć klucze w wielu portfelach. Nigdy jej nie udostępniaj.",
-  "Rzekomy pracownik pomocy technicznej prosi o frazę odzyskiwania. To niebezpieczne.",
-  "Czego nie wolno udostępniać nawet pomocy technicznej?",
-  [
-   "Publicznego adresu odbiorczego",
-   "Klucza prywatnego lub frazy odzyskiwania",
-   "Nazwy sieci"
-  ],
-  1,
-  "Osoba posiadająca sekretne klucze może kontrolować środki."
- ],
- "crypto-custody": [
-  "Przechowywanie powiernicze i samodzielne",
-  "Przy samodzielnym przechowywaniu użytkownik odpowiada za klucze i kopie zapasowe. U powiernika kluczami zarządza pośrednik, co dodaje ryzyko włamania, niewypłacalności lub blokady. Portfele sprzętowe ograniczają niektóre zagrożenia, ale nie zapobiegają wszystkim błędom.",
-  "Saldo na giełdzie nie oznacza kontroli jej kluczy prywatnych.",
-  "Jakie dodatkowe ryzyko tworzy przechowywanie powiernicze?",
-  [
-   "Gwarantowany zwrot środków",
-   "Brak ryzyka",
-   "Ryzyko pośrednika"
-  ],
-  2,
-  "Dostęp zależy od pośrednika."
- ],
- "crypto-transfer": [
-  "Sieci, opłaty i transfery",
-  "Ten sam ticker może istnieć w różnych sieciach. Adres, sieć, aktywo, a czasem memo/tag muszą odpowiadać danym odbiorcy. Opłaty zależą od zasad protokołu i przeciążenia sieci. Błędne transfery często są nieodwracalne.",
-  "Identyczne nazwy tokenów nie oznaczają zgodnych sieci.",
-  "Co należy sprawdzić przed transferem?",
-  [
-   "Tylko cenę",
-   "Sieć, adres, aktywo i wymagane dane",
-   "Tylko logo"
-  ],
-  1,
-  "Wszystkie dane transferu muszą być zgodne; błędy mogą być nieodwracalne."
- ],
- "crypto-stable": [
-  "Stablecoiny i utrata powiązania kursu",
-  "Stablecoin dąży do utrzymania ceny względem wartości odniesienia. Mechanizmy obejmują rezerwy, zabezpieczenia i zasady algorytmiczne. Możliwe są utrata powiązania kursu, problemy z wykupem, płynnością i kontrahentem.",
-  "Hipotetyczny token z celem 1 jest notowany po 0,90.",
-  "Co się wydarzyło?",
-  [
-   "Odchylenie o 10% od wartości odniesienia",
-   "Gwarantowany dochód 10%",
-   "Cena nie może się zmienić"
-  ],
-  0,
-  "Cena odchyliła się o 10%; powiązanie nie jest gwarancją."
- ],
- "crypto-exchange": [
-  "CEX, DEX i rynki spot",
-  "Scentralizowana giełda (CEX) zwykle zarządza kontami i zleceniami. Zdecentralizowana giełda (DEX) korzysta z protokołu i inteligentnych kontraktów. Spot oznacza wymianę samego aktywa, w odróżnieniu od instrumentów pochodnych. Koszty, płynność i ryzyka się różnią.",
-  "Wymiana w DEX może odbywać się przez pulę płynności.",
-  "Co wyróżnia DEX?",
-  [
-   "Zawsze zerowe opłaty",
-   "Zawsze gwarantowana cena",
-   "Realizacja przez zdecentralizowany protokół"
-  ],
-  2,
-  "DEX wykorzystuje protokół; ryzyka realizacji i kodu pozostają."
- ],
- "crypto-defi": [
-  "DeFi, pule i dochodowość",
-  "DeFi obejmuje aplikacje finansowe oparte na blockchainie, takie jak wymiany i pożyczki. Dostawcy płynności są narażeni na zmiany składu puli, ryzyko kontraktu i straty względem zwykłego trzymania aktywów. APY to roczny szacunek dochodowości z kapitalizacją, nie gwarantowana stopa.",
-  "Reklamowane wysokie APY może zależeć od tymczasowych zachęt.",
-  "Co oznacza wysokie APY?",
-  [
-   "Gwarantowane wypłaty",
-   "Szacowaną roczną dochodowość przy określonych założeniach",
-   "Brak ryzyka"
-  ],
-  1,
-  "Szacunki zależą od stóp i warunków; rzeczywiste wyniki mogą się różnić."
- ],
- "crypto-explorer": [
-  "Eksploratory bloków i przejrzystość",
-  "Eksploratory pokazują dostępne zapisy sieci, w tym transakcje, bloki, statusy i adresy. Skrót transakcji jest identyfikatorem, nie tajnym kluczem. Sieci publiczne są często pseudonimowe, ale aktywność adresów może być powiązana z osobami. Eksplorator nie dowodzi wiarygodności projektu.",
-  "Skrót pozwala znaleźć transakcję w odpowiedniej sieci.",
-  "Co umożliwia skrót transakcji?",
-  [
-   "Znalezienie dostępnych danych transakcji",
-   "Ujawnienie klucza prywatnego",
-   "Przewidzenie przyszłych cen"
-  ],
-  0,
-  "Skrót identyfikuje zapis, nie tajny klucz."
- ],
- "crypto-security": [
-  "Oszustwa i bezpieczeństwo cyfrowe",
-  "Typowe zagrożenia to phishing, fałszywe aplikacje, obietnice gwarantowanych zwrotów, fałszywa pomoc techniczna i niebezpieczne uprawnienia inteligentnych kontraktów. Weryfikuj oficjalne źródła, nigdy nie wpisuj tajnej frazy na nieznanych stronach i unikaj podpisywania niezrozumiałych transakcji. Nauka w akademii nie wymaga realnego portfela ani wpłaty.",
-  "Nieznana strona obiecuje podwojenie środków po podłączeniu portfela.",
-  "Co jest sygnałem ostrzegawczym?",
-  [
-   "Tekst edukacyjny",
-   "Brak obowiązkowej wpłaty",
-   "Gwarantowane podwojenie na nieznanej stronie"
-  ],
-  2,
-  "Gwarantowane zwroty i żądania dostępu do portfela to poważne sygnały ostrzegawcze."
- ]
+ "lessons": {
+  "market": [
+   "Czym jest rynek?",
+   "Rynki łączą kupujących i sprzedających. Transakcja dochodzi do skutku, gdy ich warunki są zgodne. Akcje reprezentują własność, obligacje dług, a pary walutowe porównują dwie waluty. SP i MV w SunPoint Markets są wewnętrznymi jednostkami edukacyjnymi, nie aktywami pieniężnymi.",
+   "Notowanie 4 SP/MV oznacza 4 SP za MV. Zakup 3 MV kosztuje 12 SP przed opłatami.",
+   "Co oznacza 4 SP/MV?",
+   [
+    "4 SP za MV",
+    "4 MV za SP",
+    "Gwarantowany zwrot 4%"
+   ],
+   0,
+   "Notowanie wyraża cenę jednej jednostki bazowej w jednostkach kwotowanych."
+  ],
+  "orders": [
+   "Zlecenia i ich realizacja",
+   "Zlecenie rynkowe dąży do natychmiastowej realizacji po dostępnych cenach, ale cena nie jest gwarantowana. Zlecenie z limitem określa maksymalną cenę kupna lub minimalną cenę sprzedaży; realizacja nie jest gwarantowana. Zlecenie stop aktywuje się po osiągnięciu poziomu wyzwalającego, a realizacja zależy od jego rodzaju.",
+   "Limit kupna 10 nie pozwala kupić po 11, lecz przy 10 może nie być sprzedających.",
+   "Co ogranicza zlecenie kupna z limitem?",
+   [
+    "Czas realizacji",
+    "Maksymalną cenę kupna",
+    "Przyszły zysk"
+   ],
+   1,
+   "Limit określa dopuszczalną cenę, nie gwarantuje realizacji."
+  ],
+  "liquidity": [
+   "Płynność, spread i poślizg cenowy",
+   "Płynność oznacza możliwość wymiany aktywa bez znacznego wpływu na jego cenę. Bid to najlepsza dostępna oferta kupna, ask — sprzedaży. Spread to ask minus bid. Poślizg cenowy to różnica między oczekiwaną a rzeczywistą ceną realizacji.",
+   "Bid 9,90 i ask 10,10 oznaczają spread 0,20. Duże zlecenie może zostać zrealizowane po kilku cenach.",
+   "Jaki jest spread między 9,90 a 10,10?",
+   [
+    "0,20",
+    "20",
+    "10"
+   ],
+   0,
+   "Spread = ask − bid = 0,20."
+  ],
+  "ohlc": [
+   "Świece: OHLC",
+   "Świeca przedstawia cztery ceny w danym okresie: O — otwarcie, H — maksimum, L — minimum, C — zamknięcie. Korpus łączy otwarcie z zamknięciem, a knoty pokazują skrajne ceny. C powyżej O oznacza świecę wzrostową, poniżej O — spadkową. Kolory zależą od ustawień.",
+   "O=100, H=112, L=96, C=108: korpus 8, górny knot 4, dolny knot 4.",
+   "Która cena jest maksimum?",
+   [
+    "108",
+    "100",
+    "112"
+   ],
+   2,
+   "H to najwyższa cena w danym okresie."
+  ],
+  "timeframes": [
+   "Interwały i zamknięcie świecy",
+   "Interwał określa czas trwania świecy: 1m to minuta, 1h to godzina. Większe interwały agregują transakcje i ukrywają część mniejszych ruchów. Niezamknięta świeca może zmieniać kształt i nie stanowi ostatecznego potwierdzenia formacji. Brakujących transakcji nie należy zastępować fikcyjnymi cenami.",
+   "Świeca godzinowa może obejmować wiele różnych ruchów minutowych.",
+   "Co może zmienić się przed zamknięciem świecy?",
+   [
+    "Tylko jej nazwa",
+    "Maksimum, minimum i bieżące zamknięcie",
+    "Nic"
+   ],
+   1,
+   "Ostateczne H, L i C są nieznane do końca interwału."
+  ],
+  "trend": [
+   "Trend i struktura rynku",
+   "Trend wzrostowy często opisuje się jako coraz wyższe szczyty i dołki, a spadkowy jako coraz niższe. Konsolidacja nie ma trwałego kierunku. Trend zależy od skali obserwacji i nie musi się utrzymać.",
+   "Szczyty 105, 110, 115 i dołki 98, 103, 108 ilustrują strukturę wzrostową.",
+   "Co charakteryzuje strukturę wzrostową?",
+   [
+    "Niższe szczyty i dołki",
+    "Identyczne ceny",
+    "Wyższe szczyty i dołki"
+   ],
+   2,
+   "Sekwencja coraz wyższych ekstremów opisuje strukturę wzrostową."
+  ],
+  "levels": [
+   "Wsparcie i opór",
+   "Wsparcie to strefa, w której spadające ceny wcześniej napotkały popyt; opór to strefa, w której rosnące ceny napotkały podaż. Są to strefy obserwacji, a nie nieprzekraczalne bariery. Wybicia mogą być fałszywe. Zamiana ról po wybiciu jest możliwa, lecz niepewna.",
+   "Powtarzające się odbicia w okolicy 100 mogą wskazywać strefę wsparcia.",
+   "Czy wsparcie gwarantuje odwrócenie?",
+   [
+    "Tak, zawsze",
+    "Nie",
+    "Tylko przy zielonej świecy"
+   ],
+   1,
+   "Poziom jest obserwacją, nie gwarancją przyszłego ruchu."
+  ],
+  "volume": [
+   "Wolumen obrotu",
+   "Wolumen mierzy ilość wymienioną w danym okresie, a obrót — jej wartość. Wyższy wolumen może odzwierciedlać większą aktywność, ale sam nie określa kierunku ceny. Wolumen SP na naszym rynku demonstracyjnym odzwierciedla wewnętrzny obrót, a nie wolumen globalnych giełd.",
+   "Wolumen świecy 150 przy średniej 100 daje wolumen względny 1,5×.",
+   "Co oznacza wolumen względny 1,5×?",
+   [
+    "Cena musi wzrosnąć",
+    "Wolumen jest o 50% wyższy od średniej porównawczej",
+    "Stopa zwrotu wynosi 150%"
+   ],
+   1,
+   "150 / 100 = 1,5; jest to porównanie aktywności, nie przyszłych cen."
+  ],
+  "indicators": [
+   "Wskaźniki i ich ograniczenia",
+   "SMA i EMA wygładzają ceny; RSI mierzy względne momentum w skali od 0 do 100; MACD porównuje dwie EMA; ATR mierzy zmienność; wstęgi Bollingera pokazują zakres statystyczny. Wskaźniki wykorzystują dane historyczne i mogą być opóźnione. Przy zbyt małej liczbie świec obliczenia są niezdefiniowane.",
+   "RSI powyżej 70 tradycyjnie opisuje obszar wykupienia, ale silny trend może się w nim utrzymywać.",
+   "Co mierzy ATR?",
+   [
+    "Przyszły kierunek trendu",
+    "Wolumen transakcji",
+    "Zmienność"
+   ],
+   2,
+   "ATR mierzy średni rzeczywisty zakres, nie kierunek."
+  ],
+  "patterns": [
+   "Formacje i potwierdzenie",
+   "Formacja to powtarzający się kształt cen. Ważne są kontekst, interwał i kryteria potwierdzenia: kandydat geometryczny nie jest potwierdzonym wybiciem. Ocena podobieństwa opisuje kształt, nie prawdopodobieństwo sukcesu. Nawet potwierdzone wybicia mogą zawieść.",
+   "Podwójny szczyt może mieć dwa podobne wierzchołki, ale wybicie linii szyi nie jest potwierdzone do właściwego zamknięcia.",
+   "Co oznacza podobieństwo formacji 95%?",
+   [
+    "95% prawdopodobieństwa zysku",
+    "Wynik oceny kryteriów geometrycznych",
+    "Gwarantowane odwrócenie"
+   ],
+   1,
+   "Podobieństwo geometryczne nie jest statystycznym prawdopodobieństwem zwrotu."
+  ],
+  "returns": [
+   "Zmiany cen i koszty transakcji",
+   "Zmiana procentowa = (cena końcowa − cena początkowa) / cena początkowa × 100%. Wynik transakcji zależy również od ilości, opłat i poślizgu. Równe procentowo zyski i straty nie znoszą się wzajemnie.",
+   "100 rośnie o 20% do 120, następnie spada o 20% do 96: strata netto 4%.",
+   "Jaki jest wynik po +20% i −20%?",
+   [
+    "0%",
+    "−4%",
+    "+4%"
+   ],
+   1,
+   "1,20 × 0,80 = 0,96 wartości początkowej."
+  ],
+  "demo": [
+   "Rynki demonstracyjne i testowanie hipotez",
+   "Rynki demonstracyjne umożliwiają obserwację bez transakcji pieniężnych. Wyniki symulacji różnią się od realnych rynków pod względem płynności, uczestników, kosztów i realizacji. Testowanie hipotez wymaga wcześniej określonych reguł i danych niewykorzystanych do ich opracowania.",
+   "Obserwuj zmianę formacji przed i po zamknięciu świecy, a następnie porównaj ją z atlasem.",
+   "Co wykazuje udany wynik demonstracyjny?",
+   [
+    "Gwarantowany rzeczywisty zysk",
+    "Hipoteza jest zawsze prawdziwa",
+    "Tylko wynik danej obserwacji edukacyjnej"
+   ],
+   2,
+   "Symulacja wspiera naukę, ale nie dowodzi przyszłych zwrotów."
+  ],
+  "risk-budget": [
+   "Ryzyko i budżet strat",
+   "Ryzyko to możliwość niekorzystnego wyniku, w tym utraty całej pozycji. Budżet ryzyka określa planowaną stratę przed transakcją. Procent ryzyka jest parametrem edukacyjnym, nie uniwersalną regułą.",
+   "Przy hipotetycznym kapitale 10 000 i budżecie 0,5% planowana strata wynosi 50.",
+   "Ile wynosi budżet strat?",
+   [
+    "500",
+    "50",
+    "5"
+   ],
+   1,
+   "10 000 × 0,005 = 50."
+  ],
+  "risk-stop": [
+   "Stop-loss i unieważnienie hipotezy",
+   "Stop określa warunek wyjścia, gdy cena porusza się wbrew hipotezie. Zlecenie stop-market nie gwarantuje ceny wykonania; stop-limit może nie zostać zrealizowane. Luki cenowe i słaba płynność mogą zwiększyć straty.",
+   "Hipotetyczne wejście długie 100, stop 95: planowane ryzyko cenowe 5 na jednostkę przed kosztami.",
+   "Czy stop gwarantuje stratę dokładnie 5?",
+   [
+    "Tak",
+    "Tylko nocą",
+    "Nie"
+   ],
+   2,
+   "Rzeczywista cena wykonania może różnić się od poziomu stop."
+  ],
+  "risk-position": [
+   "Wielkość pozycji",
+   "Planowaną wielkość pozycji oblicza się, dzieląc budżet strat przez ryzyko jednostkowe wraz z szacowanymi kosztami. Hipotetyczny zakup bez dźwigni jest ograniczony dostępnym kapitałem. Zaokrąglenie w dół zmniejsza planowane ryzyko.",
+   "Budżet 50, wejście 100, stop 95, koszty 0: 50 / 5 = 10 jednostek.",
+   "Ile jednostek mieści się w tym przykładzie?",
+   [
+    "10",
+    "50",
+    "500"
+   ],
+   0,
+   "50 / (100 − 95) = 10."
+  ],
+  "risk-reward": [
+   "Ryzyko i potencjalny zysk (R)",
+   "R oznacza jednostkę początkowego planowanego ryzyka. Potencjalny zysk netto podzielony przez planowaną stratę porównuje odległości od celu i stopu z uwzględnieniem kosztów. Sam wskaźnik nie uwzględnia prawdopodobieństw wyników.",
+   "Wejście 100, stop 95, cel 110, bez kosztów: ryzyko 5, zysk 10, stosunek 2:1.",
+   "Jaki jest stosunek zysku do ryzyka?",
+   [
+    "1:2",
+    "2:1",
+    "10:1"
+   ],
+   1,
+   "10 / 5 = 2. Wysoki stosunek nie gwarantuje rentowności."
+  ],
+  "risk-expectancy": [
+   "Wartość oczekiwana",
+   "Wartość oczekiwana to średni wynik przy założonych prawdopodobieństwach i wielkościach wyników. W modelu dwóch wyników E = p × W − (1 − p) × L, gdzie W i L to wielkości średnich zysków i strat netto. Szacunki z próby mogą być niestabilne.",
+   "40% wygranych po 2R i 60% strat po 1R daje E = 0,2R przed dodatkowymi kosztami.",
+   "Jaka jest wartość oczekiwana w przykładzie?",
+   [
+    "−0,2R",
+    "0",
+    "0,2R"
+   ],
+   2,
+   "0,4 × 2 − 0,6 × 1 = 0,2R."
+  ],
+  "risk-drawdown": [
+   "Obsunięcie kapitału",
+   "Obsunięcie mierzy spadek od poprzedniego szczytu kapitału. Odbudowa wymaga większego procentowego wzrostu niż strata: przy obsunięciu d wymagany wzrost to d/(1−d).",
+   "Kapitał spada z 10 000 do 8 000: obsunięcie 20%; odbudowa wymaga wzrostu o 25%.",
+   "Jaki wzrost odrabia stratę 20%?",
+   [
+    "25%",
+    "20%",
+    "10%"
+   ],
+   0,
+   "2 000 / 8 000 = 25%."
+  ],
+  "risk-leverage": [
+   "Dźwignia i likwidacja",
+   "Dźwignia zwiększa ekspozycję rynkową względem kapitału własnego. Potęguje zyski i straty; wymogi depozytu zabezpieczającego mogą wymusić zamknięcie pozycji. Niektóre produkty mogą powodować straty przekraczające wpłacony kapitał.",
+   "Przy ekspozycji 5 000 i kapitale 1 000 spadek ceny o 10% oznacza stratę 500 przed kosztami.",
+   "Jaki procent kapitału zostaje utracony?",
+   [
+    "10%",
+    "50%",
+    "5%"
+   ],
+   1,
+   "500 / 1 000 = 50%. Uproszczony przykład nie jest modelem likwidacji."
+  ],
+  "risk-correlation": [
+   "Ryzyko łączne i korelacja",
+   "Wielu pozycji nie można ocenić wyłącznie przez ich liczbę. Aktywa mogą poruszać się razem, zwłaszcza w warunkach stresu. Indywidualne planowane straty można sumować jako scenariusz, ale nie jako gwarantowany limit.",
+   "Trzy pozycje z budżetami strat po 100 mogą jednocześnie stracić 300 lub więcej przy lukach.",
+   "Czy trzy różne aktywa gwarantują niezależne ryzyka?",
+   [
+    "Tak",
+    "Tylko przy niskich cenach",
+    "Nie"
+   ],
+   2,
+   "Korelacje się zmieniają, a wspólne czynniki mogą wpływać na wiele aktywów."
+  ],
+  "risk-streak": [
+   "Serie strat i ryzyko ruiny",
+   "Nawet dodatnia wartość oczekiwana może współistnieć z seriami strat. Przy stałym ułamku f bieżącego kapitału n równych proporcjonalnych strat pozostawia (1−f)^n kapitału początkowego. Model nie uwzględnia luk ani opłat.",
+   "Pięć hipotetycznych strat po 2% pozostawia 0,98⁵ ≈ 90,39% kapitału początkowego.",
+   "Ile w przybliżeniu pozostaje kapitału?",
+   [
+    "90,39%",
+    "98%",
+    "50%"
+   ],
+   0,
+   "0,98⁵ ≈ 0,9039."
+  ],
+  "risk-plan": [
+   "Plan ryzyka i scenariusze stresowe",
+   "Plan edukacyjny zapisuje hipotezę, dopuszczalną stratę, warunki wyjścia, szacowane koszty i niekorzystne scenariusze realizacji. Testy stresowe analizują większe niekorzystne ruchy, nie gwarantują bezpieczeństwa. Wyniki demonstracyjne nie przenoszą się automatycznie na realne transakcje.",
+   "Stop 95 przy wejściu 100 wykonuje się po 90 po luce: strata cenowa na jednostkę podwaja się.",
+   "Co pokazuje ten scenariusz?",
+   [
+    "Stop zawsze wykonuje się po 95",
+    "Rzeczywista strata może przekroczyć planowaną",
+    "Cena musi wrócić"
+   ],
+   1,
+   "100 − 90 = 10 zamiast planowanych 5."
+  ],
+  "capital-allocation": [
+   "Alokacja kapitału",
+   "Kapitał rozdziela się między aktywa, rezerwy gotówkowe i inne cele. Waga pozycji to jej wartość podzielona przez całkowitą wartość portfela. Alokacja zależy od horyzontu, zobowiązań i zdolności ponoszenia strat.",
+   "W hipotetycznym portfelu 10 000 jednostek pozycja 2 000 waży 20%.",
+   "Jaka jest waga pozycji?",
+   [
+    "2%",
+    "20%",
+    "50%"
+   ],
+   1,
+   "2 000 / 10 000 × 100 = 20%."
+  ],
+  "capital-diversification": [
+   "Dywersyfikacja i koncentracja",
+   "Dywersyfikacja rozkłada ekspozycję na różne źródła ryzyka. Wiele aktywów jednej branży nie musi zapewniać niezależności. Koncentracja zwiększa wpływ jednej pozycji; dywersyfikacja nie eliminuje strat.",
+   "Pięć aktywów zależnych od jednej firmy może nadal stanowić koncentrację.",
+   "Co ma znaczenie dla dywersyfikacji?",
+   [
+    "Tylko liczba nazw",
+    "Tylko ceny aktywów",
+    "Różne źródła ryzyka"
+   ],
+   2,
+   "Różne nazwy nie gwarantują niezależnych ryzyk."
+  ],
+  "capital-compound": [
+   "Procent składany",
+   "Reinwestowanie w każdym okresie zmienia podstawę kolejnego okresu. Przy stałej stopie r przez n okresów wynik to C × (1+r)^n. To scenariusz matematyczny, nie prognoza zwrotu; rzeczywiste stopy się zmieniają.",
+   "1 000 przy hipotetycznej stopie 10% na okres przez dwa okresy daje 1 210.",
+   "Jaka jest wartość końcowa?",
+   [
+    "1 200",
+    "1 210",
+    "2 000"
+   ],
+   1,
+   "1 000 × 1,1² = 1 210."
+  ],
+  "capital-return": [
+   "Stopa zwrotu portfela",
+   "Bez zewnętrznych wpłat i wypłat stopa zwrotu portfela za jeden okres to suma początkowych wag aktywów pomnożonych przez ich stopy zwrotu. Przepływy pieniężne wymagają innych metod pomiaru, takich jak TWR lub MWR.",
+   "60% portfela rośnie o 10%, a 40% spada o 5%: zwrot wynosi 4%.",
+   "Jaki jest zwrot w przykładzie?",
+   [
+    "4%",
+    "5%",
+    "15%"
+   ],
+   0,
+   "0,6 × 10% + 0,4 × (−5%) = 4%."
+  ],
+  "capital-rebalance": [
+   "Rebalansowanie",
+   "Zmiany cen zmieniają wagi portfela. Rebalansowanie przywraca wybraną alokację i może wiązać się z opłatami i kosztami podatkowymi. Docelowe wagi i częstotliwość nie są uniwersalne.",
+   "Aktywo A ma 70 ze 100 jednostek przy celu 60%. Pomijając koszty, trzeba przesunąć 10 jednostek.",
+   "Co oznacza rebalansowanie?",
+   [
+    "Gwarantowany zysk",
+    "Podwojenie każdej pozycji",
+    "Przywrócenie docelowych wag"
+   ],
+   2,
+   "Rebalansowanie przywraca alokację, nie gwarantuje zwrotu."
+  ],
+  "capital-inflation": [
+   "Nominalna i realna stopa zwrotu",
+   "Nominalna stopa zwrotu mierzy zmianę kwoty, realna — siłę nabywczą. Dokładny wzór to (1 + stopa nominalna) / (1 + inflacja) − 1.",
+   "Nominalny zwrot 8% przy inflacji 5% oznacza około 2,86% realnego wzrostu.",
+   "Jaka jest realna stopa zwrotu?",
+   [
+    "13%",
+    "Około 2,86%",
+    "8%"
+   ],
+   1,
+   "1,08 / 1,05 − 1 ≈ 0,02857."
+  ],
+  "capital-reserve": [
+   "Rezerwy i ochrona kapitału",
+   "Rezerwy pomagają realizować zobowiązania bez przymusowej sprzedaży aktywów w niekorzystnym momencie. Płynność, horyzont czasowy i potencjalne straty ocenia się osobno. Pieniądze na niezbędne wydatki i kapitał edukacyjny mają różne cele.",
+   "Przyszła płatność 1 000 przy dostępnych rezerwach 600 pozostawia lukę 400.",
+   "Co pokazuje przykład?",
+   [
+    "Lukę płynności 400",
+    "Gwarantowaną stratę 600",
+    "Zysk 1 000"
+   ],
+   0,
+   "1 000 − 600 = 400: niedobór płynności."
+  ],
+  "capital-benchmark": [
+   "Wyniki i benchmarki",
+   "Porównanie z odpowiednim benchmarkiem wymaga zgodnego okresu, waluty, kosztów i uwzględnienia różnic ryzyka. Bezwzględny zysk nie dowodzi efektywności kapitału. Oceny krótkookresowe są niewiarygodne.",
+   "Hipotetyczny portfel rośnie o 6%, benchmark o 4%: różnica 2 punkty procentowe przed korektą o ryzyko.",
+   "Jaka jest różnica?",
+   [
+    "2 punkty procentowe",
+    "50 punktów procentowych",
+    "10%"
+   ],
+   0,
+   "6% − 4% = 2 punkty procentowe."
+  ],
+  "psych-fomo": [
+   "FOMO — lęk przed przegapieniem okazji",
+   "FOMO pojawia się, gdy wzrost cen lub wyniki innych osób wywołują poczucie pilności. Emocjonalne decyzje mogą zastąpić wcześniej ustalone kryteria. Przegapiona okazja nie jest stratą.",
+   "Cena gwałtownie rośnie, lecz kryteria hipotezy edukacyjnej nie są spełnione. Sam wzrost jej nie potwierdza.",
+   "Czym jest przegapiona transakcja?",
+   [
+    "Nieuniknioną stratą",
+    "Niezrealizowaną okazją, a nie faktyczną stratą",
+    "Koniecznością natychmiastowego wejścia"
+   ],
+   1,
+   "Brak transakcji nie powoduje straty transakcyjnej."
+  ],
+  "psych-loss": [
+   "Awersja do strat",
+   "Awersja do strat to tendencja do silniejszego przeżywania strat niż porównywalnych zysków. Może utrudniać obiektywną ocenę nowych informacji. Sama cena wejścia nie determinuje przyszłej ceny.",
+   "Hipoteza edukacyjna została unieważniona, ale uczestnik chce zaczekać na poprzednią cenę wyłącznie dlatego, że nie chce przyznać się do błędu.",
+   "Jakie zniekształcenie poznawcze przedstawiono?",
+   [
+    "Dywersyfikację",
+    "Awersję do strat",
+    "Rebalansowanie"
+   ],
+   1,
+   "Niechęć do uznania straty może utrudniać ocenę hipotezy."
+  ],
+  "psych-revenge": [
+   "Handel odwetowy (revenge trading)",
+   "Handel odwetowy to impulsywna chęć natychmiastowego odrobienia straty kolejną transakcją. Poprzednie straty nie zwiększają prawdopodobieństwa kolejnej hipotezy. Przerwa i przegląd procesu mogą oddzielić emocje od oceny.",
+   "Po dwóch symulowanych stratach uczestnik zwiększa następną pozycję wyłącznie po to, by szybko odrobić straty.",
+   "Co napędza tę decyzję?",
+   [
+    "Nowe zweryfikowane informacje",
+    "Gwarantowana formacja",
+    "Chęć odrobienia strat"
+   ],
+   2,
+   "Same wcześniejsze straty nie potwierdzają nowej hipotezy."
+  ],
+  "psych-overconfidence": [
+   "Nadmierna pewność siebie i losowość",
+   "Seria wygranych może wywołać nadmierną pewność siebie. Mała próba nie pozwala wiarygodnie oddzielić umiejętności od przypadku. Sukces w trybie demo nie dowodzi przyszłej rentowności.",
+   "Trzy udane symulowane transakcje z rzędu nie dowodzą odporności strategii.",
+   "Co można ustalić na podstawie trzech wyników?",
+   [
+    "Tylko wynik tej małej próby",
+    "Gwarantowany sukces",
+    "Brak ryzyka"
+   ],
+   0,
+   "Ocena odporności wymaga więcej danych i testów."
+  ],
+  "psych-confirmation": [
+   "Efekt potwierdzenia",
+   "Efekt potwierdzenia to tendencja do poszukiwania i interpretowania dowodów na korzyść istniejącego przekonania. Obiektywna ocena obejmuje warunki, które mogłyby unieważnić hipotezę.",
+   "Wskazano możliwe odwrócenie, ale część danych mu przeczy. Ignorowanie tych danych czyni ocenę jednostronną.",
+   "Co pomaga sprawdzić hipotezę?",
+   [
+    "Szukanie wyłącznie potwierdzeń",
+    "Szukanie dowodów potwierdzających i sprzecznych",
+    "Ignorowanie sprzeczności"
+   ],
+   1,
+   "Dowody sprzeczne również są ważne dla oceny hipotezy."
+  ],
+  "psych-anchoring": [
+   "Efekt zakotwiczenia",
+   "Zakotwiczenie to nadmierne poleganie na pierwszej zaobserwowanej liczbie lub szacunku. Dawny szczyt, cena wejścia lub prognoza mogą stać się psychologicznym punktem odniesienia mimo zmiany warunków.",
+   "Aktywo kiedyś kosztowało 100. Obecna cena 50 nie oznacza automatycznie okazji.",
+   "Co dowodzi dawny szczyt?",
+   [
+    "Obowiązkowego powrotu ceny",
+    "Gwarantowanego niedowartościowania",
+    "Tylko faktu historycznego"
+   ],
+   2,
+   "Cena historyczna nie gwarantuje przyszłej wartości."
+  ],
+  "psych-recency": [
+   "Efekt świeżości",
+   "Efekt świeżości nadaje nadmierną wagę ostatnim zdarzeniom względem szerszych informacji. Kilka rosnących świec nie gwarantuje dalszego wzrostu. Liczą się skala i kontekst.",
+   "Po trzech zielonych świecach uczestnik uważa dalszy wzrost za nieunikniony.",
+   "Na czym polega błąd?",
+   [
+    "Na stosowaniu OHLC",
+    "Na przecenianiu ostatnich obserwacji",
+    "Na obliczaniu wolumenu"
+   ],
+   1,
+   "Krótka sekwencja nie gwarantuje następnego wyniku."
+  ],
+  "psych-herd": [
+   "Zachowania stadne i presja społeczna",
+   "Społeczny dowód słuszności może zachęcać do naśladowania innych bez niezależnej oceny. Popularność nie dowodzi prawdziwości. Należy odróżniać obserwacje, założenia i twierdzenia reklamowe.",
+   "Wiele osób na czacie obiecuje gwarantowane zyski. Liczba wiadomości nie jest dowodem rynkowym.",
+   "Co dowodzi popularność obietnicy?",
+   [
+    "Gwarantowanych zwrotów",
+    "Trafności prognozy",
+    "Tylko powszechności przekonania"
+   ],
+   2,
+   "Popularność i wiarygodność to różne pojęcia."
+  ],
+  "psych-overtrade": [
+   "Nadmierna aktywność transakcyjna i zmęczenie",
+   "Overtrading oznacza nadmierną aktywność względem wcześniej określonego procesu. Częste transakcje zwiększają łączne koszty, a zmęczenie może osłabić uwagę. Brak odpowiedniego scenariusza jest dopuszczalny.",
+   "Dziesięć dodatkowych transakcji z opłatą 2 jednostki każda tworzy 20 jednostek kosztów, bez innych wydatków.",
+   "Ile wynoszą dodatkowe opłaty?",
+   [
+    "20",
+    "2",
+    "200"
+   ],
+   0,
+   "10 × 2 = 20. Sama częstotliwość nie dowodzi jakości."
+  ],
+  "psych-process": [
+   "Dyscyplina i ocena procesu",
+   "Jakość decyzji i losowy wynik to różne rzeczy. Dobrze uzasadniona symulowana decyzja może zakończyć się stratą, a źle uzasadniona zyskiem. Przegląd procesu sprawdza przestrzeganie reguł, koszty i jakość danych.",
+   "Uczestnik narusza plan edukacyjny, ale osiąga zysk. Jeden wynik nie potwierdza procesu.",
+   "Co wykazuje zysk w tym przypadku?",
+   [
+    "Łamanie zasad zawsze pomaga",
+    "Zaobserwowany wynik, nie dowód jakości decyzji",
+    "Brak ryzyka"
+   ],
+   1,
+   "Pojedynczy wynik nie zastąpi oceny procesu."
+  ],
+  "fund-macro": [
+   "Makroekonomia i PKB",
+   "PKB mierzy wartość dóbr i usług finalnych wytworzonych w gospodarce w danym okresie. Realny PKB uwzględnia zmiany cen. Rynki reagują na odchylenia od oczekiwań, nie tylko na opublikowane liczby.",
+   "Realny PKB rośnie ze 100 do 103 hipotetycznych jednostek.",
+   "Ile wynosi realny wzrost?",
+   [
+    "3%",
+    "103%",
+    "0,3%"
+   ],
+   0,
+   "(103/100 − 1) × 100 = 3%."
+  ],
+  "fund-inflation": [
+   "Inflacja i indeksy cen",
+   "Inflacja oznacza wzrost ogólnego poziomu cen. Indeks cen konsumpcyjnych śledzi zmiany kosztu koszyka. Wolniejsza inflacja nie oznacza spadających cen.",
+   "Indeks rośnie ze 120 do 126 w ciągu roku.",
+   "Ile wynosi roczna inflacja?",
+   [
+    "6%",
+    "5%",
+    "26%"
+   ],
+   1,
+   "(126/120 − 1) × 100 = 5%."
+  ],
+  "fund-rates": [
+   "Stopy procentowe i banki centralne",
+   "Polityka pieniężna wpływa na koszt finansowania, popyt i wycenę aktywów. Przy pozostałych warunkach niezmienionych wyższa wymagana stopa zwrotu zmniejsza wartość bieżącą stałych przyszłych płatności. Reakcje rynku zależą także od oczekiwań.",
+   "Płatność 110 za rok zdyskontowana stopą 10% ma dziś wartość 100.",
+   "Co dzieje się z wartością bieżącą przy wzroście stopy dyskontowej?",
+   [
+    "Zawsze rośnie",
+    "Nie zmienia się",
+    "Spada przy innych warunkach niezmienionych"
+   ],
+   2,
+   "PV = przyszła płatność / (1 + stopa)."
+  ],
+  "fund-news": [
+   "Kalendarz ekonomiczny i oczekiwania",
+   "Publikacje dotyczące zatrudnienia, inflacji, PKB i decyzji banków centralnych mogą zmieniać oczekiwania. Ważne są okres odniesienia, czas publikacji, rewizje danych i odchylenia od konsensusu. Kierunek reakcji nie jest gwarantowany.",
+   "Oczekiwano inflacji 3%, a opublikowano 4%.",
+   "Ile wynosi odchylenie od oczekiwań?",
+   [
+    "1 punkt procentowy",
+    "4 punkty procentowe",
+    "7%"
+   ],
+   0,
+   "4% − 3% = 1 punkt procentowy."
+  ],
+  "fund-statements": [
+   "Trzy sprawozdania finansowe",
+   "Bilans przedstawia aktywa, zobowiązania i kapitał własny na określony dzień. Rachunek zysków i strat przedstawia przychody i koszty za okres. Rachunek przepływów pieniężnych pokazuje przepływy gotówki. Zysk i przepływy pieniężne różnią się.",
+   "Aktywa 500, zobowiązania 300.",
+   "Ile wynosi kapitał własny?",
+   [
+    "800",
+    "200",
+    "300"
+   ],
+   1,
+   "Aktywa minus zobowiązania = 200."
+  ],
+  "fund-margin": [
+   "Przychody, zysk i marże",
+   "Przychody odzwierciedlają wpływy z działalności sprzedażowej ujęte w rachunkowości; zysk netto jest wynikiem po ujętych kosztach i podatkach. Marża netto to zysk netto podzielony przez przychody. Porównania wymagają zgodnych okresów i zasad rachunkowości.",
+   "Przychody 1 000; zysk netto 80.",
+   "Ile wynosi marża netto?",
+   [
+    "80%",
+    "0,8%",
+    "8%"
+   ],
+   2,
+   "80 / 1 000 × 100 = 8%."
+  ],
+  "fund-cashflow": [
+   "Przepływy pieniężne i zadłużenie",
+   "Przepływy operacyjne odzwierciedlają środki z działalności operacyjnej. Uproszczone wolne przepływy pieniężne to przepływy operacyjne minus nakłady inwestycyjne. Analiza długu uwzględnia terminy zapadalności, stopy procentowe i zdolność obsługi zadłużenia.",
+   "Przepływy operacyjne 120; nakłady inwestycyjne 50.",
+   "Ile wynosi uproszczony FCF?",
+   [
+    "70",
+    "170",
+    "50"
+   ],
+   0,
+   "120 − 50 = 70."
+  ],
+  "fund-valuation": [
+   "Kapitalizacja rynkowa i P/E",
+   "Kapitalizacja giełdowa akcji to cena akcji pomnożona przez liczbę akcji w obrocie. P/E dzieli kapitalizację przez zysk za porównywalny okres przypadający akcjonariuszom zwykłym. Przy zysku niedodatnim P/E jest zwykle nieinformatywny. Niski P/E nie dowodzi niedowartościowania.",
+   "Cena 20, 100 akcji, roczny zysk 200.",
+   "Ile wynosi P/E?",
+   [
+    "2",
+    "10",
+    "100"
+   ],
+   1,
+   "20 × 100 / 200 = 10."
+  ],
+  "fund-dcf": [
+   "Dyskontowanie i wycena",
+   "DCF szacuje wartość bieżącą oczekiwanych przyszłych przepływów pieniężnych za pomocą stopy dyskontowej. Wynik jest wrażliwy na założenia dotyczące wzrostu, ryzyka i wartości rezydualnej. Nie wyznacza jedynej prawidłowej ceny rynkowej.",
+   "Hipotetyczna płatność 121 za dwa lata, roczna stopa dyskontowa 10%.",
+   "Ile wynosi wartość bieżąca?",
+   [
+    "121",
+    "110",
+    "100"
+   ],
+   2,
+   "121 / 1,1² = 100."
+  ],
+  "fund-tokenomics": [
+   "Tokenomika i podaż",
+   "Tokenomika bada emisję, dystrybucję, użyteczność, bodźce i odblokowania tokenów. Kapitalizacja w obiegu to cena × podaż w obiegu. FDV to hipotetyczna wycena pełnej podaży po bieżącej cenie, nie prognoza napływu pieniędzy. Wewnętrzne SP i MV nie są aktywami pieniężnymi.",
+   "Hipotetyczny token kosztuje 2, w obiegu jest 100, maksymalna podaż 500.",
+   "Ile wynosi kapitalizacja w obiegu?",
+   [
+    "200",
+    "1 000",
+    "500"
+   ],
+   0,
+   "2 × 100 = 200; FDV przy maksymalnej podaży = 1 000."
+  ],
+  "fund-dilution": [
+   "Rozwodnienie i odblokowania",
+   "Wzrost liczby jednostek może zmniejszyć udział dotychczasowego posiadacza bez dodatkowych zakupów. Odblokowanie nie musi oznaczać natychmiastowej sprzedaży, a zmiana podaży nie determinuje automatycznie ceny. Należy sprawdzać harmonogram i warunki emisji.",
+   "Posiadacz ma 10 jednostek ze 100. Wyemitowano kolejne 100, jego stan się nie zmienił.",
+   "Jaki jest nowy udział?",
+   [
+    "10%",
+    "5%",
+    "20%"
+   ],
+   1,
+   "10 / 200 × 100 = 5%."
+  ],
+  "fund-research": [
+   "Źródła i hipotezy fundamentalne",
+   "Źródła pierwotne obejmują raporty emitentów, oficjalne statystyki i dokumenty regulatorów. Sprawdzaj datę, okres sprawozdawczy, walutę, metodę, konflikty interesów i sprzeczne dowody. Analiza fundamentalna i techniczna to odrębne metody; żadna nie gwarantuje wyników.",
+   "Media społecznościowe obiecują wzrost zysków, ale raporty tego nie potwierdzają.",
+   "Co jest weryfikowalnym faktem?",
+   [
+    "Obietnica autora",
+    "Popularność wpisu",
+    "Opublikowane dane za określony okres"
+   ],
+   2,
+   "Dane pierwotne umożliwiają sprawdzanie twierdzeń; prognozy pozostają hipotezami."
+  ],
+  "crypto-ledger": [
+   "Kryptowaluty i blockchain",
+   "Kryptowaluta jest aktywem cyfrowym, którego zasady transferu określa protokół sieci. Blockchain to rejestr połączonych bloków zapisów, którego kopie mogą utrzymywać niezależne węzły. Nie wszystkie aktywa cyfrowe są zdecentralizowane.",
+   "Węzły weryfikują transfer według zasad sieci.",
+   "Czym jest blockchain?",
+   [
+    "Hasłem do giełdy",
+    "Połączonym rejestrem zapisów",
+    "Gwarancją wzrostu cen"
+   ],
+   1,
+   "Blockchain zapisuje informacje, a nie obiecane zwroty."
+  ],
+  "crypto-bitcoin": [
+   "Bitcoin, skróty kryptograficzne i potwierdzenia",
+   "Bitcoin używa skrótów kryptograficznych do łączenia bloków, a podpisów cyfrowych do autoryzacji wydawania środków. Węzły weryfikują zasady; górnicy tworzą bloki z dowodem pracy. Potwierdzenia zmniejszają ryzyko reorganizacji, lecz nie dają absolutnych gwarancji.",
+   "Transakcja włączona do bloku uzyskuje pierwsze potwierdzenie.",
+   "Co wykazuje podpis cyfrowy?",
+   [
+    "Autoryzację odpowiednim kluczem",
+    "Tożsamość paszportową",
+    "Gwarantowany zysk"
+   ],
+   0,
+   "Podpis dowodzi kontroli odpowiedniego klucza, nie tożsamości osobistej."
+  ],
+  "crypto-consensus": [
+   "Konsensus: Proof of Work i Proof of Stake",
+   "PoW wykorzystuje pracę obliczeniową; PoS wykorzystuje stawkę ekonomiczną walidatorów i zasady protokołu. Różnią się zasobami, zagrożeniami i ostatecznością transakcji. Staking może wiązać się z blokadą środków, zmianami cen i karami.",
+   "Bitcoin używa PoW; Ethereum używa PoS.",
+   "Co oznacza PoS?",
+   [
+    "Gwarantowane odsetki",
+    "Dowód pracy",
+    "Dowód stawki (Proof of Stake)"
+   ],
+   2,
+   "Proof of Stake wykorzystuje stawkę ekonomiczną i reguły konsensusu."
+  ],
+  "crypto-coins": [
+   "Monety, tokeny i inteligentne kontrakty",
+   "Natywna moneta należy do protokołu sieci. Token może być emitowany przez inteligentny kontrakt w istniejącej sieci. Inteligentne kontrakty są programami z regułami wykonania; błędy kodu i uprawnienia administratorów tworzą ryzyka.",
+   "ETH to natywne aktywo Ethereum; ERC-20 to standard tokenów zamiennych.",
+   "Czym jest inteligentny kontrakt?",
+   [
+    "Programem z regułami wykonania",
+    "Lokatą bankową",
+    "Ubezpieczeniem od strat"
+   ],
+   0,
+   "Kod wykonuje reguły, ale nie gwarantuje ich bezpieczeństwa."
+  ],
+  "crypto-wallet": [
+   "Portfel, adres i klucz prywatny",
+   "Portfel zarządza kluczami, zamiast przechowywać monety jako pliki. Adres publiczny służy do odbioru środków; klucz prywatny autoryzuje podpisy. Fraza odzyskiwania może odtworzyć klucze w wielu portfelach. Nigdy jej nie udostępniaj.",
+   "Rzekomy pracownik pomocy technicznej prosi o frazę odzyskiwania. To niebezpieczne.",
+   "Czego nie wolno udostępniać nawet pomocy technicznej?",
+   [
+    "Publicznego adresu odbiorczego",
+    "Klucza prywatnego lub frazy odzyskiwania",
+    "Nazwy sieci"
+   ],
+   1,
+   "Osoba posiadająca sekretne klucze może kontrolować środki."
+  ],
+  "crypto-custody": [
+   "Przechowywanie powiernicze i samodzielne",
+   "Przy samodzielnym przechowywaniu użytkownik odpowiada za klucze i kopie zapasowe. U powiernika kluczami zarządza pośrednik, co dodaje ryzyko włamania, niewypłacalności lub blokady. Portfele sprzętowe ograniczają niektóre zagrożenia, ale nie zapobiegają wszystkim błędom.",
+   "Saldo na giełdzie nie oznacza kontroli jej kluczy prywatnych.",
+   "Jakie dodatkowe ryzyko tworzy przechowywanie powiernicze?",
+   [
+    "Gwarantowany zwrot środków",
+    "Brak ryzyka",
+    "Ryzyko pośrednika"
+   ],
+   2,
+   "Dostęp zależy od pośrednika."
+  ],
+  "crypto-transfer": [
+   "Sieci, opłaty i transfery",
+   "Ten sam ticker może istnieć w różnych sieciach. Adres, sieć, aktywo, a czasem memo/tag muszą odpowiadać danym odbiorcy. Opłaty zależą od zasad protokołu i przeciążenia sieci. Błędne transfery często są nieodwracalne.",
+   "Identyczne nazwy tokenów nie oznaczają zgodnych sieci.",
+   "Co należy sprawdzić przed transferem?",
+   [
+    "Tylko cenę",
+    "Sieć, adres, aktywo i wymagane dane",
+    "Tylko logo"
+   ],
+   1,
+   "Wszystkie dane transferu muszą być zgodne; błędy mogą być nieodwracalne."
+  ],
+  "crypto-stable": [
+   "Stablecoiny i utrata powiązania kursu",
+   "Stablecoin dąży do utrzymania ceny względem wartości odniesienia. Mechanizmy obejmują rezerwy, zabezpieczenia i zasady algorytmiczne. Możliwe są utrata powiązania kursu, problemy z wykupem, płynnością i kontrahentem.",
+   "Hipotetyczny token z celem 1 jest notowany po 0,90.",
+   "Co się wydarzyło?",
+   [
+    "Odchylenie o 10% od wartości odniesienia",
+    "Gwarantowany dochód 10%",
+    "Cena nie może się zmienić"
+   ],
+   0,
+   "Cena odchyliła się o 10%; powiązanie nie jest gwarancją."
+  ],
+  "crypto-exchange": [
+   "CEX, DEX i rynki spot",
+   "Scentralizowana giełda (CEX) zwykle zarządza kontami i zleceniami. Zdecentralizowana giełda (DEX) korzysta z protokołu i inteligentnych kontraktów. Spot oznacza wymianę samego aktywa, w odróżnieniu od instrumentów pochodnych. Koszty, płynność i ryzyka się różnią.",
+   "Wymiana w DEX może odbywać się przez pulę płynności.",
+   "Co wyróżnia DEX?",
+   [
+    "Zawsze zerowe opłaty",
+    "Zawsze gwarantowana cena",
+    "Realizacja przez zdecentralizowany protokół"
+   ],
+   2,
+   "DEX wykorzystuje protokół; ryzyka realizacji i kodu pozostają."
+  ],
+  "crypto-defi": [
+   "DeFi, pule i dochodowość",
+   "DeFi obejmuje aplikacje finansowe oparte na blockchainie, takie jak wymiany i pożyczki. Dostawcy płynności są narażeni na zmiany składu puli, ryzyko kontraktu i straty względem zwykłego trzymania aktywów. APY to roczny szacunek dochodowości z kapitalizacją, nie gwarantowana stopa.",
+   "Reklamowane wysokie APY może zależeć od tymczasowych zachęt.",
+   "Co oznacza wysokie APY?",
+   [
+    "Gwarantowane wypłaty",
+    "Szacowaną roczną dochodowość przy określonych założeniach",
+    "Brak ryzyka"
+   ],
+   1,
+   "Szacunki zależą od stóp i warunków; rzeczywiste wyniki mogą się różnić."
+  ],
+  "crypto-explorer": [
+   "Eksploratory bloków i przejrzystość",
+   "Eksploratory pokazują dostępne zapisy sieci, w tym transakcje, bloki, statusy i adresy. Skrót transakcji jest identyfikatorem, nie tajnym kluczem. Sieci publiczne są często pseudonimowe, ale aktywność adresów może być powiązana z osobami. Eksplorator nie dowodzi wiarygodności projektu.",
+   "Skrót pozwala znaleźć transakcję w odpowiedniej sieci.",
+   "Co umożliwia skrót transakcji?",
+   [
+    "Znalezienie dostępnych danych transakcji",
+    "Ujawnienie klucza prywatnego",
+    "Przewidzenie przyszłych cen"
+   ],
+   0,
+   "Skrót identyfikuje zapis, nie tajny klucz."
+  ],
+  "crypto-security": [
+   "Oszustwa i bezpieczeństwo cyfrowe",
+   "Typowe zagrożenia to phishing, fałszywe aplikacje, obietnice gwarantowanych zwrotów, fałszywa pomoc techniczna i niebezpieczne uprawnienia inteligentnych kontraktów. Weryfikuj oficjalne źródła, nigdy nie wpisuj tajnej frazy na nieznanych stronach i unikaj podpisywania niezrozumiałych transakcji. Nauka w akademii nie wymaga realnego portfela ani wpłaty.",
+   "Nieznana strona obiecuje podwojenie środków po podłączeniu portfela.",
+   "Co jest sygnałem ostrzegawczym?",
+   [
+    "Tekst edukacyjny",
+    "Brak obowiązkowej wpłaty",
+    "Gwarantowane podwojenie na nieznanej stronie"
+   ],
+   2,
+   "Gwarantowane zwroty i żądania dostępu do portfela to poważne sygnały ostrzegawcze."
+  ]
+ },
+ "ui": {
+  "ui": [
+   "Light of the Sun Crypto Academy",
+   "Moduł 2 · Podstawy rynków finansowych",
+   "Bezpłatny kurs wprowadzający · 12 lekcji",
+   "Ukończono",
+   "Lekcja",
+   "Przykład",
+   "Sprawdź swoją wiedzę",
+   "Poprawnie!",
+   "Spróbuj ponownie.",
+   "Wstecz",
+   "Dalej",
+   "Wszystkie lekcje ukończone!",
+   "Postępy są zapisywane na koncie. Punkty SP nie są przyznawane.",
+   "Kurs dostępny po polsku."
+  ],
+  "extra": [
+   "Moduł edukacyjny",
+   "Moduł 3 · Zarządzanie ryzykiem",
+   "Bezpłatny kurs",
+   "Kalkulator edukacyjny · zakup bez dźwigni",
+   "Hipotetyczny kapitał",
+   "Budżet ryzyka, %",
+   "Cena wejścia",
+   "Stop",
+   "Cel",
+   "Koszt wejścia na jednostkę",
+   "Koszt wyjścia na jednostkę",
+   "Budżet strat",
+   "Całe jednostki",
+   "Planowana strata",
+   "Potencjalny wynik",
+   "Zysk / ryzyko",
+   "Zaangażowany kapitał",
+   "Wprowadź prawidłowe wartości: stop poniżej wejścia, cel powyżej wejścia.",
+   "Obliczenia hipotetyczne: stop nie gwarantuje ceny realizacji. Nie jest to rekomendacja transakcji.",
+   "Obsunięcie, %",
+   "Wzrost potrzebny do odbudowy",
+   "Obsunięcie musi wynosić od 0 do mniej niż 100%."
+  ],
+  "capitalWords": [
+   "Moduł 4 · Zarządzanie kapitałem",
+   "Otwórz kurs",
+   "Zamknij kurs",
+   "Procent składany · scenariusz hipotetyczny",
+   "Kapitał początkowy",
+   "Stopa na okres, %",
+   "Liczba okresów",
+   "Wartość końcowa",
+   "Zmiana kapitału",
+   "Nominalna stopa zwrotu, %",
+   "Inflacja, %",
+   "Realna stopa zwrotu",
+   "Waga aktywa A, %",
+   "Zwrot A, %",
+   "Zwrot B, %",
+   "Zwrot portfela",
+   "Sprawdź wprowadzone wartości",
+   "Obliczenia edukacyjne nie są prognozami zwrotu.",
+   "Oficjalny kanał Telegram"
+  ],
+  "psychWords": [
+   "Moduł 5 · Psychologia tradingu",
+   "Lista kontrolna decyzji edukacyjnej",
+   "Potrafię wyjaśnić hipotezę i kryteria jej sprawdzenia.",
+   "Rozważyłem dowody przeciwko mojej hipotezie.",
+   "Rozumiem możliwe straty i koszty.",
+   "Nie próbuję odrabiać strat ani kopiować cudzej transakcji.",
+   "Mogę zrezygnować z transakcji bez poczucia pilności.",
+   "Jestem skupiony i nie działam pod wpływem zmęczenia.",
+   "Sprawdzono",
+   "Wszystkie punkty przeanalizowano. To nie sygnał transakcyjny ani gwarancja.",
+   "Niezaznaczone punkty są powodem do ponownego rozważenia scenariusza edukacyjnego.",
+   "Resetuj listę"
+  ],
+  "fundWords": [
+   "Moduł 6 · Analiza fundamentalna",
+   "Edukacyjna wycena spółki",
+   "Cena akcji",
+   "Liczba akcji w obrocie",
+   "Roczny zysk netto przypadający akcjonariuszom zwykłym",
+   "Roczne przychody",
+   "Kapitalizacja rynkowa",
+   "P/E",
+   "Marża netto, %",
+   "Tokenomika · hipotetyczny token",
+   "Cena tokena",
+   "Podaż w obiegu",
+   "Maksymalna podaż",
+   "Kapitalizacja w obiegu",
+   "FDV",
+   "Udział w obiegu, %",
+   "Dyskontowanie",
+   "Przyszła płatność",
+   "Stopa na okres, %",
+   "Liczba okresów",
+   "Wartość bieżąca",
+   "Brak prawidłowej wartości",
+   "Hipotetyczne obliczenia nie są wycenami rzeczywistych aktywów ani rekomendacjami."
+  ],
+  "cryptoWords": [
+   "Moduł 1 · Podstawy kryptowalut",
+   "Dodatkowe materiały",
+   "Jak działa Bitcoin",
+   "Bezpieczeństwo Ethereum",
+   "Ostrzeżenia przed oszustwami kryptowalutowymi"
+  ],
+  "progressWords": [
+   "Postępy są zapisywane na koncie. Postępy gości pozostają w tej przeglądarce. Aby zdobyć certyfikat, odpowiadaj na pytania po zalogowaniu.",
+   "Synchronizowanie…",
+   "Synchronizacja nie powiodła się. Spróbuj ponownie",
+   "Zapisano na koncie",
+   "Postęp gościa"
+  ],
+  "exam": [
+   "Egzamin końcowy",
+   "Ukończ wszystkie 64 lekcje, aby odblokować egzamin.",
+   "Rozpocznij egzamin",
+   "Pytanie",
+   "Wstecz",
+   "Dalej",
+   "Wpisz imię i nazwisko w formie, która ma pojawić się na certyfikacie.",
+   "Imię i nazwisko",
+   "Prześlij do oceny",
+   "Zaloguj się, aby przystąpić do egzaminu i otrzymać certyfikat.",
+   "Egzamin niezdany",
+   "Egzamin zdany",
+   "Certyfikat ukończenia kursu",
+   "Zapisz / wydrukuj PDF",
+   "Powtórz egzamin",
+   "Ładowanie…",
+   "Nie udało się połączyć z serwerem. Spróbuj ponownie.",
+   "64 pytania · próg zaliczenia 52/64 · bezpłatnie · bez limitu czasu. Egzamin edukacyjny z dostępem do materiałów, nie nadzorowana akredytacja.",
+   "Poprawne odpowiedzi",
+   "Certyfikat został już wydany",
+   "Numer certyfikatu",
+   "Data wydania",
+   "Wewnętrzny certyfikat akademii, nie licencja zawodowa ani akredytacja. Imię i nazwisko podaje uczeń.",
+   "Sprawdź imię i nazwisko przed wydaniem — zostaną zapisane na certyfikacie.",
+   "Udzielono odpowiedzi",
+   "Zamknij egzamin"
+  ]
+ }
 }
