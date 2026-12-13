@@ -103,4 +103,35 @@ for(let k=0;k<200;k++){
 }
 console.log('Scored model IDs seen in random fixtures: '+covered.size);
 
+
+const liveFixture=fixture(),detected=engine.scan(liveFixture,ms,now).find(p=>p.id==='dt'&&p.confirmed);
+const liveAt=(detected.end+1)*ms+1;
+const liveHistory=engine.mergeHistory([], [detected], liveFixture,ms,liveAt);
+check(liveHistory[0].live&&liveHistory[0].confirmedAt===liveAt,'fresh confirmed observation');
+check(!engine.mergeHistory([], [detected],liveFixture,ms,now)[0].live,'historical observation excluded');
+const liveCandidate=engine.mergeHistory([],firstScan,partial,ms,liveAt-ms);
+const upgraded=engine.mergeHistory(liveCandidate,[detected],liveFixture,ms,liveAt).find(z=>z.key===liveHistory[0].key);
+check(upgraded.live&&upgraded.confirmedAt===liveAt,'candidate becomes live confirmation');
+const start=Math.ceil(liveAt/ms)*ms,finish=start+5*ms;
+const next=(direction)=>Array.from({length:5},(_,i)=>({time:start+i*ms,o:100,h:110,l:90,c:100+direction*5,v:10}));
+check(engine.evaluateHistory(liveHistory,next(-1),ms,finish-1)[0].outcome===null,'wait for five closed bars');
+const aligned=engine.evaluateHistory(liveHistory,next(-1),ms,finish);
+check(aligned[0].outcome.status==='aligned'&&aligned[0].outcome.move===5,'downward alignment');
+check(engine.evaluateHistory(liveHistory,next(1),ms,finish)[0].outcome.status==='opposed','opposed movement');
+check(engine.evaluateHistory(liveHistory,next(0),ms,finish)[0].outcome.status==='flat','unchanged movement');
+check(engine.evaluateHistory(liveHistory,next(-1).slice(1),ms,finish)[0].outcome.status==='missing','missing data not counted as loss');
+check(same(engine.evaluateHistory(aligned,next(1),ms,finish+ms),aligned),'evaluated results not rewritten');
+check(engine.outcomeStats(aligned,ms).rate===100&&engine.outcomeStats(aligned,ms).evaluated===1,'outcome rate');
+check(engine.outcomeStats(liveHistory,ms).rate===null&&engine.outcomeStats(liveHistory,ms).pending===1,'no invented rate');
+check(engine.outcomeStats(aligned,ms*5).evaluated===0,'timeframe separated');
+const insideBars=[{time:0,o:100,c:105,h:110,l:95,v:10},{time:ms,o:102,c:104,h:106,l:101,v:10}];
+check(engine.scan(insideBars,ms,now).some(p=>p.id==='inside'&&p.fit?.metrics.coverage>0),'inside bar coverage');
+const moreCovered=new Set();
+for(let k=0;k<200;k++){
+ const x=bars(60),found=engine.scan(x,ms,now);
+ for(const p of found)if(p.fit)moreCovered.add(p.id);
+ check(found.every(p=>p.fit===null||(Number.isInteger(p.fit.score)&&p.fit.score>=0&&p.fit.score<=100&&Object.values(p.fit.metrics).every(v=>Number.isInteger(v)&&v>=0&&v<=100))),'expanded similarity '+k);
+}
+console.log('New random fixture scored IDs: '+moreCovered.size);
+
 console.log('PASS: '+checks+' scanner integrity checks');
