@@ -281,8 +281,12 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
 .sm-pattern-fit,.sm-level-list{display:grid;gap:4px;margin:8px 0;padding:7px 8px;border:1px solid #344150;border-radius:6px;font-variant-numeric:tabular-nums}
 .sm-pattern-fit progress{width:100%;height:6px;accent-color:#e8ba63}
 .sm-pattern-fit small{color:#b4c3d1}
-.sm-pattern-history{margin:8px 0;border:1px solid #344150;border-radius:6px;padding:7px 8px}
-.sm-pattern-history>small{display:block;color:#aab7c5;margin-top:5px}
+.sm-pattern-history,.sm-pattern-stats{margin:8px 0;border:1px solid #344150;border-radius:6px;padding:7px 8px}
+.sm-pattern-history>small,.sm-pattern-stats>small{display:block;color:#aab7c5;margin-top:5px}
+.sm-stats-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(105px,1fr));gap:5px;margin-top:7px}
+.sm-stats-grid>div{display:grid;gap:2px;padding:6px;border:1px solid #344150;border-radius:5px}
+.sm-stats-grid strong{font-size:16px;color:#e8ba63}
+.sm-stats-grid small{color:#b4c3d1}
 .sm-history-list{display:grid;gap:5px;max-height:300px;overflow:auto;margin-top:6px}
 .sm-history-row{display:grid;gap:2px;padding:6px;border-bottom:1px solid #344150}
 .sm-history-row small{color:#b4c3d1}
@@ -290,7 +294,7 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
 .sm-pattern-library{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:4px;padding-top:6px}
 .sm-pattern-library span{padding:3px 6px;border:1px solid #344150;border-radius:4px;font-size:11px}
 </style>
-<script src="./sunmarket-patterns.js?v=7"></script>
+<script src="./sunmarket-patterns.js?v=8"></script>
 <script id="sunmarket-demo-script">
 (()=>{
  const root=document.getElementById('marketSection'),client=window.sunMarketDemoClient;
@@ -478,13 +482,13 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
  $('sm-pattern-label').textContent=words[0];sel.setAttribute('aria-label',words[1]);
  if(!engine||!on){sel.disabled=true;box.textContent=on?words[3]:words[8];return;}
  const ms=interval*60000,closed=candles.filter(c=>c.time+ms<=Date.now()),key=interval+':'+closed.map(c=>[c.time,c.o,c.h,c.l,c.c,c.v].join(',')).join(';');
- if(key!==lastPatternCache){cachedPatterns=engine.scan(candles,ms);cachedLevels=engine.scanLevels(candles,ms);patternHistory=engine.mergeHistory(patternHistory,cachedPatterns,candles,ms,Date.now(),500);lastPatternCache=key;}
+ if(key!==lastPatternCache){cachedPatterns=engine.scan(candles,ms);cachedLevels=engine.scanLevels(candles,ms);patternHistory=engine.mergeHistory(patternHistory,cachedPatterns,candles,ms,Date.now(),500);patternHistory=engine.evaluateHistory(patternHistory,candles,ms,Date.now());lastPatternCache=key;}
  const keyOf=p=>p.id+':'+candles[p.start]?.time+':'+candles[p.end]?.time;
  const seen=new Set(),list=cachedPatterns.filter(p=>{const k=keyOf(p);if(seen.has(k))return false;seen.add(k);return true}).slice(0,40);
  let current=list.find(p=>keyOf(p)===selectedPattern)||list[0];
  sel.replaceChildren();for(const p of list){const o=document.createElement('option');o.value=keyOf(p);o.textContent=pname(p.id)+' · '+new Date(candles[p.end].time).toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'})+(p.confirmed?' ✓':'');sel.append(o)}
  sel.disabled=!list.length;if(current)sel.value=keyOf(current);
- const libraryOpen=!!box.querySelector('.sm-pattern-catalog[open]'),historyOpen=!!box.querySelector('.sm-pattern-history[open]');box.replaceChildren();if(!current){box.textContent=closed.length<5?words[2]:words[3];}
+ const libraryOpen=!!box.querySelector('.sm-pattern-catalog[open]'),historyOpen=!!box.querySelector('.sm-pattern-history[open]'),statsOpen=!!box.querySelector('.sm-pattern-stats[open]');box.replaceChildren();if(!current){box.textContent=closed.length<5?words[2]:words[3];}
  else{
  const p=current,accent=p.kind==='chart'?'#e8ba63':'#8ac5ff',status=p.kind==='candle'?words[6]:p.geometryOnly?({ru:'Геометрический кандидат · без оценки пробоя',uk:'Геометричний кандидат · без оцінки пробою',pl:'Kandydat geometryczny · bez oceny wybicia',ar:'نمط هندسي محتمل دون تقييم الاختراق',en:'Geometric candidate · breakout not assessed'}[patternLang()]||'Geometric candidate · breakout not assessed'):p.confirmed?words[5]:words[4];
  const group=add('g',{'pointer-events':'none'}),put=(tag,attrs,txt)=>add(tag,attrs,txt,group);
@@ -502,8 +506,8 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
  }
  const label=document.createElement('strong'),detail=document.createElement('p'),state=document.createElement('small');label.textContent=pname(p.id);detail.textContent=pdesc(p.id);state.textContent=status+(p.level!==null?' · '+words[11]+' '+Number(p.level).toFixed(4):'');box.append(label,detail,state);
  if(p.fit){
- const f=p.fit,lang=patternLang(),words=({ru:['Сходство по геометрическим метрикам','Уровни цен','Симметрия времени','Линия шеи','Малый размер тела','Не вероятность прибыли'],uk:['Схожість за геометричними метриками','Рівні цін','Симетрія часу','Лінія шиї','Малий розмір тіла','Не ймовірність прибутку'],pl:['Podobieństwo geometryczne','Poziomy cen','Symetria czasu','Linia szyi','Mały korpus','Nie jest to szansa zysku'],ar:['التشابه الهندسي','مستويات الأسعار','التناظر الزمني','خط العنق','جسم صغير','ليس احتمال الربح'],en:['Geometry similarity','Price levels','Time symmetry','Neckline','Small body','Not a probability of profit']})[lang]||['Geometry similarity','Price levels','Time symmetry','Neckline','Small body','Not a probability of profit'];
- const extra=({ru:['Границы','Тень','Противоположная тень'],uk:['Межі','Тінь','Протилежна тінь'],pl:['Granice','Cień','Przeciwny cień'],ar:['الحدود','الظل','الظل المقابل'],en:['Boundaries','Shadow','Opposite shadow']})[lang]||['Boundaries','Shadow','Opposite shadow'];const map={price:words[1],time:words[2],neck:words[3],body:words[4],boundary:extra[0],shadow:extra[1],opposite:extra[2],ratioB:'Fib B',ratioC:'Fib C',ratioD:'Fib D',extension:'Fib ext.'},wrap=document.createElement('div'),headline=document.createElement('strong'),meter=document.createElement('progress'),detail=document.createElement('small');
+ const f=p.fit,lang=patternLang(),words=({ru:['Сходство по геометрическим метрикам','Уровни цен','Симметрия времени','Линия шеи','Тело свечи','Не вероятность прибыли'],uk:['Схожість за геометричними метриками','Рівні цін','Симетрія часу','Лінія шиї','Тіло свічки','Не ймовірність прибутку'],pl:['Podobieństwo geometryczne','Poziomy cen','Symetria czasu','Linia szyi','Korpus świecy','Nie jest to szansa zysku'],ar:['التشابه الهندسي','مستويات الأسعار','التناظر الزمني','خط العنق','جسم الشمعة','ليس احتمال الربح'],en:['Geometry similarity','Price levels','Time symmetry','Neckline','Candle body','Not a probability of profit']})[lang]||['Geometry similarity','Price levels','Time symmetry','Neckline','Candle body','Not a probability of profit'];
+ const extra=({ru:['Границы','Тень','Противоположная тень'],uk:['Межі','Тінь','Протилежна тінь'],pl:['Granice','Cień','Przeciwny cień'],ar:['الحدود','الظل','الظل المقابل'],en:['Boundaries','Shadow','Opposite shadow']})[lang]||['Boundaries','Shadow','Opposite shadow'];const map={price:words[1],time:words[2],neck:words[3],body:words[4],boundary:extra[0],shadow:extra[1],opposite:extra[2],ratioB:'Fib B',ratioC:'Fib C',ratioD:'Fib D',extension:'Fib ext.',range:({ru:'Диапазон',uk:'Діапазон',pl:'Zakres',ar:'النطاق'})[lang]||'Range',coverage:({ru:'Охват',uk:'Охоплення',pl:'Pokrycie',ar:'التغطية'})[lang]||'Coverage',recovery:({ru:'Восстановление',uk:'Відновлення',pl:'Odbicie',ar:'التعافي'})[lang]||'Recovery'},wrap=document.createElement('div'),headline=document.createElement('strong'),meter=document.createElement('progress'),detail=document.createElement('small');
  wrap.className='sm-pattern-fit';headline.textContent=words[0]+': '+f.score+'%';meter.max=100;meter.value=f.score;meter.setAttribute('aria-label',headline.textContent);
  detail.textContent=Object.entries(f.metrics).map(([k,v])=>(map[k]||k)+' '+v+'%').join(' · ')+' · '+words[5];wrap.append(headline,meter,detail);box.append(wrap);
  }
@@ -534,6 +538,12 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
  }
  const note=document.createElement('small');note.className='sm-pattern-disclaimer';note.textContent=words[7];box.append(note);
  const historyLabels=({ru:['Журнал паттернов','За текущий сеанс · деморынок','Нет обнаружений','Свечная модель','Геометрический кандидат','Пробой не подтверждён','Пробой вверх','Пробой вниз','Пробой подтверждён','Сходство','Относительный объём'],uk:['Журнал патернів','За поточний сеанс · деморинок','Немає виявлень','Свічкова модель','Геометричний кандидат','Пробій не підтверджено','Пробій угору','Пробій униз','Пробій підтверджено','Схожість','Відносний обсяг'],pl:['Dziennik formacji','Bieżąca sesja · rynek demo','Brak formacji','Formacja świecowa','Kandydat geometryczny','Wybicie niepotwierdzone','Wybicie w górę','Wybicie w dół','Wybicie potwierdzone','Podobieństwo','Wolumen względny'],ar:['سجل الأنماط','الجلسة الحالية · سوق تجريبي','لا نتائج','نمط شموع','نمط هندسي محتمل','اختراق غير مؤكد','اختراق صاعد','اختراق هابط','اختراق مؤكد','التشابه','الحجم النسبي'],en:['Pattern journal','Current session · demo market','No detections','Candlestick pattern','Geometry candidate','Breakout unconfirmed','Upward breakout','Downward breakout','Breakout confirmed','Similarity','Relative volume']})[patternLang()]||['Pattern journal','Current session · demo market','No detections','Candlestick pattern','Geometry candidate','Breakout unconfirmed','Upward breakout','Downward breakout','Breakout confirmed','Similarity','Relative volume'];
+ const statsWords=({ru:['Статистика отработки · DEMO','В направлении пробоя','Против направления','Без изменения','Ожидают','Нет данных','Доля движений в направлении пробоя','Наблюдение 5 закрытых свечей после обнаруженного в реальном времени пробоя. Не доходность сделки. Старые сигналы исключены.','Оценено'],uk:['Статистика відпрацювання · DEMO','У напрямку пробою','Проти напрямку','Без змін','Очікують','Немає даних','Частка рухів у напрямку пробою','Спостереження 5 закритих свічок після пробою, виявленого в реальному часі. Не дохідність угоди. Старі сигнали виключено.','Оцінено'],pl:['Statystyki · DEMO','Zgodnie z wybiciem','Przeciwnie','Bez zmian','Oczekują','Brak danych','Udział ruchów zgodnych z wybiciem','Pięć zamkniętych świec po wykryciu wybicia na żywo. Nie jest to zysk z transakcji. Starsze sygnały wyłączono.','Oceniono'],ar:['إحصاءات الأنماط · تجريبي','مع اتجاه الاختراق','عكس الاتجاه','دون تغير','قيد الانتظار','لا توجد بيانات','نسبة الحركة مع الاختراق','خمس شموع مغلقة بعد اكتشاف اختراق مباشر. ليست عائداً من التداول. الإشارات القديمة مستبعدة.','تم التقييم'],en:['Outcome statistics · DEMO','Aligned with breakout','Opposite direction','Unchanged','Pending','Missing data','Share of moves aligned with breakout','Five closed candles after a live breakout detection. Not trade profitability. Older signals excluded.','Evaluated']})[patternLang()]||['Outcome statistics · DEMO','Aligned with breakout','Opposite direction','Unchanged','Pending','Missing data','Share of moves aligned with breakout','Five closed candles after a live breakout detection. Not trade profitability. Older signals excluded.','Evaluated'];
+ const totals=engine.outcomeStats(patternHistory,ms),stats=document.createElement('details'),st=document.createElement('summary'),grid=document.createElement('div'),description=document.createElement('small');
+ stats.className='sm-pattern-stats';st.textContent=statsWords[0];grid.className='sm-stats-grid';
+ for(const [name,value] of [[statsWords[1],totals.aligned],[statsWords[2],totals.opposed],[statsWords[3],totals.flat],[statsWords[4],totals.pending],[statsWords[5],totals.missing],[statsWords[8],totals.evaluated]]){
+ const item=document.createElement('div'),count=document.createElement('strong'),label=document.createElement('small');count.textContent=String(value);label.textContent=name;item.append(count,label);grid.append(item);}
+ const rate=document.createElement('p');rate.textContent=statsWords[6]+': '+(totals.rate===null?'—':totals.rate.toFixed(1)+'%')+' (n='+totals.evaluated+')';description.textContent=statsWords[7];stats.open=statsOpen;stats.append(st,grid,rate,description);box.append(stats);
  const history=document.createElement('details'),hs=document.createElement('summary'),hl=document.createElement('div'),hn=document.createElement('small');
  const entries=patternHistory.filter(z=>z.intervalMs===ms).slice(0,150);
  history.className='sm-pattern-history';hs.textContent=historyLabels[0]+' · '+entries.length;hn.textContent=historyLabels[1];hl.className='sm-history-list';
@@ -544,7 +554,7 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
  row.className='sm-history-row';title.textContent=pname(z.id);
  meta.textContent=new Date(z.formation).toLocaleString()+' · '+(ms/60000)+'m';
  const state=z.kind==='candle'?historyLabels[3]:z.geometryOnly?historyLabels[4]:!z.confirmed?historyLabels[5]:z.breakout?.direction==='up'?historyLabels[6]:z.breakout?.direction==='down'?historyLabels[7]:historyLabels[8];
- status.textContent=state+(z.fit?' · '+historyLabels[9]+' '+z.fit.score+'%':'')+(Number.isFinite(z.breakout?.volumeRatio)?' · '+historyLabels[10]+' '+z.breakout.volumeRatio.toFixed(2)+'×':'');if(z.confirmed)status.style.color='#83d9ac';
+ status.textContent=state+(z.fit?' · '+historyLabels[9]+' '+z.fit.score+'%':'')+(Number.isFinite(z.breakout?.volumeRatio)?' · '+historyLabels[10]+' '+z.breakout.volumeRatio.toFixed(2)+'×':'');if(z.confirmed)status.style.color='#83d9ac';if(z.outcome){const result=z.outcome,labels={aligned:statsWords[1],opposed:statsWords[2],flat:statsWords[3],missing:statsWords[5]};status.textContent+=' · '+labels[result.status]+(Number.isFinite(result.move)?' '+(result.move>0?'+':'')+result.move.toFixed(2)+'%':'');}else if(z.live)status.textContent+=' · '+statsWords[4];
  if(match){const button=document.createElement('button');button.type='button';button.textContent=title.textContent;button.addEventListener('click',()=>{selectedPattern=keyOf(match);draw()});row.append(button);}else row.append(title);
  row.append(meta,status);hl.append(row);
  }
