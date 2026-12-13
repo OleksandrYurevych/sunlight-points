@@ -1,0 +1,420 @@
+{
+  "lessons": {
+    "market": [
+      "Mis on turg?",
+      "Turud viivad kokku ostjad ja müüjad. Tehing toimub, kui nende tingimused kattuvad. Aktsiad esindavad omandiosa, võlakirjad võlga ning valuutapaarid võrdlevad kaht valuutat. SunPoint Marketsi SP ja MV on sisemised õppeühikud, mitte rahalised varad.",
+      "Noteering 4 SP/MV tähendab 4 SP-d ühe MV eest. Kolm MV-d maksavad enne tasusid 12 SP-d.",
+      "Mida tähendab 4 SP/MV?",
+      [
+        "4 SP-d ühe MV eest",
+        "4 MV-d ühe SP eest",
+        "Garanteeritud 4% tootlus"
+      ],
+      0,
+      "Noteering väljendab baasühiku hinda noteeringuvaluuta ühikutes."
+    ],
+    "orders": [
+      "Korraldused ja täitmine",
+      "Turukorralduse eesmärk on kohene täitmine saadaolevate hindadega ilma hinnagarantiita. Limiitkorraldus määrab kõrgeima ostuhinna või madalaima müügihinna, kuid ei taga täitmist. Stop-korraldus aktiveerub käivitustaseme saavutamisel; täitmine sõltub korralduse liigist.",
+      "Ostulimiit 10 välistab ostu hinnaga 11, kuid hinnaga 10 ei pruugi müüjaid olla.",
+      "Mida piirab ostu limiitkorraldus?",
+      [
+        "Täitmise aega",
+        "Kõrgeimat ostuhinda",
+        "Tulevast kasumit"
+      ],
+      1,
+      "Limiit määrab vastuvõetava hinna, kuid ei taga täitmist."
+    ],
+    "liquidity": [
+      "Likviidsus, hinnavahe ja hinnanihe",
+      "Likviidsus kirjeldab võimalust kaubelda varaga selle hinda oluliselt mõjutamata. Bid on parim saadaolev ostupakkumine ja ask parim müügipakkumine. Hinnavahe ehk spread on ask miinus bid. Hinnanihe (slippage) on oodatava ja tegeliku täitmishinna erinevus.",
+      "Bid 9,90 ja ask 10,10 annavad hinnavahe 0,20. Suur korraldus võib täituda mitme hinnaga.",
+      "Kui suur on hinnavahe 9,90 ja 10,10 vahel?",
+      [
+        "0,20",
+        "20",
+        "10"
+      ],
+      0,
+      "Spread = ask − bid = 0,20."
+    ],
+    "ohlc": [
+      "Jaapani küünlad: OHLC",
+      "Küünal näitab perioodi nelja hinda: O — avamishind, H — kõrgeim, L — madalaim, C — sulgemishind. Keha ühendab avamis- ja sulgemishinna, varjud näitavad äärmusi. Kui C > O, on küünal tõusev, kui C < O, siis langev. Värvid sõltuvad seadistustest.",
+      "O=100, H=112, L=96, C=108: keha 8, ülemine vari 4, alumine vari 4.",
+      "Milline hind on kõrgeim?",
+      [
+        "108",
+        "100",
+        "112"
+      ],
+      2,
+      "H on perioodi kõrgeim hind."
+    ],
+    "timeframes": [
+      "Ajaraamid ja küünla sulgumine",
+      "Ajaraam määrab küünla kestuse: 1m on üks minut, 1h üks tund. Pikemad ajaraamid koondavad tehinguid ja peidavad osa väiksematest liikumistest. Avatud küünal võib kuju muuta ega kinnita mustrit lõplikult. Puuduvaid tehinguid ei tohi asendada väljamõeldud hindadega.",
+      "Tunniküünal võib sisaldada palju erinevaid minutiliikumisi.",
+      "Mis võib enne küünla sulgumist muutuda?",
+      [
+        "Ainult nimi",
+        "Kõrgeim, madalaim ja esialgne sulgemishind",
+        "Mitte midagi"
+      ],
+      1,
+      "H, L ja C lõplikud väärtused selguvad alles perioodi lõpus."
+    ],
+    "trend": [
+      "Trend ja turustruktuur",
+      "Tõusutrendi iseloomustavad sageli kõrgemad tipud ja põhjad, langustrendi madalamad tipud ja põhjad. Külgsuunalisel turul puudub püsiv suund. Trend sõltub vaatlusskaalast ega pruugi jätkuda.",
+      "Tipud 105, 110, 115 ning põhjad 98, 103, 108 näitavad tõusvat struktuuri.",
+      "Mis iseloomustab tõusvat struktuuri?",
+      [
+        "Madalamad tipud ja põhjad",
+        "Ühesugused hinnad",
+        "Kõrgemad tipud ja põhjad"
+      ],
+      2,
+      "Tõusvate äärmusväärtuste jada kirjeldab tõusvat struktuuri."
+    ],
+    "levels": [
+      "Toetus ja vastupanu",
+      "Toetus on piirkond, kus langevad hinnad on varem kohanud nõudlust; vastupanu on piirkond, kus tõusvad hinnad on kohanud pakkumist. Need on vaadeldud piirkonnad, mitte läbimatud tõkked. Võimalikud on valeläbimurded. Läbimurde järel võivad rollid vahetuda, kuid see pole kindel.",
+      "Korduvad tõusureaktsioonid 100 ümbruses võivad viidata toetusalale.",
+      "Kas toetus tagab suunamuutuse?",
+      [
+        "Jah, alati",
+        "Ei",
+        "Ainult rohelise küünla puhul"
+      ],
+      1,
+      "Tase on tähelepanek, mitte tulevase liikumise garantii."
+    ],
+    "volume": [
+      "Kauplemismaht",
+      "Maht mõõdab perioodil kaubeldud kogust, käive selle väärtust. Suurem maht võib viidata aktiivsusele, kuid ei määra üksinda hinnasuunda. Meie demoturu SP-maht kajastab sisemisi tehinguid, mitte maailma börside kauplemismahtu.",
+      "Küünla maht 150 ja võrdluskeskmine 100 annavad suhteliseks mahuks 1,5×.",
+      "Mida tähendab suhteline maht 1,5×?",
+      [
+        "Hind peab tõusma",
+        "Maht on võrdluskeskmisest 50% suurem",
+        "Tootlus on 150%"
+      ],
+      1,
+      "150 / 100 = 1,5; võrreldakse aktiivsust, mitte tulevasi hindu."
+    ],
+    "indicators": [
+      "Indikaatorid ja nende piirangud",
+      "SMA ja EMA siluvad hindu; RSI mõõdab suhtelist momentumi skaalal 0–100; MACD võrdleb kaht EMA-d; ATR mõõdab volatiilsust; Bollingeri vööndid näitavad statistilist vahemikku. Indikaatorid kasutavad ajaloolisi andmeid ja võivad hilineda. Liiga väheste küünalde korral pole arvutused määratletud.",
+      "RSI üle 70 peetakse traditsiooniliselt üleostetud piirkonnaks, kuid tugev trend võib sinna jääda.",
+      "Mida ATR mõõdab?",
+      [
+        "Trendi tulevast suunda",
+        "Kauplemismahtu",
+        "Volatiilsust"
+      ],
+      2,
+      "ATR mõõdab keskmist tegelikku hinnavahemikku, mitte suunda."
+    ],
+    "patterns": [
+      "Graafikumustrid ja kinnitus",
+      "Graafikumuster on hinnaliikumises korduv kuju. Olulised on kontekst, ajaraam ja kinnituskriteeriumid: võimalik geomeetriline kuju ei ole kinnitatud läbimurre. Sarnasusskoor kirjeldab kuju, mitte edu tõenäosust. Ka kinnitatud läbimurded võivad ebaõnnestuda.",
+      "Topelttipul võib olla kaks sarnast tippu, kuid kaelajoone läbimurre kinnitub alles sobiva küünla sulgumise järel.",
+      "Mida tähendab mustri 95% sarnasus?",
+      [
+        "95% kasumi tõenäosust",
+        "Geomeetriliste kriteeriumide hindamist",
+        "Garanteeritud suunamuutust"
+      ],
+      1,
+      "Geomeetriline sarnasus ei ole statistiline tootluse tõenäosus."
+    ],
+    "returns": [
+      "Hinnamuutused ja tehingukulud",
+      "Protsentuaalne muutus = (lõpphind − alghind) / alghind × 100%. Tehingu tulemus sõltub ka kogusest, tasudest ja hinnanihkest. Võrdse protsendiga kasum ja kahjum ei tasakaalusta teineteist.",
+      "100 tõuseb 20% võrra 120-ni ja langeb seejärel 20% võrra 96-ni: netokahjum 4%.",
+      "Mis on tulemus pärast +20% ja −20% muutust?",
+      [
+        "0%",
+        "−4%",
+        "+4%"
+      ],
+      1,
+      "1,20 × 0,80 = 0,96 algväärtusest."
+    ],
+    "demo": [
+      "Demoturud ja hüpoteeside testimine",
+      "Demoturud võimaldavad jälgimist pärisrahaga kauplemata. Simulatsioonid erinevad tegelikest turgudest likviidsuse, osalejate, kulude ja täitmise poolest. Hüpoteeside testimiseks on vaja ette kindlaks määratud reegleid ja andmeid, mida ei kasutatud nende koostamiseks.",
+      "Jälgi mustri muutumist enne ja pärast küünla sulgumist ning võrdle mustriatlasega.",
+      "Mida tõendab edukas demotulemus?",
+      [
+        "Garanteeritud tegelikku kasumit",
+        "Hüpoteesi alati kehtimist",
+        "Ainult konkreetse õppevaatluse tulemust"
+      ],
+      2,
+      "Simulatsioon toetab õppimist, kuid ei tõenda tulevast tootlust."
+    ],
+    "risk-budget": [
+      "Risk ja kahjumieelarve",
+      "Risk on ebasoodsa tulemuse võimalus, sealhulgas kogu positsiooni kaotus. Riskieelarve määrab kavandatud kahjumi enne tehingut. Riskiprotsent on õppeparameeter, mitte universaalne reegel.",
+      "Hüpoteetilise 10 000 suuruse kapitali ja 0,5% eelarve korral on kavandatud kahjum 50.",
+      "Kui suur on kahjumieelarve?",
+      [
+        "500",
+        "50",
+        "5"
+      ],
+      1,
+      "10 000 × 0,005 = 50."
+    ],
+    "risk-stop": [
+      "Stop-loss ja hüpoteesi kehtetuks muutumine",
+      "Stop määrab väljumistingimuse, kui hind liigub hüpoteesile vastupidises suunas. Stop-market ei taga täitmishinda; stop-limit võib jääda täitmata. Hinnalüngad ja madal likviidsus võivad kahjumeid suurendada.",
+      "Hüpoteetiline pikk positsioon hinnaga 100, stop 95: kavandatud hinnarisk 5 ühiku kohta enne kulusid.",
+      "Kas stop tagab täpselt 5 suuruse kahjumi?",
+      [
+        "Jah",
+        "Ainult öösel",
+        "Ei"
+      ],
+      2,
+      "Tegelik täitmishind võib stop-tasemest erineda."
+    ],
+    "risk-position": [
+      "Positsiooni suurus",
+      "Kavandatud positsiooni suurus arvutatakse kahjumieelarve jagamisel ühikuriskiga, sealhulgas hinnangulised kulud. Võimenduseta hüpoteetilist ostu piirab olemasolev kapital. Allapoole ümardamine vähendab kavandatud riski.",
+      "Eelarve 50, sisenemine 100, stop 95, kulud 0: 50 / 5 = 10 ühikut.",
+      "Mitu ühikut on näites võimalik osta?",
+      [
+        "10",
+        "50",
+        "500"
+      ],
+      0,
+      "50 / (100 − 95) = 10."
+    ],
+    "risk-reward": [
+      "Risk ja võimalik kasum (R)",
+      "R on algselt kavandatud riski üks ühik. Võimaliku netokasumi jagamine kavandatud kahjumiga võrdleb eesmärgi ja stopi kaugusi kulusid arvesse võttes. Suhe üksi ei sisalda tulemuste tõenäosusi.",
+      "Sisenemine 100, stop 95, eesmärk 110, kuludeta: risk 5, kasum 10, suhe 2:1.",
+      "Milline on kasumi ja riski suhe?",
+      [
+        "1:2",
+        "2:1",
+        "10:1"
+      ],
+      1,
+      "10 / 5 = 2. Kõrge suhe ei taga kasumlikkust."
+    ],
+    "risk-expectancy": [
+      "Ootusväärtus",
+      "Ootusväärtus on keskmine tulemus eeldatavate tõenäosuste ja tulemuste suuruste korral. Kahe tulemusega mudelis E = p × W − (1 − p) × L, kus W ja L on keskmine netokasum ja netokahjum. Valimipõhised hinnangud võivad olla ebastabiilsed.",
+      "40% tõenäosus teenida 2R ja 60% tõenäosus kaotada 1R annavad E = 0,2R enne lisakulusid.",
+      "Mis on näite ootusväärtus?",
+      [
+        "−0,2R",
+        "0",
+        "0,2R"
+      ],
+      2,
+      "0,4 × 2 − 0,6 × 1 = 0,2R."
+    ],
+    "risk-drawdown": [
+      "Kapitali langus (Drawdown)",
+      "Drawdown mõõdab kapitali langust varasemast tipust. Taastumine nõuab kaotusest suuremat protsentuaalset tõusu: languse d korral on vajalik tõus d/(1−d).",
+      "Kapital langeb 10 000-lt 8 000-ni: langus 20%, taastumiseks on vaja 25% tõusu.",
+      "Milline tõus kompenseerib 20% kahjumi?",
+      [
+        "25%",
+        "20%",
+        "10%"
+      ],
+      0,
+      "2 000 / 8 000 = 25%."
+    ],
+    "risk-leverage": [
+      "Finantsvõimendus ja sundlikvideerimine",
+      "Võimendus suurendab turupositsiooni omakapitali suhtes. See võimendab kasumeid ja kahjumeid; tagatisnõuded võivad sundida positsiooni sulgema. Mõne toote kahjum võib ületada sissemakstud kapitali.",
+      "Turupositsiooni 5 000 ja kapitali 1 000 korral tähendab 10% hinnalangus enne kulusid 500 kahjumit.",
+      "Kui suur osa kapitalist kaob?",
+      [
+        "10%",
+        "50%",
+        "5%"
+      ],
+      1,
+      "500 / 1 000 = 50%. Lihtsustatud näide ei ole likvideerimismudel."
+    ],
+    "risk-correlation": [
+      "Kogurisk ja korrelatsioon",
+      "Mitut positsiooni ei saa hinnata üksnes nende arvu põhjal. Varad võivad liikuda koos, eriti stressiolukordades. Kavandatud üksikkahjumid võib liita stsenaariumina, kuid mitte garanteeritud ülempiirina.",
+      "Kolm positsiooni, mille igaühe kahjumieelarve on 100, võivad hinnalünkade korral korraga kaotada 300 või rohkem.",
+      "Kas kolm erinevat vara tagavad sõltumatud riskid?",
+      [
+        "Jah",
+        "Ainult madalate hindade korral",
+        "Ei"
+      ],
+      2,
+      "Korrelatsioonid muutuvad ja ühised tegurid võivad mõjutada paljusid varasid."
+    ],
+    "risk-streak": [
+      "Kahjumiseeriad ja kapitali ammendumise risk",
+      "Ka positiivse ootusväärtuse korral võib esineda kahjumiseeriaid. Kui igal korral kaotatakse praeguse kapitali püsiv osa f, jääb pärast n ühesugust suhtelist kahjumit alles (1−f)^n algkapitalist. Mudel ei arvesta hinnalünki ega tasusid.",
+      "Viie hüpoteetilise 2% kahjumi järel jääb alles 0,98⁵ ≈ 90,39% algkapitalist.",
+      "Ligikaudu kui palju kapitali jääb alles?",
+      [
+        "90,39%",
+        "98%",
+        "50%"
+      ],
+      0,
+      "0,98⁵ ≈ 0,9039."
+    ],
+    "risk-plan": [
+      "Riskiplaan ja stressistsenaariumid",
+      "Õppeplaan dokumenteerib hüpoteesi, vastuvõetava kahjumi, väljumistingimused, hinnangulised kulud ja ebasoodsad täitmisstsenaariumid. Stressitestid uurivad suuremaid ebasoodsaid liikumisi ohutust tagamata. Demotulemusi ei saa automaatselt üle kanda tegelikule kauplemisele.",
+      "Pärast sisenemist hinnaga 100 täitub stop 95 hinnalünga tõttu hinnaga 90: hinnakahjum ühiku kohta kahekordistub.",
+      "Mida stsenaarium näitab?",
+      [
+        "Stop täitub alati hinnaga 95",
+        "Tegelik kahjum võib ületada kavandatut",
+        "Hind peab tagasi pöörduma"
+      ],
+      1,
+      "100 − 90 = 10 kavandatud 5 asemel."
+    ],
+    "capital-allocation": [
+      "Kapitali jaotamine",
+      "Kapital jaotatakse varade, likviidsete reservide ja muude eesmärkide vahel. Positsiooni osakaal on selle väärtus jagatuna portfelli koguväärtusega. Jaotus sõltub ajahorisondist, kohustustest ja võimest kahjumeid taluda.",
+      "Hüpoteetilises 10 000 ühiku suuruses portfellis on 2 000 väärtusega positsiooni osakaal 20%.",
+      "Kui suur on positsiooni osakaal?",
+      [
+        "2%",
+        "20%",
+        "50%"
+      ],
+      1,
+      "2 000 / 10 000 × 100 = 20%."
+    ],
+    "capital-diversification": [
+      "Hajutamine ja kontsentratsioon",
+      "Hajutamine jaotab riskipositsiooni erinevate riskiallikate vahel. Paljud sama sektori varad ei pruugi olla sõltumatud. Kontsentratsioon suurendab ühe positsiooni mõju; hajutamine ei kõrvalda kahjumeid.",
+      "Viis samast ettevõttest sõltuvat vara võivad endiselt tähendada kontsentratsiooni.",
+      "Mis on hajutamisel oluline?",
+      [
+        "Ainult nimetuste arv",
+        "Ainult varade hinnad",
+        "Erinevad riskiallikad"
+      ],
+      2,
+      "Erinevad nimetused ei taga sõltumatuid riske."
+    ],
+    "capital-compound": [
+      "Liitintress",
+      "Igal perioodil reinvesteerimine muudab järgmise perioodi arvutusalust. Püsiva intressimääraga r ja n perioodi korral on tulemus C × (1+r)^n. See on matemaatiline stsenaarium, mitte tootlusprognoos; tegelikud määrad muutuvad.",
+      "1 000 hüpoteetilise 10% perioodimääraga kasvab kahe perioodiga 1 210-ni.",
+      "Mis on lõppväärtus?",
+      [
+        "1 200",
+        "1 210",
+        "2 000"
+      ],
+      1,
+      "1 000 × 1,1² = 1 210."
+    ],
+    "capital-return": [
+      "Portfelli tootlus",
+      "Väliste sisse- ja väljamakseteta on perioodi portfellitootlus varade algsete osakaalude ja vastavate tootluste korrutiste summa. Rahavood nõuavad teisi mõõtmismeetodeid, näiteks TWR või MWR.",
+      "60% portfellist tõuseb 10% ja 40% langeb 5%: tootlus 4%.",
+      "Mis on näite tootlus?",
+      [
+        "4%",
+        "5%",
+        "15%"
+      ],
+      0,
+      "0,6 × 10% + 0,4 × (−5%) = 4%."
+    ],
+    "capital-rebalance": [
+      "Portfelli tasakaalustamine",
+      "Hinnamuutused muudavad portfelli osakaale. Tasakaalustamine taastab valitud jaotuse ning võib kaasa tuua tasusid ja maksukulusid. Sihtosakaalud ja sagedus ei ole universaalsed.",
+      "Vara A moodustab 70 ühikut 100-st, eesmärk on 60%. Kuludeta tuleb ümber jaotada 10 ühikut.",
+      "Mida tähendab tasakaalustamine?",
+      [
+        "Garanteeritud kasumit",
+        "Iga positsiooni kahekordistamist",
+        "Sihtosakaalude taastamist"
+      ],
+      2,
+      "Tasakaalustamine taastab jaotuse, kuid ei taga tootlust."
+    ],
+    "capital-inflation": [
+      "Nominaal- ja reaaltootlus",
+      "Nominaaltootlus mõõdab summa muutust, reaaltootlus ostujõu muutust. Täpne valem on (1 + nominaaltootlus) / (1 + inflatsioon) − 1.",
+      "8% nominaaltootlus 5% inflatsiooniga vastab ligikaudu 2,86% reaalkasvule.",
+      "Mis on reaaltootlus?",
+      [
+        "13%",
+        "Ligikaudu 2,86%",
+        "8%"
+      ],
+      1,
+      "1,08 / 1,05 − 1 ≈ 0,02857."
+    ],
+    "capital-reserve": [
+      "Reservid ja kapitali säilitamine",
+      "Reservid aitavad täita kohustusi, ilma et varasid peaks müüma ebasoodsal ajal. Likviidsust, ajahorisonti ja võimalikke kahjumeid hinnatakse eraldi. Vajalike kulude raha ja õppekapital teenivad erinevaid eesmärke.",
+      "Tulevane makse 1 000 ja olemasolevad reservid 600 annavad puudujäägiks 400.",
+      "Mida näide näitab?",
+      [
+        "Likviidsuspuudujääki 400",
+        "Garanteeritud kahjumit 600",
+        "Kasumit 1 000"
+      ],
+      0,
+      "1 000 − 600 = 400: likviidsuspuudujääk."
+    ],
+    "capital-benchmark": [
+      "Tulemused ja võrdlusindeksid",
+      "Sobiva indeksiga võrdlemine eeldab sama perioodi, valuutat, võrreldavaid kulusid ning riskierinevuste arvestamist. Absoluutne kasum ei tõenda kapitali tõhusat kasutamist. Lühiajalised hinnangud võivad olla ebausaldusväärsed.",
+      "Hüpoteetiline portfell tõuseb 6% ja võrdlusindeks 4%: erinevus enne riskikohandust on 2 protsendipunkti.",
+      "Kui suur on erinevus?",
+      [
+        "2 protsendipunkti",
+        "50 protsendipunkti",
+        "10%"
+      ],
+      0,
+      "6% − 4% = 2 protsendipunkti."
+    ],
+    "psych-fomo": [
+      "FOMO: hirm võimalusest ilma jääda",
+      "FOMO tekib, kui hinnatõus või teiste tulemused tekitavad kiireloomulisuse tunde. Emotsionaalsed otsused võivad asendada ette määratud kriteeriumid. Kasutamata võimalus ei ole rahaline kahjum.",
+      "Hind tõuseb kiiresti, kuid õppehüpoteesi kriteeriumid pole täidetud. Tõus üksi ei kinnita hüpoteesi.",
+      "Mis on tegemata jäänud tehing?",
+      [
+        "Vältimatu kahjum",
+        "Kasutamata võimalus, mitte tegelik kahjum",
+        "Vajadus kohe turule siseneda"
+      ],
+      1,
+      "Tehinguta ei teki kauplemiskahjumit."
+    ],
+    "psych-loss": [
+      "Kahjumikartus",
+      "Kahjumikartus on kalduvus kogeda kahjumeid tugevamalt kui samaväärseid kasumeid. See võib raskendada uue teabe objektiivset hindamist. Sisenemishind üksi ei määra tulevast hinda.",
+      "Õppehüpotees on kehtetuks muutunud, kuid osaleja ootab vana hinna taastumist üksnes selleks, et mitte tunnistada viga.",
+      "Millist kognitiivset kallutatust näide illustreerib?",
+      [
+        "Hajutamist",
+        "Kahjumikartust",
+        "Tasakaalustamist"
+      ],
+      1,
+      "Soovimatus kahjumit tunnistada võib raskendada hüpoteesi hindamist."
+    ]
+  }
+}
