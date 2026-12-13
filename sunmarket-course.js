@@ -1768,9 +1768,539 @@ const psychologyRaw=[
   ]
  ]
 ];
+const fundamentalRaw=[
+ [
+  "fund-macro",
+  [
+   [
+    "Макроэкономика и ВВП",
+    "ВВП измеряет стоимость конечных товаров и услуг, произведённых в экономике за период. Реальный ВВП корректируется на изменение цен. Рынки реагируют не только на показатели, но и на отличие от ожиданий.",
+    "Реальный ВВП вырос со 100 до 103 условных единиц.",
+    "Каков реальный рост?",
+    [
+     "3%",
+     "103%",
+     "0,3%"
+    ],
+    0,
+    "(103/100 − 1) × 100 = 3%."
+   ],
+   [
+    "Макроекономіка та ВВП",
+    "ВВП вимірює вартість кінцевих товарів і послуг, вироблених в економіці за період. Реальний ВВП коригують на зміну цін. Ринки реагують також на відхилення від очікувань.",
+    "Реальний ВВП зріс зі 100 до 103 умовних одиниць.",
+    "Яке реальне зростання?",
+    [
+     "3%",
+     "103%",
+     "0,3%"
+    ],
+    0,
+    "(103/100 − 1) × 100 = 3%."
+   ],
+   [
+    "Macroeconomics and GDP",
+    "GDP measures the value of final goods and services produced in an economy over a period. Real GDP adjusts for price changes. Markets react to surprises relative to expectations, not just reported figures.",
+    "Real GDP rises from 100 to 103 hypothetical units.",
+    "What is real growth?",
+    [
+     "3%",
+     "103%",
+     "0.3%"
+    ],
+    0,
+    "(103/100 − 1) × 100 = 3%."
+   ]
+  ]
+ ],
+ [
+  "fund-inflation",
+  [
+   [
+    "Инфляция и индексы цен",
+    "Инфляция — рост общего уровня цен. Индекс потребительских цен отслеживает изменение стоимости корзины. Замедление инфляции не означает падения цен: это более медленный рост.",
+    "Индекс вырос со 120 до 126 за год.",
+    "Какова инфляция за этот год?",
+    [
+     "6%",
+     "5%",
+     "26%"
+    ],
+    1,
+    "(126/120 − 1) × 100 = 5%."
+   ],
+   [
+    "Інфляція та індекси цін",
+    "Інфляція — зростання загального рівня цін. Індекс споживчих цін відстежує зміну вартості кошика. Сповільнення інфляції не означає падіння цін.",
+    "Індекс зріс зі 120 до 126 за рік.",
+    "Яка інфляція за рік?",
+    [
+     "6%",
+     "5%",
+     "26%"
+    ],
+    1,
+    "(126/120 − 1) × 100 = 5%."
+   ],
+   [
+    "Inflation and price indices",
+    "Inflation is an increase in the general price level. A consumer price index tracks changes in the cost of a basket. Slower inflation does not mean falling prices.",
+    "An index rises from 120 to 126 over a year.",
+    "What is annual inflation?",
+    [
+     "6%",
+     "5%",
+     "26%"
+    ],
+    1,
+    "(126/120 − 1) × 100 = 5%."
+   ]
+  ]
+ ],
+ [
+  "fund-rates",
+  [
+   [
+    "Процентные ставки и центральные банки",
+    "Денежно-кредитная политика влияет на стоимость финансирования, спрос и оценку активов. При прочих равных рост требуемой доходности снижает текущую стоимость фиксированных будущих платежей. Реакция рынка зависит и от ожиданий.",
+    "Будущий платёж 110 через год при ставке дисконтирования 10% стоит сегодня 100.",
+    "Что происходит с текущей стоимостью при повышении ставки дисконтирования?",
+    [
+     "Всегда растёт",
+     "Не меняется",
+     "Снижается при прочих равных"
+    ],
+    2,
+    "PV = будущий платёж / (1 + ставка)."
+   ],
+   [
+    "Процентні ставки та центральні банки",
+    "Монетарна політика впливає на вартість фінансування, попит і оцінку активів. За інших рівних умов зростання потрібної дохідності знижує поточну вартість фіксованих майбутніх платежів. Реакція залежить і від очікувань.",
+    "Майбутній платіж 110 через рік за ставки дисконтування 10% коштує сьогодні 100.",
+    "Що стається з поточною вартістю за підвищення ставки?",
+    [
+     "Завжди зростає",
+     "Не змінюється",
+     "Знижується за інших рівних умов"
+    ],
+    2,
+    "PV = майбутній платіж / (1 + ставка)."
+   ],
+   [
+    "Interest rates and central banks",
+    "Monetary policy affects funding costs, demand and asset valuation. All else equal, higher required yields reduce the present value of fixed future payments. Market reactions also depend on expectations.",
+    "A payment of 110 in one year discounted at 10% is worth 100 today.",
+    "What happens to present value as the discount rate rises?",
+    [
+     "Always increases",
+     "Unchanged",
+     "Falls, all else equal"
+    ],
+    2,
+    "PV = future payment / (1 + rate)."
+   ]
+  ]
+ ],
+ [
+  "fund-news",
+  [
+   [
+    "Экономический календарь и ожидания",
+    "Публикации занятости, инфляции, ВВП и решений центральных банков могут менять ожидания. Важны период данных, время публикации, пересмотры и отличие фактического значения от консенсуса. Направление реакции не гарантировано.",
+    "Ожидалась инфляция 3%, опубликовано 4%.",
+    "Каков сюрприз относительно ожидания?",
+    [
+     "1 процентный пункт",
+     "4 процентных пункта",
+     "7%"
+    ],
+    0,
+    "4% − 3% = 1 процентный пункт."
+   ],
+   [
+    "Економічний календар та очікування",
+    "Публікації зайнятості, інфляції, ВВП та рішень центральних банків можуть змінювати очікування. Важливі період даних, час публікації, перегляди й відхилення від консенсусу. Напрям реакції не гарантовано.",
+    "Очікували інфляцію 3%, оприлюднено 4%.",
+    "Яке відхилення від очікування?",
+    [
+     "1 відсотковий пункт",
+     "4 відсоткові пункти",
+     "7%"
+    ],
+    0,
+    "4% − 3% = 1 відсотковий пункт."
+   ],
+   [
+    "Economic calendar and expectations",
+    "Employment, inflation, GDP and central bank announcements can alter expectations. Reference period, release time, revisions and surprises relative to consensus matter. Direction of reaction is not guaranteed.",
+    "Inflation was expected at 3%, but reported at 4%.",
+    "What is the surprise?",
+    [
+     "1 percentage point",
+     "4 percentage points",
+     "7%"
+    ],
+    0,
+    "4% − 3% = 1 percentage point."
+   ]
+  ]
+ ],
+ [
+  "fund-statements",
+  [
+   [
+    "Три финансовых отчёта",
+    "Баланс показывает активы, обязательства и капитал на дату. Отчёт о прибылях и убытках отражает доходы и расходы за период. Отчёт о движении денежных средств показывает денежные потоки. Прибыль не равна денежному потоку.",
+    "Активы 500, обязательства 300.",
+    "Каков собственный капитал?",
+    [
+     "800",
+     "200",
+     "300"
+    ],
+    1,
+    "Активы − обязательства = 200."
+   ],
+   [
+    "Три фінансові звіти",
+    "Баланс показує активи, зобов’язання та капітал на дату. Звіт про прибутки і збитки відображає доходи й витрати за період. Звіт про рух грошових коштів показує грошові потоки. Прибуток не дорівнює грошовому потоку.",
+    "Активи 500, зобов’язання 300.",
+    "Який власний капітал?",
+    [
+     "800",
+     "200",
+     "300"
+    ],
+    1,
+    "Активи − зобов’язання = 200."
+   ],
+   [
+    "Three financial statements",
+    "The balance sheet shows assets, liabilities and equity at a date. The income statement shows revenues and expenses over a period. The cash flow statement shows cash movements. Profit and cash flow differ.",
+    "Assets are 500 and liabilities 300.",
+    "What is equity?",
+    [
+     "800",
+     "200",
+     "300"
+    ],
+    1,
+    "Assets minus liabilities equals 200."
+   ]
+  ]
+ ],
+ [
+  "fund-margin",
+  [
+   [
+    "Выручка, прибыль и маржинальность",
+    "Выручка отражает доход от продаж, а чистая прибыль — результат после учтённых расходов и налогов. Чистая маржа равна чистой прибыли, делённой на выручку. Сравнение требует одинаковых периодов и учётных принципов.",
+    "Выручка 1 000, чистая прибыль 80.",
+    "Какова чистая маржа?",
+    [
+     "80%",
+     "0,8%",
+     "8%"
+    ],
+    2,
+    "80 / 1 000 × 100 = 8%."
+   ],
+   [
+    "Виручка, прибуток і маржинальність",
+    "Виручка відображає дохід від продажів, а чистий прибуток — результат після врахованих витрат і податків. Чиста маржа дорівнює чистому прибутку, поділеному на виручку. Порівняння потребує однакових періодів і принципів обліку.",
+    "Виручка 1 000, чистий прибуток 80.",
+    "Яка чиста маржа?",
+    [
+     "80%",
+     "0,8%",
+     "8%"
+    ],
+    2,
+    "80 / 1 000 × 100 = 8%."
+   ],
+   [
+    "Revenue, profit and margins",
+    "Revenue reflects sales income; net profit is the result after recognized expenses and taxes. Net margin equals net profit divided by revenue. Comparisons require consistent periods and accounting principles.",
+    "Revenue 1,000; net profit 80.",
+    "What is net margin?",
+    [
+     "80%",
+     "0.8%",
+     "8%"
+    ],
+    2,
+    "80 / 1,000 × 100 = 8%."
+   ]
+  ]
+ ],
+ [
+  "fund-cashflow",
+  [
+   [
+    "Денежный поток и долг",
+    "Операционный денежный поток отражает денежные потоки основной деятельности. Упрощённый свободный денежный поток равен операционному потоку минус капитальные затраты. Долг оценивают с учётом сроков погашения, ставок и способности обслуживать обязательства.",
+    "Операционный поток 120, капитальные затраты 50.",
+    "Каков упрощённый FCF?",
+    [
+     "70",
+     "170",
+     "50"
+    ],
+    0,
+    "120 − 50 = 70."
+   ],
+   [
+    "Грошовий потік і борг",
+    "Операційний грошовий потік відображає кошти основної діяльності. Спрощений вільний потік дорівнює операційному потоку мінус капітальні витрати. Борг оцінюють з огляду на строки, ставки та здатність обслуговувати зобов’язання.",
+    "Операційний потік 120, капітальні витрати 50.",
+    "Який спрощений FCF?",
+    [
+     "70",
+     "170",
+     "50"
+    ],
+    0,
+    "120 − 50 = 70."
+   ],
+   [
+    "Cash flow and debt",
+    "Operating cash flow reflects cash from operations. Simplified free cash flow equals operating cash flow minus capital expenditures. Debt analysis considers maturities, interest rates and debt-servicing capacity.",
+    "Operating cash flow 120; capital expenditures 50.",
+    "What is simplified FCF?",
+    [
+     "70",
+     "170",
+     "50"
+    ],
+    0,
+    "120 − 50 = 70."
+   ]
+  ]
+ ],
+ [
+  "fund-valuation",
+  [
+   [
+    "Капитализация и P/E",
+    "Рыночная капитализация акций равна цене акции, умноженной на число акций в обращении. P/E — отношение капитализации к чистой прибыли, относимой к обыкновенным акционерам, за сопоставимый период. При неположительной прибыли P/E обычно неинформативен. Низкий P/E не доказывает недооценку.",
+    "Цена 20, 100 акций, годовая прибыль 200.",
+    "Каков P/E?",
+    [
+     "2",
+     "10",
+     "100"
+    ],
+    1,
+    "20 × 100 / 200 = 10."
+   ],
+   [
+    "Капіталізація та P/E",
+    "Ринкова капіталізація акцій дорівнює ціні акції, помноженій на кількість акцій в обігу. P/E — відношення капіталізації до чистого прибутку, належного звичайним акціонерам, за зіставний період. За непозитивного прибутку P/E зазвичай неінформативний.",
+    "Ціна 20, 100 акцій, річний прибуток 200.",
+    "Який P/E?",
+    [
+     "2",
+     "10",
+     "100"
+    ],
+    1,
+    "20 × 100 / 200 = 10."
+   ],
+   [
+    "Market capitalization and P/E",
+    "Equity market capitalization equals share price times outstanding shares. P/E divides market cap by comparable-period earnings attributable to common shareholders. P/E is generally not meaningful for nonpositive earnings. A low P/E does not establish undervaluation.",
+    "Price 20, 100 shares, annual earnings 200.",
+    "What is P/E?",
+    [
+     "2",
+     "10",
+     "100"
+    ],
+    1,
+    "20 × 100 / 200 = 10."
+   ]
+  ]
+ ],
+ [
+  "fund-dcf",
+  [
+   [
+    "Дисконтирование и оценка стоимости",
+    "DCF оценивает текущую стоимость ожидаемых будущих денежных потоков с учётом ставки дисконтирования. Результат чувствителен к предположениям о росте, риске и терминальной стоимости. Модель не определяет единственно правильную рыночную цену.",
+    "Ожидаемый условный платёж 121 через два года, ставка 10% в год.",
+    "Какова текущая стоимость?",
+    [
+     "121",
+     "110",
+     "100"
+    ],
+    2,
+    "121 / 1,1² = 100."
+   ],
+   [
+    "Дисконтування та оцінка вартості",
+    "DCF оцінює поточну вартість очікуваних майбутніх грошових потоків з урахуванням ставки дисконтування. Результат чутливий до припущень про зростання, ризик і кінцеву вартість. Модель не визначає єдиної правильної ціни.",
+    "Умовний платіж 121 через два роки, ставка 10% річних.",
+    "Яка поточна вартість?",
+    [
+     "121",
+     "110",
+     "100"
+    ],
+    2,
+    "121 / 1,1² = 100."
+   ],
+   [
+    "Discounting and valuation",
+    "DCF estimates the present value of expected future cash flows using a discount rate. It is sensitive to assumptions about growth, risk and terminal value. It does not establish a uniquely correct market price.",
+    "Hypothetical payment of 121 in two years, discount rate 10% annually.",
+    "What is present value?",
+    [
+     "121",
+     "110",
+     "100"
+    ],
+    2,
+    "121 / 1.1² = 100."
+   ]
+  ]
+ ],
+ [
+  "fund-tokenomics",
+  [
+   [
+    "Токеномика и предложение",
+    "Токеномика изучает выпуск, распределение, назначение, стимулы и разблокировку токенов. Капитализация обращающегося предложения равна цене × обращающееся количество. FDV — условная оценка при полном предложении по текущей цене; она не прогнозирует приток денег. Внутренние SP и MV не являются денежными активами.",
+    "Условный токен стоит 2, в обращении 100, максимальное предложение 500.",
+    "Какова капитализация обращающегося предложения?",
+    [
+     "200",
+     "1 000",
+     "500"
+    ],
+    0,
+    "2 × 100 = 200; FDV при максимальном предложении = 1 000."
+   ],
+   [
+    "Токеноміка та пропозиція",
+    "Токеноміка вивчає випуск, розподіл, призначення, стимули й розблокування токенів. Капіталізація обігової пропозиції дорівнює ціні × кількість в обігу. FDV — умовна оцінка повної пропозиції за поточною ціною, а не прогноз надходження грошей. SP і MV не є грошовими активами.",
+    "Умовний токен коштує 2, в обігу 100, максимальна пропозиція 500.",
+    "Яка капіталізація обігової пропозиції?",
+    [
+     "200",
+     "1 000",
+     "500"
+    ],
+    0,
+    "2 × 100 = 200; FDV за максимальною пропозицією = 1 000."
+   ],
+   [
+    "Tokenomics and supply",
+    "Tokenomics studies issuance, distribution, utility, incentives and unlocks. Circulating market cap equals price × circulating supply. FDV is a hypothetical valuation at full supply and current price, not a forecast of cash inflows. Internal SP and MV are not monetary assets.",
+    "A hypothetical token costs 2, with 100 circulating and a maximum supply of 500.",
+    "What is circulating market cap?",
+    [
+     "200",
+     "1,000",
+     "500"
+    ],
+    0,
+    "2 × 100 = 200; FDV at maximum supply = 1,000."
+   ]
+  ]
+ ],
+ [
+  "fund-dilution",
+  [
+   [
+    "Размывание и разблокировки",
+    "Увеличение количества единиц может уменьшить долю существующего владельца без дополнительного приобретения. Разблокировка не обязательно означает немедленную продажу, а изменение предложения не определяет цену автоматически. Важно изучать расписание и условия выпуска.",
+    "Владелец имеет 10 единиц из 100. После выпуска ещё 100 его количество не изменилось.",
+    "Какова новая доля?",
+    [
+     "10%",
+     "5%",
+     "20%"
+    ],
+    1,
+    "10 / 200 × 100 = 5%."
+   ],
+   [
+    "Розмивання та розблокування",
+    "Збільшення кількості одиниць може зменшити частку наявного власника без додаткового придбання. Розблокування не обов’язково означає негайний продаж, а зміна пропозиції не визначає ціну автоматично. Важливі графік та умови випуску.",
+    "Власник має 10 одиниць зі 100. Після випуску ще 100 його кількість не змінилася.",
+    "Яка нова частка?",
+    [
+     "10%",
+     "5%",
+     "20%"
+    ],
+    1,
+    "10 / 200 × 100 = 5%."
+   ],
+   [
+    "Dilution and unlocks",
+    "Increasing total units can reduce an existing holder's proportional ownership without additional purchases. Unlocks do not necessarily mean immediate sales, and supply changes do not automatically determine price. Review schedules and issuance terms.",
+    "A holder has 10 units out of 100. Another 100 are issued, with holdings unchanged.",
+    "What is the new share?",
+    [
+     "10%",
+     "5%",
+     "20%"
+    ],
+    1,
+    "10 / 200 × 100 = 5%."
+   ]
+  ]
+ ],
+ [
+  "fund-research",
+  [
+   [
+    "Источники и фундаментальная гипотеза",
+    "Первичные источники включают отчётность эмитента, официальную статистику и документы регуляторов. Проверяйте дату, период, валюту, методику, заинтересованность автора и противоречащие сведения. Фундаментальная оценка и техническая форма — разные способы анализа, ни один не гарантирует исход.",
+    "В соцсетях обещают рост прибыли, но отчётность этого не подтверждает.",
+    "Что следует считать проверяемым фактом?",
+    [
+     "Обещание автора",
+     "Популярность публикации",
+     "Данные отчётности с указанием периода"
+    ],
+    2,
+    "Первичные данные позволяют проверить утверждение; прогноз остаётся гипотезой."
+   ],
+   [
+    "Джерела та фундаментальна гіпотеза",
+    "Первинні джерела включають звітність емітента, офіційну статистику та документи регуляторів. Перевіряйте дату, період, валюту, методику, зацікавленість автора й суперечливі відомості. Фундаментальний і технічний аналіз не гарантують результату.",
+    "У соцмережах обіцяють зростання прибутку, але звітність цього не підтверджує.",
+    "Що є перевірюваним фактом?",
+    [
+     "Обіцянка автора",
+     "Популярність публікації",
+     "Дані звітності із зазначенням періоду"
+    ],
+    2,
+    "Первинні дані дають змогу перевірити твердження; прогноз лишається гіпотезою."
+   ],
+   [
+    "Sources and fundamental hypotheses",
+    "Primary sources include issuer filings, official statistics and regulator documents. Check date, reporting period, currency, method, conflicts of interest and contradictory evidence. Fundamental and technical analysis are distinct methods; neither guarantees outcomes.",
+    "Social media promises earnings growth, but filings do not support it.",
+    "Which is a verifiable fact?",
+    [
+     "The author's promise",
+     "The post's popularity",
+     "Reported figures with a defined period"
+    ],
+    2,
+    "Primary data allows claims to be checked; forecasts remain hypotheses."
+   ]
+  ]
+ ]
+];
 const languages=['ru','uk','en'];
-const modules=Object.freeze(['foundations','risk','capital','psychology']);
-function lessons(lang,module='foundations'){const i=languages.includes(lang)?languages.indexOf(lang):2;return (module==='risk'?riskRaw:module==='capital'?capitalRaw:module==='psychology'?psychologyRaw:module==='all'?[...raw,...riskRaw,...capitalRaw,...psychologyRaw]:raw).map(([id,translations])=>{const [title,theory,example,question,options,correct,explanation]=translations[i];return {id,title,theory,example,question,options,correct,explanation};});}
+const modules=Object.freeze(['foundations','risk','capital','psychology','fundamental']);
+function lessons(lang,module='foundations'){const i=languages.includes(lang)?languages.indexOf(lang):2;return (module==='risk'?riskRaw:module==='capital'?capitalRaw:module==='psychology'?psychologyRaw:module==='fundamental'?fundamentalRaw:module==='all'?[...raw,...riskRaw,...capitalRaw,...psychologyRaw,...fundamentalRaw]:raw).map(([id,translations])=>{const [title,theory,example,question,options,correct,explanation]=translations[i];return {id,title,theory,example,question,options,correct,explanation};});}
 function checkAnswer(id,choice,lang){const l=lessons(lang,'all').find(l=>l.id===id);return l&&Number.isInteger(choice)&&choice>=0&&choice<l.options.length?{correct:choice===l.correct,answer:l.correct,explanation:l.explanation}:null;}
 // Hypothetical cash-only long position, no leverage. Costs are estimated per unit.
 function riskCalc({capital,riskPercent,entry,stop,target,entryCost=0,exitCost=0}={}){
@@ -1784,5 +2314,8 @@ function recovery(drawdownPercent){return Number.isFinite(drawdownPercent)&&draw
 function compound({capital,rate,periods}={}){if(![capital,rate,periods].every(Number.isFinite)||capital<0||rate< -100||!Number.isInteger(periods)||periods<0||periods>1000)return null;const value=capital*Math.pow(1+rate/100,periods);return Number.isFinite(value)?{value,change:value-capital}:null;}
 function realReturn(nominal,inflation){if(![nominal,inflation].every(Number.isFinite)||nominal< -100||inflation<=-100)return null;const v=100*((1+nominal/100)/(1+inflation/100)-1);return Number.isFinite(v)?v:null;}
 function portfolioReturn(assets){if(!Array.isArray(assets)||!assets.length||!assets.every(a=>a&&Number.isFinite(a.weight)&&a.weight>=0&&Number.isFinite(a.rate)&&a.rate>=-100)||Math.abs(assets.reduce((sum,a)=>sum+a.weight,0)-100)>1e-8)return null;const v=assets.reduce((sum,a)=>sum+a.weight/100*a.rate,0);return Number.isFinite(v)?v:null;}
-const api=Object.freeze({lessons,checkAnswer,modules,riskCalc,recovery,compound,realReturn,portfolioReturn,languages:Object.freeze(languages)});if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.SunMarketCourse=api;
+function equityMetrics({price,shares,earnings,revenue}={}){if(![price,shares,earnings,revenue].every(Number.isFinite)||price<0||shares<=0||revenue<0)return null;const cap=price*shares,pe=earnings>0?cap/earnings:null,margin=revenue>0?100*earnings/revenue:null;return [cap,pe,margin].every(v=>v===null||Number.isFinite(v))?{cap,pe,margin}:null;}
+function tokenMetrics({price,circulating,maximum}={}){if(![price,circulating,maximum].every(Number.isFinite)||price<0||circulating<0||maximum<=0||circulating>maximum)return null;const cap=price*circulating,fdv=price*maximum;return [cap,fdv].every(Number.isFinite)?{cap,fdv,circulatingPercent:100*circulating/maximum}:null;}
+function presentValue({payment,rate,periods}={}){if(![payment,rate,periods].every(Number.isFinite)||payment<0||rate<=-100||!Number.isInteger(periods)||periods<0||periods>1000)return null;const v=payment/Math.pow(1+rate/100,periods);return Number.isFinite(v)?v:null;}
+const api=Object.freeze({lessons,checkAnswer,modules,riskCalc,recovery,compound,realReturn,portfolioReturn,equityMetrics,tokenMetrics,presentValue,languages:Object.freeze(languages)});if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.SunMarketCourse=api;
 })(typeof window!=='undefined'?window:globalThis);
