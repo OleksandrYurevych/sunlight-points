@@ -59,7 +59,7 @@ function patternFit(id,points,data){
   if(r>0){
    if(id==='closemarub')metrics={shadow:clamp(1-(c.c>c.o?u:d)/r),body:clamp(b/r)};
    else if(id==='beltb'||id==='belts')metrics={shadow:clamp(1-(id==='beltb'?d:u)/r),body:clamp(b/r)};
-   else {const n=avg(data.slice(Math.max(0,c.i-10),c.i).map(v=>v.h-v.l));if(n>0)metrics=id==='longline'?{body:clamp(b/n),shadow:clamp(1-(u+d)/r)}:{body:clamp(1-b/n),range:clamp(1-r/n)};}
+   else {const n=avg(data.slice(Math.max(0,c.i-10),c.i).map(v=>v.h-v.l))||r;if(n>0)metrics=id==='longline'?{body:clamp(b/n),shadow:clamp(1-(u+d)/r)}:{body:clamp(1-b/n),range:clamp(1-r/n)};}
   }
  }else if(['engb','engs','harb','hars','harcross','toptw','bottomtw','matchlow','inside','outside'].includes(id)&&points.length===2){
   const a=data[points[0].i],b=data[points[1].i],r=Math.max(a.h-a.l,b.h-b.l),ab=Math.abs(a.c-a.o),bb=Math.abs(b.c-b.o);
