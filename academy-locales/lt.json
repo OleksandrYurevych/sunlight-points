@@ -1,0 +1,980 @@
+{
+  "lessons": {
+    "market": [
+      "Kas yra rinka?",
+      "Rinkos sujungia pirkėjus ir pardavėjus. Sandoris įvyksta, kai jų sąlygos sutampa. Akcijos reiškia nuosavybės dalis, obligacijos – skolą, valiutų poros lygina dvi valiutas. SunPoint Markets SP ir MV yra vidiniai mokomieji vienetai, o ne piniginis turtas.",
+      "Kotiruotė 4 SP/MV reiškia 4 SP už vieną MV. Trys MV kainuoja 12 SP prieš mokesčius.",
+      "Ką reiškia 4 SP/MV?",
+      [
+        "4 SP už vieną MV",
+        "4 MV už vieną SP",
+        "Garantuota 4 % grąža"
+      ],
+      0,
+      "Kotiruotė išreiškia bazinio vieneto kainą kotiruojamos valiutos vienetais."
+    ],
+    "orders": [
+      "Pavedimai ir vykdymas",
+      "Rinkos pavedimu siekiama nedelsiant įvykdyti sandorį prieinamomis kainomis be kainos garantijos. Limitinis pavedimas nustato didžiausią pirkimo arba mažiausią pardavimo kainą, tačiau negarantuoja įvykdymo. Stop pavedimas aktyvuojamas pasiekus nustatytą ribą; vykdymas priklauso nuo pavedimo tipo.",
+      "Pirkimo limitas 10 neleidžia pirkti už 11, tačiau už 10 gali nebūti pardavėjų.",
+      "Ką riboja pirkimo limitinis pavedimas?",
+      [
+        "Vykdymo laiką",
+        "Didžiausią pirkimo kainą",
+        "Būsimą pelną"
+      ],
+      1,
+      "Limitas nustato priimtiną kainą, bet negarantuoja įvykdymo."
+    ],
+    "liquidity": [
+      "Likvidumas, kainų skirtumas ir praslydimas",
+      "Likvidumas apibūdina galimybę prekiauti turtu reikšmingai nepaveikiant kainos. Bid yra geriausia prieinama pirkimo, ask – geriausia pardavimo kaina. Spread yra ask minus bid. Kainos praslydimas (slippage) yra numatomos ir faktinės vykdymo kainos skirtumas.",
+      "Bid 9,90 ir ask 10,10 sudaro 0,20 skirtumą. Didelis pavedimas gali būti įvykdytas keliomis kainomis.",
+      "Koks kainų skirtumas tarp 9,90 ir 10,10?",
+      [
+        "0,20",
+        "20",
+        "10"
+      ],
+      0,
+      "Spread = ask − bid = 0,20."
+    ],
+    "ohlc": [
+      "Japoniškos žvakės: OHLC",
+      "Žvakė rodo keturias laikotarpio kainas: O – atidarymo, H – aukščiausią, L – žemiausią, C – uždarymo. Kūnas jungia atidarymo ir uždarymo kainas, šešėliai rodo kraštutines reikšmes. Kai C > O, žvakė kylanti, kai C < O – krintanti. Spalvos priklauso nuo nustatymų.",
+      "O=100, H=112, L=96, C=108: kūnas 8, viršutinis šešėlis 4, apatinis šešėlis 4.",
+      "Kuri kaina aukščiausia?",
+      [
+        "108",
+        "100",
+        "112"
+      ],
+      2,
+      "H yra aukščiausia laikotarpio kaina."
+    ],
+    "timeframes": [
+      "Laiko intervalai ir žvakės uždarymas",
+      "Laiko intervalas nustato žvakės trukmę: 1m yra minutė, 1h – valanda. Ilgesni intervalai sujungia sandorius ir paslepia dalį mažesnių judėjimų. Neuždaryta žvakė gali keisti formą ir galutinai nepatvirtina modelio. Trūkstamų sandorių negalima pakeisti išgalvotomis kainomis.",
+      "Valandinė žvakė gali apimti daugybę skirtingų minutės judėjimų.",
+      "Kas gali pasikeisti prieš žvakės uždarymą?",
+      [
+        "Tik pavadinimas",
+        "Aukščiausia, žemiausia ir preliminari uždarymo kaina",
+        "Niekas"
+      ],
+      1,
+      "Galutinės H, L ir C reikšmės žinomos tik laikotarpio pabaigoje."
+    ],
+    "trend": [
+      "Tendencija ir rinkos struktūra",
+      "Kylančią tendenciją dažnai apibūdina aukštesnės viršūnės ir dugnai, krintančią – žemesnės viršūnės ir dugnai. Šoninė rinka neturi pastovios krypties. Tendencija priklauso nuo stebėjimo mastelio ir nebūtinai tęsiasi.",
+      "Viršūnės 105, 110, 115 ir dugnai 98, 103, 108 rodo kylančią struktūrą.",
+      "Kas būdinga kylančiai struktūrai?",
+      [
+        "Žemesnės viršūnės ir dugnai",
+        "Vienodos kainos",
+        "Aukštesnės viršūnės ir dugnai"
+      ],
+      2,
+      "Didėjančių kraštutinių reikšmių seka apibūdina kylančią struktūrą."
+    ],
+    "levels": [
+      "Palaikymas ir pasipriešinimas",
+      "Palaikymas yra zona, kurioje krintančios kainos anksčiau susidūrė su paklausa; pasipriešinimas – zona, kurioje kylančios kainos susidūrė su pasiūla. Tai stebėtos zonos, o ne neįveikiamos kliūtys. Galimi klaidingi pramušimai. Po pramušimo vaidmenys gali pasikeisti, bet tai nėra užtikrinta.",
+      "Pasikartojantys atšokimai aukštyn ties 100 gali rodyti palaikymo zoną.",
+      "Ar palaikymas garantuoja krypties pasikeitimą?",
+      [
+        "Taip, visada",
+        "Ne",
+        "Tik esant žaliai žvakei"
+      ],
+      1,
+      "Lygis yra stebėjimas, o ne būsimo judėjimo garantija."
+    ],
+    "volume": [
+      "Prekybos apimtis",
+      "Apimtis matuoja per laikotarpį prekiautą kiekį, apyvarta – jo vertę. Didesnė apimtis gali rodyti aktyvumą, bet savaime nenustato kainos krypties. Mūsų demonstracinės rinkos SP apimtis atspindi vidinius sandorius, o ne pasaulio biržų apimtį.",
+      "Žvakės apimtis 150 ir palyginamasis vidurkis 100 duoda santykinę apimtį 1,5×.",
+      "Ką reiškia santykinė apimtis 1,5×?",
+      [
+        "Kaina privalo kilti",
+        "Apimtis 50 % didesnė už palyginamąjį vidurkį",
+        "Grąža yra 150 %"
+      ],
+      1,
+      "150 / 100 = 1,5; lyginamas aktyvumas, ne būsimos kainos."
+    ],
+    "indicators": [
+      "Indikatoriai ir jų apribojimai",
+      "SMA ir EMA išlygina kainas; RSI matuoja santykinį impulsą skalėje 0–100; MACD lygina dvi EMA; ATR matuoja kintamumą; Bollingerio juostos rodo statistinį intervalą. Indikatoriai naudoja istorinius duomenis ir gali vėluoti. Kai žvakių per mažai, skaičiavimai neapibrėžti.",
+      "RSI virš 70 tradiciškai laikomas perpirkimo zona, tačiau stipri tendencija gali joje išlikti.",
+      "Ką matuoja ATR?",
+      [
+        "Būsimą tendencijos kryptį",
+        "Prekybos apimtį",
+        "Kintamumą"
+      ],
+      2,
+      "ATR matuoja vidutinį tikrąjį kainos intervalą, o ne kryptį."
+    ],
+    "patterns": [
+      "Grafikų modeliai ir patvirtinimas",
+      "Grafiko modelis yra pasikartojanti kainų judėjimo forma. Svarbūs kontekstas, intervalas ir patvirtinimo kriterijai: galima geometrinė forma dar nėra patvirtintas pramušimas. Panašumo įvertis apibūdina formą, o ne sėkmės tikimybę. Net patvirtinti pramušimai gali nepavykti.",
+      "Dviguba viršūnė gali turėti dvi panašias viršūnes, tačiau kaklo linijos pramušimas patvirtinamas tik atitinkamai užsidarius žvakei.",
+      "Ką reiškia 95 % modelio panašumas?",
+      [
+        "95 % pelno tikimybę",
+        "Geometrinių kriterijų įvertinimą",
+        "Garantuotą krypties pasikeitimą"
+      ],
+      1,
+      "Geometrinis panašumas nėra statistinė grąžos tikimybė."
+    ],
+    "returns": [
+      "Kainų pokyčiai ir sandorių sąnaudos",
+      "Procentinis pokytis = (galutinė kaina − pradinė kaina) / pradinė kaina × 100 %. Sandorio rezultatas priklauso ir nuo kiekio, mokesčių bei kainos praslydimo. Vienodi procentiniai pelnai ir nuostoliai vienas kito nepanaikina.",
+      "100 pakyla 20 % iki 120, tuomet krinta 20 % iki 96: grynasis nuostolis 4 %.",
+      "Koks rezultatas po +20 % ir −20 %?",
+      [
+        "0 %",
+        "−4 %",
+        "+4 %"
+      ],
+      1,
+      "1,20 × 0,80 = 0,96 pradinės vertės."
+    ],
+    "demo": [
+      "Demonstracinės rinkos ir hipotezių tikrinimas",
+      "Demonstracinės rinkos leidžia stebėti neprekiaujant tikrais pinigais. Simuliacijos skiriasi nuo tikrų rinkų likvidumu, dalyviais, sąnaudomis ir vykdymu. Hipotezėms tikrinti reikia iš anksto nustatytų taisyklių ir duomenų, kurie nebuvo naudojami jas kuriant.",
+      "Stebėk modelio pokyčius prieš ir po žvakės uždarymo bei palygink su modelių atlasu.",
+      "Ką įrodo sėkmingas demonstracinis rezultatas?",
+      [
+        "Garantuotą tikrą pelną",
+        "Kad hipotezė visada teisinga",
+        "Tik konkretaus mokomojo stebėjimo rezultatą"
+      ],
+      2,
+      "Simuliacija padeda mokytis, bet neįrodo būsimos grąžos."
+    ],
+    "risk-budget": [
+      "Rizika ir nuostolių biudžetas",
+      "Rizika yra nepalankaus rezultato galimybė, įskaitant visos pozicijos praradimą. Rizikos biudžetas nustato planuojamą nuostolį prieš sandorį. Rizikos procentas yra mokomasis parametras, o ne universali taisyklė.",
+      "Esant hipotetiniam 10 000 kapitalui ir 0,5 % biudžetui, planuojamas nuostolis 50.",
+      "Koks nuostolių biudžetas?",
+      [
+        "500",
+        "50",
+        "5"
+      ],
+      1,
+      "10 000 × 0,005 = 50."
+    ],
+    "risk-stop": [
+      "Stop-loss ir hipotezės paneigimas",
+      "Stop nustato išėjimo sąlygą kainai judant prieš hipotezę. Stop-market negarantuoja vykdymo kainos; stop-limit gali likti neįvykdytas. Kainų spragos ir mažas likvidumas gali didinti nuostolius.",
+      "Hipotetinė ilgoji pozicija už 100, stop 95: planuojama kainos rizika 5 vienetui prieš sąnaudas.",
+      "Ar stop garantuoja lygiai 5 nuostolį?",
+      [
+        "Taip",
+        "Tik naktį",
+        "Ne"
+      ],
+      2,
+      "Faktinė vykdymo kaina gali skirtis nuo stop lygio."
+    ],
+    "risk-position": [
+      "Pozicijos dydis",
+      "Planuojamas pozicijos dydis apskaičiuojamas nuostolių biudžetą dalijant iš vieneto rizikos, įskaitant numatomas sąnaudas. Hipotetinį pirkimą be sverto riboja turimas kapitalas. Apvalinimas žemyn mažina planuojamą riziką.",
+      "Biudžetas 50, įėjimas 100, stop 95, sąnaudos 0: 50 / 5 = 10 vienetų.",
+      "Kiek vienetų galima pirkti pavyzdyje?",
+      [
+        "10",
+        "50",
+        "500"
+      ],
+      0,
+      "50 / (100 − 95) = 10."
+    ],
+    "risk-reward": [
+      "Rizika ir galimas pelnas (R)",
+      "R yra vienas iš pradžių planuotos rizikos vienetas. Galimo grynojo pelno ir planuojamo nuostolio santykis lygina atstumus iki tikslo ir stop, atsižvelgiant į sąnaudas. Pats santykis neapima rezultatų tikimybių.",
+      "Įėjimas 100, stop 95, tikslas 110, be sąnaudų: rizika 5, pelnas 10, santykis 2:1.",
+      "Koks pelno ir rizikos santykis?",
+      [
+        "1:2",
+        "2:1",
+        "10:1"
+      ],
+      1,
+      "10 / 5 = 2. Aukštas santykis negarantuoja pelningumo."
+    ],
+    "risk-expectancy": [
+      "Tikėtinoji vertė",
+      "Tikėtinoji vertė yra vidutinis rezultatas esant numanomoms tikimybėms ir rezultatų dydžiams. Dviejų rezultatų modelyje E = p × W − (1 − p) × L, kur W ir L yra vidutinis grynasis pelnas ir nuostolis. Imčių įverčiai gali būti nestabilūs.",
+      "40 % tikimybė uždirbti 2R ir 60 % tikimybė prarasti 1R duoda E = 0,2R prieš papildomas sąnaudas.",
+      "Kokia tikėtinoji vertė pavyzdyje?",
+      [
+        "−0,2R",
+        "0",
+        "0,2R"
+      ],
+      2,
+      "0,4 × 2 − 0,6 × 1 = 0,2R."
+    ],
+    "risk-drawdown": [
+      "Kapitalo nuosmukis (Drawdown)",
+      "Drawdown matuoja kapitalo sumažėjimą nuo ankstesnės viršūnės. Atsigavimui reikia didesnio procentinio augimo nei nuostolis: esant nuosmukiui d, reikalingas augimas d/(1−d).",
+      "Kapitalas krinta nuo 10 000 iki 8 000: nuosmukis 20 %, atsigavimui reikia 25 % augimo.",
+      "Koks augimas kompensuoja 20 % nuostolį?",
+      [
+        "25 %",
+        "20 %",
+        "10 %"
+      ],
+      0,
+      "2 000 / 8 000 = 25 %."
+    ],
+    "risk-leverage": [
+      "Finansinis svertas ir priverstinis likvidavimas",
+      "Svertas didina rinkos poziciją nuosavo kapitalo atžvilgiu. Jis sustiprina pelną ir nuostolius; maržos reikalavimai gali priversti uždaryti poziciją. Kai kurių produktų nuostoliai gali viršyti įneštą kapitalą.",
+      "Esant 5 000 pozicijai ir 1 000 kapitalui, 10 % kainos kritimas reiškia 500 nuostolį prieš sąnaudas.",
+      "Kokia kapitalo dalis prarandama?",
+      [
+        "10 %",
+        "50 %",
+        "5 %"
+      ],
+      1,
+      "500 / 1 000 = 50 %. Supaprastintas pavyzdys nėra likvidavimo modelis."
+    ],
+    "risk-correlation": [
+      "Bendra rizika ir koreliacija",
+      "Kelių pozicijų negalima vertinti vien pagal jų skaičių. Turtas gali judėti kartu, ypač įtampos sąlygomis. Atskirų planuojamų nuostolių sumą galima naudoti kaip scenarijų, bet ne kaip garantuotą viršutinę ribą.",
+      "Trys pozicijos, kurių kiekvienos nuostolių biudžetas 100, esant kainų spragoms gali vienu metu prarasti 300 ar daugiau.",
+      "Ar trys skirtingi aktyvai garantuoja nepriklausomą riziką?",
+      [
+        "Taip",
+        "Tik esant žemoms kainoms",
+        "Ne"
+      ],
+      2,
+      "Koreliacijos keičiasi, bendri veiksniai gali paveikti daug aktyvų."
+    ],
+    "risk-streak": [
+      "Nuostolių serijos ir kapitalo išsekimo rizika",
+      "Net esant teigiamai tikėtinajai vertei galimos nuostolių serijos. Prarandant pastovią dabartinio kapitalo dalį f, po n vienodų santykinių nuostolių lieka (1−f)^n pradinio kapitalo. Modelis neapima kainų spragų ir mokesčių.",
+      "Po penkių hipotetinių 2 % nuostolių lieka 0,98⁵ ≈ 90,39 % pradinio kapitalo.",
+      "Apytiksliai kiek kapitalo lieka?",
+      [
+        "90,39 %",
+        "98 %",
+        "50 %"
+      ],
+      0,
+      "0,98⁵ ≈ 0,9039."
+    ],
+    "risk-plan": [
+      "Rizikos planas ir nepalankūs scenarijai",
+      "Mokomajame plane fiksuojama hipotezė, priimtinas nuostolis, išėjimo sąlygos, numatomos sąnaudos ir nepalankūs vykdymo scenarijai. Testai nepalankiausiomis sąlygomis nagrinėja didesnius nepalankius judėjimus negarantuodami saugumo. Demonstracinių rezultatų negalima automatiškai perkelti į tikrą prekybą.",
+      "Įėjus už 100, stop 95 dėl kainos spragos įvykdomas už 90: vieneto kainos nuostolis padvigubėja.",
+      "Ką rodo scenarijus?",
+      [
+        "Stop visada įvykdomas už 95",
+        "Faktinis nuostolis gali viršyti planuotą",
+        "Kaina privalo sugrįžti"
+      ],
+      1,
+      "100 − 90 = 10 vietoje planuotų 5."
+    ],
+    "capital-allocation": [
+      "Kapitalo paskirstymas",
+      "Kapitalas paskirstomas tarp aktyvų, likvidžių rezervų ir kitų tikslų. Pozicijos svoris yra jos vertė, padalyta iš bendros portfelio vertės. Paskirstymas priklauso nuo laiko horizonto, įsipareigojimų ir gebėjimo toleruoti nuostolius.",
+      "Hipotetiniame 10 000 vienetų portfelyje 2 000 vertės pozicijos svoris 20 %.",
+      "Koks pozicijos svoris?",
+      [
+        "2 %",
+        "20 %",
+        "50 %"
+      ],
+      1,
+      "2 000 / 10 000 × 100 = 20 %."
+    ],
+    "capital-diversification": [
+      "Diversifikavimas ir koncentracija",
+      "Diversifikavimas paskirsto rizikos pozicijas tarp skirtingų rizikos šaltinių. Daug to paties sektoriaus aktyvų nebūtinai yra nepriklausomi. Koncentracija didina vienos pozicijos įtaką; diversifikavimas nepanaikina nuostolių.",
+      "Penki nuo tos pačios įmonės priklausantys aktyvai vis dar gali reikšti koncentraciją.",
+      "Kas svarbu diversifikuojant?",
+      [
+        "Tik pavadinimų skaičius",
+        "Tik aktyvų kainos",
+        "Skirtingi rizikos šaltiniai"
+      ],
+      2,
+      "Skirtingi pavadinimai negarantuoja nepriklausomos rizikos."
+    ],
+    "capital-compound": [
+      "Sudėtinės palūkanos",
+      "Reinvestavimas kiekvienu laikotarpiu keičia kito laikotarpio skaičiavimo pagrindą. Esant pastoviai normai r ir n laikotarpių, rezultatas yra C × (1+r)^n. Tai matematinis scenarijus, ne grąžos prognozė; tikros normos kinta.",
+      "1 000 su hipotetine 10 % laikotarpio norma per du laikotarpius išauga iki 1 210.",
+      "Kokia galutinė vertė?",
+      [
+        "1 200",
+        "1 210",
+        "2 000"
+      ],
+      1,
+      "1 000 × 1,1² = 1 210."
+    ],
+    "capital-return": [
+      "Portfelio grąža",
+      "Be išorinių įmokų ir išėmimų laikotarpio portfelio grąža yra pradinių aktyvų svorių ir atitinkamų grąžų sandaugų suma. Pinigų srautams reikalingi kiti matavimo metodai, pavyzdžiui, TWR arba MWR.",
+      "60 % portfelio pakyla 10 %, 40 % krinta 5 %: grąža 4 %.",
+      "Kokia grąža pavyzdyje?",
+      [
+        "4 %",
+        "5 %",
+        "15 %"
+      ],
+      0,
+      "0,6 × 10 % + 0,4 × (−5 %) = 4 %."
+    ],
+    "capital-rebalance": [
+      "Portfelio perbalansavimas",
+      "Kainų pokyčiai keičia portfelio svorius. Perbalansavimas atkuria pasirinktą paskirstymą ir gali sukelti sandorių bei mokesčių sąnaudų. Tiksliniai svoriai ir dažnis nėra universalūs.",
+      "Aktyvas A sudaro 70 iš 100 vienetų, tikslas 60 %. Nesant sąnaudų, reikia perskirstyti 10 vienetų.",
+      "Ką reiškia perbalansavimas?",
+      [
+        "Garantuotą pelną",
+        "Kiekvienos pozicijos padvigubinimą",
+        "Tikslinių svorių atkūrimą"
+      ],
+      2,
+      "Perbalansavimas atkuria paskirstymą, bet negarantuoja grąžos."
+    ],
+    "capital-inflation": [
+      "Nominalioji ir realioji grąža",
+      "Nominalioji grąža matuoja sumos pokytį, realioji – perkamosios galios pokytį. Tiksli formulė (1 + nominalioji grąža) / (1 + infliacija) − 1.",
+      "8 % nominalioji grąža esant 5 % infliacijai atitinka apie 2,86 % realųjį augimą.",
+      "Kokia realioji grąža?",
+      [
+        "13 %",
+        "Apie 2,86 %",
+        "8 %"
+      ],
+      1,
+      "1,08 / 1,05 − 1 ≈ 0,02857."
+    ],
+    "capital-reserve": [
+      "Rezervai ir kapitalo išsaugojimas",
+      "Rezervai padeda vykdyti įsipareigojimus neparduodant aktyvų nepalankiu metu. Likvidumas, laiko horizontas ir galimi nuostoliai vertinami atskirai. Būtinųjų išlaidų pinigai ir mokomasis kapitalas turi skirtingą paskirtį.",
+      "Būsimas mokėjimas 1 000 ir turimi rezervai 600 sudaro 400 trūkumą.",
+      "Ką rodo pavyzdys?",
+      [
+        "400 likvidumo trūkumą",
+        "Garantuotą 600 nuostolį",
+        "1 000 pelną"
+      ],
+      0,
+      "1 000 − 600 = 400: likvidumo trūkumas."
+    ],
+    "capital-benchmark": [
+      "Rezultatai ir palyginamieji indeksai",
+      "Palyginimas su tinkamu indeksu reikalauja to paties laikotarpio, valiutos, palyginamų sąnaudų ir rizikos skirtumų įvertinimo. Absoliutus pelnas neįrodo veiksmingo kapitalo naudojimo. Trumpalaikiai vertinimai gali būti nepatikimi.",
+      "Hipotetinis portfelis pakyla 6 %, palyginamasis indeksas 4 %: skirtumas prieš rizikos korekciją 2 procentiniai punktai.",
+      "Koks skirtumas?",
+      [
+        "2 procentiniai punktai",
+        "50 procentinių punktų",
+        "10 %"
+      ],
+      0,
+      "6 % − 4 % = 2 procentiniai punktai."
+    ],
+    "psych-fomo": [
+      "FOMO: baimė praleisti galimybę",
+      "FOMO atsiranda, kai kainų kilimas ar kitų rezultatai sukelia skubos pojūtį. Emociniai sprendimai gali pakeisti iš anksto nustatytus kriterijus. Praleista galimybė nėra finansinis nuostolis.",
+      "Kaina greitai kyla, bet mokomosios hipotezės kriterijai neįvykdyti. Kilimas savaime jos nepatvirtina.",
+      "Kas yra neįvykęs sandoris?",
+      [
+        "Neišvengiamas nuostolis",
+        "Neišnaudota galimybė, o ne tikras nuostolis",
+        "Būtinybė nedelsiant įeiti į rinką"
+      ],
+      1,
+      "Be sandorio prekybos nuostolis neatsiranda."
+    ],
+    "psych-loss": [
+      "Nuostolių vengimas",
+      "Nuostolių vengimas – polinkis nuostolius išgyventi stipriau nei lygiaverčius laimėjimus. Tai gali apsunkinti objektyvų naujos informacijos vertinimą. Įėjimo kaina savaime nenustato būsimos kainos.",
+      "Mokomoji hipotezė paneigta, bet dalyvis laukia senos kainos grįžimo vien tam, kad nepripažintų klaidos.",
+      "Kokį kognityvinį šališkumą rodo pavyzdys?",
+      [
+        "Diversifikavimą",
+        "Nuostolių vengimą",
+        "Perbalansavimą"
+      ],
+      1,
+      "Nenoras pripažinti nuostolį gali apsunkinti hipotezės vertinimą."
+    ],
+    "psych-revenge": [
+      "Keršto prekyba (Revenge Trading)",
+      "Keršto prekyba yra impulsyvus noras nedelsiant susigrąžinti nuostolį nauju sandoriu. Ankstesni nuostoliai nedidina kitos hipotezės teisingumo tikimybės. Pertrauka ir proceso peržiūra padeda atskirti emocijas nuo vertinimo.",
+      "Po dviejų imituotų nuostolių dalyvis didina kitą poziciją vien tam, kad greitai atgautų nuostolius.",
+      "Kas skatina šį sprendimą?",
+      [
+        "Nauja patikrinta informacija",
+        "Garantuotas grafiko modelis",
+        "Noras susigrąžinti nuostolius"
+      ],
+      2,
+      "Ankstesni nuostoliai savaime nepatvirtina naujos hipotezės."
+    ],
+    "psych-overconfidence": [
+      "Perdėtas pasitikėjimas savimi ir atsitiktinumas",
+      "Pelno serija gali sukelti perdėtą pasitikėjimą savimi. Maža imtis neleidžia patikimai atskirti įgūdžių nuo atsitiktinumo. Sėkmė simuliacijoje neįrodo būsimo pelningumo.",
+      "Trys iš eilės sėkmingi imituoti sandoriai neįrodo strategijos atsparumo.",
+      "Ką galima spręsti iš trijų rezultatų?",
+      [
+        "Tik šios mažos imties rezultatą",
+        "Garantuotą sėkmę",
+        "Rizikos nebuvimą"
+      ],
+      0,
+      "Atsparumui vertinti reikia daugiau duomenų ir testų."
+    ],
+    "psych-confirmation": [
+      "Patvirtinimo šališkumas",
+      "Patvirtinimo šališkumas – polinkis ieškoti ir interpretuoti įrodymus, palaikančius esamą įsitikinimą. Objektyvus vertinimas atsižvelgia ir į sąlygas, galinčias paneigti hipotezę.",
+      "Nustatomas galimas krypties pasikeitimas, tačiau kai kurie duomenys jam prieštarauja. Jų ignoravimas lemia vienpusį vertinimą.",
+      "Kas padeda patikrinti hipotezę?",
+      [
+        "Ieškoti tik patvirtinančių įrodymų",
+        "Ieškoti tiek palaikančių, tiek prieštaraujančių įrodymų",
+        "Ignoruoti prieštaravimus"
+      ],
+      1,
+      "Prieštaraujantys įrodymai taip pat svarbūs vertinant."
+    ],
+    "psych-anchoring": [
+      "Inkaro efektas",
+      "Inkaro efektas reiškia pernelyg didelę priklausomybę nuo pirmos pastebėtos reikšmės ar įverčio. Ankstesnė viršūnė, įėjimo kaina ar prognozė gali tapti psichologiniu atskaitos tašku nepaisant pasikeitusių sąlygų.",
+      "Aktyvas anksčiau kainavo 100. Dabartinė 50 kaina automatiškai nereiškia galimybės.",
+      "Ką įrodo ankstesnė viršūnė?",
+      [
+        "Būtiną kainos sugrįžimą",
+        "Garantuotą nepakankamą įvertinimą",
+        "Tik istorinį faktą"
+      ],
+      2,
+      "Istorinė kaina negarantuoja būsimos vertės."
+    ],
+    "psych-recency": [
+      "Naujausių įvykių pervertinimas",
+      "Šis šališkumas suteikia pernelyg didelę reikšmę naujausiems stebėjimams, palyginti su platesne informacija. Kelios kylančios žvakės negarantuoja kilimo tęsinio. Svarbūs mastelis ir kontekstas.",
+      "Po trijų žalių žvakių dalyvis tolesnį kilimą laiko neišvengiamu.",
+      "Kokia klaida padaryta?",
+      [
+        "OHLC naudojimas",
+        "Naujausių stebėjimų pervertinimas",
+        "Apimties skaičiavimas"
+      ],
+      1,
+      "Trumpa seka negarantuoja kito rezultato."
+    ],
+    "psych-herd": [
+      "Bandos elgesys ir socialinis spaudimas",
+      "Socialinis pritarimas gali paskatinti mėgdžioti kitus be nepriklausomo vertinimo. Populiarumas neįrodo tiesos. Reikia atskirti stebėjimus, hipotezes ir reklaminius teiginius.",
+      "Daugelis pokalbyje žada garantuotą pelną. Žinučių skaičius nėra rinkos įrodymas.",
+      "Ką rodo pažado populiarumas?",
+      [
+        "Garantuotą grąžą",
+        "Prognozės tikslumą",
+        "Tik įsitikinimo paplitimą"
+      ],
+      2,
+      "Populiarumas ir patikimumas yra skirtingos sąvokos."
+    ],
+    "psych-overtrade": [
+      "Perteklinė prekyba ir nuovargis",
+      "Overtrading reiškia perteklinę prekybos veiklą, palyginti su iš anksto nustatytu procesu. Dažni sandoriai didina bendras sąnaudas, nuovargis gali mažinti dėmesį. Tinkamo scenarijaus nebuvimas yra priimtinas.",
+      "Dešimt papildomų sandorių po 2 vienetus mokesčio sukelia 20 vienetų sąnaudas be kitų išlaidų.",
+      "Kokie bendri papildomi mokesčiai?",
+      [
+        "20",
+        "2",
+        "200"
+      ],
+      0,
+      "10 × 2 = 20. Dažnis savaime neįrodo kokybės."
+    ],
+    "psych-process": [
+      "Drausmė ir proceso vertinimas",
+      "Sprendimo kokybė ir jo atsitiktinis rezultatas yra skirtingi dalykai. Gerai pagrįstas imituotas sprendimas gali lemti nuostolį, blogai pagrįstas – pelną. Proceso vertinimas apima taisyklių laikymąsi, sąnaudas ir duomenų kokybę.",
+      "Dalyvis pažeidžia mokomąjį planą, bet uždirba pelno. Vienas rezultatas nepatvirtina proceso.",
+      "Ką šiuo atveju rodo pelnas?",
+      [
+        "Taisyklių pažeidimas visada naudingas",
+        "Stebėtą rezultatą, o ne sprendimo kokybės įrodymą",
+        "Rizikos nebuvimą"
+      ],
+      1,
+      "Vienas rezultatas nepakeičia proceso vertinimo."
+    ],
+    "fund-macro": [
+      "Makroekonomika ir BVP",
+      "Bendrasis vidaus produktas (BVP) matuoja per nustatytą laikotarpį ekonomikoje pagamintų galutinių prekių ir paslaugų vertę. Realusis BVP atsižvelgia į kainų pokyčius. Rinkos reaguoja ir į nukrypimus nuo lūkesčių, ne tik į paskelbtus duomenis.",
+      "Realusis BVP padidėja nuo 100 iki 103 hipotetinių vienetų.",
+      "Koks realusis augimas?",
+      [
+        "3 %",
+        "103 %",
+        "0,3 %"
+      ],
+      0,
+      "(103/100 − 1) × 100 = 3 %."
+    ],
+    "fund-inflation": [
+      "Infliacija ir kainų indeksai",
+      "Infliacija yra bendrojo kainų lygio kilimas. Vartotojų kainų indeksas stebi prekių ir paslaugų krepšelio sąnaudų pokyčius. Infliacijos tempo mažėjimas nereiškia kainų kritimo.",
+      "Indeksas per metus pakyla nuo 120 iki 126.",
+      "Kokia metinė infliacija?",
+      [
+        "6 %",
+        "5 %",
+        "26 %"
+      ],
+      1,
+      "(126/120 − 1) × 100 = 5 %."
+    ],
+    "fund-rates": [
+      "Palūkanų normos ir centriniai bankai",
+      "Pinigų politika veikia finansavimo sąnaudas, paklausą ir aktyvų vertinimą. Kitoms sąlygoms nekintant, didesnė reikalaujama grąža mažina fiksuotų būsimų mokėjimų dabartinę vertę. Rinkos reakcija priklauso ir nuo lūkesčių.",
+      "110 mokėjimas po metų šiandien vertas 100, kai diskonto norma 10 %.",
+      "Kas nutinka dabartinei vertei padidėjus diskonto normai?",
+      [
+        "Ji visada didėja",
+        "Ji nesikeičia",
+        "Ji mažėja, kitoms sąlygoms nekintant"
+      ],
+      2,
+      "Dabartinė vertė = būsimas mokėjimas / (1 + norma)."
+    ],
+    "fund-news": [
+      "Ekonominis kalendorius ir lūkesčiai",
+      "Užimtumo, infliacijos, BVP duomenų ir centrinių bankų sprendimų paskelbimas gali keisti lūkesčius. Svarbūs ataskaitinis laikotarpis, paskelbimo laikas, duomenų patikslinimai ir nuokrypiai nuo bendros prognozės. Reakcijos kryptis negarantuojama.",
+      "Tikėtasi 3 % infliacijos, tačiau paskelbta 4 %.",
+      "Koks nuokrypis nuo lūkesčių?",
+      [
+        "1 procentinis punktas",
+        "4 procentiniai punktai",
+        "7 %"
+      ],
+      0,
+      "4 % − 3 % = 1 procentinis punktas."
+    ],
+    "fund-statements": [
+      "Trys finansinės ataskaitos",
+      "Balansas rodo turtą, įsipareigojimus ir nuosavą kapitalą nustatytą dieną. Pelno (nuostolių) ataskaita rodo laikotarpio pajamas ir sąnaudas. Pinigų srautų ataskaita rodo pinigų judėjimą. Pelnas ir pinigų srautai skiriasi.",
+      "Turtas 500, įsipareigojimai 300.",
+      "Koks nuosavas kapitalas?",
+      [
+        "800",
+        "200",
+        "300"
+      ],
+      1,
+      "Turtas minus įsipareigojimai = 200."
+    ],
+    "fund-margin": [
+      "Pajamos, pelnas ir maržos",
+      "Apyvarta atspindi apskaitoje pripažintas pardavimo pajamas. Grynasis pelnas yra rezultatas po pripažintų sąnaudų ir mokesčių. Grynoji marža – grynasis pelnas, padalytas iš apyvartos. Palyginimui reikia palyginamų laikotarpių ir apskaitos taisyklių.",
+      "Apyvarta 1 000, grynasis pelnas 80.",
+      "Kokia grynoji marža?",
+      [
+        "80 %",
+        "0,8 %",
+        "8 %"
+      ],
+      2,
+      "80 / 1 000 × 100 = 8 %."
+    ],
+    "fund-cashflow": [
+      "Pinigų srautai ir skolos",
+      "Pagrindinės veiklos pinigų srautas atspindi įmonės veiklos pinigų judėjimą. Supaprastintas laisvasis pinigų srautas yra pagrindinės veiklos srautas minus kapitalo išlaidos. Skolų analizėje atsižvelgiama į terminus, palūkanas ir gebėjimą aptarnauti skolą.",
+      "Pagrindinės veiklos pinigų srautas 120, kapitalo išlaidos 50.",
+      "Koks supaprastintas FCF?",
+      [
+        "70",
+        "170",
+        "50"
+      ],
+      0,
+      "120 − 50 = 70."
+    ],
+    "fund-valuation": [
+      "Rinkos kapitalizacija ir P/E",
+      "Akcijų rinkos kapitalizacija yra akcijos kaina, padauginta iš apyvartoje esančių akcijų skaičiaus. P/E dalija kapitalizaciją iš paprastųjų akcijų savininkams tenkančio pelno per palyginamą laikotarpį. Esant nuliniam ar neigiamam pelnui, P/E paprastai mažai informatyvus. Mažas P/E neįrodo nepakankamo įvertinimo.",
+      "Kaina 20, 100 akcijų, metinis pelnas 200.",
+      "Koks P/E santykis?",
+      [
+        "2",
+        "10",
+        "100"
+      ],
+      1,
+      "20 × 100 / 200 = 10."
+    ],
+    "fund-dcf": [
+      "Diskontavimas ir vertinimas",
+      "DCF metodas diskonto norma įvertina numatomų būsimų pinigų srautų dabartinę vertę. Rezultatas jautrus augimo, rizikos ir galutinės vertės prielaidoms. Metodas nenustato vienos teisingos rinkos kainos.",
+      "Hipotetinis 121 mokėjimas po dvejų metų, metinė diskonto norma 10 %.",
+      "Kokia dabartinė vertė?",
+      [
+        "121",
+        "110",
+        "100"
+      ],
+      2,
+      "121 / 1,1² = 100."
+    ],
+    "fund-tokenomics": [
+      "Tokenomika ir žetonų pasiūla",
+      "Tokenomika nagrinėja žetonų emisiją, paskirstymą, naudingumą, paskatas ir atrakinimą. Apyvartoje esančių žetonų kapitalizacija yra kaina × apyvartoje esantis kiekis. FDV yra hipotetinis visos pasiūlos įvertinimas dabartine kaina, o ne kapitalo įplaukų prognozė. Vidiniai SP ir MV nėra piniginis turtas.",
+      "Hipotetinis žetonas kainuoja 2, apyvartoje yra 100, didžiausia pasiūla 500.",
+      "Kokia apyvartoje esančių žetonų kapitalizacija?",
+      [
+        "200",
+        "1 000",
+        "500"
+      ],
+      0,
+      "2 × 100 = 200; FDV esant didžiausiai pasiūlai = 1 000."
+    ],
+    "fund-dilution": [
+      "Nuosavybės dalies sumažėjimas ir žetonų atrakinimas",
+      "Vienetų skaičiaus augimas gali sumažinti esamo savininko dalį, jei jis neperka papildomų vienetų. Atrakinimas nebūtinai reiškia nedelsiamą pardavimą, o pasiūlos pokyčiai automatiškai nenustato kainos. Patikrink emisijos grafiką ir sąlygas.",
+      "Savininkas turi 10 iš 100 vienetų. Išleidžiama dar 100, jo kiekis nesikeičia.",
+      "Kokia nauja jo dalis?",
+      [
+        "10 %",
+        "5 %",
+        "20 %"
+      ],
+      1,
+      "10 / 200 × 100 = 5 %."
+    ],
+    "fund-research": [
+      "Šaltiniai ir fundamentaliosios hipotezės",
+      "Pirminiai šaltiniai apima emitentų ataskaitas, oficialią statistiką ir priežiūros institucijų dokumentus. Patikrink datą, ataskaitinį laikotarpį, valiutą, metodą, interesų konfliktus ir prieštaraujančius įrodymus. Fundamentalioji ir techninė analizė yra skirtingi metodai; nė vienas negarantuoja rezultatų.",
+      "Socialiniuose tinkluose žadamas pelno augimas, tačiau ataskaitos jo nepatvirtina.",
+      "Kas yra patikrinamas faktas?",
+      [
+        "Autoriaus pažadas",
+        "Įrašo populiarumas",
+        "Paskelbti konkretaus laikotarpio duomenys"
+      ],
+      2,
+      "Pirminiai duomenys leidžia tikrinti teiginius; prognozės lieka hipotezėmis."
+    ],
+    "crypto-ledger": [
+      "Kriptovaliutos ir blokų grandinės",
+      "Kriptovaliuta yra skaitmeninis turtas, kurio pervedimo taisykles nustato tinklo protokolas. Blokų grandinė yra susietų duomenų blokų registras, kurio kopijas gali palaikyti nepriklausomi mazgai. Ne visas skaitmeninis turtas decentralizuotas.",
+      "Mazgai tikrina pervedimą pagal tinklo taisykles.",
+      "Kas yra blokų grandinė?",
+      [
+        "Biržos slaptažodis",
+        "Tarpusavyje susietų duomenų registras",
+        "Kainos kilimo garantija"
+      ],
+      1,
+      "Blokų grandinė saugo informaciją, o ne grąžos pažadus."
+    ],
+    "crypto-bitcoin": [
+      "Bitcoin, kriptografinės maišos reikšmės ir patvirtinimai",
+      "Bitcoin sieja blokus kriptografinėmis maišos reikšmėmis ir leidžia išleisti lėšas skaitmeniniais parašais. Mazgai tikrina taisykles; kasėjai kuria blokus naudodami darbo įrodymą. Patvirtinimai mažina reorganizavimo riziką, bet nesuteikia absoliučios garantijos.",
+      "Į bloką įtrauktas sandoris gauna pirmą patvirtinimą.",
+      "Ką įrodo skaitmeninis parašas?",
+      [
+        "Autorizavimą atitinkamu raktu",
+        "Tapatybę pagal pasą",
+        "Garantuotą pelną"
+      ],
+      0,
+      "Parašas įrodo atitinkamo rakto kontrolę, o ne asmens tapatybę."
+    ],
+    "crypto-consensus": [
+      "Konsensusas: Proof of Work ir Proof of Stake",
+      "PoW naudoja skaičiavimo darbą; PoS naudoja validatorių ekonominį įnašą ir protokolo taisykles. Ištekliai, rizika ir sandorių galutinumas skiriasi. Staking gali apimti lėšų užrakinimą, kainų pokyčius ir sankcijas.",
+      "Bitcoin naudoja PoW, Ethereum – PoS.",
+      "Ką reiškia PoS?",
+      [
+        "Garantuotas palūkanas",
+        "Proof of Work",
+        "Proof of Stake (turimos dalies įrodymas)"
+      ],
+      2,
+      "Proof of Stake naudoja ekonominį įnašą ir konsensuso taisykles."
+    ],
+    "crypto-coins": [
+      "Monetos, žetonai ir išmaniosios sutartys",
+      "Vietinė moneta priklauso tinklo protokolui. Žetoną galima išleisti esamame tinkle išmaniąja sutartimi. Išmaniosios sutartys yra programos su vykdymo taisyklėmis; kodo klaidos ir administratorių teisės kelia riziką.",
+      "ETH yra vietinis Ethereum aktyvas; ERC-20 yra pakeičiamų žetonų standartas.",
+      "Kas yra išmanioji sutartis?",
+      [
+        "Programa su vykdymo taisyklėmis",
+        "Banko indėlis",
+        "Draudimas nuo nuostolių"
+      ],
+      0,
+      "Kodas vykdo taisykles, bet negarantuoja jų saugumo."
+    ],
+    "crypto-wallet": [
+      "Piniginė, adresas ir privatusis raktas",
+      "Piniginė valdo raktus, o ne saugo monetas failuose. Viešasis adresas naudojamas lėšoms gauti; privatusis raktas autorizuoja parašus. Atkūrimo frazė gali atkurti daugelio piniginių raktus. Niekada jos neatskleisk.",
+      "Asmuo, apsimetantis pagalbos tarnybos darbuotoju, prašo atkūrimo frazės. Tai pavojinga.",
+      "Ko negalima atskleisti net pagalbos tarnybai?",
+      [
+        "Viešojo gavimo adreso",
+        "Privačiojo rakto arba atkūrimo frazės",
+        "Tinklo pavadinimo"
+      ],
+      1,
+      "Slaptųjų raktų turėtojas gali kontroliuoti lėšas."
+    ],
+    "crypto-custody": [
+      "Trečiosios šalies saugojimas ir savarankiškas saugojimas",
+      "Savarankiškai saugodamas naudotojas atsako už raktus ir atsargines kopijas. Trečiosios šalies saugojimo atveju raktus valdo tarpininkas, todėl atsiranda kibernetinių atakų, nemokumo ar blokavimo rizika. Aparatinės piniginės mažina kai kurias rizikas, bet neapsaugo nuo visų klaidų.",
+      "Biržos sąskaitos likutis nereiškia biržos privačiųjų raktų kontrolės.",
+      "Kokią papildomą riziką kelia trečiosios šalies saugojimas?",
+      [
+        "Garantuotą grąžinimą",
+        "Rizikos nebuvimą",
+        "Tarpininko riziką"
+      ],
+      2,
+      "Prieiga prie lėšų priklauso nuo tarpininko."
+    ],
+    "crypto-transfer": [
+      "Tinklai, mokesčiai ir pervedimai",
+      "Tas pats simbolis gali egzistuoti skirtinguose tinkluose. Adresas, tinklas, aktyvas ir prireikus memo/tag turi atitikti gavėjo duomenis. Mokesčiai priklauso nuo protokolo taisyklių ir tinklo apkrovos. Klaidingi pervedimai dažnai negrįžtami.",
+      "Vienodi žetonų pavadinimai nereiškia suderinamų tinklų.",
+      "Ką reikia patikrinti prieš pervedimą?",
+      [
+        "Tik kainą",
+        "Tinklą, adresą, aktyvą ir reikalingus duomenis",
+        "Tik logotipą"
+      ],
+      1,
+      "Visi pervedimo duomenys turi sutapti; klaidos gali būti negrįžtamos."
+    ],
+    "crypto-stable": [
+      "Stabiliosios monetos ir kainos susiejimo praradimas",
+      "Stabilioji moneta siekia išlaikyti kainą arti atskaitos vertės. Mechanizmai apima rezervus, užstatą ir algoritmines taisykles. Kainos susiejimas gali nutrūkti, gali kilti išpirkimo, likvidumo ar sandorio šalies problemų.",
+      "Hipotetiniu žetonu, kurio tikslinė kaina 1, prekiaujama už 0,90.",
+      "Kas atsitiko?",
+      [
+        "10 % nuokrypis nuo atskaitos vertės",
+        "Garantuota 10 % grąža",
+        "Kaina negali keistis"
+      ],
+      0,
+      "Kaina nukrypo 10 %; susiejimas nėra garantija."
+    ],
+    "crypto-exchange": [
+      "CEX, DEX ir neatidėliotinų sandorių rinkos",
+      "Centralizuota birža (CEX) paprastai valdo sąskaitas ir pavedimus. Decentralizuota birža (DEX) naudoja protokolą ir išmaniąsias sutartis. Spot rinkoje keičiamas pats aktyvas, skirtingai nuo išvestinių finansinių priemonių. Sąnaudos, likvidumas ir rizika skiriasi.",
+      "Keitimas DEX gali vykti per likvidumo fondą.",
+      "Kas būdinga DEX?",
+      [
+        "Visada nuliniai mokesčiai",
+        "Visada garantuota kaina",
+        "Vykdymas per decentralizuotą protokolą"
+      ],
+      2,
+      "DEX naudoja protokolą; vykdymo ir kodo rizika išlieka."
+    ],
+    "crypto-defi": [
+      "DeFi, likvidumo fondai ir grąža",
+      "DeFi apima blokų grandine pagrįstas finansines programas, pavyzdžiui, keitimą ir skolinimą. Likvidumo teikėjai susiduria su fondo sudėties pokyčiais, sutarčių rizika ir galimais nuostoliais, palyginti su paprastu aktyvų laikymu. APY yra įvertinta metinė grąža su sudėtinėmis palūkanomis, ne garantuota norma.",
+      "Reklamuojama didelė APY gali priklausyti nuo laikinų paskatų.",
+      "Ką reiškia didelė APY?",
+      [
+        "Garantuotus mokėjimus",
+        "Įvertintą metinę grąžą pagal tam tikras prielaidas",
+        "Rizikos nebuvimą"
+      ],
+      1,
+      "Įverčiai priklauso nuo normų ir sąlygų; faktiniai rezultatai gali skirtis."
+    ],
+    "crypto-explorer": [
+      "Blokų grandinės naršyklės ir skaidrumas",
+      "Naršyklės rodo prieinamus tinklo duomenis, įskaitant sandorius, blokus, būsenas ir adresus. Sandorio maišos reikšmė yra identifikatorius, o ne slaptasis raktas. Viešieji tinklai dažnai pseudoniminiai, tačiau adresų veiklą galima susieti su asmenimis. Naršyklė neįrodo projekto patikimumo.",
+      "Pagal maišos reikšmę galima rasti sandorį atitinkamame tinkle.",
+      "Ką leidžia sandorio maišos reikšmė?",
+      [
+        "Rasti prieinamus sandorio duomenis",
+        "Atskleisti privatųjį raktą",
+        "Prognozuoti būsimas kainas"
+      ],
+      0,
+      "Maišos reikšmė identifikuoja įrašą, o ne slaptąjį raktą."
+    ],
+    "crypto-security": [
+      "Sukčiavimas ir skaitmeninis saugumas",
+      "Dažnos grėsmės yra duomenų viliojimas, netikros programėlės, garantuotos grąžos pažadai, netikra pagalbos tarnyba ir pavojingi išmaniųjų sutarčių leidimai. Tikrink oficialius šaltinius, niekada neįvesk slaptų atkūrimo frazių nežinomose svetainėse ir nepasirašyk nesuprantamų sandorių. Studijoms akademijoje nereikia tikros piniginės ar įmokos.",
+      "Nežinoma svetainė žada padvigubinti lėšas prijungus piniginę.",
+      "Kas yra įspėjamasis ženklas?",
+      [
+        "Mokomasis tekstas",
+        "Privalomos įmokos nebuvimas",
+        "Garantuotas padvigubinimas nežinomoje svetainėje"
+      ],
+      2,
+      "Garantuotos grąžos pažadai ir prašymai suteikti prieigą prie piniginės yra rimti įspėjamieji ženklai."
+    ]
+  },
+  "ui": {
+    "ui": [
+      "Light of the Sun Crypto Academy",
+      "2 modulis · Finansų rinkų pagrindai",
+      "Nemokamas įvadinis kursas · 12 pamokų",
+      "Baigta",
+      "Pamoka",
+      "Pavyzdys",
+      "Pasitikrink žinias",
+      "Teisingai!",
+      "Bandyk dar kartą.",
+      "Ankstesnė",
+      "Kita",
+      "Visos pamokos baigtos!",
+      "Pažanga išsaugoma tavo paskyroje. SP neskiriami.",
+      "Kursas prieinamas lietuvių kalba."
+    ],
+    "extra": [
+      "Mokymosi modulis",
+      "3 modulis · Rizikos valdymas",
+      "Nemokamas kursas",
+      "Mokomoji skaičiuoklė · pirkimas be sverto",
+      "Hipotetinis kapitalas",
+      "Rizikos biudžetas, %",
+      "Įėjimo kaina",
+      "Stop",
+      "Tikslas",
+      "Įėjimo sąnaudos vienetui",
+      "Išėjimo sąnaudos vienetui",
+      "Nuostolių biudžetas",
+      "Sveiki vienetai",
+      "Planuojamas nuostolis",
+      "Galimas rezultatas",
+      "Pelnas / rizika",
+      "Panaudotas kapitalas",
+      "Įvesk tinkamas reikšmes: stop žemiau įėjimo kainos, tikslas aukščiau jos.",
+      "Hipotetinis skaičiavimas: stop negarantuoja vykdymo kainos. Tai nėra prekybos rekomendacija.",
+      "Kapitalo nuosmukis, %",
+      "Atsigavimui reikalingas augimas",
+      "Nuosmukis turi būti bent 0 %, bet mažesnis nei 100 %."
+    ],
+    "capitalWords": [
+      "4 modulis · Kapitalo valdymas",
+      "Atidaryti kursą",
+      "Uždaryti kursą",
+      "Sudėtinės palūkanos · hipotetinis scenarijus",
+      "Pradinis kapitalas",
+      "Laikotarpio norma, %",
+      "Laikotarpių skaičius",
+      "Galutinė vertė",
+      "Kapitalo pokytis",
+      "Nominalioji grąža, %",
+      "Infliacija, %",
+      "Realioji grąža",
+      "Aktyvo A svoris, %",
+      "Grąža A, %",
+      "Grąža B, %",
+      "Portfelio grąža",
+      "Patikrink įvestas reikšmes",
+      "Mokomieji skaičiavimai nėra grąžos prognozės.",
+      "Oficialus Telegram kanalas"
+    ],
+    "psychWords": [
+      "5 modulis · Prekybos psichologija",
+      "Mokomųjų sprendimų kontrolinis sąrašas",
+      "Galiu paaiškinti hipotezę ir jos tikrinimo kriterijus.",
+      "Atsižvelgiau į prieštaraujančius įrodymus.",
+      "Suprantu galimus nuostolius ir sąnaudas.",
+      "Nesiekiu susigrąžinti nuostolių ar kopijuoti kitų sandorių.",
+      "Galiu atsisakyti sandorio nejausdamas skubos.",
+      "Esu susikaupęs ir neveikiu nuovargio veikiamas.",
+      "Patikrinta",
+      "Visi punktai patikrinti. Tai nėra prekybos signalas ar garantija.",
+      "Nepažymėti punktai yra priežastis peržiūrėti mokomąjį scenarijų.",
+      "Atkurti kontrolinį sąrašą"
+    ],
+    "fundWords": [
+      "6 modulis · Fundamentalioji analizė",
+      "Mokomasis įmonės vertinimas",
+      "Akcijos kaina",
+      "Apyvartoje esančių akcijų skaičius",
+      "Metinis grynasis pelnas, tenkantis paprastųjų akcijų savininkams",
+      "Metinė apyvarta",
+      "Rinkos kapitalizacija",
+      "P/E",
+      "Grynoji marža, %",
+      "Tokenomika · hipotetinis žetonas",
+      "Žetono kaina",
+      "Apyvartoje esanti pasiūla",
+      "Didžiausia pasiūla",
+      "Apyvartoje esančių žetonų kapitalizacija",
+      "FDV",
+      "Apyvartoje esanti dalis, %",
+      "Diskontavimas",
+      "Būsimas mokėjimas",
+      "Laikotarpio norma, %",
+      "Laikotarpių skaičius",
+      "Dabartinė vertė",
+      "Nėra tinkamos reikšmės",
+      "Hipotetiniai skaičiavimai nėra tikro turto vertinimai ar rekomendacijos."
+    ],
+    "cryptoWords": [
+      "1 modulis · Kriptovaliutų pagrindai",
+      "Papildomi šaltiniai",
+      "Kaip veikia Bitcoin?",
+      "Ethereum saugumas",
+      "Įspėjimai apie kriptovaliutų sukčiavimą"
+    ],
+    "progressWords": [
+      "Pažanga išsaugoma tavo paskyroje. Svečio pažanga lieka šioje naršyklėje. Norėdamas gauti sertifikatą, atsakyk į klausimus prisijungęs.",
+      "Sinchronizuojama…",
+      "Sinchronizuoti nepavyko. Bandyk dar kartą",
+      "Išsaugota paskyroje",
+      "Svečio pažanga"
+    ],
+    "exam": [
+      "Baigiamasis egzaminas",
+      "Baik visas 64 pamokas, kad atrakintum egzaminą.",
+      "Pradėti egzaminą",
+      "Klausimas",
+      "Ankstesnis",
+      "Kitas",
+      "Įvesk vardą ir pavardę tiksliai taip, kaip jie turi būti rodomi sertifikate.",
+      "Vardas ir pavardė",
+      "Pateikti vertinti",
+      "Prisijunk, kad laikytum egzaminą ir gautum sertifikatą.",
+      "Neišlaikyta",
+      "Išlaikyta",
+      "Kurso baigimo sertifikatas",
+      "Išsaugoti / spausdinti PDF",
+      "Laikyti egzaminą dar kartą",
+      "Įkeliama…",
+      "Nepavyko prisijungti prie serverio. Bandyk dar kartą.",
+      "64 klausimai · išlaikymo riba 52/64 · nemokama · be laiko apribojimo. Mokomasis egzaminas su prieiga prie medžiagos, o ne prižiūrima akreditacija.",
+      "Teisingi atsakymai",
+      "Sertifikatas jau išduotas",
+      "Sertifikato numeris",
+      "Išdavimo data",
+      "Vidinis akademijos sertifikatas, o ne profesinė licencija ar akreditacija. Vardą pateikia besimokantysis.",
+      "Prieš išduodant patikrink vardą ir pavardę: jie bus išsaugoti sertifikate.",
+      "Atsakymas užregistruotas",
+      "Uždaryti egzaminą"
+    ]
+  }
+}
