@@ -1,0 +1,420 @@
+{
+  "lessons": {
+    "market": [
+      "Čo je trh?",
+      "Trhy spájajú kupujúcich a predávajúcich. Obchod sa uskutoční, keď sa ich podmienky zhodujú. Akcie predstavujú vlastnícke podiely, dlhopisy dlh a menové páry porovnávajú dve meny. SP a MV v SunPoint Markets sú interné vzdelávacie jednotky, nie peňažné aktíva.",
+      "Kotácia 4 SP/MV znamená 4 SP za jednu MV. Tri MV stoja 12 SP pred poplatkami.",
+      "Čo znamená 4 SP/MV?",
+      [
+        "4 SP za jednu MV",
+        "4 MV za jednu SP",
+        "Zaručený výnos 4 %"
+      ],
+      0,
+      "Kotácia vyjadruje cenu základnej jednotky v jednotkách kótovanej meny."
+    ],
+    "orders": [
+      "Príkazy a ich vykonanie",
+      "Trhový príkaz sa snaží o okamžité vykonanie za dostupné ceny bez záruky ceny. Limitný príkaz určuje najvyššiu nákupnú alebo najnižšiu predajnú cenu, no nezaručuje vykonanie. Stop príkaz sa aktivuje pri dosiahnutí spúšťacej úrovne; vykonanie závisí od typu príkazu.",
+      "Nákupný limit 10 vylučuje nákup za 11, ale pri cene 10 nemusia byť predávajúci.",
+      "Čo obmedzuje nákupný limitný príkaz?",
+      [
+        "Čas vykonania",
+        "Najvyššiu nákupnú cenu",
+        "Budúci zisk"
+      ],
+      1,
+      "Limit určuje prijateľnú cenu, ale nezaručuje vykonanie."
+    ],
+    "liquidity": [
+      "Likvidita, spread a cenový sklz",
+      "Likvidita je možnosť obchodovať s aktívom bez výrazného ovplyvnenia jeho ceny. Bid je najlepšia dostupná nákupná ponuka, ask najlepšia predajná ponuka. Spread je ask mínus bid. Cenový sklz (slippage) je rozdiel medzi očakávanou a skutočnou realizačnou cenou.",
+      "Bid 9,90 a ask 10,10 dávajú spread 0,20. Veľký príkaz sa môže vykonať za rôzne ceny.",
+      "Aký je spread medzi 9,90 a 10,10?",
+      [
+        "0,20",
+        "20",
+        "10"
+      ],
+      0,
+      "Spread = ask − bid = 0,20."
+    ],
+    "ohlc": [
+      "Japonské sviečky: OHLC",
+      "Sviečka zobrazuje štyri ceny za obdobie: O — otváracia, H — najvyššia, L — najnižšia, C — zatváracia. Telo spája otváraciu a zatváraciu cenu, knôty ukazujú krajné hodnoty. Ak C > O, sviečka je rastová; pri C < O je klesajúca. Farby závisia od nastavení.",
+      "O=100, H=112, L=96, C=108: telo 8, horný knôt 4, dolný knôt 4.",
+      "Ktorá cena je najvyššia?",
+      [
+        "108",
+        "100",
+        "112"
+      ],
+      2,
+      "H je najvyššia cena za dané obdobie."
+    ],
+    "timeframes": [
+      "Časové rámce a uzavretie sviečky",
+      "Časový rámec určuje dĺžku sviečky: 1m je jedna minúta a 1h jedna hodina. Dlhšie rámce spájajú obchody a skrývajú časť menších pohybov. Neuzavretá sviečka môže zmeniť tvar a nepotvrdzuje formáciu definitívne. Chýbajúce obchody sa nesmú nahrádzať vymyslenými cenami.",
+      "Hodinová sviečka môže zahŕňať mnoho rôznych minútových pohybov.",
+      "Čo sa môže zmeniť pred uzavretím sviečky?",
+      [
+        "Iba jej názov",
+        "Maximum, minimum a priebežná zatváracia cena",
+        "Nič"
+      ],
+      1,
+      "Konečné hodnoty H, L a C sú známe až na konci obdobia."
+    ],
+    "trend": [
+      "Trend a štruktúra trhu",
+      "Rastový trend sa často opisuje vyššími vrcholmi a dnami, klesajúci nižšími vrcholmi a dnami. Trh pohybujúci sa do strany nemá trvalý smer. Trend závisí od mierky pozorovania a nemusí pokračovať.",
+      "Vrcholy 105, 110, 115 a dná 98, 103, 108 ukazujú rastovú štruktúru.",
+      "Čo charakterizuje rastovú štruktúru?",
+      [
+        "Nižšie vrcholy a dná",
+        "Rovnaké ceny",
+        "Vyššie vrcholy a dná"
+      ],
+      2,
+      "Postupnosť rastúcich krajných hodnôt opisuje rastovú štruktúru."
+    ],
+    "levels": [
+      "Podpora a rezistencia",
+      "Podpora je oblasť, kde klesajúce ceny predtým narazili na dopyt; rezistencia je oblasť, kde rastúce ceny narazili na ponuku. Ide o pozorované oblasti, nie neprekonateľné prekážky. Môžu nastať falošné prerazenia. Výmena úloh po prerazení je možná, ale neistá.",
+      "Opakované odrazy nahor okolo 100 môžu naznačovať oblasť podpory.",
+      "Zaručuje podpora zmenu smeru?",
+      [
+        "Áno, vždy",
+        "Nie",
+        "Iba pri zelenej sviečke"
+      ],
+      1,
+      "Úroveň je pozorovanie, nie záruka budúceho pohybu."
+    ],
+    "volume": [
+      "Objem obchodovania",
+      "Objem meria zobchodované množstvo za obdobie, zatiaľ čo obrat vyjadruje jeho hodnotu. Vyšší objem môže odrážať vyššiu aktivitu, ale sám neurčuje smer ceny. Objem SP na našom demonštračnom trhu odráža interné obchody, nie objem svetových búrz.",
+      "Sviečka s objemom 150 pri referenčnom priemere 100 má relatívny objem 1,5×.",
+      "Čo znamená relatívny objem 1,5×?",
+      [
+        "Cena musí rásť",
+        "Objem je o 50 % vyšší než referenčný priemer",
+        "Výnos je 150 %"
+      ],
+      1,
+      "150 / 100 = 1,5; porovnáva sa aktivita, nie budúce ceny."
+    ],
+    "indicators": [
+      "Indikátory a ich obmedzenia",
+      "SMA a EMA vyhladzujú ceny; RSI meria relatívne momentum na stupnici 0–100; MACD porovnáva dve EMA; ATR meria volatilitu; Bollingerove pásma zobrazujú štatistické rozpätie. Indikátory využívajú historické údaje a môžu reagovať s oneskorením. Pri nedostatku sviečok nie sú výpočty definované.",
+      "RSI nad 70 sa tradične považuje za prekúpenú oblasť, ale silný trend v nej môže zotrvať.",
+      "Čo meria ATR?",
+      [
+        "Budúci smer trendu",
+        "Objem obchodovania",
+        "Volatilitu"
+      ],
+      2,
+      "ATR meria priemerné skutočné rozpätie, nie smer."
+    ],
+    "patterns": [
+      "Grafické formácie a potvrdenie",
+      "Grafická formácia je opakujúci sa tvar cenového vývoja. Dôležitý je kontext, časový rámec a kritériá potvrdenia: možný geometrický tvar nie je potvrdeným prerazením. Skóre podobnosti opisuje tvar, nie pravdepodobnosť úspechu. Aj potvrdené prerazenia môžu zlyhať.",
+      "Dvojitý vrchol môže obsahovať dva podobné vrcholy, ale prerazenie línie krku sa potvrdí až po príslušnom uzavretí sviečky.",
+      "Čo znamená 95 % podobnosť formácie?",
+      [
+        "95 % pravdepodobnosť zisku",
+        "Vyhodnotenie geometrických kritérií",
+        "Zaručený obrat"
+      ],
+      1,
+      "Geometrická podobnosť nie je štatistickou pravdepodobnosťou výnosu."
+    ],
+    "returns": [
+      "Cenové zmeny a transakčné náklady",
+      "Percentuálna zmena = (konečná cena − počiatočná cena) / počiatočná cena × 100 %. Výsledok obchodu závisí aj od množstva, poplatkov a cenového sklzu. Rovnaké percentuálne zisky a straty sa navzájom nevyrušia.",
+      "100 vzrastie o 20 % na 120, potom klesne o 20 % na 96: čistá strata 4 %.",
+      "Aký je výsledok po +20 % a −20 %?",
+      [
+        "0 %",
+        "−4 %",
+        "+4 %"
+      ],
+      1,
+      "1,20 × 0,80 = 0,96 pôvodnej hodnoty."
+    ],
+    "demo": [
+      "Demonštračné trhy a testovanie hypotéz",
+      "Demonštračné trhy umožňujú pozorovanie bez obchodov so skutočnými peniazmi. Simulácie sa od skutočných trhov líšia likviditou, účastníkmi, nákladmi a vykonaním. Testovanie hypotéz vyžaduje vopred stanovené pravidlá a údaje, ktoré neboli použité na ich vytvorenie.",
+      "Pozoruj zmenu formácie pred uzavretím sviečky a po ňom a porovnaj ju s atlasom formácií.",
+      "Čo dokazuje úspešný výsledok demonštrácie?",
+      [
+        "Zaručený skutočný zisk",
+        "Hypotéza je vždy pravdivá",
+        "Iba výsledok daného vzdelávacieho pozorovania"
+      ],
+      2,
+      "Simulácia podporuje učenie, ale nedokazuje budúce výnosy."
+    ],
+    "risk-budget": [
+      "Riziko a rozpočet straty",
+      "Riziko je možnosť nepriaznivého výsledku vrátane straty celej pozície. Rizikový rozpočet určuje plánovanú stratu pred obchodom. Percento rizika je vzdelávací parameter, nie univerzálne pravidlo.",
+      "Pri hypotetickom kapitáli 10 000 a rozpočte 0,5 % je plánovaná strata 50.",
+      "Aký je rozpočet straty?",
+      [
+        "500",
+        "50",
+        "5"
+      ],
+      1,
+      "10 000 × 0,005 = 50."
+    ],
+    "risk-stop": [
+      "Stop-loss a zneplatnenie hypotézy",
+      "Stop stanovuje podmienku výstupu, ak sa cena pohybuje proti hypotéze. Stop-market nezaručuje realizačnú cenu; stop-limit nemusí byť vykonaný. Cenové medzery a nízka likvidita môžu zvýšiť straty.",
+      "Hypotetická dlhá pozícia za 100, stop na 95: plánované cenové riziko 5 na jednotku pred nákladmi.",
+      "Zaručuje stop stratu presne 5?",
+      [
+        "Áno",
+        "Iba v noci",
+        "Nie"
+      ],
+      2,
+      "Skutočná realizačná cena sa môže od úrovne stopu líšiť."
+    ],
+    "risk-position": [
+      "Veľkosť pozície",
+      "Plánovaná veľkosť pozície sa vypočíta vydelením rozpočtu straty rizikom na jednotku vrátane odhadovaných nákladov. Hypotetický nákup bez páky je obmedzený dostupným kapitálom. Zaokrúhlenie nadol znižuje plánované riziko.",
+      "Rozpočet 50, vstup 100, stop 95, náklady 0: 50 / 5 = 10 jednotiek.",
+      "Koľko jednotiek je v príklade možných?",
+      [
+        "10",
+        "50",
+        "500"
+      ],
+      0,
+      "50 / (100 − 95) = 10."
+    ],
+    "risk-reward": [
+      "Riziko a potenciálny zisk (R)",
+      "R predstavuje jednotku pôvodne plánovaného rizika. Potenciálny čistý zisk vydelený plánovanou stratou porovnáva vzdialenosti od cieľa a stopu so zohľadnením nákladov. Samotný pomer nezahŕňa pravdepodobnosti výsledkov.",
+      "Vstup 100, stop 95, cieľ 110, bez nákladov: riziko 5, zisk 10, pomer 2:1.",
+      "Aký je pomer zisku k riziku?",
+      [
+        "1:2",
+        "2:1",
+        "10:1"
+      ],
+      1,
+      "10 / 5 = 2. Vysoký pomer nezaručuje ziskovosť."
+    ],
+    "risk-expectancy": [
+      "Očakávaná hodnota",
+      "Očakávaná hodnota je priemerný výsledok pri predpokladaných pravdepodobnostiach a veľkostiach výsledkov. V modeli s dvoma výsledkami E = p × W − (1 − p) × L, kde W a L sú priemerné veľkosti čistých ziskov a strát. Odhady zo vzoriek môžu byť nestabilné.",
+      "40 % pravdepodobnosť zisku 2R a 60 % pravdepodobnosť straty 1R dávajú E = 0,2R pred dodatočnými nákladmi.",
+      "Aká je očakávaná hodnota v príklade?",
+      [
+        "−0,2R",
+        "0",
+        "0,2R"
+      ],
+      2,
+      "0,4 × 2 − 0,6 × 1 = 0,2R."
+    ],
+    "risk-drawdown": [
+      "Pokles kapitálu (Drawdown)",
+      "Drawdown meria pokles kapitálu od jeho predchádzajúceho maxima. Návrat vyžaduje vyšší percentuálny rast, než bola strata: pri poklese d je potrebný rast d/(1−d).",
+      "Kapitál klesne z 10 000 na 8 000: pokles 20 %; na návrat je potrebný rast 25 %.",
+      "Aký rast vyrovná stratu 20 %?",
+      [
+        "25 %",
+        "20 %",
+        "10 %"
+      ],
+      0,
+      "2 000 / 8 000 = 25 %."
+    ],
+    "risk-leverage": [
+      "Finančná páka a nútená likvidácia",
+      "Páka zvyšuje trhovú expozíciu vzhľadom na vlastný kapitál. Zosilňuje zisky aj straty; požiadavky na maržu môžu vynútiť uzavretie pozície. Niektoré produkty môžu viesť k stratám prevyšujúcim vložený kapitál.",
+      "Pri expozícii 5 000 a kapitáli 1 000 znamená pokles ceny o 10 % stratu 500 pred nákladmi.",
+      "Aké percento kapitálu sa stratí?",
+      [
+        "10 %",
+        "50 %",
+        "5 %"
+      ],
+      1,
+      "500 / 1 000 = 50 %. Zjednodušený príklad nie je modelom likvidácie."
+    ],
+    "risk-correlation": [
+      "Celkové riziko a korelácia",
+      "Viaceré pozície nemožno hodnotiť iba podľa ich počtu. Aktíva sa môžu pohybovať spoločne, najmä v stresových podmienkach. Jednotlivé plánované straty možno sčítať ako scenár, nie ako zaručenú hornú hranicu.",
+      "Tri pozície s rozpočtom straty po 100 môžu pri cenových medzerách súčasne stratiť 300 alebo viac.",
+      "Zaručujú tri rôzne aktíva nezávislé riziká?",
+      [
+        "Áno",
+        "Iba pri nízkych cenách",
+        "Nie"
+      ],
+      2,
+      "Korelácie sa menia a spoločné faktory môžu ovplyvniť mnoho aktív."
+    ],
+    "risk-streak": [
+      "Série strát a riziko vyčerpania kapitálu",
+      "Aj pri kladnej očakávanej hodnote môžu nastať série strát. Pri stálom podiele f aktuálneho kapitálu zostáva po n rovnakých pomerných stratách (1−f)^n počiatočného kapitálu. Model nezahŕňa cenové medzery ani poplatky.",
+      "Päť hypotetických strát po 2 % ponechá 0,98⁵ ≈ 90,39 % pôvodného kapitálu.",
+      "Približne koľko kapitálu zostáva?",
+      [
+        "90,39 %",
+        "98 %",
+        "50 %"
+      ],
+      0,
+      "0,98⁵ ≈ 0,9039."
+    ],
+    "risk-plan": [
+      "Rizikový plán a stresové scenáre",
+      "Vzdelávací plán zaznamenáva hypotézu, prijateľnú stratu, podmienky výstupu, odhadované náklady a nepriaznivé scenáre vykonania. Záťažové testy skúmajú väčšie nepriaznivé pohyby bez záruky bezpečnosti. Výsledky simulácie nemožno automaticky preniesť na skutočné obchody.",
+      "Po vstupe za 100 je stop na 95 vykonaný za 90 pre cenovú medzeru: cenová strata na jednotku sa zdvojnásobí.",
+      "Čo tento scenár ukazuje?",
+      [
+        "Stop sa vždy vykoná za 95",
+        "Skutočná strata môže prekročiť plánovanú",
+        "Cena sa musí vrátiť"
+      ],
+      1,
+      "100 − 90 = 10 namiesto plánovaných 5."
+    ],
+    "capital-allocation": [
+      "Alokácia kapitálu",
+      "Kapitál sa rozdeľuje medzi aktíva, peňažné rezervy a ďalšie ciele. Váha pozície je jej hodnota vydelená celkovou hodnotou portfólia. Alokácia závisí od časového horizontu, záväzkov a schopnosti znášať straty.",
+      "V hypotetickom portfóliu 10 000 jednotiek má pozícia v hodnote 2 000 váhu 20 %.",
+      "Aká je váha pozície?",
+      [
+        "2 %",
+        "20 %",
+        "50 %"
+      ],
+      1,
+      "2 000 / 10 000 × 100 = 20 %."
+    ],
+    "capital-diversification": [
+      "Diverzifikácia a koncentrácia",
+      "Diverzifikácia rozkladá expozíciu medzi rôzne zdroje rizika. Mnoho aktív rovnakého odvetvia nemusí byť nezávislých. Koncentrácia zvyšuje vplyv jednej pozície; diverzifikácia neodstraňuje straty.",
+      "Päť aktív závislých od rovnakej spoločnosti môže stále predstavovať koncentráciu.",
+      "Čo je dôležité pre diverzifikáciu?",
+      [
+        "Iba počet názvov",
+        "Iba ceny aktív",
+        "Rôzne zdroje rizika"
+      ],
+      2,
+      "Rôzne názvy nezaručujú nezávislé riziká."
+    ],
+    "capital-compound": [
+      "Zložené úročenie",
+      "Reinvestovanie v každom období mení základ výpočtu pre nasledujúce obdobie. Pri konštantnej sadzbe r počas n období je výsledok C × (1+r)^n. Ide o matematický scenár, nie predpoveď výnosu; skutočné sadzby sa menia.",
+      "1 000 pri hypotetickej sadzbe 10 % za obdobie vzrastie po dvoch obdobiach na 1 210.",
+      "Aká je konečná hodnota?",
+      [
+        "1 200",
+        "1 210",
+        "2 000"
+      ],
+      1,
+      "1 000 × 1,1² = 1 210."
+    ],
+    "capital-return": [
+      "Výnos portfólia",
+      "Bez externých vkladov a výberov je výnos portfólia za obdobie súčtom počiatočných váh aktív vynásobených ich výnosmi. Peňažné toky vyžadujú iné metódy merania, napríklad TWR alebo MWR.",
+      "60 % portfólia vzrastie o 10 % a 40 % klesne o 5 %: výnos 4 %.",
+      "Aký je výnos v príklade?",
+      [
+        "4 %",
+        "5 %",
+        "15 %"
+      ],
+      0,
+      "0,6 × 10 % + 0,4 × (−5 %) = 4 %."
+    ],
+    "capital-rebalance": [
+      "Rebalansovanie portfólia",
+      "Cenové zmeny menia váhy portfólia. Rebalansovanie obnovuje zvolenú alokáciu a môže zahŕňať poplatky a daňové náklady. Cieľové váhy a frekvencia nie sú univerzálne.",
+      "Aktívum A tvorí 70 zo 100 jednotiek pri cieli 60 %. Bez nákladov treba prerozdeliť 10 jednotiek.",
+      "Čo znamená rebalansovanie?",
+      [
+        "Zaručený zisk",
+        "Zdvojnásobenie každej pozície",
+        "Obnovenie cieľových váh"
+      ],
+      2,
+      "Rebalansovanie obnovuje alokáciu, ale nezaručuje výnos."
+    ],
+    "capital-inflation": [
+      "Nominálny a reálny výnos",
+      "Nominálny výnos meria zmenu sumy, reálny zmenu kúpnej sily. Presný vzorec je (1 + nominálny výnos) / (1 + inflácia) − 1.",
+      "Nominálny výnos 8 % pri inflácii 5 % zodpovedá reálnemu rastu približne 2,86 %.",
+      "Aký je reálny výnos?",
+      [
+        "13 %",
+        "Približne 2,86 %",
+        "8 %"
+      ],
+      1,
+      "1,08 / 1,05 − 1 ≈ 0,02857."
+    ],
+    "capital-reserve": [
+      "Rezervy a ochrana kapitálu",
+      "Rezervy pomáhajú plniť záväzky bez nutnosti predávať aktíva v nevhodnom čase. Likvidita, časový horizont a potenciálne straty sa hodnotia oddelene. Peniaze na základné výdavky a vzdelávací kapitál majú rôzne účely.",
+      "Budúca platba 1 000 a dostupné rezervy 600 znamenajú deficit 400.",
+      "Čo príklad ukazuje?",
+      [
+        "Nedostatok likvidity 400",
+        "Zaručenú stratu 600",
+        "Zisk 1 000"
+      ],
+      0,
+      "1 000 − 600 = 400: nedostatok likvidity."
+    ],
+    "capital-benchmark": [
+      "Výkonnosť a referenčné indexy",
+      "Porovnanie s vhodným benchmarkom vyžaduje rovnaké obdobie, rovnakú menu, porovnateľné náklady a zohľadnenie rozdielov v riziku. Absolútny zisk nedokazuje efektívnosť kapitálu. Krátkodobé hodnotenia môžu byť nespoľahlivé.",
+      "Hypotetické portfólio vzrastie o 6 % a benchmark o 4 %: rozdiel 2 percentuálne body pred úpravou o riziko.",
+      "Aký je rozdiel?",
+      [
+        "2 percentuálne body",
+        "50 percentuálnych bodov",
+        "10 %"
+      ],
+      0,
+      "6 % − 4 % = 2 percentuálne body."
+    ],
+    "psych-fomo": [
+      "FOMO: strach z premeškania príležitosti",
+      "FOMO vzniká, keď rast cien alebo výsledky ostatných vyvolávajú pocit naliehavosti. Emocionálne rozhodovanie môže nahradiť vopred stanovené kritériá. Premeškaná príležitosť nie je finančnou stratou.",
+      "Cena rýchlo rastie, ale kritériá vzdelávacej hypotézy nie sú splnené. Samotný rast ju nepotvrdzuje.",
+      "Čo je neuskutočnený obchod?",
+      [
+        "Nevyhnutná strata",
+        "Nevyužitá príležitosť, nie skutočná strata",
+        "Nutnosť okamžite vstúpiť"
+      ],
+      1,
+      "Bez obchodu nevzniká obchodná strata."
+    ],
+    "psych-loss": [
+      "Averzia voči strate",
+      "Averzia voči strate je sklon prežívať straty silnejšie než porovnateľné zisky. Môže sťažovať objektívne hodnotenie nových informácií. Vstupná cena sama neurčuje budúcu cenu.",
+      "Vzdelávacia hypotéza bola zneplatnená, ale účastník čaká na návrat k pôvodnej cene len preto, že nechce uznať chybu.",
+      "Aké kognitívne skreslenie príklad ukazuje?",
+      [
+        "Diverzifikáciu",
+        "Averziu voči strate",
+        "Rebalansovanie"
+      ],
+      1,
+      "Neochota uznať stratu môže sťažovať hodnotenie hypotézy."
+    ]
+  }
+}
