@@ -6,7 +6,7 @@ const catalog=Object.freeze(Object.fromEntries(definitions.map(([id,en,ru,uk,des
 const avg=a=>a.length?a.reduce((x,y)=>x+y,0)/a.length:0;
 const fit=points=>{const mx=avg(points.map(p=>p.i)),my=avg(points.map(p=>p.p)),den=points.reduce((s,p)=>s+(p.i-mx)**2,0);const slope=den?points.reduce((s,p)=>s+(p.i-mx)*(p.p-my),0)/den:0;return {s:slope,at:i=>my+slope*(i-mx)};};
 const pt=(i,p)=>({i,p});
-function scan(candles,intervalMs,now=Date.now()){
+function scanSegment(candles,intervalMs,now){
  const data=candles.map((c,i)=>({...c,i})).filter(c=>Number.isFinite(c.time)&&c.time+intervalMs<=now&&[c.o,c.h,c.l,c.c].every(Number.isFinite)&&c.h>=Math.max(c.o,c.c)&&c.l<=Math.min(c.o,c.c));
  const result=[],add=(id,points,start,end,opts={})=>{if(!catalog[id]||!points.length)return;result.push({id,points,start,end,kind:opts.kind||'candle',confirmed:opts.confirmed??null,geometryOnly:!!opts.geometryOnly,lines:opts.lines||[],level:opts.level??null});};
  const shape=c=>{const r=c.h-c.l,b=Math.abs(c.c-c.o);return {r,b,up:c.c>c.o,dn:c.c<c.o,top:Math.max(c.o,c.c),bottom:Math.min(c.o,c.c),u:c.h-Math.max(c.o,c.c),d:Math.min(c.o,c.c)-c.l};};
@@ -238,6 +238,26 @@ function scan(candles,intervalMs,now=Date.now()){
  }
  const unique=new Map();for(const r of result){const key=r.id+':'+r.start+':'+r.end;unique.set(key,r);}
  return [...unique.values()].sort((a,b)=>b.end-a.end||(b.kind==='chart')-(a.kind==='chart')||Number(b.confirmed)-Number(a.confirmed));
+}
+// Scan only contiguous runs of valid, closed OHLC bars. Preserve original chart indices.
+function scan(candles,intervalMs,now=Date.now()){
+ if(!Array.isArray(candles)||!Number.isFinite(intervalMs)||intervalMs<=0||!Number.isFinite(now))return [];
+ const out=[];let run=[],offset=0;
+ const flush=()=>{
+  if(!run.length)return;
+  const shift=q=>({...q,i:q.i+offset});
+  for(const p of scanSegment(run,intervalMs,now))out.push({...p,start:p.start+offset,end:p.end+offset,points:p.points.map(shift),lines:p.lines.map(line=>line.map(shift))});
+  run=[];
+ };
+ for(let i=0;i<candles.length;i++){
+  const c=candles[i],valid=c&&Number.isFinite(c.time)&&c.time+intervalMs<=now&&[c.o,c.h,c.l,c.c].every(Number.isFinite)&&c.h>=Math.max(c.o,c.c)&&c.l<=Math.min(c.o,c.c);
+  if(!valid){flush();continue;}
+  if(run.length&&c.time-run.at(-1).time!==intervalMs)flush();
+  if(!run.length)offset=i;
+  run.push(c);
+ }
+ flush();
+ return out.sort((a,b)=>b.end-a.end||(b.kind==='chart')-(a.kind==='chart')||Number(b.confirmed)-Number(a.confirmed));
 }
 global.SunMarketPatterns=Object.freeze({catalog,scan});
 })(window);
