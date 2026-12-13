@@ -388,5 +388,447 @@
   ],
   0,
   "6% − 4% = 2 punkty procentowe."
+ ],
+ "psych-fomo": [
+  "FOMO — lęk przed przegapieniem okazji",
+  "FOMO pojawia się, gdy wzrost cen lub wyniki innych osób wywołują poczucie pilności. Emocjonalne decyzje mogą zastąpić wcześniej ustalone kryteria. Przegapiona okazja nie jest stratą.",
+  "Cena gwałtownie rośnie, lecz kryteria hipotezy edukacyjnej nie są spełnione. Sam wzrost jej nie potwierdza.",
+  "Czym jest przegapiona transakcja?",
+  [
+   "Nieuniknioną stratą",
+   "Niezrealizowaną okazją, a nie faktyczną stratą",
+   "Koniecznością natychmiastowego wejścia"
+  ],
+  1,
+  "Brak transakcji nie powoduje straty transakcyjnej."
+ ],
+ "psych-loss": [
+  "Awersja do strat",
+  "Awersja do strat to tendencja do silniejszego przeżywania strat niż porównywalnych zysków. Może utrudniać obiektywną ocenę nowych informacji. Sama cena wejścia nie determinuje przyszłej ceny.",
+  "Hipoteza edukacyjna została unieważniona, ale uczestnik chce zaczekać na poprzednią cenę wyłącznie dlatego, że nie chce przyznać się do błędu.",
+  "Jakie zniekształcenie poznawcze przedstawiono?",
+  [
+   "Dywersyfikację",
+   "Awersję do strat",
+   "Rebalansowanie"
+  ],
+  1,
+  "Niechęć do uznania straty może utrudniać ocenę hipotezy."
+ ],
+ "psych-revenge": [
+  "Handel odwetowy (revenge trading)",
+  "Handel odwetowy to impulsywna chęć natychmiastowego odrobienia straty kolejną transakcją. Poprzednie straty nie zwiększają prawdopodobieństwa kolejnej hipotezy. Przerwa i przegląd procesu mogą oddzielić emocje od oceny.",
+  "Po dwóch symulowanych stratach uczestnik zwiększa następną pozycję wyłącznie po to, by szybko odrobić straty.",
+  "Co napędza tę decyzję?",
+  [
+   "Nowe zweryfikowane informacje",
+   "Gwarantowana formacja",
+   "Chęć odrobienia strat"
+  ],
+  2,
+  "Same wcześniejsze straty nie potwierdzają nowej hipotezy."
+ ],
+ "psych-overconfidence": [
+  "Nadmierna pewność siebie i losowość",
+  "Seria wygranych może wywołać nadmierną pewność siebie. Mała próba nie pozwala wiarygodnie oddzielić umiejętności od przypadku. Sukces w trybie demo nie dowodzi przyszłej rentowności.",
+  "Trzy udane symulowane transakcje z rzędu nie dowodzą odporności strategii.",
+  "Co można ustalić na podstawie trzech wyników?",
+  [
+   "Tylko wynik tej małej próby",
+   "Gwarantowany sukces",
+   "Brak ryzyka"
+  ],
+  0,
+  "Ocena odporności wymaga więcej danych i testów."
+ ],
+ "psych-confirmation": [
+  "Efekt potwierdzenia",
+  "Efekt potwierdzenia to tendencja do poszukiwania i interpretowania dowodów na korzyść istniejącego przekonania. Obiektywna ocena obejmuje warunki, które mogłyby unieważnić hipotezę.",
+  "Wskazano możliwe odwrócenie, ale część danych mu przeczy. Ignorowanie tych danych czyni ocenę jednostronną.",
+  "Co pomaga sprawdzić hipotezę?",
+  [
+   "Szukanie wyłącznie potwierdzeń",
+   "Szukanie dowodów potwierdzających i sprzecznych",
+   "Ignorowanie sprzeczności"
+  ],
+  1,
+  "Dowody sprzeczne również są ważne dla oceny hipotezy."
+ ],
+ "psych-anchoring": [
+  "Efekt zakotwiczenia",
+  "Zakotwiczenie to nadmierne poleganie na pierwszej zaobserwowanej liczbie lub szacunku. Dawny szczyt, cena wejścia lub prognoza mogą stać się psychologicznym punktem odniesienia mimo zmiany warunków.",
+  "Aktywo kiedyś kosztowało 100. Obecna cena 50 nie oznacza automatycznie okazji.",
+  "Co dowodzi dawny szczyt?",
+  [
+   "Obowiązkowego powrotu ceny",
+   "Gwarantowanego niedowartościowania",
+   "Tylko faktu historycznego"
+  ],
+  2,
+  "Cena historyczna nie gwarantuje przyszłej wartości."
+ ],
+ "psych-recency": [
+  "Efekt świeżości",
+  "Efekt świeżości nadaje nadmierną wagę ostatnim zdarzeniom względem szerszych informacji. Kilka rosnących świec nie gwarantuje dalszego wzrostu. Liczą się skala i kontekst.",
+  "Po trzech zielonych świecach uczestnik uważa dalszy wzrost za nieunikniony.",
+  "Na czym polega błąd?",
+  [
+   "Na stosowaniu OHLC",
+   "Na przecenianiu ostatnich obserwacji",
+   "Na obliczaniu wolumenu"
+  ],
+  1,
+  "Krótka sekwencja nie gwarantuje następnego wyniku."
+ ],
+ "psych-herd": [
+  "Zachowania stadne i presja społeczna",
+  "Społeczny dowód słuszności może zachęcać do naśladowania innych bez niezależnej oceny. Popularność nie dowodzi prawdziwości. Należy odróżniać obserwacje, założenia i twierdzenia reklamowe.",
+  "Wiele osób na czacie obiecuje gwarantowane zyski. Liczba wiadomości nie jest dowodem rynkowym.",
+  "Co dowodzi popularność obietnicy?",
+  [
+   "Gwarantowanych zwrotów",
+   "Trafności prognozy",
+   "Tylko powszechności przekonania"
+  ],
+  2,
+  "Popularność i wiarygodność to różne pojęcia."
+ ],
+ "psych-overtrade": [
+  "Nadmierna aktywność transakcyjna i zmęczenie",
+  "Overtrading oznacza nadmierną aktywność względem wcześniej określonego procesu. Częste transakcje zwiększają łączne koszty, a zmęczenie może osłabić uwagę. Brak odpowiedniego scenariusza jest dopuszczalny.",
+  "Dziesięć dodatkowych transakcji z opłatą 2 jednostki każda tworzy 20 jednostek kosztów, bez innych wydatków.",
+  "Ile wynoszą dodatkowe opłaty?",
+  [
+   "20",
+   "2",
+   "200"
+  ],
+  0,
+  "10 × 2 = 20. Sama częstotliwość nie dowodzi jakości."
+ ],
+ "psych-process": [
+  "Dyscyplina i ocena procesu",
+  "Jakość decyzji i losowy wynik to różne rzeczy. Dobrze uzasadniona symulowana decyzja może zakończyć się stratą, a źle uzasadniona zyskiem. Przegląd procesu sprawdza przestrzeganie reguł, koszty i jakość danych.",
+  "Uczestnik narusza plan edukacyjny, ale osiąga zysk. Jeden wynik nie potwierdza procesu.",
+  "Co wykazuje zysk w tym przypadku?",
+  [
+   "Łamanie zasad zawsze pomaga",
+   "Zaobserwowany wynik, nie dowód jakości decyzji",
+   "Brak ryzyka"
+  ],
+  1,
+  "Pojedynczy wynik nie zastąpi oceny procesu."
+ ],
+ "fund-macro": [
+  "Makroekonomia i PKB",
+  "PKB mierzy wartość dóbr i usług finalnych wytworzonych w gospodarce w danym okresie. Realny PKB uwzględnia zmiany cen. Rynki reagują na odchylenia od oczekiwań, nie tylko na opublikowane liczby.",
+  "Realny PKB rośnie ze 100 do 103 hipotetycznych jednostek.",
+  "Ile wynosi realny wzrost?",
+  [
+   "3%",
+   "103%",
+   "0,3%"
+  ],
+  0,
+  "(103/100 − 1) × 100 = 3%."
+ ],
+ "fund-inflation": [
+  "Inflacja i indeksy cen",
+  "Inflacja oznacza wzrost ogólnego poziomu cen. Indeks cen konsumpcyjnych śledzi zmiany kosztu koszyka. Wolniejsza inflacja nie oznacza spadających cen.",
+  "Indeks rośnie ze 120 do 126 w ciągu roku.",
+  "Ile wynosi roczna inflacja?",
+  [
+   "6%",
+   "5%",
+   "26%"
+  ],
+  1,
+  "(126/120 − 1) × 100 = 5%."
+ ],
+ "fund-rates": [
+  "Stopy procentowe i banki centralne",
+  "Polityka pieniężna wpływa na koszt finansowania, popyt i wycenę aktywów. Przy pozostałych warunkach niezmienionych wyższa wymagana stopa zwrotu zmniejsza wartość bieżącą stałych przyszłych płatności. Reakcje rynku zależą także od oczekiwań.",
+  "Płatność 110 za rok zdyskontowana stopą 10% ma dziś wartość 100.",
+  "Co dzieje się z wartością bieżącą przy wzroście stopy dyskontowej?",
+  [
+   "Zawsze rośnie",
+   "Nie zmienia się",
+   "Spada przy innych warunkach niezmienionych"
+  ],
+  2,
+  "PV = przyszła płatność / (1 + stopa)."
+ ],
+ "fund-news": [
+  "Kalendarz ekonomiczny i oczekiwania",
+  "Publikacje dotyczące zatrudnienia, inflacji, PKB i decyzji banków centralnych mogą zmieniać oczekiwania. Ważne są okres odniesienia, czas publikacji, rewizje danych i odchylenia od konsensusu. Kierunek reakcji nie jest gwarantowany.",
+  "Oczekiwano inflacji 3%, a opublikowano 4%.",
+  "Ile wynosi odchylenie od oczekiwań?",
+  [
+   "1 punkt procentowy",
+   "4 punkty procentowe",
+   "7%"
+  ],
+  0,
+  "4% − 3% = 1 punkt procentowy."
+ ],
+ "fund-statements": [
+  "Trzy sprawozdania finansowe",
+  "Bilans przedstawia aktywa, zobowiązania i kapitał własny na określony dzień. Rachunek zysków i strat przedstawia przychody i koszty za okres. Rachunek przepływów pieniężnych pokazuje przepływy gotówki. Zysk i przepływy pieniężne różnią się.",
+  "Aktywa 500, zobowiązania 300.",
+  "Ile wynosi kapitał własny?",
+  [
+   "800",
+   "200",
+   "300"
+  ],
+  1,
+  "Aktywa minus zobowiązania = 200."
+ ],
+ "fund-margin": [
+  "Przychody, zysk i marże",
+  "Przychody odzwierciedlają wpływy z działalności sprzedażowej ujęte w rachunkowości; zysk netto jest wynikiem po ujętych kosztach i podatkach. Marża netto to zysk netto podzielony przez przychody. Porównania wymagają zgodnych okresów i zasad rachunkowości.",
+  "Przychody 1 000; zysk netto 80.",
+  "Ile wynosi marża netto?",
+  [
+   "80%",
+   "0,8%",
+   "8%"
+  ],
+  2,
+  "80 / 1 000 × 100 = 8%."
+ ],
+ "fund-cashflow": [
+  "Przepływy pieniężne i zadłużenie",
+  "Przepływy operacyjne odzwierciedlają środki z działalności operacyjnej. Uproszczone wolne przepływy pieniężne to przepływy operacyjne minus nakłady inwestycyjne. Analiza długu uwzględnia terminy zapadalności, stopy procentowe i zdolność obsługi zadłużenia.",
+  "Przepływy operacyjne 120; nakłady inwestycyjne 50.",
+  "Ile wynosi uproszczony FCF?",
+  [
+   "70",
+   "170",
+   "50"
+  ],
+  0,
+  "120 − 50 = 70."
+ ],
+ "fund-valuation": [
+  "Kapitalizacja rynkowa i P/E",
+  "Kapitalizacja giełdowa akcji to cena akcji pomnożona przez liczbę akcji w obrocie. P/E dzieli kapitalizację przez zysk za porównywalny okres przypadający akcjonariuszom zwykłym. Przy zysku niedodatnim P/E jest zwykle nieinformatywny. Niski P/E nie dowodzi niedowartościowania.",
+  "Cena 20, 100 akcji, roczny zysk 200.",
+  "Ile wynosi P/E?",
+  [
+   "2",
+   "10",
+   "100"
+  ],
+  1,
+  "20 × 100 / 200 = 10."
+ ],
+ "fund-dcf": [
+  "Dyskontowanie i wycena",
+  "DCF szacuje wartość bieżącą oczekiwanych przyszłych przepływów pieniężnych za pomocą stopy dyskontowej. Wynik jest wrażliwy na założenia dotyczące wzrostu, ryzyka i wartości rezydualnej. Nie wyznacza jedynej prawidłowej ceny rynkowej.",
+  "Hipotetyczna płatność 121 za dwa lata, roczna stopa dyskontowa 10%.",
+  "Ile wynosi wartość bieżąca?",
+  [
+   "121",
+   "110",
+   "100"
+  ],
+  2,
+  "121 / 1,1² = 100."
+ ],
+ "fund-tokenomics": [
+  "Tokenomika i podaż",
+  "Tokenomika bada emisję, dystrybucję, użyteczność, bodźce i odblokowania tokenów. Kapitalizacja w obiegu to cena × podaż w obiegu. FDV to hipotetyczna wycena pełnej podaży po bieżącej cenie, nie prognoza napływu pieniędzy. Wewnętrzne SP i MV nie są aktywami pieniężnymi.",
+  "Hipotetyczny token kosztuje 2, w obiegu jest 100, maksymalna podaż 500.",
+  "Ile wynosi kapitalizacja w obiegu?",
+  [
+   "200",
+   "1 000",
+   "500"
+  ],
+  0,
+  "2 × 100 = 200; FDV przy maksymalnej podaży = 1 000."
+ ],
+ "fund-dilution": [
+  "Rozwodnienie i odblokowania",
+  "Wzrost liczby jednostek może zmniejszyć udział dotychczasowego posiadacza bez dodatkowych zakupów. Odblokowanie nie musi oznaczać natychmiastowej sprzedaży, a zmiana podaży nie determinuje automatycznie ceny. Należy sprawdzać harmonogram i warunki emisji.",
+  "Posiadacz ma 10 jednostek ze 100. Wyemitowano kolejne 100, jego stan się nie zmienił.",
+  "Jaki jest nowy udział?",
+  [
+   "10%",
+   "5%",
+   "20%"
+  ],
+  1,
+  "10 / 200 × 100 = 5%."
+ ],
+ "fund-research": [
+  "Źródła i hipotezy fundamentalne",
+  "Źródła pierwotne obejmują raporty emitentów, oficjalne statystyki i dokumenty regulatorów. Sprawdzaj datę, okres sprawozdawczy, walutę, metodę, konflikty interesów i sprzeczne dowody. Analiza fundamentalna i techniczna to odrębne metody; żadna nie gwarantuje wyników.",
+  "Media społecznościowe obiecują wzrost zysków, ale raporty tego nie potwierdzają.",
+  "Co jest weryfikowalnym faktem?",
+  [
+   "Obietnica autora",
+   "Popularność wpisu",
+   "Opublikowane dane za określony okres"
+  ],
+  2,
+  "Dane pierwotne umożliwiają sprawdzanie twierdzeń; prognozy pozostają hipotezami."
+ ],
+ "crypto-ledger": [
+  "Kryptowaluty i blockchain",
+  "Kryptowaluta jest aktywem cyfrowym, którego zasady transferu określa protokół sieci. Blockchain to rejestr połączonych bloków zapisów, którego kopie mogą utrzymywać niezależne węzły. Nie wszystkie aktywa cyfrowe są zdecentralizowane.",
+  "Węzły weryfikują transfer według zasad sieci.",
+  "Czym jest blockchain?",
+  [
+   "Hasłem do giełdy",
+   "Połączonym rejestrem zapisów",
+   "Gwarancją wzrostu cen"
+  ],
+  1,
+  "Blockchain zapisuje informacje, a nie obiecane zwroty."
+ ],
+ "crypto-bitcoin": [
+  "Bitcoin, skróty kryptograficzne i potwierdzenia",
+  "Bitcoin używa skrótów kryptograficznych do łączenia bloków, a podpisów cyfrowych do autoryzacji wydawania środków. Węzły weryfikują zasady; górnicy tworzą bloki z dowodem pracy. Potwierdzenia zmniejszają ryzyko reorganizacji, lecz nie dają absolutnych gwarancji.",
+  "Transakcja włączona do bloku uzyskuje pierwsze potwierdzenie.",
+  "Co wykazuje podpis cyfrowy?",
+  [
+   "Autoryzację odpowiednim kluczem",
+   "Tożsamość paszportową",
+   "Gwarantowany zysk"
+  ],
+  0,
+  "Podpis dowodzi kontroli odpowiedniego klucza, nie tożsamości osobistej."
+ ],
+ "crypto-consensus": [
+  "Konsensus: Proof of Work i Proof of Stake",
+  "PoW wykorzystuje pracę obliczeniową; PoS wykorzystuje stawkę ekonomiczną walidatorów i zasady protokołu. Różnią się zasobami, zagrożeniami i ostatecznością transakcji. Staking może wiązać się z blokadą środków, zmianami cen i karami.",
+  "Bitcoin używa PoW; Ethereum używa PoS.",
+  "Co oznacza PoS?",
+  [
+   "Gwarantowane odsetki",
+   "Dowód pracy",
+   "Dowód stawki (Proof of Stake)"
+  ],
+  2,
+  "Proof of Stake wykorzystuje stawkę ekonomiczną i reguły konsensusu."
+ ],
+ "crypto-coins": [
+  "Monety, tokeny i inteligentne kontrakty",
+  "Natywna moneta należy do protokołu sieci. Token może być emitowany przez inteligentny kontrakt w istniejącej sieci. Inteligentne kontrakty są programami z regułami wykonania; błędy kodu i uprawnienia administratorów tworzą ryzyka.",
+  "ETH to natywne aktywo Ethereum; ERC-20 to standard tokenów zamiennych.",
+  "Czym jest inteligentny kontrakt?",
+  [
+   "Programem z regułami wykonania",
+   "Lokatą bankową",
+   "Ubezpieczeniem od strat"
+  ],
+  0,
+  "Kod wykonuje reguły, ale nie gwarantuje ich bezpieczeństwa."
+ ],
+ "crypto-wallet": [
+  "Portfel, adres i klucz prywatny",
+  "Portfel zarządza kluczami, zamiast przechowywać monety jako pliki. Adres publiczny służy do odbioru środków; klucz prywatny autoryzuje podpisy. Fraza odzyskiwania może odtworzyć klucze w wielu portfelach. Nigdy jej nie udostępniaj.",
+  "Rzekomy pracownik pomocy technicznej prosi o frazę odzyskiwania. To niebezpieczne.",
+  "Czego nie wolno udostępniać nawet pomocy technicznej?",
+  [
+   "Publicznego adresu odbiorczego",
+   "Klucza prywatnego lub frazy odzyskiwania",
+   "Nazwy sieci"
+  ],
+  1,
+  "Osoba posiadająca sekretne klucze może kontrolować środki."
+ ],
+ "crypto-custody": [
+  "Przechowywanie powiernicze i samodzielne",
+  "Przy samodzielnym przechowywaniu użytkownik odpowiada za klucze i kopie zapasowe. U powiernika kluczami zarządza pośrednik, co dodaje ryzyko włamania, niewypłacalności lub blokady. Portfele sprzętowe ograniczają niektóre zagrożenia, ale nie zapobiegają wszystkim błędom.",
+  "Saldo na giełdzie nie oznacza kontroli jej kluczy prywatnych.",
+  "Jakie dodatkowe ryzyko tworzy przechowywanie powiernicze?",
+  [
+   "Gwarantowany zwrot środków",
+   "Brak ryzyka",
+   "Ryzyko pośrednika"
+  ],
+  2,
+  "Dostęp zależy od pośrednika."
+ ],
+ "crypto-transfer": [
+  "Sieci, opłaty i transfery",
+  "Ten sam ticker może istnieć w różnych sieciach. Adres, sieć, aktywo, a czasem memo/tag muszą odpowiadać danym odbiorcy. Opłaty zależą od zasad protokołu i przeciążenia sieci. Błędne transfery często są nieodwracalne.",
+  "Identyczne nazwy tokenów nie oznaczają zgodnych sieci.",
+  "Co należy sprawdzić przed transferem?",
+  [
+   "Tylko cenę",
+   "Sieć, adres, aktywo i wymagane dane",
+   "Tylko logo"
+  ],
+  1,
+  "Wszystkie dane transferu muszą być zgodne; błędy mogą być nieodwracalne."
+ ],
+ "crypto-stable": [
+  "Stablecoiny i utrata powiązania kursu",
+  "Stablecoin dąży do utrzymania ceny względem wartości odniesienia. Mechanizmy obejmują rezerwy, zabezpieczenia i zasady algorytmiczne. Możliwe są utrata powiązania kursu, problemy z wykupem, płynnością i kontrahentem.",
+  "Hipotetyczny token z celem 1 jest notowany po 0,90.",
+  "Co się wydarzyło?",
+  [
+   "Odchylenie o 10% od wartości odniesienia",
+   "Gwarantowany dochód 10%",
+   "Cena nie może się zmienić"
+  ],
+  0,
+  "Cena odchyliła się o 10%; powiązanie nie jest gwarancją."
+ ],
+ "crypto-exchange": [
+  "CEX, DEX i rynki spot",
+  "Scentralizowana giełda (CEX) zwykle zarządza kontami i zleceniami. Zdecentralizowana giełda (DEX) korzysta z protokołu i inteligentnych kontraktów. Spot oznacza wymianę samego aktywa, w odróżnieniu od instrumentów pochodnych. Koszty, płynność i ryzyka się różnią.",
+  "Wymiana w DEX może odbywać się przez pulę płynności.",
+  "Co wyróżnia DEX?",
+  [
+   "Zawsze zerowe opłaty",
+   "Zawsze gwarantowana cena",
+   "Realizacja przez zdecentralizowany protokół"
+  ],
+  2,
+  "DEX wykorzystuje protokół; ryzyka realizacji i kodu pozostają."
+ ],
+ "crypto-defi": [
+  "DeFi, pule i dochodowość",
+  "DeFi obejmuje aplikacje finansowe oparte na blockchainie, takie jak wymiany i pożyczki. Dostawcy płynności są narażeni na zmiany składu puli, ryzyko kontraktu i straty względem zwykłego trzymania aktywów. APY to roczny szacunek dochodowości z kapitalizacją, nie gwarantowana stopa.",
+  "Reklamowane wysokie APY może zależeć od tymczasowych zachęt.",
+  "Co oznacza wysokie APY?",
+  [
+   "Gwarantowane wypłaty",
+   "Szacowaną roczną dochodowość przy określonych założeniach",
+   "Brak ryzyka"
+  ],
+  1,
+  "Szacunki zależą od stóp i warunków; rzeczywiste wyniki mogą się różnić."
+ ],
+ "crypto-explorer": [
+  "Eksploratory bloków i przejrzystość",
+  "Eksploratory pokazują dostępne zapisy sieci, w tym transakcje, bloki, statusy i adresy. Skrót transakcji jest identyfikatorem, nie tajnym kluczem. Sieci publiczne są często pseudonimowe, ale aktywność adresów może być powiązana z osobami. Eksplorator nie dowodzi wiarygodności projektu.",
+  "Skrót pozwala znaleźć transakcję w odpowiedniej sieci.",
+  "Co umożliwia skrót transakcji?",
+  [
+   "Znalezienie dostępnych danych transakcji",
+   "Ujawnienie klucza prywatnego",
+   "Przewidzenie przyszłych cen"
+  ],
+  0,
+  "Skrót identyfikuje zapis, nie tajny klucz."
+ ],
+ "crypto-security": [
+  "Oszustwa i bezpieczeństwo cyfrowe",
+  "Typowe zagrożenia to phishing, fałszywe aplikacje, obietnice gwarantowanych zwrotów, fałszywa pomoc techniczna i niebezpieczne uprawnienia inteligentnych kontraktów. Weryfikuj oficjalne źródła, nigdy nie wpisuj tajnej frazy na nieznanych stronach i unikaj podpisywania niezrozumiałych transakcji. Nauka w akademii nie wymaga realnego portfela ani wpłaty.",
+  "Nieznana strona obiecuje podwojenie środków po podłączeniu portfela.",
+  "Co jest sygnałem ostrzegawczym?",
+  [
+   "Tekst edukacyjny",
+   "Brak obowiązkowej wpłaty",
+   "Gwarantowane podwojenie na nieznanej stronie"
+  ],
+  2,
+  "Gwarantowane zwroty i żądania dostępu do portfela to poważne sygnały ostrzegawcze."
  ]
 }
