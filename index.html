@@ -281,8 +281,13 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
 .sm-pattern-fit,.sm-level-list{display:grid;gap:4px;margin:8px 0;padding:7px 8px;border:1px solid #344150;border-radius:6px;font-variant-numeric:tabular-nums}
 .sm-pattern-fit progress{width:100%;height:6px;accent-color:#e8ba63}
 .sm-pattern-fit small{color:#b4c3d1}
-.sm-pattern-history,.sm-pattern-stats{margin:8px 0;border:1px solid #344150;border-radius:6px;padding:7px 8px}
-.sm-pattern-history>small,.sm-pattern-stats>small{display:block;color:#aab7c5;margin-top:5px}
+.sm-pattern-history,.sm-pattern-stats,.sm-pattern-ranking{margin:8px 0;border:1px solid #344150;border-radius:6px;padding:7px 8px}
+.sm-pattern-history>small,.sm-pattern-stats>small,.sm-pattern-ranking>small{display:block;color:#aab7c5;margin-top:5px}
+.sm-ranking-scroll{max-height:320px;overflow:auto;margin-top:6px}
+.sm-ranking-scroll table{width:100%;border-collapse:collapse;font-size:11px;white-space:nowrap}
+.sm-ranking-scroll th,.sm-ranking-scroll td{padding:5px 6px;text-align:start;border-bottom:1px solid #344150}
+.sm-ranking-scroll th{position:sticky;top:0;background:#18212c;color:#e8ba63}
+.sm-ranking-scroll td:not(:first-child){font-variant-numeric:tabular-nums}
 .sm-stats-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(105px,1fr));gap:5px;margin-top:7px}
 .sm-stats-grid>div{display:grid;gap:2px;padding:6px;border:1px solid #344150;border-radius:5px}
 .sm-stats-grid strong{font-size:16px;color:#e8ba63}
@@ -294,7 +299,7 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
 .sm-pattern-library{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:4px;padding-top:6px}
 .sm-pattern-library span{padding:3px 6px;border:1px solid #344150;border-radius:4px;font-size:11px}
 </style>
-<script src="./sunmarket-patterns.js?v=8"></script>
+<script src="./sunmarket-patterns.js?v=9"></script>
 <script id="sunmarket-demo-script">
 (()=>{
  const root=document.getElementById('marketSection'),client=window.sunMarketDemoClient;
@@ -489,7 +494,7 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
  let current=list.find(p=>keyOf(p)===selectedPattern)||list[0];
  sel.replaceChildren();for(const p of list){const o=document.createElement('option');o.value=keyOf(p);o.textContent=pname(p.id)+' · '+new Date(candles[p.end].time).toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'})+(p.confirmed?' ✓':'');sel.append(o)}
  sel.disabled=!list.length;if(current)sel.value=keyOf(current);
- const libraryOpen=!!box.querySelector('.sm-pattern-catalog[open]'),historyOpen=!!box.querySelector('.sm-pattern-history[open]'),statsOpen=!!box.querySelector('.sm-pattern-stats[open]');box.replaceChildren();if(!current){box.textContent=closed.length<5?words[2]:words[3];}
+ const libraryOpen=!!box.querySelector('.sm-pattern-catalog[open]'),historyOpen=!!box.querySelector('.sm-pattern-history[open]'),statsOpen=!!box.querySelector('.sm-pattern-stats[open]'),rankingOpen=!!box.querySelector('.sm-pattern-ranking[open]');box.replaceChildren();if(!current){box.textContent=closed.length<5?words[2]:words[3];}
  else{
  const p=current,accent=p.kind==='chart'?'#e8ba63':'#8ac5ff',status=p.kind==='candle'?words[6]:p.geometryOnly?({ru:'Геометрический кандидат · без оценки пробоя',uk:'Геометричний кандидат · без оцінки пробою',pl:'Kandydat geometryczny · bez oceny wybicia',ar:'نمط هندسي محتمل دون تقييم الاختراق',en:'Geometric candidate · breakout not assessed'}[patternLang()]||'Geometric candidate · breakout not assessed'):p.confirmed?words[5]:words[4];
  const group=add('g',{'pointer-events':'none'}),put=(tag,attrs,txt)=>add(tag,attrs,txt,group);
@@ -508,7 +513,7 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
  const label=document.createElement('strong'),detail=document.createElement('p'),state=document.createElement('small');label.textContent=pname(p.id);detail.textContent=pdesc(p.id);state.textContent=status+(p.level!==null?' · '+words[11]+' '+Number(p.level).toFixed(4):'');box.append(label,detail,state);
  if(p.fit){
  const f=p.fit,lang=patternLang(),words=({ru:['Сходство по геометрическим метрикам','Уровни цен','Симметрия времени','Линия шеи','Тело свечи','Не вероятность прибыли'],uk:['Схожість за геометричними метриками','Рівні цін','Симетрія часу','Лінія шиї','Тіло свічки','Не ймовірність прибутку'],pl:['Podobieństwo geometryczne','Poziomy cen','Symetria czasu','Linia szyi','Korpus świecy','Nie jest to szansa zysku'],ar:['التشابه الهندسي','مستويات الأسعار','التناظر الزمني','خط العنق','جسم الشمعة','ليس احتمال الربح'],en:['Geometry similarity','Price levels','Time symmetry','Neckline','Candle body','Not a probability of profit']})[lang]||['Geometry similarity','Price levels','Time symmetry','Neckline','Candle body','Not a probability of profit'];
- const extra=({ru:['Границы','Тень','Противоположная тень'],uk:['Межі','Тінь','Протилежна тінь'],pl:['Granice','Cień','Przeciwny cień'],ar:['الحدود','الظل','الظل المقابل'],en:['Boundaries','Shadow','Opposite shadow']})[lang]||['Boundaries','Shadow','Opposite shadow'];const map={price:words[1],time:words[2],neck:words[3],body:words[4],boundary:extra[0],shadow:extra[1],opposite:extra[2],ratioB:'Fib B',ratioC:'Fib C',ratioD:'Fib D',extension:'Fib ext.',range:({ru:'Диапазон',uk:'Діапазон',pl:'Zakres',ar:'النطاق'})[lang]||'Range',coverage:({ru:'Охват',uk:'Охоплення',pl:'Pokrycie',ar:'التغطية'})[lang]||'Coverage',recovery:({ru:'Восстановление',uk:'Відновлення',pl:'Odbicie',ar:'التعافي'})[lang]||'Recovery'},wrap=document.createElement('div'),headline=document.createElement('strong'),meter=document.createElement('progress'),detail=document.createElement('small');
+ const extra=({ru:['Границы','Тень','Противоположная тень'],uk:['Межі','Тінь','Протилежна тінь'],pl:['Granice','Cień','Przeciwny cień'],ar:['الحدود','الظل','الظل المقابل'],en:['Boundaries','Shadow','Opposite shadow']})[lang]||['Boundaries','Shadow','Opposite shadow'];const map={price:words[1],time:words[2],neck:words[3],body:words[4],boundary:extra[0],shadow:extra[1],opposite:extra[2],ratioB:'Fib B',ratioC:'Fib C',ratioD:'Fib D',extension:'Fib ext.',range:({ru:'Диапазон',uk:'Діапазон',pl:'Zakres',ar:'النطاق'})[lang]||'Range',coverage:({ru:'Охват',uk:'Охоплення',pl:'Pokrycie',ar:'التغطية'})[lang]||'Coverage',recovery:({ru:'Восстановление',uk:'Відновлення',pl:'Odbicie',ar:'التعافي'})[lang]||'Recovery',shape:({ru:'Форма',uk:'Форма',pl:'Kształt',ar:'الشكل'})[lang]||'Shape',gap:({ru:'Разрыв',uk:'Розрив',pl:'Luka',ar:'الفجوة'})[lang]||'Gap'},wrap=document.createElement('div'),headline=document.createElement('strong'),meter=document.createElement('progress'),detail=document.createElement('small');
  wrap.className='sm-pattern-fit';headline.textContent=words[0]+': '+f.score+'%';meter.max=100;meter.value=f.score;meter.setAttribute('aria-label',headline.textContent);
  detail.textContent=Object.entries(f.metrics).map(([k,v])=>(map[k]||k)+' '+v+'%').join(' · ')+' · '+words[5];wrap.append(headline,meter,detail);box.append(wrap);
  }
@@ -545,6 +550,13 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
  for(const [name,value] of [[statsWords[1],totals.aligned],[statsWords[2],totals.opposed],[statsWords[3],totals.flat],[statsWords[4],totals.pending],[statsWords[5],totals.missing],[statsWords[8],totals.evaluated]]){
  const item=document.createElement('div'),count=document.createElement('strong'),label=document.createElement('small');count.textContent=String(value);label.textContent=name;item.append(count,label);grid.append(item);}
  const rate=document.createElement('p');rate.textContent=statsWords[6]+': '+(totals.rate===null?'—':totals.rate.toFixed(1)+'%')+' (n='+totals.evaluated+')';description.textContent=statsWords[7];stats.open=statsOpen;stats.append(st,grid,rate,description);box.append(stats);
+ const rankingLabels=({ru:['Статистика по моделям','Модель','Обнаружено','Оценено','По направлению','Рейтинг','Минимум 20 оценённых наблюдений для рейтинга. Порядок по нижней границе Уилсона, а не по одному проценту. Наблюдения могут пересекаться; рейтинг описательный.','Мало данных'],uk:['Статистика за моделями','Модель','Виявлено','Оцінено','За напрямком','Рейтинг','Мінімум 20 оцінених спостережень для рейтингу. Порядок за нижньою межею Вілсона, а не лише за відсотком. Спостереження можуть перетинатися; рейтинг описовий.','Мало даних'],pl:['Statystyki według formacji','Formacja','Wykryto','Oceniono','Zgodnie z kierunkiem','Ranking','Minimum 20 ocenionych obserwacji. Ranking według dolnej granicy Wilsona; obserwacje mogą się nakładać.','Mało danych'],ar:['إحصاءات حسب النمط','النمط','المكتشف','المقيّم','مع الاتجاه','الترتيب','20 ملاحظة مقيّمة على الأقل. الترتيب حسب الحد الأدنى لويلسون؛ قد تتداخل الملاحظات.','بيانات قليلة'],en:['Statistics by model','Model','Detected','Evaluated','Aligned','Ranking','At least 20 evaluated observations to rank. Ordered by Wilson lower bound, not raw percentage. Observations may overlap; ranking is descriptive.','Low sample']})[patternLang()]||['Statistics by model','Model','Detected','Evaluated','Aligned','Ranking','At least 20 evaluated observations to rank. Ordered by Wilson lower bound, not raw percentage. Observations may overlap; ranking is descriptive.','Low sample'];
+ const models=engine.modelStats(patternHistory,ms),ranking=document.createElement('details'),rs=document.createElement('summary'),noteRank=document.createElement('small'),scroll=document.createElement('div'),table=document.createElement('table'),thead=document.createElement('thead'),tbody=document.createElement('tbody'),head=document.createElement('tr');
+ ranking.className='sm-pattern-ranking';rs.textContent=rankingLabels[0]+' · '+models.length;noteRank.textContent=rankingLabels[6];scroll.className='sm-ranking-scroll';
+ for(const label of rankingLabels.slice(1,6)){const th=document.createElement('th');th.scope='col';th.textContent=label;head.append(th);}thead.append(head);
+ let rank=0;
+ for(const m of models){const tr=document.createElement('tr'),values=[pname(m.id),String(m.detected),String(m.evaluated),m.rate===null?'—':m.rate.toFixed(1)+'%',m.ranked?'#'+(++rank)+' · '+m.lower.toFixed(1):m.evaluated?rankingLabels[7]:'—'];for(const value of values){const td=document.createElement('td');td.textContent=value;tr.append(td);}tbody.append(tr);}
+ table.append(thead,tbody);scroll.append(table);ranking.open=rankingOpen;ranking.append(rs,noteRank,scroll);box.append(ranking);
  const history=document.createElement('details'),hs=document.createElement('summary'),hl=document.createElement('div'),hn=document.createElement('small');
  const entries=patternHistory.filter(z=>z.intervalMs===ms).slice(0,150);
  history.className='sm-pattern-history';hs.textContent=historyLabels[0]+' · '+entries.length;hn.textContent=historyLabels[1];hl.className='sm-history-list';
