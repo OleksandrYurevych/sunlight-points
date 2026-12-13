@@ -111,8 +111,50 @@ function patternFit(id,points,data){
   if(highs.length===4&&lows.length===4){const left=highs[0].p-lows[0].p,right=highs[3].p-lows[3].p,middle=Math.max(highs[1].p,highs[2].p)-Math.min(lows[1].p,lows[2].p);if(middle>0)metrics={price:similarity(Math.abs(left-right),middle),shape:clamp(1-Math.max(left,right)/middle)};}
  }else if(['dragonb','dragons'].includes(id)&&points.length===4){
   const [a,b,c,d]=points,depth=Math.abs(a.p-b.p);if(depth>0)metrics={price:similarity(Math.abs(b.p-d.p),depth),ratioC:similarity(Math.abs(Math.abs(c.p-b.p)/depth-.515),.515),time:symmetry(c.i-b.i,d.i-c.i)};
+ }else if(['twocrows','gapcrows','advanceblock','stalled','tasukib','tasukis','gap3up','gap3dn','sidewhite','southstars','river'].includes(id)&&points.length===3){
+  const [a,b,c]=points.map(p=>data[p.i]),body=v=>Math.abs(v.c-v.o),top=v=>Math.max(v.o,v.c),bottom=v=>Math.min(v.o,v.c),upper=v=>v.h-top(v),lower=v=>bottom(v)-v.l;
+  const ab=body(a),bb=body(b),cb=body(c),r=Math.max(a.h-a.l,b.h-b.l,c.h-c.l);
+  if(r>0){
+   if(['twocrows','gapcrows'].includes(id))metrics={gap:clamp((bottom(b)-top(a))/r),recovery:clamp((b.c-c.c)/r)};
+   else if(id==='advanceblock'&&ab>0)metrics={body:clamp(1-cb/ab),shadow:clamp((upper(c)-upper(a))/r)};
+   else if(id==='stalled'&&Math.min(ab,bb)>0)metrics={body:clamp(1-cb/Math.min(ab,bb)),price:similarity(Math.abs(c.o-b.c),r)};
+   else if(['tasukib','tasukis','gap3up','gap3dn'].includes(id)){
+    const up=['tasukib','gap3up'].includes(id),near=up?bottom(b):top(b),far=up?top(a):bottom(a),width=Math.abs(near-far);
+    if(width>0){const fill=(up?near-c.c:c.c-near)/width,target=id.startsWith('tasuki')?.5:1;metrics={gap:clamp(width/r),recovery:similarity(Math.abs(fill-target),1)};}
+   }else if(id==='sidewhite')metrics={body:similarity(Math.abs(bb-cb),Math.max(bb,cb)),price:similarity(Math.abs(b.o-c.o),r)};
+   else if(id==='southstars'&&ab>0)metrics={body:clamp(1-cb/ab),shadow:clamp(1-(upper(c)+lower(c))/(c.h-c.l||r))};
+   else if(id==='river')metrics={shadow:clamp(lower(b)/(b.h-b.l||r)),body:clamp(1-cb/Math.max(ab,1e-12))};
+  }
+ }else if(['strikeb','strikes','swallow'].includes(id)&&points.length===4){
+  const [a,b,c,d]=points.map(p=>data[p.i]),body=v=>Math.abs(v.o-v.c),r=Math.max(...[a,b,c,d].map(v=>v.h-v.l));
+  if(r>0){
+   if(id==='swallow')metrics={body:avg([a,b].map(v=>clamp(body(v)/(v.h-v.l||r)))),coverage:clamp((d.h-d.l)/(c.h-c.l||r)),shadow:clamp((c.h-Math.max(c.o,c.c))/(c.h-c.l||r))};
+   else {const span=Math.abs(c.c-a.o);if(span>0)metrics={coverage:clamp(body(d)/span),price:similarity(Math.abs(d.o-c.c),r)};}
+  }
+ }else if(['ladder','breakb','breaks'].includes(id)&&points.length===5){
+  const [a,b,c,d,e]=points.map(p=>data[p.i]),r=Math.max(...[a,b,c,d,e].map(v=>v.h-v.l));
+  if(r>0){
+   if(id==='ladder')metrics={shadow:clamp((d.h-Math.max(d.o,d.c))/(d.h-d.l||r)),recovery:clamp((e.c-d.h)/r)};
+   else {const down=id==='breakb',near=down?Math.max(b.o,b.c):Math.min(b.o,b.c),far=down?Math.min(a.o,a.c):Math.max(a.o,a.c),gap=Math.abs(far-near);
+    if(gap>0)metrics={gap:clamp(gap/r),recovery:clamp(Math.abs(e.c-near)/gap)};}
+  }
+ }else if(['hikkb','hikks','hikkmodb','hikkmods'].includes(id)&&points.length>=4){
+  const bars=points.map(p=>data[p.i]),modified=id.startsWith('hikkmod'),base=bars[modified?1:0],inside=bars[modified?2:1],fake=bars[modified?3:2],last=bars.at(-1),r=base.h-base.l,up=id.endsWith('b');
+  if(r>0){metrics={coverage:clamp(1-(inside.h-inside.l)/r),recovery:clamp((up?last.c-inside.h:inside.l-last.c)/r),gap:clamp((up?inside.l-fake.l:fake.h-inside.h)/r)};}
+ }else if(['islandtop','islandbottom'].includes(id)&&points.length>=3){
+  const bars=points.map(p=>data[p.i]),a=bars[0],c=bars.at(-1),mid=bars.slice(1,-1),top=id==='islandtop',r=Math.max(...bars.map(v=>v.h-v.l));
+  if(r>0){const gap=top?Math.min(...mid.map(v=>v.l))-Math.max(a.h,c.h):Math.min(a.l,c.l)-Math.max(...mid.map(v=>v.h));metrics={gap:clamp(gap/r)};}
+ }else if(['keyup','keydn'].includes(id)&&points.length===3){
+  const a=data[points[0].i],b=data[points.at(-1).i],up=id==='keyup',r=Math.max(a.h-a.l,b.h-b.l);
+  if(r>0)metrics={recovery:clamp((up?b.c-a.h:a.l-b.c)/r),body:clamp(Math.abs(b.c-b.o)/(b.h-b.l||r))};
+ }else if(['impulseup','impulsedn'].includes(id)&&points.length===6){
+  const v=points.map(p=>p.p*(id==='impulseup'?1:-1)),w1=v[1]-v[0],w3=v[3]-v[2],w5=v[5]-v[4];
+  if(w1>0&&w3>0&&w5>0)metrics={ratioB:similarity(Math.abs((v[1]-v[2])/w1-.618),.618),ratioD:similarity(Math.abs((v[3]-v[4])/w3-.382),.382),extension:clamp(w3/Math.max(w1,w5))};
+ }else if(['spring','upthrust'].includes(id)&&points.length===3){
+  const [level,extreme,close]=points,bar=data[close.i],r=bar.h-bar.l,up=id==='spring';
+  if(r>0)metrics={recovery:clamp((up?close.p-level.p:level.p-close.p)/r),shadow:clamp((up?level.p-extreme.p:extreme.p-level.p)/r)};
  }
- if(!metrics)return null;
+ if(!metrics||!Object.values(metrics).every(Number.isFinite))return null;
  return {score:Math.round(avg(Object.values(metrics))*100),metrics:Object.fromEntries(Object.entries(metrics).map(([key,v])=>[key,Math.round(v*100)]))};
 }
 // Repeated swing levels from the latest continuous run of closed candles.
