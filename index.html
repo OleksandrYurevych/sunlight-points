@@ -482,7 +482,8 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
  $('sm-pattern-label').textContent=words[0];sel.setAttribute('aria-label',words[1]);
  if(!engine||!on){sel.disabled=true;box.textContent=on?words[3]:words[8];return;}
  const ms=interval*60000,closed=candles.filter(c=>c.time+ms<=Date.now()),key=interval+':'+closed.map(c=>[c.time,c.o,c.h,c.l,c.c,c.v].join(',')).join(';');
- if(key!==lastPatternCache){cachedPatterns=engine.scan(candles,ms);cachedLevels=engine.scanLevels(candles,ms);patternHistory=engine.mergeHistory(patternHistory,cachedPatterns,candles,ms,Date.now(),500);patternHistory=engine.evaluateHistory(patternHistory,candles,ms,Date.now());lastPatternCache=key;}
+ if(key!==lastPatternCache){cachedPatterns=engine.scan(candles,ms);cachedLevels=engine.scanLevels(candles,ms);patternHistory=engine.mergeHistory(patternHistory,cachedPatterns,candles,ms,Date.now(),500);lastPatternCache=key;}
+ patternHistory=engine.evaluateHistory(patternHistory,candles,ms,Date.now());
  const keyOf=p=>p.id+':'+candles[p.start]?.time+':'+candles[p.end]?.time;
  const seen=new Set(),list=cachedPatterns.filter(p=>{const k=keyOf(p);if(seen.has(k))return false;seen.add(k);return true}).slice(0,40);
  let current=list.find(p=>keyOf(p)===selectedPattern)||list[0];
