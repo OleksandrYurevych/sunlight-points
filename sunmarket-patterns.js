@@ -26,6 +26,34 @@ function patternFit(id,points,data){
  }else if(['abcd','moveup','movedn'].includes(id)&&points.length===4){
   const [a,b,c,d]=points,ab=Math.abs(a.p-b.p),cd=Math.abs(c.p-d.p);
   metrics={price:Math.min(ab,cd)/Math.max(ab,cd,1e-12),time:symmetry(b.i-a.i,d.i-c.i)};
+ }else if(['gartley','bat','butterfly','crab','deepcrab','cypher','shark','altbat','fivezero','threedrives'].includes(id)){
+  const delta=(a,b)=>Math.abs(a.p-b.p),ratio=(n,d)=>d>0?n/d:NaN;
+  const band=(x,l,h=l)=>Number.isFinite(x)?clamp(1-(x<l?(l-x)/l:x>h?(x-h)/h:0)):0;
+  if(points.length===5){
+   const [x,a,b,c,d]=points,xa=delta(x,a),ab=delta(a,b),bc=delta(b,c),cd=delta(c,d),br=ratio(ab,xa),cr=ratio(bc,ab),dr=ratio(delta(d,a),xa),ex=ratio(cd,bc);
+   const specs={gartley:[.618,.618,.786,.786,1.13,1.618],bat:[.382,.5,.886,.886,1.618,2.618],butterfly:[.786,.786,1.27,1.618,1.618,2.618],crab:[.382,.618,1.618,1.618,2.24,3.618],deepcrab:[.886,.886,1.618,1.618,2,3.618],altbat:[.236,.382,1.13,1.13,2,3.618]};
+   if(specs[id]){const [bl,bh,dl,dh,el,eh]=specs[id];metrics={ratioB:band(br,bl,bh),ratioC:band(cr,.382,.886),ratioD:band(dr,dl,dh),extension:band(ex,el,eh)};}
+   else if(id==='cypher')metrics={ratioB:band(br,.382,.618),ratioC:band(ratio(delta(c,x),xa),1.272,1.414),ratioD:band(ratio(cd,delta(c,x)),.786)};
+   else if(id==='shark')metrics={ratioC:band(cr,1.13,1.618),extension:band(ex,1.618,2.24),ratioD:band(dr,.886,1.13)};
+  }else if(points.length===6){
+   const [a,b,c,d,e,g]=points,xa=delta(b,c),ab=delta(c,d),bc=delta(d,e),cd=delta(e,g);
+   if(id==='fivezero')metrics={ratioC:band(ratio(ab,xa),1.13,1.618),extension:band(ratio(bc,ab),1.618,2.24),ratioD:band(ratio(cd,bc),.5)};
+   else if(id==='threedrives'){const len=[delta(a,b),delta(c,d),delta(e,g)],r1=ratio(delta(b,c),len[0]),r2=ratio(delta(d,e),len[1]),p1=ratio(len[1],delta(b,c)),p2=ratio(len[2],delta(d,e)),times=[b.i-a.i,d.i-c.i,g.i-e.i];metrics={ratioB:band(r1,.618,.786),ratioC:band(r2,.618,.786),extension:Math.max(...[1.13,1.272,1.618].map(v=>(band(p1,v)+band(p2,v))/2)),time:Math.min(...times)/Math.max(...times,1)};}
+  }
+ }else if(['asc','desc','sym','rw','fw','rect','upch','dnch','broad','bf','sf','bp','sp','broadup','broaddown','broadflatup','broadflatdown'].includes(id)&&points.length===6){
+  const tops=points.filter(p=>p.type===1),bottoms=points.filter(p=>p.type===-1);
+  if(tops.length===3&&bottoms.length===3){
+   const u=fit(tops),d=fit(bottoms),start=points[0].i,end=points.at(-1).i,w0=u.at(start)-d.at(start),w1=u.at(end)-d.at(end),width=(w0+w1)/2;
+   const errors=[...tops.map(p=>Math.abs(p.p-u.at(p.i))),...bottoms.map(p=>Math.abs(p.p-d.at(p.i)))];
+   if(width>0)metrics={boundary:similarity(avg(errors),width)};
+  }
+ }else if(['spin','hammer','hang','invhammer','shoot','marub','marus','highwave'].includes(id)&&points.length===1){
+  const c=data[points[0].i],range=c.h-c.l,body=Math.abs(c.o-c.c),upper=c.h-Math.max(c.o,c.c),lower=Math.min(c.o,c.c)-c.l;
+  if(range>0){
+   if(['marub','marus'].includes(id))metrics={body:clamp(body/range),shadow:clamp(1-(upper+lower)/range)};
+   else if(['hammer','hang','invhammer','shoot'].includes(id)){const down=['hammer','hang'].includes(id);metrics={shadow:clamp((down?lower:upper)/range),opposite:clamp(1-(down?upper:lower)/range)};}
+   else metrics={body:clamp(1-body/range),shadow:similarity(Math.abs(upper-lower),range)};
+  }
  }
  if(!metrics)return null;
  return {score:Math.round(avg(Object.values(metrics))*100),metrics:Object.fromEntries(Object.entries(metrics).map(([key,v])=>[key,Math.round(v*100)]))};
@@ -331,5 +359,19 @@ function scan(candles,intervalMs,now=Date.now()){
  flush();
  return out.sort((a,b)=>b.end-a.end||(b.kind==='chart')-(a.kind==='chart')||Number(b.confirmed)-Number(a.confirmed));
 }
-global.SunMarketPatterns=Object.freeze({catalog,scan,scanLevels});
+// In-memory journal: merge the same formation across scans, upgrade confirmed status,
+// preserve the first observation and cap the history. No account data is stored.
+function mergeHistory(previous,patterns,candles,intervalMs,observedAt,limit=150){
+ const map=new Map((Array.isArray(previous)?previous:[]).map(v=>[v.key,v]));
+ for(const p of patterns){
+  const start=candles[p.start]?.time,formation=candles[p.points.at(-1)?.i]?.time,end=candles[p.end]?.time;
+  if(![start,formation,end,observedAt].every(Number.isFinite))continue;
+  const key=[intervalMs,p.id,start,formation].join(':');
+  const old=map.get(key);
+  if(old?.confirmed&&!p.confirmed)continue;
+  map.set(key,{key,id:p.id,intervalMs,start,formation,end,firstSeen:old?.firstSeen??observedAt,kind:p.kind,geometryOnly:p.geometryOnly,confirmed:p.confirmed,fit:p.fit,breakout:p.breakout});
+ }
+ return [...map.values()].sort((a,b)=>b.formation-a.formation||b.end-a.end||a.key.localeCompare(b.key)).slice(0,limit);
+}
+global.SunMarketPatterns=Object.freeze({catalog,scan,scanLevels,mergeHistory});
 })(window);
