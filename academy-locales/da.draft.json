@@ -1,0 +1,420 @@
+{
+  "lessons": {
+    "market": [
+      "Hvad er et marked?",
+      "Markeder bringer købere og sælgere sammen. En handel gennemføres, når deres vilkår stemmer overens. Aktier repræsenterer ejerandele, obligationer gæld, og valutapar sammenligner to valutaer. SP og MV i SunPoint Markets er interne undervisningsenheder, ikke monetære aktiver.",
+      "En kurs på 4 SP/MV betyder 4 SP for én MV. Tre MV koster 12 SP før gebyrer.",
+      "Hvad betyder 4 SP/MV?",
+      [
+        "4 SP for én MV",
+        "4 MV for én SP",
+        "Garanteret afkast på 4 %"
+      ],
+      0,
+      "Kursen udtrykker basisenhedens pris i enheder af noteringsvalutaen."
+    ],
+    "orders": [
+      "Ordrer og udførelse",
+      "En markedsordre søger øjeblikkelig udførelse til tilgængelige priser uden prisgaranti. En limitordre fastsætter højeste købspris eller laveste salgspris, men garanterer ikke udførelse. En stopordre aktiveres ved udløsningsniveauet; udførelsen afhænger af ordretypen.",
+      "En købsgrænse på 10 udelukker køb til 11, men der er muligvis ingen sælgere til 10.",
+      "Hvad begrænser en limitordre til køb?",
+      [
+        "Udførelsestiden",
+        "Den maksimale købspris",
+        "Fremtidig gevinst"
+      ],
+      1,
+      "Grænsen fastsætter den acceptable pris, men garanterer ikke udførelse."
+    ],
+    "liquidity": [
+      "Likviditet, spread og prisglidning",
+      "Likviditet er muligheden for at handle et aktiv uden at påvirke prisen væsentligt. Bid er bedste tilgængelige købstilbud, ask bedste salgstilbud. Spread er ask minus bid. Prisglidning (slippage) er forskellen mellem forventet og faktisk udførelsespris.",
+      "Bid 9,90 og ask 10,10 giver et spread på 0,20. En stor ordre kan udføres til flere priser.",
+      "Hvor stort er spreadet mellem 9,90 og 10,10?",
+      [
+        "0,20",
+        "20",
+        "10"
+      ],
+      0,
+      "Spread = ask − bid = 0,20."
+    ],
+    "ohlc": [
+      "Japanske lysestager: OHLC",
+      "En lysestage viser fire priser for en periode: O — åbning, H — højeste, L — laveste, C — lukning. Kroppen forbinder åbnings- og lukkekursen; vægerne viser yderpunkterne. Hvis C er højere end O, er lysestagen stigende, og hvis C er lavere, er den faldende. Farverne afhænger af indstillingerne.",
+      "O=100, H=112, L=96, C=108: krop 8, øvre væge 4, nedre væge 4.",
+      "Hvilken pris er højest?",
+      [
+        "108",
+        "100",
+        "112"
+      ],
+      2,
+      "H er periodens højeste pris."
+    ],
+    "timeframes": [
+      "Tidsintervaller og lukning af lysestager",
+      "Tidsintervallet bestemmer lysestagens varighed: 1m er ét minut, og 1h er én time. Længere intervaller samler handler og skjuler nogle mindre bevægelser. En åben lysestage kan ændre form og bekræfter ikke et mønster endeligt. Manglende handler må ikke erstattes af opdigtede priser.",
+      "En timelysestage kan indeholde mange forskellige minutbevægelser.",
+      "Hvad kan ændre sig før lysestagens lukning?",
+      [
+        "Kun navnet",
+        "Højeste, laveste og foreløbige lukkekurs",
+        "Intet"
+      ],
+      1,
+      "De endelige værdier for H, L og C kendes først ved periodens afslutning."
+    ],
+    "trend": [
+      "Trend og markedsstruktur",
+      "En optrend kendetegnes ofte af højere toppe og bunde, en nedtrend af lavere toppe og bunde. Et sidelæns marked har ingen vedvarende retning. Trenden afhænger af observationsskalaen og behøver ikke fortsætte.",
+      "Toppene 105, 110, 115 og bundene 98, 103, 108 viser en stigende struktur.",
+      "Hvad kendetegner en stigende struktur?",
+      [
+        "Lavere toppe og bunde",
+        "Identiske priser",
+        "Højere toppe og bunde"
+      ],
+      2,
+      "En række stigende yderpunkter beskriver en stigende struktur."
+    ],
+    "levels": [
+      "Støtte og modstand",
+      "Støtte er en zone, hvor faldende priser tidligere har mødt efterspørgsel; modstand er en zone, hvor stigende priser har mødt udbud. Det er observerede zoner, ikke uigennemtrængelige barrierer. Falske brud kan forekomme. Efter et brud kan rollerne skifte, men det er usikkert.",
+      "Gentagne opadgående reaktioner omkring 100 kan tyde på en støttezone.",
+      "Garanterer støtte en vending?",
+      [
+        "Ja, altid",
+        "Nej",
+        "Kun ved en grøn lysestage"
+      ],
+      1,
+      "Et niveau er en observation, ikke en garanti for fremtidige bevægelser."
+    ],
+    "volume": [
+      "Handelsvolumen",
+      "Volumen måler handlet mængde i en periode, mens omsætning måler dens værdi. Højere volumen kan indikere større aktivitet, men bestemmer ikke alene prisretningen. SP-volumen på vores demomarked afspejler interne handler, ikke volumen på verdens børser.",
+      "En lysestage med volumen 150 og referencegennemsnit 100 har relativ volumen på 1,5×.",
+      "Hvad betyder relativ volumen på 1,5×?",
+      [
+        "Prisen skal stige",
+        "Volumen er 50 % højere end referencegennemsnittet",
+        "Afkastet er 150 %"
+      ],
+      1,
+      "150 / 100 = 1,5; det sammenligner aktivitet, ikke fremtidige priser."
+    ],
+    "indicators": [
+      "Indikatorer og deres begrænsninger",
+      "SMA og EMA udjævner priser; RSI måler relativt momentum på en skala fra 0 til 100; MACD sammenligner to EMA'er; ATR måler volatilitet; Bollinger-bånd viser et statistisk interval. Indikatorer bruger historiske data og kan være forsinkede. Ved for få lysestager er beregningerne ikke definerede.",
+      "RSI over 70 betragtes traditionelt som overkøbt, men en stærk trend kan forblive i zonen.",
+      "Hvad måler ATR?",
+      [
+        "Trendens fremtidige retning",
+        "Handelsvolumen",
+        "Volatilitet"
+      ],
+      2,
+      "ATR måler det gennemsnitlige sande prisinterval, ikke retningen."
+    ],
+    "patterns": [
+      "Diagrammønstre og bekræftelse",
+      "Et diagrammønster er en tilbagevendende form i prisudviklingen. Kontekst, tidsinterval og bekræftelseskriterier er vigtige: en mulig geometrisk form er ikke et bekræftet brud. En lighedsscore beskriver formen, ikke sandsynligheden for succes. Selv bekræftede brud kan mislykkes.",
+      "En dobbelttop kan have to lignende toppe, men bruddet på halslinjen bekræftes først efter en passende lukning af lysestagen.",
+      "Hvad betyder 95 % mønsterlighed?",
+      [
+        "95 % sandsynlighed for gevinst",
+        "Vurdering af geometriske kriterier",
+        "Garanteret vending"
+      ],
+      1,
+      "Geometrisk lighed er ikke en statistisk sandsynlighed for afkast."
+    ],
+    "returns": [
+      "Prisændringer og transaktionsomkostninger",
+      "Procentvis ændring = (slutpris − startpris) / startpris × 100 %. Resultatet af en handel afhænger også af mængde, gebyrer og prisglidning. Lige store procentvise gevinster og tab udligner ikke hinanden.",
+      "100 stiger 20 % til 120 og falder derefter 20 % til 96: nettotab 4 %.",
+      "Hvad er resultatet efter +20 % og −20 %?",
+      [
+        "0 %",
+        "−4 %",
+        "+4 %"
+      ],
+      1,
+      "1,20 × 0,80 = 0,96 af den oprindelige værdi."
+    ],
+    "demo": [
+      "Demomarkeder og afprøvning af hypoteser",
+      "Demomarkeder muliggør observation uden handel med rigtige penge. Simulationer adskiller sig fra virkelige markeder med hensyn til likviditet, deltagere, omkostninger og udførelse. Afprøvning af hypoteser kræver forudbestemte regler og data, som ikke er brugt til at udforme dem.",
+      "Observer, hvordan et mønster ændrer sig før og efter lysestagens lukning, og sammenlign med mønsteratlasset.",
+      "Hvad viser et vellykket demoresultat?",
+      [
+        "Garanteret virkelig gevinst",
+        "At hypotesen altid er korrekt",
+        "Kun resultatet af den pågældende undervisningsobservation"
+      ],
+      2,
+      "Simulation understøtter læring, men beviser ikke fremtidigt afkast."
+    ],
+    "risk-budget": [
+      "Risiko og tabsbudget",
+      "Risiko er muligheden for et ugunstigt udfald, herunder tab af hele positionen. Risikobudgettet fastlægger det planlagte tab inden en handel. Risikoprocenten er en undervisningsparameter, ikke en universel regel.",
+      "Med hypotetisk kapital på 10 000 og et budget på 0,5 % er det planlagte tab 50.",
+      "Hvor stort er tabsbudgettet?",
+      [
+        "500",
+        "50",
+        "5"
+      ],
+      1,
+      "10 000 × 0,005 = 50."
+    ],
+    "risk-stop": [
+      "Stop-loss og ugyldiggørelse af hypotesen",
+      "En stopordre fastsætter en udgangsbetingelse, når prisen bevæger sig imod hypotesen. En stop-market-ordre garanterer ikke udførelsesprisen; en stop-limit-ordre kan forblive uudført. Prisgab og lav likviditet kan øge tabene.",
+      "Hypotetisk lang position ved 100, stop ved 95: planlagt prisrisiko på 5 pr. enhed før omkostninger.",
+      "Garanterer stopordren et tab på præcis 5?",
+      [
+        "Ja",
+        "Kun om natten",
+        "Nej"
+      ],
+      2,
+      "Den faktiske udførelsespris kan afvige fra stopniveauet."
+    ],
+    "risk-position": [
+      "Positionsstørrelse",
+      "Planlagt positionsstørrelse beregnes ved at dividere tabsbudgettet med risikoen pr. enhed inklusive anslåede omkostninger. Et hypotetisk køb uden gearing begrænses af den tilgængelige kapital. Afrunding nedad reducerer planlagt risiko.",
+      "Budget 50, indgang 100, stop 95, omkostning 0: 50 / 5 = 10 enheder.",
+      "Hvor mange enheder er mulige i eksemplet?",
+      [
+        "10",
+        "50",
+        "500"
+      ],
+      0,
+      "50 / (100 − 95) = 10."
+    ],
+    "risk-reward": [
+      "Risiko og potentiel gevinst (R)",
+      "R er én enhed af den oprindeligt planlagte risiko. Potentiel nettogevinst divideret med planlagt tab sammenligner afstanden til mål og stop under hensyn til omkostninger. Forholdet alene omfatter ikke udfaldenes sandsynligheder.",
+      "Indgang 100, stop 95, mål 110, uden omkostninger: risiko 5, gevinst 10, forhold 2:1.",
+      "Hvad er forholdet mellem gevinst og risiko?",
+      [
+        "1:2",
+        "2:1",
+        "10:1"
+      ],
+      1,
+      "10 / 5 = 2. Et højt forhold garanterer ikke rentabilitet."
+    ],
+    "risk-expectancy": [
+      "Forventet værdi",
+      "Forventet værdi er det gennemsnitlige udfald ved antagne sandsynligheder og udfaldsstørrelser. I en model med to udfald er E = p × W − (1 − p) × L, hvor W og L er gennemsnitlig nettogevinst og nettotab. Estimater fra stikprøver kan være ustabile.",
+      "40 % sandsynlighed for gevinst på 2R og 60 % for tab på 1R giver E = 0,2R før yderligere omkostninger.",
+      "Hvad er den forventede værdi i eksemplet?",
+      [
+        "−0,2R",
+        "0",
+        "0,2R"
+      ],
+      2,
+      "0,4 × 2 − 0,6 × 1 = 0,2R."
+    ],
+    "risk-drawdown": [
+      "Kapitalnedgang (Drawdown)",
+      "Drawdown måler kapitalens fald fra en tidligere top. Genopretning kræver en større procentvis stigning end tabet: ved fald d kræves stigningen d/(1−d).",
+      "Kapitalen falder fra 10 000 til 8 000: nedgang 20 %; genopretning kræver 25 % stigning.",
+      "Hvilken stigning kompenserer et tab på 20 %?",
+      [
+        "25 %",
+        "20 %",
+        "10 %"
+      ],
+      0,
+      "2 000 / 8 000 = 25 %."
+    ],
+    "risk-leverage": [
+      "Gearing og tvangslikvidation",
+      "Gearing øger markedseksponeringen i forhold til egenkapitalen. Den forstærker gevinster og tab; marginkrav kan tvinge en position til at lukke. Visse produkter kan føre til tab, der overstiger den indskudte kapital.",
+      "Ved eksponering 5 000 og kapital 1 000 betyder et prisfald på 10 % et tab på 500 før omkostninger.",
+      "Hvor stor en andel af kapitalen går tabt?",
+      [
+        "10 %",
+        "50 %",
+        "5 %"
+      ],
+      1,
+      "500 / 1 000 = 50 %. Det forenklede eksempel er ikke en likvidationsmodel."
+    ],
+    "risk-correlation": [
+      "Samlet risiko og korrelation",
+      "Flere positioner kan ikke vurderes alene ud fra antallet. Aktiver kan bevæge sig sammen, især under stress. Planlagte enkelttab kan summeres som et scenarie, men ikke som en garanteret øvre grænse.",
+      "Tre positioner med et tabsbudget på 100 hver kan ved prisgab samtidig tabe 300 eller mere.",
+      "Garanterer tre forskellige aktiver uafhængige risici?",
+      [
+        "Ja",
+        "Kun ved lave priser",
+        "Nej"
+      ],
+      2,
+      "Korrelationer ændrer sig, og fælles faktorer kan påvirke mange aktiver."
+    ],
+    "risk-streak": [
+      "Tabsrækker og risiko for udtømning af kapital",
+      "Selv med positiv forventet værdi kan tabsrækker forekomme. Med en fast andel f af den aktuelle kapital resterer efter n lige store proportionale tab (1−f)^n af startkapitalen. Modellen tager ikke højde for prisgab eller gebyrer.",
+      "Fem hypotetiske tab på 2 % efterlader 0,98⁵ ≈ 90,39 % af startkapitalen.",
+      "Omtrent hvor meget kapital er tilbage?",
+      [
+        "90,39 %",
+        "98 %",
+        "50 %"
+      ],
+      0,
+      "0,98⁵ ≈ 0,9039."
+    ],
+    "risk-plan": [
+      "Risikoplan og stressscenarier",
+      "En undervisningsplan dokumenterer hypotesen, acceptabelt tab, udgangsbetingelser, anslåede omkostninger og ugunstige udførelsesscenarier. Stresstests undersøger større ugunstige bevægelser uden at garantere sikkerhed. Demoresultater kan ikke automatisk overføres til virkelig handel.",
+      "Efter indgang ved 100 udføres et stop på 95 ved 90 på grund af et prisgab: pristabet pr. enhed fordobles.",
+      "Hvad viser scenariet?",
+      [
+        "Stoppet udføres altid ved 95",
+        "Det faktiske tab kan overstige det planlagte",
+        "Prisen skal vende tilbage"
+      ],
+      1,
+      "100 − 90 = 10 i stedet for planlagte 5."
+    ],
+    "capital-allocation": [
+      "Kapitalallokering",
+      "Kapital fordeles mellem aktiver, likvide reserver og andre formål. En positions vægt er dens værdi divideret med porteføljens samlede værdi. Allokeringen afhænger af tidshorisont, forpligtelser og evne til at bære tab.",
+      "I en hypotetisk portefølje på 10 000 enheder har en position til 2 000 en vægt på 20 %.",
+      "Hvilken vægt har positionen?",
+      [
+        "2 %",
+        "20 %",
+        "50 %"
+      ],
+      1,
+      "2 000 / 10 000 × 100 = 20 %."
+    ],
+    "capital-diversification": [
+      "Diversificering og koncentration",
+      "Diversificering spreder eksponeringen over forskellige risikokilder. Mange aktiver i samme sektor er ikke nødvendigvis uafhængige. Koncentration øger virkningen af én position; diversificering fjerner ikke tab.",
+      "Fem aktiver, der afhænger af samme selskab, kan stadig indebære koncentration.",
+      "Hvad er vigtigt for diversificering?",
+      [
+        "Kun antallet af navne",
+        "Kun aktivernes priser",
+        "Forskellige risikokilder"
+      ],
+      2,
+      "Forskellige navne garanterer ikke uafhængige risici."
+    ],
+    "capital-compound": [
+      "Renters rente",
+      "Geninvestering hver periode ændrer beregningsgrundlaget for næste periode. Ved konstant rente r i n perioder er resultatet C × (1+r)^n. Dette er et matematisk scenarie, ikke en afkastprognose; virkelige renter varierer.",
+      "1 000 med hypotetisk rente på 10 % pr. periode bliver 1 210 efter to perioder.",
+      "Hvad er slutværdien?",
+      [
+        "1 200",
+        "1 210",
+        "2 000"
+      ],
+      1,
+      "1 000 × 1,1² = 1 210."
+    ],
+    "capital-return": [
+      "Porteføljeafkast",
+      "Uden eksterne indbetalinger eller hævninger er porteføljens afkast i en periode summen af aktivernes oprindelige vægte multipliceret med deres afkast. Pengestrømme kræver andre målemetoder, eksempelvis TWR eller MWR.",
+      "60 % af porteføljen stiger 10 %, og 40 % falder 5 %: afkast 4 %.",
+      "Hvad er afkastet i eksemplet?",
+      [
+        "4 %",
+        "5 %",
+        "15 %"
+      ],
+      0,
+      "0,6 × 10 % + 0,4 × (−5 %) = 4 %."
+    ],
+    "capital-rebalance": [
+      "Rebalancering af porteføljen",
+      "Prisændringer ændrer porteføljens vægte. Rebalancering genopretter den valgte allokering og kan medføre gebyrer og skatteomkostninger. Målvægte og hyppighed er ikke universelle.",
+      "Aktiv A udgør 70 af 100 enheder med et mål på 60 %. Uden omkostninger skal 10 enheder omfordeles.",
+      "Hvad betyder rebalancering?",
+      [
+        "Garanteret gevinst",
+        "At fordoble hver position",
+        "At genoprette målvægtene"
+      ],
+      2,
+      "Rebalancering genopretter allokeringen, men garanterer ikke afkast."
+    ],
+    "capital-inflation": [
+      "Nominelt og realt afkast",
+      "Nominelt afkast måler ændringen i beløbet, realt afkast måler ændringen i købekraften. Den nøjagtige formel er (1 + nominelt afkast) / (1 + inflation) − 1.",
+      "8 % nominelt afkast ved 5 % inflation svarer til cirka 2,86 % realvækst.",
+      "Hvad er det reale afkast?",
+      [
+        "13 %",
+        "Cirka 2,86 %",
+        "8 %"
+      ],
+      1,
+      "1,08 / 1,05 − 1 ≈ 0,02857."
+    ],
+    "capital-reserve": [
+      "Reserver og kapitalbevarelse",
+      "Reserver hjælper med at opfylde forpligtelser uden at skulle sælge aktiver på ugunstige tidspunkter. Likviditet, tidshorisont og potentielle tab vurderes separat. Penge til nødvendige udgifter og undervisningskapital har forskellige formål.",
+      "En fremtidig betaling på 1 000 og tilgængelige reserver på 600 giver et underskud på 400.",
+      "Hvad viser eksemplet?",
+      [
+        "Et likviditetsunderskud på 400",
+        "Et garanteret tab på 600",
+        "En gevinst på 1 000"
+      ],
+      0,
+      "1 000 − 600 = 400: likviditetsunderskud."
+    ],
+    "capital-benchmark": [
+      "Resultater og referenceindeks",
+      "Sammenligning med et egnet referenceindeks kræver samme periode, valuta, sammenlignelige omkostninger og hensyn til risikoforskelle. Absolut gevinst beviser ikke effektiv kapitalanvendelse. Kortsigtede vurderinger kan være upålidelige.",
+      "En hypotetisk portefølje stiger 6 %, og referenceindekset 4 %: forskellen er 2 procentpoint før risikojustering.",
+      "Hvor stor er forskellen?",
+      [
+        "2 procentpoint",
+        "50 procentpoint",
+        "10 %"
+      ],
+      0,
+      "6 % − 4 % = 2 procentpoint."
+    ],
+    "psych-fomo": [
+      "FOMO: frygt for at gå glip af en mulighed",
+      "FOMO opstår, når prisstigninger eller andres resultater skaber en følelse af hastværk. Følelsesstyrede beslutninger kan erstatte forudbestemte kriterier. En forpasset mulighed er ikke et økonomisk tab.",
+      "Prisen stiger hurtigt, men kriterierne for undervisningshypotesen er ikke opfyldt. Stigningen alene bekræfter ikke hypotesen.",
+      "Hvad er en handel, der ikke blev gennemført?",
+      [
+        "Et uundgåeligt tab",
+        "En uudnyttet mulighed, ikke et faktisk tab",
+        "Et behov for straks at gå ind"
+      ],
+      1,
+      "Uden handel opstår intet handelstab."
+    ],
+    "psych-loss": [
+      "Tabsaversion",
+      "Tabsaversion er tendensen til at opleve tab stærkere end tilsvarende gevinster. Det kan vanskeliggøre objektiv vurdering af ny information. Indgangsprisen afgør ikke alene den fremtidige pris.",
+      "En undervisningshypotese er blevet ugyldig, men en deltager venter på, at den gamle pris vender tilbage, blot for at undgå at erkende fejlen.",
+      "Hvilken kognitiv skævhed illustreres?",
+      [
+        "Diversificering",
+        "Tabsaversion",
+        "Rebalancering"
+      ],
+      1,
+      "Modvilje mod at erkende tab kan vanskeliggøre vurderingen af hypotesen."
+    ]
+  }
+}
