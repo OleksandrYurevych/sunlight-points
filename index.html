@@ -80,7 +80,7 @@ restoreForm.addEventListener('submit',async e=>{e.preventDefault();if(!session||
 show(null);
 try{client=window.supabase.createClient('https://dodueoapkduhgwtuanrq.supabase.co','sb_publishable_lzA5o1eHgEETOHnxuTFAsw_zymDAsip',{auth:{flowType:'pkce',persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}});window.sunMarketDemoClient=client;window.sunflowPinRpc=(name,args)=>client.rpc(name,args);window.sunflowPinUser=()=>session?.user?.id||null;client.auth.onAuthStateChange((_event,s)=>show(s));
 window.lpCoins?.attach(client);
-{const badgeClient=client,badgeButtons=[b];const attachBadges=()=>window.lpAccountBadges?.attach(badgeClient,badgeButtons);if(window.lpAccountBadges)attachBadges();else{const script=document.createElement('script');script.src='https://oleksandryurevych.github.io/sunlight-points/account-badges.js?v=wallet-history-20261210';script.onload=attachBadges;document.head.append(script);}}
+{const badgeClient=client,badgeButtons=[b];const attachBadges=()=>window.lpAccountBadges?.attach(badgeClient,badgeButtons);if(window.lpAccountBadges)attachBadges();else{const script=document.createElement('script');script.src='https://oleksandryurevych.github.io/sunlight-points/account-badges.js?v=global-status-20261214';script.onload=attachBadges;document.head.append(script);}}
 
 if(window.slWeatherAlerts)window.slWeatherAlerts.attach(client);else document.addEventListener('DOMContentLoaded',()=>window.slWeatherAlerts?.attach(client),{once:true});
 
