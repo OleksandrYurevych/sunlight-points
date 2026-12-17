@@ -52,14 +52,13 @@
     const style=document.createElement('style');style.textContent=':host{font:14px/1.45 system-ui,sans-serif;color:#f8efd9}*{box-sizing:border-box}section{width:min(360px,calc(100vw - 24px));background:#14202c;border:1px solid #d9b86b;border-radius:12px;padding:14px;box-shadow:0 4px 22px #0007}strong{font-size:15px}p{margin:7px 0 10px}button,a{font:inherit;color:inherit}button{cursor:pointer;background:#243344;border:1px solid #a9b1bc;border-radius:7px;padding:7px 10px}button:focus-visible,a:focus-visible{outline:2px solid #ffd36a;outline-offset:2px}.actions{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}a{color:#f8d180}#settings{background:#14202c;font-size:12px;opacity:.92} [hidden]{display:none!important}';
     root.appendChild(style);
     const panel=document.createElement('section');panel.setAttribute('role','region');
-    const title=document.createElement('strong'), p=document.createElement('p'), actions=document.createElement('div'), yes=document.createElement('button'), no=document.createElement('button'), link=document.createElement('a'), settings=document.createElement('button');
-    actions.className='actions';yes.type=no.type=settings.type='button';settings.id='settings';link.href=notice;link.target='_blank';link.rel='noopener noreferrer';
-    actions.append(yes,no);panel.append(title,p,actions,link);root.append(panel,settings);
-    function labels(){const t=language();[title,p,yes,no,link,settings].forEach((e,i)=>e.textContent=t[i]);panel.setAttribute('aria-label',t[0]);}
-    function show(open){labels();host.hidden=!settingsPage&&!open;host.style.display=host.hidden?'none':'';panel.hidden=!settingsPage&&!open;settings.hidden=true;yes.disabled=settingsPage&&choice==='yes';no.disabled=settingsPage&&choice==='no';}
+    const title=document.createElement('strong'), p=document.createElement('p'), actions=document.createElement('div'), yes=document.createElement('button'), no=document.createElement('button'), link=document.createElement('a');
+    actions.className='actions';yes.type=no.type='button';link.href=notice;link.target='_blank';link.rel='noopener noreferrer';
+    actions.append(yes,no);panel.append(title,p,actions,link);root.append(panel);
+    function labels(){const t=language();[title,p,yes,no,link].forEach((e,i)=>e.textContent=t[i]);panel.setAttribute('aria-label',t[0]);}
+    function show(open){labels();host.hidden=!settingsPage&&!open;if(host.hidden){host.style.setProperty('display','none','important');}else{host.style.removeProperty('display');}panel.hidden=!settingsPage&&!open;yes.disabled=settingsPage&&choice==='yes';no.disabled=settingsPage&&choice==='no';}
     yes.onclick=()=>{const was=started;save('yes');if(was){location.reload();return;}start();show(false);};
     no.onclick=()=>{decline();show(false);};
-    settings.onclick=()=>show(true);
     (settingsPage&&document.getElementById('sunlight-analytics-settings')||document.body).appendChild(host);show(choice!=='yes'&&choice!=='no');
     if(!settingsPage){const footer=document.querySelector('footer');if(footer&&!footer.querySelector('a[href*="privacy.html"]')){const a=document.createElement('a');a.href=notice;a.textContent=language()[5];a.style.cssText='font-size:.8em;margin-inline:8px;';footer.appendChild(a);}}
     window.addEventListener('storage',e=>{if(e.key!==key)return;choice=e.newValue||'';if(choice==='no'){decline();}else if(choice==='yes'){if(started&&window['ga-disable-'+id]){location.reload();return;}start();}show(choice!=='yes'&&choice!=='no');});
