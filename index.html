@@ -1,6 +1,6 @@
 <!doctype html><html lang="en">
 <script defer src="https://oleksandryurevych.github.io/sunlight-points/site-analytics.js?v=3"></script>
-<script src="./global-language.js?v=1" data-key="sunpoints.center.language" data-select="#lang" data-supported="en,uk,ru,pl,ar,de,ka,hy,ro,fr,es,it,pt,tr,el,bg,cs,sk,hu,nl,sv,nb,da,fi,et,lv,lt,hr,sr,sl,mk,sq,az,kk,uz,zh,ja,ko,hi,id"></script><script defer src="./panel-glow.js?v=20261212-ecg800" data-panels="header,.account-controls"></script><meta charset="utf-8">
+<script src="./global-language.js?v=1" data-key="sunpoints.center.language" data-select="#lang" data-supported="en,uk,ru,pl,ar,de,ka,hy,ro,fr,es,it,pt,tr,el,bg,cs,sk,hu,nl,sv,nb,da,fi,et,lv,lt,hr,sr,sl,mk,sq,az,kk,uz,zh,ja,ko,hi,id"></script><script defer src="./panel-glow.js?v=20261217-sun-coin" data-panels="header,.account-controls"></script><meta charset="utf-8">
 <script src="./weather-alerts.js?v=20261209-sun5" defer></script>
 <script defer src="./weather-widget.js?v=20261209-sun5"></script>
 <style id="sunlight-local-daylight-style">
@@ -82,7 +82,7 @@ restoreForm.addEventListener('submit',async e=>{e.preventDefault();if(!session||
 show(null);
 try{client=window.supabase.createClient('https://dodueoapkduhgwtuanrq.supabase.co','sb_publishable_lzA5o1eHgEETOHnxuTFAsw_zymDAsip',{auth:{flowType:'pkce',persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}});window.sunMarketDemoClient=client;window.sunflowPinRpc=(name,args)=>client.rpc(name,args);window.sunflowPinUser=()=>session?.user?.id||null;client.auth.onAuthStateChange((_event,s)=>show(s));
 window.lpCoins?.attach(client);
-{const badgeClient=client,badgeButtons=[b];const attachBadges=()=>window.lpAccountBadges?.attach(badgeClient,badgeButtons);if(window.lpAccountBadges)attachBadges();else{const script=document.createElement('script');script.src='https://oleksandryurevych.github.io/sunlight-points/account-badges.js?v=unified-cabinet-20261215';script.onload=attachBadges;document.head.append(script);}}
+{const badgeClient=client,badgeButtons=[b];const attachBadges=()=>window.lpAccountBadges?.attach(badgeClient,badgeButtons);if(window.lpAccountBadges)attachBadges();else{const script=document.createElement('script');script.src='https://oleksandryurevych.github.io/sunlight-points/account-badges.js?v=20261217-sun-coin';script.onload=attachBadges;document.head.append(script);}}
 
 if(window.slWeatherAlerts)window.slWeatherAlerts.attach(client);else document.addEventListener('DOMContentLoaded',()=>window.slWeatherAlerts?.attach(client),{once:true});
 
