@@ -130,13 +130,14 @@
     clear.onclick=()=>{added=[];save();render();};
     const format=(v)=>v===null?'—':v===1?'1':new Intl.NumberFormat(lang(),v<0.0001?{maximumSignificantDigits:5}:{maximumFractionDigits:v<1?5:v<100?4:2}).format(v);
     function renderTable(){
+      const columns=selected();
       const head=node('thead'),hr=node('tr'),first=node('th',labels()[2]);first.scope='col';hr.append(first);
-      for(const code of DEFAULT){const name=fmtName('currency',code),th=node('th'),d=node('div',undefined,'swfx-header');th.scope='col';th.title=name;d.append(flag(REPRESENTATIVE[code]),node('span',code),node('small',symbol(code),'swfx-symbol'));th.append(d);hr.append(th);}head.append(hr);
+      for(const {code,region} of columns){const name=fmtName('currency',code),th=node('th'),d=node('div',undefined,'swfx-header');th.scope='col';th.title=name;d.append(flag(region),node('span',code),node('small',symbol(code),'swfx-symbol'));th.append(d);hr.append(th);}head.append(hr);
       const body=node('tbody');
       for(const {code,region} of selected()){
         const tr=node('tr'),th=node('th'),label=node('div',undefined,'swfx-rowlabel');th.scope='row';th.title=[region?fmtName('region',region):'',fmtName('currency',code)].filter(Boolean).join(' · ');
         label.append(flag(region),node('span','1 '+code));if(!DEFAULT.includes(code)){const b=node('button','×','swfx-remove');b.type='button';b.title=b.getAttribute('aria-label')||labels()[7]+' '+code;b.setAttribute('aria-label',b.title);b.onclick=()=>{added=added.filter(x=>x.code!==code);save();render();};label.append(b);}th.append(label);tr.append(th);
-        for(const target of DEFAULT){const v=cross(data?.rates,code,target),td=node('td',format(v));if(code===target)td.className='swfx-self';else if(v===null){td.className='swfx-missing';td.title=labels()[5];}tr.append(td);}body.append(tr);
+        for(const {code:target} of columns){const v=cross(data?.rates,code,target),td=node('td',format(v));if(code===target)td.className='swfx-self';else if(v===null){td.className='swfx-missing';td.title=labels()[5];}tr.append(td);}body.append(tr);
       }
       table.replaceChildren(head,body);
     }
