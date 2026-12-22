@@ -588,22 +588,25 @@ const entryParams=new URLSearchParams(location.search),entry=entryParams.get('ac
 <style>
 #sm-final-exam{margin:10px 0}#sm-final-exam .sm-exam-card{display:grid;gap:9px;border:1px solid #806c37;border-radius:10px;padding:12px;overflow-wrap:anywhere}#sm-final-exam h3,#sm-final-exam h4{margin:0;color:#d8ac5d}#sm-final-exam p{margin:0;line-height:1.5}#sm-final-exam .sm-course-choices{display:grid;gap:5px}#sm-final-exam .sm-course-nav{display:flex;gap:6px}#sm-final-exam button{padding:9px;border:1px solid #806c37;border-radius:6px;background:#1e2329;color:#eee4ce;text-align:start}#sm-final-exam button[aria-pressed=true]{border-color:#f0c65f;background:#463b20}#sm-final-exam button:disabled{opacity:.5;cursor:default}#sm-final-exam label{display:grid;gap:5px}#sm-final-exam input{width:100%;box-sizing:border-box;padding:8px;background:#1e2329;color:#eee4ce;border:1px solid #806c37;border-radius:6px}
 </style>
+<script src="./sun-world-rates.js?v=1"></script>
 <script id="sunmarket-demo-script">
 (()=>{
  const root=document.getElementById('marketSection'),client=window.sunMarketDemoClient;
- if(!root||!client||document.getElementById('sunmarket-demo'))return;
+ if(!root||document.getElementById('sunmarket-demo'))return;
+ const fx=window.SunWorldRates?.create();
+ if(!client){if(fx){const stats=root.querySelector(':scope > .stat-grid');if(stats){stats.before(fx.section);root.classList.add('sm-demo-mode');fx.activate();}}return;}
  const ui=document.createElement('section');ui.id='sunmarket-demo';
  ui.innerHTML='<h3 id="sm-demo-heading"></h3><p class="sm-demo-note" id="sm-demo-note"></p><div class="sm-demo-meta"><strong id="sm-demo-price">—</strong><span id="sm-demo-status" role="status"></span><div id="sm-demo-admin" hidden><button type="button" id="sm-demo-toggle"></button></div></div><div class="sm-terminal" dir="ltr"><div class="sm-terminal-top"><div id="sm-demo-periods" role="group" aria-label="Candle interval"><button type="button" data-min="1" aria-pressed="true">1m</button><button type="button" data-min="5" aria-pressed="false">5m</button><button type="button" data-min="15" aria-pressed="false">15m</button><button type="button" data-min="60" aria-pressed="false">1h</button><button type="button" data-min="240" aria-pressed="false">4h</button></div><span class="sm-chart-demo-tag">DEMO · SP/MV</span></div><div class="sm-pattern-tools"><label><input type="checkbox" id="sm-pattern-enabled" checked><span id="sm-pattern-label">Patterns</span></label><select id="sm-pattern-select" aria-label="Detected patterns"></select><span id="sm-candle-clock" dir="ltr"></span></div><div id="sm-demo-ohlc" aria-live="off"></div><div id="sm-chart-navigation"></div><div id="sm-drawing-tools"></div><div id="sm-indicator-tools"></div><div class="sm-ma-legend" id="sm-ma-legend"><span style="color:#e5b950">MA(7)</span><span style="color:#d887c5">MA(25)</span><span style="color:#a396ed">MA(99)</span></div><svg id="sm-demo-chart" viewBox="0 0 760 420" role="img"></svg><div id="sm-indicator-panels"></div><div class="sm-terminal-bottom"><span id="sm-demo-volume"></span><span id="sm-demo-range"></span></div></div>';
  const learning=document.getElementById("sm-demo-learning");learning.innerHTML='<div id="sm-pattern-info" aria-live="polite"></div><div id="sm-pattern-academy"></div><div id="sm-pattern-quiz"></div><p id="sm-demo-trades"></p>';
  const realStats=root.querySelector(':scope > .stat-grid'),realChart=root.querySelector(':scope > .market-wrap');if(!realStats||!realChart)return;
  const switcher=document.createElement('div');switcher.id='sm-market-modes';switcher.setAttribute('role','group');
- switcher.innerHTML='<button type="button" id="sm-mode-demo" aria-pressed="true">DEMO</button><button type="button" id="sm-mode-real" aria-pressed="false">Market</button>';
- realStats.before(switcher,ui);
+ switcher.innerHTML='<button type="button" id="sm-mode-world" aria-pressed="false">World currencies</button><button type="button" id="sm-mode-demo" aria-pressed="true">DEMO</button><button type="button" id="sm-mode-real" aria-pressed="false">Market</button>';
+ if(fx)realStats.before(switcher,fx.section,ui);else{realStats.before(switcher,ui);switcher.querySelector('#sm-mode-world').hidden=true;}
  let demoMode=true;
  const modes={ru:['ДЕМО · Боты','Рынок участников','Режим рынка'],uk:['ДЕМО · Боти','Ринок учасників','Режим ринку'],en:['DEMO · Bots','Participant market','Market mode'],pl:['DEMO · Boty','Rynek uczestników','Tryb rynku'],ar:['تجريبي · الروبوتات','سوق المشاركين','وضع السوق']};
- function modeLabels(){const l=modes[(document.documentElement.lang||'en').split('-')[0]]||modes.en;document.getElementById('sm-mode-demo').textContent=l[0];document.getElementById('sm-mode-real').textContent=l[1];switcher.setAttribute('aria-label',l[2]);}
- function setMode(v){if(!v&&expanded)setExpanded(false);demoMode=v;root.classList.toggle('sm-demo-mode',v);ui.hidden=!v;learning.hidden=!v;document.getElementById('sm-mode-demo').setAttribute('aria-pressed',String(v));document.getElementById('sm-mode-real').setAttribute('aria-pressed',String(!v));modeLabels();if(v)refresh();}
- document.getElementById('sm-mode-demo').onclick=()=>setMode(true);document.getElementById('sm-mode-real').onclick=()=>setMode(false);
+ function modeLabels(){const l=modes[(document.documentElement.lang||'en').split('-')[0]]||modes.en;document.getElementById('sm-mode-world').textContent='🌐 '+(window.SunWorldRates?.label()||'World currencies');document.getElementById('sm-mode-demo').textContent=l[0];document.getElementById('sm-mode-real').textContent=l[1];switcher.setAttribute('aria-label',l[2]);}
+ function setMode(mode){if(mode==='world'&&!fx)mode='demo';const demo=mode==='demo',world=mode==='world';if(!demo&&expanded)setExpanded(false);demoMode=demo;root.classList.toggle('sm-demo-mode',mode!=='real');ui.hidden=!demo;learning.hidden=!demo;document.getElementById('sm-mode-world').setAttribute('aria-pressed',String(world));document.getElementById('sm-mode-demo').setAttribute('aria-pressed',String(demo));document.getElementById('sm-mode-real').setAttribute('aria-pressed',String(mode==='real'));modeLabels();if(world)fx.activate();else fx?.hide();if(demo)refresh();}
+ document.getElementById('sm-mode-world').onclick=()=>setMode('world');document.getElementById('sm-mode-demo').onclick=()=>setMode('demo');document.getElementById('sm-mode-real').onclick=()=>setMode('real');
  const $=id=>document.getElementById(id);
  const dict={
  ru:['SunMarket Engine · ДЕМО SP/MV','Учебная симуляция: сделки только между ботами. Котировки, объёмы и балансы не относятся к рынку участников. Не обмениваются и не выводятся.','Активен','Остановлен','Запустить','Остановить','Последние демо-сделки','Нет сделок','Ошибка загрузки','Демо-свечи · 1 минута','Демо-баланс','Проверка данных…','Ошибка управления'],
@@ -1229,7 +1232,7 @@ const entryParams=new URLSearchParams(location.search),entry=entryParams.get('ac
 
  new MutationObserver(()=>render()).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
  setInterval(()=>{if(demoMode&&!document.hidden&&!root.hidden)refresh()},15000);
- renderAcademy();renderQuiz();indicatorTools();navigationTools();drawingTools();labels();setMode(true);role().catch(()=>{});
+ renderAcademy();renderQuiz();indicatorTools();navigationTools();drawingTools();labels();setMode(fx?'world':'demo');role().catch(()=>{});
 })();
 </script>
 
