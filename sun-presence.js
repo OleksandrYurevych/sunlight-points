@@ -24,6 +24,22 @@
   };
   const gold = cursor('#ffca47', '#fff1b0');
   const blue = cursor('#36c8ff', '#d5f8ff');
+  // All variants use the same upper-left hotspot.
+  const motifs = [
+    '<path d="M20 11C15 17 11 19 13 23Q15 27 19 23L17 28H24L22 23Q27 27 29 22C30 18 24 15 20 11Z" fill="#17121e"/><circle cx="20" cy="8" r="3" fill="#ffe1b0"/><path d="M16 6L16 2L20 5L24 2L24 6Z" fill="#ffcf52"/>',
+    '<g fill="#16121e"><ellipse cx="21" cy="23" rx="5" ry="6"/><circle cx="21" cy="16" r="3"/></g><path d="M17 18L12 14L10 17M16 21L10 20L8 23M17 24L12 27L11 30M25 18L29 14L31 17M26 21L30 20L31 23M25 24L29 27L30 30" fill="none" stroke-width="1.6"/>',
+    '<path d="M3 2L16 10L12 14Z" fill="#e8f4ff"/><path d="M12 14L17 19" stroke="#70472d" stroke-width="4"/><circle cx="23" cy="13" r="5" fill="#64b94e"/><path d="M18 18L13 19L15 25L20 22L20 29H27L27 22L30 25L31 19L27 17Z" fill="#64b94e"/><path d="M20 25H27V29H20Z" fill="#7047ad"/>',
+    '<circle cx="20" cy="20" r="8" fill="#e9a523"/><text x="20" y="24" text-anchor="middle" font-size="13" font-family="Arial" font-weight="bold" fill="white" stroke="none">₿</text><path d="M29 10V29" stroke="#48ef86"/><rect x="27" y="15" width="4" height="9" fill="#48ef86" stroke="none"/>',
+    '<path d="M3 2L21 9L20 14L13 12L11 16L7 14L9 10L3 6Z" fill="#aebdca"/><circle cx="20" cy="13" r="5" fill="#63758a"/><path d="M22 16L28 23L24 29L17 20Z" fill="#815332"/>'
+  ];
+  function themed(i, accent, bright) {
+    if (!i) return cursor(accent, bright);
+    const arrow = (i === 3 || i === 5) ? '' : '<path d="M3 2L15 10L10 12L8 17Z" fill="' + bright + '"/>';
+    const art = arrow + motifs[i-1];
+    const svg = '<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"><defs><filter id="gl"><feGaussianBlur stdDeviation="1.3"/></filter></defs><g stroke="' + accent + '" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5" filter="url(#gl)">' + art + '</g><g stroke="' + accent + '" stroke-linejoin="round" stroke-linecap="round" stroke-width=".8">' + art + '</g></svg>';
+    return 'url("data:image/svg+xml,' + encodeURIComponent(svg) + '") 3 2, auto';
+  }
+  const variants = Array.from({length:6}, (_,i) => [themed(i,'#ffca47','#fff1b0'),themed(i,'#36c8ff','#d5f8ff')]);
   const style = document.createElement('style');
   style.id = 'sl-solar-cursor';
   style.textContent = `
@@ -48,11 +64,13 @@
   function syncCursor() {
     stopPhase();
     phase = false;
+    let variant = 0, ticks = 0;
     root.style.setProperty('--sl-solar-cursor', gold);
     if (finePointer.matches && !reducedMotion.matches && document.visibilityState === 'visible') {
       timer = setInterval(() => {
         phase = !phase;
-        root.style.setProperty('--sl-solar-cursor', phase ? blue : gold);
+        if (++ticks % 30 === 0) variant = (variant + 1 + Math.floor(Math.random() * 5)) % 6;
+        root.style.setProperty('--sl-solar-cursor', variants[variant][phase ? 1 : 0]);
       }, 2000);
     }
   }
