@@ -56,7 +56,9 @@
       :where(button:disabled,input:disabled,select:disabled,[aria-disabled="true"]) { cursor: not-allowed !important; }
     }`;
   (document.head || root).append(style);
-  let phase = false, timer = null;
+  let phase = false, timer = null, lastScroll = -Infinity;
+  window.addEventListener('scroll', () => { lastScroll = performance.now(); }, {passive:true, capture:true});
+  window.addEventListener('wheel', () => { lastScroll = performance.now(); }, {passive:true, capture:true});
   function stopPhase() {
     if (timer !== null) clearInterval(timer);
     timer = null;
@@ -68,6 +70,7 @@
     root.style.setProperty('--sl-solar-cursor', gold);
     if (finePointer.matches && !reducedMotion.matches && document.visibilityState === 'visible') {
       timer = setInterval(() => {
+        if (performance.now() - lastScroll < 1500) return;
         phase = !phase;
         if (++ticks % 30 === 0) variant = (variant + 1 + Math.floor(Math.random() * 5)) % 6;
         root.style.setProperty('--sl-solar-cursor', variants[variant][phase ? 1 : 0]);
