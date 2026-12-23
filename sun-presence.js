@@ -14,12 +14,12 @@
     const svg = '<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28">' +
       '<defs><filter id="g" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.55"/></filter></defs>' +
       '<g stroke="' + accent + '" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity=".93" filter="url(#g)" stroke-width="3.2">' +
-      '<path d="M3 2L17 13L11.5 13.5L8 19Z"/><circle cx="20" cy="20" r="3.5"/><path d="M20 14V15.5M20 24.5V26M14 20H15.5M24.5 20H26M15.8 15.8L16.9 16.9M23.1 23.1L24.2 24.2M24.2 15.8L23.1 16.9M16.9 23.1L15.8 24.2"/>' +
+      '<path d="M3 2L17 13L11.5 13.5L8 19Z"/><circle cx="20" cy="20" r="3.5" transform="translate(-4 0)"/><path transform="translate(-4 0)" d="M20 14V15.5M20 24.5V26M14 20H15.5M24.5 20H26M15.8 15.8L16.9 16.9M23.1 23.1L24.2 24.2M24.2 15.8L23.1 16.9M16.9 23.1L15.8 24.2"/>' +
       '</g><path d="M3 2L17 13L11.5 13.5L8 19Z" fill="' + bright + '" stroke="#17121e" stroke-width="1.1" stroke-linejoin="round"/>' +
       '<path d="M3 2L17 13L11.5 13.5L8 19Z" fill="none" stroke="' + accent + '" stroke-width=".85" stroke-linejoin="round"/>' +
-      '<g stroke="#17121e" stroke-width="2.1" stroke-linecap="round"><path d="M20 14V15.5M20 24.5V26M14 20H15.5M24.5 20H26M15.8 15.8L16.9 16.9M23.1 23.1L24.2 24.2M24.2 15.8L23.1 16.9M16.9 23.1L15.8 24.2"/></g>' +
-      '<g stroke="' + accent + '" stroke-width="1.2" stroke-linecap="round"><path d="M20 14V15.5M20 24.5V26M14 20H15.5M24.5 20H26M15.8 15.8L16.9 16.9M23.1 23.1L24.2 24.2M24.2 15.8L23.1 16.9M16.9 23.1L15.8 24.2"/></g>' +
-      '<circle cx="20" cy="20" r="3.3" fill="' + bright + '" stroke="' + accent + '" stroke-width="1.1"/></svg>';
+      '<g stroke="#17121e" stroke-width="2.1" stroke-linecap="round"><path transform="translate(-4 0)" d="M20 14V15.5M20 24.5V26M14 20H15.5M24.5 20H26M15.8 15.8L16.9 16.9M23.1 23.1L24.2 24.2M24.2 15.8L23.1 16.9M16.9 23.1L15.8 24.2"/></g>' +
+      '<g stroke="' + accent + '" stroke-width="1.2" stroke-linecap="round"><path transform="translate(-4 0)" d="M20 14V15.5M20 24.5V26M14 20H15.5M24.5 20H26M15.8 15.8L16.9 16.9M23.1 23.1L24.2 24.2M24.2 15.8L23.1 16.9M16.9 23.1L15.8 24.2"/></g>' +
+      '<circle cx="20" cy="20" r="3.3" transform="translate(-4 0)" fill="' + bright + '" stroke="' + accent + '" stroke-width="1.1"/></svg>';
     return 'url("data:image/svg+xml,' + encodeURIComponent(svg) + '") 3 2, auto';
   };
   const gold = cursor('#ffca47', '#fff1b0');
