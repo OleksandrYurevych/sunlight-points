@@ -1,9 +1,9 @@
-/* Light of the Sun — unified desktop cursor and optional homepage screen wake lock. */
+/* Light of the Sun — unified desktop cursor and shared screen wake lock. */
 (() => {
   'use strict';
   if (window.slSunPresenceInstalled) return;
   window.slSunPresenceInstalled = true;
-  const keepAwake = document.currentScript?.dataset.sunKeepAwake === 'true';
+  const keepAwake = document.currentScript?.dataset.sunKeepAwake !== 'false';
   const finePointer = matchMedia('(any-hover: hover) and (any-pointer: fine)');
   const desktop = matchMedia('(hover: hover) and (pointer: fine)');
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
@@ -88,7 +88,7 @@
   window.addEventListener('pageshow', syncCursor);
   syncCursor();
 
-  // Only the designated main portal uses Wake Lock, only on a visible desktop page.
+  // All participating pages use Wake Lock on a visible desktop page.
   // No hidden audio/video, simulated input, or artificial OS activity.
   if (!keepAwake || !navigator.wakeLock?.request || !window.isSecureContext) return;
   let lock = null, requesting = false, lastAttempt = -Infinity, generation = 0;
@@ -128,5 +128,6 @@
   document.addEventListener('pointerdown', () => acquire(), {passive: true});
   document.addEventListener('keydown', () => acquire(), {passive: true});
   listenMedia(desktop, syncWake);
+  setInterval(() => acquire(), 15000);
   acquire(true);
 })();
