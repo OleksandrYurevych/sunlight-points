@@ -1,0 +1,646 @@
+{
+  "version": 1,
+  "locale": "de",
+  "entries": {
+    "Budget": [
+      "Budget",
+      "Ein Budget plant Einnahmen und Ausgaben für einen bestimmten Zeitraum. Bei Einnahmen von 1.000 und Ausgaben von 800 bleiben 200 zur weiteren Verteilung."
+    ],
+    "Savings": [
+      "Ersparnisse",
+      "Ersparnisse sind Mittel, die für künftige Bedürfnisse zurückgelegt werden. Wer 12 Monate lang monatlich 50 spart, sammelt vor Zinsen 600 an."
+    ],
+    "Inflation": [
+      "Inflation",
+      "Inflation ist ein anhaltender Anstieg des allgemeinen Preisniveaus, der die Kaufkraft verringert. Kostet ein Warenkorb zunächst 100 und später 110, ist sein Preis um 10 % gestiegen."
+    ],
+    "Liquidity": [
+      "Liquidität",
+      "Liquidität ist die Möglichkeit, schnell zu handeln, ohne den Preis stark zu beeinflussen. Ein Markt mit vielen Käufern nahe dem aktuellen Preis ist liquider als einer mit nur einem weit entfernten Kaufangebot."
+    ],
+    "Interest": [
+      "Zinsen",
+      "Zinsen sind die Kosten einer Kreditaufnahme oder die Vergütung für verliehenes Kapital. Bei einem einfachen Jahreszins von 5 % ergeben 1.000 innerhalb eines Jahres 50 an Ertrag oder Kosten, vor Gebühren."
+    ],
+    "Diversification": [
+      "Diversifikation",
+      "Diversifikation verteilt das Engagement auf unterschiedliche Risikoquellen. Drei Anlagen, die unterschiedlich auf Ereignisse reagieren, können die Risikokonzentration verringern, aber Verluste nicht ausschließen."
+    ],
+    "Risk": [
+      "Risiko",
+      "Risiko bezeichnet die Unsicherheit von Ergebnissen, einschließlich Verlust, verzögertem Zugriff oder Ausfall. Eine Anlage, die um 20 % fallen könnte, birgt ein Verlustrisiko, auch wenn ihr Preis steigen könnte."
+    ],
+    "Cash flow": [
+      "Cashflow (Zahlungsstrom)",
+      "Der Cashflow erfasst tatsächlich erhaltene und gezahlte Geldbeträge. Ein Unternehmen, das diese Woche 300 einnimmt und 400 ausgibt, hat einen Netto-Cashflow von −100, selbst wenn es einen Buchgewinn erzielt."
+    ],
+    "Asset": [
+      "Vermögenswert (Aktivum)",
+      "Ein Vermögenswert ist eine kontrollierte oder besessene Ressource, die wirtschaftlichen Nutzen bringen kann. Bargeld, Ausrüstung oder finanzielle Forderungen können Vermögenswerte sein; ihr Wert kann sich ändern."
+    ],
+    "Liability": [
+      "Verbindlichkeit",
+      "Eine Verbindlichkeit ist eine bestehende Verpflichtung, Ressourcen zu übertragen. Eine Kreditschuld von 500 ist auch dann eine Verbindlichkeit, wenn sie erst im nächsten Jahr fällig wird."
+    ],
+    "Order": [
+      "Order (Handelsauftrag)",
+      "Eine Order gibt dem Markt Anweisungen zum Kauf oder Verkauf unter bestimmten Bedingungen. Das Angebot, 100 Einheiten gegen 50 Einheiten eines anderen Vermögenswerts zu tauschen, erzeugt eine Order, aber noch nicht unbedingt einen abgeschlossenen Handel."
+    ],
+    "Limit order": [
+      "Limitorder",
+      "Ein Kauflimit bestimmt den Höchstpreis, ein Verkaufslimit den Mindestpreis. Ein Kauflimit von 10 erlaubt einen Preis von 10 oder weniger, kann jedoch unausgeführt bleiben. Der automatische Abgleich in SunPoint Center setzt exakt übereinstimmende Preise und Mengen voraus."
+    ],
+    "Order book": [
+      "Orderbuch",
+      "Ein Orderbuch zeigt offene Kauf- und Verkaufsangebote mit unterschiedlichen Preisen und Mengen. Ein Gebot für 10 Einheiten zu 5 belegt nicht, dass bereits ein Handel zum Preis von 5 stattgefunden hat."
+    ],
+    "Trading pair": [
+      "Handelspaar",
+      "Ein Handelspaar drückt den Preis eines Vermögenswerts in einem anderen aus. Bei A/B = 2 kostet ein A zwei B. SP und MV sind Beispiele für virtuelle Vermögenswerte im Projekt."
+    ],
+    "Trading volume": [
+      "Handelsvolumen",
+      "Das Volumen erfasst ausgeführte Transaktionen in einem Zeitraum, gemessen in Einheiten oder Gegenwert. Zwei Geschäfte über 10 und 15 Einheiten ergeben ein Volumen von 25 Einheiten; offene Orders zählen nicht."
+    ],
+    "Candlestick": [
+      "Kerzenchart (Candlestick)",
+      "Eine Kerze fasst Eröffnungs-, Höchst-, Tiefst- und Schlusskurs eines Intervalls zusammen. Bei O=10, H=14, L=9, C=12 reicht der Kerzenkörper von 10 bis 12, die Dochte bis 9 und 14."
+    ],
+    "Spread": [
+      "Geld-Brief-Spanne (Spread)",
+      "Die Spanne ist der Abstand zwischen dem besten Verkaufs- und Kaufpreis. Bieten Käufer 98 und verlangen Verkäufer 100, beträgt der Spread 2; er ist ein indirekter Handelsaufwand, keine Gebühr."
+    ],
+    "Reserved assets": [
+      "Reservierte Vermögenswerte",
+      "Für eine offene Order reservierte Vermögenswerte können nicht noch einmal ausgegeben werden. Sind von einem Bestand von 100 insgesamt 30 reserviert, bleiben bis zur Ausführung oder Freigabe nur 70 verfügbar."
+    ],
+    "Volatility": [
+      "Volatilität",
+      "Volatilität bezeichnet die Stärke der Preisschwankungen, nicht deren Richtung. Ein Preis, der von 100 auf 120 und dann auf 90 wechselt, schwankt stärker als einer, der nahe bei 100 bleibt."
+    ],
+    "Commission": [
+      "Provision (Kommission)",
+      "Eine Provision ist eine ausdrücklich erhobene Gebühr für eine Dienstleistung oder einen Handel. Bei einer Gebühr von 2 % auf 100 fallen 2 an; die tatsächlichen Gebühren richten sich nach den geltenden Regeln."
+    ],
+    "Income": [
+      "Einkommen",
+      "Einkommen ist der in einem Zeitraum erwirtschaftete Wert. Ein Gehalt von 800 plus 100 aus freiberuflicher Arbeit ergibt 900 Einkommen vor Abzügen."
+    ],
+    "Expense": [
+      "Ausgabe",
+      "Eine Ausgabe ist ein Aufwand zur Deckung eines Bedürfnisses oder zur Führung eines Unternehmens. Miete von 300 und Lebensmittel von 200 ergeben zusammen Ausgaben von 500."
+    ],
+    "Profit": [
+      "Gewinn",
+      "Gewinn ist der Umsatz abzüglich der einschlägigen Aufwendungen eines Zeitraums. Erlöse von 500 minus Kosten von 350 ergeben vor noch unberücksichtigten Steuern 150 Gewinn."
+    ],
+    "Loss": [
+      "Verlust",
+      "Ein Verlust entsteht, wenn Kosten die Einnahmen übersteigen oder ein Vermögenswert unter seinen Anschaffungskosten verkauft wird. Ein Kauf zu 100 und Verkauf zu 80 ergeben vor Gebühren einen Verlust von 20."
+    ],
+    "Net worth": [
+      "Nettovermögen",
+      "Das Nettovermögen entspricht den Vermögenswerten abzüglich der Verbindlichkeiten. Vermögenswerte von 5.000 und Schulden von 2.000 ergeben ein Nettovermögen von 3.000."
+    ],
+    "Principal": [
+      "Kapitalbetrag",
+      "Der Kapitalbetrag ist der ursprüngliche oder noch ausstehende Betrag ohne Zinsen. Bei einem Kredit über 1.000 mit 50 Zinsen beträgt der anfängliche Kapitalbetrag 1.000."
+    ],
+    "Compound interest": [
+      "Zinseszins",
+      "Beim Zinseszins werden Erträge sowohl auf das Anfangskapital als auch auf bereits angesammelte Erträge berechnet. Bei konstant 10 % jährlich werden aus 100 zunächst 110 und nach zwei Jahren 121, ohne Gebühren."
+    ],
+    "Purchasing power": [
+      "Kaufkraft",
+      "Kaufkraft ist die Menge, die mit einem Geldbetrag erworben werden kann. Steigt der Brotpreis von 2 auf 2,5, lassen sich mit denselben 10 nur vier statt fünf Brote kaufen."
+    ],
+    "Deflation": [
+      "Deflation",
+      "Deflation ist ein anhaltender Rückgang des allgemeinen Preisniveaus. Ein breiter Preisrückgang von 2 % unterscheidet sich von einem Sonderangebot für ein Produkt; reale Schuldenlasten können steigen."
+    ],
+    "Emergency fund": [
+      "Notgroschen",
+      "Ein Notgroschen besteht aus leicht zugänglichen Ersparnissen für unerwartete Kosten oder Einkommensausfälle. Eine plötzliche Reparatur für 300 verdeutlicht, warum Liquidität wichtig ist."
+    ],
+    "Debt": [
+      "Schulden",
+      "Schulden sind geliehene Werte, die einem anderen zu vereinbarten Bedingungen geschuldet werden. Ein Kredit von 1.000, der in fünf Raten zu 220 zurückgezahlt wird, kostet 100 zusätzlich zum Kapitalbetrag."
+    ],
+    "Collateral": [
+      "Sicherheit (Kreditsicherheit)",
+      "Eine Sicherheit dient der Absicherung einer Verpflichtung und kann laut Vereinbarung bei ausbleibender Rückzahlung eingezogen oder verkauft werden. Bei einem durch einen Vermögenswert im Wert von 200 besicherten Kredit kann dieser gefährdet sein."
+    ],
+    "Exchange rate": [
+      "Wechselkurs",
+      "Ein Wechselkurs gibt den Preis einer Währung in einer anderen an. Bei 2 B je A lassen sich 10 A vor Spanne und Gebühren in 20 B umtauschen."
+    ],
+    "Real return": [
+      "Reale Rendite",
+      "Die reale Rendite berücksichtigt die Inflation. Ein nominaler Gewinn von 10 % bei 5 % Inflation ergibt etwa 4,76 % reale Rendite: 1,10/1,05−1."
+    ],
+    "ROI": [
+      "Kapitalrendite (ROI)",
+      "Der ROI vergleicht den Nettogewinn mit den anfänglichen Kosten. Bei Kosten von 100 und einem Nettoerlös von 120 beträgt er 20 %; die Anlagedauer berücksichtigt er für sich genommen nicht."
+    ],
+    "Portfolio": [
+      "Portfolio",
+      "Ein Portfolio ist eine Sammlung gehaltener Vermögenswerte. Ergeben Bestände von 60 und 40 zusammen 100, beträgt ihre anfängliche Gewichtung 60 % und 40 %."
+    ],
+    "Drawdown": [
+      "Drawdown (Rückgang vom Höchststand)",
+      "Der Drawdown misst den Rückgang gegenüber einem vorherigen Höchststand. Fällt ein Portfolio von 1.000 auf 750, beträgt er 25 %; zur Rückkehr auf 1.000 ist dann ein Zuwachs von 33,3 % nötig."
+    ],
+    "Position size": [
+      "Positionsgröße",
+      "Die Positionsgröße ist das in einem Handel eingesetzte Engagement. Bei 100 gekauften Einheiten zu 2 beträgt das nominelle Engagement 200; es ist nicht mit dem möglichen Verlust gleichzusetzen."
+    ],
+    "Risk/reward ratio": [
+      "Chance-Risiko-Verhältnis",
+      "Dieses Verhältnis vergleicht einen geplanten Verlust mit einem möglichen Gewinn. Ein Risiko von 10 für einen möglichen Gewinn von 20 entspricht 1:2; über die Erfolgswahrscheinlichkeit sagt es nichts aus."
+    ],
+    "Bid": [
+      "Geldkurs (Bid)",
+      "Der Geldkurs ist der von einem Käufer gebotene Preis. Bei aktiven Kaufangeboten zu 9 und 10 ist 10 der beste Geldkurs."
+    ],
+    "Ask": [
+      "Briefkurs (Ask)",
+      "Der Briefkurs ist der vom Verkäufer verlangte Preis. Bei aktiven Verkaufsangeboten zu 11 und 12 ist 11 der beste Briefkurs."
+    ],
+    "Market order": [
+      "Marketorder",
+      "Eine Marketorder strebt die sofortige Ausführung gegen verfügbare Orders an, garantiert aber keinen Preis. Ein großer Auftrag kann zu mehreren Preisen ausgeführt werden."
+    ],
+    "Stop order": [
+      "Stoporder",
+      "Eine Stoporder wird beim Erreichen eines Auslösepreises nach den Regeln des Handelsplatzes aktiviert. Eine Stop-Market-Order mit Auslöser bei 90 kann bei einem schnellen Rückgang unter 90 ausgeführt werden."
+    ],
+    "Stop-limit order": [
+      "Stop-Limit-Order",
+      "Ein Auslöser aktiviert eine Limitorder statt einer Marketorder. Ein Verkaufsstopp bei 90 mit Limit 88 kann unausgeführt bleiben, wenn der Preis direkt auf 85 fällt."
+    ],
+    "Fill": [
+      "Ausführung (Fill)",
+      "Eine Ausführung ist der gehandelte Teil einer Order. Werden 30 von 100 Einheiten gehandelt, liegt eine Teilausführung von 30 vor und 70 bleiben offen, sofern der Handelsplatz Teilausführungen unterstützt."
+    ],
+    "Maker": [
+      "Maker",
+      "Ein Maker fügt dem Orderbuch eine ruhende Order hinzu. Ein Kauflimit unter dem besten Briefkurs stellt häufig Liquidität bereit, statt sofort zu handeln."
+    ],
+    "Taker": [
+      "Taker",
+      "Ein Taker handelt gegen eine bereits vorhandene Order und nutzt dabei vorhandene Liquidität. Ein Marketkauf, der auf eine bestehende Verkaufsorder trifft, ist ein typisches Beispiel."
+    ],
+    "Slippage": [
+      "Slippage (Kursabweichung)",
+      "Slippage ist die Differenz zwischen erwartetem und tatsächlichem Ausführungspreis. Wer mit 10 rechnet, aber 10,2 zahlt, erfährt eine ungünstige Abweichung von 0,2 je Einheit."
+    ],
+    "Market depth": [
+      "Markttiefe",
+      "Die Markttiefe ist die verfügbare Menge auf unterschiedlichen Preisstufen. Sind nur 5 Einheiten zu 10 und 20 zu 11 verfügbar, kann ein Kauf von 10 Einheiten die zweite Preisstufe erreichen."
+    ],
+    "Spot market": [
+      "Kassamarkt (Spotmarkt)",
+      "Am Kassamarkt werden Vermögenswerte zur Lieferung nach den üblichen Abwicklungsregeln des Handelsplatzes gehandelt. Der Spotkauf einer Coin unterscheidet sich vom Kauf eines Vertrags, der ihren Preis abbildet."
+    ],
+    "Futures": [
+      "Terminkontrakte (Futures)",
+      "Ein Future legt ein Engagement in einem Vermögenswert mit künftiger Abwicklung nach standardisierten Bedingungen fest. Er kann Wert gewinnen oder verlieren, ohne dass man den Basiswert besitzt."
+    ],
+    "Perpetual contract": [
+      "Unbefristeter Terminkontrakt (Perpetual)",
+      "Ein Perpetual-Derivat hat üblicherweise kein festes Ablaufdatum. Funding-Zahlungen und Marginregeln beeinflussen seine Kosten; Positionen können zwangsliquidiert werden."
+    ],
+    "Leverage": [
+      "Hebelwirkung (Leverage)",
+      "Ein Hebel vergrößert das Engagement im Verhältnis zum eingesetzten Kapital. Mit einer Margin von 100 und fünffachem Hebel beträgt das Engagement 500; eine ungünstige Kursbewegung um 10 % entspricht 50 vor weiteren Kosten."
+    ],
+    "Margin": [
+      "Margin (Sicherheitsleistung)",
+      "Die Margin ist eine Sicherheitsleistung zur Deckung gehebelter Positionen. Anfangs- und Erhaltungsmargin unterscheiden sich; fällt die Sicherheitsleistung unter die Erhaltungsmargin, kann eine Liquidation ausgelöst werden."
+    ],
+    "Liquidation": [
+      "Liquidation",
+      "Liquidation ist die erzwungene Reduzierung oder Schließung einer Position nach den Sicherheitsregeln. Eine gehebelte Position kann geschlossen werden, bevor ihr Inhaber selbst aussteigen möchte; Gebühren und Kurslücken können Verluste verschärfen."
+    ],
+    "Long position": [
+      "Long-Position",
+      "Eine Long-Position profitiert im Allgemeinen von steigenden Kursen und verliert bei fallenden Kursen. Ein Kauf zu 10 und Verkauf zu 12 ergeben vor Kosten 2 je Einheit."
+    ],
+    "Short position": [
+      "Short-Position",
+      "Eine Short-Position gewinnt im Allgemeinen bei fallenden und verliert bei steigenden Kursen. Der Verkauf geliehener Vermögenswerte zu 10 und Rückkauf zu 8 ergeben vor Kosten 2 je Einheit; die Verluste können erheblich sein."
+    ],
+    "Funding rate": [
+      "Funding-Rate (Finanzierungsrate)",
+      "Funding bezeichnet regelmäßige Zahlungen zwischen den beiden Seiten vieler Perpetual-Märkte. Vorzeichen und Berechnung bestimmen, wer zahlt; die Rate kann sich wiederholt ändern."
+    ],
+    "OHLC": [
+      "OHLC-Kerzendaten",
+      "OHLC steht für Eröffnung, Hoch, Tief und Schluss. Die Werte 10, 13, 8 und 11 fassen einen Zeitraum zusammen, verraten jedoch nicht die Reihenfolge der Kurse darin."
+    ],
+    "Timeframe": [
+      "Zeitrahmen (Timeframe)",
+      "Der Zeitrahmen ist das Intervall, das ein Chartbalken abbildet. Vier 15-Minuten-Balken decken eine Stunde ab, aber eine einzige Stundenkerze verbirgt ihre internen Schwankungen."
+    ],
+    "Trend": [
+      "Trend",
+      "Ein Trend ist eine anhaltende Kursrichtung über einen beobachteten Zeitraum. Höhere Hochs und höhere Tiefs können einen Aufwärtstrend beschreiben, garantieren aber keine Fortsetzung."
+    ],
+    "Support": [
+      "Unterstützung",
+      "Eine Unterstützung ist ein Preisbereich, in dem Käufe zuvor Kursrückgänge bremsten. Mehrere Erholungen nahe 90 können eine Unterstützung anzeigen, doch dieses Niveau kann unterschritten werden."
+    ],
+    "Resistance": [
+      "Widerstand",
+      "Ein Widerstand ist ein Preisbereich, in dem Verkäufe zuvor Kursanstiege bremsten. Wiederholte Kursabweisungen nahe 110 können einen Widerstand anzeigen, ohne künftige Preise vorherzusagen."
+    ],
+    "Moving average (MA)": [
+      "Gleitender Durchschnitt (MA)",
+      "Ein einfacher gleitender Durchschnitt glättet eine feste Anzahl der jüngsten Beobachtungen. Die Kurse 10, 12 und 14 ergeben einen Durchschnitt über drei Perioden von 12; der Durchschnitt folgt dem Kurs verzögert."
+    ],
+    "EMA": [
+      "Exponentieller gleitender Durchschnitt (EMA)",
+      "Der EMA gewichtet jüngere Preise stärker als ältere. Er reagiert schneller als ein gleich langer einfacher Durchschnitt, kann aber dennoch irreführende Signale erzeugen."
+    ],
+    "RSI": [
+      "Relative-Stärke-Index (RSI)",
+      "Der RSI ist ein Momentum-Oszillator, der jüngste Gewinne und Verluste auf einer Skala von 0 bis 100 vergleicht. Ein Wert über 70 kann auf starke jüngste Kursgewinne hinweisen, ist aber kein automatisches Verkaufssignal."
+    ],
+    "MACD": [
+      "MACD-Indikator",
+      "Der MACD zieht gewöhnlich einen langsameren EMA von einem schnelleren EMA ab und vergleicht das Ergebnis mit einer Signallinie. Er beschreibt die Trenddynamik; Linienkreuzungen sind keine garantierten Prognosen."
+    ],
+    "Bull market": [
+      "Bullenmarkt",
+      "Ein Bullenmarkt ist ein breit steigender Markt über einen längeren Zeitraum. Ein einziger positiver Handelstag reicht nicht aus, um einen solchen festzustellen."
+    ],
+    "Bear market": [
+      "Bärenmarkt",
+      "Ein Bärenmarkt ist ein nachhaltiger, breiter Kursrückgang. Vorübergehende Erholungen können darin auftreten, ohne den längerfristigen Rückgang zu beenden."
+    ],
+    "Consolidation": [
+      "Konsolidierung",
+      "Konsolidierung bezeichnet eine Phase relativ enger Kursschwankungen nach oder zwischen Trends. Schwankt ein Preis zwischen 95 und 105, kann das eine Handelsspanne veranschaulichen."
+    ],
+    "ATH / ATL": [
+      "Allzeithoch / Allzeittief (ATH / ATL)",
+      "ATH und ATL sind die höchsten und tiefsten erfassten Kurse innerhalb einer bestimmten Historie. Sie hängen vom Handelsplatz und der Datenabdeckung ab und können über- beziehungsweise unterschritten werden."
+    ],
+    "Blockchain": [
+      "Blockchain",
+      "Eine Blockchain speichert geordnete Datensätze in miteinander verknüpften Blöcken, die nach Netzwerkregeln verifiziert werden. Eine Änderung alter Einträge erfordert üblicherweise die Überwindung der Sicherheitsannahmen des Netzwerks; sie ist nicht auf magische Weise unveränderlich."
+    ],
+    "Cryptocurrency": [
+      "Kryptowährung",
+      "Eine Kryptowährung ist ein digitaler Vermögenswert, dessen Überweisungen kryptografisch autorisiert und in einem Netzwerkregister erfasst werden. Ihr Marktwert kann schwanken; sie ist nicht dasselbe wie eine Bankeinlage."
+    ],
+    "Bitcoin (BTC)": [
+      "Bitcoin (BTC)",
+      "Bitcoin ist ein Peer-to-Peer-Netzwerk mit dem nativen Vermögenswert BTC, das Proof of Work verwendet. Transaktionen werden in seiner Blockchain erfasst; Eigentum und Preis sind davon getrennte Fragen."
+    ],
+    "Ethereum (ETH)": [
+      "Ethereum (ETH)",
+      "Ethereum ist eine programmierbare Blockchain, die ETH für Netzwerkgebühren und ihre Proof-of-Stake-Sicherheit verwendet. Anwendungen können Smart Contracts ausführen, statt lediglich Guthaben zu übertragen."
+    ],
+    "Coin": [
+      "Coin",
+      "Eine Coin bezeichnet üblicherweise den nativen Vermögenswert einer Blockchain, etwa BTC auf Bitcoin oder ETH auf Ethereum. Native Coins können zur Zahlung von Netzwerkgebühren dienen."
+    ],
+    "Token": [
+      "Token",
+      "Ein Blockchain-Token stellt gewöhnlich Rechte oder Guthaben dar, die ein Vertrag oder Protokoll in einem bestehenden Netzwerk verwaltet. Er benötigt weder eine eigene Blockchain noch einen Marktwert."
+    ],
+    "Altcoin": [
+      "Altcoin",
+      "Altcoin ist ein informeller Begriff für Kryptowährungen außer Bitcoin, wobei der Gebrauch variiert. Die Bezeichnung allein sagt nichts über Qualität oder Risiko aus."
+    ],
+    "Stablecoin": [
+      "Stablecoin",
+      "Ein Stablecoin soll einen Referenzwert abbilden, häufig eine Fiatwährung. Reserven, Sicherheiten oder Algorithmen können die Bindung stützen, doch der Token kann sie trotzdem verlieren."
+    ],
+    "Depeg": [
+      "Abweichung von der Preisbindung (Depeg)",
+      "Ein Depeg liegt vor, wenn ein Vermögenswert von seinem Zielpreis abweicht. Ein an den Dollar gekoppelter Token, der bei 0,85 Dollar notiert, veranschaulicht eine Unterschreitung des Zielwerts um 15 %."
+    ],
+    "Tokenomics": [
+      "Tokenomics (Token-Ökonomie)",
+      "Tokenomics beschreibt das Angebot, die Zuteilung, Freigabepläne und wirtschaftlichen Anreize eines Token-Systems. Eine bevorstehende große Freigabe kann das Umlaufangebot erhöhen, ohne einen Kursrückgang zu garantieren."
+    ],
+    "Market capitalization": [
+      "Marktkapitalisierung",
+      "Die Marktkapitalisierung entspricht üblicherweise der Umlaufmenge multipliziert mit dem aktuellen Preis. Eine Million Einheiten zu 2 ergeben 2 Millionen; das ist weder das investierte noch das auszahlbare Geld."
+    ],
+    "Circulating supply": [
+      "Umlaufmenge",
+      "Die Umlaufmenge schätzt die nach der Methode des Datenanbieters öffentlich verfügbaren Einheiten. Existieren 1.000 Token, von denen 400 als gesperrt ausgeschlossen werden, kann die Umlaufmenge 600 betragen."
+    ],
+    "Maximum supply": [
+      "Maximales Angebot",
+      "Das maximale Angebot ist die obere Ausgabegrenze nach den Protokollregeln, sofern eine solche besteht. Eine Obergrenze von 1.000 bedeutet nicht, dass alle 1.000 bereits ausgegeben wurden."
+    ],
+    "FDV": [
+      "Vollständig verwässerte Bewertung (FDV)",
+      "Der FDV schätzt eine Bewertung anhand einer weiter gefassten Angebotsgröße, häufig der maximalen Menge, mal aktuellem Preis. Bei einer Obergrenze von 1.000 und einem Preis von 2 ergibt er 2.000, abhängig von der Definition des Datenanbieters."
+    ],
+    "Minting": [
+      "Token-Erzeugung (Minting)",
+      "Beim Minting werden nach den Token- oder Protokollregeln neue Einheiten erschaffen. Die Ausgabe von 100 neuen Token erhöht das Gesamtangebot um 100, sofern keine anderen Änderungen dies ausgleichen."
+    ],
+    "Token burn": [
+      "Token-Verbrennung (Burn)",
+      "Beim Burn werden Token nach Protokollregeln dauerhaft aus dem ausgebbaren Angebot entfernt. Werden von 1.000 Token 100 verbrannt, bleiben 900 ausgebbar, sofern sich nichts anderes ändert; der Preis muss nicht steigen."
+    ],
+    "Vesting": [
+      "Sperrfrist und Freigabe (Vesting)",
+      "Vesting macht zugeteilte Token nach bestimmten Bedingungen oder einem Zeitplan verfügbar. Bei einer Zuteilung von 120 und gleichmäßiger Freigabe über 12 Monate werden monatlich 10 freigegeben."
+    ],
+    "Halving": [
+      "Halving (Halbierung)",
+      "Ein Halving halbiert eine bestimmte Ausgabebelohnung des Protokolls. Sinkt eine Belohnung von 6 auf 3, verringert sich diese Ausgabekomponente, nicht das bereits bestehende Guthaben."
+    ],
+    "Hash": [
+      "Hashwert",
+      "Ein Hash ist ein durch eine Hashfunktion aus Daten berechneter Wert mit fester Länge. Schon eine kleine Änderung der Eingabe verändert ihn normalerweise stark; Hashing ist keine Verschlüsselung."
+    ],
+    "Block": [
+      "Block",
+      "Ein Block fasst Datensätze und Metadaten nach Blockchainregeln zusammen. Er verweist in der Regel auf den vorherigen Block; Netzwerke unterscheiden sich darin, wie Blöcke akzeptiert werden."
+    ],
+    "Node": [
+      "Netzwerkknoten (Node)",
+      "Ein Node ist Software oder ein Rechner, der an einem Netzwerk teilnimmt. Manche Knoten prüfen Datensätze eigenständig, andere versorgen leichtgewichtige Clients oder leiten Daten weiter."
+    ],
+    "Consensus": [
+      "Konsens",
+      "Konsens umfasst Regeln und Mechanismen, mit denen Teilnehmer sich über den gültigen Zustand eines Registers einigen. Unterschiedliche Protokolle lösen widersprüchliche Historien auf unterschiedliche Weise."
+    ],
+    "Proof of Work (PoW)": [
+      "Proof of Work (PoW)",
+      "Proof of Work verwendet Rechenarbeit, um das Vorschlagen konkurrierender Blockhistorien kostspielig zu machen. Bitcoin-Miner suchen gültige Hashwerte, während Knoten die Ergebnisse verifizieren."
+    ],
+    "Proof of Stake (PoS)": [
+      "Proof of Stake (PoS)",
+      "Proof of Stake verwendet gebundenes Kapital und Protokollanreize, um Validatoren auszuwählen oder zu disziplinieren. Die Regeln variieren; unehrliches Verhalten kann zu Strafen führen."
+    ],
+    "Mining": [
+      "Mining",
+      "Beim PoW-Mining konkurrieren Teilnehmer durch Rechenarbeit darum, gültige Blöcke zu erzeugen. Belohnungen sowie Hardware- und Energiekosten bestimmen das wirtschaftliche Ergebnis; Gewinne sind nicht garantiert."
+    ],
+    "Validator": [
+      "Validator",
+      "Ein Validator nimmt an der Prüfung oder am Vorschlagen von Blöcken nach Konsensregeln teil. In vielen PoS-Systemen muss er Vermögenswerte hinterlegen und Anforderungen an die Verfügbarkeit erfüllen."
+    ],
+    "Transaction ID (TxID)": [
+      "Transaktions-ID (TxID)",
+      "Eine Transaktions-ID identifiziert eine Netzwerktransaktion und hilft, ihren Status in einem Explorer zu finden. Die ID allein beweist nicht, dass die Ausführung erfolgreich war."
+    ],
+    "Confirmation": [
+      "Transaktionsbestätigung",
+      "Eine Bestätigung zeigt die Aufnahme einer Transaktion in einen Block oder weitere Blöcke nach Netzwerkregeln an. Mehr Bestätigungen reduzieren häufig das Risiko einer Rückabwicklung, doch die Annahmeregeln unterscheiden sich."
+    ],
+    "Finality": [
+      "Finalität",
+      "Finalität bezeichnet, wie verbindlich ein Netzwerk eine Transaktion als abgewickelt betrachtet. Manche Protokolle bieten probabilistische Finalität, andere eine ausdrückliche Finalisierung unter bestimmten Annahmen."
+    ],
+    "Mempool": [
+      "Mempool",
+      "Ein Mempool ist die Sammlung ausstehender Transaktionen eines Knotens, die auf ihre Aufnahme warten. Knoten können unterschiedliche ausstehende Transaktionen enthalten; ihre Aufnahme ist nicht garantiert."
+    ],
+    "Gas": [
+      "Gas",
+      "Gas misst die Nutzung von Rechenressourcen in Netzwerken wie Ethereum. Der Gasverbrauch mal effektivem Gaspreis bestimmt eine Gebührenkomponente; komplexe Operationen benötigen häufig mehr Gas."
+    ],
+    "Smart contract": [
+      "Smart Contract",
+      "Ein Smart Contract ist vom Netzwerk ausgeführter Programmcode, der den Zustand nach vorgegebenen Regeln ändert. Ein Treuhandvertrag kann Mittel freigeben, wenn seine programmierten Bedingungen erfüllt sind; Fehler oder falsche Eingaben bleiben möglich."
+    ],
+    "Layer 1": [
+      "Layer 1 (Basisschicht)",
+      "Layer 1 ist die grundlegende Blockchain, deren eigener Konsens Transaktionen abwickelt. Bitcoin und Ethereum sind Beispiele; ihre Sicherheit und Kapazität unterscheiden sich."
+    ],
+    "Layer 2": [
+      "Layer 2 (zweite Schicht)",
+      "Layer-2-Systeme verarbeiten Aktivitäten außerhalb der Basisausführungsschicht und verwenden Layer 1 für Aspekte der Abwicklung oder Sicherheit. Die Modelle unterscheiden sich bei Auszahlungsbedingungen und Vertrauensannahmen."
+    ],
+    "Fork": [
+      "Fork (Abspaltung)",
+      "Ein Fork ist eine Abweichung in der Blockchainhistorie oder den Protokollregeln. Ein Hard Fork kann inkompatible Regeln schaffen; er erzeugt nicht immer eine dauerhaft eigenständige Währung."
+    ],
+    "Bridge": [
+      "Blockchain-Brücke (Bridge)",
+      "Eine Bridge überträgt Nachrichten oder Repräsentationen von Vermögenswerten zwischen Netzwerken. Sie kann Werte in einem Netzwerk sperren und Abbildungen in einem anderen ausgeben; Ausfälle können Verluste verursachen."
+    ],
+    "Oracle": [
+      "Orakel",
+      "Ein Orakel liefert Daten an eine Blockchainanwendung, etwa einen externen Kurs. Erhält ein Kreditvertrag einen falschen Preis, können seine Entscheidungen ebenfalls fehlerhaft sein."
+    ],
+    "DeFi": [
+      "Dezentralisierte Finanzen (DeFi)",
+      "DeFi bezeichnet Finanzanwendungen auf Blockchainprotokollen, auf die oft direkt über Wallets zugegriffen wird. Risiken durch Code, Governance, Liquidität und Orakel bleiben bestehen."
+    ],
+    "CEX": [
+      "Zentralisierte Börse (CEX)",
+      "Eine CEX ist eine von einer zentralen Organisation betriebene Börse, die häufig Kundenvermögen verwahrt. Kontoguthaben können interne Buchungseinträge statt unmittelbarer Blockchainbestände sein."
+    ],
+    "DEX": [
+      "Dezentralisierte Börse (DEX)",
+      "Eine DEX führt Tauschgeschäfte über Blockchainprotokolle aus, üblicherweise unter Verwendung der Wallets der Nutzer. Einige verwenden Liquiditätspools, andere Orderbücher; Smart-Contract-Risiken bleiben bestehen."
+    ],
+    "AMM": [
+      "Automatisierter Market Maker (AMM)",
+      "Ein AMM nutzt eine Regel, um Tauschpreise aus gepoolten Vermögenswerten zu bestimmen. Ein verbreitetes Modell verwendet x×y=k; der Kauf eines Vermögenswerts verändert das Verhältnis und damit den angebotenen Preis."
+    ],
+    "Liquidity pool": [
+      "Liquiditätspool",
+      "Ein Pool enthält Vermögenswerte für Tauschgeschäfte oder andere Vorgänge des Protokolls. Seine Größe und Zusammensetzung beeinflussen Preise, Gebühren und das Engagement der Anbieter."
+    ],
+    "Liquidity provider (LP)": [
+      "Liquiditätsanbieter (LP)",
+      "Ein LP stellt einem Markt oder Pool Vermögenswerte nach dessen Regeln zur Verfügung. Gebühren können anfallen, aber Kursänderungen und Vertragsausfälle können zu Verlusten führen."
+    ],
+    "Impermanent loss": [
+      "Vorübergehender Verlust (Impermanent Loss)",
+      "Impermanent Loss vergleicht die Position eines AMM-Liquiditätsanbieters nach einer Änderung relativer Preise mit dem einfachen Halten der eingezahlten Vermögenswerte. Gebühren können den Unterschied ausgleichen, beim Auszahlen kann der Minderertrag jedoch realisiert werden."
+    ],
+    "Staking": [
+      "Staking",
+      "Beim Protokoll-Staking werden Vermögenswerte gebunden, um den Netzwerkkonsens zu unterstützen und möglicherweise Belohnungen zu erhalten. Sperrfristen, Strafen und Kursverluste können die Belohnungen überwiegen; Börsenprodukte können anders funktionieren."
+    ],
+    "Yield farming": [
+      "Yield Farming",
+      "Yield Farming nutzt DeFi-Positionen, um Gebühren, Zinsen oder Anreiz-Token zu erzielen. Angegebene Renditen können sich rasch ändern und sind keine garantierten Gewinne."
+    ],
+    "APR": [
+      "Annualisierte Rate (APR)",
+      "Die APR rechnet eine Rate im einfachen Beispiel auf ein Jahr hoch, ohne Wiederanlage anzunehmen. Bei 12 % einfachem Jahreszins erwirtschaften 100 in einem Jahr vor Gebühren 12; Angaben bei Krediten können Gebühren einbeziehen."
+    ],
+    "APY": [
+      "Effektive Jahresrendite (APY)",
+      "Die APY gibt die jährliche Wertentwicklung mit Zinseszins unter bestimmten Annahmen an. Bei konstant 1 % monatlichem und wiederangelegtem Ertrag ergeben sich jährlich etwa 12,68 %; die tatsächlichen Ergebnisse können abweichen."
+    ],
+    "TVL": [
+      "Gebundenes Gesamtvermögen (TVL)",
+      "TVL schätzt den aktuellen Wert der in einem Protokoll deponierten Vermögenswerte. Der TVL eines Protokolls kann allein durch steigende Tokenpreise zunehmen; die Zählmethoden unterscheiden sich."
+    ],
+    "DAO": [
+      "Dezentrale autonome Organisation (DAO)",
+      "Eine DAO koordiniert Entscheidungen über vereinbarte Governance-Mechanismen, häufig Verträge und Abstimmungen. Stimmrechte können konzentriert sein; der Grad der Dezentralisierung variiert je nach Modell."
+    ],
+    "NFT": [
+      "Nicht fungibler Token (NFT)",
+      "Ein NFT ist ein Token, der durch eine Kennung von anderen unterschieden wird, statt aus austauschbaren Einheiten zu bestehen. Der Besitz eines NFTs zu einem Kunstwerk überträgt nicht automatisch das Urheberrecht."
+    ],
+    "Wallet": [
+      "Wallet (digitale Geldbörse)",
+      "Eine Wallet verwaltet Zugangsdaten oder Schnittstellen zur Autorisierung von Transaktionen. Vermögenswerte werden im Register erfasst und nicht physisch in der Wallet-Anwendung gespeichert."
+    ],
+    "Public address": [
+      "Öffentliche Adresse",
+      "Eine Adresse identifiziert ein Ziel oder Konto in einem Netzwerk. Eine mit einer bestimmten Blockchain kompatible Adresse ist möglicherweise nicht sicher in einer anderen verwendbar; Netzwerk und Empfänger müssen geprüft werden."
+    ],
+    "Private key": [
+      "Privater Schlüssel",
+      "Ein privater Schlüssel autorisiert Signaturen, mit denen Vermögenswerte oder Konten kontrolliert werden. Wer ihn erhält, kann möglicherweise die Kontrolle übernehmen; er darf nicht an Supportpersonal weitergegeben oder auf unbekannten Websites eingegeben werden."
+    ],
+    "Seed phrase": [
+      "Wiederherstellungsphrase (Seed Phrase)",
+      "Eine Wiederherstellungsphrase kann die Schlüssel einer Wallet nach deren Ableitungsregeln neu erzeugen. Wer sie kennt, kann möglicherweise die Wallet wiederherstellen; niemals in Nachrichten, Screenshots oder Videolektionen offenlegen."
+    ],
+    "Custodial wallet": [
+      "Verwahrte Wallet (Custodial Wallet)",
+      "Ein Verwahrer kontrolliert Schlüssel oder den Zugang zu Vermögenswerten im Auftrag des Nutzers. Die Kontowiederherstellung kann einfacher sein, allerdings hängt der Zugang von der Zahlungsfähigkeit und den Richtlinien des Anbieters ab."
+    ],
+    "Self-custody": [
+      "Selbstverwahrung (Self-Custody)",
+      "Bei Selbstverwahrung kontrolliert der Nutzer die Signaturdaten selbst. Der Verlust von Wiederherstellungsinformationen oder die Signatur einer schädlichen Transaktion kann den Zugang zu Vermögenswerten dauerhaft beseitigen."
+    ],
+    "Hot wallet": [
+      "Hot Wallet",
+      "Eine Hot Wallet nutzt Signaturdaten in einer mit dem Internet verbundenen Umgebung. Sie kann praktisch sein, ist aber Schadsoftware und Phishing ausgesetzt."
+    ],
+    "Cold wallet": [
+      "Cold Wallet (Offline-Wallet)",
+      "Cold Storage bewahrt Signaturdaten offline auf. Es verringert einige Online-Risiken, doch physischer Verlust, fehlerhafte Sicherungen und schädliche Berechtigungen bleiben möglich."
+    ],
+    "2FA": [
+      "Zwei-Faktor-Authentifizierung (2FA)",
+      "Die 2FA verlangt zwei unterschiedliche Authentifizierungsfaktoren, etwa Passwort und Hardware-Schlüssel. Sie schützt Konten, kann aber eine mit einem gestohlenen Schlüssel signierte Transaktion nicht rückgängig machen."
+    ],
+    "Phishing": [
+      "Phishing",
+      "Beim Phishing werden vertrauenswürdige Dienste nachgeahmt, um Zugangsdaten oder Freigaben zu erlangen. Eine gefälschte Supportnachricht, die nach der Seed Phrase fragt, ist unabhängig von ihrer Gestaltung ein Warnsignal."
+    ],
+    "Rug pull": [
+      "Rug Pull",
+      "Ein Rug Pull ist der betrügerische Ausstieg aus einem Projekt, bei dem Betreiber versprochene Werte abziehen oder aufgeben. Eine professionell gestaltete Website oder ein Audit beseitigt dieses Risiko nicht."
+    ],
+    "Pump and dump": [
+      "Pump and Dump",
+      "Bei einem Pump-and-Dump-System wird ein Vermögenswert künstlich beworben, bevor Eingeweihte in die Nachfrage hinein verkaufen. Spätere Käufer können Verluste erleiden, wenn die Nachfrage zusammenbricht; koordinierte Manipulation kann rechtswidrig sein."
+    ],
+    "FOMO": [
+      "FOMO (Angst, etwas zu verpassen)",
+      "FOMO bezeichnet den Handlungsdruck, weil andere scheinbar Gewinne erzielen. Ein schneller Kursanstieg kann Dringlichkeit auslösen, ohne Belege für den künftigen Wert zu liefern."
+    ],
+    "FUD": [
+      "FUD (Angst, Unsicherheit und Zweifel)",
+      "FUD beschreibt Angst, Unsicherheit und Zweifel in Marktdiskussionen. Negative Nachrichten können zutreffend oder irreführend sein; die Bezeichnung entscheidet nicht darüber."
+    ],
+    "Token approval": [
+      "Token-Freigabe (Approval)",
+      "Eine Freigabe kann einen Vertrag autorisieren, Token bis zu einer Obergrenze auszugeben. Eine unbeschränkte Freigabe kann künftige Guthaben dem Missbrauch durch den autorisierten Ausgeber aussetzen."
+    ],
+    "Smart-contract audit": [
+      "Smart-Contract-Audit",
+      "Ein Audit prüft Code in einem festgelegten Umfang auf Fehler und Sicherheitsprobleme. Selbst ein abgeschlossenes Audit garantiert nicht, dass ein Vertrag sicher ist oder ein Token seinen Wert behält."
+    ],
+    "SunPoints (SP)": [
+      "SunPoints (SP)",
+      "SunPoints sind interne virtuelle Lernbelohnungen und weder gesetzliches Zahlungsmittel noch Blockchain-Kryptowährung. Ein Übungsguthaben ist kein Bankguthaben und kein Versprechen einer Auszahlung in echtem Geld."
+    ],
+    "ELcoin": [
+      "ELcoin",
+      "ELcoin ist die interne virtuelle Umrechnungseinheit des Projekts. Sie veranschaulicht die Umrechnung zwischen Lernvermögenswerten nach Projektregeln und ist keine öffentlich gehandelte Kryptowährung."
+    ],
+    "VIP minutes (MV)": [
+      "VIP-Minuten (MV)",
+      "MV bezeichnet virtuelle Einheiten der VIP-Zeit im Projekt. Beispielsweise entsprechen 60 Minuten einer Stunde Zeit und nicht 60 Geldeinheiten."
+    ],
+    "Virtual market": [
+      "Virtueller Markt",
+      "Ein interner Markt veranschaulicht Tausch, Orders und Preisbildung mithilfe virtueller Vermögenswerte. Allgemeine Lektionen über echte Finanzprodukte bedeuten nicht, dass diese Produkte hier verfügbar sind."
+    ],
+    "Bank deposit": [
+      "Bankeinlage",
+      "Eine Einlage ist Geld, das nach vereinbarten Bedingungen bei einer Bank hinterlegt wird. Eine Festgeldeinlage kann vorzeitige Auszahlungen beschränken; Zinsen und Schutz hängen vom Vertrag und Rechtsgebiet ab."
+    ],
+    "Current account": [
+      "Girokonto",
+      "Ein Girokonto wird für alltägliche Ein- und Auszahlungen genutzt. Ein Gehalt kann dort eingehen und die Miete von dort bezahlt werden; das Guthaben muss keine Zinsen erwirtschaften."
+    ],
+    "Credit limit": [
+      "Kreditrahmen",
+      "Der Kreditrahmen ist der maximal genehmigte Kreditbetrag einer Vereinbarung. Bei einem Rahmen von 500 und einer ausstehenden Kreditaufnahme von 200 bleiben üblicherweise 300 verfügbar, vorbehaltlich Sperrbeträgen und Gebühren."
+    ],
+    "Grace period": [
+      "Zinsfreie Tilgungsfrist (Grace Period)",
+      "Eine solche Frist kann bei Erfüllung bestimmter Bedingungen eine zinsfreie Rückzahlung ermöglichen. Das Versäumen einer erforderlichen Zahlung kann Zinsen auslösen; Bargeldabhebungen können ausgeschlossen sein."
+    ],
+    "Overdraft": [
+      "Überziehungskredit (Dispo)",
+      "Ein Überziehungskredit erlaubt es, ein Konto innerhalb vereinbarter Grenzen über das eigene Guthaben hinaus zu belasten. Wer bei einem Guthaben von 100 insgesamt 120 ausgibt, nutzt vor Gebühren einen Überziehungskredit von 20."
+    ],
+    "Mortgage": [
+      "Immobiliendarlehen (Hypothek)",
+      "Ein Immobiliendarlehen ist durch eine Immobilie besichert. Werden Rückzahlungspflichten nicht erfüllt, kann der Kreditnehmer die Immobilie durch Zwangsvollstreckung verlieren; die Verfahren richten sich nach lokalem Recht."
+    ],
+    "Amortization schedule": [
+      "Tilgungsplan",
+      "Ein Tilgungsplan zeigt, wie Zahlungen den Kapitalbetrag reduzieren und Zinsen abdecken. Eine Rate von 100, die 30 Zinsen enthält, reduziert den Kapitalbetrag ohne Gebühren um 70."
+    ],
+    "Refinancing": [
+      "Umschuldung (Refinanzierung)",
+      "Bei einer Umschuldung wird eine bestehende Verbindlichkeit durch eine neue Finanzierung ersetzt. Ein niedrigerer Zinssatz kann die Zinsen senken, aber eine längere Laufzeit oder Abschlussgebühren können die Gesamtkosten erhöhen."
+    ],
+    "Fixed interest rate": [
+      "Fester Zinssatz",
+      "Ein fester Zinssatz bleibt für den vertraglich festgelegten Zeitraum unverändert. Ein für drei Jahre auf 6 % festgeschriebener Kredit folgt in dieser Zeit nicht automatisch den Änderungen der Marktzinsen."
+    ],
+    "Variable interest rate": [
+      "Variabler Zinssatz",
+      "Ein variabler Zinssatz ändert sich entsprechend einem Referenzwert oder einer Vertragsregel. Ein Referenzzins von 3 % plus Aufschlag von 2 % ergibt 5 %; steigt der Referenzwert, können die Zahlungen zunehmen."
+    ],
+    "Credit history": [
+      "Kredithistorie",
+      "Die Kredithistorie erfasst frühere Kreditaufnahmen und Rückzahlungen. Pünktliche Zahlungen und Zahlungsrückstände können je nach Regeln des Kreditgebers dessen Bewertung beeinflussen."
+    ],
+    "Default": [
+      "Zahlungsausfall (Default)",
+      "Ein Zahlungsausfall liegt vor, wenn eine Schuldverpflichtung entgegen ihren Bedingungen nicht erfüllt wird. Das Versäumen einer erforderlichen Anleihezahlung kann einen Default darstellen; die rechtlichen Folgen variieren."
+    ],
+    "Deposit insurance": [
+      "Einlagensicherung",
+      "Einlagensicherungssysteme können berechtigte Einlagen bis zu einer gesetzlichen Obergrenze erstatten, wenn eine gedeckte Bank ausfällt. Sie schützen gewöhnlich nicht vor Kursverlusten bei Aktien oder Kryptowährungen."
+    ],
+    "KYC": [
+      "Kundenidentifizierung (KYC)",
+      "Know-your-customer-Verfahren prüfen die Identität und bisweilen den Zweck eines Kontos. Ein regulierter Anbieter darf einen Identitätsnachweis verlangen; niemals Dokumente an nicht verifizierte Kontakte senden."
+    ],
+    "AML": [
+      "Geldwäscheprävention (AML)",
+      "AML umfasst Kontrollmaßnahmen, mit denen die Geldwäsche aus illegalen Mitteln erkannt und verhindert werden soll. Eine Bank kann ungewöhnliche Überweisungen prüfen oder nach den geltenden Regeln Nachweise über deren Herkunft verlangen."
+    ],
+    "GDP": [
+      "Bruttoinlandsprodukt (BIP)",
+      "Das BIP misst den Wert der endgültigen Waren und Dienstleistungen, die innerhalb einer Volkswirtschaft in einem Zeitraum produziert werden. Es misst die Produktion, nicht alle Aspekte des Lebensstandards."
+    ],
+    "Nominal GDP": [
+      "Nominales BIP",
+      "Das nominale BIP verwendet aktuelle Preise. Bleibt die Produktion konstant, während die Preise um 10 % steigen, kann das nominale BIP ohne zusätzliche physische Produktion um 10 % zunehmen."
+    ],
+    "Real GDP": [
+      "Reales BIP",
+      "Das reale BIP bereinigt die Produktionsgröße um Preisänderungen. Wächst die Produktion nach Abzug der Preiseffekte um 3 %, beträgt das reale BIP-Wachstum etwa 3 %."
+    ]
+  }
+}
