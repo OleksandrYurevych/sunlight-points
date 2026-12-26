@@ -513,6 +513,7 @@ const entryParams=new URLSearchParams(location.search),entry=entryParams.get('ac
 </script>
 <script src="./world-currency-catalog.js?v=6-account-i18n40" defer></script>
 <script src="./world-currency-exam.js?v=5-account-i18n40" defer></script>
+<script src="./sunpoint-academy-layout.js?v=1"></script>
 <script id="sunmarket-course-ui">
 (()=>{
  const api=window.SunMarketCourse,host=document.getElementById('sm-course'),summaryHost=document.getElementById('sl-crypto-track');if(!api||!host||!summaryHost)return;
@@ -598,7 +599,7 @@ function trackCryptoVisit(p,lesson){if(!cryptoBridge||!cryptoUid||!cryptoLoaded|
  l.options.forEach((option,i)=>{const b=button(option,async()=>{const before=progress.state().account,mod=moduleId,idx=index;const correct=await progress.record(l.id,i);if(correct!==null&&progress.state().account===before&&moduleId===mod&&index===idx)choice=i;render();});if(result&&choice===i)b.dataset.result=result.correct?'correct':'wrong';if(result?.correct||!p.ready||p.pending)b.disabled=true;choices.append(b);});card.append(choices);
  if(result){const status=el('p',result.correct?words[7]+' '+result.explanation:words[8]);status.setAttribute('role','status');card.append(status);}
  const nav=el('div');nav.className='sm-course-nav';const prev=button(words[9],()=>{index--;choice=null;render();}),next=button(words[10],()=>{index++;choice=null;render();});prev.disabled=index===0;next.disabled=index>=lessons.length-1||!completed.has(l.id);nav.append(prev,next);card.append(nav);
- if(done===lessons.length)card.append(el('strong',words[11]));if(moduleId==='risk')card.append(calculator(w));if(moduleId==='capital')card.append(capitalCalculator(cw));if(moduleId==='psychology')card.append(psychologyChecklist(pw));if(moduleId==='fundamental')card.append(fundamentalCalculators(fw));if(moduleId==='crypto'){const refs=el('details');refs.className='sm-course-calc';refs.append(el('summary',kw[1]));for(const [i,url] of [[2,'https://bitcoin.org/en/how-it-works'],[3,'https://ethereum.org/security/'],[4,'https://consumer.ftc.gov/articles/what-know-about-cryptocurrency-scams']]){const p=el('p'),a=el('a',kw[i]);a.href=url;a.target='_blank';a.rel='noopener noreferrer';p.append(a);refs.append(p);}card.append(refs);}card.append(el('small',sync[0]),el('small',words[13]));host.replaceChildren(card);
+ if(done===lessons.length)card.append(el('strong',words[11]));if(moduleId==='risk')card.append(calculator(w));if(moduleId==='capital')card.append(capitalCalculator(cw));if(moduleId==='psychology')card.append(psychologyChecklist(pw));if(moduleId==='fundamental')card.append(fundamentalCalculators(fw));if(moduleId==='crypto'){const refs=el('details');refs.className='sm-course-calc';refs.append(el('summary',kw[1]));for(const [i,url] of [[2,'https://bitcoin.org/en/how-it-works'],[3,'https://ethereum.org/security/'],[4,'https://consumer.ftc.gov/articles/what-know-about-cryptocurrency-scams']]){const p=el('p'),a=el('a',kw[i]);a.href=url;a.target='_blank';a.rel='noopener noreferrer';p.append(a);refs.append(p);}card.append(refs);}card.append(el('small',sync[0]),el('small',words[13]));window.SunPointAcademyLayout?.course(card,{modLabel,modSelect,label,select,module,intro,count,meter,completed,total:ids.size,words,w,trackWords,lang});host.replaceChildren(card);
  }
  document.addEventListener('sun-academy-close-crypto',()=>{courseOpen=false;examOpen=false;render();});document.addEventListener('sun-crypto-course-progress',render);document.addEventListener('sun-crypto-locale-ready',render);new MutationObserver(()=>render()).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});render();
 })();
@@ -1681,4 +1682,5 @@ window.addEventListener('pageshow',restart);
 restart();
 })();
 </script>
+<link rel="stylesheet" href="./sunpoint-academy-layout.css?v=1">
 </html>
