@@ -1,0 +1,326 @@
+{
+  "version": 1,
+  "locale": "fr",
+  "entries": {
+    "Budget": [
+      "Budget",
+      "Un budget prévoit les revenus et les dépenses d'une période. Avec 1 000 de revenus et 800 de dépenses, il reste 200 à répartir."
+    ],
+    "Savings": [
+      "Épargne",
+      "L'épargne est constituée de ressources mises de côté pour les besoins futurs. En épargnant 50 par mois pendant 12 mois, on accumule 600 hors intérêts."
+    ],
+    "Inflation": [
+      "Inflation",
+      "L'inflation est une hausse durable du niveau général des prix qui réduit le pouvoir d'achat. Si un panier coûte 100 puis 110, son prix a augmenté de 10 %."
+    ],
+    "Liquidity": [
+      "Liquidité",
+      "La liquidité est la possibilité de négocier rapidement sans modifier fortement le prix. Un marché comptant beaucoup d'acheteurs proches du cours actuel est plus liquide qu'un marché ne comportant qu'une seule offre d'achat éloignée."
+    ],
+    "Interest": [
+      "Intérêt",
+      "L'intérêt est le coût de l'emprunt ou la rémunération du capital prêté. À 5 % d'intérêt annuel simple, 1 000 rapportent ou coûtent 50 en un an, hors frais."
+    ],
+    "Diversification": [
+      "Diversification",
+      "La diversification répartit l'exposition entre différentes sources de risque. Détenir trois actifs réagissant différemment aux événements peut réduire la concentration, mais ne supprime pas les pertes."
+    ],
+    "Risk": [
+      "Risque",
+      "Le risque est l'incertitude quant aux résultats, notamment la perte, le retard d'accès ou l'échec. Un actif susceptible de baisser de 20 % présente un risque de perte même s'il peut aussi monter."
+    ],
+    "Cash flow": [
+      "Flux de trésorerie",
+      "Les flux de trésorerie mesurent les encaissements et décaissements réels. Une entreprise encaissant 300 et payant 400 cette semaine affiche un flux net de −100 même si elle a comptabilisé un bénéfice."
+    ],
+    "Asset": [
+      "Actif",
+      "Un actif est une ressource détenue ou contrôlée susceptible de procurer un avantage économique. Les liquidités, les équipements ou les créances peuvent être des actifs dont la valeur évolue."
+    ],
+    "Liability": [
+      "Passif",
+      "Un passif est une obligation existante de transférer des ressources. Un solde d'emprunt de 500 est un passif même si son remboursement est prévu l'année prochaine."
+    ],
+    "Order": [
+      "Ordre",
+      "Un ordre transmet au marché des instructions d'achat ou de vente selon des conditions précises. Proposer 100 unités contre 50 unités d'un autre actif crée un ordre, pas nécessairement une transaction exécutée."
+    ],
+    "Limit order": [
+      "Ordre à cours limité",
+      "Une limite d'achat fixe le prix maximal et une limite de vente le prix minimal. Une limite d'achat de 10 autorise 10 ou moins, mais peut ne pas être exécutée. SunPoint Center applique une correspondance automatique exacte du prix et de la quantité."
+    ],
+    "Order book": [
+      "Carnet d'ordres",
+      "Le carnet d'ordres présente les offres d'achat et de vente en attente à différents prix et quantités. Une offre de 10 unités à 5 ne prouve pas qu'une transaction à 5 a déjà eu lieu."
+    ],
+    "Trading pair": [
+      "Paire de négociation",
+      "Une paire exprime le prix d'un actif dans un autre. Pour A/B à 2, un A coûte deux B. SP et MV sont des exemples d'actifs virtuels du projet."
+    ],
+    "Trading volume": [
+      "Volume de transactions",
+      "Le volume mesure les transactions exécutées pendant une période, en unités ou en valeur cotée. Deux transactions de 10 et 15 unités produisent un volume de 25 unités ; les ordres ouverts ne comptent pas."
+    ],
+    "Candlestick": [
+      "Chandelier japonais",
+      "Un chandelier résume les prix d'ouverture, maximal, minimal et de clôture sur un intervalle. Avec O=10, H=14, L=9, C=12, le corps s'étend de 10 à 12 et les mèches atteignent 9 et 14."
+    ],
+    "Spread": [
+      "Écart acheteur-vendeur",
+      "Le spread est l'écart entre la meilleure offre de vente et la meilleure offre d'achat. Si les acheteurs proposent 98 et les vendeurs demandent 100, l'écart est de 2 ; c'est un coût implicite, non une commission."
+    ],
+    "Reserved assets": [
+      "Actifs réservés",
+      "Les actifs réservés pour un ordre ouvert ne peuvent pas être dépensés une seconde fois. Sur un solde de 100 dont 30 sont réservés, seuls 70 restent disponibles jusqu'à l'exécution ou la libération."
+    ],
+    "Volatility": [
+      "Volatilité",
+      "La volatilité décrit l'ampleur des variations de prix, non leur direction. Un cours passant de 100 à 120 puis à 90 varie davantage qu'un cours restant proche de 100."
+    ],
+    "Commission": [
+      "Commission",
+      "Une commission est un frais explicite lié à un service ou une transaction. À 2 % sur 100, elle vaut 2 ; les frais réels dépendent des règles applicables."
+    ],
+    "Income": [
+      "Revenu",
+      "Le revenu est la valeur acquise sur une période. Un salaire de 800 et 100 provenant d'une activité indépendante donnent un revenu de 900 avant déductions."
+    ],
+    "Expense": [
+      "Dépense",
+      "Une dépense est un coût engagé pour satisfaire un besoin ou exploiter une entreprise. Un loyer de 300 et 200 d'alimentation représentent 500 de dépenses."
+    ],
+    "Profit": [
+      "Bénéfice",
+      "Le bénéfice est le revenu diminué des charges applicables sur une période. Des recettes de 500 moins des coûts de 350 donnent un bénéfice de 150 avant les impôts non comptabilisés."
+    ],
+    "Loss": [
+      "Perte",
+      "Une perte survient lorsque les coûts dépassent les revenus ou qu'un actif est vendu sous son prix de revient. Acheter à 100 et vendre à 80 produit une perte de 20 hors frais."
+    ],
+    "Net worth": [
+      "Patrimoine net",
+      "Le patrimoine net correspond aux actifs moins les passifs. Des actifs de 5 000 et des dettes de 2 000 laissent un patrimoine net de 3 000."
+    ],
+    "Principal": [
+      "Capital principal",
+      "Le principal est le montant initial ou restant dû avant intérêts. Pour un emprunt de 1 000 avec 50 d'intérêts, le capital initial est de 1 000."
+    ],
+    "Compound interest": [
+      "Intérêts composés",
+      "La capitalisation applique les rendements au capital et aux gains accumulés. À 10 % constants par an, 100 deviennent 110 puis 121 après deux ans, sans frais."
+    ],
+    "Purchasing power": [
+      "Pouvoir d'achat",
+      "Le pouvoir d'achat désigne ce qu'une somme permet d'acquérir. Si le pain passe de 2 à 2,5, les mêmes 10 permettent d'acheter quatre pains au lieu de cinq."
+    ],
+    "Deflation": [
+      "Déflation",
+      "La déflation est une baisse durable du niveau général des prix. Une baisse généralisée de 2 % se distingue d'une promotion sur un seul produit ; le poids réel des dettes peut augmenter."
+    ],
+    "Emergency fund": [
+      "Fonds d'urgence",
+      "Un fonds d'urgence est une épargne accessible destinée aux dépenses imprévues ou à la perte de revenus. Une réparation soudaine de 300 illustre l'importance de la liquidité."
+    ],
+    "Debt": [
+      "Dette",
+      "Une dette est une valeur empruntée due à une autre partie selon les conditions convenues. Un emprunt de 1 000 remboursé en cinq versements de 220 coûte 100 de plus que le principal."
+    ],
+    "Collateral": [
+      "Garantie réelle",
+      "Une garantie couvre une obligation et peut être saisie ou vendue conformément au contrat en cas de défaut de remboursement. Un prêt garanti par un actif de 200 peut mettre cet actif en danger."
+    ],
+    "Exchange rate": [
+      "Taux de change",
+      "Le taux de change exprime le prix d'une monnaie dans une autre. Au taux de 2 B pour 1 A, 10 A se convertissent en 20 B avant écart et frais."
+    ],
+    "Real return": [
+      "Rendement réel",
+      "Le rendement réel corrige le rendement nominal de l'inflation. Un gain nominal de 10 % avec 5 % d'inflation équivaut à environ 4,76 % en termes réels : 1,10/1,05−1."
+    ],
+    "ROI": [
+      "Retour sur investissement (ROI)",
+      "Le ROI compare le gain net au coût initial. Un coût de 100 et une recette nette de 120 donnent un ROI de 20 % ; cette mesure ne tient pas compte du temps à elle seule."
+    ],
+    "Portfolio": [
+      "Portefeuille",
+      "Un portefeuille est un ensemble d'actifs détenus. Si deux positions de 60 et 40 totalisent 100, leurs pondérations initiales sont de 60 % et 40 %."
+    ],
+    "Drawdown": [
+      "Repli maximal (drawdown)",
+      "Le drawdown mesure la baisse depuis un sommet antérieur. Un portefeuille passant de 1 000 à 750 subit un repli de 25 % ; revenir à 1 000 nécessite alors une hausse de 33,3 %."
+    ],
+    "Position size": [
+      "Taille de position",
+      "La taille de position est le montant exposé dans une transaction. Avec 100 unités achetées à 2, l'exposition notionnelle est de 200 ; elle diffère de la perte potentielle."
+    ],
+    "Risk/reward ratio": [
+      "Ratio risque/rendement",
+      "Ce ratio compare une perte envisagée à un gain possible. Risquer 10 pour un gain potentiel de 20 donne un ratio de 1:2 ; il ne renseigne pas sur la probabilité de réussite."
+    ],
+    "Bid": [
+      "Offre d'achat",
+      "Une offre d'achat est le prix proposé par un acheteur. Des offres actives à 9 et 10 font de 10 la meilleure offre d'achat."
+    ],
+    "Ask": [
+      "Offre de vente",
+      "Une offre de vente est le prix demandé par un vendeur. Des offres actives à 11 et 12 font de 11 la meilleure offre de vente."
+    ],
+    "Market order": [
+      "Ordre au marché",
+      "Un ordre au marché cherche une exécution immédiate face aux ordres disponibles, sans prix garanti. Un ordre important peut être exécuté à plusieurs prix."
+    ],
+    "Stop order": [
+      "Ordre stop",
+      "Un ordre stop s'active lorsqu'un prix de déclenchement est atteint, selon les règles de la plateforme. Un stop au marché déclenché à 90 peut être exécuté sous 90 en cas de baisse rapide."
+    ],
+    "Stop-limit order": [
+      "Ordre stop à cours limité",
+      "Le déclenchement libère un ordre limité plutôt qu'un ordre au marché. Un stop de vente à 90 avec une limite à 88 peut rester inexécuté si le cours chute directement à 85."
+    ],
+    "Fill": [
+      "Exécution",
+      "Une exécution est la partie d'un ordre effectivement négociée. Si 30 unités sur 100 sont échangées, l'ordre est exécuté partiellement à hauteur de 30 et 70 restent en attente, lorsque ce mécanisme est pris en charge."
+    ],
+    "Maker": [
+      "Maker (apporteur de liquidité)",
+      "Un maker ajoute un ordre en attente au carnet. Un ordre d'achat limité inférieur à la meilleure offre de vente apporte souvent de la liquidité au lieu de s'exécuter immédiatement."
+    ],
+    "Taker": [
+      "Taker (preneur de liquidité)",
+      "Un taker négocie contre un ordre existant et consomme la liquidité disponible. Un achat au marché exécuté contre un ordre de vente existant en est un exemple."
+    ],
+    "Slippage": [
+      "Glissement de prix",
+      "Le glissement est l'écart entre le prix d'exécution attendu et réel. Prévoir 10 mais payer 10,2 représente un glissement défavorable de 0,2 par unité."
+    ],
+    "Market depth": [
+      "Profondeur du marché",
+      "La profondeur est la quantité proposée aux différents niveaux de prix. Si seules 5 unités sont disponibles à 10 et 20 à 11, acheter 10 unités peut atteindre le deuxième niveau."
+    ],
+    "Spot market": [
+      "Marché au comptant",
+      "Le marché au comptant échange des actifs livrés selon les modalités ordinaires de règlement de la plateforme. Acheter une monnaie numérique au comptant diffère de l'achat d'un contrat suivant son prix."
+    ],
+    "Futures": [
+      "Contrats à terme",
+      "Un contrat à terme standardisé fixe une exposition à un actif pour un règlement futur. Sa valeur peut augmenter ou diminuer sans détenir l'actif sous-jacent."
+    ],
+    "Perpetual contract": [
+      "Contrat perpétuel",
+      "Un dérivé perpétuel n'a généralement pas d'échéance fixe. Les paiements de financement et les règles de marge influent sur son coût ; les positions peuvent être liquidées."
+    ],
+    "Leverage": [
+      "Effet de levier",
+      "Le levier amplifie l'exposition par rapport au capital. Avec 100 de marge et un levier de 5×, l'exposition atteint 500 ; une variation défavorable de 10 % représente 50 hors autres coûts."
+    ],
+    "Margin": [
+      "Marge",
+      "La marge est une garantie requise pour soutenir une exposition à effet de levier. Les marges initiale et de maintien diffèrent ; tomber sous le seuil de maintien peut entraîner une liquidation."
+    ],
+    "Liquidation": [
+      "Liquidation",
+      "La liquidation est la réduction ou clôture forcée selon les règles de garantie. Une position à levier peut être clôturée avant que son détenteur ne le décide ; les frais et les écarts de cotation peuvent aggraver les pertes."
+    ],
+    "Long position": [
+      "Position longue",
+      "Une position longue profite généralement d'une hausse de l'actif et perd lorsque celui-ci baisse. Acheter à 10 et vendre à 12 produit 2 par unité avant frais."
+    ],
+    "Short position": [
+      "Position courte",
+      "Une position courte gagne généralement lorsque le prix baisse et perd lorsqu'il monte. Vendre des actifs empruntés à 10 puis les racheter à 8 produit 2 hors frais ; les pertes peuvent être importantes."
+    ],
+    "Funding rate": [
+      "Taux de financement",
+      "Le financement est un paiement périodique entre les parties de nombreux marchés perpétuels. Son signe et sa méthode de calcul déterminent qui paie ; il peut changer régulièrement."
+    ],
+    "OHLC": [
+      "OHLC",
+      "OHLC signifie ouverture, plus haut, plus bas et clôture. Les valeurs 10, 13, 8, 11 résument une période mais ne révèlent pas la succession des prix à l'intérieur."
+    ],
+    "Timeframe": [
+      "Unité de temps",
+      "Une unité de temps est l'intervalle représenté par une barre du graphique. Quatre barres de 15 minutes couvrent une heure, mais un seul chandelier horaire masque leurs variations internes."
+    ],
+    "Trend": [
+      "Tendance",
+      "Une tendance est une direction persistante des prix sur une période observée. Des sommets et creux ascendants peuvent décrire une tendance haussière, sans garantir sa poursuite."
+    ],
+    "Support": [
+      "Support",
+      "Un support est une zone où des achats ont précédemment ralenti les baisses. Plusieurs rebonds autour de 90 peuvent signaler un support, mais ce niveau peut être franchi."
+    ],
+    "Resistance": [
+      "Résistance",
+      "Une résistance est une zone où des ventes ont précédemment freiné les hausses. Des rejets autour de 110 peuvent indiquer une résistance sans prédire les prix futurs."
+    ],
+    "Moving average (MA)": [
+      "Moyenne mobile (MA)",
+      "Une moyenne mobile simple lisse un nombre fixe d'observations récentes. Les prix 10, 12 et 14 ont une moyenne sur trois périodes de 12 ; elle accuse un retard sur le cours."
+    ],
+    "EMA": [
+      "Moyenne mobile exponentielle (EMA)",
+      "L'EMA pondère davantage les cours récents que les anciens. Elle réagit plus vite qu'une moyenne simple de même longueur, mais peut néanmoins produire des signaux trompeurs."
+    ],
+    "RSI": [
+      "Indice de force relative (RSI)",
+      "Le RSI est un oscillateur de momentum comparant les gains et pertes récents sur une échelle de 0 à 100. Une valeur supérieure à 70 peut indiquer des gains récents importants, pas un signal automatique de vente."
+    ],
+    "MACD": [
+      "MACD",
+      "Le MACD soustrait généralement une EMA lente à une EMA rapide et compare le résultat à une ligne de signal. Il décrit la dynamique de tendance ; les croisements ne garantissent aucune prévision."
+    ],
+    "Bull market": [
+      "Marché haussier",
+      "Un marché haussier est un marché dont les prix montent globalement sur une période durable. Une seule journée positive ne suffit pas à l'établir."
+    ],
+    "Bear market": [
+      "Marché baissier",
+      "Un marché baissier est une baisse générale et durable. Des rebonds temporaires peuvent survenir sans mettre fin à la baisse de plus long terme."
+    ],
+    "Consolidation": [
+      "Consolidation",
+      "La consolidation décrit une période de variations de prix relativement étroites après ou entre des tendances. Des prix oscillant entre 95 et 105 illustrent une fourchette."
+    ],
+    "ATH / ATL": [
+      "Records historiques (ATH / ATL)",
+      "ATH et ATL désignent les prix les plus haut et plus bas enregistrés sur un historique donné. Ils dépendent de la plateforme et de la couverture des données et peuvent être dépassés."
+    ],
+    "Blockchain": [
+      "Chaîne de blocs",
+      "Une chaîne de blocs stocke des enregistrements ordonnés dans des blocs liés, vérifiés suivant les règles du réseau. Modifier un ancien enregistrement exige généralement de surmonter les hypothèses de sécurité du réseau ; son immutabilité n'est pas absolue."
+    ],
+    "Cryptocurrency": [
+      "Cryptomonnaie",
+      "Une cryptomonnaie est un actif numérique dont les transferts utilisent une autorisation cryptographique et un registre réseau. Sa valeur marchande peut fluctuer et elle diffère d'un dépôt bancaire."
+    ],
+    "Bitcoin (BTC)": [
+      "Bitcoin (BTC)",
+      "Bitcoin est un réseau pair à pair doté d'un actif natif, BTC, reposant sur la preuve de travail. Les transactions sont inscrites sur sa chaîne de blocs ; la détention et le prix sont deux questions distinctes."
+    ],
+    "Ethereum (ETH)": [
+      "Ethereum (ETH)",
+      "Ethereum est une chaîne de blocs programmable qui utilise ETH pour les frais de réseau et la sécurité par preuve d'enjeu. Les applications peuvent exécuter des contrats intelligents, pas uniquement transférer des soldes."
+    ],
+    "Coin": [
+      "Monnaie native (coin)",
+      "Un coin est généralement l'actif natif d'une chaîne de blocs, comme BTC sur Bitcoin ou ETH sur Ethereum. Ces actifs peuvent servir à payer les frais du réseau."
+    ],
+    "Token": [
+      "Jeton (token)",
+      "Un jeton de chaîne de blocs représente généralement des droits ou des soldes gérés par un contrat ou un protocole sur un réseau existant. Il ne possède pas nécessairement sa propre chaîne ni une valeur marchande."
+    ],
+    "Altcoin": [
+      "Altcoin",
+      "Altcoin est un terme informel désignant les cryptomonnaies autres que Bitcoin, selon l'usage. Cette appellation ne renseigne ni sur la qualité ni sur le risque."
+    ],
+    "Stablecoin": [
+      "Stablecoin",
+      "Un stablecoin cherche à suivre une valeur de référence, souvent une monnaie fiduciaire. Des réserves, garanties ou algorithmes peuvent soutenir l'ancrage, mais le jeton peut s'en écarter."
+    ],
+    "Depeg": [
+      "Perte d'ancrage",
+      "Une perte d'ancrage se produit lorsqu'un actif s'écarte de son cours cible. Un jeton lié au dollar coté 0,85 dollar présente un écart de 15 % sous la cible."
+    ]
+  }
+}
