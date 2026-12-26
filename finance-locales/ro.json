@@ -401,6 +401,1110 @@
     "Finality": [
       "Finalitate",
       "Finalitatea arată cât de ferm consideră rețeaua că o tranzacție a fost decontată. Unele protocoale oferă finalitate probabilistică, iar altele finalizare explicită în anumite condiții."
+    ],
+    "Mempool": [
+      "Mempool",
+      "Un mempool este colecția unui nod de tranzacții în așteptarea includerii. Nodurile pot păstra seturi diferite de tranzacții în așteptare, iar includerea nu este garantată."
+    ],
+    "Gas": [
+      "Gaz (gas)",
+      "Gazul măsoară consumul resurselor de calcul în rețele precum Ethereum. Gazul consumat înmulțit cu prețul efectiv al gazului determină o componentă a comisionului; operațiunile complexe necesită adesea mai mult gaz."
+    ],
+    "Smart contract": [
+      "Contract inteligent",
+      "Un contract inteligent este cod executat de rețea, care modifică starea conform regulilor specificate. Un contract escrow poate elibera fonduri când condițiile codificate sunt îndeplinite, dar erorile de cod sau datele de intrare greșite rămân posibile."
+    ],
+    "Layer 1": [
+      "Nivelul 1 (Layer 1)",
+      "Nivelul 1 este blockchainul de bază, unde propriul consens decontează tranzacțiile. Bitcoin și Ethereum sunt exemple; securitatea și capacitatea lor diferă."
+    ],
+    "Layer 2": [
+      "Nivelul 2 (Layer 2)",
+      "Sistemele de nivel 2 prelucrează activități în afara stratului de execuție de bază și utilizează L1 pentru aspecte de decontare sau securitate. Proiectele diferă în privința retragerilor și ipotezelor de încredere."
+    ],
+    "Fork": [
+      "Bifurcație (fork)",
+      "O bifurcație este o divergență în istoricul blockchainului sau regulile protocolului. Un hard fork poate genera reguli incompatibile; nu creează întotdeauna o monedă separată, de durată."
+    ],
+    "Bridge": [
+      "Punte (bridge)",
+      "O punte transferă mesaje sau reprezentări ale activelor între rețele. Poate bloca activele într-o rețea și emite reprezentări în alta; defecțiunile pot cauza pierderi."
+    ],
+    "Oracle": [
+      "Oracol",
+      "Un oracol furnizează date unei aplicații blockchain, cum ar fi un preț extern. Dacă un contract de creditare primește un preț incorect, deciziile sale pot fi, de asemenea, greșite."
+    ],
+    "DeFi": [
+      "Finanțe descentralizate (DeFi)",
+      "DeFi desemnează aplicații financiare construite pe protocoale blockchain, adesea accesate direct prin portofele. Riscurile de cod, guvernanță, lichiditate și oracole persistă."
+    ],
+    "CEX": [
+      "Bursă centralizată (CEX)",
+      "O CEX este o bursă operată de o organizație centrală, care păstrează adesea activele clienților. Soldurile conturilor pot fi înregistrări interne, nu dețineri directe pe blockchain."
+    ],
+    "DEX": [
+      "Bursă descentralizată (DEX)",
+      "O DEX realizează schimburi prin protocoale blockchain, de regulă folosind portofelele utilizatorilor. Unele folosesc fonduri de lichiditate, altele registre de ordine; riscurile contractelor inteligente persistă."
+    ],
+    "AMM": [
+      "Formator de piață automatizat (AMM)",
+      "Un AMM utilizează o regulă pentru a cota schimburile din activele grupate. Un model frecvent utilizează x×y=k; cumpărarea unui activ schimbă raportul și astfel prețul cotat."
+    ],
+    "Liquidity pool": [
+      "Fond de lichiditate (liquidity pool)",
+      "Un fond conține active disponibile pentru schimburi sau alte operațiuni ale protocolului. Dimensiunea și componența sa influențează cotațiile, comisioanele și expunerea furnizorilor."
+    ],
+    "Liquidity provider (LP)": [
+      "Furnizor de lichiditate (LP)",
+      "Un LP alocă active unei piețe sau unui fond potrivit regulilor acesteia. Se pot acumula comisioane, dar variațiile prețurilor și defecțiunile contractelor pot provoca pierderi."
+    ],
+    "Impermanent loss": [
+      "Pierdere nepermanentă (impermanent loss)",
+      "Pierderea nepermanentă compară poziția unui furnizor AMM cu simpla deținere a activelor depuse după modificarea prețurilor relative. Comisioanele o pot compensa, dar retragerea poate materializa diferența negativă."
+    ],
+    "Staking": [
+      "Staking",
+      "Stakingul în protocol presupune angajarea unor active pentru susținerea consensului rețelei, cu posibilitatea de a primi recompense. Blocarea, penalizările și scăderea prețului pot depăși recompensele; produsele burselor pot funcționa diferit."
+    ],
+    "Yield farming": [
+      "Optimizarea randamentului (yield farming)",
+      "Yield farming utilizează poziții DeFi pentru a urmări comisioane, dobânzi sau tokenuri de stimulare. Randamentele afișate se pot schimba rapid și nu sunt profituri garantate."
+    ],
+    "APR": [
+      "Rată procentuală anuală (APR)",
+      "APR anualizează o rată fără a presupune reinvestirea în exemplul simplu. La o dobândă anuală simplă de 12%, suma de 100 aduce 12 într-un an înainte de comisioane; informațiile despre credite pot include comisioane."
+    ],
+    "APY": [
+      "Randament procentual anual (APY)",
+      "APY exprimă creșterea anuală cu capitalizare, în ipotezele indicate. Un randament constant de 1% lunar reinvestit dă aproximativ 12,68% anual; rezultatele reale pot diferi."
+    ],
+    "TVL": [
+      "Valoare totală blocată (TVL)",
+      "TVL estimează valoarea curentă a activelor depuse într-un protocol. TVL poate crește doar pentru că au crescut prețurile tokenurilor; metodele de calcul diferă."
+    ],
+    "DAO": [
+      "Organizație autonomă descentralizată (DAO)",
+      "O DAO coordonează deciziile prin mecanisme convenite de guvernanță, adesea contracte și vot. Puterea de vot poate fi concentrată; descentralizarea diferă în funcție de proiect."
+    ],
+    "NFT": [
+      "Token nefungibil (NFT)",
+      "Un NFT este un token diferențiat printr-un identificator, nu prin unități interschimbabile. Deținerea unui NFT asociat unei opere de artă nu garantează automat drepturile de autor."
+    ],
+    "Wallet": [
+      "Portofel digital",
+      "Un portofel gestionează datele de autentificare sau interfețele de autorizare a tranzacțiilor. Activele sunt înregistrate în registru, nu stocate fizic în aplicație."
+    ],
+    "Public address": [
+      "Adresă publică",
+      "O adresă identifică o destinație sau un cont într-o rețea. O adresă compatibilă cu un blockchain poate să nu fie sigură pe altul; verifică rețeaua și destinatarul."
+    ],
+    "Private key": [
+      "Cheie privată",
+      "O cheie privată autorizează semnăturile care controlează activele sau conturile. Oricine o obține poate prelua controlul; nu trebuie comunicată personalului de asistență sau introdusă pe site-uri necunoscute."
+    ],
+    "Seed phrase": [
+      "Frază de recuperare (seed phrase)",
+      "O frază de recuperare poate regenera cheile unui portofel conform regulilor de derivare. Oricine o deține poate restaura portofelul; nu o divulga niciodată în mesaje, capturi de ecran sau lecții video."
+    ],
+    "Custodial wallet": [
+      "Portofel cu custodie",
+      "Un custode controlează cheile sau accesul la active în numele utilizatorului. Recuperarea contului poate fi mai ușoară, dar accesul depinde de solvabilitatea și politicile furnizorului."
+    ],
+    "Self-custody": [
+      "Autocustodie",
+      "Autocustodia înseamnă că utilizatorul controlează datele de semnare. Pierderea informațiilor de recuperare sau semnarea unei tranzacții rău intenționate poate elimina definitiv accesul la active."
+    ],
+    "Hot wallet": [
+      "Portofel conectat (hot wallet)",
+      "Un portofel conectat utilizează datele de semnare într-un mediu cu acces la internet. Poate fi comod, dar este expus la malware și phishing."
+    ],
+    "Cold wallet": [
+      "Portofel offline (cold wallet)",
+      "Stocarea la rece păstrează datele de semnare offline. Reduce unele riscuri online, dar rămân posibile pierderea fizică, copiile de rezervă defectuoase și aprobările rău intenționate."
+    ],
+    "2FA": [
+      "Autentificare cu doi factori (2FA)",
+      "2FA necesită doi factori distincți de autentificare, de exemplu o parolă și o cheie hardware. Ajută la protejarea conturilor, dar nu poate anula o tranzacție semnată cu o cheie furată."
+    ],
+    "Phishing": [
+      "Phishing",
+      "Phishingul imită servicii de încredere pentru a fura date de autentificare sau aprobări. Un mesaj fals de asistență care solicită fraza de recuperare este un semnal de alarmă, indiferent de identitatea vizuală folosită."
+    ],
+    "Rug pull": [
+      "Fraudă prin abandon (rug pull)",
+      "Un rug pull este retragerea frauduloasă dintr-un proiect, când operatorii golesc resursele sau abandonează valoarea promisă. Un site îngrijit sau un audit nu elimină acest risc."
+    ],
+    "Pump and dump": [
+      "Manipulare de tip pump and dump",
+      "O schemă pump and dump promovează artificial un activ înainte ca inițiatorii să vândă profitând de cerere. Cumpărătorii ulteriori pot suferi pierderi când cererea se prăbușește; manipularea coordonată poate fi ilegală."
+    ],
+    "FOMO": [
+      "Teama de a rata o oportunitate (FOMO)",
+      "FOMO este presiunea de a acționa deoarece alții par să câștige. O creștere rapidă a prețurilor poate declanșa urgența, fără a furniza dovezi despre valoarea viitoare."
+    ],
+    "FUD": [
+      "Teamă, incertitudine și îndoială (FUD)",
+      "FUD descrie teama, incertitudinea și îndoiala în discuțiile despre piață. Știrile negative pot fi autentice sau înșelătoare; eticheta nu stabilește care este cazul."
+    ],
+    "Token approval": [
+      "Aprobarea cheltuirii tokenurilor",
+      "O aprobare poate autoriza un contract să cheltuiască tokenuri până la o limită. O aprobare nelimitată poate expune soldurile viitoare utilizării abuzive de către entitatea autorizată."
+    ],
+    "Smart-contract audit": [
+      "Auditul contractelor inteligente",
+      "Un audit examinează codul pentru defecte și probleme de securitate într-un domeniu definit. Nici măcar un audit finalizat nu poate garanta siguranța unui contract sau păstrarea valorii unui token."
+    ],
+    "SunPoints (SP)": [
+      "SunPoints (SP)",
+      "SunPoints sunt recompense educaționale virtuale interne, nu mijloace legale de plată sau criptomonede bazate pe blockchain. Un sold de practică nu reprezintă un sold bancar sau o promisiune de răscumpărare în bani reali."
+    ],
+    "ELcoin": [
+      "ELcoin",
+      "ELcoin este unitatea virtuală internă de conversie a proiectului. Ilustrează conversia între active educaționale conform regulilor proiectului, nu o criptomonedă tranzacționată public."
+    ],
+    "VIP minutes (MV)": [
+      "Minute VIP (MV)",
+      "MV reprezintă unități virtuale de timp VIP în cadrul proiectului. De exemplu, 60 de minute reprezintă o oră de timp, nu 60 de unități monetare."
+    ],
+    "Virtual market": [
+      "Piață virtuală",
+      "O piață internă ilustrează schimburile, ordinele și formarea prețurilor folosind active virtuale. Lecțiile generale despre produse financiare reale nu implică disponibilitatea acelor produse aici."
+    ],
+    "Bank deposit": [
+      "Depozit bancar",
+      "Un depozit reprezintă bani plasați la o bancă în condiții convenite. Un depozit la termen poate restricționa retragerea anticipată; dobânda și protecția depind de contract și jurisdicție."
+    ],
+    "Current account": [
+      "Cont curent",
+      "Un cont curent este folosit pentru plăți și încasări cotidiene. Salariul poate fi încasat în acesta, iar chiria plătită din el; soldul nu generează neapărat dobândă."
+    ],
+    "Credit limit": [
+      "Limită de credit",
+      "Limita de credit este împrumutul maxim autorizat printr-un acord. Cu o limită de 500 și un credit utilizat de 200, limita rămasă este de regulă 300, în funcție de sumele blocate și comisioane."
+    ],
+    "Grace period": [
+      "Perioadă de grație",
+      "O perioadă de grație poate permite rambursarea fără dobândă dacă sunt îndeplinite condițiile. Omiterea unei plăți necesare poate declanșa dobânda; retragerile de numerar pot fi excluse."
+    ],
+    "Overdraft": [
+      "Descoperit de cont (overdraft)",
+      "Descoperitul de cont permite cheltuirea peste soldul propriu al contului, în limitele convenite. O cheltuială de 120 cu 100 disponibili utilizează 20 din descoperitul de cont înainte de comisioane."
+    ],
+    "Mortgage": [
+      "Credit ipotecar",
+      "Un credit ipotecar este garantat cu un bun imobil. Debitorul poate pierde proprietatea prin executare silită dacă nu își îndeplinește obligațiile de rambursare; procedurile depind de legislația locală."
+    ],
+    "Amortization schedule": [
+      "Grafic de rambursare",
+      "Un grafic de rambursare arată cum plățile reduc principalul și acoperă dobânda. O plată de 100 ce include 30 dobândă reduce principalul cu 70, fără comisioane."
+    ],
+    "Refinancing": [
+      "Refinanțare",
+      "Refinanțarea înlocuiește o datorie existentă cu o finanțare nouă. O rată mai mică poate reduce dobânda, dar o perioadă mai lungă sau comisioanele de acordare pot crește costul total."
+    ],
+    "Fixed interest rate": [
+      "Rată fixă a dobânzii",
+      "O rată fixă rămâne neschimbată pe perioada specificată în contract. Un împrumut cu dobândă fixă de 6% pentru trei ani nu urmărește automat modificarea ratelor pieței în acea perioadă."
+    ],
+    "Variable interest rate": [
+      "Rată variabilă a dobânzii",
+      "O rată variabilă se ajustează în funcție de un indice de referință sau de o regulă contractuală. Un indice de 3% plus o marjă de 2% înseamnă 5%; creșterea indicelui poate majora plățile."
+    ],
+    "Credit history": [
+      "Istoric de credit",
+      "Istoricul de credit înregistrează informații despre împrumuturile și rambursările anterioare. Plățile la timp și restanțele pot influența evaluarea creditorului, în funcție de regulile acestuia."
+    ],
+    "Default": [
+      "Neîndeplinirea obligațiilor de plată (default)",
+      "Defaultul înseamnă neîndeplinirea unei obligații de plată conform condițiilor sale. Omiterea unei plăți obligatorii la o obligațiune poate constitui default; consecințele juridice variază."
+    ],
+    "Deposit insurance": [
+      "Garantarea depozitelor",
+      "Schemele de garantare a depozitelor pot rambursa depozitele eligibile până la o limită legală dacă o bancă acoperită dă faliment. De regulă nu acoperă pierderile de pe piața acțiunilor sau a criptomonedelor."
+    ],
+    "KYC": [
+      "Cunoașterea clientelei (KYC)",
+      "Procedurile KYC verifică identitatea și uneori scopul unui cont. Un furnizor reglementat poate solicita acte de identitate; nu trimite documente unor contacte neverificate."
+    ],
+    "AML": [
+      "Combaterea spălării banilor (AML)",
+      "AML cuprinde măsuri menite să detecteze și să prevină spălarea fondurilor ilicite. O bancă poate analiza transferurile neobișnuite sau solicita dovezi privind proveniența lor în temeiul regulilor aplicabile."
+    ],
+    "GDP": [
+      "Produsul intern brut (PIB)",
+      "PIB măsoară valoarea bunurilor și serviciilor finale produse într-o economie pe o perioadă. Măsoară producția, nu toate aspectele nivelului de trai."
+    ],
+    "Nominal GDP": [
+      "PIB nominal",
+      "PIB-ul nominal utilizează prețurile curente. Dacă producția rămâne neschimbată, dar prețurile cresc cu 10%, PIB-ul nominal poate crește cu 10% fără mai multă producție fizică."
+    ],
+    "Real GDP": [
+      "PIB real",
+      "PIB-ul real ajustează măsurile producției pentru variațiile prețurilor. Dacă producția crește cu 3% după eliminarea efectului prețurilor, creșterea PIB real este de aproximativ 3%."
+    ],
+    "Consumer price index (CPI)": [
+      "Indicele prețurilor de consum (IPC)",
+      "IPC urmărește modificarea prețului unui coș de consum reprezentativ. O creștere de la 100 la 105 indică o creștere de 5% a indicelui, nu neapărat a costurilor fiecărei gospodării."
+    ],
+    "Producer price index (PPI)": [
+      "Indicele prețurilor producătorilor (IPP)",
+      "IPP măsoară modificarea prețurilor încasate de producători conform unei metodologii statistice. Creșterea prețurilor la poarta fabricii poate influența ulterior prețurile de consum, dar transmiterea nu este automată."
+    ],
+    "Recession": [
+      "Recesiune",
+      "O recesiune este un declin amplu și semnificativ al activității economice pe o perioadă. Două trimestre de scădere a PIB-ului real reprezintă o regulă orientativă frecventă, nu o definiție oficială universală."
+    ],
+    "Stagflation": [
+      "Stagflație",
+      "Stagflația combină activitatea economică slabă cu inflația ridicată. Prețurile pot crește chiar dacă producția stagnează și condițiile de ocupare a forței de muncă se înrăutățesc."
+    ],
+    "Disinflation": [
+      "Dezinflație",
+      "Dezinflația înseamnă că rata inflației scade, deși prețurile pot continua să crească. O reducere a inflației de la 8% la 3% înseamnă o creștere mai lentă a prețurilor, nu scăderea lor."
+    ],
+    "Central bank": [
+      "Bancă centrală",
+      "O bancă centrală gestionează funcții monetare precum ratele de politică monetară și infrastructura de decontare. Mandatul său poate include stabilitatea prețurilor; nu este o bancă comercială obișnuită."
+    ],
+    "Policy rate": [
+      "Rată de politică monetară",
+      "O rată de politică monetară este un instrument al băncii centrale privind dobânzile. Majorarea sa poate înăspri condițiile de finanțare, dar dobânzile creditelor pentru populație nu se modifică neapărat în aceeași măsură."
+    ],
+    "Monetary policy": [
+      "Politică monetară",
+      "Politica monetară utilizează instrumentele băncii centrale pentru a influența condițiile de finanțare și economia. Schimbările ratelor pot afecta împrumuturile, cererea și inflația cu întârziere."
+    ],
+    "Fiscal policy": [
+      "Politică fiscală",
+      "Politica fiscală privește cheltuielile publice și impozitarea. Creșterea investițiilor publice poate afecta cererea; contează și finanțarea și efectele pe termen lung."
+    ],
+    "Budget deficit": [
+      "Deficit bugetar",
+      "Un deficit bugetar public apare când cheltuielile depășesc veniturile într-o perioadă. Cheltuieli de 120 și venituri de 100 dau un deficit de 20, distinct de datoria totală."
+    ],
+    "Public debt": [
+      "Datorie publică",
+      "Datoria publică reprezintă împrumuturile restante ale entităților guvernamentale conform definiției specificate. Ea este un stoc de obligații, în timp ce deficitul bugetar este un flux în timp."
+    ],
+    "Quantitative easing (QE)": [
+      "Relaxare cantitativă (QE)",
+      "QE implică de regulă achiziții de active de către banca centrală pentru relaxarea condițiilor financiare. Achizițiile pot reduce randamentele pe termen mai lung, dar impactul economic variază."
+    ],
+    "Currency depreciation": [
+      "Deprecierea monedei",
+      "Deprecierea este scăderea valorii de schimb a unei monede față de alta. Dacă o unitate A cumpără 0,8 B în loc de 1 B, A s-a depreciat cu 20% față de B."
+    ],
+    "Trade balance": [
+      "Balanță comercială",
+      "Balanța comercială este diferența dintre exporturi și importuri conform indicatorului specificat. Exporturi de 80 și importuri de 100 produc un deficit de 20."
+    ],
+    "Stock": [
+      "Acțiune",
+      "O acțiune reprezintă o participație la capitalul unei companii. Deținătorul poate primi dividende sau drepturi de vot conform condițiilor acțiunii, dar prețul și plățile sunt incerte."
+    ],
+    "Bond": [
+      "Obligațiune",
+      "O obligațiune este un titlu de creanță cu termeni de plată specificați. O obligațiune cu valoare nominală 1.000 și dobândă de 5% anual promite 50 pe an conform condițiilor, sub rezerva riscului de neplată al emitentului."
+    ],
+    "Coupon": [
+      "Cupon",
+      "Un cupon este o plată a dobânzii prevăzută de condițiile obligațiunii. Un cupon anual de 4% la valoarea nominală 1.000 înseamnă 40 pe an, indiferent de prețul curent al pieței în cazul unui cupon fix."
+    ],
+    "Maturity": [
+      "Scadență",
+      "Scadența este data programată de încheiere a unui instrument de datorie. Principalul unei obligațiuni pe cinci ani este în general scadent la acea dată, dacă termenii sau neplata nu schimbă rezultatul."
+    ],
+    "Face value": [
+      "Valoare nominală",
+      "Valoarea nominală este principalul specificat al unui titlu de creanță. O obligațiune cu valoare nominală de 100 se poate tranzacționa la 95 sau 105, în timp ce principalul contractual rămâne 100."
+    ],
+    "Yield to maturity (YTM)": [
+      "Randament până la scadență (YTM)",
+      "YTM este rata de actualizare care echivalează prețul unei obligațiuni cu fluxurile de numerar promise rămase. Este o estimare în anumite ipoteze, nu un randament realizat garantat."
+    ],
+    "Modified duration": [
+      "Durată modificată",
+      "Durata modificată estimează sensibilitatea prețului obligațiunii la randament. O durată de 4 implică o scădere aproximativă de 4% a prețului pentru o creștere a randamentului cu un punct procentual, celelalte condiții fiind egale."
+    ],
+    "Dividend": [
+      "Dividend",
+      "Un dividend distribuie valoare acționarilor când este declarat conform regulilor companiei. Un dividend de 2 pe acțiune pentru 10 acțiuni înseamnă 20 înainte de impozite; plățile viitoare se pot schimba."
+    ],
+    "Dividend yield": [
+      "Randamentul dividendului",
+      "Randamentul dividendului compară dividendele anuale pe acțiune cu prețul curent al acțiunii. Dividende de 3 la un preț de 60 implică 5%; un randament ridicat poate reflecta scăderea prețului."
+    ],
+    "ETF": [
+      "Fond tranzacționat la bursă (ETF)",
+      "Un ETF reunește active și are unități tranzacționate la bursă. Un fond poate urmări un indice sau aplica o strategie activă; comisioanele, prețurile de piață și riscurile activelor suport diferă."
+    ],
+    "Mutual fund": [
+      "Fond mutual",
+      "Un fond mutual reunește banii investitorilor într-un portofoliu gestionat conform regulilor fondului. Investitorii dețin unități de fond, nu direct fiecare titlu de valoare subiacent."
+    ],
+    "Index fund": [
+      "Fond indexat",
+      "Un fond indexat urmărește să reproducă performanța unui indice de referință înainte de costuri. Erorile de urmărire și comisioanele fac ca rezultatul să poată diferi de indice."
+    ],
+    "Expense ratio": [
+      "Rata cheltuielilor",
+      "Rata cheltuielilor raportează cheltuielile de operare anuale ale fondului la active. O rată de 0,5% corespunde aproximativ unui cost anual de 5 la 1.000 de active medii, fără alte costuri."
+    ],
+    "NAV": [
+      "Valoarea activului net (VAN)",
+      "VAN pe unitate este egală cu activele fondului minus datoriile, împărțite la unitățile în circulație. Active nete de 1.000 împărțite la 100 de unități dau VAN de 10."
+    ],
+    "IPO": [
+      "Ofertă publică inițială (IPO)",
+      "IPO este prima ofertă publică de acțiuni a unei companii. Prețul de ofertă nu garantează prețul de piață după începerea tranzacționării."
+    ],
+    "Stock split": [
+      "Divizarea acțiunilor (stock split)",
+      "Divizarea modifică numărul de acțiuni și ajustează proporțional prețul de referință. La o divizare 2-la-1, 10 acțiuni la 100 devin 20 la aproximativ 50, înainte de mișcările pieței."
+    ],
+    "Share buyback": [
+      "Răscumpărarea acțiunilor",
+      "O răscumpărare are loc atunci când o companie își cumpără propriile acțiuni. Numărul acțiunilor în circulație poate scădea, dar efectul asupra valorii acționarilor depinde de preț și finanțare."
+    ],
+    "Commodity": [
+      "Marfă (commodity)",
+      "O marfă este un bun fizic în mare măsură standardizat, cum ar fi grâul sau cuprul. Prețurile depind de ofertă, cerere, stocuri și condiții de livrare."
+    ],
+    "REIT": [
+      "Entitate de investiții imobiliare (REIT)",
+      "Un REIT este o entitate care investește în imobile sau finanțări conexe conform regulilor unei jurisdicții. Acțiunile sale pot fluctua chiar dacă deține proprietăți fizice."
+    ],
+    "Option": [
+      "Opțiune",
+      "O opțiune oferă cumpărătorului dreptul contractual, nu obligația, de a tranzacționa în condiții specificate. Cumpărătorul plătește o primă; vânzătorii pot suporta pierderi considerabile."
+    ],
+    "Call option": [
+      "Opțiune de cumpărare (call)",
+      "O opțiune call oferă dreptul de a cumpăra activul suport la un preț de exercitare specificat, potrivit contractului. La un strike de 100 și preț al activului suport de 120 la expirare, valoarea intrinsecă este 20 înainte de primă."
+    ],
+    "Put option": [
+      "Opțiune de vânzare (put)",
+      "O opțiune put oferă dreptul de a vinde activul suport la un preț de exercitare specificat. La un strike de 100 și un preț al activului suport de 80 la expirare, valoarea intrinsecă este 20 înainte de primă."
+    ],
+    "Strike price": [
+      "Preț de exercitare (strike)",
+      "Strike este prețul contractual utilizat pentru exercitarea opțiunii sau calcularea decontării. Este distinct de prima plătită pentru opțiunea în sine."
+    ],
+    "Balance sheet": [
+      "Bilanț contabil",
+      "Bilanțul arată activele, datoriile și capitalurile proprii la un moment dat. Active de 100 și datorii de 60 implică capitaluri proprii de 40."
+    ],
+    "Income statement": [
+      "Cont de profit și pierdere",
+      "Contul de profit și pierdere rezumă veniturile și cheltuielile recunoscute într-o perioadă. Veniturile de 300 minus cheltuielile recunoscute de 250 generează profit de 50."
+    ],
+    "Revenue": [
+      "Venituri din activitatea curentă",
+      "Veniturile provin din activitățile obișnuite, înainte de cheltuielile aferente. Vânzarea a zece bunuri pentru 20 fiecare generează venituri de 200, nu profit de 200."
+    ],
+    "Cost of goods sold (COGS)": [
+      "Costul mărfurilor vândute (COGS)",
+      "COGS este costul recunoscut al bunurilor efectiv vândute. Dacă un produs care a costat 12 se vinde cu 20, COGS este 12 înainte de alte cheltuieli ale afacerii."
+    ],
+    "Gross margin": [
+      "Marjă brută",
+      "Marja brută reprezintă profitul brut ca pondere în venituri. Venituri de 100 și COGS de 60 produc o marjă brută de 40%; celelalte costuri trebuie în continuare acoperite."
+    ],
+    "Net margin": [
+      "Marjă netă",
+      "Marja netă raportează profitul net la venituri. Dacă profitul net este 15 la venituri de 100, marja este 15%, după cheltuielile incluse în rezultatul net."
+    ],
+    "EBITDA": [
+      "EBITDA",
+      "EBITDA măsoară câștigurile înainte de dobânzi, impozite, depreciere și amortizare, potrivit calculului specificat. Nu este fluxul de numerar liber și poate omite cheltuieli majore de capital."
+    ],
+    "CAPEX": [
+      "Cheltuieli de capital (CAPEX)",
+      "CAPEX reprezintă cheltuieli pentru achiziția sau îmbunătățirea activelor cu durată lungă de utilizare. Cumpărarea echipamentului cu 1.000 consumă numerar acum, în timp ce cheltuiala contabilă poate fi repartizată pe mai mulți ani."
+    ],
+    "OPEX": [
+      "Cheltuieli de exploatare (OPEX)",
+      "OPEX acoperă costurile operaționale recurente, precum chiria sau salariile. O chirie lunară de 200 este în general o cheltuială de exploatare, spre deosebire de cumpărarea echipamentelor."
+    ],
+    "Depreciation expense": [
+      "Cheltuieli cu amortizarea",
+      "Amortizarea repartizează costul amortizabil al unui activ pe durata sa de viață utilă. Un echipament care costă 1.000, cu valoare reziduală zero și durată de cinci ani, are cheltuială anuală liniară de amortizare de 200."
+    ],
+    "Working capital": [
+      "Capital de lucru",
+      "Capitalul de lucru net este diferența dintre activele curente și datoriile curente. Active curente de 500 și datorii curente de 300 dau 200; această sumă nu este identică cu numerarul."
+    ],
+    "Break-even point": [
+      "Prag de rentabilitate",
+      "Pragul de rentabilitate este volumul vânzărilor la care veniturile acoperă costurile. Costurile fixe de 100 și contribuția marginală de 5 pe unitate necesită vânzarea a 20 de unități pentru atingerea pragului într-un model simplu."
+    ],
+    "Accounts receivable": [
+      "Creanțe comerciale",
+      "Creanțele sunt sume datorate unei firme de clienți sau alte părți. O vânzare facturată pentru 100, dar neplătită, creează o creanță, nu numerar încasat."
+    ],
+    "Accounts payable": [
+      "Datorii comerciale",
+      "Datoriile comerciale sunt sumele pe care o firmă le datorează furnizorilor sau altor părți. O factură neachitată a furnizorului de 80 este o obligație până la decontare."
+    ],
+    "Free cash flow": [
+      "Flux de numerar liber",
+      "O metodă uzuală de calcul a fluxului de numerar liber scade cheltuielile de capital din fluxul de numerar operațional. Un flux operațional de 200 minus CAPEX de 70 dă 130 conform acestei definiții."
+    ],
+    "Correlation": [
+      "Corelație",
+      "Corelația măsoară variația liniară concomitentă pe o scară între −1 și +1. O valoare apropiată de +1 indică mișcări similare în eșantion, nu cauzalitate sau certitudinea comportamentului viitor."
+    ],
+    "Sharpe ratio": [
+      "Rata Sharpe",
+      "Rata Sharpe compară randamentul excedentar mediu cu abaterea sa standard pe perioade consecvente. Un randament excedentar de 6% și o volatilitate de 12% dau 0,5 utilizând valori anuale comparabile."
+    ],
+    "Beta": [
+      "Beta",
+      "Beta estimează sensibilitatea randamentelor unui activ la randamentele indicelui de referință. Beta de 1,2 sugerează o covariație medie mai puternică într-un model ajustat, nu o reacție garantată a prețului."
+    ],
+    "Rebalancing": [
+      "Reechilibrare",
+      "Reechilibrarea ajustează ponderile activelor către o alocare aleasă. Dacă un portofoliu 50/50 devine 60/40, tranzacțiile sau contribuțiile noi pot restabili ponderile, cu posibile costuri și taxe."
+    ],
+    "Hedging": [
+      "Acoperirea riscului (hedging)",
+      "Hedgingul utilizează o altă poziție sau un acord pentru a reduce un anumit risc. O firmă cu obligații în valută poate fixa un curs de schimb viitor; acoperirea are și costuri și limite."
+    ],
+    "Counterparty risk": [
+      "Risc de contraparte",
+      "Riscul de contraparte este posibilitatea ca cealaltă parte să nu-și îndeplinească obligațiile. Un contract profitabil poate totuși provoca pierderi dacă partea care datorează plata nu o poate efectua."
+    ],
+    "Opportunity cost": [
+      "Cost de oportunitate",
+      "Costul de oportunitate este valoarea celei mai bune alternative abandonate. Folosirea unei ore libere pentru o sarcină înseamnă renunțarea la beneficiul celei mai bune alte utilizări a acelei ore."
+    ],
+    "Dollar-cost averaging (DCA)": [
+      "Investiții periodice cu sumă fixă (DCA)",
+      "DCA înseamnă achiziții la intervale regulate cu sume monetare egale. Cheltuind 100 la prețul 10 și 100 la prețul 20 se cumpără în total 15 unități la costul mediu 13,33; metoda nu elimină pierderile."
+    ],
+    "Arbitrage": [
+      "Arbitraj",
+      "Arbitrajul urmărește câștiguri din prețuri neconcordante pentru expuneri echivalente. O diferență de preț de 2 poate dispărea după comisioane, întârzieri ale transferurilor și riscul de executare."
+    ],
+    "Settlement": [
+      "Decontare",
+      "Decontarea reprezintă finalizarea schimbului de active și a plății după o tranzacție. O tranzacție executată poate preceda livrarea finală, în funcție de regulile pieței."
+    ],
+    "Time in force": [
+      "Valabilitatea ordinului (time in force)",
+      "Valabilitatea precizează când expiră sau este anulat un ordin. Un ordin valabil o zi expiră de regulă la încheierea sesiunii platformei dacă nu a fost executat."
+    ],
+    "Open interest": [
+      "Interes deschis (open interest)",
+      "Interesul deschis numără contractele derivate aflate în vigoare, nu toate tranzacțiile dintr-o zi. Deschiderea unui contract nou potrivit îl mărește cu unu; închiderea unuia îl reduce cu unu."
+    ],
+    "VWAP": [
+      "Preț mediu ponderat cu volumul (VWAP)",
+      "VWAP ponderază prețurile executate cu volumul dintr-o perioadă. Zece unități la 5 și douăzeci la 8 dau (50+160)/30 = 7, nu media simplă de 6,5."
+    ],
+    "Bollinger Bands": [
+      "Benzile Bollinger",
+      "Aceste benzi plasează limite superioare și inferioare în jurul unei medii mobile utilizând abaterea standard. Benzi mai largi indică o dispersie recentă mai mare; atingerea unei benzi nu garantează inversarea."
+    ],
+    "Average true range (ATR)": [
+      "Intervalul mediu real (ATR)",
+      "ATR netezește intervalele reale care includ salturile față de închiderea anterioară. Un ATR mai ridicat indică intervale recente de preț mai mari, nu direcția mișcării viitoare."
+    ],
+    "Price gap": [
+      "Gol de preț (gap)",
+      "Un gap este un salt între intervale de tranzacționare consecutive, fără tranzacții la prețuri intermediare în datele observate. Un maxim anterior de 100 și un minim ulterior de 105 ilustrează un gol ascendent."
+    ],
+    "Breakout": [
+      "Străpungere (breakout)",
+      "O străpungere descrie deplasarea prețului dincolo de un interval sau nivel observat anterior. Trecerea peste rezistența de la 100 poate fi numită străpungere, dar prețul poate reveni sub aceasta."
+    ],
+    "Airdrop": [
+      "Distribuire gratuită (airdrop)",
+      "Un airdrop distribuie tokenuri unor adrese sau utilizatori eligibili conform regulilor proiectului. Revendicarea poate avea condiții; linkurile nesolicitate de revendicare pot fi fraude."
+    ],
+    "Token unlock": [
+      "Deblocarea tokenurilor",
+      "Deblocarea eliberează tokenuri anterior restricționate pentru utilizare sau transfer. Deblocarea a 100 de unități nu implică neapărat emiterea de unități noi sau vânzarea tuturor."
+    ],
+    "Wrapped token": [
+      "Token reprezentativ (wrapped token)",
+      "Un wrapped token reprezintă alt activ în baza unui aranjament cu o punte, un custode sau un protocol. Valoarea depinde de mecanism și de posibilitatea de răscumpărare sau menținere a activelor de acoperire."
+    ],
+    "Governance token": [
+      "Token de guvernanță",
+      "Un token de guvernanță poate conferi drepturi de vot sau de propunere într-un protocol. Nu reprezintă neapărat capital propriu, drepturi la venituri ori control semnificativ dacă voturile sunt concentrate."
+    ],
+    "CBDC": [
+      "Monedă digitală a băncii centrale (CBDC)",
+      "O CBDC este monedă digitală emisă ca pasiv al băncii centrale. Nu trebuie să utilizeze un blockchain public și diferă de stablecoinurile emise privat."
+    ],
+    "Nonce": [
+      "Nonce",
+      "În Ethereum, nonce-ul unui cont numără secvențial tranzacțiile de ieșire și ajută la prevenirea reluării lor. În minare, nonce are un rol diferit: este o valoare variată în căutarea unui hash valid."
+    ],
+    "UTXO": [
+      "Ieșire necheltuită a tranzacției (UTXO)",
+      "Un UTXO este o ieșire a unei tranzacții necheltuită, folosită ca intrare într-o tranzacție ulterioară. Cheltuirea unei ieșiri de 10 poate produce o ieșire către destinatar și restul, minus comisionul."
+    ],
+    "Rollup": [
+      "Rollup",
+      "Un rollup execută sau agregă tranzacții în afara L1 și publică date sau angajamente potrivit arhitecturii sale. Regulile de verificare și retragere depind de tipul de rollup."
+    ],
+    "Zero-knowledge proof": [
+      "Dovadă cu divulgare zero (zero-knowledge proof)",
+      "O dovadă cu divulgare zero poate demonstra o afirmație fără a dezvălui informația secretă utilizată în probă dincolo de ceea ce implică afirmația. De exemplu, poate demonstra cunoașterea unui secret fără a-l divulga."
+    ],
+    "Slashing": [
+      "Penalizare prin confiscare (slashing)",
+      "Slashingul sancționează anumite încălcări ale validatorilor prin reducerea mizei conform regulilor protocolului. Nu orice perioadă de inactivitate declanșează slashing; sancțiunile exacte variază între rețele."
+    ],
+    "Block explorer": [
+      "Explorator de blocuri",
+      "Un explorator de blocuri afișează informații indexate ale registrului public. Identificatorul tranzacției permite inspectarea stării acesteia, dar exploratorul nu este autoritatea de consens."
+    ],
+    "Overcollateralization": [
+      "Supragarantare",
+      "Supragarantarea înseamnă că valoarea garanției depășește datoria. O garanție de 150 pentru o datorie de 100 dă un raport de garantare de 150%; scăderea prețurilor poate totuși cauza lichidarea."
+    ],
+    "Loan-to-value (LTV)": [
+      "Raport credit/garanție (LTV)",
+      "LTV împarte datoria restantă la valoarea garanției. O datorie de 60 față de garanția de 100 dă 60%; dacă garanția scade la 80, LTV crește la 75%."
+    ],
+    "Flash loan": [
+      "Împrumut instantaneu (flash loan)",
+      "Un flash loan este un împrumut de protocol care trebuie rambursat în aceeași tranzacție atomică, altfel tranzacția este anulată conform regulilor. Nu este un împrumut convențional pe termen lung."
+    ],
+    "Liquid staking": [
+      "Staking lichid",
+      "Stakingul lichid oferă de obicei un token transferabil care reprezintă un drept asociat activelor depuse ca miză. El introduce riscuri suplimentare de contract, răscumpărare și preț."
+    ],
+    "Multisig": [
+      "Semnături multiple (multisig)",
+      "Un aranjament cu semnături multiple necesită un număr specificat de aprobări pentru autorizarea tranzacțiilor. O politică 2-din-3 necesită doi dintre cei trei semnatari autorizați; pierderea prea multor chei poate bloca accesul."
+    ],
+    "Proof of reserves": [
+      "Dovada rezervelor",
+      "Dovada rezervelor poate atesta anumite active la un moment dat. Fără informații fiabile privind datoriile și controlul activelor, ea nu demonstrează singură solvabilitatea."
+    ],
+    "Ponzi scheme": [
+      "Schemă Ponzi",
+      "O schemă Ponzi plătește pretinse randamente din banii participanților noi, nu din câștiguri autentice și durabile. Se prăbușește când banii intrați nu mai pot acoperi plățile promise."
+    ],
+    "Wash trading": [
+      "Tranzacționare fictivă (wash trading)",
+      "Wash trading creează activitate de tranzacționare înșelătoare fără o modificare autentică a proprietarului beneficiar. Volumul raportat ridicat poate astfel supraestima cererea reală; conduita poate încălca regulile pieței."
+    ],
+    "Earnings per share (EPS)": [
+      "Profit pe acțiune (EPS)",
+      "EPS raportează profitul atribuibil acționarilor ordinari la numărul mediu ponderat de acțiuni. Un profit de 200 la 100 de acțiuni dă un EPS de bază de 2."
+    ],
+    "Price-to-earnings (P/E)": [
+      "Raport preț/profit (P/E)",
+      "P/E împarte prețul acțiunii la profitul pe acțiune. Un preț de 60 și un EPS anual de 3 implică 20; aceasta nu este o perioadă garantată de recuperare."
+    ],
+    "Price-to-book (P/B)": [
+      "Raport preț/valoare contabilă (P/B)",
+      "P/B compară valoarea de piață a capitalurilor proprii cu valoarea contabilă a acestora. Valoarea de piață de 200 și capitalurile proprii contabile de 100 implică 2; valorile contabile pot diferi de valorile economice."
+    ],
+    "Price-to-sales (P/S)": [
+      "Raport preț/vânzări (P/S)",
+      "P/S împarte capitalizarea de piață la veniturile anuale. Valoarea de 300 și veniturile de 150 dau 2; vânzările singure nu arată rentabilitatea."
+    ],
+    "Enterprise value (EV)": [
+      "Valoarea întreprinderii (EV)",
+      "Un calcul simplificat al EV adună valoarea de piață a capitalurilor proprii și datoria, apoi scade numerarul. Cu capitaluri de 500, datorii de 100 și numerar de 50, EV este 550; definițiile mai complete includ alte drepturi."
+    ],
+    "EV/EBITDA": [
+      "EV/EBITDA",
+      "Acest multiplu compară valoarea întreprinderii cu EBITDA. EV de 600 și EBITDA de 100 implică 6; diferențele privind investițiile de capital și datoriile rămân importante."
+    ],
+    "Return on equity (ROE)": [
+      "Rentabilitatea capitalurilor proprii (ROE)",
+      "ROE compară profitul net cu capitalurile proprii medii. Un profit de 20 la capitaluri proprii medii de 100 dă 20%; îndatorarea poate influența acest raport."
+    ],
+    "Return on assets (ROA)": [
+      "Rentabilitatea activelor (ROA)",
+      "Un calcul uzual al ROA împarte profitul net la activele medii. Un profit de 10 la active de 200 dă 5%; convențiile de calcul pot diferi."
+    ],
+    "Current ratio": [
+      "Rata lichidității curente",
+      "Activele curente împărțite la datoriile curente măsoară acoperirea pe termen scurt în bilanț. Active de 150 și datorii de 100 dau 1,5, fără a dovedi că facturile pot fi achitate la timp."
+    ],
+    "Quick ratio": [
+      "Rata lichidității rapide",
+      "Rata lichidității rapide compară activele curente ușor realizabile cu datoriile curente, de regulă excluzând stocurile. Activele rapid realizabile de 80 față de datorii de 100 dau 0,8."
+    ],
+    "Debt-to-equity": [
+      "Raport datorii/capitaluri proprii",
+      "Raportul împarte datoriile definite la capitalurile proprii. Datorii de 75 și capitaluri proprii de 50 dau 1,5; definițiile datoriei diferă, iar capitalurile proprii negative complică interpretarea."
+    ],
+    "Interest coverage": [
+      "Gradul de acoperire a dobânzilor",
+      "O metodă uzuală împarte câștigul operațional înainte de dobânzi și impozite la cheltuielile cu dobânda. EBIT de 80 și dobânzi de 20 dau o acoperire de 4 ori."
+    ],
+    "Discounted cash flow (DCF)": [
+      "Fluxuri de numerar actualizate (DCF)",
+      "DCF estimează valoarea prezentă pe baza fluxurilor viitoare de numerar și a ratelor de actualizare. Încasarea a 110 peste un an la o rată de actualizare de 10% are valoare prezentă de 100; prognozele sunt incerte."
+    ],
+    "Net present value (NPV)": [
+      "Valoare actualizată netă (VAN/NPV)",
+      "NPV scade valoarea actualizată a ieșirilor de numerar din valoarea actualizată a intrărilor. O investiție care costă 100 și are încasări actualizate de 120 are NPV de 20 în ipotezele utilizate."
+    ],
+    "Internal rate of return (IRR)": [
+      "Rată internă de rentabilitate (RIR/IRR)",
+      "IRR este rata de actualizare la care NPV este zero. Plata a 100 acum și încasarea a 115 peste un an dă IRR de 15%; fluxurile de numerar complexe pot avea soluții multiple."
+    ],
+    "Payback period": [
+      "Perioadă de recuperare a investiției",
+      "Recuperarea simplă estimează când încasările nete cumulate recuperează costul inițial. Cheltuirea a 120 și încasarea a 30 în fiecare an înseamnă patru ani, ignorând actualizarea și fluxurile ulterioare."
+    ],
+    "Book value": [
+      "Valoare contabilă",
+      "Valoarea contabilă este valoarea de înregistrare conform regulilor contabile. Un echipament cumpărat cu 500 și amortizare cumulată de 200 are valoare contabilă de 300 înainte de alte ajustări."
+    ],
+    "Goodwill": [
+      "Fond comercial (goodwill)",
+      "Fondul comercial poate apărea la achiziția unei afaceri când contraprestația depășește activele nete identificabile potrivit regulilor contabile. Poate fi depreciat ulterior; nu este numerar."
+    ],
+    "Tax base": [
+      "Bază impozabilă",
+      "Baza impozabilă este suma sau valoarea la care se aplică un calcul fiscal. Dacă baza aplicabilă este 500 și cota unică este 10%, impozitul este 50 înainte de ajustări."
+    ],
+    "Marginal tax rate": [
+      "Cotă marginală de impozitare",
+      "Cota marginală se aplică unei porțiuni suplimentare de venit impozabil. O cotă marginală de 20% nu înseamnă neapărat că întregul venit este impozitat cu 20%."
+    ],
+    "Effective tax rate": [
+      "Cotă efectivă de impozitare",
+      "Cota efectivă raportează impozitul total la baza de venit aleasă. Impozitul de 150 la venituri de 1.000 corespunde unui procent de 15%, chiar dacă cea mai mare cotă marginală este mai ridicată."
+    ],
+    "Progressive tax": [
+      "Impozit progresiv",
+      "Un impozit progresiv folosește cote mai mari pentru tranșele superioare ale bazei. Într-un sistem ipotetic, primii 100 la 10% și următorii 100 la 20% produc un impozit total de 30."
+    ],
+    "Tax deduction": [
+      "Deducere fiscală",
+      "O deducere reduce, în general, baza impozabilă când este permisă. O bază de 500 minus o deducere eligibilă de 100 devine 400; eligibilitatea reală depinde de jurisdicție."
+    ],
+    "Tax credit": [
+      "Credit fiscal",
+      "În unele sisteme, un credit fiscal reduce direct impozitul calculat. Un impozit de 80 minus un credit eligibil de 20 lasă 60, în conformitate cu regulile locale."
+    ],
+    "VAT": [
+      "Taxa pe valoarea adăugată (TVA)",
+      "TVA este o taxă de consum colectată de obicei pe etapele de producție și distribuție, cu drept de deducere a taxei eligibile achitate în amonte. La o cotă ipotetică de 20%, un preț net de 100 devine 120."
+    ],
+    "Capital gain": [
+      "Câștig de capital",
+      "Un câștig de capital este o creștere realizată sau măsurată a valorii unui activ în raport cu baza costului său. Vânzarea la 130 după cumpărarea la 100 generează un câștig de 30 înainte de ajustări; regulile fiscale variază."
+    ],
+    "Withholding tax": [
+      "Impozit reținut la sursă",
+      "Reținerea la sursă înseamnă că plătitorul reține o sumă pentru impozit și o virează conform cerințelor. O plată brută de 100 cu 10 reținuți înseamnă o încasare de 90; obligația finală poate diferi."
+    ],
+    "Tax residency": [
+      "Rezidență fiscală",
+      "Rezidența fiscală determină statutul fiscal al unei persoane sau entități potrivit legislației și tratatelor aplicabile. Cetățenia singură nu o determină întotdeauna; prezența fizică și alte legături pot conta."
+    ],
+    "Insurance premium": [
+      "Primă de asigurare",
+      "Prima este prețul plătit pentru acoperirea prin asigurare. Plata a 20 lunar costă 240 pe an dacă rata rămâne fixă; acoperirea depinde de condițiile poliței."
+    ],
+    "Insurance deductible": [
+      "Franșiză de asigurare",
+      "Franșiza este suma suportată de asigurat înaintea despăgubirii aplicabile. La o daună acoperită de 500 și o franșiză de 100, o poliță simplă poate plăti 400."
+    ],
+    "Coverage limit": [
+      "Limită de acoperire",
+      "Limita de acoperire plafonează plata pentru pierderile specificate în condițiile poliței. O daună acoperită de 1.500 cu limită de 1.000 poate lăsa cel puțin 500 neplătiți."
+    ],
+    "Insurance exclusion": [
+      "Excludere din asigurare",
+      "O excludere precizează circumstanțele sau pierderile pe care polița nu le acoperă. O excludere pentru inundații poate lăsa daunele produse de inundații neplătite, chiar dacă alte daune provocate de apă sunt acoperite."
+    ],
+    "Insurance claim": [
+      "Cerere de despăgubire",
+      "O cerere de despăgubire este solicitarea unei prestații conform poliței după un eveniment acoperit. Depunerea cererii începe evaluarea; nu garantează aprobarea."
+    ],
+    "Underwriting": [
+      "Evaluarea riscului (underwriting)",
+      "Underwritingul evaluează riscul și stabilește dacă și în ce condiții se oferă acoperire sau finanțare. Analiza poate duce la modificarea primei, limitei sau la respingere."
+    ],
+    "Reinsurance": [
+      "Reasigurare",
+      "Reasigurarea transferă o parte din riscul unui asigurător către alt asigurător în baza unui contract. Poate ajuta la distribuirea pierderilor mari, dar adaugă expunere față de reasigurător."
+    ],
+    "Debit card": [
+      "Card de debit",
+      "Un card de debit utilizează în mod normal fonduri dintr-un cont asociat, în loc să creeze un împrumut pe cardul de credit. Plata poate fi autorizată înainte de debitarea finală a contului."
+    ],
+    "Credit card": [
+      "Card de credit",
+      "Un card de credit permite împrumutul în limita convenită pentru plăți. O cumpărătură de 50 poate crește datoria restantă cu 50; dobânda depinde de condițiile de rambursare și de contract."
+    ],
+    "Payment authorization": [
+      "Autorizarea plății",
+      "Autorizarea verifică dacă o plată poate fi acceptată și poate bloca temporar o sumă. Nu reprezintă neapărat transferul final al banilor către comerciant."
+    ],
+    "Clearing": [
+      "Compensare (clearing)",
+      "Compensarea calculează și reconciliază obligațiile înainte de decontare. Dacă doi participanți își datorează reciproc 100 și 70, compensarea eligibilă poate lăsa o obligație de plată de 30."
+    ],
+    "Chargeback": [
+      "Contestarea unei plăți (chargeback)",
+      "Un chargeback inversează o plată cu cardul printr-o procedură de dispută conform regulilor rețelei. Diferă de rambursarea voluntară a comerciantului și nu este garantat pentru orice dispută."
+    ],
+    "Refund": [
+      "Rambursare (refund)",
+      "Rambursarea returnează integral sau parțial o plată anterioară. O rambursare de 20 dintr-o cumpărătură de 50 lasă o plată netă de 30, ignorând alte costuri."
+    ],
+    "IBAN": [
+      "IBAN",
+      "IBAN este un identificator standardizat al contului în sistemele bancare participante. Identifică un cont, nu parola sa; verifică datele destinatarului înaintea transferurilor."
+    ],
+    "SWIFT": [
+      "SWIFT",
+      "SWIFT oferă mesagerie securizată și standardizată între instituțiile financiare. Mesajele transmit instrucțiuni de plată; transferul propriu-zis se decontează prin conturile sau sistemele relevante."
+    ],
+    "SEPA": [
+      "SEPA",
+      "SEPA armonizează anumite plăți în euro între țările și instituțiile participante. Nu fiecare transfer internațional este SEPA; eligibilitatea depinde de schema aplicabilă."
+    ],
+    "Remittance": [
+      "Remitere de bani",
+      "O remitere înseamnă de obicei bani trimiși altei persoane, adesea în străinătate. Trimiterea a 100 cu un comision de 3 poate costa expeditorul 103, în funcție de modul de percepere a taxelor."
+    ],
+    "Payment gateway": [
+      "Portal de plăți (payment gateway)",
+      "Un portal de plăți direcționează informațiile de plată între comerciant și serviciile de plăți. Ajută la transmiterea solicitărilor de tranzacție, dar nu este neapărat instituția care păstrează fondurile."
+    ],
+    "Acquiring": [
+      "Serviciu de acceptare a cardurilor (acquiring)",
+      "Acquiring este serviciul pentru comercianți de acceptare a plăților cu cardul și procesare aferentă. Un magazin poate primi încasările din vânzări minus comisioanele contractuale după decontare."
+    ],
+    "Escrow": [
+      "Cont de garanție (escrow)",
+      "Escrow păstrează bani sau active până la îndeplinirea condițiilor de eliberare convenite. De exemplu, un intermediar poate elibera plata după livrarea documentată; condițiile și riscurile variază."
+    ],
+    "Payment reconciliation": [
+      "Reconcilierea plăților",
+      "Reconcilierea compară înregistrările plăților cu extrasele și facturile. Dacă înregistrările indică 100, iar banca creditează 97, diferența poate fi un comision sau o eroare care necesită investigare."
+    ],
+    "Fixed expenses": [
+      "Cheltuieli fixe",
+      "Cheltuielile fixe rămân relativ stabile într-o perioadă sau într-un interval de activitate ales. O chirie lunară de 400 poate fi fixă chiar dacă cheltuielile cu alimentele se modifică."
+    ],
+    "Variable expenses": [
+      "Cheltuieli variabile",
+      "Cheltuielile variabile se schimbă odată cu activitatea sau consumul. Plata a 2 per călătorie înseamnă costuri de transport de 20 pentru zece călătorii și 40 pentru douăzeci."
+    ],
+    "Disposable income": [
+      "Venit disponibil",
+      "Venitul disponibil este venitul rămas după impozitele directe aplicabile și deducerile similare, potrivit definiției utilizate. Venitul de 1.000 minus 150 lasă 850 pentru cheltuieli sau economii."
+    ],
+    "Savings rate": [
+      "Rată de economisire",
+      "Rata de economisire raportează economiile la un indicator definit al veniturilor. Economisirea a 100 dintr-un venit disponibil de 500 înseamnă o rată de 20%."
+    ],
+    "Sinking fund": [
+      "Fond pentru cheltuieli planificate",
+      "Un asemenea fond pune bani deoparte pentru o cheltuială viitoare cunoscută. O factură planificată de 240 peste douăsprezece luni poate fi finanțată economisind 20 lunar."
+    ],
+    "Cash reserve": [
+      "Rezervă de numerar",
+      "O rezervă de numerar constă în fonduri ușor accesibile păstrate pentru nevoi incerte. O firmă care păstrează 300 pentru eventuale dificultăți la plata salariilor constituie o rezervă, nu efectuează neapărat o investiție."
+    ],
+    "Debt consolidation": [
+      "Consolidarea datoriilor",
+      "Consolidarea reunește mai multe datorii într-un singur aranjament de finanțare. Mai puține plăți pot simplifica administrarea, dar costul total nou poate fi mai mare."
+    ],
+    "Loan term": [
+      "Durata creditului",
+      "Durata creditului este perioada convenită de rambursare. O durată mai lungă poate reduce fiecare rată, dar crește dobânda totală dacă celelalte condiții sunt similare."
+    ],
+    "Installment": [
+      "Rată de plată",
+      "O rată este o plată parțială programată pentru stingerea unei obligații. Șase rate de 50 acoperă 300 dacă nu există costuri suplimentare."
+    ],
+    "Arrears": [
+      "Restanțe",
+      "Restanțele sunt sume scadente, dar neachitate după data obligatorie. O plată omisă de 40 poate crea restanțe de 40 plus costurile aplicabile."
+    ],
+    "Debt service": [
+      "Serviciul datoriei",
+      "Serviciul datoriei reprezintă principalul și dobânda de plată într-o perioadă. Plata într-o lună a 80 din principal și a 20 dobândă generează un serviciu al datoriei de 100 înainte de alte comisioane."
+    ],
+    "Unemployment rate": [
+      "Rata șomajului",
+      "Rata șomajului este ponderea șomerilor în forța de muncă conform unei definiții statistice. Cu 5 șomeri și 95 de persoane ocupate, este 5%, nu 5% din întreaga populație."
+    ],
+    "Productivity": [
+      "Productivitate",
+      "Productivitatea raportează producția la resursele utilizate, precum orele lucrate. Producerea a 60 de unități în zece ore înseamnă șase unități pe oră, independent de prețul de vânzare."
+    ],
+    "Business cycle": [
+      "Ciclu economic",
+      "Un ciclu economic descrie perioade alternante de expansiune și contracție a activității economice. Fazele sale nu urmează un calendar fix sau o durată previzibilă."
+    ],
+    "Money supply": [
+      "Masă monetară",
+      "Masa monetară măsoară soldurile cu caracter monetar folosind agregate definite. Numerarul și depozitele bancare eligibile pot fi incluse; agregatele diferite acoperă instrumente diferite."
+    ],
+    "Quantitative tightening (QT)": [
+      "Înăsprire cantitativă (QT)",
+      "QT reduce activele deținute de banca centrală, de exemplu prin ajungerea titlurilor la scadență fără reinvestire integrală. Efectele asupra lichidității și dobânzilor depind de condiții."
+    ],
+    "Yield curve": [
+      "Curba randamentelor",
+      "O curbă a randamentelor compară randamentele datoriilor comparabile pe diverse scadențe. Un randament pe un an de 3% și pe zece ani de 4% ilustrează o pantă ascendentă în acele puncte."
+    ],
+    "Primary market": [
+      "Piața primară",
+      "Piața primară vinde investitorilor titluri nou emise. O companie care emite acțiuni noi poate încasa fondurile aferente; revânzarea ulterioară este o tranzacție separată."
+    ],
+    "Secondary market": [
+      "Piața secundară",
+      "Piața secundară tranzacționează titluri emise anterior între deținători. Cumpărarea unei acțiuni existente de la alt investitor nu finanțează de obicei direct emitentul."
+    ],
+    "Issuer": [
+      "Emitent",
+      "Un emitent creează titluri sau instrumente conform regulilor aplicabile. O companie care emite obligațiuni își asumă obligații contractuale față de deținători."
+    ],
+    "Broker": [
+      "Broker",
+      "Un broker intermediază tranzacții pentru clienți conform condițiilor sale de serviciu. Poate percepe comisioane sau primi altă remunerație; aranjamentele de executare și custodie variază."
+    ],
+    "Benchmark index": [
+      "Indice de referință",
+      "Un indice de referință urmărește un coș definit sau un segment de piață. Un portofoliu cu randament de 6%, când reperul său adecvat are 8%, a rămas în urmă cu două puncte procentuale."
+    ],
+    "Treasury bill": [
+      "Certificat de trezorerie",
+      "Un certificat de trezorerie este un instrument de datorie publică pe termen scurt, adesea vândut sub valoarea nominală. Cumpărarea cu 98 și încasarea a 100 la scadență produce un câștig de 2 înainte de costuri."
+    ],
+    "Convertible bond": [
+      "Obligațiune convertibilă",
+      "O obligațiune convertibilă poate fi schimbată în acțiuni specificate conform condițiilor sale. Valoarea depinde de perspectivele rambursării datoriei și drepturile de conversie."
+    ],
+    "Forward contract": [
+      "Contract la termen (forward)",
+      "Un forward stabilește astăzi o tranzacție sau decontare la o dată viitoare. Spre deosebire de contractele futures standardizate și tranzacționate la bursă, forwardurile sunt adesea negociate individual și expun părțile riscului de contraparte."
+    ],
+    "Swap contract": [
+      "Contract swap",
+      "Un swap schimbă fluxuri de numerar sau expuneri convenite între părți. Un swap pe rata dobânzii poate schimba plăți la rată fixă cu plăți la rată variabilă conform contractului."
+    ],
+    "Option premium": [
+      "Prima opțiunii",
+      "Prima este prețul plătit pentru o opțiune. Plata a 3 pe unitate pentru un call cu valoare intrinsecă de 5 la expirare oferă un rezultat net de 2 pe unitate înainte de comisioane."
+    ],
+    "Gross profit": [
+      "Profit brut",
+      "Profitul brut este diferența dintre venituri și costul relevant al vânzărilor. Venituri de 250 și costul vânzărilor de 150 dau un profit brut de 100 înainte de alte cheltuieli."
+    ],
+    "Operating profit": [
+      "Profit operațional",
+      "Profitul operațional măsoară rezultatele activităților de exploatare potrivit prezentării contabile aplicabile. Un profit brut de 100 minus cheltuieli operaționale de 60 dă 40 într-un exemplu simplificat."
+    ],
+    "Retained earnings": [
+      "Rezultat reportat",
+      "Rezultatul reportat acumulează profiturile recunoscute minus distribuțiile și ajustările relevante. Un profit de 50 cu dividende de 20 crește rezultatul reportat cu 30 înainte de alte modificări."
+    ],
+    "Inventory": [
+      "Stocuri",
+      "Stocurile includ bunuri sau materiale deținute pentru vânzare sau producție. Cumpărarea a zece articole la 5 creează un cost al stocurilor de 50 înainte de alte costuri eligibile sau ajustări de valoare."
+    ],
+    "Accrual accounting": [
+      "Contabilitate de angajamente",
+      "Contabilitatea de angajamente recunoaște evenimentele economice când sunt îndeplinite criteriile de recunoaștere, nu doar când se mișcă numerarul. Un serviciu prestat poate genera venituri înainte ca clientul să plătească."
+    ],
+    "Cash accounting": [
+      "Contabilitate de casă",
+      "Contabilitatea de casă înregistrează în general încasările și plățile când banii sunt transferați conform regulilor sale. Un client care plătește luna viitoare poate deplasa înregistrarea încasării în acea lună."
+    ],
+    "Contribution margin": [
+      "Marjă de contribuție",
+      "Marja de contribuție este diferența dintre veniturile din vânzări și costurile variabile. Vânzarea la 20 cu cost variabil de 12 lasă 8 pentru acoperirea costurilor fixe și obținerea profitului."
+    ],
+    "Markup": [
+      "Adaos comercial (markup)",
+      "Adaosul măsoară creșterea față de cost, de regulă ca procent din cost. Un cost de 80 și un preț de vânzare de 100 dau un adaos de 25%, dar o marjă brută de 20%."
+    ],
+    "Burn rate": [
+      "Rată de consum al numerarului (burn rate)",
+      "Rata netă de consum al numerarului arată cât de rapid scad rezervele de numerar. Dacă un startup cheltuiește 50 și încasează 20 lunar, consumul net simplificat este 30 pe lună."
+    ],
+    "Cash runway": [
+      "Perioada de acoperire cu numerar (runway)",
+      "Runway estimează cât timp ajunge numerarul disponibil la o rată presupusă de consum. Numerar de 300 și consum net lunar de 30 implică zece luni dacă condițiile rămân neschimbate."
+    ],
+    "Tick size": [
+      "Pas minim de preț (tick size)",
+      "Pasul minim este cea mai mică variație de preț admisă pe o platformă. La un pas de 0,05, cotațiile de 10,00 și 10,05 pot fi valide, dar 10,03 poate să nu fie."
+    ],
+    "Lot size": [
+      "Mărimea lotului",
+      "Mărimea lotului stabilește cantitatea de tranzacționare sau incrementul de cantitate permis. Un lot de 10 unități poate însemna că ordinele se plasează în multipli de 10 conform regulilor pieței."
+    ],
+    "Notional value": [
+      "Valoare noțională",
+      "Valoarea noțională măsoară expunerea subiacentă a unei poziții. Un contract pentru 20 de unități la prețul 50 are valoare noțională de 1.000, nu neapărat marja plătită."
+    ],
+    "Good-till-cancelled (GTC)": [
+      "Valabil până la anulare (GTC)",
+      "GTC menține un ordin activ până la executare, anulare sau expirarea definită de platformă. Eticheta nu garantează valabilitate nelimitată pe orice platformă."
+    ],
+    "Immediate-or-cancel (IOC)": [
+      "Executare imediată sau anulare (IOC)",
+      "IOC se execută imediat în măsura permisă și anulează cantitatea rămasă neexecutată. Dacă pot fi executate doar 30 din 50, cele 20 rămase se anulează conform regulilor tipice IOC."
+    ],
+    "Fill-or-kill (FOK)": [
+      "Executare integrală sau anulare (FOK)",
+      "FOK necesită executare imediată și integrală sau anulare. Un ordin de 50 cu doar 30 disponibile nu se va executa parțial conform regulilor tipice FOK."
+    ],
+    "Mark price": [
+      "Preț de referință (mark price)",
+      "Unele platforme de instrumente derivate folosesc un preț de referință calculat pentru rezultatele nerealizate sau lichidare. Acesta poate diferi de ultimul preț tranzacționat, în funcție de metodologia platformei."
+    ],
+    "Margin call": [
+      "Apel în marjă (margin call)",
+      "Un apel în marjă solicită garanții suplimentare sau reducerea expunerii după încălcarea unei cerințe. Unele platforme lichidează automat, fără a permite un interval de răspuns."
+    ],
+    "Doji": [
+      "Doji",
+      "Un doji are prețuri de deschidere și închidere egale sau foarte apropiate. Descrie indecizie sau echilibru într-un interval, nu un punct de întoarcere garantat."
+    ],
+    "Hammer candlestick": [
+      "Lumânare ciocan (hammer)",
+      "Forma de ciocan are un corp mic aproape de partea superioară și o umbră inferioară lungă, fiind discutată adesea după un declin. Descrie respingerea prețurilor într-o perioadă, nu dovada revenirii."
+    ],
+    "Engulfing pattern": [
+      "Tipar de înglobare (engulfing)",
+      "Un tipar de înglobare înseamnă de obicei că al doilea corp real acoperă corpul precedent în direcția opusă. Interpretarea tiparului depinde de context și nu oferă certitudine predictivă."
+    ],
+    "Momentum": [
+      "Impuls (momentum)",
+      "Impulsul descrie viteza sau intensitatea mișcării recente a prețului. O creștere de la 100 la 110 în cinci perioade are un impuls simplu de preț de 10 conform acestui indicator."
+    ],
+    "Stochastic oscillator": [
+      "Oscilator stocastic",
+      "Oscilatorul stocastic compară prețul de închidere cu intervalul recent dintre minim și maxim. O închidere de 90 în intervalul 50–100 dă %K brut de 80 conform formulei obișnuite."
+    ],
+    "False breakout": [
+      "Străpungere falsă",
+      "O străpungere falsă apare când prețul trece dincolo de un nivel, dar revine apoi în intervalul anterior. Trecerea peste 100 și revenirea la 98 o poate ilustra retrospectiv."
+    ],
+    "Market risk": [
+      "Risc de piață",
+      "Riscul de piață este expunerea la modificări ale prețurilor de piață, ratelor sau cursurilor de schimb. Un activ cu valoarea 100 care scade la 80 demonstrează o posibilă pierdere de piață de 20."
+    ],
+    "Credit risk": [
+      "Risc de credit",
+      "Riscul de credit este posibilitatea ca un împrumutat sau emitent să nu plătească obligațiile convenite. O obligațiune poate pierde valoare dacă se deteriorează capacitatea emitentului de rambursare."
+    ],
+    "Liquidity risk": [
+      "Risc de lichiditate",
+      "Riscul de lichiditate include dificultatea de a vinde un activ la prețuri rezonabile sau de a efectua plățile la scadență. O valoare aparentă de 100 nu ajută dacă nu există cumpărători când este necesar numerarul."
+    ],
+    "Operational risk": [
+      "Risc operațional",
+      "Riscul operațional decurge din procese, persoane sau sisteme care eșuează ori din evenimente externe. O întrerupere a sistemului de plăți poate cauza pierderi chiar dacă prețurile activelor sunt stabile."
+    ],
+    "Concentration risk": [
+      "Risc de concentrare",
+      "Riscul de concentrare este expunerea excesivă la un activ, emitent sau sursă comună de risc. Deținerea a cinci active dintr-o singură industrie poate lăsa o expunere comună considerabilă."
+    ],
+    "Scenario analysis": [
+      "Analiză pe scenarii",
+      "Analiza pe scenarii examinează rezultatele în diferite condiții ipotetice. Compararea scăderilor vânzărilor de 5%, 15% și 30% ajută la explorarea sensibilităților fără a prezice probabilitățile."
+    ],
+    "Stress testing": [
+      "Testare la stres",
+      "Testarea la stres examinează reziliența în ipoteze severe, dar plauzibile. Testarea unei scăderi mari a prețului și a plăților întârziate poate dezvălui vulnerabilități; nu acoperă toate evenimentele viitoare."
+    ],
+    "Total token supply": [
+      "Oferta totală de tokenuri",
+      "Oferta totală numără de regulă tokenurile emise minus arderile recunoscute. Dacă 1.000 au fost emise și 100 arse, oferta totală este 900 conform acestei definiții; unele pot rămâne blocate."
+    ],
+    "Initial coin offering (ICO)": [
+      "Ofertă inițială de monede (ICO)",
+      "O ICO distribuie tokenuri pentru a atrage resurse către un proiect. Drepturile tokenurilor, informațiile furnizate, tratamentul de reglementare și probabilitatea eșecului proiectului variază mult."
+    ],
+    "Utility token": [
+      "Token utilitar",
+      "Un token utilitar este de obicei conceput pentru a oferi acces la un serviciu sau o funcție. Eticheta singură nu stabilește clasificarea juridică, drepturile de răscumpărare sau stabilitatea prețului."
+    ],
+    "Tokenized asset": [
+      "Activ tokenizat",
+      "Tokenizarea reprezintă un activ sau un drept aferent prin tokenuri digitale. Un token legat de o proprietate nu transferă automat proprietatea juridică; documentația și drepturile executorii contează."
+    ],
+    "Real-world assets (RWA)": [
+      "Active din lumea reală (RWA)",
+      "În criptomonede, RWA desemnează active sau drepturi din afara blockchainului reprezentate sau utilizate în sistemele blockchain. Un token legat de o obligațiune depinde de aranjamentele juridice și de custodie din afara rețelei."
+    ],
+    "Digital signature": [
+      "Semnătură digitală",
+      "O semnătură criptografică permite altora verificarea autorizării și integrității mesajului utilizând o cheie publică. Modificarea unei tranzacții semnate îi invalidează de regulă semnătura; aceasta nu ascunde mesajul."
+    ],
+    "Merkle tree": [
+      "Arbore Merkle",
+      "Un arbore Merkle combină hashuri într-o rădăcină care fixează angajamentul față de un set de date. O dovadă de includere verifică o înregistrare cu un set mic de hashuri, fără descărcarea tuturor înregistrărilor."
+    ],
+    "Chain reorganization": [
+      "Reorganizarea lanțului",
+      "O reorganizare înlocuiește istoricul recent acceptat al lanțului cu alt istoric valid conform regulilor consensului. Tranzacțiile incluse anterior pot reveni în așteptare sau fi incluse în alt loc."
+    ],
+    "Account abstraction": [
+      "Abstractizarea conturilor",
+      "Abstractizarea conturilor permite autorizarea programabilă a tranzacțiilor în locul dependenței exclusive de o singură cheie. Un cont inteligent poate necesita aprobări multiple sau permite recuperarea conform codului."
+    ],
+    "Maximal extractable value (MEV)": [
+      "Valoare maximă extractibilă (MEV)",
+      "MEV desemnează valoarea care poate fi obținută prin decizii privind includerea și ordinea tranzacțiilor în blocuri. Aceste stimulente pot influența costurile de executare ale utilizatorilor și proiectarea rețelei."
+    ],
+    "EVM": [
+      "Mașina virtuală Ethereum (EVM)",
+      "EVM este mediul de execuție al bytecode-ului contractelor inteligente Ethereum. Nodurile procesează operațiunile conform regulilor comune pentru a conveni asupra modificărilor de stare."
+    ],
+    "Liquidity mining": [
+      "Minarea lichidității",
+      "Minarea lichidității recompensează furnizarea eligibilă de lichiditate prin stimulente, adesea tokenuri. Recompensele pot scădea în valoare și pot să nu acopere pierderile poziției subiacente."
+    ],
+    "Health factor": [
+      "Factor de sănătate al poziției",
+      "Unele protocoale de creditare calculează factorul de sănătate pe baza garanției ajustate și a datoriei. O valoare apropiată de pragul de lichidare al protocolului indică vulnerabilitate; formulele diferă."
+    ],
+    "Price impact": [
+      "Impact asupra prețului",
+      "Impactul asupra prețului este modificarea cotației disponibile cauzată de mărimea tranzacției în sine. Un schimb mai mare într-un fond cu lichiditate redusă poate produce un preț mediu mai nefavorabil chiar fără tranzacții externe."
+    ],
+    "Protocol treasury": [
+      "Trezoreria protocolului",
+      "Trezoreria unui protocol deține resurse destinate unor utilizări aprobate, precum dezvoltarea sau stimulentele. Deținerile ei nu pot fi neapărat distribuite proprietarilor de tokenuri."
+    ],
+    "Social engineering": [
+      "Inginerie socială",
+      "Ingineria socială manipulează oamenii pentru a-i determina să dezvăluie informații sau să aprobe acțiuni. O presupusă solicitare urgentă de asistență poate fi concepută pentru a ocoli verificările obișnuite."
+    ],
+    "Address poisoning": [
+      "Otrăvirea adreselor (address poisoning)",
+      "Otrăvirea adreselor urmărește să introducă o adresă înșelătoare în istoricul tranzacțiilor. Compararea adresei de destinație complete cu o adresă verificată independent ajută la evitarea transferurilor greșite."
+    ],
+    "Recovery scam": [
+      "Fraudă de recuperare",
+      "Fraudele de recuperare promit recuperarea activelor pierdute în schimbul taxelor sau informațiilor sensibile. O promisiune de recuperare garantată nu dovedește capacitatea de recuperare; nu divulga datele secrete ale portofelului."
+    ],
+    "Loss aversion": [
+      "Aversiune față de pierdere",
+      "Aversiunea față de pierdere descrie tendința de a resimți pierderile mai puternic decât câștigurile echivalente. Pierderea a 10 poate fi percepută ca mai dureroasă decât plăcerea câștigării a 10, afectând deciziile."
+    ],
+    "Confirmation bias": [
+      "Prejudecata de confirmare",
+      "Prejudecata de confirmare favorizează informațiile care susțin opiniile deja existente. O persoană poate observa prognozele pozitive despre un activ pe care îl deține și ignora dovezi contrare credibile."
+    ],
+    "Sunk cost fallacy": [
+      "Eroarea costurilor irecuperabile",
+      "Eroarea costurilor irecuperabile tratează cheltuielile anterioare nerecuperabile ca motiv de continuare. Banii deja cheltuiți nu pot fi recuperați doar cheltuind mai mult; costurile și beneficiile viitoare sunt separate."
     ]
   }
 }
