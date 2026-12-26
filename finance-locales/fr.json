@@ -961,6 +961,326 @@
     "Block explorer": [
       "Explorateur de blocs",
       "Un explorateur de blocs affiche des informations indexées du registre public. Un identifiant de transaction permet d'en consulter l'état, mais l'explorateur n'est pas lui-même une autorité de consensus."
+    ],
+    "Overcollateralization": [
+      "Surcollatéralisation",
+      "La surcollatéralisation signifie que la valeur des garanties dépasse la dette. Des garanties de 150 couvrant une dette de 100 donnent un ratio de garantie de 150 % ; une baisse des prix peut néanmoins déclencher une liquidation."
+    ],
+    "Loan-to-value (LTV)": [
+      "Ratio prêt-valeur (LTV)",
+      "Le LTV divise l'encours de dette par la valeur de la garantie. Une dette de 60 face à une garantie de 100 donne 60 % ; si la garantie tombe à 80, le LTV monte à 75 %."
+    ],
+    "Flash loan": [
+      "Prêt flash",
+      "Un prêt flash est un prêt protocolaire qui doit être remboursé au sein de la même transaction atomique, faute de quoi celle-ci est annulée conformément aux règles. Ce n'est pas un prêt conventionnel à long terme."
+    ],
+    "Liquid staking": [
+      "Staking liquide",
+      "Le staking liquide fournit généralement un jeton transférable représentant une créance liée aux actifs mis en jeu. Il introduit des risques supplémentaires de contrat, de rachat et de prix."
+    ],
+    "Multisig": [
+      "Multisignature (multisig)",
+      "Un dispositif multisignature requiert un nombre déterminé d'approbations pour autoriser les transactions. Une politique 2 sur 3 exige deux des trois signataires autorisés ; perdre trop de clés peut bloquer l'accès."
+    ],
+    "Proof of reserves": [
+      "Preuve de réserves",
+      "Une preuve de réserves peut attester certains actifs à une date donnée. Sans informations fiables sur les dettes et le contrôle, elle ne démontre pas à elle seule la solvabilité."
+    ],
+    "Ponzi scheme": [
+      "Système de Ponzi",
+      "Un système de Ponzi paie des rendements prétendus à partir de l'argent des nouveaux participants plutôt que de revenus authentiques et durables. Il s'effondre lorsque les nouveaux apports ne couvrent plus les paiements promis."
+    ],
+    "Wash trading": [
+      "Transactions fictives (wash trading)",
+      "Le wash trading crée une activité trompeuse sans changement réel du propriétaire bénéficiaire. Un volume déclaré élevé peut donc exagérer la demande réelle ; cette pratique peut enfreindre les règles de marché."
+    ],
+    "Earnings per share (EPS)": [
+      "Bénéfice par action (BPA)",
+      "Le BPA rapporte le résultat attribuable aux actionnaires ordinaires au nombre moyen pondéré d'actions. Un bénéfice de 200 pour 100 actions donne un BPA de base de 2."
+    ],
+    "Price-to-earnings (P/E)": [
+      "Ratio cours/bénéfice (PER ou P/E)",
+      "Le P/E divise le cours de l'action par le bénéfice par action. Un cours de 60 et un BPA annuel de 3 donnent 20 ; ce n'est pas un délai de récupération garanti."
+    ],
+    "Price-to-book (P/B)": [
+      "Ratio cours/valeur comptable (P/B)",
+      "Le P/B compare la valeur boursière des capitaux propres à leur valeur comptable. Une valeur de marché de 200 et des capitaux propres comptables de 100 donnent 2 ; les valeurs comptables peuvent différer des valeurs économiques."
+    ],
+    "Price-to-sales (P/S)": [
+      "Ratio cours/chiffre d'affaires (P/S)",
+      "Le P/S divise la capitalisation boursière par le chiffre d'affaires annuel. Une valeur de 300 pour un chiffre d'affaires de 150 donne 2 ; les ventes seules ne révèlent pas la rentabilité."
+    ],
+    "Enterprise value (EV)": [
+      "Valeur d'entreprise (VE)",
+      "Dans une formule simplifiée, la VE additionne la valeur de marché des capitaux propres et la dette, puis retranche la trésorerie. Avec 500 de capitaux propres, 100 de dette et 50 de trésorerie, elle vaut 550 ; les définitions complètes incluent d'autres droits."
+    ],
+    "EV/EBITDA": [
+      "Ratio VE/EBITDA",
+      "Ce multiple compare la valeur d'entreprise à l'EBITDA. Une VE de 600 et un EBITDA de 100 donnent 6 ; les écarts de dépenses d'investissement et d'endettement restent importants."
+    ],
+    "Return on equity (ROE)": [
+      "Rentabilité des capitaux propres (ROE)",
+      "Le ROE compare le bénéfice net aux capitaux propres moyens. Un bénéfice de 20 pour des capitaux propres moyens de 100 donne 20 % ; l'endettement peut influencer ce ratio."
+    ],
+    "Return on assets (ROA)": [
+      "Rentabilité des actifs (ROA)",
+      "Un calcul courant du ROA divise le résultat net par les actifs moyens. Un bénéfice de 10 sur des actifs de 200 donne 5 % ; les conventions de calcul peuvent différer."
+    ],
+    "Current ratio": [
+      "Ratio de liquidité générale",
+      "Diviser les actifs courants par les passifs courants mesure la couverture à court terme au bilan. Des actifs de 150 et des passifs de 100 donnent 1,5, sans prouver que les factures seront réglées à temps."
+    ],
+    "Quick ratio": [
+      "Ratio de liquidité réduite",
+      "Ce ratio compare les actifs courants facilement réalisables aux passifs courants, généralement sans les stocks. Des actifs disponibles de 80 face à des passifs de 100 donnent 0,8."
+    ],
+    "Debt-to-equity": [
+      "Ratio dette/capitaux propres",
+      "Ce ratio divise la dette définie par les capitaux propres. Une dette de 75 et des capitaux propres de 50 donnent 1,5 ; les définitions de dette diffèrent et des capitaux propres négatifs compliquent son interprétation."
+    ],
+    "Interest coverage": [
+      "Couverture des intérêts",
+      "Une méthode courante divise le résultat d'exploitation avant intérêts et impôts par les charges d'intérêt. Un EBIT de 80 et des intérêts de 20 donnent une couverture de 4 fois."
+    ],
+    "Discounted cash flow (DCF)": [
+      "Actualisation des flux de trésorerie (DCF)",
+      "Le DCF estime la valeur actuelle à partir des flux futurs et des taux d'actualisation. Recevoir 110 dans un an à un taux de 10 % donne une valeur actuelle de 100 ; les prévisions sont incertaines."
+    ],
+    "Net present value (NPV)": [
+      "Valeur actuelle nette (VAN)",
+      "La VAN soustrait la valeur actuelle des décaissements à celle des encaissements. Un investissement de 100 et des recettes actualisées de 120 donnent une VAN de 20 selon les hypothèses retenues."
+    ],
+    "Internal rate of return (IRR)": [
+      "Taux de rendement interne (TRI)",
+      "Le TRI est le taux d'actualisation pour lequel la VAN devient nulle. Payer 100 maintenant et recevoir 115 dans un an donne un TRI de 15 % ; les flux complexes peuvent avoir plusieurs solutions."
+    ],
+    "Payback period": [
+      "Délai de récupération",
+      "Le délai de récupération simple estime quand les encaissements nets cumulés couvrent le coût initial. Dépenser 120 et recevoir 30 chaque année donne quatre ans, en ignorant l'actualisation et les flux ultérieurs."
+    ],
+    "Book value": [
+      "Valeur comptable",
+      "La valeur comptable est la valeur inscrite selon les règles comptables. Un équipement acheté 500 avec 200 d'amortissements cumulés a une valeur comptable de 300 avant autres ajustements."
+    ],
+    "Goodwill": [
+      "Écart d'acquisition (goodwill)",
+      "Le goodwill peut apparaître lors de l'acquisition d'entreprises lorsque la contrepartie excède les actifs nets identifiables selon les règles comptables. Il peut ensuite faire l'objet d'une dépréciation ; ce n'est pas de la trésorerie."
+    ],
+    "Tax base": [
+      "Assiette fiscale",
+      "L'assiette fiscale est le montant ou la valeur auquel s'applique le calcul de l'impôt. Si l'assiette applicable vaut 500 et le taux uniforme 10 %, l'impôt vaut 50 avant ajustements."
+    ],
+    "Marginal tax rate": [
+      "Taux marginal d'imposition",
+      "Le taux marginal s'applique à une tranche supplémentaire de revenu imposable. Un taux marginal de 20 % ne signifie pas nécessairement que l'ensemble du revenu est imposé à 20 %."
+    ],
+    "Effective tax rate": [
+      "Taux effectif d'imposition",
+      "Le taux effectif rapporte l'impôt total à la base de revenu choisie. Un impôt de 150 pour un revenu de 1 000 correspond à 15 %, même si le taux marginal supérieur est plus élevé."
+    ],
+    "Progressive tax": [
+      "Impôt progressif",
+      "Un impôt progressif applique des taux croissants aux tranches supérieures de son assiette. Dans un système hypothétique, les premiers 100 à 10 % et les 100 suivants à 20 % produisent un impôt total de 30."
+    ],
+    "Tax deduction": [
+      "Déduction fiscale",
+      "Une déduction réduit généralement l'assiette imposable lorsqu'elle est autorisée. Une assiette de 500 moins une déduction éligible de 100 devient 400 ; l'éligibilité dépend de la juridiction."
+    ],
+    "Tax credit": [
+      "Crédit d'impôt",
+      "Dans certains systèmes un crédit d'impôt réduit directement l'impôt calculé. Un impôt de 80 moins un crédit éligible de 20 laisse 60, sous réserve des règles locales."
+    ],
+    "VAT": [
+      "Taxe sur la valeur ajoutée (TVA)",
+      "La TVA est une taxe sur la consommation généralement collectée aux étapes de production et distribution, avec déduction de taxe en amont pour les opérations éligibles. Au taux hypothétique de 20 %, un prix hors taxe de 100 devient 120."
+    ],
+    "Capital gain": [
+      "Plus-value",
+      "Une plus-value est l'augmentation réalisée ou mesurée de la valeur d'un actif par rapport à son coût de référence. Vendre à 130 après avoir acheté à 100 produit un gain de 30 avant ajustements ; les règles fiscales varient."
+    ],
+    "Withholding tax": [
+      "Retenue à la source",
+      "La retenue à la source est un montant conservé par le payeur pour l'impôt puis reversé selon les obligations. Un paiement brut de 100 avec une retenue de 10 donne 90 perçus ; l'impôt définitif peut différer."
+    ],
+    "Tax residency": [
+      "Résidence fiscale",
+      "La résidence fiscale détermine le statut fiscal d'une personne ou d'une entité au regard des lois et conventions applicables. La nationalité seule ne la détermine pas toujours ; la présence physique et d'autres liens peuvent compter."
+    ],
+    "Insurance premium": [
+      "Prime d'assurance",
+      "La prime est le prix payé pour la couverture d'assurance. Payer 20 par mois coûte 240 sur un an si le tarif reste fixe ; la couverture dépend des conditions du contrat."
+    ],
+    "Insurance deductible": [
+      "Franchise d'assurance",
+      "La franchise est le montant supporté par l'assuré avant l'indemnisation applicable. Pour un sinistre couvert de 500 et une franchise de 100, un contrat simple peut verser 400."
+    ],
+    "Coverage limit": [
+      "Plafond de garantie",
+      "Un plafond de garantie limite le paiement pour certaines pertes prévues au contrat. Un sinistre couvert de 1 500 avec une limite de 1 000 peut laisser au moins 500 non indemnisés."
+    ],
+    "Insurance exclusion": [
+      "Exclusion d'assurance",
+      "Une exclusion précise les circonstances ou pertes non couvertes par le contrat. Une exclusion des inondations peut, par exemple, laisser leurs dommages non indemnisés même si d'autres dégâts des eaux sont couverts."
+    ],
+    "Insurance claim": [
+      "Déclaration de sinistre",
+      "Une déclaration de sinistre demande une prestation prévue au contrat d'assurance après un événement couvert. Elle ouvre l'examen du dossier ; elle ne garantit pas son acceptation."
+    ],
+    "Underwriting": [
+      "Souscription et évaluation des risques",
+      "La souscription évalue le risque et détermine si et à quelles conditions une couverture ou un financement sera proposé. L'examen peut entraîner une prime ou limite différente, ou un refus."
+    ],
+    "Reinsurance": [
+      "Réassurance",
+      "La réassurance transfère une partie du risque d'un assureur à un autre assureur selon un contrat. Elle peut aider à répartir d'importantes pertes mais crée une exposition au réassureur."
+    ],
+    "Debit card": [
+      "Carte de débit",
+      "Une carte de débit utilise normalement les fonds d'un compte lié plutôt que de créer un crédit de carte. Un paiement peut être autorisé avant le débit définitif du compte."
+    ],
+    "Credit card": [
+      "Carte de crédit",
+      "Une carte de crédit permet d'emprunter pour des paiements dans une limite convenue. Un achat de 50 peut augmenter l'encours de dette de 50 ; les intérêts dépendent du remboursement et des conditions contractuelles."
+    ],
+    "Payment authorization": [
+      "Autorisation de paiement",
+      "L'autorisation vérifie si un paiement peut être accepté et peut bloquer temporairement une somme. Elle ne constitue pas nécessairement le transfert final des fonds vers le commerçant."
+    ],
+    "Clearing": [
+      "Compensation (clearing)",
+      "La compensation calcule et rapproche les obligations avant le règlement. Si deux participants se doivent respectivement 100 et 70, une compensation nette admissible peut laisser une obligation de paiement de 30."
+    ],
+    "Chargeback": [
+      "Rétrofacturation (chargeback)",
+      "La rétrofacturation annule un paiement par carte dans le cadre d'une contestation suivant les règles du réseau. Elle diffère d'un remboursement volontaire du commerçant et n'est pas garantie pour chaque litige."
+    ],
+    "Refund": [
+      "Remboursement",
+      "Un remboursement restitue tout ou partie d'un paiement antérieur. Un remboursement de 20 sur un achat de 50 laisse un paiement net de 30 hors autres frais."
+    ],
+    "IBAN": [
+      "IBAN",
+      "L'IBAN est un identifiant de compte standardisé utilisé dans les systèmes bancaires participants. Il identifie un compte, pas son mot de passe ; vérifier les coordonnées du destinataire avant les virements."
+    ],
+    "SWIFT": [
+      "SWIFT",
+      "SWIFT fournit une messagerie sécurisée et standardisée entre institutions financières. Les messages transmettent des instructions de paiement ; le transfert réel est réglé par les comptes ou systèmes concernés."
+    ],
+    "SEPA": [
+      "SEPA",
+      "SEPA harmonise certains paiements en euros entre les pays et institutions participants. Tout virement international n'est pas un virement SEPA ; son admissibilité dépend du dispositif."
+    ],
+    "Remittance": [
+      "Transfert d'argent",
+      "Un transfert d'argent désigne généralement l'envoi de fonds à une autre personne, souvent à l'étranger. Envoyer 100 avec des frais de 3 peut coûter 103 à l'expéditeur selon le mode de facturation."
+    ],
+    "Payment gateway": [
+      "Passerelle de paiement",
+      "Une passerelle achemine les informations de paiement entre un commerçant et les services de paiement. Elle aide à transmettre les demandes de transaction, mais n'est pas nécessairement l'établissement qui détient les fonds."
+    ],
+    "Acquiring": [
+      "Acquisition commerçant",
+      "L'acquisition est le service permettant au commerçant d'accepter et traiter les paiements par carte. Un magasin peut recevoir le produit de ses ventes diminué des frais contractuels après règlement."
+    ],
+    "Escrow": [
+      "Séquestre",
+      "Le séquestre conserve des fonds ou des actifs jusqu'à satisfaction des conditions de libération convenues. Un intermédiaire peut par exemple libérer le paiement après une livraison documentée ; les conditions et risques varient."
+    ],
+    "Payment reconciliation": [
+      "Rapprochement des paiements",
+      "Le rapprochement compare les écritures de paiement aux relevés et factures. Si les écritures indiquent 100 mais que la banque crédite 97, l'écart peut provenir de frais ou d'une erreur à examiner."
+    ],
+    "Fixed expenses": [
+      "Dépenses fixes",
+      "Les dépenses fixes restent relativement stables sur une période ou un niveau d'activité donnés. Un loyer mensuel de 400 peut rester fixe même si les dépenses alimentaires varient."
+    ],
+    "Variable expenses": [
+      "Dépenses variables",
+      "Les dépenses variables changent selon l'activité ou la consommation. Payer 2 par trajet entraîne un coût de transport de 20 pour dix trajets et de 40 pour vingt."
+    ],
+    "Disposable income": [
+      "Revenu disponible",
+      "Le revenu disponible est ce qui reste après les impôts directs applicables et déductions similaires selon la définition retenue. Un revenu de 1 000 moins 150 laisse 850 pour dépenser ou épargner."
+    ],
+    "Savings rate": [
+      "Taux d'épargne",
+      "Le taux d'épargne rapporte l'épargne à une mesure de revenu définie. Épargner 100 sur un revenu disponible de 500 donne un taux de 20 %."
+    ],
+    "Sinking fund": [
+      "Fonds de provisionnement",
+      "Un fonds de provisionnement met de l'argent de côté pour une dépense future connue. Une facture prévue de 240 dans douze mois peut être financée en épargnant 20 chaque mois."
+    ],
+    "Cash reserve": [
+      "Réserve de trésorerie",
+      "Une réserve de trésorerie est constituée de fonds facilement accessibles conservés pour des besoins incertains. Une entreprise gardant 300 pour faire face aux problèmes de paie détient une réserve, sans nécessairement réaliser un investissement."
+    ],
+    "Debt consolidation": [
+      "Regroupement de dettes",
+      "Le regroupement réunit plusieurs dettes en un seul financement. Un nombre réduit de versements peut simplifier la gestion, mais le nouveau coût total peut être plus élevé."
+    ],
+    "Loan term": [
+      "Durée d'emprunt",
+      "La durée d'emprunt est le délai de remboursement convenu. Une durée plus longue peut réduire chaque échéance tout en augmentant les intérêts totaux à conditions par ailleurs similaires."
+    ],
+    "Installment": [
+      "Versement échelonné",
+      "Un versement échelonné est un paiement partiel programmé au titre d'une obligation. Six versements de 50 couvrent 300 s'il n'y a pas de frais supplémentaires."
+    ],
+    "Arrears": [
+      "Arriérés",
+      "Les arriérés sont les sommes dues mais non payées après la date exigée. Un versement manqué de 40 peut créer des arriérés de 40 majorés des frais applicables."
+    ],
+    "Debt service": [
+      "Service de la dette",
+      "Le service de la dette comprend le principal et les intérêts exigibles sur une période. Payer 80 de principal et 20 d'intérêts sur un mois donne un service de la dette de 100 avant autres frais."
+    ],
+    "Unemployment rate": [
+      "Taux de chômage",
+      "Le taux de chômage est la part des chômeurs dans la population active suivant une définition statistique. Avec 5 chômeurs et 95 personnes en emploi, il est de 5 %, et non 5 % de la population totale."
+    ],
+    "Productivity": [
+      "Productivité",
+      "La productivité rapporte la production aux ressources utilisées, telles que les heures de travail. Produire 60 unités en dix heures donne six unités par heure, indépendamment du prix de vente."
+    ],
+    "Business cycle": [
+      "Cycle économique",
+      "Un cycle économique décrit l'alternance des périodes d'expansion et de contraction de l'activité. Ses phases ne suivent ni calendrier fixe ni durée prévisible."
+    ],
+    "Money supply": [
+      "Masse monétaire",
+      "La masse monétaire mesure les avoirs monétaires selon des agrégats définis. Les espèces et certains dépôts bancaires peuvent être inclus ; les différents agrégats couvrent des instruments différents."
+    ],
+    "Quantitative tightening (QT)": [
+      "Resserrement quantitatif (QT)",
+      "Le QT réduit les actifs détenus par une banque centrale, par exemple en laissant des titres arriver à échéance sans réinvestir intégralement. Ses effets sur la liquidité et les taux dépendent des conditions."
+    ],
+    "Yield curve": [
+      "Courbe des taux",
+      "Une courbe des taux compare les rendements de dettes comparables à différentes échéances. Un rendement de 3 % à un an et de 4 % à dix ans illustre une pente ascendante en ces points."
+    ],
+    "Primary market": [
+      "Marché primaire",
+      "Le marché primaire vend aux investisseurs des titres nouvellement émis. Une entreprise émettant de nouvelles actions peut en recevoir le produit ; leur revente ultérieure est une opération distincte."
+    ],
+    "Secondary market": [
+      "Marché secondaire",
+      "Le marché secondaire échange des titres précédemment émis entre détenteurs. Acheter une action existante à un autre investisseur ne finance généralement pas directement l'émetteur."
+    ],
+    "Issuer": [
+      "Émetteur",
+      "Un émetteur crée des titres ou instruments conformément aux règles applicables. Une entreprise qui émet des obligations assume des engagements contractuels envers leurs détenteurs."
+    ],
+    "Broker": [
+      "Courtier",
+      "Un courtier sert d'intermédiaire pour les transactions de clients selon ses conditions. Il peut percevoir des commissions ou d'autres rémunérations ; les modalités d'exécution et de conservation varient."
+    ],
+    "Benchmark index": [
+      "Indice de référence",
+      "Un indice de référence suit un panier ou un segment de marché défini. Un portefeuille rapportant 6 % lorsque son indice de référence approprié rapporte 8 % accuse un retard de deux points de pourcentage."
+    ],
+    "Treasury bill": [
+      "Bon du Trésor",
+      "Un bon du Trésor est un titre de dette publique à court terme, souvent vendu sous sa valeur nominale. Acheter à 98 et recevoir 100 à l'échéance rapporte 2 avant frais."
     ]
   }
 }
