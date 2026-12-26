@@ -1272,4 +1272,19 @@ function trackCryptoVisit(p,lesson){if(!cryptoBridge||!cryptoUid||!cryptoLoaded|
 </script>
 
 <script defer src="https://oleksandryurevych.github.io/sunlight-points/sun-presence.js?v=20261223-sun1"></script>
+<style id="sp-toolbar-center-v1">
+html body header .account-controls{--sp-control-height:34px;--sp-control-radius:7px;display:flex!important;float:none!important;width:100%!important;max-width:100%;justify-content:center!important;align-items:center;gap:7px!important;flex-wrap:wrap!important;margin:10px auto 4px!important;padding:5px 8px!important;min-width:0}
+html body header .account-controls>span:not([hidden]),html body header .account-controls>div:not([hidden]){padding:0!important;margin:0!important;gap:7px!important;min-height:0!important;align-items:center;justify-content:center!important;flex-wrap:wrap!important}
+html body header .account-controls :is(button,select,a[href]):not([hidden]):not([data-lp-vip-wallet]){
+box-sizing:border-box!important;min-height:var(--sp-control-height)!important;height:var(--sp-control-height)!important;border-radius:var(--sp-control-radius)!important;max-width:100%!important;min-width:0;align-items:center;justify-content:center;vertical-align:middle;white-space:nowrap!important;padding:0 10px!important;font:650 12px/1.2 system-ui,sans-serif!important;text-decoration:none!important;touch-action:manipulation
+}
+html body header .account-controls :is(button,select,a[href]):not([hidden]):not([data-lp-status]):not([data-lp-vip-wallet]){border:1px solid #b59550!important;background:linear-gradient(145deg,#2b3034,#191d28)!important;color:#f6e5bd!important;box-shadow:inset 0 1px 0 #ffe1a318,0 2px 5px #0003}
+html body header .account-controls #header-project-notices:not([hidden]),html.lp-signed-in body header .account-controls #lightpoint-login:not([hidden]){height:var(--sp-control-height)!important;min-height:var(--sp-control-height)!important;width:var(--sp-control-height)!important;min-width:var(--sp-control-height)!important;border-radius:var(--sp-control-radius)!important;padding:0!important}
+html.lp-signed-in body header .account-controls #lightpoint-login:not([hidden]){font-size:0!important}
+html body header .account-controls #sl-language-trigger:not(#lang):not(#lightpoint-login):not(#header-project-notices):not([hidden]){height:var(--sp-control-height)!important;min-height:var(--sp-control-height)!important;border-radius:var(--sp-control-radius)!important;padding:0 10px!important;font-size:12px!important}
+html body header .account-controls .sl-project-home:not([hidden]){margin:0!important;min-height:var(--sp-control-height)!important;height:var(--sp-control-height)!important;border-radius:var(--sp-control-radius)!important}
+html body header .account-controls :is(button,select,a[href]):not([hidden]):focus-visible{outline:2px solid #ffe2a0!important;outline-offset:2px}
+@media(hover:hover){html body header .account-controls :is(button,select,a[href]):not([hidden]):not(:disabled):hover{filter:brightness(1.13);box-shadow:0 0 10px #f5d27666}}
+@media(max-width:640px){html body header .account-controls{gap:5px!important;padding:5px!important}html body header .account-controls :is(button,select,a[href]):not([hidden]):not([data-lp-vip-wallet]){font-size:11px!important;padding:0 7px!important;flex-shrink:0}html body header .account-controls .sl-project-home:not([hidden]){font-size:11px!important}html.lp-signed-in body header .account-controls #lightpoint-login:not([hidden]){font-size:0!important}}
+</style>
 </html>
