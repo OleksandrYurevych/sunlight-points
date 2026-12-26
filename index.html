@@ -1366,6 +1366,12 @@ dialog{background:var(--sp-panel);color:var(--sp-text);border:1px solid var(--sp
 @media(max-width:900px){main{padding:16px 12px 76px}main section{padding:12px}.stat-card{padding:9px}#marketSection{padding:10px}}
 @media(max-width:600px){main{padding:10px 9px 76px}main>header{padding:6px 0}main .center-tab{min-height:46px;font-size:11px;padding:6px 2px!important}main .center-tab b{font-size:16px}#marketSection .stat-card{padding:9px}#marketSection .stat-card small{font-size:11px}#marketSection .stat-card strong{font-size:16px}#marketSection .market-wrap,#sunmarket-demo .sm-terminal{padding:5px}#marketSection .market-head{gap:8px}#marketSection .panel-note{padding:6px 9px}#guest-finance{padding:14px}#guest-finance h2,#guest-finance h3{font-size:17px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}button{transition:none}}
+/* Scoped dark treatment of Sun Flow data charts; data lines and values stay unchanged. */
+#pane-flow-sun .sf-accrual-chart{background:#181a20!important;color:#eaecef!important;border-color:#2b3139!important}
+#pane-flow-sun .sf-accrual-chart h5{color:#eaecef!important}
+#pane-flow-sun .sf-accrual-chart p{color:#9ca5b1!important}
+#pane-flow-sun .sf-accrual-chart svg line[stroke="#e2e6ea"]{stroke:#2b3139!important}
+#pane-flow-sun .sf-accrual-chart svg text[fill="#64717a"]{fill:#9ca5b1!important}
 </style>
 
 <style id="sl-center-bee-style">
@@ -1423,6 +1429,7 @@ const rand=(a,b)=>a+Math.random()*(b-a);
 // Only rubric navigation; never target order, wallet, trade or form controls.
 const primary='.center-tabs .center-tab';
 const secondary='.flow-sun-tabs button[data-flow-tab]';
+const flowCharts='#pane-flow-sun .sf-accrual-chart';
 const paused=()=>document.hidden||reduced.matches;
 const overlayOpen=()=>!!document.querySelector('dialog[open]');
 const clear=()=>{run++;clearTimeout(timer);cancelAnimationFrame(raf);bee.dataset.phase='idle'};
@@ -1453,15 +1460,80 @@ if(x+size*.55>v.left+v.w-3)x=r.left+r.width*.22;
 if(x-size*.55<v.left+3||x+size*.55>v.left+v.w-3||y-size*.94<v.top+3)return null;
 return {x,y,size};
 }
+// Accrual graphs are SVG data visualizations. Perch only in their empty side
+// margins; on narrow screens do a short fly-by when there is no safe perch.
+const clamp=(n,a,b)=>Math.min(b,Math.max(a,n));
+function chartMetrics(el){
+if(!el||!el.isConnected||el.closest('[hidden],[inert],[aria-hidden="true"]'))return null;
+const svg=el.querySelector('svg[role="img"]');if(!svg)return null;
+const cs=getComputedStyle(svg),r=svg.getBoundingClientRect(),v=viewport();
+if(cs.display==='none'||cs.visibility==='hidden'||Number(cs.opacity)===0||!r.width||!r.height)return null;
+const x0=Math.max(r.left,v.left+4),x1=Math.min(r.right,v.left+v.w-4);
+const y0=Math.max(r.top,v.top+4),y1=Math.min(r.bottom,v.top+v.h-4);
+if(x1-x0<38||y1-y0<32)return null;
+let contentLeft=r.left,contentRight=r.right;
+try{
+const box=svg.getBBox(),m=svg.getScreenCTM();
+if(m&&box.width>0&&box.height>0){
+const corners=[[box.x,box.y],[box.x+box.width,box.y],[box.x,box.y+box.height],[box.x+box.width,box.y+box.height]];
+const xs=corners.map(([x,y])=>m.a*x+m.c*y+m.e);
+contentLeft=Math.max(r.left,Math.min(...xs));contentRight=Math.min(r.right,Math.max(...xs));
+}
+}catch(_){}
+if(!Number.isFinite(contentLeft)||!Number.isFinite(contentRight)||contentRight<contentLeft){contentLeft=r.left;contentRight=r.right;}
+const desired=Math.min(56,Math.max(27,22+v.w*.027),Math.max(25,v.h*.10));
+return {el,r,v,x0,x1,y0,y1,contentLeft,contentRight,desired};
+}
+function chartSpot(m,spot){
+if(!m)return null;
+const {el,r,x0,x1,y0,y1,contentLeft,contentRight,desired}=m;
+const right=spot.startsWith('right'),flyby=spot.endsWith('flyby');
+let x,y,size;
+if(flyby){
+size=Math.min(desired,(x1-x0-4)/1.1,(y1-y0-4)/.94);
+if(size<22)return null;
+x=right?x1-size*.55-1:x0+size*.55+1;
+y=clamp(r.top+r.height*.48,y0+size*.94+2,y1-2);
+}else{
+const leftEdge=right?Math.max(x0,contentRight+3):x0;
+const rightEdge=right?x1:Math.min(x1,contentLeft-3);
+size=Math.min(desired,(rightEdge-leftEdge-4)/1.1,(y1-y0-4)/.94);
+if(size<22)return null;
+x=(leftEdge+rightEdge)/2;
+const fraction=spot.endsWith('upper')?.27:spot.endsWith('middle')?.55:.83;
+y=clamp(r.top+r.height*fraction,y0+size*.94+2,y1-2);
+}
+if(x-size*.55<x0||x+size*.55>x1||y-size*.94<y0||y>y1)return null;
+const hit=document.elementFromPoint(x,y-1);
+if(!hit||!(hit===el||el.contains(hit)))return null;
+return {x,y,size,flyby};
+}
+function chartCandidates(){
+const result=[];
+for(const el of document.querySelectorAll(flowCharts)){
+const m=chartMetrics(el);if(!m)continue;
+const spots=['left-upper','left-middle','left-lower','right-upper','right-middle','right-lower'];
+const safe=spots.map(spot=>({el,spot,chart:true,p:chartSpot(m,spot)})).filter(t=>t.p);
+if(safe.length)result.push(...safe.filter((t,i,a)=>!a.slice(0,i).some(q=>Math.abs(q.p.x-t.p.x)<4&&Math.abs(q.p.y-t.p.y)<16)));
+else for(const spot of ['left-flyby','right-flyby']){const p=chartSpot(m,spot);if(p)result.push({el,spot,chart:true,p});}
+}return result;
+}
+function targetPoint(t){return t.chart?chartSpot(chartMetrics(t.el),t.spot):point(t.el)}
 function pick(){
+const chart=chartCandidates();
+if(chart.length){
+const different=chart.filter(t=>!last||t.el!==last.el),other=chart.filter(t=>!last||t.el!==last.el||t.spot!==last.spot);
+const pool=different.length?different:other.length?other:chart;
+return pool[Math.floor(Math.random()*pool.length)];
+}
 const candidates=sel=>[...document.querySelectorAll(sel)].map(el=>({el,p:point(el)})).filter(x=>x.p);
 let available=candidates(primary);
 if(!available.length)available=candidates(secondary);
 if(!available.length)return null;
-const prev=available.findIndex(x=>x.el===last);
+const prev=available.findIndex(x=>x.el===last?.el);
 if(prev<0)return available[Math.floor(Math.random()*available.length)];
 const n=available.length,gap=i=>Math.min(Math.abs(i-prev),n-Math.abs(i-prev));
-const alternates=available.map((x,i)=>({...x,gap:gap(i)})).filter(x=>x.el!==last);
+const alternates=available.map((x,i)=>({...x,gap:gap(i)})).filter(x=>x.el!==last?.el);
 const preferred=alternates.filter(x=>x.gap===2||x.gap===3),other=alternates.filter(x=>x.gap>=2);
 const pool=preferred.length?preferred:other.length?other:alternates;
 return pool.length?pool[Math.floor(Math.random()*pool.length)]:null;
@@ -1493,25 +1565,25 @@ if(overlayOpen()){schedule(1800);return;}
 const target=pick();
 if(!target){schedule(rand(1900,3500));return}
 const token=++run;
-const p=target.p,v=viewport(),fromLeft=Math.random()<.5,side=fromLeft?1:-1;
+const p=target.p,v=viewport(),fromLeft=target.chart?target.spot.startsWith('right'):Math.random()<.5,side=fromLeft?1:-1;
 bee.style.setProperty('--bee-size',p.size.toFixed(1)+'px');
 const start={x:fromLeft?v.left-p.size-6:v.left+v.w+p.size+6,y:Math.max(v.top+p.size,p.y-rand(45,130)*Math.min(1,v.h/700)),size:p.size};
 place(start,side,0);
 // Keep the physical impression of flying speed consistent on small and wide screens.
-const flightTime=(a,b)=>Math.min(2350,Math.max(1150,Math.abs(a.x-b.x)*2.2+600));
+const flightTime=(a,b)=>target.chart?Math.min(1750,Math.max(850,Math.abs(a.x-b.x)*1.65+430)):Math.min(2350,Math.max(1150,Math.abs(a.x-b.x)*2.2+600));
 arc(start,p,side,flightTime(start,p),()=>{
 if(token!==run||paused())return;
-const fresh=point(target.el);if(!fresh){clear();schedule(1500);return}
-last=target.el;
+const fresh=targetPoint(target);if(!fresh){clear();schedule(target.chart?650:1500);return}
+last=target;
 bee.style.setProperty('--bee-size',fresh.size.toFixed(1)+'px');
-place(fresh,side,0);bee.dataset.phase='landed';
+place(fresh,side,0);bee.dataset.phase=fresh.flyby?'flight':'landed';
 timer=setTimeout(()=>{
 if(token!==run||paused())return;
 if(overlayOpen()){clear();schedule(1800);return;}
-const rest=point(target.el);if(!rest){clear();schedule(1800);return}
-const vv=viewport(),right=Math.random()<.5,exit={x:right?vv.left+vv.w+rest.size+6:vv.left-rest.size-6,y:Math.max(vv.top+rest.size,rest.y-rand(75,150)*Math.min(1,vv.h/700)),size:rest.size};
-arc(rest,exit,right?1:-1,flightTime(rest,exit),()=>{if(token!==run)return;bee.dataset.phase='idle';schedule(rand(3000,6500))},token,true);
-},rand(2200,3500));
+const rest=targetPoint(target);if(!rest){clear();schedule(target.chart?650:1800);return}
+const vv=viewport(),right=target.chart?!target.spot.startsWith('right'):Math.random()<.5,exit={x:right?vv.left+vv.w+rest.size+6:vv.left-rest.size-6,y:Math.max(vv.top+rest.size,rest.y-rand(75,150)*Math.min(1,vv.h/700)),size:rest.size};
+arc(rest,exit,right?1:-1,flightTime(rest,exit),()=>{if(token!==run)return;bee.dataset.phase='idle';schedule(target.chart?rand(650,1400):rand(3000,6500))},token,true);
+},fresh.flyby?60:target.chart?rand(950,1750):rand(2200,3500));
 },token);
 }
 function restart(){clear();clearTimeout(scrollTimer);if(!paused())schedule(1200)}
