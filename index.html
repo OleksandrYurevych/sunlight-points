@@ -1432,7 +1432,7 @@ const secondary='.flow-sun-tabs button[data-flow-tab]';
 const flowCharts='#pane-flow-sun .sf-accrual-chart';
 const paused=()=>document.hidden||reduced.matches;
 const overlayOpen=()=>!!document.querySelector('dialog[open]');
-const clear=()=>{run++;clearTimeout(timer);cancelAnimationFrame(raf);bee.dataset.phase='idle'};
+const clear=()=>{run++;clearTimeout(timer);cancelAnimationFrame(raf);cancelAnimationFrame(landFrame);landFrame=0;landedTarget=null;pose=null;poseView=null;bee.dataset.phase='idle'};
 function schedule(ms){clearTimeout(timer);if(!paused())timer=setTimeout(fly,ms)}
 // The visual viewport also responds to orientation changes and mobile zoom.
 function viewport(){
@@ -1538,56 +1538,137 @@ const preferred=alternates.filter(x=>x.gap===2||x.gap===3),other=alternates.filt
 const pool=preferred.length?preferred:other.length?other:alternates;
 return pool.length?pool[Math.floor(Math.random()*pool.length)]:null;
 }
-function place(p,facing,tilt){bee.style.transform='translate3d('+p.x.toFixed(1)+'px,'+p.y.toFixed(1)+'px,0)';bee.style.setProperty('--bee-facing',facing);bee.style.setProperty('--bee-tilt',tilt.toFixed(1)+'deg')}
+const getTargetPoint=targetPoint;
+const rememberTarget=t=>{last=t};
+
+// Track the bee in visual-viewport coordinates. Scroll is not a reason to
+// reset animation or opacity; only motion preference/page visibility pauses it.
+let pose=null,poseView=null,landedTarget=null,landFrame=0,viewEpoch=0,scrollAt=-1e9;
+const nowMs=()=>performance.now();
+const overlayOpenFn=()=>!!document.querySelector('dialog[open]');
+const bound=(x,a,b)=>Math.min(Math.max(x,a),Math.max(a,b));
+function sameView(a,b){return !!a&&!!b&&a.left===b.left&&a.top===b.top&&a.w===b.w&&a.h===b.h}
+function remap(p,a,b){
+if(!a||sameView(a,b))return {...p};
+return {...p,x:b.left+(p.x-a.left)*b.w/Math.max(1,a.w),y:b.top+(p.y-a.top)*b.h/Math.max(1,a.h)};
+}
+function place(p,facing,tilt){
+const size=Number.isFinite(p.size)?p.size:(pose?.size||48);
+pose={x:p.x,y:p.y,size,facing,tilt};poseView=viewport();
+bee.style.setProperty('--bee-size',size.toFixed(1)+'px');
+bee.style.transform='translate3d('+p.x.toFixed(1)+'px,'+p.y.toFixed(1)+'px,0)';
+bee.style.setProperty('--bee-facing',facing);bee.style.setProperty('--bee-tilt',tilt.toFixed(1)+'deg');
+}
+function patrolPoint(v=viewport(),from=pose){
+const size=Math.min(58,Math.max(25,28+v.w*.022),Math.max(20,v.h*.11),Math.max(20,v.w*.18));
+const margin=size*.60+7,goRight=!from?Math.random()<.5:from.x<v.left+v.w*.5;
+const x=goRight?v.left+v.w-margin:v.left+margin;
+const y=bound(v.top+v.h*rand(.28,.70),v.top+size*.96+5,v.top+v.h-7);
+return {x,y,size};
+}
 function cubic(a,b,c,d,t){const u=1-t;return u*u*u*a+3*u*u*t*b+3*u*t*t*c+t*t*t*d}
-function arc(start,end,side,duration,done,token,depart=false){
-const v=viewport(),scale=Math.min(1.15,Math.max(.55,v.w/900),Math.max(.5,v.h/650));
-const ceiling=v.top+Math.max(24,Math.min(start.size||end.size||48,82)*.95);
-const c1={x:start.x+(end.x-start.x)*.32,y:Math.max(ceiling,start.y-rand(48,110)*scale)};
-const c2={x:start.x+(end.x-start.x)*.78,y:Math.max(ceiling,end.y-rand(36,90)*scale)};
-let t0;
-bee.dataset.phase='flight';
+function arc(start,end,side,duration,done,token,depart=false,resolve=null){
+let a={...start},b={...end},v=viewport(),t0=null,ms=duration,nextProbe=0,controls=null;
+const bend=()=>{
+const scale=Math.min(1.15,Math.max(.55,v.w/900),Math.max(.5,v.h/650));
+const ceiling=v.top+Math.max(20,Math.min(a.size||b.size||48,82)*.95);
+return {scale,
+c1:{x:a.x+(b.x-a.x)*.32,y:Math.max(ceiling,a.y-rand(48,110)*scale)},
+c2:{x:a.x+(b.x-a.x)*.78,y:Math.max(ceiling,b.y-rand(36,90)*scale)}};
+};
+controls=bend();bee.dataset.phase='flight';
 function frame(now){
 if(token!==run||paused())return;
-if(overlayOpen()){clear();schedule(1800);return;}
-if(t0===undefined)t0=now;
-const t=Math.min(1,(now-t0)/duration),q=t*t*(3-2*t);
+if(overlayOpenFn()){clear();schedule(1800);return;}
+if(t0===null)t0=now;
+const vv=viewport(),changed=!sameView(v,vv);
+if(changed||now>=nextProbe){
+nextProbe=now+120;
+const live=resolve?resolve():b;
+if(live&&(changed||Math.abs(live.x-b.x)>5||Math.abs(live.y-b.y)>5||Math.abs((live.size||48)-(b.size||48))>3)){
+const current=pose?remap(pose,poseView,vv):remap(a,v,vv);
+// Start a new curve from the last rendered position, never from an edge.
+a={...current};b={...live};v=vv;t0=now;
+ms=Math.min(1450,Math.max(380,Math.hypot(b.x-a.x,b.y-a.y)*1.7+300));
+controls=bend();
+}else if(changed){v=vv;controls=bend();}
+}
+const t=Math.min(1,(now-t0)/ms),q=t*t*(3-2*t),{scale,c1,c2}=controls;
 const bob=Math.sin(t*Math.PI*5)*Math.sin(t*Math.PI)*8*scale;
-const p={x:cubic(start.x,c1.x,c2.x,end.x,q),y:cubic(start.y,c1.y,c2.y,end.y,q)+bob};
+const size=(a.size||b.size||48)+((b.size||a.size||48)-(a.size||b.size||48))*q;
+const p={x:cubic(a.x,c1.x,c2.x,b.x,q),y:cubic(a.y,c1.y,c2.y,b.y,q)+bob,size};
 place(p,side,Math.sin(t*Math.PI)*(depart?-13:12)+Math.sin(t*Math.PI*5)*3);
 if(t<1)raf=requestAnimationFrame(frame);else done();
 }
 raf=requestAnimationFrame(frame);
 }
-function fly(){
+function fly(from=null){
 if(paused())return;
-if(overlayOpen()){schedule(1800);return;}
-const target=pick();
-if(!target){schedule(rand(1900,3500));return}
-const token=++run;
-const p=target.p,v=viewport(),fromLeft=target.chart?target.spot.startsWith('right'):Math.random()<.5,side=fromLeft?1:-1;
-bee.style.setProperty('--bee-size',p.size.toFixed(1)+'px');
-const start={x:fromLeft?v.left-p.size-6:v.left+v.w+p.size+6,y:Math.max(v.top+p.size,p.y-rand(45,130)*Math.min(1,v.h/700)),size:p.size};
+if(overlayOpenFn()){clear();schedule(1800);return;}
+let target=pick();
+if(!target){
+if(!from){schedule(rand(1900,3500));return}
+target={patrol:true,p:patrolPoint(viewport(),from),view:viewport()};
+}
+clearTimeout(timer);cancelAnimationFrame(landFrame);landFrame=0;landedTarget=null;
+const token=++run,initial=target.p,v=viewport();
+const fromLeft=from?from.x<initial.x:target.chart?target.spot.startsWith('right'):Math.random()<.5,side=fromLeft?1:-1;
+const start=from?remap(from,poseView,v):{x:fromLeft?v.left-initial.size-6:v.left+v.w+initial.size+6,y:Math.max(v.top+initial.size,initial.y-rand(45,130)*Math.min(1,v.h/700)),size:initial.size};
 place(start,side,0);
-// Keep the physical impression of flying speed consistent on small and wide screens.
-const flightTime=(a,b)=>target.chart?Math.min(1750,Math.max(850,Math.abs(a.x-b.x)*1.65+430)):Math.min(2350,Math.max(1150,Math.abs(a.x-b.x)*2.2+600));
-arc(start,p,side,flightTime(start,p),()=>{
+const flightTime=(a,b)=>target.chart?Math.min(1750,Math.max(850,Math.abs(a.x-b.x)*1.65+430)):target.patrol?Math.min(2500,Math.max(1250,Math.hypot(a.x-b.x,a.y-b.y)*2+650)):Math.min(2350,Math.max(1150,Math.abs(a.x-b.x)*2.2+600));
+function destination(){
+if(target.patrol){
+const next=pick();if(next){target=next;return target.p}
+const vv=viewport();if(!sameView(target.view,vv)){target.p=patrolPoint(vv,pose);target.view=vv}
+return target.p;
+}
+const next=getTargetPoint(target);if(next)return next;
+target=pick()||{patrol:true,p:patrolPoint(viewport(),pose),view:viewport()};return target.p;
+}
+arc(start,initial,side,flightTime(start,initial),()=>{
 if(token!==run||paused())return;
-const fresh=targetPoint(target);if(!fresh){clear();schedule(target.chart?650:1500);return}
-last=target;
-bee.style.setProperty('--bee-size',fresh.size.toFixed(1)+'px');
-place(fresh,side,0);bee.dataset.phase=fresh.flyby?'flight':'landed';
+if(target.patrol){timer=setTimeout(()=>{if(token===run&&!paused())fly(pose)},110);return;}
+const fresh=getTargetPoint(target);if(!fresh){fly(pose);return;}
+rememberTarget(target);place(fresh,side,0);
+bee.dataset.phase=fresh.flyby?'flight':'landed';
+if(!fresh.flyby)landedTarget=target;
 timer=setTimeout(()=>{
 if(token!==run||paused())return;
-if(overlayOpen()){clear();schedule(1800);return;}
-const rest=targetPoint(target);if(!rest){clear();schedule(target.chart?650:1800);return}
-const vv=viewport(),right=target.chart?!target.spot.startsWith('right'):Math.random()<.5,exit={x:right?vv.left+vv.w+rest.size+6:vv.left-rest.size-6,y:Math.max(vv.top+rest.size,rest.y-rand(75,150)*Math.min(1,vv.h/700)),size:rest.size};
-arc(rest,exit,right?1:-1,flightTime(rest,exit),()=>{if(token!==run)return;bee.dataset.phase='idle';schedule(target.chart?rand(650,1400):rand(3000,6500))},token,true);
+if(overlayOpenFn()){clear();schedule(1800);return;}
+landedTarget=null;cancelAnimationFrame(landFrame);landFrame=0;
+const rest=getTargetPoint(target);if(!rest){fly(pose);return;}
+const vv=viewport(),right=target.chart?!target.spot.startsWith('right'):Math.random()<.5;
+const departEpoch=viewEpoch;let stay=nowMs()-scrollAt<420,patrol=null,patrolView=null;
+function exitPoint(){
+const q=viewport();
+if(stay||viewEpoch!==departEpoch){
+stay=true;if(!patrol||!sameView(patrolView,q)){patrol=patrolPoint(q,pose);patrolView=q;}
+return patrol;
+}
+return {x:right?q.left+q.w+rest.size+6:q.left-rest.size-6,y:Math.max(q.top+rest.size,rest.y-(target.chart?75:105)),size:rest.size};
+}
+const exit=exitPoint();
+arc(pose||rest,exit,right?1:-1,flightTime(rest,exit),()=>{
+if(token!==run)return;
+if(stay){fly(pose);return}
+bee.dataset.phase='idle';pose=null;poseView=null;schedule(target.chart?rand(650,1400):rand(3000,6500));
+},token,true,exitPoint);
 },fresh.flyby?60:target.chart?rand(950,1750):rand(2200,3500));
-},token);
+},token,false,destination);
 }
 function restart(){clear();clearTimeout(scrollTimer);if(!paused())schedule(1200)}
-function onViewportChange(){clear();clearTimeout(scrollTimer);if(!paused())scrollTimer=setTimeout(()=>schedule(750),150)}
+function onViewportChange(){
+viewEpoch++;scrollAt=nowMs();
+if(paused()||!landedTarget||bee.dataset.phase!=='landed'||landFrame)return;
+landFrame=requestAnimationFrame(()=>{
+landFrame=0;
+if(paused()||!landedTarget||bee.dataset.phase!=='landed')return;
+const fresh=getTargetPoint(landedTarget);
+if(fresh&&!fresh.flyby){place(fresh,pose?.facing||1,0);return;}
+clearTimeout(timer);
+fly(pose||patrolPoint());
+});
+}
 document.addEventListener('visibilitychange',restart);
 reduced.addEventListener?.('change',restart);
 window.addEventListener('scroll',onViewportChange,{passive:true});
