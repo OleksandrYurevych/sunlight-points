@@ -641,6 +641,326 @@
     "Real GDP": [
       "PIB réel",
       "Le PIB réel corrige la mesure de la production des variations de prix. Si la production croît de 3 % après neutralisation des effets des prix, la croissance du PIB réel est d'environ 3 %."
+    ],
+    "Consumer price index (CPI)": [
+      "Indice des prix à la consommation (IPC)",
+      "L'IPC suit les variations du prix d'un panier représentatif de consommation. Passer de 100 à 105 signifie une hausse de 5 % de cet indice, pas forcément des dépenses de chaque foyer."
+    ],
+    "Producer price index (PPI)": [
+      "Indice des prix à la production (IPP)",
+      "L'IPP mesure les variations des prix perçus par les producteurs selon une méthodologie statistique. La hausse des prix en usine peut affecter ultérieurement les prix à la consommation, mais sa transmission n'est pas automatique."
+    ],
+    "Recession": [
+      "Récession",
+      "Une récession est un recul large et significatif de l'activité économique sur une période. Deux trimestres de baisse du PIB réel constituent une formule courante, non une définition officielle universelle."
+    ],
+    "Stagflation": [
+      "Stagflation",
+      "La stagflation conjugue faiblesse de l'activité économique et forte inflation. Les prix peuvent monter pendant que la production stagne et que la situation de l'emploi se détériore."
+    ],
+    "Disinflation": [
+      "Désinflation",
+      "La désinflation signifie que le taux d'inflation diminue alors que les prix peuvent encore augmenter. Passer de 8 % à 3 % d'inflation ralentit la hausse des prix, sans les faire baisser."
+    ],
+    "Central bank": [
+      "Banque centrale",
+      "Une banque centrale gère des fonctions monétaires telles que les taux directeurs et les infrastructures de règlement. Son mandat peut inclure la stabilité des prix ; elle n'est pas une banque de détail ordinaire."
+    ],
+    "Policy rate": [
+      "Taux directeur",
+      "Le taux directeur est un instrument de taux d'intérêt de la banque centrale. Le relever peut durcir les conditions de financement, mais les taux de crédit de détail ne varient pas nécessairement du même montant."
+    ],
+    "Monetary policy": [
+      "Politique monétaire",
+      "La politique monétaire utilise les instruments de la banque centrale pour influencer le financement et l'économie. Les changements de taux peuvent agir avec retard sur les emprunts, la demande et l'inflation."
+    ],
+    "Fiscal policy": [
+      "Politique budgétaire",
+      "La politique budgétaire concerne les dépenses publiques et la fiscalité. Accroître l'investissement public peut modifier la demande ; le financement et les effets à long terme comptent également."
+    ],
+    "Budget deficit": [
+      "Déficit budgétaire",
+      "Le déficit budgétaire public survient lorsque les dépenses dépassent les recettes sur une période. Des dépenses de 120 et recettes de 100 donnent un déficit de 20, distinct de la dette totale."
+    ],
+    "Public debt": [
+      "Dette publique",
+      "La dette publique est l'encours des emprunts des administrations selon la définition retenue. C'est un stock d'obligations, alors que le déficit budgétaire est un flux dans le temps."
+    ],
+    "Quantitative easing (QE)": [
+      "Assouplissement quantitatif (QE)",
+      "Le QE implique généralement des achats d'actifs par la banque centrale pour assouplir les conditions financières. Ils peuvent faire baisser les rendements à long terme, mais leur effet économique varie."
+    ],
+    "Currency depreciation": [
+      "Dépréciation monétaire",
+      "La dépréciation est la baisse de la valeur d'une monnaie par rapport à une autre. Si un A achète 0,8 B au lieu d'un B, A s'est déprécié de 20 % face à B."
+    ],
+    "Trade balance": [
+      "Balance commerciale",
+      "La balance commerciale correspond aux exportations moins les importations selon une mesure donnée. Des exportations de 80 et importations de 100 produisent un déficit de 20."
+    ],
+    "Stock": [
+      "Action",
+      "Une action représente une participation dans une entreprise. Son détenteur peut percevoir des dividendes ou disposer de droits de vote selon les conditions de l'action, mais son prix et les distributions restent incertains."
+    ],
+    "Bond": [
+      "Obligation",
+      "Une obligation est un titre de dette assorti de modalités de paiement définies. Une obligation de valeur nominale de 1 000 portant 5 % d'intérêt annuel promet 50 par an selon ses conditions, sous réserve du risque de défaut de l'émetteur."
+    ],
+    "Coupon": [
+      "Coupon",
+      "Un coupon est un paiement d'intérêt prévu par les conditions d'une obligation. Un coupon annuel fixe de 4 % sur un nominal de 1 000 représente 40 par an, indépendamment du prix de marché."
+    ],
+    "Maturity": [
+      "Échéance",
+      "L'échéance est la date de fin prévue d'un titre de dette. Une obligation à cinq ans prévoit généralement le remboursement du principal à cette date, sauf modification des conditions ou défaut."
+    ],
+    "Face value": [
+      "Valeur nominale",
+      "La valeur nominale désigne le principal inscrit sur un titre de dette. Une obligation de nominal 100 peut être négociée à 95 ou 105 tout en conservant un principal contractuel de 100."
+    ],
+    "Yield to maturity (YTM)": [
+      "Rendement actuariel (YTM)",
+      "Le YTM est le taux d'actualisation qui égalise le prix de l'obligation et ses flux de trésorerie futurs promis. C'est une estimation sous hypothèses, pas un rendement réalisé garanti."
+    ],
+    "Modified duration": [
+      "Duration modifiée",
+      "La duration modifiée estime la sensibilité du prix d'une obligation au rendement. Une duration de 4 implique une baisse de prix approximative de 4 % si le rendement augmente d'un point de pourcentage, toutes choses égales par ailleurs."
+    ],
+    "Dividend": [
+      "Dividende",
+      "Un dividende distribue de la valeur aux actionnaires lorsqu'il est déclaré selon les règles de l'entreprise. Un dividende de 2 par action sur 10 actions donne 20 avant impôts ; les versements futurs peuvent changer."
+    ],
+    "Dividend yield": [
+      "Rendement du dividende",
+      "Le rendement du dividende compare les dividendes annuels par action au cours actuel de l'action. Des dividendes de 3 pour un cours de 60 donnent 5 % ; un rendement élevé peut refléter une baisse du cours."
+    ],
+    "ETF": [
+      "Fonds négocié en bourse (ETF)",
+      "Un ETF regroupe des actifs et ses parts sont négociées en bourse. Il peut suivre un indice ou appliquer une stratégie active ; les frais, les prix de marché et les risques sous-jacents diffèrent."
+    ],
+    "Mutual fund": [
+      "Fonds commun de placement",
+      "Un fonds commun réunit l'argent d'investisseurs dans un portefeuille géré selon les règles du fonds. Les investisseurs détiennent des parts du fonds et non directement chacun des titres sous-jacents."
+    ],
+    "Index fund": [
+      "Fonds indiciel",
+      "Un fonds indiciel cherche à reproduire la performance d'un indice de référence avant frais. Les écarts de suivi et les frais peuvent faire diverger son résultat de celui de l'indice."
+    ],
+    "Expense ratio": [
+      "Ratio de frais",
+      "Le ratio de frais rapporte les charges d'exploitation annuelles d'un fonds à ses actifs. Un ratio de 0,5 % correspond à environ 5 par an pour 1 000 d'actifs moyens, hors autres coûts."
+    ],
+    "NAV": [
+      "Valeur liquidative (VL / NAV)",
+      "La valeur liquidative par part est égale aux actifs diminués des passifs, puis divisés par les parts en circulation. Des actifs nets de 1 000 répartis en 100 parts donnent une valeur liquidative de 10."
+    ],
+    "IPO": [
+      "Introduction en bourse (IPO)",
+      "Une IPO est la première offre publique d'actions d'une entreprise. Le prix d'offre ne garantit pas le cours de marché après le début de la cotation."
+    ],
+    "Stock split": [
+      "Fractionnement d'actions",
+      "Un fractionnement modifie le nombre d'actions et ajuste le cours de référence proportionnellement. Dans un fractionnement de 2 pour 1, 10 actions à 100 deviennent 20 à environ 50 avant les mouvements du marché."
+    ],
+    "Share buyback": [
+      "Rachat d'actions",
+      "Un rachat intervient lorsqu'une entreprise acquiert ses propres actions. Le nombre de titres en circulation peut diminuer, mais l'effet sur la valeur pour les actionnaires dépend du prix et du financement."
+    ],
+    "Commodity": [
+      "Matière première",
+      "Une matière première est un bien physique largement standardisé tel que le blé ou le cuivre. Les prix dépendent de l'offre, de la demande, des stocks et des conditions de livraison."
+    ],
+    "REIT": [
+      "Société d'investissement immobilier (REIT)",
+      "Un REIT est une entité investissant dans l'immobilier ou son financement selon les règles d'une juridiction. Ses actions peuvent fluctuer même si elle possède des biens physiques."
+    ],
+    "Option": [
+      "Option",
+      "Une option confère à son acheteur un droit contractuel, et non une obligation, de négocier suivant des modalités définies. L'acheteur paie une prime ; les vendeurs peuvent subir d'importantes pertes."
+    ],
+    "Call option": [
+      "Option d'achat (call)",
+      "Une option d'achat donne le droit d'acheter un actif sous-jacent à un prix d'exercice précis selon le contrat. Un prix d'exercice de 100 et un sous-jacent à 120 à l'échéance donnent une valeur intrinsèque de 20 avant prime."
+    ],
+    "Put option": [
+      "Option de vente (put)",
+      "Une option de vente donne le droit de vendre un actif sous-jacent à un prix d'exercice précis. Un prix d'exercice de 100 et un sous-jacent à 80 à l'échéance donnent une valeur intrinsèque de 20 avant prime."
+    ],
+    "Strike price": [
+      "Prix d'exercice",
+      "Le prix d'exercice est le prix contractuel utilisé pour exercer une option ou calculer son règlement. Il diffère de la prime payée pour l'option elle-même."
+    ],
+    "Balance sheet": [
+      "Bilan comptable",
+      "Un bilan présente les actifs, passifs et capitaux propres à une date donnée. Des actifs de 100 et des passifs de 60 impliquent des capitaux propres de 40."
+    ],
+    "Income statement": [
+      "Compte de résultat",
+      "Le compte de résultat résume les recettes et charges comptabilisées sur une période. Des recettes de 300 moins des charges comptabilisées de 250 donnent un bénéfice de 50."
+    ],
+    "Revenue": [
+      "Chiffre d'affaires",
+      "Le chiffre d'affaires représente les recettes de l'activité ordinaire avant les charges correspondantes. Vendre dix biens à 20 chacun produit 200 de chiffre d'affaires, et non 200 de bénéfice."
+    ],
+    "Cost of goods sold (COGS)": [
+      "Coût des marchandises vendues (CMV)",
+      "Le CMV est le coût comptabilisé des produits réellement vendus. Si un produit coûtant 12 est vendu à 20, son CMV est de 12 avant les autres charges de l'entreprise."
+    ],
+    "Gross margin": [
+      "Marge brute",
+      "La marge brute est le bénéfice brut rapporté au chiffre d'affaires. Un chiffre d'affaires de 100 et un CMV de 60 donnent une marge brute de 40 % ; d'autres charges doivent encore être couvertes."
+    ],
+    "Net margin": [
+      "Marge nette",
+      "La marge nette rapporte le bénéfice net au chiffre d'affaires. Si le bénéfice net est de 15 pour un chiffre d'affaires de 100, la marge vaut 15 % après déduction des charges incluses dans le résultat net."
+    ],
+    "EBITDA": [
+      "EBITDA",
+      "L'EBITDA mesure le résultat avant intérêts, impôts, dépréciations et amortissements selon une méthode définie. Il ne constitue pas un flux de trésorerie disponible et peut omettre d'importantes dépenses d'investissement."
+    ],
+    "CAPEX": [
+      "Dépenses d'investissement (CAPEX)",
+      "Le CAPEX désigne les dépenses d'acquisition ou d'amélioration d'actifs durables. Acheter un équipement de 1 000 consomme des liquidités immédiatement, tandis que la charge comptable peut être répartie sur plusieurs années."
+    ],
+    "OPEX": [
+      "Charges d'exploitation (OPEX)",
+      "L'OPEX couvre les coûts récurrents de fonctionnement comme le loyer ou les salaires. Un loyer mensuel de 200 est généralement une charge d'exploitation, contrairement à l'achat d'un équipement."
+    ],
+    "Depreciation expense": [
+      "Dotation aux amortissements",
+      "L'amortissement répartit le coût amortissable d'un actif sur sa durée d'utilité. Un équipement de 1 000 avec valeur résiduelle nulle sur cinq ans a une charge d'amortissement linéaire annuelle de 200."
+    ],
+    "Working capital": [
+      "Fonds de roulement net",
+      "Le fonds de roulement net est égal aux actifs courants moins les passifs courants. Des actifs courants de 500 et des passifs courants de 300 donnent 200 ; ce n'est pas la même chose que la trésorerie."
+    ],
+    "Break-even point": [
+      "Seuil de rentabilité",
+      "Le seuil de rentabilité est le niveau de ventes où le chiffre d'affaires couvre les coûts. Des coûts fixes de 100 et une contribution de 5 par unité nécessitent la vente de 20 unités dans un modèle simple."
+    ],
+    "Accounts receivable": [
+      "Créances clients",
+      "Les créances sont les montants dus à une entreprise par ses clients ou d'autres parties. Une vente facturée 100 mais non payée crée une créance et non une rentrée de trésorerie."
+    ],
+    "Accounts payable": [
+      "Dettes fournisseurs",
+      "Les dettes fournisseurs sont les montants dus par l'entreprise à ses fournisseurs ou d'autres parties. Une facture fournisseur impayée de 80 constitue une obligation jusqu'au règlement."
+    ],
+    "Free cash flow": [
+      "Flux de trésorerie disponible",
+      "Une mesure courante du flux de trésorerie disponible soustrait les dépenses d'investissement du flux de trésorerie d'exploitation. Un flux d'exploitation de 200 moins un CAPEX de 70 donne 130 selon cette définition."
+    ],
+    "Correlation": [
+      "Corrélation",
+      "La corrélation mesure le mouvement linéaire conjoint sur une échelle de −1 à +1. Une valeur proche de +1 indique des mouvements similaires dans l'échantillon, sans démontrer une causalité ni garantir le comportement futur."
+    ],
+    "Sharpe ratio": [
+      "Ratio de Sharpe",
+      "Le ratio de Sharpe compare le rendement excédentaire moyen à son écart-type sur des périodes cohérentes. Un rendement excédentaire de 6 % et une volatilité de 12 % donnent 0,5 avec des chiffres annuels comparables."
+    ],
+    "Beta": [
+      "Bêta",
+      "Le bêta estime la sensibilité des rendements d'un actif à ceux d'un indice de référence. Un bêta de 1,2 suggère un mouvement conjoint moyen plus fort dans un modèle ajusté, sans garantir la réaction du cours."
+    ],
+    "Rebalancing": [
+      "Rééquilibrage",
+      "Le rééquilibrage ajuste les pondérations des actifs vers une allocation choisie. Si un portefeuille 50/50 devient 60/40, des transactions ou de nouveaux apports peuvent rétablir les pondérations, avec des coûts et impôts éventuels."
+    ],
+    "Hedging": [
+      "Couverture du risque (hedging)",
+      "La couverture utilise une autre position ou un accord pour réduire un risque précis. Une entreprise ayant des obligations en devises peut fixer un taux de change futur ; la couverture a aussi des coûts et des limites."
+    ],
+    "Counterparty risk": [
+      "Risque de contrepartie",
+      "Le risque de contrepartie est la possibilité qu'une autre partie ne respecte pas ses obligations. Un contrat rentable peut tout de même générer des pertes si la partie qui doit payer ne peut pas le faire."
+    ],
+    "Opportunity cost": [
+      "Coût d'opportunité",
+      "Le coût d'opportunité est la valeur de la meilleure solution abandonnée. Consacrer une heure libre à une tâche revient à renoncer au bénéfice de la meilleure autre utilisation de cette heure."
+    ],
+    "Dollar-cost averaging (DCA)": [
+      "Investissement programmé (DCA)",
+      "Le DCA consiste à acheter à intervalles réguliers pour des montants monétaires identiques. Dépenser 100 aux cours de 10 et 20 permet d'acheter 15 unités au coût moyen de 13,33 ; cela ne supprime pas les pertes."
+    ],
+    "Arbitrage": [
+      "Arbitrage",
+      "L'arbitrage cherche des gains grâce à des différences de prix entre expositions équivalentes. Un écart de 2 peut disparaître après frais, délais de transfert et risque d'exécution."
+    ],
+    "Settlement": [
+      "Règlement-livraison",
+      "Le règlement-livraison est l'achèvement de l'échange d'actifs et du paiement après une transaction. Une opération exécutée peut précéder sa livraison finale selon les règles du marché."
+    ],
+    "Time in force": [
+      "Durée de validité d'un ordre",
+      "La durée de validité précise quand un ordre expire ou est annulé. Un ordre valable pour la journée expire généralement à la clôture de la séance s'il n'est pas exécuté."
+    ],
+    "Open interest": [
+      "Positions ouvertes (open interest)",
+      "L'open interest compte les contrats dérivés encore ouverts, et non toutes les transactions de la journée. Ouvrir un nouveau contrat apparié l'augmente d'une unité ; en clôturer un le diminue d'une unité."
+    ],
+    "VWAP": [
+      "Cours moyen pondéré par les volumes (VWAP)",
+      "Le VWAP pondère les prix exécutés par le volume sur une période. Dix unités à 5 et vingt à 8 donnent (50+160)/30 = 7, et non la moyenne simple de 6,5."
+    ],
+    "Bollinger Bands": [
+      "Bandes de Bollinger",
+      "Ces bandes entourent une moyenne mobile de limites supérieure et inférieure calculées à partir de l'écart-type. Des bandes plus larges traduisent une dispersion récente accrue ; toucher une bande ne garantit pas un retournement."
+    ],
+    "Average true range (ATR)": [
+      "Amplitude moyenne réelle (ATR)",
+      "L'ATR lisse les amplitudes réelles, y compris les écarts par rapport à la clôture précédente. Un ATR plus élevé indique des amplitudes de prix récentes accrues, non la direction des mouvements futurs."
+    ],
+    "Price gap": [
+      "Écart de cotation (gap)",
+      "Un gap est un saut entre deux fourchettes de prix consécutives sans transaction aux prix intermédiaires dans les données observées. Un plus haut précédent de 100 et un plus bas suivant de 105 illustrent un gap haussier."
+    ],
+    "Breakout": [
+      "Franchissement de niveau (breakout)",
+      "Un breakout décrit un mouvement du cours au-delà d'une fourchette ou d'un niveau observé antérieurement. Dépasser une résistance à 100 peut être qualifié de franchissement, mais le cours peut revenir en dessous."
+    ],
+    "Airdrop": [
+      "Distribution de jetons (airdrop)",
+      "Un airdrop distribue des jetons à des adresses ou utilisateurs éligibles selon les règles du projet. Une réclamation peut être soumise à des conditions ; les liens inattendus peuvent être des arnaques."
+    ],
+    "Token unlock": [
+      "Déblocage de jetons",
+      "Un déblocage libère des jetons précédemment restreints pour leur utilisation ou transfert. Débloquer 100 unités ne signifie pas nécessairement en créer de nouvelles ni qu'elles seront toutes vendues."
+    ],
+    "Wrapped token": [
+      "Jeton enveloppé (wrapped token)",
+      "Un jeton enveloppé représente un autre actif selon un dispositif de pont, de dépositaire ou de protocole. Sa valeur dépend du mécanisme et de la capacité à racheter ou maintenir l'adossement."
+    ],
+    "Governance token": [
+      "Jeton de gouvernance",
+      "Un jeton de gouvernance peut conférer des droits de vote ou de proposition dans un protocole. Il ne représente pas nécessairement des capitaux propres, des droits à un revenu ou un contrôle réel lorsque les voix sont concentrées."
+    ],
+    "CBDC": [
+      "Monnaie numérique de banque centrale (MNBC)",
+      "Une MNBC est une monnaie numérique émise en tant que passif d'une banque centrale. Elle n'utilise pas nécessairement une chaîne de blocs publique et diffère des stablecoins émis par des acteurs privés."
+    ],
+    "Nonce": [
+      "Nonce",
+      "Dans Ethereum, le nonce d'un compte dénombre les transactions sortantes dans l'ordre et contribue à empêcher leur rejeu. Dans le minage il joue un autre rôle comme valeur modifiée lors de la recherche d'un hash valide."
+    ],
+    "UTXO": [
+      "Sortie de transaction non dépensée (UTXO)",
+      "Une UTXO est une sortie de transaction non dépensée utilisée comme entrée d'une transaction ultérieure. Dépenser une sortie de 10 peut produire une sortie pour le destinataire et une sortie de monnaie rendue, déduction faite des frais."
+    ],
+    "Rollup": [
+      "Rollup",
+      "Un rollup exécute ou agrège des transactions hors de la couche 1 et publie des données ou engagements conformément à sa conception. Les règles de vérification et de retrait dépendent du type de rollup."
+    ],
+    "Zero-knowledge proof": [
+      "Preuve à divulgation nulle de connaissance",
+      "Une telle preuve permet d'établir une affirmation sans révéler le témoin privé au-delà de ce qu'implique l'affirmation. Par exemple, elle peut prouver la connaissance d'un secret sans le divulguer."
+    ],
+    "Slashing": [
+      "Pénalité de mise (slashing)",
+      "Le slashing sanctionne certaines infractions des validateurs en réduisant leurs actifs engagés selon les règles du protocole. Toute indisponibilité n'entraîne pas un slashing ; les pénalités précises varient selon le réseau."
+    ],
+    "Block explorer": [
+      "Explorateur de blocs",
+      "Un explorateur de blocs affiche des informations indexées du registre public. Un identifiant de transaction permet d'en consulter l'état, mais l'explorateur n'est pas lui-même une autorité de consensus."
     ]
   }
 }
