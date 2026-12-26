@@ -1,0 +1,1510 @@
+{
+  "version": 1,
+  "locale": "es",
+  "entries": {
+    "Budget": [
+      "Presupuesto",
+      "Un presupuesto planifica los ingresos y gastos durante un período. Con ingresos de 1.000 y gastos de 800, quedan 200 para distribuir."
+    ],
+    "Savings": [
+      "Ahorro",
+      "El ahorro consiste en reservar recursos para necesidades futuras. Ahorrar 50 al mes durante 12 meses acumula 600 antes de intereses."
+    ],
+    "Inflation": [
+      "Inflación",
+      "La inflación es un aumento sostenido del nivel general de precios que reduce el poder adquisitivo. Si una cesta cuesta 100 y luego 110, su precio subió un 10%."
+    ],
+    "Liquidity": [
+      "Liquidez",
+      "La liquidez es la capacidad de negociar rápidamente sin alterar mucho el precio. Un mercado con muchos compradores cerca del precio actual es más líquido que otro con una sola oferta de compra lejana."
+    ],
+    "Interest": [
+      "Interés",
+      "El interés es el coste de pedir prestado o la remuneración por prestar capital. Con un interés anual simple del 5%, 1.000 generan un ingreso o coste de 50 en un año, antes de comisiones."
+    ],
+    "Diversification": [
+      "Diversificación",
+      "La diversificación reparte la exposición entre distintas fuentes de riesgo. Mantener tres activos que reaccionan de forma diferente a los acontecimientos puede reducir la concentración, pero no elimina las pérdidas."
+    ],
+    "Risk": [
+      "Riesgo",
+      "El riesgo es la incertidumbre sobre los resultados, incluidas las pérdidas, la demora en el acceso o el fracaso. Un activo que puede caer un 20% tiene riesgo de pérdida, aunque también pueda subir."
+    ],
+    "Cash flow": [
+      "Flujo de caja",
+      "El flujo de caja mide el dinero efectivamente recibido y pagado. Una empresa que cobra 300 y paga 400 esta semana tiene un flujo neto de −100, aunque haya registrado beneficios."
+    ],
+    "Asset": [
+      "Activo",
+      "Un activo es un recurso controlado o poseído que puede aportar beneficios económicos. El efectivo, los equipos o un derecho de cobro pueden ser activos; su valor puede cambiar."
+    ],
+    "Liability": [
+      "Pasivo",
+      "Un pasivo es una obligación existente de transferir recursos. Un saldo de préstamo de 500 es un pasivo aunque su vencimiento sea el año siguiente."
+    ],
+    "Order": [
+      "Orden",
+      "Una orden indica al mercado que compre o venda bajo condiciones específicas. Ofrecer 100 unidades a cambio de 50 de otro activo crea una orden, no necesariamente una operación ejecutada."
+    ],
+    "Limit order": [
+      "Orden limitada",
+      "Una orden limitada de compra fija el precio máximo; una de venta fija el mínimo. Un límite de compra de 10 permite pagar 10 o menos, pero puede no ejecutarse. El cruce automático de SunPoint Center utiliza precio y cantidad exactos."
+    ],
+    "Order book": [
+      "Libro de órdenes",
+      "El libro de órdenes muestra las ofertas de compra y venta pendientes a distintos precios y cantidades. Una oferta de compra de 10 unidades a 5 no demuestra que ya se haya negociado a 5."
+    ],
+    "Trading pair": [
+      "Par de negociación",
+      "Un par muestra el precio de un activo expresado en otro. En A/B a 2, una unidad de A cuesta dos de B. SP y MV son ejemplos de activos virtuales del proyecto."
+    ],
+    "Trading volume": [
+      "Volumen de negociación",
+      "El volumen mide las operaciones ejecutadas durante un período, en unidades o valor cotizado. Operaciones de 10 y 15 unidades producen un volumen de 25; las órdenes abiertas no cuentan."
+    ],
+    "Candlestick": [
+      "Vela japonesa",
+      "Una vela resume la apertura, máximo, mínimo y cierre de un intervalo. Con O=10, H=14, L=9 y C=12, el cuerpo abarca de 10 a 12 y las mechas llegan a 9 y 14."
+    ],
+    "Spread": [
+      "Diferencial bid-ask",
+      "El diferencial es la distancia entre la mejor oferta de venta y la mejor oferta de compra. Si los compradores ofrecen 98 y los vendedores piden 100, el diferencial es 2; es un coste implícito, no una comisión."
+    ],
+    "Reserved assets": [
+      "Activos reservados",
+      "Los activos reservados para una orden abierta no pueden volver a gastarse. Si un saldo de 100 tiene 30 reservados, solo quedan 70 disponibles hasta la ejecución o liberación."
+    ],
+    "Volatility": [
+      "Volatilidad",
+      "La volatilidad describe la magnitud de los cambios de precio, no su dirección. Un precio que pasa de 100 a 120 y luego a 90 es más variable que otro que se mantiene cerca de 100."
+    ],
+    "Commission": [
+      "Comisión",
+      "Una comisión es un cargo explícito por un servicio u operación. Con una comisión del 2% sobre 100, se pagan 2; las comisiones reales dependen de las reglas aplicables."
+    ],
+    "Income": [
+      "Ingresos",
+      "Los ingresos son el valor obtenido durante un período. Un salario de 800 más 100 por trabajo independiente suman ingresos de 900 antes de deducciones."
+    ],
+    "Expense": [
+      "Gasto",
+      "Un gasto es un coste incurrido para satisfacer una necesidad o mantener una actividad empresarial. Un alquiler de 300 y alimentos de 200 suman 500 de gastos."
+    ],
+    "Profit": [
+      "Beneficio",
+      "El beneficio equivale a los ingresos menos los gastos aplicables durante un período. Ingresos de 500 menos costes de 350 dan un beneficio de 150 antes de impuestos aún no contabilizados."
+    ],
+    "Loss": [
+      "Pérdida",
+      "Se produce una pérdida cuando los costes superan los ingresos o se vende un activo por menos de su coste. Comprar a 100 y vender a 80 produce una pérdida de 20 antes de comisiones."
+    ],
+    "Net worth": [
+      "Patrimonio neto",
+      "El patrimonio neto equivale a los activos menos los pasivos. Activos de 5.000 y deudas de 2.000 dejan un patrimonio neto de 3.000."
+    ],
+    "Principal": [
+      "Capital principal",
+      "El principal es el importe original o pendiente antes de intereses. En un préstamo de 1.000 con 50 de intereses, el capital inicial es 1.000."
+    ],
+    "Compound interest": [
+      "Interés compuesto",
+      "La capitalización aplica los rendimientos tanto al principal como a los rendimientos acumulados. A un 10% anual constante, 100 se convierten en 110 y luego en 121 después de dos años, sin comisiones."
+    ],
+    "Purchasing power": [
+      "Poder adquisitivo",
+      "El poder adquisitivo es lo que se puede comprar con una cantidad de dinero. Si el pan sube de 2 a 2,5, los mismos 10 compran cuatro barras en vez de cinco."
+    ],
+    "Deflation": [
+      "Deflación",
+      "La deflación es una caída sostenida del nivel general de precios. Una bajada general del 2% difiere de una oferta en un solo producto; la carga real de las deudas puede aumentar."
+    ],
+    "Emergency fund": [
+      "Fondo de emergencia",
+      "Un fondo de emergencia es un ahorro accesible para gastos imprevistos o pérdidas de ingresos. Una reparación urgente de 300 ilustra por qué importa la liquidez."
+    ],
+    "Debt": [
+      "Deuda",
+      "Una deuda es un valor prestado que se debe a otra parte conforme a unas condiciones acordadas. Un préstamo de 1.000 devuelto en cinco pagos de 220 cuesta 100 por encima del principal."
+    ],
+    "Collateral": [
+      "Garantía",
+      "Una garantía respalda una obligación y puede incautarse o venderse conforme al acuerdo si no se efectúa el pago. Un préstamo garantizado con un activo de valor 200 puede poner dicho activo en riesgo."
+    ],
+    "Exchange rate": [
+      "Tipo de cambio",
+      "El tipo de cambio expresa el precio de una moneda en otra. A 2 B por A, 10 A se convierten en 20 B antes del diferencial y las comisiones."
+    ],
+    "Real return": [
+      "Rentabilidad real",
+      "La rentabilidad real ajusta la nominal por inflación. Una ganancia nominal del 10% con inflación del 5% equivale aproximadamente al 4,76% real: 1,10/1,05−1."
+    ],
+    "ROI": [
+      "Retorno de la inversión (ROI)",
+      "El ROI compara la ganancia neta con el coste inicial. Un coste de 100 y unos ingresos netos de venta de 120 proporcionan un ROI del 20%; por sí solo no tiene en cuenta el tiempo."
+    ],
+    "Portfolio": [
+      "Cartera",
+      "Una cartera es un conjunto de activos mantenidos. Si las posiciones de 60 y 40 suman 100, sus pesos iniciales son del 60% y 40%."
+    ],
+    "Drawdown": [
+      "Caída desde máximos (drawdown)",
+      "El drawdown mide el descenso desde un máximo anterior. Una cartera que baja de 1.000 a 750 sufre una caída del 25%; para volver a 1.000 necesita crecer un 33,3%."
+    ],
+    "Position size": [
+      "Tamaño de la posición",
+      "El tamaño de la posición es el importe expuesto en una operación. Al comprar 100 unidades a 2, la exposición nominal es 200; no equivale a la pérdida potencial."
+    ],
+    "Risk/reward ratio": [
+      "Relación riesgo/beneficio",
+      "Esta relación compara una pérdida prevista con una posible ganancia. Arriesgar 10 para una posible ganancia de 20 equivale a 1:2; no informa de la probabilidad de éxito."
+    ],
+    "Bid": [
+      "Precio de compra (bid)",
+      "Es el precio ofrecido por un comprador. Entre ofertas de 9 y 10, la mejor oferta de compra es 10, suponiendo que estén activas."
+    ],
+    "Ask": [
+      "Precio de venta (ask)",
+      "Es el precio solicitado por un vendedor. Entre ofertas activas a 11 y 12, la mejor oferta de venta es 11."
+    ],
+    "Market order": [
+      "Orden de mercado",
+      "Una orden de mercado busca ejecutarse inmediatamente contra las órdenes disponibles, no obtener un precio garantizado. Una orden grande puede ejecutarse a varios precios."
+    ],
+    "Stop order": [
+      "Orden stop",
+      "Una orden stop se activa cuando se alcanza un precio de disparo, según las reglas del mercado. Una orden stop de mercado a 90 puede ejecutarse por debajo de 90 durante una caída rápida."
+    ],
+    "Stop-limit order": [
+      "Orden stop-limit",
+      "Un precio de activación libera una orden limitada en lugar de una orden de mercado. Una venta stop a 90 con límite de 88 puede no ejecutarse si el precio salta a 85."
+    ],
+    "Fill": [
+      "Ejecución de una orden",
+      "Una ejecución es la parte de una orden que ya se ha negociado. Si se negocian 30 de 100 unidades, la ejecución parcial es de 30 y quedan 70, cuando el mercado permite ejecuciones parciales."
+    ],
+    "Maker": [
+      "Proveedor de liquidez (maker)",
+      "Un maker añade una orden pendiente al libro de órdenes. Una compra limitada por debajo de la mejor oferta de venta suele aportar liquidez en vez de ejecutarse de inmediato."
+    ],
+    "Taker": [
+      "Consumidor de liquidez (taker)",
+      "Un taker negocia contra una orden existente, consumiendo la liquidez disponible. Una compra de mercado que cruza una orden de venta existente es un ejemplo típico."
+    ],
+    "Slippage": [
+      "Deslizamiento de precio",
+      "El deslizamiento es la diferencia entre el precio esperado y el precio real de ejecución. Esperar pagar 10 y pagar 10,2 supone un deslizamiento desfavorable de 0,2 por unidad."
+    ],
+    "Market depth": [
+      "Profundidad de mercado",
+      "La profundidad es la cantidad ofertada en distintos niveles de precio. Si solo hay 5 unidades disponibles a 10 y 20 a 11, una compra de 10 puede alcanzar el segundo nivel."
+    ],
+    "Spot market": [
+      "Mercado al contado",
+      "Un mercado al contado negocia activos para entrega según las reglas ordinarias de liquidación de la plataforma. Comprar una moneda al contado difiere de comprar un contrato que replica su precio."
+    ],
+    "Futures": [
+      "Futuros",
+      "Un contrato de futuros define la exposición a un activo para una liquidación futura con condiciones estandarizadas. Su valor puede subir o bajar sin poseer el activo subyacente."
+    ],
+    "Perpetual contract": [
+      "Contrato perpetuo",
+      "Un derivado perpetuo generalmente no tiene vencimiento fijo. Los pagos de financiación y las reglas de margen afectan a su coste, y las posiciones pueden liquidarse."
+    ],
+    "Leverage": [
+      "Apalancamiento",
+      "El apalancamiento amplifica la exposición respecto al capital. Con un margen de 100 y apalancamiento de 5×, la exposición es 500; un movimiento desfavorable del 10% equivale a 50 antes de otros costes."
+    ],
+    "Margin": [
+      "Margen",
+      "El margen es la garantía exigida para mantener una exposición apalancada. Los requisitos iniciales y de mantenimiento difieren; caer bajo el margen de mantenimiento puede provocar la liquidación."
+    ],
+    "Liquidation": [
+      "Liquidación forzosa",
+      "La liquidación es una reducción o cierre obligatorio según las reglas de garantía. Una posición apalancada puede cerrarse antes de que su titular decida salir; las comisiones y los saltos de precio pueden agravar las pérdidas."
+    ],
+    "Long position": [
+      "Posición larga",
+      "Una posición larga generalmente se beneficia cuando sube el precio del activo y pierde cuando baja. Comprar a 10 y vender a 12 aporta 2 por unidad antes de costes."
+    ],
+    "Short position": [
+      "Posición corta",
+      "Una posición corta suele ganar cuando baja el precio y perder cuando sube. Vender activos prestados a 10 y recomprarlos a 8 genera 2 antes de costes; las pérdidas pueden ser considerables."
+    ],
+    "Funding rate": [
+      "Tasa de financiación",
+      "La financiación es un pago periódico entre las partes de muchos mercados de contratos perpetuos. Su signo y cálculo determinan quién paga; puede cambiar repetidamente."
+    ],
+    "OHLC": [
+      "OHLC (apertura, máximo, mínimo, cierre)",
+      "OHLC representa apertura, máximo, mínimo y cierre. Los valores 10, 13, 8 y 11 resumen un período, pero no revelan la secuencia de precios dentro de él."
+    ],
+    "Timeframe": [
+      "Marco temporal",
+      "El marco temporal es el intervalo que representa una barra del gráfico. Cuatro barras de 15 minutos abarcan una hora, pero una sola vela horaria oculta sus variaciones internas."
+    ],
+    "Trend": [
+      "Tendencia",
+      "Una tendencia es una dirección persistente de los precios durante un período observado. Máximos y mínimos crecientes pueden describir una tendencia alcista, sin garantizar su continuidad."
+    ],
+    "Support": [
+      "Soporte",
+      "El soporte es una zona donde antes las compras frenaron los descensos. Varios rebotes cerca de 90 pueden identificar un soporte, pero ese nivel puede romperse."
+    ],
+    "Resistance": [
+      "Resistencia",
+      "La resistencia es una zona donde antes las ventas frenaron los ascensos. Rechazos cerca de 110 pueden indicar resistencia, sin predecir los precios futuros."
+    ],
+    "Moving average (MA)": [
+      "Media móvil (MA)",
+      "Una media móvil simple suaviza un número fijo de observaciones recientes. Precios de 10, 12 y 14 tienen una media de tres períodos de 12; la media va retrasada respecto al precio."
+    ],
+    "EMA": [
+      "Media móvil exponencial (EMA)",
+      "La EMA asigna mayor peso a los precios recientes que a los antiguos. Reacciona más rápido que una media simple de igual longitud, pero también puede producir señales engañosas."
+    ],
+    "RSI": [
+      "Índice de fuerza relativa (RSI)",
+      "El RSI es un oscilador de impulso que compara ganancias y pérdidas recientes en una escala de 0 a 100. Una lectura superior a 70 puede indicar fuertes ganancias recientes, no una señal automática de venta."
+    ],
+    "MACD": [
+      "Convergencia y divergencia de medias móviles (MACD)",
+      "El MACD suele restar una EMA lenta de otra rápida y compara el resultado con una línea de señal. Describe el impulso de la tendencia; los cruces no garantizan pronósticos."
+    ],
+    "Bull market": [
+      "Mercado alcista",
+      "Un mercado alcista es un mercado que sube de forma generalizada durante un período prolongado. Un solo día positivo no basta para establecerlo."
+    ],
+    "Bear market": [
+      "Mercado bajista",
+      "Un mercado bajista es un descenso generalizado y sostenido. Puede haber rebotes temporales sin que termine la caída de mayor duración."
+    ],
+    "Consolidation": [
+      "Consolidación",
+      "La consolidación describe un período de movimientos de precio relativamente estrechos tras una tendencia o entre tendencias. Precios que oscilan entre 95 y 105 pueden ilustrar un rango."
+    ],
+    "ATH / ATL": [
+      "Máximo y mínimo históricos (ATH/ATL)",
+      "ATH y ATL son los precios más alto y más bajo registrados en un historial determinado. Dependen de la plataforma y de la cobertura de datos, y pueden superarse."
+    ],
+    "Blockchain": [
+      "Cadena de bloques (blockchain)",
+      "Una cadena de bloques guarda registros ordenados en bloques enlazados y verificados según las reglas de la red. Alterar un registro antiguo generalmente exige superar los supuestos de seguridad de la red; no es inmutable por arte de magia."
+    ],
+    "Cryptocurrency": [
+      "Criptomoneda",
+      "Una criptomoneda es un activo digital cuyas transferencias utilizan autorización criptográfica y el registro de una red. Su valor de mercado puede fluctuar y no equivale a un depósito bancario."
+    ],
+    "Bitcoin (BTC)": [
+      "Bitcoin (BTC)",
+      "Bitcoin es una red entre pares con un activo nativo, BTC, que utiliza prueba de trabajo. Las transacciones se registran en su cadena de bloques; la propiedad y el precio son cuestiones distintas."
+    ],
+    "Ethereum (ETH)": [
+      "Ethereum (ETH)",
+      "Ethereum es una cadena de bloques programable que utiliza ETH para las comisiones de red y la seguridad mediante prueba de participación. Las aplicaciones pueden ejecutar contratos inteligentes en lugar de limitarse a transferir saldos."
+    ],
+    "Coin": [
+      "Moneda nativa (coin)",
+      "Una moneda suele ser el activo nativo de una cadena de bloques, como BTC en Bitcoin o ETH en Ethereum. Las monedas nativas pueden servir para pagar comisiones de red."
+    ],
+    "Token": [
+      "Token",
+      "Un token de cadena de bloques suele representar derechos o saldos gestionados por un contrato o protocolo en una red existente. No necesita una cadena independiente ni tener valor de mercado."
+    ],
+    "Altcoin": [
+      "Altcoin",
+      "Altcoin es un término informal para criptomonedas distintas de Bitcoin, cuyo uso varía. La etiqueta por sí sola no revela su calidad ni riesgo."
+    ],
+    "Stablecoin": [
+      "Moneda estable (stablecoin)",
+      "Una moneda estable busca seguir un valor de referencia, normalmente una moneda fiduciaria. Reservas, garantías o algoritmos pueden respaldar la paridad, pero el token puede perderla."
+    ],
+    "Depeg": [
+      "Pérdida de paridad (depeg)",
+      "Se pierde la paridad cuando un activo se desvía de su precio objetivo. Un token vinculado al dólar que cotiza a 0,85 dólares ejemplifica una desviación del 15% por debajo del objetivo."
+    ],
+    "Tokenomics": [
+      "Economía del token (tokenomics)",
+      "La tokenomics describe la oferta, asignación, calendarios de emisión y los incentivos económicos del token. Un próximo desbloqueo considerable puede aumentar la oferta en circulación sin garantizar una caída del precio."
+    ],
+    "Market capitalization": [
+      "Capitalización de mercado",
+      "La capitalización de mercado suele ser la oferta en circulación multiplicada por el precio actual. Un millón de unidades a 2 da 2 millones; no representa el efectivo invertido ni el disponible para retirar."
+    ],
+    "Circulating supply": [
+      "Oferta en circulación",
+      "La oferta en circulación estima las unidades disponibles al público según el método del proveedor de datos. Si existen 1.000 tokens pero 400 se excluyen por estar bloqueados, la oferta circulante puede ser 600."
+    ],
+    "Maximum supply": [
+      "Oferta máxima",
+      "La oferta máxima es el límite superior de emisión establecido por las reglas de un protocolo, si existe. Un límite de 1.000 no significa que todas las unidades se hayan emitido."
+    ],
+    "FDV": [
+      "Valoración totalmente diluida (FDV)",
+      "La FDV estima la valoración utilizando una medida más amplia de oferta, normalmente la máxima, multiplicada por el precio actual. Un límite de 1.000 a 2 da 2.000, según la definición del proveedor de datos."
+    ],
+    "Minting": [
+      "Acuñación (minting)",
+      "La acuñación crea unidades nuevas según las reglas del token o protocolo. Emitir 100 tokens aumenta la oferta total en 100, salvo que otros cambios lo compensen."
+    ],
+    "Token burn": [
+      "Quema de tokens",
+      "Una quema retira tokens de la oferta utilizable según las reglas del protocolo. Quemar 100 de 1.000 deja 900 utilizables si nada más cambia; el precio no tiene por qué subir."
+    ],
+    "Vesting": [
+      "Calendario de desbloqueo (vesting)",
+      "El vesting libera tokens asignados según ciertas condiciones o un calendario. Una asignación de 120 liberada en 12 mensualidades iguales aporta 10 al mes."
+    ],
+    "Halving": [
+      "Reducción a la mitad (halving)",
+      "Un halving reduce a la mitad una recompensa de emisión especificada por el protocolo. Si la recompensa baja de 6 a 3, disminuye ese componente de emisión, no los saldos existentes."
+    ],
+    "Hash": [
+      "Hash",
+      "Un hash es un resumen de longitud fija calculado a partir de datos mediante una función hash. Un cambio mínimo en los datos normalmente modifica mucho el resumen; calcular un hash no equivale a cifrar."
+    ],
+    "Block": [
+      "Bloque",
+      "Un bloque agrupa registros y metadatos conforme a las reglas de la cadena de bloques. Generalmente hace referencia a un bloque anterior; las redes difieren en la forma de aceptar bloques."
+    ],
+    "Node": [
+      "Nodo",
+      "Un nodo es un programa o máquina que participa en una red. Algunos nodos verifican registros de forma independiente; otros atienden clientes ligeros o retransmiten datos."
+    ],
+    "Consensus": [
+      "Consenso",
+      "El consenso comprende reglas y mecanismos que permiten a los participantes acordar el estado válido del registro. Los protocolos resuelven historiales en competencia de distintas maneras."
+    ],
+    "Proof of Work (PoW)": [
+      "Prueba de trabajo (PoW)",
+      "La PoW utiliza trabajo computacional para encarecer la propuesta de historiales de bloques en competencia. Los mineros de Bitcoin buscan hashes válidos, mientras los nodos verifican los resultados."
+    ],
+    "Proof of Stake (PoS)": [
+      "Prueba de participación (PoS)",
+      "La PoS emplea fondos comprometidos e incentivos del protocolo para seleccionar o disciplinar validadores. Las reglas varían y la deshonestidad puede acarrear penalizaciones."
+    ],
+    "Mining": [
+      "Minería",
+      "La minería en PoW implica competir mediante cómputo para producir bloques válidos. Las recompensas y los costes de hardware y energía determinan el resultado económico; no se asegura un beneficio."
+    ],
+    "Validator": [
+      "Validador",
+      "Un validador participa en la comprobación o propuesta de bloques según las reglas de consenso. En muchos sistemas PoS debe comprometer activos y cumplir requisitos de disponibilidad."
+    ],
+    "Transaction ID (TxID)": [
+      "Identificador de transacción (TxID)",
+      "Un TxID identifica una transacción de red y ayuda a consultar su estado en un explorador. El identificador por sí solo no demuestra que la ejecución haya tenido éxito."
+    ],
+    "Confirmation": [
+      "Confirmación",
+      "Una confirmación indica inclusión o bloques adicionales según las reglas de la red. Más confirmaciones suelen reducir el riesgo de reversión, pero las políticas de aceptación varían."
+    ],
+    "Finality": [
+      "Firmeza de liquidación (finality)",
+      "La firmeza indica hasta qué punto una red considera liquidada una transacción. Algunos protocolos ofrecen firmeza probabilística y otros finalización explícita bajo determinados supuestos."
+    ],
+    "Mempool": [
+      "Conjunto de transacciones pendientes (mempool)",
+      "La mempool es la colección de transacciones pendientes que mantiene un nodo a la espera de inclusión. Los nodos pueden almacenar conjuntos distintos y la inclusión no está garantizada."
+    ],
+    "Gas": [
+      "Gas",
+      "El gas mide el uso de recursos computacionales en redes como Ethereum. El gas consumido multiplicado por su precio efectivo determina un componente de la comisión; las operaciones complejas suelen requerir más gas."
+    ],
+    "Smart contract": [
+      "Contrato inteligente",
+      "Un contrato inteligente es código ejecutado por la red que cambia el estado según reglas definidas. Un contrato de depósito en garantía puede liberar fondos al cumplirse las condiciones programadas, pero sigue habiendo riesgo de errores o datos incorrectos."
+    ],
+    "Layer 1": [
+      "Capa 1 (L1)",
+      "La capa 1 es la cadena de bloques base que liquida transacciones mediante su propio consenso. Bitcoin y Ethereum son ejemplos; su seguridad y capacidad difieren."
+    ],
+    "Layer 2": [
+      "Capa 2 (L2)",
+      "Los sistemas de capa 2 procesan actividad fuera de la capa de ejecución base y utilizan L1 para ciertos aspectos de liquidación o seguridad. Los diseños tienen distintos supuestos de retirada y confianza."
+    ],
+    "Fork": [
+      "Bifurcación (fork)",
+      "Una bifurcación es una divergencia en el historial o las reglas del protocolo de una cadena de bloques. Una bifurcación dura puede crear reglas incompatibles; no siempre genera una moneda independiente y duradera."
+    ],
+    "Bridge": [
+      "Puente (bridge)",
+      "Un puente transfiere mensajes o representaciones de activos entre redes. Puede bloquear activos en una red y emitir representaciones en otra; los fallos pueden causar pérdidas."
+    ],
+    "Oracle": [
+      "Oráculo",
+      "Un oráculo suministra datos a una aplicación de cadena de bloques, por ejemplo un precio externo. Si un contrato de préstamos recibe un precio incorrecto, también puede tomar decisiones incorrectas."
+    ],
+    "DeFi": [
+      "Finanzas descentralizadas (DeFi)",
+      "DeFi se refiere a aplicaciones financieras basadas en protocolos de cadena de bloques, a menudo accesibles directamente mediante carteras. Persisten riesgos de código, gobernanza, liquidez y oráculos."
+    ],
+    "CEX": [
+      "Exchange centralizado (CEX)",
+      "Un CEX es una plataforma de intercambio operada por una organización centralizada, que suele custodiar activos de clientes. Los saldos de cuenta pueden ser registros internos, no activos directos en la cadena de bloques."
+    ],
+    "DEX": [
+      "Exchange descentralizado (DEX)",
+      "Un DEX ejecuta intercambios mediante protocolos de cadena de bloques, normalmente usando las carteras de los usuarios. Algunos utilizan fondos de liquidez; otros, libros de órdenes. Persiste el riesgo de contratos inteligentes."
+    ],
+    "AMM": [
+      "Creador de mercado automatizado (AMM)",
+      "Un AMM utiliza una regla para cotizar intercambios a partir de activos agrupados. Un modelo común usa x×y=k; comprar un activo cambia la proporción y, por tanto, el precio cotizado."
+    ],
+    "Liquidity pool": [
+      "Fondo de liquidez",
+      "Un fondo agrupa activos disponibles para intercambios u otras operaciones del protocolo. Su tamaño y composición afectan a las cotizaciones, comisiones y exposición de los proveedores."
+    ],
+    "Liquidity provider (LP)": [
+      "Proveedor de liquidez (LP)",
+      "Un LP aporta activos a un mercado o fondo según sus reglas. Puede acumular comisiones, pero las variaciones en precios y los fallos de contratos pueden provocar pérdidas."
+    ],
+    "Impermanent loss": [
+      "Pérdida impermanente",
+      "La pérdida impermanente compara la posición de un proveedor de AMM con la mera conservación de los activos depositados tras cambios en sus precios relativos. Las comisiones pueden compensarla, pero retirar los activos puede materializar el déficit."
+    ],
+    "Staking": [
+      "Staking",
+      "El staking de protocolo compromete activos para apoyar el consenso de la red y potencialmente obtener recompensas. Los bloqueos, penalizaciones y pérdidas por precio pueden superar las recompensas; los productos de plataformas pueden funcionar de otra manera."
+    ],
+    "Yield farming": [
+      "Cultivo de rendimiento (yield farming)",
+      "El yield farming usa posiciones DeFi para buscar comisiones, intereses o tokens de incentivo. Los rendimientos anunciados pueden cambiar rápidamente y no son beneficios garantizados."
+    ],
+    "APR": [
+      "Tasa porcentual anual (APR)",
+      "La APR anualiza una tasa sin asumir reinversión en el ejemplo simple. Con un interés simple anual del 12%, 100 producen 12 al año antes de comisiones; la información de préstamos puede incluir comisiones."
+    ],
+    "APY": [
+      "Rendimiento porcentual anual (APY)",
+      "El APY expresa el crecimiento anual con capitalización según determinados supuestos. Un 1% mensual constante reinvertido da aproximadamente un 12,68% anual; los resultados reales pueden variar."
+    ],
+    "TVL": [
+      "Valor total bloqueado (TVL)",
+      "El TVL estima el valor actual de los activos depositados en un protocolo. Puede aumentar solo porque suben los precios de los tokens; los métodos de contabilización difieren."
+    ],
+    "DAO": [
+      "Organización autónoma descentralizada (DAO)",
+      "Una DAO coordina decisiones mediante mecanismos acordados de gobernanza, a menudo contratos y votaciones. El poder de voto puede concentrarse y la descentralización varía según el diseño."
+    ],
+    "NFT": [
+      "Token no fungible (NFT)",
+      "Un NFT es un token distinguido mediante un identificador, no por unidades intercambiables. Poseer un NFT asociado a una obra artística no otorga automáticamente derechos de autor."
+    ],
+    "Wallet": [
+      "Cartera digital (wallet)",
+      "Una cartera gestiona credenciales o interfaces para autorizar transacciones. Los activos se registran en el libro mayor y no se almacenan físicamente en la aplicación de cartera."
+    ],
+    "Public address": [
+      "Dirección pública",
+      "Una dirección identifica un destino o cuenta en una red. Una dirección compatible con una cadena puede no ser segura en otra; comprueba la red y el destinatario."
+    ],
+    "Private key": [
+      "Clave privada",
+      "Una clave privada autoriza firmas que controlan activos o cuentas. Quien la obtenga puede adquirir el control; no debe compartirse con personal de asistencia ni introducirse en sitios desconocidos."
+    ],
+    "Seed phrase": [
+      "Frase de recuperación (seed phrase)",
+      "Una frase de recuperación puede regenerar las claves de una cartera conforme a sus reglas de derivación. Quien la conozca puede restaurar la cartera; nunca la reveles en mensajes, capturas o videolecciones."
+    ],
+    "Custodial wallet": [
+      "Cartera con custodia",
+      "Un custodio controla las claves o el acceso a los activos en nombre del usuario. Recuperar una cuenta puede ser más fácil, pero el acceso depende de la solvencia y políticas del proveedor."
+    ],
+    "Self-custody": [
+      "Autocustodia",
+      "La autocustodia significa que el usuario controla las credenciales de firma. Perder la información de recuperación o firmar una transacción maliciosa puede eliminar permanentemente el acceso a los activos."
+    ],
+    "Hot wallet": [
+      "Cartera en línea (hot wallet)",
+      "Una cartera en línea utiliza credenciales de firma en un entorno conectado a Internet. Es práctica, pero queda expuesta a programas maliciosos y suplantación."
+    ],
+    "Cold wallet": [
+      "Cartera fuera de línea (cold wallet)",
+      "El almacenamiento en frío conserva las credenciales de firma sin conexión. Reduce algunos riesgos en línea, pero siguen siendo posibles las pérdidas físicas, copias defectuosas y autorizaciones maliciosas."
+    ],
+    "2FA": [
+      "Autenticación de dos factores (2FA)",
+      "La 2FA exige dos factores de autenticación distintos, como una contraseña y una llave física. Ayuda a proteger las cuentas, pero no revierte una transacción firmada con una clave robada."
+    ],
+    "Phishing": [
+      "Suplantación de identidad (phishing)",
+      "El phishing suplanta servicios de confianza para robar credenciales o autorizaciones. Un mensaje falso de asistencia pidiendo una frase de recuperación es señal de alerta, independientemente de su marca."
+    ],
+    "Rug pull": [
+      "Estafa de retirada de fondos (rug pull)",
+      "Un rug pull es una salida fraudulenta del proyecto en la que sus operadores vacían o abandonan el valor prometido. Una web cuidada o una auditoría no eliminan el riesgo."
+    ],
+    "Pump and dump": [
+      "Manipulación de inflación y venta (pump and dump)",
+      "Este fraude promociona artificialmente un activo antes de que personas con información privilegiada lo vendan aprovechando la demanda. Los compradores tardíos pueden sufrir pérdidas cuando cae la demanda; la manipulación coordinada puede ser ilegal."
+    ],
+    "FOMO": [
+      "Miedo a quedarse fuera (FOMO)",
+      "FOMO es la presión para actuar porque parece que otros obtienen beneficios. Una subida rápida del precio puede provocar urgencia sin aportar pruebas sobre el valor futuro."
+    ],
+    "FUD": [
+      "Miedo, incertidumbre y duda (FUD)",
+      "FUD describe el miedo, la incertidumbre y la duda en conversaciones sobre mercados. Las noticias negativas pueden ser ciertas o engañosas; la etiqueta no establece cuál de las dos cosas ocurre."
+    ],
+    "Token approval": [
+      "Autorización de tokens",
+      "Una autorización puede permitir a un contrato gastar tokens hasta un límite. Una aprobación ilimitada puede exponer los saldos futuros al abuso del operador autorizado."
+    ],
+    "Smart-contract audit": [
+      "Auditoría de contratos inteligentes",
+      "Una auditoría revisa el código buscando defectos y problemas de seguridad dentro de un alcance definido. Ni siquiera una auditoría completa garantiza que el contrato sea seguro o que el token conserve valor."
+    ],
+    "SunPoints (SP)": [
+      "SunPoints (SP)",
+      "Los SunPoints son recompensas educativas virtuales internas, no moneda de curso legal ni criptomoneda de cadena de bloques. Un saldo de práctica no es un saldo bancario ni promete un canje por dinero real."
+    ],
+    "ELcoin": [
+      "ELcoin",
+      "ELcoin es la unidad virtual interna de conversión del proyecto. Ilustra la conversión entre activos educativos según las reglas del proyecto, no una criptomoneda de negociación pública."
+    ],
+    "VIP minutes (MV)": [
+      "Minutos VIP (MV)",
+      "MV representa unidades virtuales de tiempo VIP en el proyecto. Por ejemplo, 60 minutos equivalen a una hora de tiempo, no a 60 unidades monetarias."
+    ],
+    "Virtual market": [
+      "Mercado virtual",
+      "Un mercado interno ilustra el intercambio, las órdenes y la formación de precios mediante activos virtuales. Las lecciones generales sobre productos financieros reales no significan que esos productos estén disponibles aquí."
+    ],
+    "Bank deposit": [
+      "Depósito bancario",
+      "Un depósito es dinero colocado en un banco según condiciones acordadas. Un depósito a plazo fijo puede restringir el retiro anticipado; los intereses y la protección dependen del contrato y la jurisdicción."
+    ],
+    "Current account": [
+      "Cuenta corriente",
+      "Una cuenta corriente sirve para pagos y cobros cotidianos. Puede recibir un salario y pagar el alquiler; el saldo no tiene por qué generar intereses."
+    ],
+    "Credit limit": [
+      "Límite de crédito",
+      "El límite de crédito es el importe máximo de financiación autorizado en un acuerdo. Con un límite de 500 y un saldo deudor de 200, normalmente quedan 300 disponibles, sujetos a retenciones y comisiones."
+    ],
+    "Grace period": [
+      "Período de gracia",
+      "Un período de gracia puede permitir devoluciones sin intereses si se cumplen las condiciones. No realizar un pago obligatorio puede generar intereses; los retiros de efectivo pueden quedar excluidos."
+    ],
+    "Overdraft": [
+      "Descubierto bancario",
+      "Un descubierto permite gastar desde una cuenta por encima de su propio saldo, dentro de los límites acordados. Gastar 120 con 100 disponibles utiliza 20 de descubierto antes de comisiones."
+    ],
+    "Mortgage": [
+      "Hipoteca",
+      "Un préstamo hipotecario está garantizado por un bien inmueble. El prestatario puede perder la propiedad por ejecución si incumple sus obligaciones de pago; los procedimientos dependen de la legislación local."
+    ],
+    "Amortization schedule": [
+      "Cuadro de amortización",
+      "Un calendario de pagos muestra cómo las cuotas reducen el principal y cubren intereses. Un pago de 100 que incluye 30 de intereses reduce el principal en 70, sin contar comisiones."
+    ],
+    "Refinancing": [
+      "Refinanciación",
+      "Refinanciar consiste en sustituir una deuda existente por una financiación nueva. Una tasa inferior puede reducir los intereses, pero un plazo mayor o los gastos de apertura pueden aumentar el coste total."
+    ],
+    "Fixed interest rate": [
+      "Tipo de interés fijo",
+      "Un tipo fijo no cambia durante el período establecido en el contrato. Un préstamo al 6% fijo durante tres años no sigue automáticamente los cambios del mercado en ese período."
+    ],
+    "Variable interest rate": [
+      "Tipo de interés variable",
+      "Un tipo variable se ajusta conforme a un índice de referencia o regla contractual. Un índice del 3% más un diferencial del 2% da un 5%; un alza del índice puede aumentar las cuotas."
+    ],
+    "Credit history": [
+      "Historial crediticio",
+      "El historial crediticio registra información sobre préstamos y pagos anteriores. Los pagos puntuales y los atrasos pueden afectar la evaluación de un prestamista, según sus reglas."
+    ],
+    "Default": [
+      "Incumplimiento (default)",
+      "El incumplimiento consiste en no atender una obligación de deuda conforme a sus términos. Omitir un pago obligatorio de un bono puede constituir incumplimiento; las consecuencias legales varían."
+    ],
+    "Deposit insurance": [
+      "Seguro de depósitos",
+      "Los sistemas de protección de depósitos pueden reembolsar los depósitos elegibles hasta un límite legal si quiebra un banco cubierto. Normalmente no protegen acciones ni pérdidas por el mercado de criptoactivos."
+    ],
+    "KYC": [
+      "Conocimiento del cliente (KYC)",
+      "Los procedimientos KYC verifican la identidad y, en ocasiones, la finalidad de una cuenta. Un proveedor regulado puede solicitar identificación; nunca envíes documentos a contactos no verificados."
+    ],
+    "AML": [
+      "Prevención del blanqueo de capitales (AML)",
+      "AML abarca controles para detectar y prevenir el blanqueo de fondos ilícitos. Un banco puede revisar transferencias inusuales o pedir pruebas de su origen según las reglas aplicables."
+    ],
+    "GDP": [
+      "Producto interior bruto (PIB)",
+      "El PIB mide el valor de los bienes y servicios finales producidos dentro de una economía durante un período. Mide producción, no todos los aspectos del nivel de vida."
+    ],
+    "Nominal GDP": [
+      "PIB nominal",
+      "El PIB nominal utiliza precios corrientes. Si la producción permanece igual pero los precios suben un 10%, el PIB nominal puede aumentar un 10% sin que haya mayor producción física."
+    ],
+    "Real GDP": [
+      "PIB real",
+      "El PIB real ajusta los indicadores de producción por cambios en los precios. Si la producción crece un 3% después de eliminar el efecto de los precios, el crecimiento real del PIB es aproximadamente del 3%."
+    ],
+    "Consumer price index (CPI)": [
+      "Índice de precios de consumo (IPC)",
+      "El IPC sigue las variaciones del precio de una cesta representativa de consumo. Subir de 100 a 105 significa un aumento del 5% de ese índice, no necesariamente de los costes de todos los hogares."
+    ],
+    "Producer price index (PPI)": [
+      "Índice de precios de producción (IPP)",
+      "El IPP mide los cambios de precios recibidos por los productores según una metodología estadística. Las subidas de precios en fábrica pueden afectar después al consumidor, pero la transmisión no es automática."
+    ],
+    "Recession": [
+      "Recesión",
+      "Una recesión es un descenso amplio y significativo de la actividad económica durante un período. Dos trimestres de caída del PIB real son una referencia común, no una definición oficial universal."
+    ],
+    "Stagflation": [
+      "Estanflación",
+      "La estanflación combina una actividad económica débil con alta inflación. Los precios pueden subir aunque la producción se estanque y empeoren las condiciones del empleo."
+    ],
+    "Disinflation": [
+      "Desinflación",
+      "La desinflación significa que baja la tasa de inflación, mientras los precios pueden seguir subiendo. Pasar de una inflación del 8% al 3% significa un crecimiento de precios más lento, no una bajada de precios."
+    ],
+    "Central bank": [
+      "Banco central",
+      "Un banco central gestiona funciones monetarias, como los tipos oficiales y las infraestructuras de liquidación. Su mandato puede incluir la estabilidad de precios; no es un banco minorista ordinario."
+    ],
+    "Policy rate": [
+      "Tipo de interés oficial",
+      "Un tipo oficial es un instrumento de tipos de interés del banco central. Subirlo puede endurecer la financiación, pero los tipos de préstamos minoristas no tienen por qué variar en la misma medida."
+    ],
+    "Monetary policy": [
+      "Política monetaria",
+      "La política monetaria utiliza instrumentos del banco central para influir en la financiación y la economía. Los cambios de tipos pueden afectar al endeudamiento, a la demanda y a la inflación con cierto retraso."
+    ],
+    "Fiscal policy": [
+      "Política fiscal",
+      "La política fiscal se refiere al gasto público y la tributación. Un aumento de inversión pública puede afectar a la demanda; también importan la financiación y los efectos a largo plazo."
+    ],
+    "Budget deficit": [
+      "Déficit presupuestario",
+      "Un déficit presupuestario público surge cuando el gasto supera a los ingresos durante un período. Un gasto de 120 e ingresos de 100 dan un déficit de 20, distinto de la deuda total."
+    ],
+    "Public debt": [
+      "Deuda pública",
+      "La deuda pública es la financiación pendiente de las entidades de gobierno según la definición utilizada. Es un saldo de obligaciones, mientras un déficit presupuestario es un flujo a lo largo del tiempo."
+    ],
+    "Quantitative easing (QE)": [
+      "Expansión cuantitativa (QE)",
+      "La QE suele consistir en compras de activos por el banco central para flexibilizar la financiación. Las compras pueden reducir los rendimientos a largo plazo, pero su impacto económico varía."
+    ],
+    "Currency depreciation": [
+      "Depreciación monetaria",
+      "La depreciación es una caída del valor de cambio de una moneda frente a otra. Si una unidad A compra 0,8 B en vez de 1 B, A se ha depreciado un 20% frente a B."
+    ],
+    "Trade balance": [
+      "Balanza comercial",
+      "La balanza comercial equivale a las exportaciones menos las importaciones según la medida utilizada. Exportar 80 e importar 100 produce un déficit de 20."
+    ],
+    "Stock": [
+      "Acción",
+      "Una acción representa una participación en la propiedad de una empresa. Su titular puede recibir dividendos o derechos de voto conforme a sus condiciones, pero el precio y los pagos son inciertos."
+    ],
+    "Bond": [
+      "Bono",
+      "Un bono es un título de deuda con condiciones de pago especificadas. Un bono de valor nominal de 1.000 que paga un 5% anual promete 50 al año según sus términos, sujeto al riesgo de incumplimiento del emisor."
+    ],
+    "Coupon": [
+      "Cupón",
+      "Un cupón es un pago de intereses especificado por las condiciones de un bono. Un cupón anual fijo del 4% sobre un valor nominal de 1.000 es de 40 por año, independientemente del precio de mercado actual."
+    ],
+    "Maturity": [
+      "Vencimiento",
+      "El vencimiento es la fecha final programada de un instrumento de deuda. Un bono a cinco años generalmente debe devolver el principal en esa fecha, salvo que sus términos o un incumplimiento alteren el resultado."
+    ],
+    "Face value": [
+      "Valor nominal",
+      "El valor nominal es el principal indicado de un título de deuda. Un bono de valor nominal 100 puede cotizar a 95 o 105 mientras su principal contractual sigue siendo 100."
+    ],
+    "Yield to maturity (YTM)": [
+      "Rendimiento al vencimiento (YTM)",
+      "El YTM es la tasa de descuento que iguala el precio del bono con los flujos de caja futuros prometidos. Es una estimación bajo determinados supuestos, no un rendimiento realizado garantizado."
+    ],
+    "Modified duration": [
+      "Duración modificada",
+      "La duración modificada estima la sensibilidad del precio de un bono al rendimiento. Una duración de 4 implica una caída aproximada del precio del 4% por una subida del rendimiento de un punto porcentual, manteniendo lo demás constante."
+    ],
+    "Dividend": [
+      "Dividendo",
+      "Un dividendo distribuye valor a los accionistas cuando se declara según las reglas de la empresa. Un dividendo de 2 por acción en 10 acciones da 20 antes de impuestos; los pagos futuros pueden cambiar."
+    ],
+    "Dividend yield": [
+      "Rentabilidad por dividendo",
+      "La rentabilidad por dividendo compara los dividendos anuales por acción con el precio actual. Dividendos de 3 sobre un precio de 60 implican un 5%; un rendimiento elevado puede reflejar precios a la baja."
+    ],
+    "ETF": [
+      "Fondo cotizado (ETF)",
+      "Un ETF agrupa activos y tiene participaciones negociadas en bolsa. Puede seguir un índice o usar una estrategia activa; las comisiones, precios y riesgos subyacentes varían."
+    ],
+    "Mutual fund": [
+      "Fondo de inversión",
+      "Un fondo de inversión reúne el dinero de inversores en una cartera administrada conforme a sus reglas. Los participantes poseen unidades del fondo, no la propiedad directa de cada título subyacente."
+    ],
+    "Index fund": [
+      "Fondo indexado",
+      "Un fondo indexado pretende reproducir el rendimiento de un índice de referencia antes de costes. Las desviaciones de seguimiento y las comisiones hacen que sus resultados puedan diferir del índice."
+    ],
+    "Expense ratio": [
+      "Ratio de gastos",
+      "El ratio de gastos relaciona los costes anuales de funcionamiento del fondo con sus activos. Un ratio del 0,5% equivale aproximadamente a 5 al año por cada 1.000 de activos medios, sin otros costes."
+    ],
+    "NAV": [
+      "Valor liquidativo (NAV)",
+      "El valor liquidativo por participación equivale a los activos menos los pasivos del fondo, dividido por las participaciones en circulación. Un patrimonio neto de 1.000 dividido entre 100 participaciones da un valor liquidativo de 10."
+    ],
+    "IPO": [
+      "Oferta pública inicial (OPI/IPO)",
+      "Una OPI es la primera oferta pública de acciones de una empresa. El precio de oferta no garantiza el precio de mercado cuando empiece la negociación."
+    ],
+    "Stock split": [
+      "Desdoblamiento de acciones (split)",
+      "Un split modifica el número de acciones y ajusta proporcionalmente el precio de referencia. En un split de dos por una, 10 acciones a 100 se convierten en 20 a unos 50 antes de movimientos de mercado."
+    ],
+    "Share buyback": [
+      "Recompra de acciones",
+      "Se produce cuando una empresa vuelve a comprar sus propias acciones. Las acciones en circulación pueden disminuir, pero el efecto sobre el valor para los accionistas depende del precio y la financiación."
+    ],
+    "Commodity": [
+      "Materia prima",
+      "Una materia prima es un bien físico ampliamente estandarizado, como trigo o cobre. Los precios dependen de la oferta, la demanda, las existencias y las condiciones de entrega."
+    ],
+    "REIT": [
+      "Fideicomiso de inversión inmobiliaria (REIT)",
+      "Un REIT es una entidad que invierte en inmuebles o financiación relacionada conforme a las reglas de su jurisdicción. Sus acciones pueden fluctuar aunque posea propiedades físicas."
+    ],
+    "Option": [
+      "Opción",
+      "Una opción otorga al comprador un derecho contractual, no una obligación, a realizar una operación según condiciones determinadas. El comprador paga una prima; los vendedores pueden sufrir grandes pérdidas."
+    ],
+    "Call option": [
+      "Opción de compra (call)",
+      "Una call da derecho a comprar un activo subyacente a un precio de ejercicio determinado conforme al contrato. Un ejercicio de 100 y un precio subyacente de 120 al vencimiento dan valor intrínseco de 20 antes de la prima."
+    ],
+    "Put option": [
+      "Opción de venta (put)",
+      "Una put da derecho a vender un activo subyacente a un precio de ejercicio determinado. Un ejercicio de 100 y un precio subyacente de 80 al vencimiento dan un valor intrínseco de 20 antes de la prima."
+    ],
+    "Strike price": [
+      "Precio de ejercicio",
+      "El precio de ejercicio es el precio contractual utilizado para ejercer una opción o calcular la liquidación. Es distinto de la prima pagada por la opción."
+    ],
+    "Balance sheet": [
+      "Balance de situación",
+      "Un balance muestra activos, pasivos y patrimonio neto en un momento dado. Activos de 100 y pasivos de 60 implican patrimonio neto de 40."
+    ],
+    "Income statement": [
+      "Cuenta de resultados",
+      "Una cuenta de resultados resume ingresos y gastos reconocidos durante un período. Unos ingresos de 300 menos gastos reconocidos de 250 producen un beneficio de 50."
+    ],
+    "Revenue": [
+      "Ingresos de explotación",
+      "Los ingresos de explotación proceden de las actividades ordinarias antes de los gastos relacionados. Vender diez productos a 20 cada uno genera ingresos de 200, no 200 de beneficio."
+    ],
+    "Cost of goods sold (COGS)": [
+      "Coste de los bienes vendidos (COGS)",
+      "COGS es el coste reconocido de los bienes realmente vendidos. Si un producto que cuesta 12 se vende por 20, su COGS es 12 antes de otros gastos de la empresa."
+    ],
+    "Gross margin": [
+      "Margen bruto",
+      "El margen bruto es el beneficio bruto como proporción de los ingresos. Unos ingresos de 100 con coste de bienes vendidos de 60 producen un margen bruto del 40%; quedan por cubrir otros costes."
+    ],
+    "Net margin": [
+      "Margen neto",
+      "El margen neto relaciona el beneficio neto con los ingresos. Si el beneficio neto es 15 sobre ingresos de 100, el margen es del 15%, tras los gastos incluidos en el resultado neto."
+    ],
+    "EBITDA": [
+      "Beneficio antes de intereses, impuestos, depreciaciones y amortizaciones (EBITDA)",
+      "El EBITDA mide los resultados antes de intereses, impuestos, depreciación y amortización según un cálculo definido. No es flujo de caja libre y puede omitir importantes inversiones de capital."
+    ],
+    "CAPEX": [
+      "Gastos de capital (CAPEX)",
+      "CAPEX es el gasto para adquirir o mejorar activos de larga duración. Comprar equipos por 1.000 consume efectivo ahora, mientras el gasto contable puede repartirse a lo largo de varios años."
+    ],
+    "OPEX": [
+      "Gastos operativos (OPEX)",
+      "OPEX incluye costes recurrentes de funcionamiento, como alquileres o salarios. Un alquiler mensual de 200 suele ser un gasto operativo, a diferencia de comprar equipos."
+    ],
+    "Depreciation expense": [
+      "Gasto de depreciación",
+      "La depreciación distribuye el coste depreciable de un activo durante su vida útil. Un equipo de 1.000 sin valor residual, depreciado linealmente en cinco años, genera un gasto anual de 200."
+    ],
+    "Working capital": [
+      "Capital circulante",
+      "El capital circulante neto es el activo corriente menos el pasivo corriente. Activos corrientes de 500 y pasivos corrientes de 300 dan 200; no es lo mismo que el efectivo."
+    ],
+    "Break-even point": [
+      "Punto de equilibrio",
+      "Es el nivel de ventas donde los ingresos cubren los costes. Con costes fijos de 100 y una contribución de 5 por unidad, se necesitan 20 unidades para alcanzar el equilibrio en un modelo simple."
+    ],
+    "Accounts receivable": [
+      "Cuentas por cobrar",
+      "Las cuentas por cobrar son importes que deben a una empresa clientes u otras partes. Una venta facturada por 100 y aún impagada genera un derecho de cobro, no efectivo recibido."
+    ],
+    "Accounts payable": [
+      "Cuentas por pagar",
+      "Son importes que una empresa debe a sus proveedores u otras partes. Una factura de proveedor impagada de 80 es una obligación hasta su liquidación."
+    ],
+    "Free cash flow": [
+      "Flujo de caja libre",
+      "Una medida habitual de flujo de caja libre resta la inversión de capital del flujo de caja operativo. Un flujo operativo de 200 menos CAPEX de 70 da 130 según esa definición."
+    ],
+    "Correlation": [
+      "Correlación",
+      "La correlación mide la covariación lineal en una escala de −1 a +1. Un valor cercano a +1 indica movimientos similares en la muestra, no causalidad ni certeza sobre el comportamiento futuro."
+    ],
+    "Sharpe ratio": [
+      "Ratio de Sharpe",
+      "El ratio de Sharpe compara el rendimiento excedente medio con su desviación estándar durante períodos coherentes. Un rendimiento excedente del 6% y volatilidad del 12% dan 0,5 utilizando cifras anuales comparables."
+    ],
+    "Beta": [
+      "Beta",
+      "La beta estima la sensibilidad de los rendimientos de un activo frente a los rendimientos de una referencia. Una beta de 1,2 sugiere una mayor covariación media en un modelo ajustado, no una reacción garantizada del precio."
+    ],
+    "Rebalancing": [
+      "Reequilibrio de cartera",
+      "El reequilibrio ajusta el peso de los activos a una distribución elegida. Si una cartera 50/50 pasa a 60/40, las operaciones o nuevas aportaciones pueden restaurar los pesos, con posibles costes e impuestos."
+    ],
+    "Hedging": [
+      "Cobertura de riesgos (hedging)",
+      "La cobertura utiliza otra posición o acuerdo para reducir un riesgo específico. Una empresa con obligaciones en moneda extranjera puede fijar un tipo de cambio futuro; la cobertura también tiene costes y limitaciones."
+    ],
+    "Counterparty risk": [
+      "Riesgo de contraparte",
+      "Es la posibilidad de que otra parte incumpla sus obligaciones. Un contrato rentable puede causar pérdidas si quien debe pagar no puede hacerlo."
+    ],
+    "Opportunity cost": [
+      "Coste de oportunidad",
+      "El coste de oportunidad es el valor de la mejor alternativa descartada. Dedicar una hora libre a una tarea supone renunciar al beneficio del mejor uso alternativo de esa hora."
+    ],
+    "Dollar-cost averaging (DCA)": [
+      "Inversión periódica de importe fijo (DCA)",
+      "DCA significa comprar a intervalos con importes monetarios iguales. Gastar 100 a precios de 10 y 20 compra 15 unidades en total con un coste medio de 13,33; no elimina las pérdidas."
+    ],
+    "Arbitrage": [
+      "Arbitraje",
+      "El arbitraje busca ganancias derivadas de precios incoherentes para exposiciones equivalentes. Una diferencia de 2 puede desaparecer tras comisiones, demoras de transferencia y riesgo de ejecución."
+    ],
+    "Settlement": [
+      "Liquidación de operaciones",
+      "La liquidación es la finalización del intercambio de activos y pago tras una operación. Una operación ejecutada puede preceder a la entrega definitiva según las reglas del mercado."
+    ],
+    "Time in force": [
+      "Vigencia de la orden",
+      "La vigencia especifica cuándo caduca o se cancela una orden. Una orden del día suele caducar al cerrar la sesión de la plataforma si no se ejecuta."
+    ],
+    "Open interest": [
+      "Interés abierto",
+      "El interés abierto contabiliza contratos derivados pendientes, no todas las operaciones de un día. Abrir un contrato bilateral nuevo lo aumenta en uno; cerrarlo lo reduce en uno."
+    ],
+    "VWAP": [
+      "Precio medio ponderado por volumen (VWAP)",
+      "El VWAP pondera los precios ejecutados por volumen durante un período. Diez unidades a 5 y veinte a 8 dan (50+160)/30 = 7, no la media simple 6,5."
+    ],
+    "Bollinger Bands": [
+      "Bandas de Bollinger",
+      "Estas bandas sitúan límites superior e inferior alrededor de una media móvil mediante la desviación estándar. Bandas más anchas indican mayor dispersión reciente; tocar una banda no garantiza un giro."
+    ],
+    "Average true range (ATR)": [
+      "Rango verdadero medio (ATR)",
+      "El ATR suaviza rangos verdaderos que incluyen las diferencias respecto al cierre anterior. Un ATR mayor indica rangos de precio recientes más amplios, no la dirección de movimientos futuros."
+    ],
+    "Price gap": [
+      "Hueco de precio (gap)",
+      "Un hueco es un salto entre rangos negociados consecutivos, sin operaciones a los precios intermedios en los datos observados. Un máximo anterior de 100 y un mínimo siguiente de 105 ejemplifican un hueco alcista."
+    ],
+    "Breakout": [
+      "Ruptura (breakout)",
+      "Una ruptura describe un movimiento del precio más allá de un rango o nivel observado. Superar la resistencia de 100 puede calificarse como ruptura, pero el precio puede volver a bajar de ese nivel."
+    ],
+    "Airdrop": [
+      "Reparto de tokens (airdrop)",
+      "Un airdrop distribuye tokens a direcciones o usuarios elegibles según las reglas del proyecto. La reclamación puede exigir condiciones; los enlaces de reclamación no solicitados pueden ser fraudulentos."
+    ],
+    "Token unlock": [
+      "Desbloqueo de tokens",
+      "Un desbloqueo libera tokens antes restringidos para utilizarlos o transferirlos. Desbloquear 100 unidades no significa necesariamente acuñar unidades nuevas ni que se vayan a vender todas."
+    ],
+    "Wrapped token": [
+      "Token envuelto (wrapped token)",
+      "Un token envuelto representa otro activo mediante un puente, custodio o protocolo. Su valor depende del mecanismo y de la capacidad de canje o mantenimiento del respaldo."
+    ],
+    "Governance token": [
+      "Token de gobernanza",
+      "Un token de gobernanza puede conferir derechos de voto o propuesta en un protocolo. No tiene por qué representar patrimonio, ingresos ni control real si el voto está concentrado."
+    ],
+    "CBDC": [
+      "Moneda digital de banco central (CBDC)",
+      "Una CBDC es dinero digital emitido como pasivo de un banco central. No requiere una cadena de bloques pública y difiere de las monedas estables emitidas de forma privada."
+    ],
+    "Nonce": [
+      "Nonce",
+      "En Ethereum el nonce de una cuenta cuenta las transacciones salientes en orden y ayuda a evitar su repetición. En minería, el nonce tiene otra función: un valor que se modifica al buscar un hash válido."
+    ],
+    "UTXO": [
+      "Salida de transacción no gastada (UTXO)",
+      "Una UTXO es una salida de transacción no consumida que puede utilizarse como entrada en otra transacción. Gastar una salida de 10 puede producir una salida al destinatario y otra de cambio, menos la comisión."
+    ],
+    "Rollup": [
+      "Rollup",
+      "Un rollup ejecuta o agrega transacciones fuera de L1 y publica datos o compromisos según su diseño. Las reglas de verificación y retirada dependen del tipo de rollup."
+    ],
+    "Zero-knowledge proof": [
+      "Prueba de conocimiento cero",
+      "Una prueba de conocimiento cero puede demostrar una afirmación sin revelar el testimonio privado más allá de lo que la afirmación implica. Por ejemplo, puede demostrar que se conoce un secreto sin divulgarlo."
+    ],
+    "Slashing": [
+      "Penalización de participación (slashing)",
+      "El slashing sanciona ciertas infracciones de validadores reduciendo la participación según las reglas del protocolo. No todas las interrupciones provocan la penalización; las sanciones exactas varían por red."
+    ],
+    "Block explorer": [
+      "Explorador de bloques",
+      "Un explorador de bloques muestra información pública indexada del registro. Un identificador de transacción permite consultar su estado, pero el explorador no es la autoridad de consenso."
+    ],
+    "Overcollateralization": [
+      "Sobregarantía",
+      "La sobregarantía significa que el valor de la garantía supera la deuda. Una garantía de 150 que respalda deuda de 100 da un ratio de garantía del 150%; una caída de precios todavía puede causar liquidación."
+    ],
+    "Loan-to-value (LTV)": [
+      "Relación préstamo-valor (LTV)",
+      "LTV divide la deuda pendiente entre el valor de la garantía. Una deuda de 60 con garantía de 100 da un 60%; si la garantía cae a 80, el LTV aumenta al 75%."
+    ],
+    "Flash loan": [
+      "Préstamo instantáneo (flash loan)",
+      "Es un préstamo de protocolo que debe devolverse dentro de la misma transacción atómica o la transacción se revierte según sus reglas. No es un préstamo convencional a largo plazo."
+    ],
+    "Liquid staking": [
+      "Staking líquido",
+      "El staking líquido suele proporcionar un token transferible que representa un derecho ligado a activos comprometidos. Introduce riesgos adicionales de contrato, canje y precio."
+    ],
+    "Multisig": [
+      "Multifirma (multisig)",
+      "Un esquema multifirma requiere un número definido de aprobaciones para autorizar operaciones. Una política 2 de 3 exige dos de los tres firmantes autorizados; perder demasiadas claves puede bloquear el acceso."
+    ],
+    "Proof of reserves": [
+      "Prueba de reservas",
+      "Una prueba de reservas puede acreditar determinados activos en un momento concreto. Sin información fiable sobre pasivos y control de activos, no demuestra por sí sola la solvencia."
+    ],
+    "Ponzi scheme": [
+      "Esquema Ponzi",
+      "Un esquema Ponzi paga supuestos rendimientos con el dinero de nuevos participantes, en vez de ganancias genuinas sostenibles. Colapsa cuando el dinero entrante no cubre los pagos prometidos."
+    ],
+    "Wash trading": [
+      "Negociación ficticia (wash trading)",
+      "El wash trading crea actividad de negociación engañosa sin un cambio real de titularidad económica. Un volumen declarado alto puede exagerar la demanda real; estas prácticas pueden infringir las reglas del mercado."
+    ],
+    "Earnings per share (EPS)": [
+      "Beneficio por acción (BPA/EPS)",
+      "El EPS relaciona los beneficios atribuibles a accionistas ordinarios con el promedio ponderado de acciones. Beneficios de 200 repartidos entre 100 acciones dan un BPA básico de 2."
+    ],
+    "Price-to-earnings (P/E)": [
+      "Relación precio/beneficio (PER/P/E)",
+      "El PER divide el precio de una acción entre el beneficio por acción. Un precio de 60 y BPA anual de 3 implican un PER de 20; no es un plazo de recuperación garantizado."
+    ],
+    "Price-to-book (P/B)": [
+      "Relación precio/valor contable (P/B)",
+      "P/B compara el valor de mercado del patrimonio con su valor contable. Un valor de mercado de 200 y patrimonio contable de 100 implican 2; el valor contable puede diferir del económico."
+    ],
+    "Price-to-sales (P/S)": [
+      "Relación precio/ventas (P/S)",
+      "P/S divide la capitalización bursátil entre los ingresos anuales. Un valor de 300 e ingresos de 150 dan 2; las ventas por sí solas no muestran la rentabilidad."
+    ],
+    "Enterprise value (EV)": [
+      "Valor empresarial (EV)",
+      "Un EV simplificado suma el valor de mercado del patrimonio y la deuda, y resta el efectivo. Con patrimonio de 500, deuda de 100 y efectivo de 50, EV es 550; las definiciones más completas incluyen otros derechos."
+    ],
+    "EV/EBITDA": [
+      "Múltiplo EV/EBITDA",
+      "Compara el valor empresarial con el EBITDA. Un EV de 600 y EBITDA de 100 implican 6; las diferencias de inversión de capital y de deuda siguen siendo relevantes."
+    ],
+    "Return on equity (ROE)": [
+      "Rentabilidad sobre patrimonio (ROE)",
+      "El ROE compara el beneficio neto con el patrimonio neto medio. Un beneficio de 20 sobre un patrimonio medio de 100 da un 20%; el endeudamiento puede afectar al ratio."
+    ],
+    "Return on assets (ROA)": [
+      "Rentabilidad sobre activos (ROA)",
+      "Un cálculo habitual del ROA divide el beneficio neto entre los activos medios. Un beneficio de 10 sobre activos de 200 da un 5%; las convenciones de cálculo pueden variar."
+    ],
+    "Current ratio": [
+      "Ratio de liquidez corriente",
+      "Dividir el activo corriente entre el pasivo corriente mide la cobertura a corto plazo del balance. Activos de 150 y pasivos de 100 dan 1,5, sin demostrar que se puedan pagar las facturas puntualmente."
+    ],
+    "Quick ratio": [
+      "Prueba ácida (ratio de liquidez inmediata)",
+      "Compara los activos corrientes fácilmente realizables con los pasivos corrientes, normalmente sin inventario. Activos líquidos de 80 frente a pasivos de 100 dan 0,8."
+    ],
+    "Debt-to-equity": [
+      "Ratio deuda/patrimonio",
+      "Divide la deuda definida entre el patrimonio neto. Deuda de 75 y patrimonio de 50 dan 1,5; la definición de deuda varía y un patrimonio negativo dificulta la interpretación."
+    ],
+    "Interest coverage": [
+      "Cobertura de intereses",
+      "Una medida habitual divide el beneficio operativo antes de intereses e impuestos entre los gastos por intereses. Un EBIT de 80 e intereses de 20 dan cobertura de 4 veces."
+    ],
+    "Discounted cash flow (DCF)": [
+      "Flujos de caja descontados (DCF)",
+      "El DCF estima el valor actual a partir de flujos de caja futuros y tasas de descuento. Recibir 110 dentro de un año con una tasa de descuento del 10% tiene valor actual de 100; los pronósticos son inciertos."
+    ],
+    "Net present value (NPV)": [
+      "Valor actual neto (VAN/NPV)",
+      "El VAN resta el valor actual de las salidas del valor actual de las entradas. Una inversión que cuesta 100 y genera cobros descontados de 120 tiene VAN de 20 bajo sus supuestos."
+    ],
+    "Internal rate of return (IRR)": [
+      "Tasa interna de retorno (TIR/IRR)",
+      "La TIR es una tasa de descuento con la que el VAN es cero. Pagar 100 ahora y recibir 115 en un año da TIR del 15%; flujos complejos pueden tener varias soluciones."
+    ],
+    "Payback period": [
+      "Plazo de recuperación",
+      "El plazo de recuperación simple estima cuándo los cobros netos acumulados recuperan el coste inicial. Gastar 120 y recibir 30 al año da cuatro años, sin considerar descuento ni flujos posteriores."
+    ],
+    "Book value": [
+      "Valor en libros",
+      "El valor en libros es un importe contable según las reglas de contabilidad. Un equipo comprado por 500 y con depreciación acumulada de 200 tiene valor contable de 300 antes de otros ajustes."
+    ],
+    "Goodwill": [
+      "Fondo de comercio",
+      "El fondo de comercio puede surgir en adquisiciones empresariales cuando el importe pagado supera los activos netos identificables según las reglas contables. Puede deteriorarse después; no es efectivo."
+    ],
+    "Tax base": [
+      "Base imponible",
+      "La base imponible es el importe o valor al que se aplica un cálculo tributario. Si la base aplicable es 500 y el tipo fijo es del 10%, el impuesto es 50 antes de ajustes."
+    ],
+    "Marginal tax rate": [
+      "Tipo impositivo marginal",
+      "El tipo marginal se aplica a una porción adicional de renta imponible. Un tipo marginal del 20% no significa necesariamente que todos los ingresos tributen al 20%."
+    ],
+    "Effective tax rate": [
+      "Tipo impositivo efectivo",
+      "El tipo efectivo relaciona el total de impuestos con la base de ingresos elegida. Un impuesto de 150 sobre ingresos de 1.000 corresponde al 15%, aunque el tipo marginal máximo sea mayor."
+    ],
+    "Progressive tax": [
+      "Impuesto progresivo",
+      "Un impuesto progresivo utiliza tipos más altos para tramos mayores de su base. En un sistema hipotético, los primeros 100 al 10% y los siguientes 100 al 20% producen un impuesto total de 30."
+    ],
+    "Tax deduction": [
+      "Deducción fiscal",
+      "Una deducción normalmente reduce la base imponible si está permitida. Una base de 500 menos una deducción elegible de 100 pasa a 400; la elegibilidad real depende de la jurisdicción."
+    ],
+    "Tax credit": [
+      "Crédito fiscal",
+      "En algunos sistemas un crédito fiscal reduce directamente el impuesto calculado. Un impuesto de 80 menos un crédito elegible de 20 queda en 60, sujeto a reglas locales."
+    ],
+    "VAT": [
+      "Impuesto sobre el valor añadido (IVA)",
+      "El IVA es un impuesto de consumo que suele cobrarse en etapas de producción y distribución con deducción del impuesto soportado elegible. Con un tipo hipotético del 20%, un precio neto de 100 pasa a 120."
+    ],
+    "Capital gain": [
+      "Ganancia de capital",
+      "Es un aumento realizado o medido del valor de un activo respecto a su coste base. Vender a 130 después de comprar a 100 supone una ganancia de 30 antes de ajustes; las reglas fiscales varían."
+    ],
+    "Withholding tax": [
+      "Retención fiscal",
+      "Una retención implica que el pagador conserva un importe para el impuesto y lo ingresa conforme a las normas. Un pago bruto de 100 con 10 retenidos deja 90 recibidos; la obligación final puede ser distinta."
+    ],
+    "Tax residency": [
+      "Residencia fiscal",
+      "La residencia fiscal determina la situación tributaria de una persona o entidad conforme a leyes y tratados aplicables. La ciudadanía por sí sola no siempre la determina; pueden importar la presencia física y otros vínculos."
+    ],
+    "Insurance premium": [
+      "Prima de seguro",
+      "Una prima es el precio pagado por la cobertura de un seguro. Pagar 20 al mes cuesta 240 en un año si se mantiene la tarifa; la cobertura depende de la póliza."
+    ],
+    "Insurance deductible": [
+      "Franquicia de seguro",
+      "Una franquicia es el importe que asume el asegurado antes del reembolso aplicable. Con una pérdida cubierta de 500 y una franquicia de 100, una póliza simple puede pagar 400."
+    ],
+    "Coverage limit": [
+      "Límite de cobertura",
+      "El límite establece el máximo de pago por pérdidas específicas conforme a la póliza. Una pérdida cubierta de 1.500 con un límite de 1.000 puede dejar al menos 500 sin pagar."
+    ],
+    "Insurance exclusion": [
+      "Exclusión de seguro",
+      "Una exclusión determina circunstancias o pérdidas no cubiertas por la póliza. Por ejemplo, excluir inundaciones puede dejar daños por inundación sin indemnizar aunque se cubran otros daños por agua."
+    ],
+    "Insurance claim": [
+      "Reclamación de seguro",
+      "Una reclamación es una solicitud de prestación conforme a la póliza tras un siniestro cubierto. Presentarla inicia la evaluación; no garantiza su aprobación."
+    ],
+    "Underwriting": [
+      "Evaluación y suscripción de riesgos",
+      "La suscripción evalúa el riesgo y determina si se ofrece cobertura o financiación y bajo qué condiciones. Una evaluación puede conducir a una prima diferente, un límite distinto o un rechazo."
+    ],
+    "Reinsurance": [
+      "Reaseguro",
+      "El reaseguro transfiere parte del riesgo de una aseguradora a otra mediante contrato. Puede ayudar a repartir grandes pérdidas, pero añade exposición a la reaseguradora."
+    ],
+    "Debit card": [
+      "Tarjeta de débito",
+      "Una tarjeta de débito utiliza normalmente fondos de una cuenta vinculada, en vez de generar un préstamo de tarjeta de crédito. Un pago puede autorizarse antes de cargarse definitivamente a la cuenta."
+    ],
+    "Credit card": [
+      "Tarjeta de crédito",
+      "Una tarjeta de crédito permite pedir prestado para pagar dentro de un límite acordado. Una compra de 50 puede aumentar la deuda pendiente en 50; los intereses dependen del reembolso y las condiciones contractuales."
+    ],
+    "Payment authorization": [
+      "Autorización de pago",
+      "La autorización comprueba si se puede aceptar un pago y puede establecer una retención temporal. No equivale necesariamente a la transferencia final de dinero al comerciante."
+    ],
+    "Clearing": [
+      "Compensación (clearing)",
+      "La compensación calcula y concilia obligaciones antes de liquidarlas. Si dos participantes se deben 100 y 70 mutuamente, la compensación neta admisible puede dejar una obligación de pago de 30."
+    ],
+    "Chargeback": [
+      "Contracargo (chargeback)",
+      "Un contracargo revierte un pago con tarjeta mediante un procedimiento de disputa conforme a las reglas de la red. Difiere de un reembolso voluntario del comerciante y no se garantiza para toda reclamación."
+    ],
+    "Refund": [
+      "Reembolso",
+      "Un reembolso devuelve todo o parte de un pago anterior. Un reembolso de 20 sobre una compra de 50 deja un pago neto de 30, sin otros cargos."
+    ],
+    "IBAN": [
+      "Número internacional de cuenta bancaria (IBAN)",
+      "IBAN es un identificador normalizado de cuenta utilizado en sistemas bancarios participantes. Identifica una cuenta, no su contraseña; verifica los datos del destinatario antes de transferir."
+    ],
+    "SWIFT": [
+      "Red SWIFT",
+      "SWIFT proporciona mensajería segura y normalizada entre instituciones financieras. Los mensajes transmiten instrucciones de pago; la transferencia real se liquida mediante las cuentas o sistemas correspondientes."
+    ],
+    "SEPA": [
+      "Zona única de pagos en euros (SEPA)",
+      "SEPA armoniza ciertos pagos en euros entre países e instituciones participantes. No toda transferencia internacional es SEPA; la elegibilidad depende del esquema."
+    ],
+    "Remittance": [
+      "Remesa",
+      "Una remesa suele ser dinero enviado a otra persona, a menudo al extranjero. Enviar 100 con una comisión de 3 puede costar al remitente 103, según cómo se cobren los gastos."
+    ],
+    "Payment gateway": [
+      "Pasarela de pagos",
+      "Una pasarela encamina la información de pago entre un comerciante y los servicios de pago. Facilita el envío de solicitudes de transacción, pero no necesariamente custodia fondos."
+    ],
+    "Acquiring": [
+      "Adquirencia de pagos",
+      "La adquirencia es el servicio para comerciantes de aceptación y procesamiento de pagos con tarjeta. Una tienda puede recibir los ingresos de ventas menos comisiones contractuales después de la liquidación."
+    ],
+    "Escrow": [
+      "Depósito en garantía (escrow)",
+      "Un depósito en garantía mantiene dinero o activos hasta que se cumplen condiciones pactadas de liberación. Un intermediario puede liberar el pago después de una entrega documentada; los términos y riesgos varían."
+    ],
+    "Payment reconciliation": [
+      "Conciliación de pagos",
+      "La conciliación compara los registros de pago con los extractos y facturas. Si los registros muestran 100 pero el banco abona 97, la diferencia puede ser una comisión o un error que hay que investigar."
+    ],
+    "Fixed expenses": [
+      "Gastos fijos",
+      "Los gastos fijos permanecen relativamente estables durante un período o rango de actividad elegido. Un alquiler mensual de 400 puede ser fijo incluso si varía el gasto en alimentos."
+    ],
+    "Variable expenses": [
+      "Gastos variables",
+      "Los gastos variables cambian según la actividad o el consumo. Pagar 2 por trayecto supone un coste de transporte de 20 por diez viajes y 40 por veinte."
+    ],
+    "Disposable income": [
+      "Renta disponible",
+      "La renta disponible es el ingreso que queda tras los impuestos directos y otras deducciones similares aplicables, según la definición utilizada. Ingresos de 1.000 menos 150 dejan 850 para gastar o ahorrar."
+    ],
+    "Savings rate": [
+      "Tasa de ahorro",
+      "La tasa de ahorro relaciona el ahorro con una medida definida de ingresos. Ahorrar 100 de una renta disponible de 500 da una tasa del 20%."
+    ],
+    "Sinking fund": [
+      "Fondo para un gasto previsto",
+      "Este fondo reserva dinero para un gasto futuro conocido. Una factura prevista de 240 dentro de 12 meses puede financiarse ahorrando 20 al mes."
+    ],
+    "Cash reserve": [
+      "Reserva de efectivo",
+      "Una reserva de efectivo consiste en fondos inmediatamente disponibles mantenidos para necesidades inciertas. Una empresa que conserva 300 para imprevistos de nómina mantiene una reserva, no necesariamente una inversión."
+    ],
+    "Debt consolidation": [
+      "Consolidación de deudas",
+      "La consolidación combina varias deudas en un solo acuerdo de financiación. Reducir el número de pagos puede simplificar la gestión, pero el nuevo coste total puede ser mayor."
+    ],
+    "Loan term": [
+      "Plazo del préstamo",
+      "El plazo del préstamo es la duración acordada para la devolución. Un plazo más largo puede reducir cada cuota mientras aumenta el total de intereses, en condiciones por lo demás similares."
+    ],
+    "Installment": [
+      "Cuota",
+      "Una cuota es un pago parcial programado de una obligación. Seis cuotas de 50 cubren 300 si no hay cargos adicionales."
+    ],
+    "Arrears": [
+      "Atrasos de pago",
+      "Los atrasos son importes vencidos e impagados después de la fecha requerida. Un pago omitido de 40 puede generar atrasos de 40 más los cargos aplicables."
+    ],
+    "Debt service": [
+      "Servicio de la deuda",
+      "El servicio de la deuda es el principal y los intereses pagaderos durante un período. Pagar 80 de principal y 20 de intereses al mes da un servicio de deuda de 100 antes de otras comisiones."
+    ],
+    "Unemployment rate": [
+      "Tasa de desempleo",
+      "Es la proporción de desempleados en la población activa según una definición estadística. Con 5 desempleados y 95 ocupados, es del 5%, no el 5% de toda la población."
+    ],
+    "Productivity": [
+      "Productividad",
+      "La productividad relaciona el resultado de producción con los recursos empleados, como las horas trabajadas. Producir 60 unidades en diez horas da seis unidades por hora, independientemente del precio de venta."
+    ],
+    "Business cycle": [
+      "Ciclo económico",
+      "Un ciclo económico describe períodos alternos de expansión y contracción de la actividad económica. Sus fases no siguen un calendario fijo ni una duración predecible."
+    ],
+    "Money supply": [
+      "Oferta monetaria",
+      "La oferta monetaria mide los saldos similares al dinero mediante agregados definidos. Puede incluir efectivo y depósitos bancarios elegibles; distintos agregados abarcan distintos instrumentos."
+    ],
+    "Quantitative tightening (QT)": [
+      "Endurecimiento cuantitativo (QT)",
+      "La QT reduce las tenencias de activos del banco central, por ejemplo dejando vencer títulos sin reinvertirlos íntegramente. Sus efectos sobre liquidez y tipos dependen de las condiciones."
+    ],
+    "Yield curve": [
+      "Curva de rendimientos",
+      "La curva compara los rendimientos de instrumentos de deuda comparables con distintos vencimientos. Un rendimiento a un año del 3% y a diez años del 4% ilustra una pendiente positiva en esos puntos."
+    ],
+    "Primary market": [
+      "Mercado primario",
+      "En el mercado primario se venden valores recién emitidos a los inversores. Una empresa que emite acciones nuevas puede recibir los ingresos de la emisión; su reventa posterior es una operación distinta."
+    ],
+    "Secondary market": [
+      "Mercado secundario",
+      "En el mercado secundario se negocian valores previamente emitidos entre sus titulares. Comprar una acción existente a otro inversor normalmente no financia directamente al emisor."
+    ],
+    "Issuer": [
+      "Emisor",
+      "El emisor crea valores u otros instrumentos conforme a las reglas aplicables. Una empresa que emite bonos asume obligaciones contractuales frente a sus titulares."
+    ],
+    "Broker": [
+      "Intermediario financiero (bróker)",
+      "Un bróker intermedia operaciones para clientes según sus condiciones de servicio. Puede cobrar comisiones u otras remuneraciones; los acuerdos de ejecución y custodia varían."
+    ],
+    "Benchmark index": [
+      "Índice de referencia",
+      "Un índice de referencia sigue una cesta o segmento del mercado definido. Una cartera que rinde el 6% cuando su índice apropiado rinde el 8% queda dos puntos porcentuales por debajo."
+    ],
+    "Treasury bill": [
+      "Letra del Tesoro",
+      "Una letra del Tesoro es un instrumento de deuda pública a corto plazo, a menudo vendido por debajo del valor nominal. Comprarla a 98 y recibir 100 al vencimiento genera 2 antes de costes."
+    ],
+    "Convertible bond": [
+      "Bono convertible",
+      "Un bono convertible puede intercambiarse por acciones determinadas conforme a sus términos. Su valor depende de las perspectivas de devolución de deuda y los derechos de conversión."
+    ],
+    "Forward contract": [
+      "Contrato a plazo (forward)",
+      "Un forward acuerda hoy una operación o liquidación en una fecha futura. A diferencia de futuros estandarizados negociados en bolsa, suele negociarse individualmente y expone a las partes al riesgo de contraparte."
+    ],
+    "Swap contract": [
+      "Contrato de permuta financiera (swap)",
+      "Un swap intercambia flujos de caja o exposiciones acordadas entre las partes. Una permuta de tipos de interés puede intercambiar pagos a tipo fijo por pagos a tipo variable según un contrato."
+    ],
+    "Option premium": [
+      "Prima de opción",
+      "La prima es el precio pagado por una opción. Pagar 3 por unidad por una call con valor intrínseco de 5 al vencimiento genera un resultado neto de 2 por unidad antes de comisiones."
+    ],
+    "Gross profit": [
+      "Beneficio bruto",
+      "El beneficio bruto equivale a los ingresos menos el coste de ventas correspondiente. Ingresos de 250 y coste de ventas de 150 dan beneficio bruto de 100 antes de otros gastos."
+    ],
+    "Operating profit": [
+      "Beneficio operativo",
+      "El beneficio operativo mide los resultados de explotación según la presentación contable aplicable. Beneficio bruto de 100 menos gastos operativos de 60 da 40 en un ejemplo simplificado."
+    ],
+    "Retained earnings": [
+      "Beneficios retenidos",
+      "Los beneficios retenidos acumulan beneficios reconocidos menos distribuciones y ajustes pertinentes. Un beneficio de 50 con dividendos de 20 aumenta los beneficios retenidos en 30 antes de otros cambios."
+    ],
+    "Inventory": [
+      "Inventario",
+      "El inventario incluye bienes o materiales mantenidos para venta o producción. Comprar diez artículos a 5 genera un coste de inventario de 50 antes de otros costes imputables o deterioros."
+    ],
+    "Accrual accounting": [
+      "Contabilidad de devengo",
+      "La contabilidad de devengo reconoce hechos económicos cuando se cumplen los criterios de reconocimiento, no solo cuando se mueve dinero. Un servicio prestado puede generar ingresos antes de que pague el cliente."
+    ],
+    "Cash accounting": [
+      "Contabilidad de caja",
+      "La contabilidad de caja suele registrar cobros y pagos cuando cambia de manos el efectivo, conforme a sus reglas. Un cliente que paga el mes siguiente puede desplazar el cobro registrado a ese mes."
+    ],
+    "Contribution margin": [
+      "Margen de contribución",
+      "El margen de contribución es el ingreso de ventas menos los costes variables. Vender por 20 con coste variable de 12 deja 8 para cubrir costes fijos y beneficios."
+    ],
+    "Markup": [
+      "Recargo sobre coste (markup)",
+      "El markup mide el incremento sobre el coste, normalmente como porcentaje del propio coste. Un coste de 80 y precio de venta de 100 generan un recargo del 25%, pero un margen bruto del 20%."
+    ],
+    "Burn rate": [
+      "Tasa de consumo de efectivo (burn rate)",
+      "La tasa neta de consumo describe la rapidez con la que disminuyen las reservas de efectivo. Si una empresa emergente gasta 50 y recibe 20 al mes, su consumo neto simplificado es 30 mensuales."
+    ],
+    "Cash runway": [
+      "Autonomía de efectivo (cash runway)",
+      "Estima cuánto durará el efectivo disponible con una tasa de consumo supuesta. Un efectivo de 300 y consumo neto mensual de 30 implican diez meses si las condiciones no cambian."
+    ],
+    "Tick size": [
+      "Incremento mínimo de precio (tick size)",
+      "El tick size es el incremento mínimo de precio permitido en una plataforma. Con un incremento de 0,05, los precios 10,00 y 10,05 pueden ser válidos, pero 10,03 no."
+    ],
+    "Lot size": [
+      "Tamaño de lote",
+      "Un tamaño de lote fija una cantidad de negociación o un incremento permitido de cantidad. Un lote de 10 unidades puede exigir órdenes en múltiplos de 10 según las reglas del mercado."
+    ],
+    "Notional value": [
+      "Valor nocional",
+      "El valor nocional mide la exposición subyacente de una posición. Un contrato de 20 unidades a 50 tiene valor nocional de 1.000, que no equivale necesariamente al margen pagado."
+    ],
+    "Good-till-cancelled (GTC)": [
+      "Vigente hasta cancelación (GTC)",
+      "Una orden GTC sigue activa hasta su ejecución, cancelación o vencimiento definido por la plataforma. La etiqueta no garantiza una vigencia indefinida en todas las plataformas."
+    ],
+    "Immediate-or-cancel (IOC)": [
+      "Ejecución inmediata o cancelación (IOC)",
+      "Una orden IOC se ejecuta de inmediato en la medida permitida y cancela la parte no ejecutada. Si solo se pueden ejecutar 30 de 50, las 20 restantes se cancelan según las reglas habituales."
+    ],
+    "Fill-or-kill (FOK)": [
+      "Ejecución íntegra o cancelación (FOK)",
+      "Una orden FOK exige ejecución completa inmediata o cancelación. Una orden de 50 unidades con solo 30 disponibles no se ejecutará parcialmente según las reglas FOK habituales."
+    ],
+    "Mark price": [
+      "Precio de referencia (mark price)",
+      "Algunas plataformas de derivados utilizan un precio de referencia calculado para los resultados no realizados o la liquidación. Puede diferir del último precio negociado según la metodología de la plataforma."
+    ],
+    "Margin call": [
+      "Llamada de margen",
+      "Una llamada de margen exige garantía adicional o reducir la exposición tras incumplir un requisito. Algunas plataformas liquidan automáticamente sin conceder tiempo de respuesta."
+    ],
+    "Doji": [
+      "Doji",
+      "Una vela doji tiene precios de apertura y cierre iguales o muy próximos. Describe indecisión o equilibrio durante un intervalo, no un punto de giro garantizado."
+    ],
+    "Hammer candlestick": [
+      "Vela martillo",
+      "Una vela con forma de martillo tiene cuerpo pequeño cerca de la parte superior y mecha inferior larga, que suele analizarse tras una caída. Describe rechazo del precio dentro de un período, no una prueba de recuperación."
+    ],
+    "Engulfing pattern": [
+      "Patrón envolvente",
+      "Un patrón envolvente suele significar que el segundo cuerpo real cubre el cuerpo anterior en dirección opuesta. Su interpretación depende del contexto y no constituye una certeza predictiva."
+    ],
+    "Momentum": [
+      "Impulso (momentum)",
+      "El impulso describe la velocidad o intensidad de movimientos de precio recientes. Una subida de 100 a 110 durante cinco períodos tiene un impulso simple de precio de 10 según esa medida."
+    ],
+    "Stochastic oscillator": [
+      "Oscilador estocástico",
+      "El oscilador estocástico compara el precio de cierre con un rango reciente entre máximo y mínimo. Un cierre de 90 en un rango de 50 a 100 da un %K bruto de 80 con la fórmula habitual."
+    ],
+    "False breakout": [
+      "Falsa ruptura",
+      "Se produce cuando el precio supera un nivel, pero posteriormente regresa al rango anterior. Subir por encima de 100 y volver a 98 puede ilustrarlo retrospectivamente."
+    ],
+    "Market risk": [
+      "Riesgo de mercado",
+      "El riesgo de mercado es la exposición a cambios de precios, tipos de interés o tipos de cambio de mercado. Un activo de valor 100 que cae a 80 demuestra una pérdida potencial de mercado de 20."
+    ],
+    "Credit risk": [
+      "Riesgo de crédito",
+      "Es la posibilidad de que un prestatario o emisor no pague las obligaciones pactadas. Un bono puede perder valor si se deteriora la capacidad de devolución del emisor."
+    ],
+    "Liquidity risk": [
+      "Riesgo de liquidez",
+      "El riesgo de liquidez incluye la dificultad de vender un activo a precios razonables o atender pagos al vencimiento. Un valor aparente de 100 no ayuda si no hay comprador cuando se necesita efectivo."
+    ],
+    "Operational risk": [
+      "Riesgo operativo",
+      "El riesgo operativo surge de fallos en procesos, personas, sistemas o acontecimientos externos. Una interrupción del sistema de pagos puede causar pérdidas incluso con precios estables de los activos."
+    ],
+    "Concentration risk": [
+      "Riesgo de concentración",
+      "El riesgo de concentración es la exposición excesiva a un único activo, emisor o fuente de riesgo compartida. Mantener cinco activos del mismo sector puede seguir dejando una exposición común considerable."
+    ],
+    "Scenario analysis": [
+      "Análisis de escenarios",
+      "El análisis de escenarios examina resultados en distintas condiciones hipotéticas. Comparar caídas de ventas del 5%, 15% y 30% ayuda a explorar sensibilidades sin predecir probabilidades."
+    ],
+    "Stress testing": [
+      "Prueba de resistencia (stress test)",
+      "Examina la resistencia bajo supuestos graves pero plausibles. Simular una fuerte caída de precios y retrasos en pagos puede revelar vulnerabilidades; no abarca todos los acontecimientos futuros."
+    ],
+    "Total token supply": [
+      "Oferta total de tokens",
+      "La oferta total suele contabilizar tokens emitidos menos las quemas reconocidas. Si se acuñaron 1.000 y se quemaron 100, la oferta total es de 900 según esa definición; algunos pueden seguir bloqueados."
+    ],
+    "Initial coin offering (ICO)": [
+      "Oferta inicial de monedas (ICO)",
+      "Una ICO distribuye tokens para conseguir recursos para un proyecto. Los derechos de los tokens, la transparencia, el tratamiento normativo y la probabilidad de fracaso del proyecto varían mucho."
+    ],
+    "Utility token": [
+      "Token de utilidad",
+      "Un token de utilidad suele diseñarse para facilitar acceso a un servicio o función. Su etiqueta por sí sola no determina la clasificación legal, derechos de canje ni estabilidad de precio."
+    ],
+    "Tokenized asset": [
+      "Activo tokenizado",
+      "La tokenización representa un activo o derecho relacionado mediante tokens digitales. Un token vinculado a un inmueble no transmite automáticamente su propiedad legal; importan la documentación y los derechos exigibles."
+    ],
+    "Real-world assets (RWA)": [
+      "Activos del mundo real (RWA)",
+      "En el sector cripto, RWA se refiere a activos o derechos externos representados o usados en cadenas de bloques. Un token vinculado a un bono depende de acuerdos jurídicos y de custodia externos a la cadena."
+    ],
+    "Digital signature": [
+      "Firma digital",
+      "Una firma criptográfica permite verificar la autorización y la integridad del mensaje mediante una clave pública. Modificar una transacción firmada generalmente invalida su firma; no oculta el mensaje."
+    ],
+    "Merkle tree": [
+      "Árbol de Merkle",
+      "Un árbol de Merkle combina hashes en una raíz que representa de forma verificable un conjunto de datos. Una prueba de inclusión puede verificar un registro utilizando pocos hashes en vez de descargar todos los registros."
+    ],
+    "Chain reorganization": [
+      "Reorganización de cadena",
+      "Una reorganización sustituye un historial de cadena aceptado recientemente por otro válido según las reglas de consenso. Las transacciones previamente incluidas pueden volver a estar pendientes o incluirse en otro lugar."
+    ],
+    "Account abstraction": [
+      "Abstracción de cuentas",
+      "Permite una autorización de transacciones programable en lugar de depender solo de una clave. Una cuenta inteligente puede requerir varias aprobaciones o permitir recuperación conforme a su código."
+    ],
+    "Maximal extractable value (MEV)": [
+      "Valor máximo extraíble (MEV)",
+      "MEV se refiere al valor que puede obtenerse mediante decisiones de inclusión y ordenación de transacciones en bloques. Esos incentivos pueden afectar a los costes de ejecución de usuarios y al diseño de la red."
+    ],
+    "EVM": [
+      "Máquina virtual de Ethereum (EVM)",
+      "La EVM es el entorno de ejecución del código de bytes de los contratos inteligentes de Ethereum. Los nodos procesan operaciones según reglas compartidas para acordar cambios de estado."
+    ],
+    "Liquidity mining": [
+      "Minería de liquidez",
+      "La minería de liquidez recompensa la aportación de liquidez elegible con incentivos, a menudo tokens. Las recompensas pueden perder valor y no cubrir pérdidas de la posición subyacente."
+    ],
+    "Health factor": [
+      "Factor de salud",
+      "Algunos protocolos de préstamos calculan un factor de salud a partir de la garantía ajustada y la deuda. Un valor cercano al umbral de liquidación del protocolo indica vulnerabilidad; las fórmulas varían."
+    ],
+    "Price impact": [
+      "Impacto en el precio",
+      "El impacto en el precio es el cambio en la cotización disponible causado por el propio tamaño de una operación. Un intercambio mayor contra un fondo de poca profundidad puede producir un peor precio medio, incluso sin operaciones externas."
+    ],
+    "Protocol treasury": [
+      "Tesorería del protocolo",
+      "Una tesorería de protocolo mantiene recursos para usos aprobados, como desarrollo o incentivos. Sus activos no son necesariamente distribuibles a los titulares de tokens."
+    ],
+    "Social engineering": [
+      "Ingeniería social",
+      "La ingeniería social manipula a las personas para que revelen información o autoricen acciones. Una supuesta solicitud urgente de asistencia puede estar diseñada para eludir verificaciones normales."
+    ],
+    "Address poisoning": [
+      "Envenenamiento de direcciones",
+      "Intenta hacer que una dirección engañosa aparezca en el historial de transacciones. Comparar el destino completo con una dirección verificada de forma independiente ayuda a evitar transferencias erróneas."
+    ],
+    "Recovery scam": [
+      "Estafa de recuperación de activos",
+      "Estas estafas prometen recuperar activos perdidos a cambio de comisiones o información sensible. Prometer recuperación garantizada no demuestra capacidad para realizarla; no reveles los secretos de tu cartera."
+    ],
+    "Loss aversion": [
+      "Aversión a la pérdida",
+      "Describe la tendencia a sentir las pérdidas con más intensidad que las ganancias equivalentes. Perder 10 puede doler más de lo que satisface ganar 10, lo que afecta a las decisiones."
+    ],
+    "Confirmation bias": [
+      "Sesgo de confirmación",
+      "El sesgo de confirmación favorece información que respalda creencias existentes. Una persona puede fijarse en pronósticos positivos sobre un activo que posee e ignorar pruebas fiables en contra."
+    ],
+    "Sunk cost fallacy": [
+      "Falacia del coste hundido",
+      "La falacia del coste hundido considera que los gastos pasados irrecuperables son un motivo para continuar. El dinero ya gastado no puede recuperarse solo incurriendo en más gastos; los costes y beneficios futuros se evalúan por separado."
+    ]
+  }
+}
