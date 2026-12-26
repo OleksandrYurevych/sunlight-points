@@ -419,6 +419,7 @@ $('el-form').onsubmit=async e=>{e.preventDefault();const args=quote(),u=uid();if
 #sm-course .sm-psych-check input{width:18px;height:18px;flex:none;accent-color:#d8ac5d}
 </style>
 <script src="./sunmarket-locales.js?v=37"></script>
+<script src="./sunmarket-expanded-analysis.js?v=1"></script>
 <script src="./sunmarket-progress.js?v=1"></script>
 <style id="sl-academy-tracks-style">
 #academySection .sl-academy-track{border:1px solid #806c37;border-radius:10px;padding:12px;margin:14px 0;display:grid;gap:9px;text-align:start}
@@ -1201,7 +1202,7 @@ function trackCryptoVisit(p,lesson){if(!cryptoBridge||!cryptoUid||!cryptoLoaded|
  const add=(tag,attrs,txt,parent=svg)=>{const e=document.createElementNS(ns,tag);for(const [k,v] of Object.entries(attrs))e.setAttribute(k,String(v));if(txt!==undefined)e.textContent=txt;parent.append(e);return e};
  const buckets=new Map(),ms=interval*60000;
  for(const row of trades){const p=Number(row.price),q=Number(row.amount_sp),time=Math.floor(new Date(row.created_at).getTime()/ms)*ms;if(!Number.isFinite(p)||p<=0||!Number.isFinite(time)||!Number.isFinite(q))continue;let c=buckets.get(time);if(!c){c={time,o:p,h:p,l:p,c:p,v:0,qty:0,turnover:0};buckets.set(time,c)}c.h=Math.max(c.h,p);c.l=Math.min(c.l,p);c.c=p;c.v+=q;const qty=Number(row.quantity_mv);if(Number.isFinite(qty)&&qty>0){c.qty+=qty;c.turnover+=p*qty;}else{c.qty=NaN;c.turnover=NaN;}}
- const all=[...buckets.values()].sort((a,b)=>a.time-b.time);viewportBars=all;const view=viewportApi()?.windowOf(all,viewportCount,viewportAnchor)||{start:Math.max(0,all.length-60),end:all.length,anchor:null,count:60};viewportAnchor=view.anchor;viewportCount=view.count;const candles=all.slice(view.start,view.end);navigationTools();
+ const all=[...buckets.values()].sort((a,b)=>a.time-b.time);window.SunMarketExpandedAnalysis?.render(all,ms);viewportBars=all;const view=viewportApi()?.windowOf(all,viewportCount,viewportAnchor)||{start:Math.max(0,all.length-60),end:all.length,anchor:null,count:60};viewportAnchor=view.anchor;viewportCount=view.count;const candles=all.slice(view.start,view.end);navigationTools();
  const price=p=>Number(p).toFixed(4),timeLabel=ms=>new Date(ms).toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'}),dateLabel=ms=>new Date(ms).toLocaleString([], {month:'short',day:'numeric',hour:'2-digit',minute:'2-digit'});
  const head=$('sm-demo-ohlc'),vol=$('sm-demo-volume'),range=$('sm-demo-range');
  if(!candles.length){$('sm-indicator-panels').replaceChildren();$('sm-pattern-info').textContent=pw()[2];$('sm-pattern-select').disabled=true;head.textContent='O —  H —  L —  C —';vol.textContent='VOL —';range.textContent='';add('text',{x:w/2,y:200,'text-anchor':'middle',fill:'#9aa9b9','font-size':14},t()[7]);return}
