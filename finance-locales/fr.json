@@ -321,6 +321,326 @@
     "Depeg": [
       "Perte d'ancrage",
       "Une perte d'ancrage se produit lorsqu'un actif s'écarte de son cours cible. Un jeton lié au dollar coté 0,85 dollar présente un écart de 15 % sous la cible."
+    ],
+    "Tokenomics": [
+      "Économie du jeton (tokenomics)",
+      "La tokenomics décrit l'offre, la répartition, les calendriers de libération et les incitations économiques d'un système de jetons. Un important déblocage à venir peut accroître l'offre en circulation sans garantir une baisse du prix."
+    ],
+    "Market capitalization": [
+      "Capitalisation boursière",
+      "La capitalisation correspond généralement à l'offre en circulation multipliée par le prix actuel. Un million d'unités à 2 donnent 2 millions ; cela ne représente pas les liquidités investies ou disponibles au retrait."
+    ],
+    "Circulating supply": [
+      "Offre en circulation",
+      "L'offre en circulation estime les unités accessibles au public selon la méthode du fournisseur de données. Si 1 000 jetons existent mais que 400 sont exclus car bloqués, il peut y en avoir 600 en circulation."
+    ],
+    "Maximum supply": [
+      "Offre maximale",
+      "L'offre maximale est le plafond d'émission prévu par les règles du protocole, s'il en existe un. Un plafond de 1 000 ne signifie pas que les 1 000 unités sont déjà émises."
+    ],
+    "FDV": [
+      "Valorisation entièrement diluée (FDV)",
+      "La FDV estime la valorisation à partir d'une mesure plus large de l'offre, souvent l'offre maximale, multipliée par le prix actuel. Un plafond de 1 000 à 2 donne 2 000 selon la définition du fournisseur."
+    ],
+    "Minting": [
+      "Création de jetons (minting)",
+      "Le minting crée de nouvelles unités selon les règles du jeton ou du protocole. Émettre 100 nouveaux jetons augmente l'offre totale de 100 sauf changement compensatoire."
+    ],
+    "Token burn": [
+      "Destruction de jetons (burn)",
+      "Le burn retire des jetons de l'offre utilisable selon les règles du protocole. Détruire 100 jetons sur 1 000 en laisse 900 utilisables si rien d'autre ne change ; le prix ne monte pas nécessairement."
+    ],
+    "Vesting": [
+      "Acquisition progressive (vesting)",
+      "Le vesting rend les jetons alloués disponibles selon certaines conditions ou un calendrier. Une allocation de 120 libérée uniformément pendant 12 mois donne 10 par mois."
+    ],
+    "Halving": [
+      "Réduction de moitié (halving)",
+      "Un halving divise par deux la récompense d'émission définie par le protocole. Une récompense passant de 6 à 3 réduit cette composante de l'émission, sans affecter les soldes existants."
+    ],
+    "Hash": [
+      "Empreinte cryptographique (hash)",
+      "Un hash est une empreinte de longueur fixe calculée à partir de données par une fonction de hachage. Une modification minime de l'entrée change normalement fortement l'empreinte ; le hachage n'est pas du chiffrement."
+    ],
+    "Block": [
+      "Bloc",
+      "Un bloc regroupe des enregistrements et métadonnées suivant les règles d'une chaîne de blocs. Il référence généralement un bloc précédent ; les réseaux diffèrent quant à l'acceptation des blocs."
+    ],
+    "Node": [
+      "Nœud",
+      "Un nœud est un logiciel ou une machine participant à un réseau. Certains nœuds vérifient les enregistrements indépendamment ; d'autres servent des clients légers ou relaient des données."
+    ],
+    "Consensus": [
+      "Consensus",
+      "Le consensus regroupe les règles et mécanismes permettant aux participants de s'accorder sur l'état valide du registre. Les protocoles résolvent les historiques concurrents de différentes façons."
+    ],
+    "Proof of Work (PoW)": [
+      "Preuve de travail (PoW)",
+      "La PoW utilise le calcul pour rendre coûteuse la proposition d'historiques de blocs concurrents. Les mineurs Bitcoin recherchent des empreintes valides, tandis que les nœuds vérifient les résultats."
+    ],
+    "Proof of Stake (PoS)": [
+      "Preuve d'enjeu (PoS)",
+      "La PoS utilise des actifs engagés et des incitations du protocole pour sélectionner ou discipliner les validateurs. Les règles varient et un comportement malhonnête peut entraîner des sanctions."
+    ],
+    "Mining": [
+      "Minage",
+      "Le minage en PoW consiste à rivaliser pour produire des blocs valides par le calcul. Les récompenses, équipements et coûts énergétiques déterminent le résultat économique ; aucun bénéfice n'est assuré."
+    ],
+    "Validator": [
+      "Validateur",
+      "Un validateur participe à la vérification ou à la proposition de blocs selon les règles de consensus. Dans de nombreux systèmes PoS, il doit engager des actifs et respecter des exigences de disponibilité."
+    ],
+    "Transaction ID (TxID)": [
+      "Identifiant de transaction (TxID)",
+      "Un identifiant de transaction distingue une transaction réseau et permet de consulter son état dans un explorateur. Un identifiant seul ne prouve pas que son exécution a réussi."
+    ],
+    "Confirmation": [
+      "Confirmation",
+      "Une confirmation indique l'inclusion de la transaction ou l'ajout de blocs suivants selon les règles du réseau. Plusieurs confirmations réduisent souvent le risque d'annulation, mais les politiques d'acceptation varient."
+    ],
+    "Finality": [
+      "Finalité",
+      "La finalité décrit à quel point le réseau considère une transaction comme définitivement réglée. Certains protocoles offrent une finalité probabiliste et d'autres une finalisation explicite sous certaines hypothèses."
+    ],
+    "Mempool": [
+      "Mempool (file de transactions)",
+      "Une mempool est l'ensemble des transactions en attente d'inclusion connu d'un nœud. Les nœuds peuvent détenir des ensembles différents, et l'inclusion n'est pas garantie."
+    ],
+    "Gas": [
+      "Gaz (gas)",
+      "Le gaz mesure l'utilisation des ressources de calcul sur des réseaux tels qu'Ethereum. Le gaz consommé multiplié par son prix effectif détermine une composante des frais ; les opérations complexes nécessitent souvent davantage de gaz."
+    ],
+    "Smart contract": [
+      "Contrat intelligent",
+      "Un contrat intelligent est du code exécuté sur le réseau qui modifie son état selon des règles précises. Un contrat d'entiercement peut libérer les fonds lorsque ses conditions codées sont réunies, mais des erreurs de code ou de données restent possibles."
+    ],
+    "Layer 1": [
+      "Couche 1 (Layer 1)",
+      "La couche 1 est la chaîne de blocs de base dont le propre consensus règle les transactions. Bitcoin et Ethereum en sont des exemples ; leur sécurité et capacité diffèrent."
+    ],
+    "Layer 2": [
+      "Couche 2 (Layer 2)",
+      "Les systèmes de couche 2 traitent des activités hors de la couche d'exécution de base et utilisent la couche 1 pour certains aspects du règlement ou de la sécurité. Les modalités de retrait et hypothèses de confiance varient."
+    ],
+    "Fork": [
+      "Bifurcation (fork)",
+      "Une bifurcation correspond à une divergence de l'historique ou des règles d'un protocole. Une bifurcation dure peut créer des règles incompatibles ; elle ne crée pas toujours une nouvelle monnaie durable."
+    ],
+    "Bridge": [
+      "Pont interchaînes",
+      "Un pont transfère des messages ou des représentations d'actifs entre réseaux. Il peut verrouiller un actif sur un réseau et en émettre une représentation sur un autre ; les défaillances peuvent engendrer des pertes."
+    ],
+    "Oracle": [
+      "Oracle",
+      "Un oracle fournit des données à une application de chaîne de blocs, par exemple un prix extérieur. Si un contrat de prêt reçoit un prix incorrect, ses décisions peuvent aussi être erronées."
+    ],
+    "DeFi": [
+      "Finance décentralisée (DeFi)",
+      "La DeFi désigne des applications financières bâties sur des protocoles de chaînes de blocs, souvent accessibles directement par des portefeuilles. Les risques liés au code, à la gouvernance, à la liquidité et aux oracles subsistent."
+    ],
+    "CEX": [
+      "Plateforme centralisée (CEX)",
+      "Une CEX est une plateforme d'échange exploitée par une organisation centrale, qui détient souvent les actifs des clients. Les soldes de compte peuvent être des écritures internes plutôt que des avoirs directs sur la chaîne."
+    ],
+    "DEX": [
+      "Plateforme décentralisée (DEX)",
+      "Une DEX exécute des échanges par des protocoles de chaînes de blocs, généralement à l'aide de portefeuilles d'utilisateurs. Certaines emploient des pools de liquidité, d'autres des carnets d'ordres ; le risque lié aux contrats intelligents demeure."
+    ],
+    "AMM": [
+      "Teneur de marché automatisé (AMM)",
+      "Un AMM utilise une règle pour coter les échanges à partir d'actifs regroupés. Un modèle courant utilise x×y=k ; acheter un actif modifie le rapport et donc le prix proposé."
+    ],
+    "Liquidity pool": [
+      "Pool de liquidité",
+      "Un pool contient des actifs accessibles pour des échanges ou autres opérations du protocole. Sa taille et sa composition influent sur les cotations, les frais et l'exposition des fournisseurs."
+    ],
+    "Liquidity provider (LP)": [
+      "Fournisseur de liquidité (LP)",
+      "Un LP engage des actifs dans un marché ou un pool suivant ses règles. Des frais peuvent s'accumuler, mais les variations de prix et défaillances de contrats peuvent entraîner des pertes."
+    ],
+    "Impermanent loss": [
+      "Perte impermanente",
+      "La perte impermanente compare la position d'un fournisseur d'AMM à la simple détention des actifs déposés après variation des prix relatifs. Les frais peuvent la compenser, mais un retrait peut concrétiser le manque à gagner."
+    ],
+    "Staking": [
+      "Mise en jeu (staking)",
+      "Le staking du protocole engage des actifs pour soutenir le consensus réseau, éventuellement contre des récompenses. Blocages, sanctions et baisses de prix peuvent dépasser les récompenses ; les produits des plateformes peuvent fonctionner différemment."
+    ],
+    "Yield farming": [
+      "Agriculture de rendement (yield farming)",
+      "Le yield farming utilise des positions DeFi pour rechercher des frais, intérêts ou jetons incitatifs. Les rendements annoncés peuvent évoluer rapidement et ne constituent pas des bénéfices garantis."
+    ],
+    "APR": [
+      "Taux annuel (APR)",
+      "Dans l'exemple simple, l'APR annualise un taux sans supposer de réinvestissement. À 12 % d'intérêt annuel simple, 100 rapportent 12 en un an avant frais ; les informations sur les prêts peuvent inclure des frais."
+    ],
+    "APY": [
+      "Rendement annuel composé (APY)",
+      "L'APY exprime la croissance annuelle avec capitalisation selon des hypothèses précises. Un taux constant de 1 % par mois réinvesti donne environ 12,68 % par an ; les résultats réels peuvent différer."
+    ],
+    "TVL": [
+      "Valeur totale verrouillée (TVL)",
+      "La TVL estime la valeur actuelle des actifs déposés dans un protocole. Elle peut augmenter uniquement en raison de la hausse de prix des jetons ; les méthodes de calcul diffèrent."
+    ],
+    "DAO": [
+      "Organisation autonome décentralisée (DAO)",
+      "Une DAO coordonne les décisions par des mécanismes de gouvernance convenus, souvent des contrats et des votes. Le pouvoir de vote peut être concentré ; le degré de décentralisation dépend de la conception."
+    ],
+    "NFT": [
+      "Jeton non fongible (NFT)",
+      "Un NFT est un jeton distingué par un identifiant plutôt que par des unités interchangeables. Détenir un NFT associé à une œuvre ne confère pas automatiquement le droit d'auteur."
+    ],
+    "Wallet": [
+      "Portefeuille numérique",
+      "Un portefeuille gère les identifiants ou interfaces d'autorisation de transactions. Les actifs sont inscrits au registre et ne sont pas physiquement stockés dans l'application."
+    ],
+    "Public address": [
+      "Adresse publique",
+      "Une adresse identifie une destination ou un compte sur un réseau. Une adresse compatible avec une chaîne peut ne pas être sûre sur une autre : vérifier le réseau et le destinataire."
+    ],
+    "Private key": [
+      "Clé privée",
+      "Une clé privée autorise les signatures contrôlant les actifs ou comptes. Quiconque l'obtient peut prendre le contrôle ; elle ne doit pas être communiquée au support ni saisie sur des sites inconnus."
+    ],
+    "Seed phrase": [
+      "Phrase de récupération",
+      "Une phrase de récupération peut régénérer les clés d'un portefeuille selon ses règles de dérivation. Toute personne en possession de la phrase peut restaurer le portefeuille ; ne jamais la divulguer dans des messages, captures d'écran ou cours vidéo."
+    ],
+    "Custodial wallet": [
+      "Portefeuille avec dépositaire",
+      "Un dépositaire contrôle les clés ou l'accès aux actifs pour le compte de l'utilisateur. La récupération du compte peut être plus aisée, mais l'accès dépend de la solvabilité et des politiques du prestataire."
+    ],
+    "Self-custody": [
+      "Autogarde",
+      "L'autogarde signifie que l'utilisateur contrôle les identifiants de signature. Perdre les données de récupération ou signer une transaction malveillante peut entraîner une perte définitive d'accès."
+    ],
+    "Hot wallet": [
+      "Portefeuille à chaud",
+      "Un portefeuille à chaud utilise les identifiants de signature dans un environnement connecté à Internet. Il est pratique mais exposé aux logiciels malveillants et à l'hameçonnage."
+    ],
+    "Cold wallet": [
+      "Portefeuille à froid",
+      "Le stockage à froid conserve les identifiants de signature hors ligne. Il réduit certains risques en ligne, mais la perte physique, les mauvaises sauvegardes et les autorisations malveillantes restent possibles."
+    ],
+    "2FA": [
+      "Authentification à deux facteurs (2FA)",
+      "La 2FA exige deux facteurs d'identification distincts, tels qu'un mot de passe et une clé matérielle. Elle protège les comptes mais ne peut pas annuler une transaction signée avec une clé volée."
+    ],
+    "Phishing": [
+      "Hameçonnage",
+      "L'hameçonnage imite des services de confiance pour dérober des identifiants ou autorisations. Un faux message du support demandant une phrase de récupération est un signal d'alerte, quelle que soit son apparence."
+    ],
+    "Rug pull": [
+      "Arnaque à la sortie (rug pull)",
+      "Un rug pull est une sortie frauduleuse lors de laquelle les responsables épuisent ou abandonnent la valeur promise. Un site soigné ou un audit ne supprime pas ce risque."
+    ],
+    "Pump and dump": [
+      "Gonflement et vente (pump and dump)",
+      "Cette manipulation consiste à promouvoir artificiellement un actif avant que les initiés ne vendent face à la demande. Les acheteurs tardifs peuvent subir des pertes lorsque la demande s'effondre ; la manipulation coordonnée peut être illégale."
+    ],
+    "FOMO": [
+      "Peur de manquer une occasion (FOMO)",
+      "La FOMO est la pression d'agir parce que d'autres semblent réaliser des gains. Une hausse rapide du prix peut susciter l'urgence sans fournir de preuve sur la valeur future."
+    ],
+    "FUD": [
+      "Peur, incertitude et doute (FUD)",
+      "Le FUD désigne la peur, l'incertitude et le doute dans les discussions de marché. Des nouvelles négatives peuvent être authentiques ou trompeuses ; l'étiquette ne permet pas de les distinguer."
+    ],
+    "Token approval": [
+      "Autorisation de dépense de jetons",
+      "Une autorisation peut permettre à un contrat de dépenser des jetons jusqu'à une limite. Une autorisation illimitée peut exposer les soldes futurs à un abus par l'entité autorisée."
+    ],
+    "Smart-contract audit": [
+      "Audit de contrat intelligent",
+      "Un audit examine le code à la recherche de défauts et problèmes de sécurité dans un périmètre défini. Même terminé, il ne garantit ni la sécurité du contrat ni la conservation de valeur du jeton."
+    ],
+    "SunPoints (SP)": [
+      "SunPoints (SP)",
+      "Les SunPoints sont des récompenses éducatives virtuelles internes, et non une monnaie ayant cours légal ou une cryptomonnaie de chaîne de blocs. Un solde d'exercice n'est ni un solde bancaire ni une promesse de remboursement en argent réel."
+    ],
+    "ELcoin": [
+      "ELcoin",
+      "ELcoin est l'unité virtuelle interne de conversion du projet. Elle illustre des conversions entre actifs éducatifs suivant les règles du projet, et non une cryptomonnaie négociée publiquement."
+    ],
+    "VIP minutes (MV)": [
+      "Minutes VIP (MV)",
+      "MV représente des unités virtuelles de temps VIP dans le projet. Par exemple, 60 minutes correspondent à une heure de temps, et non à 60 unités monétaires."
+    ],
+    "Virtual market": [
+      "Marché virtuel",
+      "Un marché interne illustre les échanges, les ordres et la formation des prix au moyen d'actifs virtuels. Les cours généraux sur les produits financiers réels ne signifient pas que ces produits sont disponibles ici."
+    ],
+    "Bank deposit": [
+      "Dépôt bancaire",
+      "Un dépôt est une somme placée auprès d'une banque conformément à des conditions convenues. Un dépôt à terme peut restreindre les retraits anticipés ; les intérêts et la protection dépendent du contrat et du droit applicable."
+    ],
+    "Current account": [
+      "Compte courant",
+      "Un compte courant sert aux paiements et encaissements quotidiens. Le salaire peut y être versé et le loyer payé ; le solde ne rapporte pas nécessairement d'intérêt."
+    ],
+    "Credit limit": [
+      "Plafond de crédit",
+      "Le plafond de crédit est le montant maximal d'emprunt autorisé par un contrat. Avec un plafond de 500 et 200 déjà empruntés, il reste normalement 300, sous réserve des blocages et frais."
+    ],
+    "Grace period": [
+      "Délai de grâce",
+      "Le délai de grâce peut permettre un remboursement sans intérêt si les conditions sont remplies. Omettre un paiement requis peut déclencher des intérêts ; les retraits d'espèces peuvent être exclus."
+    ],
+    "Overdraft": [
+      "Découvert bancaire",
+      "Le découvert permet de dépenser au-delà du solde du compte dans les limites convenues. Dépenser 120 alors que 100 sont disponibles utilise 20 de découvert hors frais."
+    ],
+    "Mortgage": [
+      "Prêt hypothécaire",
+      "Un prêt hypothécaire est garanti par un bien immobilier. L'emprunteur peut perdre ce bien par exécution si ses obligations de remboursement ne sont pas respectées ; les procédures dépendent du droit local."
+    ],
+    "Amortization schedule": [
+      "Tableau d'amortissement",
+      "Un tableau de remboursement montre comment les versements réduisent le principal et couvrent les intérêts. Un versement de 100 comprenant 30 d'intérêts réduit le principal de 70 hors frais."
+    ],
+    "Refinancing": [
+      "Refinancement",
+      "Le refinancement remplace une dette existante par un nouveau financement. Un taux moindre peut réduire les intérêts, mais une durée prolongée ou des frais de mise en place peuvent augmenter le coût total."
+    ],
+    "Fixed interest rate": [
+      "Taux d'intérêt fixe",
+      "Un taux fixe reste inchangé pendant la période prévue au contrat. Un prêt fixé à 6 % pendant trois ans ne suit pas automatiquement les variations des taux du marché pendant cette période."
+    ],
+    "Variable interest rate": [
+      "Taux d'intérêt variable",
+      "Un taux variable évolue selon un indice ou une règle contractuelle. Un indice de 3 % et une marge de 2 % donnent 5 % ; une hausse de l'indice peut augmenter les versements."
+    ],
+    "Credit history": [
+      "Historique de crédit",
+      "L'historique de crédit consigne des informations sur les emprunts et remboursements antérieurs. Les paiements ponctuels et les retards peuvent influencer l'évaluation du prêteur, selon ses règles."
+    ],
+    "Default": [
+      "Défaut de paiement",
+      "Un défaut signifie le non-respect d'une obligation liée à une dette selon ses conditions. Omettre un versement obligatoire d'une obligation financière peut constituer un défaut ; les conséquences juridiques varient."
+    ],
+    "Deposit insurance": [
+      "Garantie des dépôts",
+      "Les systèmes de garantie peuvent rembourser les dépôts éligibles jusqu'à un plafond légal lorsqu'une banque couverte fait faillite. Ils ne protègent normalement pas contre les pertes sur actions ou cryptomonnaies."
+    ],
+    "KYC": [
+      "Connaissance du client (KYC)",
+      "Les procédures KYC vérifient l'identité et parfois l'objet d'un compte. Un prestataire réglementé peut demander une pièce d'identité ; ne jamais envoyer de documents à des contacts non vérifiés."
+    ],
+    "AML": [
+      "Lutte contre le blanchiment (AML)",
+      "L'AML regroupe les contrôles destinés à détecter et empêcher le blanchiment de fonds illicites. Une banque peut examiner des transferts inhabituels ou demander des preuves de leur origine conformément aux règles applicables."
+    ],
+    "GDP": [
+      "Produit intérieur brut (PIB)",
+      "Le PIB mesure la valeur des biens et services finaux produits dans une économie pendant une période. Il mesure la production, pas tous les aspects du niveau de vie."
+    ],
+    "Nominal GDP": [
+      "PIB nominal",
+      "Le PIB nominal utilise les prix courants. Si la production reste constante mais que les prix montent de 10 %, le PIB nominal peut croître de 10 % sans production physique supplémentaire."
+    ],
+    "Real GDP": [
+      "PIB réel",
+      "Le PIB réel corrige la mesure de la production des variations de prix. Si la production croît de 3 % après neutralisation des effets des prix, la croissance du PIB réel est d'environ 3 %."
     ]
   }
 }
