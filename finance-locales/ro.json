@@ -1,0 +1,406 @@
+{
+  "version": 1,
+  "locale": "ro",
+  "entries": {
+    "Budget": [
+      "Buget",
+      "Un buget planifică veniturile și cheltuielile pentru o anumită perioadă. La venituri de 1.000 și cheltuieli de 800, rămân 200 de repartizat."
+    ],
+    "Savings": [
+      "Economii",
+      "Economiile sunt resurse puse deoparte pentru nevoi viitoare. Economisind 50 lunar timp de 12 luni, acumulezi 600 înainte de dobândă."
+    ],
+    "Inflation": [
+      "Inflație",
+      "Inflația este o creștere susținută a nivelului general al prețurilor, care reduce puterea de cumpărare. Dacă un coș de bunuri costă 100, apoi 110, prețul său a crescut cu 10%."
+    ],
+    "Liquidity": [
+      "Lichiditate",
+      "Lichiditatea este posibilitatea de a tranzacționa rapid fără a modifica mult prețul. O piață cu numeroși cumpărători aproape de prețul curent este mai lichidă decât una cu o singură ofertă de cumpărare la un preț îndepărtat."
+    ],
+    "Interest": [
+      "Dobândă",
+      "Dobânda este costul împrumutului sau remunerația pentru capitalul împrumutat. La o dobândă anuală simplă de 5%, suma de 1.000 generează un câștig sau un cost de 50 într-un an, înainte de comisioane."
+    ],
+    "Diversification": [
+      "Diversificare",
+      "Diversificarea distribuie expunerea între surse diferite de risc. Deținerea a trei active care reacționează diferit la evenimente poate reduce concentrarea riscului, dar nu poate elimina pierderile."
+    ],
+    "Risk": [
+      "Risc",
+      "Riscul este incertitudinea rezultatelor, inclusiv pierderea, întârzierea accesului sau eșecul. Un activ care poate scădea cu 20% prezintă risc de pierdere, chiar dacă ar putea și să crească."
+    ],
+    "Cash flow": [
+      "Flux de numerar",
+      "Fluxul de numerar măsoară banii efectiv încasați și plătiți. O firmă care încasează 300 și plătește 400 în această săptămână are un flux net de −100, chiar dacă a înregistrat profit contabil."
+    ],
+    "Asset": [
+      "Activ",
+      "Un activ este o resursă controlată sau deținută care poate aduce beneficii economice. Numerarul, echipamentele sau o creanță financiară pot fi active; valorile lor se pot modifica."
+    ],
+    "Liability": [
+      "Datorie (pasiv)",
+      "O datorie este o obligație existentă de a transfera resurse. Soldul unui împrumut de 500 constituie o datorie chiar dacă scadența este anul viitor."
+    ],
+    "Order": [
+      "Ordin",
+      "Un ordin transmite pieței instrucțiuni de cumpărare sau vânzare în condiții specificate. Oferirea a 100 de unități pentru 50 de unități din alt activ creează un ordin, nu neapărat o tranzacție finalizată."
+    ],
+    "Limit order": [
+      "Ordin limită",
+      "O limită de cumpărare stabilește prețul maxim, iar o limită de vânzare stabilește prețul minim. O limită de cumpărare de 10 permite executarea la cel mult 10, dar poate rămâne neexecutată. Potrivirea automată în SunPoint Center necesită preț și cantitate identice."
+    ],
+    "Order book": [
+      "Registrul ordinelor",
+      "Registrul ordinelor afișează ordinele active de cumpărare și vânzare la diverse prețuri și cantități. O ofertă de cumpărare de 10 unități la 5 nu dovedește că a avut deja loc o tranzacție la 5."
+    ],
+    "Trading pair": [
+      "Pereche de tranzacționare",
+      "O pereche exprimă prețul unui activ în altul. Pentru A/B la 2, o unitate A costă două unități B. SP și MV sunt exemple de active virtuale ale proiectului."
+    ],
+    "Trading volume": [
+      "Volum de tranzacționare",
+      "Volumul măsoară tranzacțiile efectuate într-o perioadă, în unități sau în valoarea cotată. Tranzacții de 10 și 15 unități produc un volum de 25 de unități; ordinele deschise nu se includ."
+    ],
+    "Candlestick": [
+      "Lumânare japoneză",
+      "O lumânare rezumă prețurile de deschidere, maxim, minim și închidere ale unui interval. Pentru O=10, H=14, L=9, C=12, corpul acoperă 10–12, iar umbrele ajung la 9 și 14."
+    ],
+    "Spread": [
+      "Diferența bid-ask (spread)",
+      "Spreadul este diferența dintre cel mai bun preț de vânzare și cel mai bun preț de cumpărare. Dacă cumpărătorii oferă 98, iar vânzătorii cer 100, spreadul este 2; este un cost implicit de tranzacționare, nu un comision."
+    ],
+    "Reserved assets": [
+      "Active rezervate",
+      "Activele rezervate unui ordin deschis nu pot fi cheltuite din nou. Dacă dintr-un sold de 100 sunt rezervate 30, rămân disponibile doar 70 până la executare sau eliberare."
+    ],
+    "Volatility": [
+      "Volatilitate",
+      "Volatilitatea descrie amplitudinea variațiilor prețurilor, nu direcția lor. Un preț care trece de la 100 la 120 și apoi la 90 variază mai mult decât unul care rămâne aproape de 100."
+    ],
+    "Commission": [
+      "Comision",
+      "Comisionul este o taxă explicită pentru un serviciu sau o tranzacție. La un comision de 2% aplicat sumei de 100, costul este 2; comisioanele reale depind de regulile aplicabile."
+    ],
+    "Income": [
+      "Venit",
+      "Venitul este valoarea obținută într-o perioadă. Un salariu de 800 plus 100 din activități independente înseamnă venituri de 900 înainte de rețineri."
+    ],
+    "Expense": [
+      "Cheltuială",
+      "O cheltuială este un cost suportat pentru satisfacerea unei nevoi sau funcționarea unei afaceri. Chiria de 300 și alimentele de 200 însumează cheltuieli de 500."
+    ],
+    "Profit": [
+      "Profit",
+      "Profitul este diferența dintre venituri și cheltuielile aferente unei perioade. Venituri de 500 minus costuri de 350 înseamnă profit de 150 înainte de taxele neincluse în calcul."
+    ],
+    "Loss": [
+      "Pierdere",
+      "O pierdere apare când costurile depășesc veniturile sau când un activ este vândut sub costul de achiziție. Cumpărarea la 100 și vânzarea la 80 produce o pierdere de 20 înainte de comisioane."
+    ],
+    "Net worth": [
+      "Avere netă",
+      "Averea netă este egală cu activele minus datoriile. Active de 5.000 și datorii de 2.000 înseamnă avere netă de 3.000."
+    ],
+    "Principal": [
+      "Principal (capital)",
+      "Principalul este suma inițială sau rămasă datorată, înainte de dobândă. Pentru un împrumut de 1.000 cu dobândă de 50, principalul inițial este 1.000."
+    ],
+    "Compound interest": [
+      "Dobândă compusă",
+      "Capitalizarea aplică randamentul atât principalului, cât și randamentelor acumulate. La o rată constantă de 10% anual, 100 devine 110 și apoi 121 după doi ani, fără comisioane."
+    ],
+    "Purchasing power": [
+      "Putere de cumpărare",
+      "Puterea de cumpărare arată ce se poate cumpăra cu o sumă. Dacă pâinea se scumpește de la 2 la 2,5, aceeași sumă de 10 cumpără patru pâini în loc de cinci."
+    ],
+    "Deflation": [
+      "Deflație",
+      "Deflația este o scădere susținută a nivelului general al prețurilor. O scădere generalizată de 2% a prețurilor diferă de o reducere la un singur produs; povara reală a datoriilor poate crește."
+    ],
+    "Emergency fund": [
+      "Fond de urgență",
+      "Fondul de urgență reprezintă economii accesibile pentru costuri neprevăzute sau pierderea veniturilor. O reparație neașteptată de 300 ilustrează importanța lichidității."
+    ],
+    "Debt": [
+      "Datorie",
+      "Datoria reprezintă valoarea împrumutată care trebuie restituită unei alte părți conform condițiilor convenite. Un împrumut de 1.000 rambursat în cinci rate de 220 costă cu 100 peste principal."
+    ],
+    "Collateral": [
+      "Garanție",
+      "Garanția asigură o obligație și poate fi preluată sau vândută conform contractului dacă rambursarea eșuează. Un împrumut garantat cu un activ de 200 poate pune acel activ în pericol."
+    ],
+    "Exchange rate": [
+      "Curs de schimb",
+      "Cursul de schimb exprimă prețul unei monede în altă monedă. La 2 B pentru 1 A, suma de 10 A se convertește în 20 B înainte de spread și comisioane."
+    ],
+    "Real return": [
+      "Randament real",
+      "Randamentul real ajustează randamentul nominal în funcție de inflație. Un câștig nominal de 10% și o inflație de 5% înseamnă un randament real de aproximativ 4,76%: 1,10/1,05−1."
+    ],
+    "ROI": [
+      "Rentabilitatea investiției (ROI)",
+      "ROI compară câștigul net cu costul inițial. Un cost de 100 și încasări nete de 120 dau un ROI de 20%; indicatorul nu ține seama de timp."
+    ],
+    "Portfolio": [
+      "Portofoliu",
+      "Un portofoliu este o colecție de active deținute. Dacă deținerile de 60 și 40 însumează 100, ponderile inițiale sunt de 60% și 40%."
+    ],
+    "Drawdown": [
+      "Scădere față de maxim (drawdown)",
+      "Drawdownul măsoară declinul față de un maxim anterior. Un portofoliu care scade de la 1.000 la 750 are un drawdown de 25%; revenirea la 1.000 necesită apoi o creștere de 33,3%."
+    ],
+    "Position size": [
+      "Dimensiunea poziției",
+      "Dimensiunea poziției este valoarea expusă într-o tranzacție. Dacă se cumpără 100 de unități la 2, expunerea nominală este 200; aceasta diferă de pierderea potențială."
+    ],
+    "Risk/reward ratio": [
+      "Raport risc/randament",
+      "Raportul compară o pierdere planificată cu un câștig posibil. Riscul de 10 pentru un câștig posibil de 20 înseamnă 1:2; nu spune nimic despre probabilitatea succesului."
+    ],
+    "Bid": [
+      "Preț de cumpărare (bid)",
+      "Bidul este prețul oferit de cumpărător. Ofertele la 9 și 10 fac din 10 cel mai bun bid, dacă ordinele sunt active."
+    ],
+    "Ask": [
+      "Preț de vânzare (ask)",
+      "Askul este prețul cerut de vânzător. Ofertele active la 11 și 12 fac din 11 cel mai bun ask."
+    ],
+    "Market order": [
+      "Ordin la piață",
+      "Un ordin la piață urmărește executarea imediată contra ordinelor disponibile, nu la un preț garantat. Un ordin mare se poate executa la mai multe prețuri."
+    ],
+    "Stop order": [
+      "Ordin stop",
+      "Un ordin stop se activează la atingerea unui preț de declanșare, conform regulilor platformei. Un ordin stop la piață cu pragul 90 poate fi executat sub 90 în cazul unei scăderi rapide."
+    ],
+    "Stop-limit order": [
+      "Ordin stop-limită",
+      "La atingerea pragului, se lansează un ordin limită, nu unul la piață. Un ordin de vânzare stop la 90 cu limită 88 poate rămâne neexecutat dacă prețul sare la 85."
+    ],
+    "Fill": [
+      "Executarea ordinului",
+      "Executarea este partea unui ordin care a fost tranzacționată. Dacă din 100 de unități se tranzacționează 30, ordinul este executat parțial cu 30, iar 70 rămân, acolo unde executarea parțială este acceptată."
+    ],
+    "Maker": [
+      "Furnizor de lichiditate (maker)",
+      "Un maker adaugă un ordin în așteptare în registrul ordinelor. Un ordin limită de cumpărare sub cel mai bun ask adaugă adesea lichiditate în loc să fie executat imediat."
+    ],
+    "Taker": [
+      "Consumator de lichiditate (taker)",
+      "Un taker tranzacționează contra unui ordin existent, consumând lichiditatea disponibilă. Un ordin la piață de cumpărare potrivit cu un ordin existent de vânzare este un exemplu tipic."
+    ],
+    "Slippage": [
+      "Derapaj de preț (slippage)",
+      "Slippageul este diferența dintre prețul de executare așteptat și cel real. Dacă te aștepți la 10, dar plătești 10,2, derapajul nefavorabil este 0,2 pe unitate."
+    ],
+    "Market depth": [
+      "Profunzimea pieței",
+      "Profunzimea este cantitatea oferită la diverse niveluri de preț. Dacă sunt disponibile doar 5 unități la 10 și 20 la 11, cumpărarea a 10 unități poate ajunge la al doilea nivel."
+    ],
+    "Spot market": [
+      "Piața la vedere (spot)",
+      "Piața spot permite tranzacționarea activelor cu livrare conform regulilor obișnuite de decontare ale platformei. Cumpărarea unei monede pe piața spot diferă de cumpărarea unui contract care urmărește prețul acesteia."
+    ],
+    "Futures": [
+      "Contracte futures",
+      "Un contract futures definește expunerea la un activ până la decontarea viitoare în condiții standardizate. Poate câștiga sau pierde valoare fără ca deținătorul să posede activul suport."
+    ],
+    "Perpetual contract": [
+      "Contract perpetuu",
+      "Un instrument derivat perpetuu nu are, în general, o dată fixă de expirare. Plățile de finanțare și regulile de marjă îi afectează costul, iar pozițiile pot fi lichidate."
+    ],
+    "Leverage": [
+      "Efect de levier",
+      "Levierul mărește expunerea în raport cu capitalul. Cu o marjă de 100 și levier de 5×, expunerea este 500; o mișcare nefavorabilă de 10% înseamnă 50 înainte de alte costuri."
+    ],
+    "Margin": [
+      "Marjă",
+      "Marja este garanția necesară pentru susținerea expunerii cu levier. Cerințele inițiale și cele de menținere diferă; scăderea sub marja de menținere poate declanșa lichidarea."
+    ],
+    "Liquidation": [
+      "Lichidare",
+      "Lichidarea este reducerea sau închiderea forțată a poziției conform regulilor privind garanțiile. O poziție cu levier poate fi închisă înainte ca titularul să decidă să iasă; comisioanele și salturile de preț pot agrava pierderile."
+    ],
+    "Long position": [
+      "Poziție long",
+      "O poziție long beneficiază în general de creșterea prețului activului și pierde când acesta scade. Cumpărarea la 10 și vânzarea la 12 aduce 2 pe unitate înainte de costuri."
+    ],
+    "Short position": [
+      "Poziție short",
+      "O poziție short câștigă în general când prețul scade și pierde când acesta crește. Vânzarea activelor împrumutate la 10 și răscumpărarea la 8 aduce 2 înainte de costuri; pierderile pot fi considerabile."
+    ],
+    "Funding rate": [
+      "Rată de finanțare",
+      "Finanțarea este o plată periodică între părțile multor piețe de contracte perpetue. Semnul și formula ratei determină cine plătește; aceasta se poate modifica în mod repetat."
+    ],
+    "OHLC": [
+      "OHLC",
+      "OHLC înseamnă deschidere, maxim, minim și închidere. Valorile 10, 13, 8, 11 rezumă o perioadă, dar nu arată ordinea prețurilor în interiorul ei."
+    ],
+    "Timeframe": [
+      "Interval de timp",
+      "Intervalul de timp este perioada reprezentată de o bară a graficului. Patru bare de 15 minute acoperă o oră, dar o singură lumânare orară ascunde variațiile lor interne."
+    ],
+    "Trend": [
+      "Tendință",
+      "O tendință este o direcție persistentă a prețurilor într-o perioadă observată. Maxime și minime tot mai ridicate pot descrie o tendință ascendentă, fără a-i garanta continuarea."
+    ],
+    "Support": [
+      "Suport",
+      "Suportul este o zonă în care cumpărările au încetinit anterior scăderile. Mai multe reveniri în apropierea nivelului de 90 pot identifica un suport, dar acesta poate fi străpuns."
+    ],
+    "Resistance": [
+      "Rezistență",
+      "Rezistența este o zonă în care vânzările au încetinit anterior creșterile. Respingerile în apropierea nivelului de 110 pot indica rezistență, fără a prezice prețurile viitoare."
+    ],
+    "Moving average (MA)": [
+      "Medie mobilă (MA)",
+      "O medie mobilă simplă netezește un număr fix de observații recente. Prețurile 10, 12 și 14 au o medie pe trei perioade de 12; aceasta rămâne în urma prețului."
+    ],
+    "EMA": [
+      "Medie mobilă exponențială (EMA)",
+      "EMA acordă o pondere mai mare prețurilor recente decât celor mai vechi. Reacționează mai rapid decât o medie simplă de aceeași lungime, dar poate produce semnale înșelătoare."
+    ],
+    "RSI": [
+      "Indice de forță relativă (RSI)",
+      "RSI este un oscilator de impuls care compară câștigurile și pierderile recente pe o scară de la 0 la 100. O valoare peste 70 poate indica creșteri recente puternice, nu un semnal automat de vânzare."
+    ],
+    "MACD": [
+      "Convergența și divergența mediilor mobile (MACD)",
+      "MACD scade de regulă o EMA mai lentă dintr-o EMA mai rapidă și compară diferența cu o linie de semnal. Descrie impulsul tendinței; intersecțiile liniilor nu oferă prognoze garantate."
+    ],
+    "Bull market": [
+      "Piață în creștere (bull market)",
+      "O piață bull este o piață care crește în ansamblu pe o perioadă susținută. O singură zi pozitivă nu este suficientă pentru a o identifica."
+    ],
+    "Bear market": [
+      "Piață în scădere (bear market)",
+      "O piață bear reprezintă un declin generalizat și susținut. Pot exista reveniri temporare în timpul acesteia, fără a încheia declinul de durată."
+    ],
+    "Consolidation": [
+      "Consolidare",
+      "Consolidarea descrie o perioadă de mișcare relativ restrânsă a prețurilor după sau între tendințe. Prețurile care oscilează între 95 și 105 pot ilustra un interval de consolidare."
+    ],
+    "ATH / ATL": [
+      "Maxim/minim istoric (ATH/ATL)",
+      "ATH și ATL reprezintă cel mai ridicat și cel mai scăzut preț înregistrat în istoricul specificat. Ele depind de platformă și acoperirea datelor și pot fi depășite."
+    ],
+    "Blockchain": [
+      "Blockchain",
+      "Un blockchain stochează înregistrări ordonate în blocuri conectate, verificate conform regulilor rețelei. Modificarea unei înregistrări vechi necesită în general depășirea ipotezelor de securitate ale rețelei; imuabilitatea nu este absolută."
+    ],
+    "Cryptocurrency": [
+      "Criptomonedă",
+      "O criptomonedă este un activ digital ale cărui transferuri utilizează autorizare criptografică și registrul unei rețele. Valoarea sa de piață poate fluctua și nu este echivalentă cu un depozit bancar."
+    ],
+    "Bitcoin (BTC)": [
+      "Bitcoin (BTC)",
+      "Bitcoin este o rețea de tip peer-to-peer cu activ nativ BTC, care utilizează dovada muncii. Tranzacțiile sunt înregistrate în blockchainul său; proprietatea și prețul sunt aspecte distincte."
+    ],
+    "Ethereum (ETH)": [
+      "Ethereum (ETH)",
+      "Ethereum este un blockchain programabil care utilizează ETH pentru comisioanele rețelei și securitatea bazată pe dovada mizei. Aplicațiile pot executa contracte inteligente, nu doar transfera solduri."
+    ],
+    "Coin": [
+      "Monedă nativă (coin)",
+      "O monedă este de obicei activul nativ al unui blockchain, precum BTC în Bitcoin sau ETH în Ethereum. Monedele native pot fi folosite pentru comisioanele rețelei."
+    ],
+    "Token": [
+      "Token",
+      "Un token blockchain reprezintă, de obicei, drepturi sau solduri administrate de un contract sau protocol pe o rețea existentă. Nu are nevoie de blockchain separat și nu are neapărat valoare de piață."
+    ],
+    "Altcoin": [
+      "Altcoin",
+      "Altcoin este un termen informal pentru criptomonede altele decât Bitcoin, cu sens variabil în funcție de utilizare. Eticheta nu spune nimic despre calitate sau risc."
+    ],
+    "Stablecoin": [
+      "Monedă stabilă (stablecoin)",
+      "Un stablecoin urmărește o valoare de referință, adesea o monedă fiduciară. Rezervele, garanțiile sau algoritmii pot susține paritatea, dar tokenul o poate pierde."
+    ],
+    "Depeg": [
+      "Pierderea parității (depeg)",
+      "Pierderea parității apare când un activ se abate de la prețul țintă. Un token legat de dolar care se tranzacționează la 0,85 dolari ilustrează o abatere de 15% sub țintă."
+    ],
+    "Tokenomics": [
+      "Economia tokenului (tokenomics)",
+      "Tokenomics descrie oferta, distribuția, programul de eliberare și stimulentele economice ale unui sistem de tokenuri. O deblocare importantă viitoare poate crește oferta în circulație, fără să garanteze o scădere a prețului."
+    ],
+    "Market capitalization": [
+      "Capitalizare de piață",
+      "Capitalizarea de piață este în general produsul dintre oferta în circulație și prețul curent. Un milion de unități la 2 înseamnă 2 milioane; nu reprezintă numerarul investit sau disponibil pentru retragere."
+    ],
+    "Circulating supply": [
+      "Ofertă în circulație",
+      "Oferta în circulație estimează unitățile disponibile publicului după metodologia furnizorului de date. Dacă există 1.000 de tokenuri, dar 400 sunt excluse ca blocate, oferta în circulație poate fi 600."
+    ],
+    "Maximum supply": [
+      "Ofertă maximă",
+      "Oferta maximă este limita superioară de emitere conform regulilor unui protocol, dacă aceasta există. Un plafon de 1.000 nu înseamnă că toate cele 1.000 de unități au fost deja emise."
+    ],
+    "FDV": [
+      "Evaluare complet diluată (FDV)",
+      "FDV estimează evaluarea utilizând o măsură mai largă a ofertei, adesea oferta maximă, înmulțită cu prețul curent. Un plafon de 1.000 la 2 înseamnă 2.000, în funcție de definiția furnizorului de date."
+    ],
+    "Minting": [
+      "Emiterea tokenurilor (minting)",
+      "Minting creează unități noi conform regulilor tokenului sau protocolului. Emiterea a 100 de tokenuri mărește oferta totală cu 100, dacă nu există alte modificări compensatorii."
+    ],
+    "Token burn": [
+      "Arderea tokenurilor",
+      "Arderea elimină tokenuri din oferta utilizabilă conform regulilor protocolului. Arderea a 100 din 1.000 lasă 900 utilizabile dacă nimic altceva nu se schimbă; prețul nu crește neapărat."
+    ],
+    "Vesting": [
+      "Dobândirea treptată a drepturilor (vesting)",
+      "Vestingul pune tokenurile alocate la dispoziție conform unor condiții sau unui calendar. O alocare de 120 de unități eliberată lunar în 12 tranșe egale oferă 10 pe lună."
+    ],
+    "Halving": [
+      "Înjumătățire (halving)",
+      "Înjumătățirea reduce la jumătate recompensa de emisie prevăzută de protocol. O recompensă care scade de la 6 la 3 reduce acea componentă a emisiunii, nu soldurile existente."
+    ],
+    "Hash": [
+      "Hash",
+      "Un hash este un rezumat de lungime fixă calculat din date cu ajutorul unei funcții hash. O modificare minusculă la intrare schimbă de obicei semnificativ rezultatul; hashingul nu este criptare."
+    ],
+    "Block": [
+      "Bloc",
+      "Un bloc grupează înregistrări și metadate conform regulilor blockchainului. De regulă face referire la blocul anterior; rețelele diferă în modul de acceptare a blocurilor."
+    ],
+    "Node": [
+      "Nod",
+      "Un nod este un program sau un dispozitiv care participă la rețea. Unele noduri verifică independent înregistrările; altele deservesc clienți mai ușori sau retransmit date."
+    ],
+    "Consensus": [
+      "Consens",
+      "Consensul cuprinde reguli și mecanisme care permit participanților să cadă de acord asupra stării valide a registrului. Protocoalele diferite rezolvă istorii concurente în moduri diferite."
+    ],
+    "Proof of Work (PoW)": [
+      "Dovada muncii (PoW)",
+      "PoW utilizează calcule pentru a face costisitoare propunerea unor istorii concurente ale blocurilor. Minerii Bitcoin caută hashuri valide, iar nodurile verifică rezultatele."
+    ],
+    "Proof of Stake (PoS)": [
+      "Dovada mizei (PoS)",
+      "PoS utilizează active blocate și stimulente ale protocolului pentru a selecta sau disciplina validatorii. Regulile variază, iar comportamentul necinstit poate fi penalizat."
+    ],
+    "Mining": [
+      "Minare",
+      "Minarea în PoW implică o competiție pentru producerea de blocuri valide prin calcule. Recompensele și costurile echipamentelor și energiei determină rezultatele economice; profitul nu este garantat."
+    ],
+    "Validator": [
+      "Validator",
+      "Un validator participă la verificarea sau propunerea blocurilor conform regulilor de consens. În multe sisteme PoS trebuie să depună active ca miză și să respecte cerințele de disponibilitate."
+    ],
+    "Transaction ID (TxID)": [
+      "Identificatorul tranzacției (TxID)",
+      "Identificatorul tranzacției identifică o tranzacție de rețea și permite consultarea stării acesteia într-un explorator. Un identificator singur nu dovedește executarea cu succes."
+    ],
+    "Confirmation": [
+      "Confirmare",
+      "O confirmare indică includerea tranzacției sau existența altor blocuri conform regulilor rețelei. Mai multe confirmări reduc adesea riscul de inversare, dar politicile de acceptare diferă."
+    ],
+    "Finality": [
+      "Finalitate",
+      "Finalitatea arată cât de ferm consideră rețeaua că o tranzacție a fost decontată. Unele protocoale oferă finalitate probabilistică, iar altele finalizare explicită în anumite condiții."
+    ]
+  }
+}
