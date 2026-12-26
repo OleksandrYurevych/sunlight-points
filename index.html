@@ -1287,4 +1287,84 @@ html body header .account-controls :is(button,select,a[href]):not([hidden]):focu
 @media(hover:hover){html body header .account-controls :is(button,select,a[href]):not([hidden]):not(:disabled):hover{filter:brightness(1.13);box-shadow:0 0 10px #f5d27666}}
 @media(max-width:640px){html body header .account-controls{gap:5px!important;padding:5px!important}html body header .account-controls :is(button,select,a[href]):not([hidden]):not([data-lp-vip-wallet]){font-size:11px!important;padding:0 7px!important;flex-shrink:0}html body header .account-controls .sl-project-home:not([hidden]){font-size:11px!important}html.lp-signed-in body header .account-controls #lightpoint-login:not([hidden]){font-size:0!important}}
 </style>
+<style id="sp-midnight-market-theme">
+/* SunPoint Center — dark exchange-inspired visual theme. No market/auth logic changes. */
+:root{color-scheme:dark;--sp-bg:#0b0e11;--sp-panel:#181a20;--sp-raised:#1e2329;--sp-field:#12161c;--sp-line:#2b3139;--sp-text:#eaecef;--sp-muted:#9ca5b1;--sp-yellow:#f0b90b;--sp-buy:#2ebd85;--sp-sell:#f6465d;--sp-radius:8px}
+html,body{background:var(--sp-bg)!important;color:var(--sp-text);min-height:100%;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;scrollbar-color:#434b56 #0b0e11}
+body{font-size:14px;line-height:1.45}
+main{max-width:1440px;width:100%;padding:18px 24px 84px;min-width:0}
+main>header{padding:8px 0 10px}main>header h1{color:var(--sp-text);font-size:clamp(22px,2.1vw,30px);letter-spacing:-.025em;font-weight:700}
+main>header p{color:var(--sp-muted);font-size:12px}main>header .subbrand,main>header .sun,main>header #sp-motto{color:var(--sp-yellow)!important}
+html body header .account-controls{background:var(--sp-panel)!important;border:1px solid var(--sp-line)!important;border-radius:var(--sp-radius)!important;box-shadow:none!important;padding:8px!important}
+html body header .account-controls>.sl-titanium-ecg{opacity:.14;filter:none}
+html body header .account-controls :is(button,select,a[href]):not([hidden]):not([data-lp-status]):not([data-lp-vip-wallet]){background:var(--sp-raised)!important;border-color:#414852!important;color:var(--sp-text)!important;box-shadow:none!important}
+html body header .account-controls .sl-project-home{color:var(--sp-yellow)!important}
+main section{background:var(--sp-panel);border:1px solid var(--sp-line);border-radius:var(--sp-radius);box-shadow:none;padding:16px;margin:10px 0;min-width:0}
+h2,h3,h4{color:var(--sp-text);font-weight:650;letter-spacing:-.012em}h2{font-size:18px}small,.chart-note,.muted-demo,.market-sub,.panel-note{color:var(--sp-muted)}
+strong,.result{color:var(--sp-text);font-variant-numeric:tabular-nums}a{color:var(--sp-yellow)}
+button,input,select,textarea{border-radius:6px;background:var(--sp-field);border:1px solid var(--sp-line);color:var(--sp-text);font:inherit;min-width:0}
+button{font-weight:600;transition:background .15s,border-color .15s,color .15s}
+button:disabled{cursor:not-allowed;opacity:.48}
+@media(hover:hover){button:not(:disabled):hover,.support-links a:hover{border-color:var(--sp-yellow);background:#292d35}}
+:is(button,input,select,textarea,a):focus-visible{outline:2px solid var(--sp-yellow);outline-offset:2px}
+button.primary,#ud-form button[type=submit],#lp-transfer-submit,#el-submit,#pm-submit,.sl-academy-study:not(.sl-academy-exam){background:var(--sp-yellow)!important;border:1px solid var(--sp-yellow)!important;color:#181a20!important;font-weight:700}
+button.primary:not(:disabled):hover,#ud-form button[type=submit]:not(:disabled):hover{background:#f8d33a!important}
+main .center-tabs{background:var(--sp-bg);border-bottom:1px solid var(--sp-line);gap:2px;margin:8px 0;padding:6px 0;box-shadow:0 3px 12px #0002}
+main .center-tab{border:1px solid transparent!important;border-radius:6px 6px 0 0!important;background:transparent!important;color:var(--sp-muted)!important;padding:9px 4px!important;min-height:48px;font-weight:650;transition:color .15s,background .15s}
+main .center-tab b{color:inherit!important;font-size:18px}
+main .center-tab[aria-pressed=true]{color:var(--sp-yellow)!important;background:var(--sp-panel)!important;border-bottom:2px solid var(--sp-yellow)!important;box-shadow:none}
+main .center-pane>section{margin:10px 0}
+#marketSection{background:var(--sp-panel);border-color:var(--sp-line);padding:16px}
+#marketSection .market-head{gap:12px;margin-bottom:12px}
+#marketSection .market-head h2{font-size:clamp(19px,2vw,25px);color:var(--sp-text)}
+#marketSection .panel-note{background:var(--sp-field);border:1px solid var(--sp-line);border-radius:6px;padding:8px 12px;text-align:end}
+#marketSection .badge{background:#20252d;border:1px solid var(--sp-line);border-radius:4px;color:var(--sp-muted);font-size:11px;padding:4px 8px}
+#marketSection .stat-grid{gap:8px;margin:12px 0}
+#marketSection .stat-card{background:var(--sp-raised)!important;border:1px solid var(--sp-line)!important;border-radius:6px;padding:12px}
+#marketSection .stat-card small{color:var(--sp-muted);font-size:12px}
+#marketSection .stat-card strong{font-size:clamp(16px,2.1vw,23px);font-weight:650;letter-spacing:-.02em}
+.up,#marketSection .stat-card .up{color:var(--sp-buy)!important}.down,#marketSection .stat-card .down{color:var(--sp-sell)!important}
+#marketSection .market-wrap,#sunmarket-demo .sm-terminal{background:var(--sp-bg)!important;border-color:var(--sp-line)!important;border-radius:6px!important;padding:10px}
+#marketChart,#sm-demo-chart,#vm-chart,#mv-chart{background:var(--sp-bg)!important;border-radius:4px;max-width:100%}
+#marketChart{max-height:540px}#sm-demo-chart{max-height:580px;object-fit:contain}
+#periods button,#sm-demo-periods button,#sm-market-modes button,.vm-periods button,.mv-periods button{background:transparent!important;border:1px solid transparent!important;border-radius:4px!important;color:var(--sp-muted)!important}
+#periods button[aria-pressed=true],#sm-demo-periods button[aria-pressed=true],#sm-market-modes button[aria-pressed=true],.vm-periods button[aria-pressed=true],.mv-periods button[aria-pressed=true]{background:var(--sp-raised)!important;color:var(--sp-yellow)!important;border-color:var(--sp-line)!important;box-shadow:inset 0 -2px var(--sp-yellow)!important}
+.market-actions button:first-child{background:var(--sp-buy)!important;color:#071b15!important;border:0}.market-actions button:last-child{background:var(--sp-sell)!important;color:white!important;border:0}
+#marketSection .legend,#marketSection .chart-note,.sm-terminal-bottom{color:var(--sp-muted);font-variant-numeric:tabular-nums}
+#sunmarket-demo{background:var(--sp-panel)!important;border-color:var(--sp-line)!important;border-radius:var(--sp-radius)}
+#sunmarket-demo .sm-terminal.sm-expanded{background:var(--sp-bg)!important}
+#sunmarket-demo :is(#sm-chart-navigation,#sm-drawing-tools,#sm-indicator-tools,#sm-pattern-info,.sm-pattern-tools,.sm-indicator-panel){border-color:var(--sp-line)!important}
+#sunmarket-demo :is(#sm-chart-navigation,#sm-drawing-tools,#sm-indicator-tools) button{border-color:var(--sp-line);background:var(--sp-raised);color:var(--sp-text)}
+#sunmarket-demo :is(#sm-chart-navigation,#sm-drawing-tools,#sm-indicator-tools) button[aria-pressed=true]{color:var(--sp-yellow);border-color:var(--sp-yellow);background:#302a1d}
+#sunmarket-demo :is(.sm-coach-card,.sm-learning-item,.sm-pattern-fit,.sm-level-list,.sm-ranking-scroll th,.sm-stats-grid>div,.sm-quiz-feedback,.sm-quiz-review,.sm-course-card,.sm-course-example){background:var(--sp-raised);border-color:var(--sp-line);color:var(--sp-text)}
+#sunmarket-demo :is(.sm-coach-card strong,.sm-stats-grid strong,.sm-learning-item span){color:var(--sp-yellow)}
+#guest-finance{max-width:1100px;margin:12px auto;padding:clamp(15px,2.5vw,24px)}
+#guest-finance h2,#guest-finance h3{color:var(--sp-text);font-size:clamp(17px,2vw,21px)}
+#guest-finance .sl-academy-controls :is(input,select),#academySection .sl-academy-controls :is(input,select){background:var(--sp-field);border:1px solid var(--sp-line);color:var(--sp-text)}
+#guest-finance dt,#academySection :is(dt,h3){color:var(--sp-yellow)}
+#guest-finance .sl-academy-entry,#academySection .sl-academy-entry{border-color:var(--sp-line)}
+#academySection .sl-academy-track,#unified-deals,#el-exchange,#pm-wallet,#pane-deals #vip-market-live,#pane-deals #mv-market-live,.ud-calculation,.ud-row,.el-quote,.pm-balances>div,.vm-balances>div,.mv-balances>div{background:var(--sp-raised)!important;border-color:var(--sp-line)!important;border-radius:var(--sp-radius)!important}
+#academySection .sl-academy-share-row button{color:var(--sp-yellow);border-color:var(--sp-line)}
+#server-total{font-size:clamp(26px,4vw,40px);color:var(--sp-yellow)}
+#server-balances .balance,.balance{border-color:var(--sp-line)}
+#lp-notice-list .credit{color:var(--sp-buy)}#lp-notice-list .debit{color:var(--sp-sell)}
+#pane-flow-sun .flow-sun-tabs button{background:var(--sp-raised);border-color:var(--sp-line);color:var(--sp-text)}
+#pane-flow-sun .flow-sun-tabs button[aria-pressed=true]{background:var(--flow-accent);color:#101419;border-color:var(--flow-accent)}
+#pane-flow-sun :is(.flow-white-card,.sf-live-position,.sf-position-table,.sf-flow-total){background:var(--sp-panel)!important;color:var(--sp-text)!important;border-color:var(--sp-line)!important;box-shadow:none}
+#pane-flow-sun :is(.flow-white-card,.sf-live-position) :is(dt,dd,p,small){color:var(--sp-muted)!important}
+#pane-flow-sun :is(.sf-position-table,.sf-flow-total) :is(th,td){border-color:var(--sp-line)!important}
+#pane-flow-sun :is(.sf-position-table,.sf-flow-total) th{color:var(--sp-muted)!important}
+#pane-flow-sun :is(.sf-position-table,.sf-flow-total) td{color:var(--sp-text)!important}
+#pane-flow-sun .sf-position-table tr:nth-child(even){background:var(--sp-raised)!important}
+#pane-flow-sun .sf-position-table tr.sf-total-row{background:#292d35!important}
+#pane-flow-sun .sf-position-table tr.sf-total-row td{color:var(--sp-yellow)!important}
+#pane-flow-sun .sf-live-card button[data-sf-action]:not([data-sf-action=deposit]):not([data-sf-action=claim]){background:var(--sp-raised);border-color:var(--sp-line);color:var(--sp-text);border-radius:6px}
+#pane-flow-sun .sf-live-card button[data-sf-action]:disabled{background:#252a31!important;color:#929aa5!important;border-color:var(--sp-line)!important}
+#pane-flow-sun .sf-field-help small{color:var(--sp-muted)!important}
+dialog{background:var(--sp-panel);color:var(--sp-text);border:1px solid var(--sp-line);border-radius:var(--sp-radius)}
+.bottomnav{background:var(--sp-panel);border-color:var(--sp-line)}.bottomnav b{color:var(--sp-yellow)}
+@media(max-width:900px){main{padding:16px 12px 76px}main section{padding:12px}.stat-card{padding:9px}#marketSection{padding:10px}}
+@media(max-width:600px){main{padding:10px 9px 76px}main>header{padding:6px 0}main .center-tab{min-height:46px;font-size:11px;padding:6px 2px!important}main .center-tab b{font-size:16px}#marketSection .stat-card{padding:9px}#marketSection .stat-card small{font-size:11px}#marketSection .stat-card strong{font-size:16px}#marketSection .market-wrap,#sunmarket-demo .sm-terminal{padding:5px}#marketSection .market-head{gap:8px}#marketSection .panel-note{padding:6px 9px}#guest-finance{padding:14px}#guest-finance h2,#guest-finance h3{font-size:17px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}button{transition:none}}
+</style>
 </html>
