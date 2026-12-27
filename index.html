@@ -103,7 +103,7 @@ async function loginPopup(){const mobile=/iPhone|iPad|iPod|Android/i.test(naviga
 const popupCallback=sessionStorage.getItem('lightpoint.oauth.popup')==='1'&&new URLSearchParams(location.search).has('code');
 if(popupCallback){client.auth.onAuthStateChange((event,s)=>{if(s&&event==='SIGNED_IN'){sessionStorage.removeItem('lightpoint.oauth.popup');setTimeout(()=>window.close(),350);}});}
 b.addEventListener('click',async()=>{b.disabled=true;try{if(session){if(!confirm('Log out of Light of the Sun?'))return;const {error}=await client.auth.signOut({scope:'local'});if(error)throw error;show(null);}else{armWelcome();await loginPopup();}}catch(e){sessionStorage.removeItem(welcomeKey);try{localStorage.removeItem(welcomeKey);}catch(_){}alert(e.message||'Sign-in failed');}finally{b.disabled=false;}});
-})();</script><script>(()=>{const tabs=[...document.querySelectorAll('.center-tab')],panes=[...document.querySelectorAll('.center-pane')],admin=document.getElementById('lp-admin-panel'),adminTab=document.getElementById('lp-admin-toggle');const routes={market:'pane-market',academy:'pane-support',assets:'pane-assets',send:'pane-send',exchange:'pane-exchange',deals:'pane-deals',flow:'pane-flow-sun'},names=Object.fromEntries(Object.entries(routes).map(([name,id])=>[id,name]));const entryParams=new URLSearchParams(location.search),academyEntry=['crypto','finance','currencies','demo'].includes(entryParams.get('academy')),paperEntry=entryParams.get('trade')==='demo',initial=academyEntry?'pane-support':paperEntry?'pane-market':(Object.hasOwn(routes,entryParams.get('section'))?routes[entryParams.get('section')]:'pane-market');
+})();</script><script>(()=>{const tabs=[...document.querySelectorAll('.center-tab')],panes=[...document.querySelectorAll('.center-pane')],admin=document.getElementById('lp-admin-panel'),adminTab=document.getElementById('lp-admin-toggle');const routes={market:'pane-market',academy:'pane-support',assets:'pane-assets',send:'pane-send',exchange:'pane-exchange',deals:'pane-deals',flow:'pane-flow-sun'},names=Object.fromEntries(Object.entries(routes).map(([name,id])=>[id,name]));const entryParams=new URLSearchParams(location.search),academyEntry=['crypto','finance','currencies','demo','stocks'].includes(entryParams.get('academy')),paperEntry=entryParams.get('trade')==='demo',initial=academyEntry?'pane-support':paperEntry?'pane-market':(Object.hasOwn(routes,entryParams.get('section'))?routes[entryParams.get('section')]:'pane-market');
 let active='pane-market',pending=initial;
 function allowed(id){const t=id==='pane-admin'?adminTab:tabs.find(b=>b.dataset.panel===id);return !!t&&(!t.hidden||id==='pane-notices')&&!t.inert;}
 function remember(id){const section=names[id];if(!section)return;try{const u=new URL(location.href);u.searchParams.set('section',section);if(id!=='pane-support')u.searchParams.delete('academy');if(id!=='pane-market')u.searchParams.delete('trade');u.hash='';history.replaceState(history.state,'',u.toString());}catch{}}
@@ -538,6 +538,7 @@ const entryParams=new URLSearchParams(location.search),entry=entryParams.get('ac
 <script defer src="./sunpoint-demo-course-locales-b.js?v=2fe998d"></script>
 <script defer src="./sunpoint-demo-course-locales-b2.js?v=313f3de"></script>
 <script defer src="./sunpoint-demo-trading-course.js?v=7d2aa70"></script>
+<script defer src="./sunpoint-world-stocks-course.js?v=fa3a549"></script>
 <script id="sunmarket-course-ui">
 (()=>{
  const api=window.SunMarketCourse,host=document.getElementById('sm-course'),summaryHost=document.getElementById('sl-crypto-track');if(!api||!host||!summaryHost)return;
@@ -1736,6 +1737,7 @@ restart();
 </script>
 <link rel="stylesheet" href="./sunpoint-academy-layout.css?v=26059a5">
 <link rel="stylesheet" href="./sunpoint-demo-trading-course.css?v=4e698db">
+<link rel="stylesheet" href="./sunpoint-world-stocks-course.css?v=2e7e0dc">
 <link rel="stylesheet" href="./sunpaper-terminal.css?v=536071b">
 <link rel="stylesheet" href="./sunpaper-journal.css?v=53d45c4">
 <link rel="stylesheet" href="./sunpaper-daily-result.css?v=b24c2ee">
