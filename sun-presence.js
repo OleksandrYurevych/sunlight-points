@@ -143,4 +143,4 @@ if(!selectors)return;const e=document.createElement('script');e.src=new URL('lan
 })();
 
 /* Refresh controls: audited route adapters and guarded active sessions. */
-(()=>{'use strict';const s=document.currentScript;if(!s||document.querySelector('script[src*="project-refresh-state.js"]'))return;const e=document.createElement('script');e.src=new URL('project-refresh-state.js?v=2832431',s.src).href;e.defer=true;document.head.append(e)})();
+(()=>{'use strict';const s=document.currentScript;if(!s||document.querySelector('script[src*="project-refresh-state.js"]'))return;const e=document.createElement('script');e.src=new URL('project-refresh-state.js?v=28a6d89',s.src).href;e.defer=true;document.head.append(e)})();
