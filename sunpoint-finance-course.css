@@ -42,3 +42,15 @@
 @media(prefers-reduced-motion:reduce){#sl-finance-material .sf-course-navigation *{transition:none!important}}
 #sl-finance-material .sf-course-lesson-check{color:#8fe2bc;font-weight:800;margin-inline-start:6px}
 #sl-finance-material .sf-course-lesson-check[hidden]{display:none!important}
+
+/* Guided study: one active lesson; completed terms remain available for review. */
+#sl-finance-material [data-sf-course-lesson-state="active"]{border-color:#b28afa!important;box-shadow:0 0 0 1px #ac83f333,0 0 18px #8351d019}
+#sl-finance-material [data-sf-course-lesson-state="active"] summary{color:#d9bcff!important;font-weight:800}
+#sl-finance-material [data-sf-course-lesson-state="upcoming"] summary{cursor:not-allowed!important;color:#ada6bc!important;font-size:.86em}
+#sl-finance-material [data-sf-course-lesson-state="upcoming"]{border-color:#5d526a55!important}
+#sl-finance-material [data-sf-course-lesson-state="complete"]{border-color:#72bd9e56!important}
+#sl-finance-material .sf-course-understood{display:inline-flex!important;align-items:center;justify-content:center;min-height:44px;min-width:0;max-width:100%;padding:11px 18px!important;border:1px solid #d2b5ff!important;border-radius:10px!important;background:linear-gradient(135deg,#5832ad,#7243c8)!important;color:#fff!important;font:inherit;font-weight:800!important;white-space:normal;overflow-wrap:anywhere;box-shadow:0 0 12px #b68cff4d;cursor:pointer;margin-inline-end:8px}
+#sl-finance-material .sf-course-understood:not(:disabled):hover{background:linear-gradient(135deg,#6c41c6,#865be4)!important}
+#sl-finance-material .sf-course-understood:focus-visible{outline:2px solid #e4ccff;outline-offset:3px}
+#sl-finance-material .sf-course-understood:disabled{background:#20362d!important;color:#a9e6c8!important;box-shadow:none;border-color:#72bb9955!important;cursor:default}
+@media(max-width:620px){#sl-finance-material .sf-course-understood{display:flex!important;width:100%;margin-inline-end:0;margin-bottom:6px}}
