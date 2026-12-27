@@ -641,6 +641,326 @@
     "Real GDP": [
       "Reales BIP",
       "Das reale BIP bereinigt die Produktionsgröße um Preisänderungen. Wächst die Produktion nach Abzug der Preiseffekte um 3 %, beträgt das reale BIP-Wachstum etwa 3 %."
+    ],
+    "Consumer price index (CPI)": [
+      "Verbraucherpreisindex (VPI/CPI)",
+      "Der Verbraucherpreisindex erfasst Preisänderungen eines repräsentativen Warenkorbs für Verbraucher. Ein Anstieg von 100 auf 105 entspricht 5 % in diesem Index, aber nicht unbedingt bei den Kosten jedes Haushalts."
+    ],
+    "Producer price index (PPI)": [
+      "Erzeugerpreisindex (PPI)",
+      "Der Erzeugerpreisindex misst nach einem statistischen Verfahren die Preisänderungen, die Erzeuger erzielen. Steigende Fabrikpreise können später die Verbraucherpreise beeinflussen, doch die Weitergabe erfolgt nicht automatisch."
+    ],
+    "Recession": [
+      "Rezession",
+      "Eine Rezession ist ein erheblicher, breiter Rückgang der wirtschaftlichen Aktivität über einen Zeitraum. Zwei Quartale mit sinkendem realem BIP sind eine gebräuchliche Faustregel, aber keine universelle amtliche Definition."
+    ],
+    "Stagflation": [
+      "Stagflation",
+      "Stagflation kombiniert eine schwache Wirtschaftstätigkeit mit hoher Inflation. Preise können steigen, während die Produktion stagniert und sich die Beschäftigungslage verschlechtert."
+    ],
+    "Disinflation": [
+      "Disinflation",
+      "Disinflation bedeutet, dass die Inflationsrate sinkt, obwohl die Preise weiterhin steigen können. Ein Rückgang der Inflation von 8 % auf 3 % ist ein langsamerer Preisanstieg, kein Preisrückgang."
+    ],
+    "Central bank": [
+      "Zentralbank",
+      "Eine Zentralbank verwaltet geldpolitische Funktionen wie Leitzinsen und Abwicklungsinfrastruktur. Ihr Auftrag kann Preisstabilität umfassen; sie ist keine gewöhnliche Privatkundenbank."
+    ],
+    "Policy rate": [
+      "Leitzins",
+      "Ein Leitzins ist ein Zinsinstrument einer Zentralbank. Eine Erhöhung kann die Finanzierungsbedingungen verschärfen, doch Kundenzinsen müssen sich nicht im gleichen Umfang ändern."
+    ],
+    "Monetary policy": [
+      "Geldpolitik",
+      "Die Geldpolitik nutzt Zentralbankinstrumente, um Finanzierungsbedingungen und die Wirtschaft zu beeinflussen. Zinsänderungen können sich mit Verzögerung auf Kreditaufnahme, Nachfrage und Inflation auswirken."
+    ],
+    "Fiscal policy": [
+      "Fiskalpolitik",
+      "Die Fiskalpolitik betrifft Staatsausgaben und Besteuerung. Höhere öffentliche Investitionen können die Nachfrage beeinflussen; Finanzierung und langfristige Effekte sind ebenfalls wichtig."
+    ],
+    "Budget deficit": [
+      "Haushaltsdefizit",
+      "Ein öffentliches Haushaltsdefizit entsteht, wenn die Ausgaben während eines Zeitraums die Einnahmen übersteigen. Ausgaben von 120 und Einnahmen von 100 ergeben ein Defizit von 20, das von der gesamten Verschuldung zu unterscheiden ist."
+    ],
+    "Public debt": [
+      "Staatsverschuldung",
+      "Staatsverschuldung bezeichnet die ausstehenden Kredite staatlicher Stellen nach der zugrunde gelegten Definition. Sie ist ein Bestand an Verpflichtungen, während ein Haushaltsdefizit eine Stromgröße über einen Zeitraum ist."
+    ],
+    "Quantitative easing (QE)": [
+      "Quantitative Lockerung (QE)",
+      "QE umfasst üblicherweise Wertpapierkäufe einer Zentralbank zur Lockerung der Finanzierungsbedingungen. Käufe können längerfristige Renditen senken, doch ihre wirtschaftlichen Auswirkungen variieren."
+    ],
+    "Currency depreciation": [
+      "Währungsabwertung",
+      "Eine Abwertung ist ein Rückgang des Tauschwerts einer Währung gegenüber einer anderen. Kann man mit einem A statt 1 B nur noch 0,8 B kaufen, hat A gegenüber B um 20 % abgewertet."
+    ],
+    "Trade balance": [
+      "Handelsbilanz",
+      "Die Handelsbilanz entspricht den Exporten abzüglich der Importe nach einer festgelegten Messmethode. Exporte von 80 und Importe von 100 ergeben ein Defizit von 20."
+    ],
+    "Stock": [
+      "Aktie",
+      "Eine Aktie repräsentiert eine Beteiligung am Eigentum eines Unternehmens. Ihr Inhaber kann nach den Aktienbedingungen Dividenden oder Stimmrechte erhalten, doch Kurs und Ausschüttungen sind unsicher."
+    ],
+    "Bond": [
+      "Anleihe",
+      "Eine Anleihe ist ein Schuldwertpapier mit festgelegten Zahlungsbedingungen. Eine Anleihe mit Nennwert 1.000 und 5 % jährlicher Verzinsung verspricht gemäß ihren Bedingungen jährlich 50, vorbehaltlich des Ausfallrisikos des Emittenten."
+    ],
+    "Coupon": [
+      "Kupon",
+      "Ein Kupon ist eine in den Anleihebedingungen festgelegte Zinszahlung. Bei einem festen Jahreskupon von 4 % auf einen Nennwert von 1.000 beträgt die Zahlung unabhängig vom aktuellen Marktpreis 40 pro Jahr."
+    ],
+    "Maturity": [
+      "Fälligkeit",
+      "Die Fälligkeit ist das vorgesehene Enddatum eines Schuldinstruments. Bei einer fünfjährigen Anleihe wird der Kapitalbetrag im Allgemeinen zu diesem Zeitpunkt fällig, sofern Bedingungen oder Zahlungsausfall nichts anderes bewirken."
+    ],
+    "Face value": [
+      "Nennwert",
+      "Der Nennwert ist der angegebene Kapitalbetrag eines Schuldwertpapiers. Eine Anleihe mit Nennwert 100 kann zu 95 oder 105 gehandelt werden, obwohl ihr vertraglicher Kapitalbetrag bei 100 bleibt."
+    ],
+    "Yield to maturity (YTM)": [
+      "Rendite bis zur Fälligkeit (YTM)",
+      "Die YTM ist der Diskontierungssatz, der den Preis einer Anleihe mit ihren zugesagten verbleibenden Zahlungsströmen gleichsetzt. Sie ist eine Schätzung unter Annahmen und keine garantierte tatsächlich erzielte Rendite."
+    ],
+    "Modified duration": [
+      "Modifizierte Duration",
+      "Die modifizierte Duration schätzt die Zinssensitivität des Anleihepreises. Eine Duration von 4 deutet bei einem Renditeanstieg um einen Prozentpunkt unter sonst gleichen Bedingungen auf einen ungefähren Preisrückgang von 4 % hin."
+    ],
+    "Dividend": [
+      "Dividende",
+      "Eine Dividende schüttet nach Maßgabe der Unternehmensregeln Wert an Aktionäre aus, wenn sie beschlossen wird. Eine Dividende von 2 je Aktie auf 10 Aktien ergibt vor Steuern 20; künftige Zahlungen können sich ändern."
+    ],
+    "Dividend yield": [
+      "Dividendenrendite",
+      "Die Dividendenrendite vergleicht die jährliche Dividende je Aktie mit dem aktuellen Aktienkurs. Eine Dividende von 3 bei einem Kurs von 60 ergibt 5 %; eine hohe Rendite kann auf sinkende Kurse zurückgehen."
+    ],
+    "ETF": [
+      "Börsengehandelter Fonds (ETF)",
+      "Ein ETF bündelt Vermögenswerte und seine Anteile werden an einer Börse gehandelt. Ein Fonds kann einen Index nachbilden oder eine aktive Strategie verwenden; Gebühren, Marktpreise und zugrunde liegende Risiken unterscheiden sich."
+    ],
+    "Mutual fund": [
+      "Investmentfonds",
+      "Ein Investmentfonds bündelt Anlegergelder in einem nach Fondsregeln verwalteten Portfolio. Die Anleger besitzen Fondsanteile und nicht direkt jedes zugrunde liegende Wertpapier."
+    ],
+    "Index fund": [
+      "Indexfonds",
+      "Ein Indexfonds strebt an, die Entwicklung eines Vergleichsindex vor Kosten nachzubilden. Abbildungsfehler und Gebühren können dazu führen, dass sein Ergebnis vom Index abweicht."
+    ],
+    "Expense ratio": [
+      "Gesamtkostenquote",
+      "Die Kostenquote setzt die jährlichen Betriebsausgaben eines Fonds ins Verhältnis zu seinem Vermögen. Eine Quote von 0,5 % entspricht etwa 5 jährlich je 1.000 durchschnittlichem Fondsvermögen, ohne weitere Kosten."
+    ],
+    "NAV": [
+      "Nettoinventarwert (NAV)",
+      "Der NAV pro Fondsanteil entspricht den Vermögenswerten abzüglich der Verbindlichkeiten, geteilt durch die Zahl ausstehender Anteile. Nettovermögen von 1.000, geteilt durch 100 Anteile, ergibt einen NAV von 10."
+    ],
+    "IPO": [
+      "Börsengang (IPO)",
+      "Ein IPO ist das erste öffentliche Angebot von Aktien eines Unternehmens. Der Angebotspreis garantiert nicht den Marktpreis nach Aufnahme des Handels."
+    ],
+    "Stock split": [
+      "Aktiensplit",
+      "Ein Aktiensplit verändert die Aktienzahl und passt den Referenzkurs proportional an. Bei einem Split im Verhältnis 2:1 werden aus 10 Aktien zu 100 insgesamt 20 zu etwa 50, vor Marktbewegungen."
+    ],
+    "Share buyback": [
+      "Aktienrückkauf",
+      "Ein Rückkauf findet statt, wenn ein Unternehmen seine eigenen Aktien zurückerwirbt. Die Zahl ausstehender Aktien kann sinken, doch die Wirkung auf den Aktionärswert hängt von Preis und Finanzierung ab."
+    ],
+    "Commodity": [
+      "Rohstoff (Commodity)",
+      "Ein Rohstoff ist ein weitgehend standardisiertes physisches Gut, etwa Weizen oder Kupfer. Seine Preise hängen von Angebot, Nachfrage, Lagerbeständen und Lieferbedingungen ab."
+    ],
+    "REIT": [
+      "Immobilieninvestmentgesellschaft (REIT)",
+      "Ein REIT ist ein Unternehmen, das nach den Vorschriften eines Rechtsgebiets in Immobilien oder zugehörige Finanzierungen investiert. Seine Aktien können schwanken, auch wenn er physische Immobilien besitzt."
+    ],
+    "Option": [
+      "Option",
+      "Eine Option gibt dem Käufer das vertragliche Recht, nicht aber die Verpflichtung, ein Geschäft zu bestimmten Bedingungen abzuschließen. Der Käufer zahlt eine Prämie; Verkäufer können erhebliche Verluste erleiden."
+    ],
+    "Call option": [
+      "Kaufoption (Call)",
+      "Ein Call gibt das Recht, einen Basiswert zu einem bestimmten Ausübungspreis nach den Vertragsbedingungen zu kaufen. Bei einem Ausübungspreis von 100 und einem Basiswertpreis von 120 am Verfallstag ergibt sich vor Prämie ein innerer Wert von 20."
+    ],
+    "Put option": [
+      "Verkaufsoption (Put)",
+      "Ein Put gibt das Recht, einen Basiswert zu einem bestimmten Ausübungspreis zu verkaufen. Bei einem Ausübungspreis von 100 und einem Basiswertpreis von 80 am Verfallstag ergibt sich vor Prämie ein innerer Wert von 20."
+    ],
+    "Strike price": [
+      "Ausübungspreis (Strike)",
+      "Der Strike ist der vertraglich festgelegte Preis zur Ausübung einer Option oder Berechnung der Abwicklung. Er unterscheidet sich von der für die Option gezahlten Prämie."
+    ],
+    "Balance sheet": [
+      "Bilanz",
+      "Eine Bilanz zeigt Vermögenswerte, Verbindlichkeiten und Eigenkapital zu einem bestimmten Stichtag. Vermögenswerte von 100 und Verbindlichkeiten von 60 ergeben Eigenkapital von 40."
+    ],
+    "Income statement": [
+      "Gewinn- und Verlustrechnung",
+      "Eine Gewinn- und Verlustrechnung fasst die erfassten Erlöse und Aufwendungen eines Zeitraums zusammen. Erlöse von 300 minus erfasste Aufwendungen von 250 ergeben einen Gewinn von 50."
+    ],
+    "Revenue": [
+      "Umsatzerlöse",
+      "Umsatzerlöse sind Erträge aus der gewöhnlichen Geschäftstätigkeit vor den dazugehörigen Aufwendungen. Der Verkauf von zehn Waren zu jeweils 20 ergibt 200 Umsatz, nicht 200 Gewinn."
+    ],
+    "Cost of goods sold (COGS)": [
+      "Umsatzkosten (COGS)",
+      "COGS sind die erfassten Kosten der tatsächlich verkauften Waren. Kostet ein Produkt 12 und wird für 20 verkauft, betragen seine Umsatzkosten 12 vor weiteren Geschäftsausgaben."
+    ],
+    "Gross margin": [
+      "Bruttomarge",
+      "Die Bruttomarge ist der Bruttogewinn als Anteil am Umsatz. Bei Umsatzerlösen von 100 und Umsatzkosten von 60 beträgt die Bruttomarge 40 %; weitere Kosten müssen noch gedeckt werden."
+    ],
+    "Net margin": [
+      "Nettomarge",
+      "Die Nettomarge setzt den Nettogewinn ins Verhältnis zum Umsatz. Bei einem Nettogewinn von 15 und Umsatz von 100 beträgt die Marge 15 %, nach den im Nettoergebnis enthaltenen Aufwendungen."
+    ],
+    "EBITDA": [
+      "Ergebnis vor Zinsen, Steuern und Abschreibungen (EBITDA)",
+      "Das EBITDA misst das Ergebnis vor Zinsen, Steuern und Abschreibungen auf Sachanlagen und immaterielle Vermögenswerte nach einer angegebenen Berechnung. Es entspricht nicht dem freien Cashflow und kann erhebliche Investitionsausgaben auslassen."
+    ],
+    "CAPEX": [
+      "Investitionsausgaben (CAPEX)",
+      "CAPEX sind Ausgaben für Erwerb oder Verbesserung langlebiger Vermögenswerte. Der Kauf von Ausrüstung für 1.000 verbraucht sofort Geld, während der Buchhaltungsaufwand über Jahre verteilt werden kann."
+    ],
+    "OPEX": [
+      "Betriebsausgaben (OPEX)",
+      "OPEX umfassen laufende Betriebskosten wie Miete oder Gehälter. Eine monatliche Miete von 200 ist im Allgemeinen eine Betriebsausgabe, im Gegensatz zum Kauf von Ausrüstung."
+    ],
+    "Depreciation expense": [
+      "Abschreibungsaufwand",
+      "Abschreibungen verteilen die abschreibungsfähigen Kosten eines Vermögenswerts über seine Nutzungsdauer. Ausrüstung für 1.000 mit einem Restwert von null und fünf Jahren Nutzungsdauer verursacht lineare Abschreibungen von jährlich 200."
+    ],
+    "Working capital": [
+      "Nettoumlaufvermögen (Working Capital)",
+      "Das Nettoumlaufvermögen entspricht dem Umlaufvermögen abzüglich kurzfristiger Verbindlichkeiten. Umlaufvermögen von 500 und kurzfristige Verbindlichkeiten von 300 ergeben 200; es ist nicht mit dem Bargeldbestand identisch."
+    ],
+    "Break-even point": [
+      "Gewinnschwelle (Break-even)",
+      "Die Gewinnschwelle ist das Absatzniveau, bei dem die Erlöse die Kosten decken. Fixkosten von 100 und ein Deckungsbeitrag von 5 je Einheit erfordern in einem einfachen Modell 20 Einheiten."
+    ],
+    "Accounts receivable": [
+      "Forderungen aus Lieferungen und Leistungen",
+      "Forderungen sind Beträge, die Kunden oder andere Parteien einem Unternehmen schulden. Ein in Rechnung gestellter, aber unbezahlter Verkauf von 100 erzeugt eine Forderung, keinen bereits erhaltenen Geldbetrag."
+    ],
+    "Accounts payable": [
+      "Verbindlichkeiten aus Lieferungen und Leistungen",
+      "Verbindlichkeiten sind Beträge, die ein Unternehmen Lieferanten oder anderen Parteien schuldet. Eine unbezahlte Lieferantenrechnung von 80 ist bis zu ihrer Begleichung eine Verpflichtung."
+    ],
+    "Free cash flow": [
+      "Freier Cashflow",
+      "Eine verbreitete Messgröße des freien Cashflows zieht Investitionsausgaben vom operativen Cashflow ab. Operativer Cashflow von 200 minus CAPEX von 70 ergibt nach dieser Definition 130."
+    ],
+    "Correlation": [
+      "Korrelation",
+      "Korrelation misst den linearen Gleichlauf auf einer Skala von −1 bis +1. Ein Wert nahe +1 zeigt ähnliche Bewegungen in der Stichprobe an, aber weder Kausalität noch Gewissheit über künftiges Verhalten."
+    ],
+    "Sharpe ratio": [
+      "Sharpe-Ratio",
+      "Die Sharpe-Ratio vergleicht die durchschnittliche Überschussrendite mit ihrer Standardabweichung über einheitliche Zeiträume. Bei einer Überschussrendite von 6 % und Volatilität von 12 % ergibt sie anhand entsprechender Jahreswerte 0,5."
+    ],
+    "Beta": [
+      "Beta-Faktor",
+      "Beta schätzt die Empfindlichkeit der Rendite eines Vermögenswerts gegenüber der Rendite eines Vergleichsmaßstabs. Ein Beta von 1,2 deutet in einem angepassten Modell auf stärkeren durchschnittlichen Gleichlauf hin, garantiert aber keine bestimmte Kursreaktion."
+    ],
+    "Rebalancing": [
+      "Neugewichtung (Rebalancing)",
+      "Rebalancing passt die Gewichte der Vermögenswerte an eine gewählte Zielallokation an. Wird aus einem 50/50-Portfolio ein 60/40-Portfolio, können Geschäfte oder neue Einzahlungen die ursprünglichen Gewichte wiederherstellen, möglicherweise mit Kosten und Steuern."
+    ],
+    "Hedging": [
+      "Absicherung (Hedging)",
+      "Hedging nutzt eine andere Position oder Vereinbarung, um ein bestimmtes Risiko zu vermindern. Ein Unternehmen mit Fremdwährungsverpflichtungen kann einen künftigen Wechselkurs festschreiben; Absicherung hat ebenfalls Kosten und Grenzen."
+    ],
+    "Counterparty risk": [
+      "Kontrahentenrisiko",
+      "Das Kontrahentenrisiko ist die Möglichkeit, dass eine andere Partei ihre Verpflichtungen nicht erfüllt. Ein profitabler Vertrag kann dennoch Verluste verursachen, wenn die zahlungspflichtige Partei nicht zahlen kann."
+    ],
+    "Opportunity cost": [
+      "Opportunitätskosten",
+      "Opportunitätskosten sind der Wert der besten aufgegebenen Alternative. Wer eine freie Stunde für eine Aufgabe einsetzt, verzichtet auf den Nutzen der besten anderen Verwendung dieser Stunde."
+    ],
+    "Dollar-cost averaging (DCA)": [
+      "Durchschnittskosteneffekt (DCA)",
+      "DCA bedeutet, in regelmäßigen Abständen gleiche Geldbeträge zum Kauf einzusetzen. Wer jeweils 100 zu Preisen von 10 und 20 investiert, erwirbt insgesamt 15 Einheiten zu durchschnittlichen Kosten von 13,33; Verluste werden dadurch nicht ausgeschlossen."
+    ],
+    "Arbitrage": [
+      "Arbitrage",
+      "Arbitrage versucht, aus unterschiedlichen Preisen für gleichwertige Engagements Gewinne zu erzielen. Ein Preisunterschied von 2 kann durch Gebühren, Übertragungsverzögerungen und Ausführungsrisiken aufgezehrt werden."
+    ],
+    "Settlement": [
+      "Abwicklung (Settlement)",
+      "Die Abwicklung ist der Abschluss des Austauschs von Vermögenswerten und Zahlungen nach einem Handel. Je nach Marktregeln kann ein ausgeführter Handel zeitlich vor der endgültigen Lieferung liegen."
+    ],
+    "Time in force": [
+      "Ordergültigkeit (Time in Force)",
+      "Die Ordergültigkeit legt fest, wann eine Order abläuft oder storniert wird. Eine Tagesorder verfällt üblicherweise am Sitzungsende des Handelsplatzes, wenn sie nicht ausgeführt wurde."
+    ],
+    "Open interest": [
+      "Offene Kontrakte (Open Interest)",
+      "Open Interest zählt die ausstehenden Derivatekontrakte und nicht sämtliche Tagesgeschäfte. Das Eröffnen eines neuen abgeglichenen Kontrakts erhöht die Anzahl um eins; das Schließen eines Kontrakts senkt sie um eins."
+    ],
+    "VWAP": [
+      "Volumengewichteter Durchschnittspreis (VWAP)",
+      "VWAP gewichtet ausgeführte Preise nach ihrem Volumen in einem Zeitraum. Zehn Einheiten zu 5 und zwanzig zu 8 ergeben (50+160)/30 = 7 und nicht den einfachen Durchschnitt von 6,5."
+    ],
+    "Bollinger Bands": [
+      "Bollinger-Bänder",
+      "Bollinger-Bänder legen eine obere und untere Grenze um einen gleitenden Durchschnitt anhand der Standardabweichung. Breitere Bänder weisen auf eine größere jüngste Streuung hin; das Berühren eines Bandes garantiert keine Umkehr."
+    ],
+    "Average true range (ATR)": [
+      "Average True Range (ATR)",
+      "Der ATR glättet True Ranges, die auch Kurslücken zum vorherigen Schlusskurs berücksichtigen. Ein höherer ATR bedeutet größere jüngste Kursspannen, nicht die Richtung künftiger Bewegungen."
+    ],
+    "Price gap": [
+      "Kurslücke (Gap)",
+      "Eine Kurslücke ist ein Sprung zwischen aufeinanderfolgenden gehandelten Bereichen ohne Geschäfte zu Zwischenpreisen in den beobachteten Daten. Ein vorheriges Hoch bei 100 und ein folgendes Tief bei 105 veranschaulichen eine Aufwärtslücke."
+    ],
+    "Breakout": [
+      "Ausbruch (Breakout)",
+      "Ein Ausbruch bezeichnet eine Bewegung des Kurses über eine zuvor beobachtete Handelsspanne oder Marke hinaus. Das Überschreiten eines Widerstands bei 100 kann als Ausbruch bezeichnet werden, aber der Kurs kann darunter zurückfallen."
+    ],
+    "Airdrop": [
+      "Airdrop",
+      "Ein Airdrop verteilt Token an berechtigte Adressen oder Nutzer nach Projektregeln. Die Beanspruchung kann an Bedingungen geknüpft sein; unaufgefordert zugesandte Abruflinks können betrügerisch sein."
+    ],
+    "Token unlock": [
+      "Token-Freischaltung (Unlock)",
+      "Eine Freischaltung gibt zuvor eingeschränkte Token zur Verwendung oder Übertragung frei. Die Freischaltung von 100 Einheiten erzeugt nicht unbedingt neue Einheiten und bedeutet nicht, dass alle verkauft werden."
+    ],
+    "Wrapped token": [
+      "Wrapped Token",
+      "Ein Wrapped Token repräsentiert einen anderen Vermögenswert im Rahmen einer Vereinbarung mit Bridge, Verwahrer oder Protokoll. Sein Wert hängt vom Mechanismus und von der Fähigkeit zur Rückgabe beziehungsweise Aufrechterhaltung der Deckung ab."
+    ],
+    "Governance token": [
+      "Governance-Token",
+      "Ein Governance-Token kann Stimm- oder Vorschlagsrechte in einem Protokoll verleihen. Der Token muss kein Eigenkapital, Ertragsrecht oder wirksame Kontrolle darstellen, insbesondere wenn die Stimmen konzentriert sind."
+    ],
+    "CBDC": [
+      "Digitales Zentralbankgeld (CBDC)",
+      "Eine CBDC ist digitales Geld, das als Verbindlichkeit einer Zentralbank ausgegeben wird. Sie muss keine öffentliche Blockchain verwenden und unterscheidet sich von privat ausgegebenen Stablecoins."
+    ],
+    "Nonce": [
+      "Nonce",
+      "Bei Ethereum zählt die Konto-Nonce ausgehende Transaktionen der Reihe nach und hilft dabei, Wiederholungsangriffe zu verhindern. Beim Mining hat die Nonce eine andere Funktion: Sie ist ein veränderter Wert bei der Suche nach einem gültigen Hash."
+    ],
+    "UTXO": [
+      "Unausgegebener Transaktionsoutput (UTXO)",
+      "Ein UTXO ist ein noch nicht ausgegebener Transaktionsoutput, der in einer späteren Transaktion als Eingabe verwendet wird. Wird ein Output von 10 ausgegeben, können ein Empfängeroutput und Wechselgeld abzüglich Gebühr entstehen."
+    ],
+    "Rollup": [
+      "Rollup",
+      "Ein Rollup führt Transaktionen außerhalb von Layer 1 aus oder bündelt sie und veröffentlicht Daten oder Verpflichtungsnachweise entsprechend seinem Design. Die Verifikations- und Auszahlungsregeln hängen vom Rollup-Typ ab."
+    ],
+    "Zero-knowledge proof": [
+      "Zero-Knowledge-Beweis",
+      "Ein Zero-Knowledge-Beweis kann die Gültigkeit einer Aussage nachweisen, ohne das private Beweiswissen über das von der Aussage selbst Offenbarte hinaus preiszugeben. So kann ein Beweis die Kenntnis eines Geheimnisses belegen, ohne es zu enthüllen."
+    ],
+    "Slashing": [
+      "Slashing (Sicherheitsabzug)",
+      "Slashing bestraft bestimmte Verstöße von Validatoren durch einen Abzug des hinterlegten Kapitals nach Protokollregeln. Nicht alle Ausfallzeiten führen zu Slashing; die genauen Sanktionen unterscheiden sich nach Netzwerk."
+    ],
+    "Block explorer": [
+      "Blockchain-Explorer",
+      "Ein Blockchain-Explorer zeigt indexierte öffentliche Registerinformationen. Eine Transaktions-ID kann zur Überprüfung ihres Status genutzt werden, doch der Explorer selbst ist nicht die Konsensinstanz."
     ]
   }
 }
