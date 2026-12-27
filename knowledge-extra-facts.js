@@ -1,4 +1,4 @@
-/* Localized knowledge ticker facts; stable original 70 and 14 unit conversion facts. */
+/* Localized knowledge ticker facts; original facts, Academy and Driving, conversions, jewelry. */
 window.SLKnowledgeExtraFacts={
   "en": [
     {
@@ -336,6 +336,102 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "units",
       "text": "Celsius to Fahrenheit: °F = (°C × 9/5) + 32."
+    },
+    {
+      "category": "jewelry",
+      "text": "Gold of fineness 375 contains 37.5% gold by mass."
+    },
+    {
+      "category": "jewelry",
+      "text": "Gold of fineness 585 contains 58.5% gold by mass."
+    },
+    {
+      "category": "jewelry",
+      "text": "Gold of fineness 750 contains 75% gold by mass."
+    },
+    {
+      "category": "jewelry",
+      "text": "Gold of fineness 999 contains 99.9% gold by mass."
+    },
+    {
+      "category": "jewelry",
+      "text": "The remaining 41.5% of 585 gold consists of alloying elements, not necessarily impurities."
+    },
+    {
+      "category": "jewelry",
+      "text": "14K gold is nominally 14/24 gold by mass, about 58.3%; fineness 585 denotes 58.5%."
+    },
+    {
+      "category": "jewelry",
+      "text": "18K gold contains 75% gold by mass."
+    },
+    {
+      "category": "jewelry",
+      "text": "24K denotes nearly pure gold; actual fineness may be slightly below 100%."
+    },
+    {
+      "category": "jewelry",
+      "text": "One metric gemstone carat (ct) equals 0.2 grams."
+    },
+    {
+      "category": "jewelry",
+      "text": "A gemstone weighing 5 ct has a mass of 1 gram."
+    },
+    {
+      "category": "jewelry",
+      "text": "Gold karat measures purity, while gemstone carat measures mass."
+    },
+    {
+      "category": "jewelry",
+      "text": "Diamond is carbon arranged in a distinctive crystal structure."
+    },
+    {
+      "category": "jewelry",
+      "text": "The diamond 4Cs are color, clarity, cut and carat weight."
+    },
+    {
+      "category": "jewelry",
+      "text": "Laboratory-grown diamonds are diamonds; simulants such as cubic zirconia are different materials."
+    },
+    {
+      "category": "jewelry",
+      "text": "Mohs hardness indicates resistance to scratching, not resistance to breaking."
+    },
+    {
+      "category": "jewelry",
+      "text": "Diamond ranks 10 on the Mohs scale, but it can chip or break."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ruby is red corundum; sapphire is corundum of other colors."
+    },
+    {
+      "category": "jewelry",
+      "text": "Emerald is a green variety of beryl."
+    },
+    {
+      "category": "jewelry",
+      "text": "Pearls are organic gems formed by mollusks."
+    },
+    {
+      "category": "jewelry",
+      "text": "Silver of fineness 925 contains 92.5% silver by mass."
+    },
+    {
+      "category": "jewelry",
+      "text": "Pt denotes platinum and Pd denotes palladium, two distinct metals."
+    },
+    {
+      "category": "jewelry",
+      "text": "White gold is a gold alloy, not platinum."
+    },
+    {
+      "category": "jewelry",
+      "text": "Gold plating is a surface layer; the underlying material is not necessarily gold."
+    },
+    {
+      "category": "jewelry",
+      "text": "Silver can tarnish through reactions with sulfur-containing substances in the environment."
     }
   ],
   "uk": [
@@ -674,6 +770,102 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "units",
       "text": "Цельсій у Фаренгейт: °F = (°C × 9/5) + 32."
+    },
+    {
+      "category": "jewelry",
+      "text": "Золото проби 375 містить 37,5% золота за масою."
+    },
+    {
+      "category": "jewelry",
+      "text": "Золото проби 585 містить 58,5% золота за масою."
+    },
+    {
+      "category": "jewelry",
+      "text": "Золото проби 750 містить 75% золота за масою."
+    },
+    {
+      "category": "jewelry",
+      "text": "Золото проби 999 містить 99,9% золота за масою."
+    },
+    {
+      "category": "jewelry",
+      "text": "Решта 41,5% золота 585 проби — легувальні компоненти, а не обов’язково домішки."
+    },
+    {
+      "category": "jewelry",
+      "text": "Золото 14K номінально містить 14/24 золота за масою, близько 58,3%; проба 585 означає 58,5%."
+    },
+    {
+      "category": "jewelry",
+      "text": "Золото 18K містить 75% золота за масою."
+    },
+    {
+      "category": "jewelry",
+      "text": "24K позначає майже чисте золото; фактична чистота може бути трохи нижчою за 100%."
+    },
+    {
+      "category": "jewelry",
+      "text": "Один метричний карат (ct) дорогоцінного каменю дорівнює 0,2 грама."
+    },
+    {
+      "category": "jewelry",
+      "text": "Камінь вагою 5 ct має масу 1 грам."
+    },
+    {
+      "category": "jewelry",
+      "text": "Карат золота позначає чистоту, а карат каменю — масу."
+    },
+    {
+      "category": "jewelry",
+      "text": "Алмаз — це вуглець з особливою кристалічною структурою."
+    },
+    {
+      "category": "jewelry",
+      "text": "Чотири характеристики алмазу 4Cs — колір, чистота, огранювання та маса в каратах."
+    },
+    {
+      "category": "jewelry",
+      "text": "Вирощені в лабораторії алмази є алмазами; імітації, як фіаніт, — інші матеріали."
+    },
+    {
+      "category": "jewelry",
+      "text": "Твердість за Моосом вимірює опір подряпинам, а не руйнуванню."
+    },
+    {
+      "category": "jewelry",
+      "text": "Алмаз має твердість 10 за Моосом, але може розколотися або пошкодитися."
+    },
+    {
+      "category": "jewelry",
+      "text": "Рубін — червоний корунд; сапфір — корунд інших кольорів."
+    },
+    {
+      "category": "jewelry",
+      "text": "Смарагд — зелений різновид берилу."
+    },
+    {
+      "category": "jewelry",
+      "text": "Перли — органічні коштовні камені, утворені молюсками."
+    },
+    {
+      "category": "jewelry",
+      "text": "Срібло проби 925 містить 92,5% срібла за масою."
+    },
+    {
+      "category": "jewelry",
+      "text": "Pt — платина, Pd — паладій; це різні метали."
+    },
+    {
+      "category": "jewelry",
+      "text": "Біле золото — золотий сплав, а не платина."
+    },
+    {
+      "category": "jewelry",
+      "text": "Позолота є поверхневим шаром; основний матеріал не обов’язково золото."
+    },
+    {
+      "category": "jewelry",
+      "text": "Срібло може темніти через реакції із сірковмісними речовинами в довкіллі."
     }
   ],
   "ru": [
@@ -1012,6 +1204,102 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "units",
       "text": "Цельсий в Фаренгейт: °F = (°C × 9/5) + 32."
+    },
+    {
+      "category": "jewelry",
+      "text": "Золото пробы 375 содержит 37,5% золота по массе."
+    },
+    {
+      "category": "jewelry",
+      "text": "Золото пробы 585 содержит 58,5% золота по массе."
+    },
+    {
+      "category": "jewelry",
+      "text": "Золото пробы 750 содержит 75% золота по массе."
+    },
+    {
+      "category": "jewelry",
+      "text": "Золото пробы 999 содержит 99,9% золота по массе."
+    },
+    {
+      "category": "jewelry",
+      "text": "Остальные 41,5% золота 585 пробы — легирующие компоненты, а не обязательно примеси."
+    },
+    {
+      "category": "jewelry",
+      "text": "Золото 14K номинально содержит 14/24 золота по массе, около 58,3%; проба 585 означает 58,5%."
+    },
+    {
+      "category": "jewelry",
+      "text": "Золото 18K содержит 75% золота по массе."
+    },
+    {
+      "category": "jewelry",
+      "text": "24K означает почти чистое золото; фактическая чистота может быть немного ниже 100%."
+    },
+    {
+      "category": "jewelry",
+      "text": "Один метрический карат (ct) драгоценного камня равен 0,2 грамма."
+    },
+    {
+      "category": "jewelry",
+      "text": "Камень весом 5 ct имеет массу 1 грамм."
+    },
+    {
+      "category": "jewelry",
+      "text": "Карат золота обозначает чистоту, а карат камня — массу."
+    },
+    {
+      "category": "jewelry",
+      "text": "Алмаз — углерод с особой кристаллической структурой."
+    },
+    {
+      "category": "jewelry",
+      "text": "Четыре характеристики алмаза 4Cs — цвет, чистота, огранка и масса в каратах."
+    },
+    {
+      "category": "jewelry",
+      "text": "Выращенные в лаборатории алмазы являются алмазами; имитации, такие как фианит, — другие материалы."
+    },
+    {
+      "category": "jewelry",
+      "text": "Твёрдость по Моосу показывает сопротивление царапинам, а не разрушению."
+    },
+    {
+      "category": "jewelry",
+      "text": "Алмаз имеет твёрдость 10 по Моосу, но может сколоться или расколоться."
+    },
+    {
+      "category": "jewelry",
+      "text": "Рубин — красный корунд; сапфир — корунд других цветов."
+    },
+    {
+      "category": "jewelry",
+      "text": "Изумруд — зелёная разновидность берилла."
+    },
+    {
+      "category": "jewelry",
+      "text": "Жемчуг — органический драгоценный материал, образуемый моллюсками."
+    },
+    {
+      "category": "jewelry",
+      "text": "Серебро 925 пробы содержит 92,5% серебра по массе."
+    },
+    {
+      "category": "jewelry",
+      "text": "Pt обозначает платину, Pd — палладий; это разные металлы."
+    },
+    {
+      "category": "jewelry",
+      "text": "Белое золото — золотой сплав, а не платина."
+    },
+    {
+      "category": "jewelry",
+      "text": "Позолота — поверхностный слой; материал под ним не обязательно золото."
+    },
+    {
+      "category": "jewelry",
+      "text": "Серебро может темнеть из-за реакций с серосодержащими веществами в окружающей среде."
     }
   ],
   "ka": [
@@ -1350,6 +1638,102 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "units",
       "text": "ცელსიუსიდან ფარენჰაიტში: °F = (°C × 9/5) + 32."
+    },
+    {
+      "category": "jewelry",
+      "text": "375 სინჯის ოქრო მასის მიხედვით 37.5% ოქროს შეიცავს."
+    },
+    {
+      "category": "jewelry",
+      "text": "585 სინჯის ოქრო მასის მიხედვით 58.5% ოქროს შეიცავს."
+    },
+    {
+      "category": "jewelry",
+      "text": "750 სინჯის ოქრო მასის მიხედვით 75% ოქროს შეიცავს."
+    },
+    {
+      "category": "jewelry",
+      "text": "999 სინჯის ოქრო მასის მიხედვით 99.9% ოქროს შეიცავს."
+    },
+    {
+      "category": "jewelry",
+      "text": "585 სინჯის ოქროს დარჩენილი 41,5% შენადნობის კომპონენტებია და არა აუცილებლად მინარევები."
+    },
+    {
+      "category": "jewelry",
+      "text": "14K ოქრო ნომინალურად მასის 14/24 ნაწილს, დაახლოებით 58,3% ოქროს შეიცავს; 585 სინჯი 58,5%-ს ნიშნავს."
+    },
+    {
+      "category": "jewelry",
+      "text": "18K ოქრო მასის მიხედვით 75% ოქროს შეიცავს."
+    },
+    {
+      "category": "jewelry",
+      "text": "24K თითქმის სუფთა ოქროს აღნიშნავს; რეალური სისუფთავე შეიძლება 100%-ზე ოდნავ ნაკლები იყოს."
+    },
+    {
+      "category": "jewelry",
+      "text": "ძვირფასი ქვის ერთი მეტრული კარატი (ct) 0,2 გრამს უდრის."
+    },
+    {
+      "category": "jewelry",
+      "text": "5 ct ძვირფასი ქვის მასა 1 გრამია."
+    },
+    {
+      "category": "jewelry",
+      "text": "ოქროს კარატი სისუფთავეს ზომავს, ძვირფასი ქვის კარატი კი მასას."
+    },
+    {
+      "category": "jewelry",
+      "text": "ალმასი განსაკუთრებული კრისტალური აგებულების ნახშირბადია."
+    },
+    {
+      "category": "jewelry",
+      "text": "ალმასის ოთხი 4C მახასიათებელია ფერი, სიწმინდე, წახნაგვა და კარატული წონა."
+    },
+    {
+      "category": "jewelry",
+      "text": "ლაბორატორიაში გაზრდილი ალმასები ალმასებია; იმიტაციები, მაგალითად კუბური ცირკონია, სხვა მასალებია."
+    },
+    {
+      "category": "jewelry",
+      "text": "მოოსის სიმაგრე ნაკაწრებისადმი გამძლეობას აღნიშნავს და არა გატეხვისადმი."
+    },
+    {
+      "category": "jewelry",
+      "text": "ალმასს მოოსის სკალაზე 10 აქვს, მაგრამ შეიძლება გაიბზაროს ან გატყდეს."
+    },
+    {
+      "category": "jewelry",
+      "text": "ლალი წითელი კორუნდია; საფირონი სხვა ფერის კორუნდია."
+    },
+    {
+      "category": "jewelry",
+      "text": "ზურმუხტი ბერილის მწვანე სახეობაა."
+    },
+    {
+      "category": "jewelry",
+      "text": "მარგალიტები მოლუსკების მიერ წარმოქმნილი ორგანული ძვირფასი ქვებია."
+    },
+    {
+      "category": "jewelry",
+      "text": "925 სინჯის ვერცხლი მასის მიხედვით 92,5% ვერცხლს შეიცავს."
+    },
+    {
+      "category": "jewelry",
+      "text": "Pt პლატინის, Pd პალადიუმის სიმბოლოა; ეს სხვადასხვა ლითონებია."
+    },
+    {
+      "category": "jewelry",
+      "text": "თეთრი ოქრო ოქროს შენადნობია და არა პლატინა."
+    },
+    {
+      "category": "jewelry",
+      "text": "მოოქროვება ზედაპირული ფენაა; მის ქვეშ არსებული მასალა აუცილებლად ოქრო არ არის."
+    },
+    {
+      "category": "jewelry",
+      "text": "ვერცხლი შეიძლება გამუქდეს გარემოში გოგირდის შემცველ ნივთიერებებთან რეაქციის შედეგად."
     }
   ],
   "ar": [
@@ -1688,6 +2072,102 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "units",
       "text": "من سلسيوس إلى فهرنهايت: ⁦°F = (°C × 9/5) + 32⁩."
+    },
+    {
+      "category": "jewelry",
+      "text": "ذهب نقاوة 375 يحتوي على 37.5% من الذهب بالكتلة."
+    },
+    {
+      "category": "jewelry",
+      "text": "ذهب نقاوة 585 يحتوي على 58.5% من الذهب بالكتلة."
+    },
+    {
+      "category": "jewelry",
+      "text": "ذهب نقاوة 750 يحتوي على 75% من الذهب بالكتلة."
+    },
+    {
+      "category": "jewelry",
+      "text": "ذهب نقاوة 999 يحتوي على 99.9% من الذهب بالكتلة."
+    },
+    {
+      "category": "jewelry",
+      "text": "تشكل عناصر السبيكة الـ41.5% المتبقية في ذهب 585، وليست بالضرورة شوائب."
+    },
+    {
+      "category": "jewelry",
+      "text": "ذهب 14K يحتوي اسميًا على 14/24 من الذهب بالكتلة، حوالي 58.3%؛ نقاوة 585 تعني 58.5%."
+    },
+    {
+      "category": "jewelry",
+      "text": "ذهب 18K يحتوي على 75% من الذهب بالكتلة."
+    },
+    {
+      "category": "jewelry",
+      "text": "24K يدل على ذهب شبه نقي؛ قد تكون النقاوة الفعلية أقل قليلًا من 100%."
+    },
+    {
+      "category": "jewelry",
+      "text": "القيراط المتري الواحد (ct) للأحجار الكريمة يساوي 0.2 غرام."
+    },
+    {
+      "category": "jewelry",
+      "text": "كتلة حجر كريم قدره 5 ct تساوي غرامًا واحدًا."
+    },
+    {
+      "category": "jewelry",
+      "text": "عيار الذهب يقيس النقاوة، بينما قيراط الحجر الكريم يقيس الكتلة."
+    },
+    {
+      "category": "jewelry",
+      "text": "الألماس كربون ذو بنية بلورية مميزة."
+    },
+    {
+      "category": "jewelry",
+      "text": "معايير الألماس الأربعة 4Cs هي اللون والنقاء والقطع والوزن بالقيراط."
+    },
+    {
+      "category": "jewelry",
+      "text": "الألماس المزروع مختبريًا ألماس؛ أما البدائل المقلدة مثل الزركونيا المكعبة فهي مواد أخرى."
+    },
+    {
+      "category": "jewelry",
+      "text": "صلادة موهس تعبر عن مقاومة الخدش لا مقاومة الكسر."
+    },
+    {
+      "category": "jewelry",
+      "text": "صلادة الألماس 10 على مقياس موهس، لكنه قد يتشقق أو ينكسر."
+    },
+    {
+      "category": "jewelry",
+      "text": "الياقوت الأحمر كوراندوم أحمر؛ والسافير كوراندوم بألوان أخرى."
+    },
+    {
+      "category": "jewelry",
+      "text": "الزمرد نوع أخضر من البيريل."
+    },
+    {
+      "category": "jewelry",
+      "text": "اللؤلؤ أحجار عضوية تتشكل بفعل الرخويات."
+    },
+    {
+      "category": "jewelry",
+      "text": "فضة نقاوة 925 تحتوي على 92.5% من الفضة بالكتلة."
+    },
+    {
+      "category": "jewelry",
+      "text": "Pt رمز البلاتين وPd رمز البلاديوم، وهما معدنان مختلفان."
+    },
+    {
+      "category": "jewelry",
+      "text": "الذهب الأبيض سبيكة ذهب وليس بلاتينًا."
+    },
+    {
+      "category": "jewelry",
+      "text": "طلاء الذهب طبقة سطحية؛ وقد لا تكون المادة أسفلها ذهبًا."
+    },
+    {
+      "category": "jewelry",
+      "text": "يمكن أن يتغير لون الفضة إثر تفاعلها مع مواد تحتوي على الكبريت في البيئة."
     }
   ],
   "hy": [
@@ -2026,6 +2506,102 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "units",
       "text": "Ցելսիուսից Ֆարենհայթ: °F = (°C × 9/5) + 32."
+    },
+    {
+      "category": "jewelry",
+      "text": "375 հարգի ոսկին զանգվածով պարունակում է 37.5% ոսկի։"
+    },
+    {
+      "category": "jewelry",
+      "text": "585 հարգի ոսկին զանգվածով պարունակում է 58.5% ոսկի։"
+    },
+    {
+      "category": "jewelry",
+      "text": "750 հարգի ոսկին զանգվածով պարունակում է 75% ոսկի։"
+    },
+    {
+      "category": "jewelry",
+      "text": "999 հարգի ոսկին զանգվածով պարունակում է 99.9% ոսկի։"
+    },
+    {
+      "category": "jewelry",
+      "text": "585 հարգի ոսկու մնացած 41,5%-ը համաձուլվածքի բաղադրիչներ են, ոչ պարտադիր խառնուրդ-աղտոտիչներ։"
+    },
+    {
+      "category": "jewelry",
+      "text": "14K ոսկին անվանական զանգվածով պարունակում է 14/24, մոտ 58,3% ոսկի․ 585 հարգը նշանակում է 58,5%։"
+    },
+    {
+      "category": "jewelry",
+      "text": "18K ոսկին զանգվածով պարունակում է 75% ոսկի։"
+    },
+    {
+      "category": "jewelry",
+      "text": "24K-ը նշանակում է գրեթե մաքուր ոսկի․ փաստացի մաքրությունը կարող է փոքր-ինչ ցածր լինել 100%-ից։"
+    },
+    {
+      "category": "jewelry",
+      "text": "Թանկարժեք քարի մեկ մետրական կարատը (ct) հավասար է 0,2 գրամի։"
+    },
+    {
+      "category": "jewelry",
+      "text": "5 ct քարի զանգվածը 1 գրամ է։"
+    },
+    {
+      "category": "jewelry",
+      "text": "Ոսկու կարատը չափում է մաքրությունը, քարի կարատը՝ զանգվածը։"
+    },
+    {
+      "category": "jewelry",
+      "text": "Ադամանդը յուրահատուկ բյուրեղային կառուցվածք ունեցող ածխածին է։"
+    },
+    {
+      "category": "jewelry",
+      "text": "Ադամանդի 4Cs չափանիշներն են գույնը, մաքրությունը, հղկման որակը և կարատային զանգվածը։"
+    },
+    {
+      "category": "jewelry",
+      "text": "Լաբորատորիայում աճեցված ադամանդներն ադամանդ են․ նմանակները, օրինակ՝ խորանարդ ցիրկոնիումը, այլ նյութեր են։"
+    },
+    {
+      "category": "jewelry",
+      "text": "Մոհսի կարծրությունը ցույց է տալիս քերծմանը դիմադրությունը, ոչ կոտրվելունը։"
+    },
+    {
+      "category": "jewelry",
+      "text": "Ադամանդը Մոհսի սանդղակով 10 կարծրություն ունի, բայց կարող է ճաքել կամ կոտրվել։"
+    },
+    {
+      "category": "jewelry",
+      "text": "Սուտակը կարմիր կորունդ է, շափյուղան՝ այլ գույների կորունդ։"
+    },
+    {
+      "category": "jewelry",
+      "text": "Զմրուխտը բերիլի կանաչ տարատեսակն է։"
+    },
+    {
+      "category": "jewelry",
+      "text": "Մարգարիտները փափկամարմինների առաջացրած օրգանական թանկարժեք նյութեր են։"
+    },
+    {
+      "category": "jewelry",
+      "text": "925 հարգի արծաթը զանգվածով պարունակում է 92,5% արծաթ։"
+    },
+    {
+      "category": "jewelry",
+      "text": "Pt-ն պլատինն է, Pd-ն՝ պալադիումը․ տարբեր մետաղներ են։"
+    },
+    {
+      "category": "jewelry",
+      "text": "Սպիտակ ոսկին ոսկու համաձուլվածք է, ոչ պլատին։"
+    },
+    {
+      "category": "jewelry",
+      "text": "Ոսկեպատումը մակերեսային շերտ է․ դրա տակ եղած նյութը պարտադիր ոսկի չէ։"
+    },
+    {
+      "category": "jewelry",
+      "text": "Արծաթը կարող է մգանալ միջավայրում ծծումբ պարունակող նյութերի հետ փոխազդեցությունից։"
     }
   ],
   "pl": [
@@ -2364,6 +2940,102 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "units",
       "text": "Celsjusz na Fahrenheita: °F = (°C × 9/5) + 32."
+    },
+    {
+      "category": "jewelry",
+      "text": "Złoto próby 375 zawiera 37,5% złota według masy."
+    },
+    {
+      "category": "jewelry",
+      "text": "Złoto próby 585 zawiera 58,5% złota według masy."
+    },
+    {
+      "category": "jewelry",
+      "text": "Złoto próby 750 zawiera 75% złota według masy."
+    },
+    {
+      "category": "jewelry",
+      "text": "Złoto próby 999 zawiera 99,9% złota według masy."
+    },
+    {
+      "category": "jewelry",
+      "text": "Pozostałe 41,5% złota próby 585 stanowią składniki stopowe, niekoniecznie zanieczyszczenia."
+    },
+    {
+      "category": "jewelry",
+      "text": "Złoto 14K nominalnie zawiera 14/24 złota, czyli około 58,3% masy; próba 585 oznacza 58,5%."
+    },
+    {
+      "category": "jewelry",
+      "text": "Złoto 18K zawiera 75% złota według masy."
+    },
+    {
+      "category": "jewelry",
+      "text": "24K oznacza niemal czyste złoto; faktyczna czystość może być nieco niższa niż 100%."
+    },
+    {
+      "category": "jewelry",
+      "text": "Jeden karat metryczny (ct) kamienia szlachetnego to 0,2 grama."
+    },
+    {
+      "category": "jewelry",
+      "text": "Kamień o masie 5 ct waży 1 gram."
+    },
+    {
+      "category": "jewelry",
+      "text": "Karat złota określa czystość, a karat kamienia jego masę."
+    },
+    {
+      "category": "jewelry",
+      "text": "Diament to węgiel o charakterystycznej strukturze krystalicznej."
+    },
+    {
+      "category": "jewelry",
+      "text": "Cztery cechy diamentu 4Cs to barwa, czystość, szlif i masa w karatach."
+    },
+    {
+      "category": "jewelry",
+      "text": "Diamenty laboratoryjne są diamentami; imitacje, np. cyrkonia, to inne materiały."
+    },
+    {
+      "category": "jewelry",
+      "text": "Twardość Mohsa określa odporność na zarysowania, nie na pękanie."
+    },
+    {
+      "category": "jewelry",
+      "text": "Diament ma twardość 10 w skali Mohsa, lecz może odprysnąć lub pęknąć."
+    },
+    {
+      "category": "jewelry",
+      "text": "Rubin jest czerwonym korundem; szafir to korund innych barw."
+    },
+    {
+      "category": "jewelry",
+      "text": "Szmaragd jest zieloną odmianą berylu."
+    },
+    {
+      "category": "jewelry",
+      "text": "Perły to organiczne kamienie tworzone przez mięczaki."
+    },
+    {
+      "category": "jewelry",
+      "text": "Srebro próby 925 zawiera 92,5% srebra według masy."
+    },
+    {
+      "category": "jewelry",
+      "text": "Pt oznacza platynę, a Pd pallad; to różne metale."
+    },
+    {
+      "category": "jewelry",
+      "text": "Białe złoto jest stopem złota, nie platyną."
+    },
+    {
+      "category": "jewelry",
+      "text": "Złocenie to warstwa powierzchniowa; materiał pod nią nie musi być złotem."
+    },
+    {
+      "category": "jewelry",
+      "text": "Srebro może ciemnieć wskutek reakcji ze związkami siarki w otoczeniu."
     }
   ],
   "ro": [
@@ -2702,6 +3374,102 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "units",
       "text": "Celsius în Fahrenheit: °F = (°C × 9/5) + 32."
+    },
+    {
+      "category": "jewelry",
+      "text": "Aurul cu titlul 375 conține 37,5% aur în masă."
+    },
+    {
+      "category": "jewelry",
+      "text": "Aurul cu titlul 585 conține 58,5% aur în masă."
+    },
+    {
+      "category": "jewelry",
+      "text": "Aurul cu titlul 750 conține 75% aur în masă."
+    },
+    {
+      "category": "jewelry",
+      "text": "Aurul cu titlul 999 conține 99,9% aur în masă."
+    },
+    {
+      "category": "jewelry",
+      "text": "Restul de 41,5% din aurul 585 sunt componente de aliere, nu neapărat impurități."
+    },
+    {
+      "category": "jewelry",
+      "text": "Aurul 14K conține nominal 14/24 aur în masă, circa 58,3%; titlul 585 înseamnă 58,5%."
+    },
+    {
+      "category": "jewelry",
+      "text": "Aurul 18K conține 75% aur în masă."
+    },
+    {
+      "category": "jewelry",
+      "text": "24K desemnează aur aproape pur; puritatea reală poate fi puțin sub 100%."
+    },
+    {
+      "category": "jewelry",
+      "text": "Un carat metric (ct) al unei pietre prețioase echivalează cu 0,2 grame."
+    },
+    {
+      "category": "jewelry",
+      "text": "O piatră de 5 ct are masa de 1 gram."
+    },
+    {
+      "category": "jewelry",
+      "text": "Caratul aurului măsoară puritatea, iar caratul pietrei măsoară masa."
+    },
+    {
+      "category": "jewelry",
+      "text": "Diamantul este carbon cu o structură cristalină specifică."
+    },
+    {
+      "category": "jewelry",
+      "text": "Cei 4C ai diamantului sunt culoarea, claritatea, tăietura și greutatea în carate."
+    },
+    {
+      "category": "jewelry",
+      "text": "Diamantele de laborator sunt diamante; imitațiile precum zirconia cubică sunt alte materiale."
+    },
+    {
+      "category": "jewelry",
+      "text": "Duritatea Mohs indică rezistența la zgâriere, nu la rupere."
+    },
+    {
+      "category": "jewelry",
+      "text": "Diamantul are duritatea 10 pe scara Mohs, dar se poate ciobi sau sparge."
+    },
+    {
+      "category": "jewelry",
+      "text": "Rubinul este corindon roșu; safirul este corindon de alte culori."
+    },
+    {
+      "category": "jewelry",
+      "text": "Smaraldul este o varietate verde de beril."
+    },
+    {
+      "category": "jewelry",
+      "text": "Perlele sunt pietre organice formate de moluște."
+    },
+    {
+      "category": "jewelry",
+      "text": "Argintul cu titlul 925 conține 92,5% argint în masă."
+    },
+    {
+      "category": "jewelry",
+      "text": "Pt înseamnă platină și Pd paladiu, două metale diferite."
+    },
+    {
+      "category": "jewelry",
+      "text": "Aurul alb este un aliaj de aur, nu platină."
+    },
+    {
+      "category": "jewelry",
+      "text": "Placarea cu aur este un strat superficial; materialul de dedesubt nu este neapărat aur."
+    },
+    {
+      "category": "jewelry",
+      "text": "Argintul se poate înnegri prin reacții cu substanțe ce conțin sulf din mediu."
     }
   ],
   "de": [
@@ -3040,6 +3808,102 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "units",
       "text": "Celsius in Fahrenheit: °F = (°C × 9/5) + 32."
+    },
+    {
+      "category": "jewelry",
+      "text": "Gold mit Feinheit 375 enthält 37,5% Gold nach Masse."
+    },
+    {
+      "category": "jewelry",
+      "text": "Gold mit Feinheit 585 enthält 58,5% Gold nach Masse."
+    },
+    {
+      "category": "jewelry",
+      "text": "Gold mit Feinheit 750 enthält 75% Gold nach Masse."
+    },
+    {
+      "category": "jewelry",
+      "text": "Gold mit Feinheit 999 enthält 99,9% Gold nach Masse."
+    },
+    {
+      "category": "jewelry",
+      "text": "Die übrigen 41,5% von 585er Gold sind Legierungsbestandteile, nicht unbedingt Verunreinigungen."
+    },
+    {
+      "category": "jewelry",
+      "text": "14K-Gold besteht nominell zu 14/24 aus Gold, etwa 58,3% der Masse; Feinheit 585 bedeutet 58,5%."
+    },
+    {
+      "category": "jewelry",
+      "text": "18K-Gold enthält 75% Gold nach Masse."
+    },
+    {
+      "category": "jewelry",
+      "text": "24K bezeichnet nahezu reines Gold; die tatsächliche Feinheit kann etwas unter 100% liegen."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ein metrisches Edelsteinkarat (ct) entspricht 0,2 Gramm."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ein Edelstein mit 5 ct hat eine Masse von 1 Gramm."
+    },
+    {
+      "category": "jewelry",
+      "text": "Goldkarat bezeichnet die Reinheit, Edelsteinkarat die Masse."
+    },
+    {
+      "category": "jewelry",
+      "text": "Diamant ist Kohlenstoff mit einer charakteristischen Kristallstruktur."
+    },
+    {
+      "category": "jewelry",
+      "text": "Die vier Merkmale eines Diamanten, 4Cs, sind Farbe, Reinheit, Schliff und Karatgewicht."
+    },
+    {
+      "category": "jewelry",
+      "text": "Labordiamanten sind Diamanten; Imitationen wie Zirkonia sind andere Materialien."
+    },
+    {
+      "category": "jewelry",
+      "text": "Mohs-Härte misst Kratzfestigkeit, nicht Bruchfestigkeit."
+    },
+    {
+      "category": "jewelry",
+      "text": "Diamant hat Mohs-Härte 10, kann aber splittern oder brechen."
+    },
+    {
+      "category": "jewelry",
+      "text": "Rubin ist roter Korund; Saphir ist Korund anderer Farben."
+    },
+    {
+      "category": "jewelry",
+      "text": "Smaragd ist eine grüne Varietät von Beryll."
+    },
+    {
+      "category": "jewelry",
+      "text": "Perlen sind organische Edelsteine, die von Weichtieren gebildet werden."
+    },
+    {
+      "category": "jewelry",
+      "text": "Silber mit Feinheit 925 enthält 92,5% Silber nach Masse."
+    },
+    {
+      "category": "jewelry",
+      "text": "Pt steht für Platin, Pd für Palladium; es sind unterschiedliche Metalle."
+    },
+    {
+      "category": "jewelry",
+      "text": "Weißgold ist eine Goldlegierung, kein Platin."
+    },
+    {
+      "category": "jewelry",
+      "text": "Vergoldung ist eine Oberflächenschicht; das darunterliegende Material muss kein Gold sein."
+    },
+    {
+      "category": "jewelry",
+      "text": "Silber kann durch Reaktionen mit schwefelhaltigen Stoffen in der Umgebung anlaufen."
     }
   ],
   "fr": [
@@ -3378,6 +4242,102 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "units",
       "text": "Celsius en Fahrenheit: °F = (°C × 9/5) + 32."
+    },
+    {
+      "category": "jewelry",
+      "text": "L’or au titre 375 contient 37,5% d’or en masse."
+    },
+    {
+      "category": "jewelry",
+      "text": "L’or au titre 585 contient 58,5% d’or en masse."
+    },
+    {
+      "category": "jewelry",
+      "text": "L’or au titre 750 contient 75% d’or en masse."
+    },
+    {
+      "category": "jewelry",
+      "text": "L’or au titre 999 contient 99,9% d’or en masse."
+    },
+    {
+      "category": "jewelry",
+      "text": "Les 41,5% restants de l’or 585 sont des éléments d’alliage, pas nécessairement des impuretés."
+    },
+    {
+      "category": "jewelry",
+      "text": "L’or 14K contient nominalement 14/24 d’or en masse, soit environ 58,3%; le titre 585 signifie 58,5%."
+    },
+    {
+      "category": "jewelry",
+      "text": "L’or 18K contient 75% d’or en masse."
+    },
+    {
+      "category": "jewelry",
+      "text": "24K désigne de l’or presque pur; son titre réel peut être légèrement inférieur à 100%."
+    },
+    {
+      "category": "jewelry",
+      "text": "Un carat métrique (ct) de gemme équivaut à 0,2 gramme."
+    },
+    {
+      "category": "jewelry",
+      "text": "Une gemme de 5 ct a une masse de 1 gramme."
+    },
+    {
+      "category": "jewelry",
+      "text": "Le carat de l’or exprime sa pureté, celui des gemmes leur masse."
+    },
+    {
+      "category": "jewelry",
+      "text": "Le diamant est du carbone organisé en une structure cristalline particulière."
+    },
+    {
+      "category": "jewelry",
+      "text": "Les 4Cs du diamant sont la couleur, la pureté, la taille et le poids en carats."
+    },
+    {
+      "category": "jewelry",
+      "text": "Les diamants de laboratoire sont des diamants; les imitations comme la zircone cubique sont d’autres matériaux."
+    },
+    {
+      "category": "jewelry",
+      "text": "La dureté de Mohs indique la résistance aux rayures, pas à la rupture."
+    },
+    {
+      "category": "jewelry",
+      "text": "Le diamant est à 10 sur l’échelle de Mohs, mais peut s’ébrécher ou se briser."
+    },
+    {
+      "category": "jewelry",
+      "text": "Le rubis est un corindon rouge; le saphir est un corindon d’autres couleurs."
+    },
+    {
+      "category": "jewelry",
+      "text": "L’émeraude est une variété verte du béryl."
+    },
+    {
+      "category": "jewelry",
+      "text": "Les perles sont des gemmes organiques formées par des mollusques."
+    },
+    {
+      "category": "jewelry",
+      "text": "L’argent au titre 925 contient 92,5% d’argent en masse."
+    },
+    {
+      "category": "jewelry",
+      "text": "Pt désigne le platine et Pd le palladium, deux métaux distincts."
+    },
+    {
+      "category": "jewelry",
+      "text": "L’or blanc est un alliage d’or, pas du platine."
+    },
+    {
+      "category": "jewelry",
+      "text": "Le placage d’or est une couche superficielle; le matériau dessous n’est pas forcément de l’or."
+    },
+    {
+      "category": "jewelry",
+      "text": "L’argent peut ternir en réagissant avec des substances soufrées de l’environnement."
     }
   ],
   "es": [
@@ -3716,6 +4676,102 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "units",
       "text": "Celsius a Fahrenheit: °F = (°C × 9/5) + 32."
+    },
+    {
+      "category": "jewelry",
+      "text": "El oro de ley 375 contiene 37,5% de oro en masa."
+    },
+    {
+      "category": "jewelry",
+      "text": "El oro de ley 585 contiene 58,5% de oro en masa."
+    },
+    {
+      "category": "jewelry",
+      "text": "El oro de ley 750 contiene 75% de oro en masa."
+    },
+    {
+      "category": "jewelry",
+      "text": "El oro de ley 999 contiene 99,9% de oro en masa."
+    },
+    {
+      "category": "jewelry",
+      "text": "El 41,5% restante del oro 585 son componentes de aleación, no necesariamente impurezas."
+    },
+    {
+      "category": "jewelry",
+      "text": "El oro 14K contiene nominalmente 14/24 de oro en masa, aproximadamente 58,3%; la ley 585 significa 58,5%."
+    },
+    {
+      "category": "jewelry",
+      "text": "El oro 18K contiene 75% de oro en masa."
+    },
+    {
+      "category": "jewelry",
+      "text": "24K designa oro casi puro; su pureza real puede ser algo inferior al 100%."
+    },
+    {
+      "category": "jewelry",
+      "text": "Un quilate métrico (ct) de gema equivale a 0,2 gramos."
+    },
+    {
+      "category": "jewelry",
+      "text": "Una gema de 5 ct tiene una masa de 1 gramo."
+    },
+    {
+      "category": "jewelry",
+      "text": "El quilate del oro mide pureza; el de las gemas mide masa."
+    },
+    {
+      "category": "jewelry",
+      "text": "El diamante es carbono con una estructura cristalina particular."
+    },
+    {
+      "category": "jewelry",
+      "text": "Las 4Cs del diamante son color, pureza, talla y peso en quilates."
+    },
+    {
+      "category": "jewelry",
+      "text": "Los diamantes de laboratorio son diamantes; imitaciones como la circonita cúbica son otros materiales."
+    },
+    {
+      "category": "jewelry",
+      "text": "La dureza de Mohs indica resistencia al rayado, no a la rotura."
+    },
+    {
+      "category": "jewelry",
+      "text": "El diamante tiene dureza 10 en la escala de Mohs, pero puede astillarse o romperse."
+    },
+    {
+      "category": "jewelry",
+      "text": "El rubí es corindón rojo; el zafiro es corindón de otros colores."
+    },
+    {
+      "category": "jewelry",
+      "text": "La esmeralda es una variedad verde del berilo."
+    },
+    {
+      "category": "jewelry",
+      "text": "Las perlas son gemas orgánicas formadas por moluscos."
+    },
+    {
+      "category": "jewelry",
+      "text": "La plata de ley 925 contiene 92,5% de plata en masa."
+    },
+    {
+      "category": "jewelry",
+      "text": "Pt representa el platino y Pd el paladio, dos metales distintos."
+    },
+    {
+      "category": "jewelry",
+      "text": "El oro blanco es una aleación de oro, no platino."
+    },
+    {
+      "category": "jewelry",
+      "text": "El chapado en oro es una capa superficial; el material inferior no es necesariamente oro."
+    },
+    {
+      "category": "jewelry",
+      "text": "La plata puede oscurecerse al reaccionar con sustancias que contienen azufre del entorno."
     }
   ],
   "it": [
@@ -4054,6 +5110,102 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "units",
       "text": "Da Celsius a Fahrenheit: °F = (°C × 9/5) + 32."
+    },
+    {
+      "category": "jewelry",
+      "text": "L’oro di titolo 375 contiene il 37,5% di oro in massa."
+    },
+    {
+      "category": "jewelry",
+      "text": "L’oro di titolo 585 contiene il 58,5% di oro in massa."
+    },
+    {
+      "category": "jewelry",
+      "text": "L’oro di titolo 750 contiene il 75% di oro in massa."
+    },
+    {
+      "category": "jewelry",
+      "text": "L’oro di titolo 999 contiene il 99,9% di oro in massa."
+    },
+    {
+      "category": "jewelry",
+      "text": "Il restante 41,5% dell’oro 585 è costituito da elementi di lega, non necessariamente impurità."
+    },
+    {
+      "category": "jewelry",
+      "text": "L’oro 14K contiene nominalmente 14/24 di oro in massa, circa il 58,3%; il titolo 585 indica il 58,5%."
+    },
+    {
+      "category": "jewelry",
+      "text": "L’oro 18K contiene il 75% di oro in massa."
+    },
+    {
+      "category": "jewelry",
+      "text": "24K indica oro quasi puro; la purezza effettiva può essere leggermente inferiore al 100%."
+    },
+    {
+      "category": "jewelry",
+      "text": "Un carato metrico (ct) di gemma equivale a 0,2 grammi."
+    },
+    {
+      "category": "jewelry",
+      "text": "Una gemma di 5 ct ha una massa di 1 grammo."
+    },
+    {
+      "category": "jewelry",
+      "text": "Il carato dell’oro misura la purezza, quello delle gemme la massa."
+    },
+    {
+      "category": "jewelry",
+      "text": "Il diamante è carbonio con una particolare struttura cristallina."
+    },
+    {
+      "category": "jewelry",
+      "text": "Le 4Cs del diamante sono colore, purezza, taglio e peso in carati."
+    },
+    {
+      "category": "jewelry",
+      "text": "I diamanti di laboratorio sono diamanti; imitazioni come la zirconia cubica sono altri materiali."
+    },
+    {
+      "category": "jewelry",
+      "text": "La durezza Mohs indica resistenza ai graffi, non alla rottura."
+    },
+    {
+      "category": "jewelry",
+      "text": "Il diamante ha durezza 10 sulla scala Mohs, ma può scheggiarsi o rompersi."
+    },
+    {
+      "category": "jewelry",
+      "text": "Il rubino è corindone rosso; lo zaffiro è corindone di altri colori."
+    },
+    {
+      "category": "jewelry",
+      "text": "Lo smeraldo è una varietà verde del berillo."
+    },
+    {
+      "category": "jewelry",
+      "text": "Le perle sono gemme organiche formate dai molluschi."
+    },
+    {
+      "category": "jewelry",
+      "text": "L’argento di titolo 925 contiene il 92,5% di argento in massa."
+    },
+    {
+      "category": "jewelry",
+      "text": "Pt indica platino e Pd palladio, due metalli distinti."
+    },
+    {
+      "category": "jewelry",
+      "text": "L’oro bianco è una lega d’oro, non platino."
+    },
+    {
+      "category": "jewelry",
+      "text": "La doratura è uno strato superficiale; il materiale sottostante non è necessariamente oro."
+    },
+    {
+      "category": "jewelry",
+      "text": "L’argento può annerirsi reagendo con sostanze contenenti zolfo nell’ambiente."
     }
   ],
   "pt": [
@@ -4392,6 +5544,102 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "units",
       "text": "Celsius para Fahrenheit: °F = (°C × 9/5) + 32."
+    },
+    {
+      "category": "jewelry",
+      "text": "O ouro de toque 375 contém 37,5% de ouro em massa."
+    },
+    {
+      "category": "jewelry",
+      "text": "O ouro de toque 585 contém 58,5% de ouro em massa."
+    },
+    {
+      "category": "jewelry",
+      "text": "O ouro de toque 750 contém 75% de ouro em massa."
+    },
+    {
+      "category": "jewelry",
+      "text": "O ouro de toque 999 contém 99,9% de ouro em massa."
+    },
+    {
+      "category": "jewelry",
+      "text": "Os restantes 41,5% do ouro 585 são componentes da liga, não necessariamente impurezas."
+    },
+    {
+      "category": "jewelry",
+      "text": "O ouro 14K contém nominalmente 14/24 de ouro em massa, cerca de 58,3%; o toque 585 indica 58,5%."
+    },
+    {
+      "category": "jewelry",
+      "text": "O ouro 18K contém 75% de ouro em massa."
+    },
+    {
+      "category": "jewelry",
+      "text": "24K indica ouro quase puro; a pureza real pode ser ligeiramente inferior a 100%."
+    },
+    {
+      "category": "jewelry",
+      "text": "Um quilate métrico (ct) de gema equivale a 0,2 gramas."
+    },
+    {
+      "category": "jewelry",
+      "text": "Uma gema de 5 ct tem massa de 1 grama."
+    },
+    {
+      "category": "jewelry",
+      "text": "O quilate do ouro mede pureza; o das gemas mede massa."
+    },
+    {
+      "category": "jewelry",
+      "text": "O diamante é carbono com uma estrutura cristalina particular."
+    },
+    {
+      "category": "jewelry",
+      "text": "Os 4Cs do diamante são cor, pureza, lapidação e peso em quilates."
+    },
+    {
+      "category": "jewelry",
+      "text": "Diamantes de laboratório são diamantes; imitações como a zircónia cúbica são outros materiais."
+    },
+    {
+      "category": "jewelry",
+      "text": "A dureza Mohs indica resistência aos riscos, não à quebra."
+    },
+    {
+      "category": "jewelry",
+      "text": "O diamante tem dureza 10 na escala Mohs, mas pode lascar ou partir."
+    },
+    {
+      "category": "jewelry",
+      "text": "O rubi é coríndon vermelho; a safira é coríndon de outras cores."
+    },
+    {
+      "category": "jewelry",
+      "text": "A esmeralda é uma variedade verde do berilo."
+    },
+    {
+      "category": "jewelry",
+      "text": "As pérolas são gemas orgânicas formadas por moluscos."
+    },
+    {
+      "category": "jewelry",
+      "text": "A prata de toque 925 contém 92,5% de prata em massa."
+    },
+    {
+      "category": "jewelry",
+      "text": "Pt indica platina e Pd paládio, dois metais distintos."
+    },
+    {
+      "category": "jewelry",
+      "text": "O ouro branco é uma liga de ouro, não platina."
+    },
+    {
+      "category": "jewelry",
+      "text": "O banho de ouro é uma camada superficial; o material inferior não é necessariamente ouro."
+    },
+    {
+      "category": "jewelry",
+      "text": "A prata pode escurecer ao reagir com substâncias contendo enxofre no ambiente."
     }
   ],
   "nl": [
@@ -4730,6 +5978,102 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "units",
       "text": "Celsius naar Fahrenheit: °F = (°C × 9/5) + 32."
+    },
+    {
+      "category": "jewelry",
+      "text": "Goud met fijnheid 375 bevat 37,5% goud naar massa."
+    },
+    {
+      "category": "jewelry",
+      "text": "Goud met fijnheid 585 bevat 58,5% goud naar massa."
+    },
+    {
+      "category": "jewelry",
+      "text": "Goud met fijnheid 750 bevat 75% goud naar massa."
+    },
+    {
+      "category": "jewelry",
+      "text": "Goud met fijnheid 999 bevat 99,9% goud naar massa."
+    },
+    {
+      "category": "jewelry",
+      "text": "De overige 41,5% van 585-goud bestaat uit legeringsbestanddelen, niet noodzakelijk onzuiverheden."
+    },
+    {
+      "category": "jewelry",
+      "text": "14K-goud bevat nominaal 14/24 goud naar massa, ongeveer 58,3%; fijnheid 585 betekent 58,5%."
+    },
+    {
+      "category": "jewelry",
+      "text": "18K-goud bevat 75% goud naar massa."
+    },
+    {
+      "category": "jewelry",
+      "text": "24K betekent bijna zuiver goud; de werkelijke fijnheid kan iets lager dan 100% zijn."
+    },
+    {
+      "category": "jewelry",
+      "text": "Een metrische edelsteenkaraat (ct) is 0,2 gram."
+    },
+    {
+      "category": "jewelry",
+      "text": "Een edelsteen van 5 ct heeft een massa van 1 gram."
+    },
+    {
+      "category": "jewelry",
+      "text": "Goudkaraat meet zuiverheid; karaat van edelstenen meet massa."
+    },
+    {
+      "category": "jewelry",
+      "text": "Diamant is koolstof in een kenmerkende kristalstructuur."
+    },
+    {
+      "category": "jewelry",
+      "text": "De 4Cs van diamant zijn kleur, zuiverheid, slijpvorm en karaatgewicht."
+    },
+    {
+      "category": "jewelry",
+      "text": "Labdiamanten zijn diamanten; imitaties zoals kubisch zirkonia zijn andere materialen."
+    },
+    {
+      "category": "jewelry",
+      "text": "Mohs-hardheid geeft krasbestendigheid aan, niet breukbestendigheid."
+    },
+    {
+      "category": "jewelry",
+      "text": "Diamant heeft Mohs-hardheid 10, maar kan afsplinteren of breken."
+    },
+    {
+      "category": "jewelry",
+      "text": "Robijn is rood korund; saffier is korund in andere kleuren."
+    },
+    {
+      "category": "jewelry",
+      "text": "Smaragd is een groene variëteit van beryl."
+    },
+    {
+      "category": "jewelry",
+      "text": "Parels zijn organische edelstenen gevormd door weekdieren."
+    },
+    {
+      "category": "jewelry",
+      "text": "Zilver met fijnheid 925 bevat 92,5% zilver naar massa."
+    },
+    {
+      "category": "jewelry",
+      "text": "Pt staat voor platina en Pd voor palladium, twee verschillende metalen."
+    },
+    {
+      "category": "jewelry",
+      "text": "Witgoud is een goudlegering, geen platina."
+    },
+    {
+      "category": "jewelry",
+      "text": "Vergulding is een oppervlaktelaag; het onderliggende materiaal hoeft geen goud te zijn."
+    },
+    {
+      "category": "jewelry",
+      "text": "Zilver kan verkleuren door reacties met zwavelhoudende stoffen in de omgeving."
     }
   ],
   "sv": [
@@ -5068,6 +6412,102 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "units",
       "text": "Celsius till Fahrenheit: °F = (°C × 9/5) + 32."
+    },
+    {
+      "category": "jewelry",
+      "text": "Guld med finhalt 375 innehåller 37,5% guld efter massa."
+    },
+    {
+      "category": "jewelry",
+      "text": "Guld med finhalt 585 innehåller 58,5% guld efter massa."
+    },
+    {
+      "category": "jewelry",
+      "text": "Guld med finhalt 750 innehåller 75% guld efter massa."
+    },
+    {
+      "category": "jewelry",
+      "text": "Guld med finhalt 999 innehåller 99,9% guld efter massa."
+    },
+    {
+      "category": "jewelry",
+      "text": "Övriga 41,5% i 585-guld är legeringsämnen, inte nödvändigtvis föroreningar."
+    },
+    {
+      "category": "jewelry",
+      "text": "14K-guld innehåller nominellt 14/24 guld efter massa, cirka 58,3%; finhalt 585 betyder 58,5%."
+    },
+    {
+      "category": "jewelry",
+      "text": "18K-guld innehåller 75% guld efter massa."
+    },
+    {
+      "category": "jewelry",
+      "text": "24K betecknar nästan rent guld; den faktiska finhalten kan vara något under 100%."
+    },
+    {
+      "category": "jewelry",
+      "text": "En metrisk carat (ct) för ädelstenar motsvarar 0,2 gram."
+    },
+    {
+      "category": "jewelry",
+      "text": "En ädelsten på 5 ct har massan 1 gram."
+    },
+    {
+      "category": "jewelry",
+      "text": "Karat för guld mäter renhet, carat för ädelstenar mäter massa."
+    },
+    {
+      "category": "jewelry",
+      "text": "Diamant är kol i en särskild kristallstruktur."
+    },
+    {
+      "category": "jewelry",
+      "text": "Diamantens 4C är färg, klarhet, slipning och caratvikt."
+    },
+    {
+      "category": "jewelry",
+      "text": "Laboratorieodlade diamanter är diamanter; imitationer som kubisk zirkonia är andra material."
+    },
+    {
+      "category": "jewelry",
+      "text": "Mohs hårdhet anger reptålighet, inte brottålighet."
+    },
+    {
+      "category": "jewelry",
+      "text": "Diamant har hårdhet 10 på Mohs skala men kan flisa sig eller spricka."
+    },
+    {
+      "category": "jewelry",
+      "text": "Rubin är röd korund; safir är korund i andra färger."
+    },
+    {
+      "category": "jewelry",
+      "text": "Smaragd är en grön variant av beryll."
+    },
+    {
+      "category": "jewelry",
+      "text": "Pärlor är organiska ädelmaterial som bildas av blötdjur."
+    },
+    {
+      "category": "jewelry",
+      "text": "Silver med finhalt 925 innehåller 92,5% silver efter massa."
+    },
+    {
+      "category": "jewelry",
+      "text": "Pt betecknar platina och Pd palladium, två olika metaller."
+    },
+    {
+      "category": "jewelry",
+      "text": "Vitguld är en guldlegering, inte platina."
+    },
+    {
+      "category": "jewelry",
+      "text": "Förgyllning är ett ytskikt; materialet under behöver inte vara guld."
+    },
+    {
+      "category": "jewelry",
+      "text": "Silver kan mörkna genom reaktioner med svavelhaltiga ämnen i omgivningen."
     }
   ],
   "no": [
@@ -5406,6 +6846,102 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "units",
       "text": "Celsius til Fahrenheit: °F = (°C × 9/5) + 32."
+    },
+    {
+      "category": "jewelry",
+      "text": "Gull med finhet 375 inneholder 37,5% gull etter masse."
+    },
+    {
+      "category": "jewelry",
+      "text": "Gull med finhet 585 inneholder 58,5% gull etter masse."
+    },
+    {
+      "category": "jewelry",
+      "text": "Gull med finhet 750 inneholder 75% gull etter masse."
+    },
+    {
+      "category": "jewelry",
+      "text": "Gull med finhet 999 inneholder 99,9% gull etter masse."
+    },
+    {
+      "category": "jewelry",
+      "text": "De resterende 41,5% i 585-gull er legeringsstoffer, ikke nødvendigvis urenheter."
+    },
+    {
+      "category": "jewelry",
+      "text": "14K-gull inneholder nominelt 14/24 gull etter masse, rundt 58,3%; finhet 585 betyr 58,5%."
+    },
+    {
+      "category": "jewelry",
+      "text": "18K-gull inneholder 75% gull etter masse."
+    },
+    {
+      "category": "jewelry",
+      "text": "24K betegner nesten rent gull; faktisk finhet kan være litt under 100%."
+    },
+    {
+      "category": "jewelry",
+      "text": "Én metrisk karat (ct) for edelstener tilsvarer 0,2 gram."
+    },
+    {
+      "category": "jewelry",
+      "text": "En edelsten på 5 ct har masse 1 gram."
+    },
+    {
+      "category": "jewelry",
+      "text": "Gullkarat måler renhet, mens edelstenkarat måler masse."
+    },
+    {
+      "category": "jewelry",
+      "text": "Diamant er karbon i en bestemt krystallstruktur."
+    },
+    {
+      "category": "jewelry",
+      "text": "Diamantens 4C er farge, klarhet, sliping og karatvekt."
+    },
+    {
+      "category": "jewelry",
+      "text": "Laboratoriedyrkede diamanter er diamanter; imitasjoner som kubisk zirkonia er andre materialer."
+    },
+    {
+      "category": "jewelry",
+      "text": "Mohs hardhet angir motstand mot riper, ikke brudd."
+    },
+    {
+      "category": "jewelry",
+      "text": "Diamant har hardhet 10 på Mohs skala, men kan skades eller brekke."
+    },
+    {
+      "category": "jewelry",
+      "text": "Rubin er rød korund; safir er korund i andre farger."
+    },
+    {
+      "category": "jewelry",
+      "text": "Smaragd er en grønn variant av beryll."
+    },
+    {
+      "category": "jewelry",
+      "text": "Perler er organiske edelmaterialer dannet av bløtdyr."
+    },
+    {
+      "category": "jewelry",
+      "text": "Sølv med finhet 925 inneholder 92,5% sølv etter masse."
+    },
+    {
+      "category": "jewelry",
+      "text": "Pt står for platina og Pd palladium, to forskjellige metaller."
+    },
+    {
+      "category": "jewelry",
+      "text": "Hvitt gull er en gulllegering, ikke platina."
+    },
+    {
+      "category": "jewelry",
+      "text": "Forgylling er et overflatelag; materialet under er ikke nødvendigvis gull."
+    },
+    {
+      "category": "jewelry",
+      "text": "Sølv kan mørkne gjennom reaksjoner med svovelholdige stoffer i omgivelsene."
     }
   ],
   "da": [
@@ -5744,6 +7280,102 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "units",
       "text": "Celsius til Fahrenheit: °F = (°C × 9/5) + 32."
+    },
+    {
+      "category": "jewelry",
+      "text": "Guld med finhed 375 indeholder 37,5% guld efter masse."
+    },
+    {
+      "category": "jewelry",
+      "text": "Guld med finhed 585 indeholder 58,5% guld efter masse."
+    },
+    {
+      "category": "jewelry",
+      "text": "Guld med finhed 750 indeholder 75% guld efter masse."
+    },
+    {
+      "category": "jewelry",
+      "text": "Guld med finhed 999 indeholder 99,9% guld efter masse."
+    },
+    {
+      "category": "jewelry",
+      "text": "De øvrige 41,5% i 585-guld er legeringsstoffer, ikke nødvendigvis urenheder."
+    },
+    {
+      "category": "jewelry",
+      "text": "14K-guld indeholder nominelt 14/24 guld efter masse, cirka 58,3%; finhed 585 betyder 58,5%."
+    },
+    {
+      "category": "jewelry",
+      "text": "18K-guld indeholder 75% guld efter masse."
+    },
+    {
+      "category": "jewelry",
+      "text": "24K betegner næsten rent guld; den faktiske finhed kan være lidt under 100%."
+    },
+    {
+      "category": "jewelry",
+      "text": "En metrisk ædelstenskarat (ct) svarer til 0,2 gram."
+    },
+    {
+      "category": "jewelry",
+      "text": "En ædelsten på 5 ct har en masse på 1 gram."
+    },
+    {
+      "category": "jewelry",
+      "text": "Guldkarat måler renhed, mens ædelstenskarat måler masse."
+    },
+    {
+      "category": "jewelry",
+      "text": "Diamant er kulstof med en særlig krystalstruktur."
+    },
+    {
+      "category": "jewelry",
+      "text": "Diamantens 4C er farve, klarhed, slibning og karatvægt."
+    },
+    {
+      "category": "jewelry",
+      "text": "Laboratoriedyrkede diamanter er diamanter; imitationer som kubisk zirkonia er andre materialer."
+    },
+    {
+      "category": "jewelry",
+      "text": "Mohs hårdhed angiver modstand mod ridser, ikke brud."
+    },
+    {
+      "category": "jewelry",
+      "text": "Diamant har hårdhed 10 på Mohs skala, men kan få skår eller brække."
+    },
+    {
+      "category": "jewelry",
+      "text": "Rubin er rød korund; safir er korund i andre farver."
+    },
+    {
+      "category": "jewelry",
+      "text": "Smaragd er en grøn variant af beryl."
+    },
+    {
+      "category": "jewelry",
+      "text": "Perler er organiske ædelmaterialer dannet af bløddyr."
+    },
+    {
+      "category": "jewelry",
+      "text": "Sølv med finhed 925 indeholder 92,5% sølv efter masse."
+    },
+    {
+      "category": "jewelry",
+      "text": "Pt står for platin og Pd for palladium, to forskellige metaller."
+    },
+    {
+      "category": "jewelry",
+      "text": "Hvidguld er en guldlegering, ikke platin."
+    },
+    {
+      "category": "jewelry",
+      "text": "Forgyldning er et overfladelag; materialet under det er ikke nødvendigvis guld."
+    },
+    {
+      "category": "jewelry",
+      "text": "Sølv kan mørkne ved reaktion med svovlholdige stoffer i omgivelserne."
     }
   ],
   "fi": [
@@ -6082,6 +7714,102 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "units",
       "text": "Celsius Fahrenheitiksi: °F = (°C × 9/5) + 32."
+    },
+    {
+      "category": "jewelry",
+      "text": "Pitoisuuden 375 kulta sisältää 37,5% kultaa massasta."
+    },
+    {
+      "category": "jewelry",
+      "text": "Pitoisuuden 585 kulta sisältää 58,5% kultaa massasta."
+    },
+    {
+      "category": "jewelry",
+      "text": "Pitoisuuden 750 kulta sisältää 75% kultaa massasta."
+    },
+    {
+      "category": "jewelry",
+      "text": "Pitoisuuden 999 kulta sisältää 99,9% kultaa massasta."
+    },
+    {
+      "category": "jewelry",
+      "text": "585-kullan muut 41,5% ovat seosaineita, eivät välttämättä epäpuhtauksia."
+    },
+    {
+      "category": "jewelry",
+      "text": "14K-kulta sisältää nimellisesti 14/24 kultaa massasta, noin 58,3%; pitoisuus 585 tarkoittaa 58,5%."
+    },
+    {
+      "category": "jewelry",
+      "text": "18K-kulta sisältää 75% kultaa massasta."
+    },
+    {
+      "category": "jewelry",
+      "text": "24K tarkoittaa lähes puhdasta kultaa; todellinen pitoisuus voi olla hieman alle 100%."
+    },
+    {
+      "category": "jewelry",
+      "text": "Yksi jalokiven metrinen karaatti (ct) on 0,2 grammaa."
+    },
+    {
+      "category": "jewelry",
+      "text": "5 ct:n jalokiven massa on 1 gramma."
+    },
+    {
+      "category": "jewelry",
+      "text": "Kullan karaatti mittaa puhtautta, jalokiven karaatti massaa."
+    },
+    {
+      "category": "jewelry",
+      "text": "Timantti on hiiltä erityisessä kiderakenteessa."
+    },
+    {
+      "category": "jewelry",
+      "text": "Timantin 4C-tekijät ovat väri, puhtaus, hionta ja karaattipaino."
+    },
+    {
+      "category": "jewelry",
+      "text": "Laboratoriossa kasvatetut timantit ovat timantteja; jäljitelmät kuten kuutiollinen zirkonia ovat muita materiaaleja."
+    },
+    {
+      "category": "jewelry",
+      "text": "Mohsin kovuus kertoo naarmuuntumiskestävyydestä, ei murtumiskestävyydestä."
+    },
+    {
+      "category": "jewelry",
+      "text": "Timantin kovuus on Mohsin asteikolla 10, mutta se voi lohjeta tai murtua."
+    },
+    {
+      "category": "jewelry",
+      "text": "Rubiini on punaista korundia; safiiri on muunväristä korundia."
+    },
+    {
+      "category": "jewelry",
+      "text": "Smaragdi on beryllin vihreä muunnos."
+    },
+    {
+      "category": "jewelry",
+      "text": "Helmet ovat nilviäisten muodostamia orgaanisia jalomateriaaleja."
+    },
+    {
+      "category": "jewelry",
+      "text": "Pitoisuuden 925 hopea sisältää 92,5% hopeaa massasta."
+    },
+    {
+      "category": "jewelry",
+      "text": "Pt on platina ja Pd palladium, kaksi eri metallia."
+    },
+    {
+      "category": "jewelry",
+      "text": "Valkokulta on kultaseos, ei platinaa."
+    },
+    {
+      "category": "jewelry",
+      "text": "Kultaus on pintakerros; alla oleva materiaali ei välttämättä ole kultaa."
+    },
+    {
+      "category": "jewelry",
+      "text": "Hopea voi tummua reagoidessaan ympäristön rikkiyhdisteiden kanssa."
     }
   ],
   "cs": [
@@ -6420,6 +8148,102 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "units",
       "text": "Celsius na Fahrenheit: °F = (°C × 9/5) + 32."
+    },
+    {
+      "category": "jewelry",
+      "text": "Zlato ryzosti 375 obsahuje 37,5% zlata podle hmotnosti."
+    },
+    {
+      "category": "jewelry",
+      "text": "Zlato ryzosti 585 obsahuje 58,5% zlata podle hmotnosti."
+    },
+    {
+      "category": "jewelry",
+      "text": "Zlato ryzosti 750 obsahuje 75% zlata podle hmotnosti."
+    },
+    {
+      "category": "jewelry",
+      "text": "Zlato ryzosti 999 obsahuje 99,9% zlata podle hmotnosti."
+    },
+    {
+      "category": "jewelry",
+      "text": "Zbývajících 41,5% zlata ryzosti 585 jsou legující složky, ne nutně nečistoty."
+    },
+    {
+      "category": "jewelry",
+      "text": "Zlato 14K nominálně obsahuje 14/24 zlata podle hmotnosti, asi 58,3%; ryzost 585 znamená 58,5%."
+    },
+    {
+      "category": "jewelry",
+      "text": "Zlato 18K obsahuje 75% zlata podle hmotnosti."
+    },
+    {
+      "category": "jewelry",
+      "text": "24K označuje téměř čisté zlato; skutečná ryzost může být mírně pod 100%."
+    },
+    {
+      "category": "jewelry",
+      "text": "Jeden metrický karát (ct) drahokamu odpovídá 0,2 gramu."
+    },
+    {
+      "category": "jewelry",
+      "text": "Drahokam o 5 ct má hmotnost 1 gram."
+    },
+    {
+      "category": "jewelry",
+      "text": "Karát zlata měří ryzost, karát drahokamu hmotnost."
+    },
+    {
+      "category": "jewelry",
+      "text": "Diamant je uhlík v charakteristické krystalové struktuře."
+    },
+    {
+      "category": "jewelry",
+      "text": "Čtyři znaky diamantu 4Cs jsou barva, čistota, brus a karátová hmotnost."
+    },
+    {
+      "category": "jewelry",
+      "text": "Laboratorně pěstované diamanty jsou diamanty; imitace jako kubická zirkonie jsou jiné materiály."
+    },
+    {
+      "category": "jewelry",
+      "text": "Mohsova tvrdost vyjadřuje odolnost proti poškrábání, nikoli proti rozbití."
+    },
+    {
+      "category": "jewelry",
+      "text": "Diamant má tvrdost 10 podle Mohse, ale může se odštípnout nebo prasknout."
+    },
+    {
+      "category": "jewelry",
+      "text": "Rubín je červený korund; safír je korund jiných barev."
+    },
+    {
+      "category": "jewelry",
+      "text": "Smaragd je zelená odrůda berylu."
+    },
+    {
+      "category": "jewelry",
+      "text": "Perly jsou organické drahokamy tvořené měkkýši."
+    },
+    {
+      "category": "jewelry",
+      "text": "Stříbro ryzosti 925 obsahuje 92,5% stříbra podle hmotnosti."
+    },
+    {
+      "category": "jewelry",
+      "text": "Pt značí platinu, Pd palladium; jde o různé kovy."
+    },
+    {
+      "category": "jewelry",
+      "text": "Bílé zlato je slitina zlata, nikoliv platina."
+    },
+    {
+      "category": "jewelry",
+      "text": "Pozlacení je povrchová vrstva; materiál pod ní nemusí být zlato."
+    },
+    {
+      "category": "jewelry",
+      "text": "Stříbro může tmavnout reakcí se sirnými látkami z okolí."
     }
   ],
   "sk": [
@@ -6758,6 +8582,102 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "units",
       "text": "Celzius na Fahrenheit: °F = (°C × 9/5) + 32."
+    },
+    {
+      "category": "jewelry",
+      "text": "Zlato rýdzosti 375 obsahuje 37,5% zlata podľa hmotnosti."
+    },
+    {
+      "category": "jewelry",
+      "text": "Zlato rýdzosti 585 obsahuje 58,5% zlata podľa hmotnosti."
+    },
+    {
+      "category": "jewelry",
+      "text": "Zlato rýdzosti 750 obsahuje 75% zlata podľa hmotnosti."
+    },
+    {
+      "category": "jewelry",
+      "text": "Zlato rýdzosti 999 obsahuje 99,9% zlata podľa hmotnosti."
+    },
+    {
+      "category": "jewelry",
+      "text": "Zvyšných 41,5% zlata rýdzosti 585 sú legujúce zložky, nie nevyhnutne nečistoty."
+    },
+    {
+      "category": "jewelry",
+      "text": "Zlato 14K nominálne obsahuje 14/24 zlata podľa hmotnosti, asi 58,3%; rýdzosť 585 znamená 58,5%."
+    },
+    {
+      "category": "jewelry",
+      "text": "Zlato 18K obsahuje 75% zlata podľa hmotnosti."
+    },
+    {
+      "category": "jewelry",
+      "text": "24K označuje takmer čisté zlato; skutočná rýdzosť môže byť mierne pod 100%."
+    },
+    {
+      "category": "jewelry",
+      "text": "Jeden metrický karát (ct) drahokamu zodpovedá 0,2 gramu."
+    },
+    {
+      "category": "jewelry",
+      "text": "Drahokam s 5 ct má hmotnosť 1 gram."
+    },
+    {
+      "category": "jewelry",
+      "text": "Karát zlata meria rýdzosť, karát drahokamu hmotnosť."
+    },
+    {
+      "category": "jewelry",
+      "text": "Diamant je uhlík v charakteristickej kryštálovej štruktúre."
+    },
+    {
+      "category": "jewelry",
+      "text": "Štyri znaky diamantu 4Cs sú farba, čistota, výbrus a karátová hmotnosť."
+    },
+    {
+      "category": "jewelry",
+      "text": "Laboratórne vypestované diamanty sú diamanty; imitácie ako kubická zirkónia sú iné materiály."
+    },
+    {
+      "category": "jewelry",
+      "text": "Mohsova tvrdosť meria odolnosť proti poškriabaniu, nie proti rozbitiu."
+    },
+    {
+      "category": "jewelry",
+      "text": "Diamant má tvrdosť 10 podľa Mohsa, ale môže sa odštiepiť alebo prasknúť."
+    },
+    {
+      "category": "jewelry",
+      "text": "Rubín je červený korund; zafír je korund iných farieb."
+    },
+    {
+      "category": "jewelry",
+      "text": "Smaragd je zelená odroda berylu."
+    },
+    {
+      "category": "jewelry",
+      "text": "Perly sú organické drahokamy vytvorené mäkkýšmi."
+    },
+    {
+      "category": "jewelry",
+      "text": "Striebro rýdzosti 925 obsahuje 92,5% striebra podľa hmotnosti."
+    },
+    {
+      "category": "jewelry",
+      "text": "Pt označuje platinu, Pd paládium; ide o odlišné kovy."
+    },
+    {
+      "category": "jewelry",
+      "text": "Biele zlato je zliatina zlata, nie platina."
+    },
+    {
+      "category": "jewelry",
+      "text": "Pozlátenie je povrchová vrstva; materiál pod ňou nemusí byť zlato."
+    },
+    {
+      "category": "jewelry",
+      "text": "Striebro môže tmavnúť reakciou s látkami obsahujúcimi síru v okolí."
     }
   ],
   "hu": [
@@ -7096,6 +9016,102 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "units",
       "text": "Celsiusból Fahrenheitbe: °F = (°C × 9/5) + 32."
+    },
+    {
+      "category": "jewelry",
+      "text": "A 375 finomságú arany tömegének 37,5%-a arany."
+    },
+    {
+      "category": "jewelry",
+      "text": "A 585 finomságú arany tömegének 58,5%-a arany."
+    },
+    {
+      "category": "jewelry",
+      "text": "A 750 finomságú arany tömegének 75%-a arany."
+    },
+    {
+      "category": "jewelry",
+      "text": "A 999 finomságú arany tömegének 99,9%-a arany."
+    },
+    {
+      "category": "jewelry",
+      "text": "Az 585-ös arany maradék 41,5%-a ötvözőanyag, nem feltétlenül szennyeződés."
+    },
+    {
+      "category": "jewelry",
+      "text": "A 14K arany névlegesen 14/24 rész arany tömeg szerint, körülbelül 58,3%; az 585 finomság 58,5%-ot jelent."
+    },
+    {
+      "category": "jewelry",
+      "text": "A 18K arany tömegének 75%-a arany."
+    },
+    {
+      "category": "jewelry",
+      "text": "A 24K közel tiszta aranyat jelöl; tényleges finomsága kissé 100% alatt lehet."
+    },
+    {
+      "category": "jewelry",
+      "text": "Egy metrikus drágakőkarát (ct) 0,2 gramm."
+    },
+    {
+      "category": "jewelry",
+      "text": "Az 5 ct-os drágakő tömege 1 gramm."
+    },
+    {
+      "category": "jewelry",
+      "text": "Az arany karátja tisztaságot, a drágakő karátja tömeget mér."
+    },
+    {
+      "category": "jewelry",
+      "text": "A gyémánt sajátos kristályszerkezetű szén."
+    },
+    {
+      "category": "jewelry",
+      "text": "A gyémánt 4C jellemzője a szín, tisztaság, csiszolás és karáttömeg."
+    },
+    {
+      "category": "jewelry",
+      "text": "A laboratóriumi gyémánt gyémánt; az utánzatok, például a köbös cirkónia, más anyagok."
+    },
+    {
+      "category": "jewelry",
+      "text": "A Mohs-keménység a karcolással, nem a töréssel szembeni ellenállást jelzi."
+    },
+    {
+      "category": "jewelry",
+      "text": "A gyémánt Mohs-keménysége 10, de lepattanhat vagy eltörhet."
+    },
+    {
+      "category": "jewelry",
+      "text": "A rubin vörös korund; a zafír más színű korund."
+    },
+    {
+      "category": "jewelry",
+      "text": "A smaragd a berill zöld változata."
+    },
+    {
+      "category": "jewelry",
+      "text": "A gyöngyök puhatestűek által képzett szerves drágakövek."
+    },
+    {
+      "category": "jewelry",
+      "text": "A 925-ös ezüst tömegének 92,5%-a ezüst."
+    },
+    {
+      "category": "jewelry",
+      "text": "A Pt a platina, a Pd a palládium jele; két különböző fém."
+    },
+    {
+      "category": "jewelry",
+      "text": "A fehérarany aranyötvözet, nem platina."
+    },
+    {
+      "category": "jewelry",
+      "text": "Az aranyozás felületi réteg; az alatta lévő anyag nem feltétlenül arany."
+    },
+    {
+      "category": "jewelry",
+      "text": "Az ezüst a környezet kéntartalmú anyagaival reagálva elsötétedhet."
     }
   ],
   "bg": [
@@ -7434,6 +9450,102 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "units",
       "text": "Целзий към Фаренхайт: °F = (°C × 9/5) + 32."
+    },
+    {
+      "category": "jewelry",
+      "text": "Златото с проба 375 съдържа 37,5% злато по маса."
+    },
+    {
+      "category": "jewelry",
+      "text": "Златото с проба 585 съдържа 58,5% злато по маса."
+    },
+    {
+      "category": "jewelry",
+      "text": "Златото с проба 750 съдържа 75% злато по маса."
+    },
+    {
+      "category": "jewelry",
+      "text": "Златото с проба 999 съдържа 99,9% злато по маса."
+    },
+    {
+      "category": "jewelry",
+      "text": "Останалите 41,5% от златото 585 са легиращи компоненти, не непременно примеси."
+    },
+    {
+      "category": "jewelry",
+      "text": "Златото 14K номинално съдържа 14/24 злато по маса, около 58,3%; проба 585 означава 58,5%."
+    },
+    {
+      "category": "jewelry",
+      "text": "Златото 18K съдържа 75% злато по маса."
+    },
+    {
+      "category": "jewelry",
+      "text": "24K обозначава почти чисто злато; действителната чистота може да е малко под 100%."
+    },
+    {
+      "category": "jewelry",
+      "text": "Един метричен карат (ct) на скъпоценен камък е 0,2 грама."
+    },
+    {
+      "category": "jewelry",
+      "text": "Камък от 5 ct има маса 1 грам."
+    },
+    {
+      "category": "jewelry",
+      "text": "Каратът при златото измерва чистота, а при камъните — маса."
+    },
+    {
+      "category": "jewelry",
+      "text": "Диамантът е въглерод с характерна кристална структура."
+    },
+    {
+      "category": "jewelry",
+      "text": "Четирите характеристики 4Cs са цвят, чистота, шлифовка и маса в карати."
+    },
+    {
+      "category": "jewelry",
+      "text": "Лабораторно отгледаните диаманти са диаманти; имитации като кубичен цирконий са други материали."
+    },
+    {
+      "category": "jewelry",
+      "text": "Твърдостта по Моос показва устойчивост на надраскване, не на счупване."
+    },
+    {
+      "category": "jewelry",
+      "text": "Диамантът има твърдост 10 по Моос, но може да се отчупи или счупи."
+    },
+    {
+      "category": "jewelry",
+      "text": "Рубинът е червен корунд; сапфирът е корунд в други цветове."
+    },
+    {
+      "category": "jewelry",
+      "text": "Изумрудът е зелена разновидност на берила."
+    },
+    {
+      "category": "jewelry",
+      "text": "Перлите са органични скъпоценни образувания от мекотели."
+    },
+    {
+      "category": "jewelry",
+      "text": "Среброто с проба 925 съдържа 92,5% сребро по маса."
+    },
+    {
+      "category": "jewelry",
+      "text": "Pt означава платина, Pd — паладий; това са различни метали."
+    },
+    {
+      "category": "jewelry",
+      "text": "Бялото злато е златна сплав, а не платина."
+    },
+    {
+      "category": "jewelry",
+      "text": "Позлатата е повърхностен слой; материалът под нея не е непременно злато."
+    },
+    {
+      "category": "jewelry",
+      "text": "Среброто може да потъмнее при реакция със съдържащи сяра вещества от околната среда."
     }
   ],
   "el": [
@@ -7772,6 +9884,102 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "units",
       "text": "Κελσίου σε Φαρενάιτ: °F = (°C × 9/5) + 32."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ο χρυσός καθαρότητας 375 περιέχει 37,5% χρυσό κατά μάζα."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ο χρυσός καθαρότητας 585 περιέχει 58,5% χρυσό κατά μάζα."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ο χρυσός καθαρότητας 750 περιέχει 75% χρυσό κατά μάζα."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ο χρυσός καθαρότητας 999 περιέχει 99,9% χρυσό κατά μάζα."
+    },
+    {
+      "category": "jewelry",
+      "text": "Το υπόλοιπο 41,5% του χρυσού 585 αποτελείται από στοιχεία κράματος, όχι απαραίτητα προσμείξεις."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ο χρυσός 14K περιέχει ονομαστικά 14/24 χρυσό κατά μάζα, περίπου 58,3%· το 585 σημαίνει 58,5%."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ο χρυσός 18K περιέχει 75% χρυσό κατά μάζα."
+    },
+    {
+      "category": "jewelry",
+      "text": "Το 24K δηλώνει σχεδόν καθαρό χρυσό· η πραγματική καθαρότητα μπορεί να είναι λίγο κάτω από 100%."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ένα μετρικό καράτι (ct) πολύτιμου λίθου ισούται με 0,2 γραμμάρια."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ένας πολύτιμος λίθος 5 ct έχει μάζα 1 γραμμάριο."
+    },
+    {
+      "category": "jewelry",
+      "text": "Το καράτι χρυσού μετρά καθαρότητα, ενώ το καράτι λίθων μάζα."
+    },
+    {
+      "category": "jewelry",
+      "text": "Το διαμάντι είναι άνθρακας με χαρακτηριστική κρυσταλλική δομή."
+    },
+    {
+      "category": "jewelry",
+      "text": "Τα 4Cs του διαμαντιού είναι χρώμα, διαύγεια, κοπή και βάρος σε καράτια."
+    },
+    {
+      "category": "jewelry",
+      "text": "Τα εργαστηριακά διαμάντια είναι διαμάντια· απομιμήσεις όπως η κυβική ζιρκονία είναι άλλα υλικά."
+    },
+    {
+      "category": "jewelry",
+      "text": "Η σκληρότητα Mohs δείχνει αντίσταση στις γρατσουνιές, όχι στη θραύση."
+    },
+    {
+      "category": "jewelry",
+      "text": "Το διαμάντι έχει σκληρότητα 10 στην κλίμακα Mohs, αλλά μπορεί να σπάσει."
+    },
+    {
+      "category": "jewelry",
+      "text": "Το ρουμπίνι είναι κόκκινο κορούνδιο· το ζαφείρι κορούνδιο άλλων χρωμάτων."
+    },
+    {
+      "category": "jewelry",
+      "text": "Το σμαράγδι είναι πράσινη ποικιλία βηρύλλου."
+    },
+    {
+      "category": "jewelry",
+      "text": "Τα μαργαριτάρια είναι οργανικοί πολύτιμοι λίθοι που σχηματίζονται από μαλάκια."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ο άργυρος καθαρότητας 925 περιέχει 92,5% άργυρο κατά μάζα."
+    },
+    {
+      "category": "jewelry",
+      "text": "Pt σημαίνει πλατίνα και Pd παλλάδιο, δύο διαφορετικά μέταλλα."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ο λευκός χρυσός είναι κράμα χρυσού, όχι πλατίνα."
+    },
+    {
+      "category": "jewelry",
+      "text": "Η επιχρύσωση είναι επιφανειακή στρώση· το υποκείμενο υλικό δεν είναι απαραίτητα χρυσός."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ο άργυρος μπορεί να μαυρίσει αντιδρώντας με ουσίες που περιέχουν θείο στο περιβάλλον."
     }
   ],
   "tr": [
@@ -8110,6 +10318,102 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "units",
       "text": "Celsius'tan Fahrenheit'a: °F = (°C × 9/5) + 32."
+    },
+    {
+      "category": "jewelry",
+      "text": "375 saflıktaki altın kütlece %37,5 altın içerir."
+    },
+    {
+      "category": "jewelry",
+      "text": "585 saflıktaki altın kütlece %58,5 altın içerir."
+    },
+    {
+      "category": "jewelry",
+      "text": "750 saflıktaki altın kütlece %75 altın içerir."
+    },
+    {
+      "category": "jewelry",
+      "text": "999 saflıktaki altın kütlece %99,9 altın içerir."
+    },
+    {
+      "category": "jewelry",
+      "text": "585 ayar altının kalan %41,5'i alaşım bileşenleridir; bunlar mutlaka safsızlık değildir."
+    },
+    {
+      "category": "jewelry",
+      "text": "14K altın nominal olarak kütlece 14/24, yaklaşık %58,3 altın içerir; 585 saflık %58,5 demektir."
+    },
+    {
+      "category": "jewelry",
+      "text": "18K altın kütlece %75 altın içerir."
+    },
+    {
+      "category": "jewelry",
+      "text": "24K neredeyse saf altını belirtir; gerçek saflık %100'ün biraz altında olabilir."
+    },
+    {
+      "category": "jewelry",
+      "text": "Bir metrik değerli taş karatı (ct) 0,2 grama eşittir."
+    },
+    {
+      "category": "jewelry",
+      "text": "5 ct'lik değerli taşın kütlesi 1 gramdır."
+    },
+    {
+      "category": "jewelry",
+      "text": "Altın ayarı saflığı, değerli taş karatı kütleyi ölçer."
+    },
+    {
+      "category": "jewelry",
+      "text": "Elmas kendine özgü kristal yapıda karbondur."
+    },
+    {
+      "category": "jewelry",
+      "text": "Elmasın 4C ölçütleri renk, berraklık, kesim ve karat ağırlığıdır."
+    },
+    {
+      "category": "jewelry",
+      "text": "Laboratuvarda yetiştirilen elmaslar elmastır; kübik zirkonya gibi taklitler farklı malzemelerdir."
+    },
+    {
+      "category": "jewelry",
+      "text": "Mohs sertliği çizilmeye karşı direnci gösterir, kırılmaya karşı direnci değil."
+    },
+    {
+      "category": "jewelry",
+      "text": "Elmasın Mohs sertliği 10'dur, ancak yontulabilir veya kırılabilir."
+    },
+    {
+      "category": "jewelry",
+      "text": "Yakut kırmızı korindondur; safir diğer renklerdeki korindondur."
+    },
+    {
+      "category": "jewelry",
+      "text": "Zümrüt berilin yeşil çeşididir."
+    },
+    {
+      "category": "jewelry",
+      "text": "İnciler yumuşakçaların oluşturduğu organik değerli taşlardır."
+    },
+    {
+      "category": "jewelry",
+      "text": "925 saflıktaki gümüş kütlece %92,5 gümüş içerir."
+    },
+    {
+      "category": "jewelry",
+      "text": "Pt platin, Pd paladyumdur; iki farklı metaldir."
+    },
+    {
+      "category": "jewelry",
+      "text": "Beyaz altın altın alaşımıdır, platin değildir."
+    },
+    {
+      "category": "jewelry",
+      "text": "Altın kaplama yüzey tabakasıdır; alttaki malzeme mutlaka altın değildir."
+    },
+    {
+      "category": "jewelry",
+      "text": "Gümüş, çevredeki kükürt içeren maddelerle tepkime sonucunda kararabilir."
     }
   ],
   "he": [
@@ -8448,6 +10752,102 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "units",
       "text": "מצלזיוס לפרנהייט: ⁦°F = (°C × 9/5) + 32⁩."
+    },
+    {
+      "category": "jewelry",
+      "text": "זהב בטוהר 375 מכיל 37.5% זהב לפי מסה."
+    },
+    {
+      "category": "jewelry",
+      "text": "זהב בטוהר 585 מכיל 58.5% זהב לפי מסה."
+    },
+    {
+      "category": "jewelry",
+      "text": "זהב בטוהר 750 מכיל 75% זהב לפי מסה."
+    },
+    {
+      "category": "jewelry",
+      "text": "זהב בטוהר 999 מכיל 99.9% זהב לפי מסה."
+    },
+    {
+      "category": "jewelry",
+      "text": "41.5% הנותרים בזהב 585 הם רכיבי סגסוגת, לא בהכרח זיהומים."
+    },
+    {
+      "category": "jewelry",
+      "text": "זהב 14K מכיל נומינלית 14/24 זהב לפי מסה, כ־58.3%; טוהר 585 משמעו 58.5%."
+    },
+    {
+      "category": "jewelry",
+      "text": "זהב 18K מכיל 75% זהב לפי מסה."
+    },
+    {
+      "category": "jewelry",
+      "text": "24K מציין זהב כמעט טהור; הטוהר בפועל עשוי להיות מעט נמוך מ־100%."
+    },
+    {
+      "category": "jewelry",
+      "text": "קראט מטרי אחד (ct) של אבן חן שווה 0.2 גרם."
+    },
+    {
+      "category": "jewelry",
+      "text": "לאבן חן של 5 ct מסה של גרם אחד."
+    },
+    {
+      "category": "jewelry",
+      "text": "קראט זהב מודד טוהר; קראט אבני חן מודד מסה."
+    },
+    {
+      "category": "jewelry",
+      "text": "יהלום הוא פחמן במבנה גבישי ייחודי."
+    },
+    {
+      "category": "jewelry",
+      "text": "מדדי 4Cs של יהלום הם צבע, ניקיון, ליטוש ומשקל בקראט."
+    },
+    {
+      "category": "jewelry",
+      "text": "יהלומי מעבדה הם יהלומים; חיקויים כמו זירקוניה מעוקבת הם חומרים אחרים."
+    },
+    {
+      "category": "jewelry",
+      "text": "קשיות מוהס מודדת עמידות לשריטות, לא לשבירה."
+    },
+    {
+      "category": "jewelry",
+      "text": "יהלום מדורג 10 בסולם מוהס, אך הוא יכול להיסדק או להישבר."
+    },
+    {
+      "category": "jewelry",
+      "text": "אודם הוא קורונדום אדום; ספיר הוא קורונדום בצבעים אחרים."
+    },
+    {
+      "category": "jewelry",
+      "text": "ברקת היא זן ירוק של בריל."
+    },
+    {
+      "category": "jewelry",
+      "text": "פנינים הן אבני חן אורגניות הנוצרות על ידי רכיכות."
+    },
+    {
+      "category": "jewelry",
+      "text": "כסף בטוהר 925 מכיל 92.5% כסף לפי מסה."
+    },
+    {
+      "category": "jewelry",
+      "text": "Pt מסמל פלטינה ו־Pd פלדיום, שתי מתכות שונות."
+    },
+    {
+      "category": "jewelry",
+      "text": "זהב לבן הוא סגסוגת זהב, לא פלטינה."
+    },
+    {
+      "category": "jewelry",
+      "text": "ציפוי זהב הוא שכבה חיצונית; החומר שמתחת אינו בהכרח זהב."
+    },
+    {
+      "category": "jewelry",
+      "text": "כסף עשוי להשחיר בתגובה לחומרים המכילים גופרית בסביבה."
     }
   ],
   "fa": [
@@ -8786,6 +11186,102 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "units",
       "text": "سلسیوس به فارنهایت: ⁦°F = (°C × 9/5) + 32⁩."
+    },
+    {
+      "category": "jewelry",
+      "text": "طلای با عیار هزارگانی ۳۷۵ حاوی ۳۷٫۵٪ طلا بر حسب جرم است."
+    },
+    {
+      "category": "jewelry",
+      "text": "طلای با عیار هزارگانی ۵۸۵ حاوی ۵۸٫۵٪ طلا بر حسب جرم است."
+    },
+    {
+      "category": "jewelry",
+      "text": "طلای با عیار هزارگانی ۷۵۰ حاوی ۷۵٪ طلا بر حسب جرم است."
+    },
+    {
+      "category": "jewelry",
+      "text": "طلای با عیار هزارگانی ۹۹۹ حاوی ۹۹٫۹٪ طلا بر حسب جرم است."
+    },
+    {
+      "category": "jewelry",
+      "text": "۴۱٫۵٪ باقی‌ماندهٔ طلای ۵۸۵ عناصر آلیاژی هستند، نه لزوماً ناخالصی."
+    },
+    {
+      "category": "jewelry",
+      "text": "طلای 14K اسماً ۱۴/۲۴ طلا بر حسب جرم، حدود ۵۸٫۳٪، دارد؛ خلوص ۵۸۵ یعنی ۵۸٫۵٪."
+    },
+    {
+      "category": "jewelry",
+      "text": "طلای 18K حاوی ۷۵٪ طلا برحسب جرم است."
+    },
+    {
+      "category": "jewelry",
+      "text": "24K نشان‌دهندهٔ طلای تقریباً خالص است؛ خلوص واقعی می‌تواند کمی کمتر از ۱۰۰٪ باشد."
+    },
+    {
+      "category": "jewelry",
+      "text": "یک قیراط متریک (ct) سنگ قیمتی برابر ۰٫۲ گرم است."
+    },
+    {
+      "category": "jewelry",
+      "text": "جرم سنگ قیمتی ۵ ct برابر ۱ گرم است."
+    },
+    {
+      "category": "jewelry",
+      "text": "عیار طلا خلوص و قیراط سنگ قیمتی جرم را می‌سنجد."
+    },
+    {
+      "category": "jewelry",
+      "text": "الماس کربنی با ساختار بلوری ویژه است."
+    },
+    {
+      "category": "jewelry",
+      "text": "چهار معیار 4Cs الماس رنگ، پاکی، تراش و وزن قیراطی هستند."
+    },
+    {
+      "category": "jewelry",
+      "text": "الماس‌های آزمایشگاهی الماس‌اند؛ بدل‌هایی مانند زیرکونیای مکعبی مواد متفاوتی هستند."
+    },
+    {
+      "category": "jewelry",
+      "text": "سختی موس مقاومت در برابر خراش را می‌سنجد، نه مقاومت در برابر شکستن."
+    },
+    {
+      "category": "jewelry",
+      "text": "الماس در مقیاس موس سختی ۱۰ دارد اما ممکن است لب‌پر شود یا بشکند."
+    },
+    {
+      "category": "jewelry",
+      "text": "یاقوت سرخ کوراندوم قرمز است؛ سافایر کوراندوم با رنگ‌های دیگر است."
+    },
+    {
+      "category": "jewelry",
+      "text": "زمرد گونهٔ سبز بریل است."
+    },
+    {
+      "category": "jewelry",
+      "text": "مروارید گوهر آلی تشکیل‌شده به‌وسیلهٔ نرم‌تنان است."
+    },
+    {
+      "category": "jewelry",
+      "text": "نقرهٔ عیار ۹۲۵ حاوی ۹۲٫۵٪ نقره برحسب جرم است."
+    },
+    {
+      "category": "jewelry",
+      "text": "Pt نماد پلاتین و Pd نماد پالادیم، دو فلز متفاوت، است."
+    },
+    {
+      "category": "jewelry",
+      "text": "طلای سفید آلیاژ طلاست، نه پلاتین."
+    },
+    {
+      "category": "jewelry",
+      "text": "آبکاری طلا لایه‌ای سطحی است؛ جنس زیرین لزوماً طلا نیست."
+    },
+    {
+      "category": "jewelry",
+      "text": "نقره ممکن است بر اثر واکنش با مواد گوگرددار محیط تیره شود."
     }
   ],
   "az": [
@@ -9124,6 +11620,102 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "units",
       "text": "Selsidən Farenheytə: °F = (°C × 9/5) + 32."
+    },
+    {
+      "category": "jewelry",
+      "text": "375 əyarlı qızılın kütləsinin 37.5%-i qızıldır."
+    },
+    {
+      "category": "jewelry",
+      "text": "585 əyarlı qızılın kütləsinin 58.5%-i qızıldır."
+    },
+    {
+      "category": "jewelry",
+      "text": "750 əyarlı qızılın kütləsinin 75%-i qızıldır."
+    },
+    {
+      "category": "jewelry",
+      "text": "999 əyarlı qızılın kütləsinin 99.9%-i qızıldır."
+    },
+    {
+      "category": "jewelry",
+      "text": "585 əyarlı qızılın qalan 41,5%-i ərinti komponentləridir, mütləq çirk deyil."
+    },
+    {
+      "category": "jewelry",
+      "text": "14K qızıl nominal olaraq kütlə üzrə 14/24, təxminən 58,3% qızıldır; 585 əyar 58,5% deməkdir."
+    },
+    {
+      "category": "jewelry",
+      "text": "18K qızıl kütlə üzrə 75% qızıldır."
+    },
+    {
+      "category": "jewelry",
+      "text": "24K demək olar ki, saf qızılı göstərir; faktiki saflıq 100%-dən bir qədər aşağı ola bilər."
+    },
+    {
+      "category": "jewelry",
+      "text": "Qiymətli daşın bir metrik karatı (ct) 0,2 qrama bərabərdir."
+    },
+    {
+      "category": "jewelry",
+      "text": "5 ct qiymətli daşın kütləsi 1 qramdır."
+    },
+    {
+      "category": "jewelry",
+      "text": "Qızılın karatı saflığı, qiymətli daşın karatı kütləni ölçür."
+    },
+    {
+      "category": "jewelry",
+      "text": "Almaz xüsusi kristal quruluşlu karbondur."
+    },
+    {
+      "category": "jewelry",
+      "text": "Almazın 4C göstəriciləri rəng, təmizlik, kəsim və karat çəkisidir."
+    },
+    {
+      "category": "jewelry",
+      "text": "Laboratoriyada yetişdirilmiş almazlar almazdır; kubik sirkoniya kimi imitasiya materialları fərqlidir."
+    },
+    {
+      "category": "jewelry",
+      "text": "Mohs sərtliyi cızılmaya davamlılığı göstərir, sınmaya deyil."
+    },
+    {
+      "category": "jewelry",
+      "text": "Almaz Mohs şkalasında 10-dur, amma qırıla bilər."
+    },
+    {
+      "category": "jewelry",
+      "text": "Yaqut qırmızı korunddur; sapfir başqa rəngli korunddur."
+    },
+    {
+      "category": "jewelry",
+      "text": "Zümrüd berilin yaşıl növüdür."
+    },
+    {
+      "category": "jewelry",
+      "text": "Mirvarilər molyuskların yaratdığı üzvi qiymətli daşlardır."
+    },
+    {
+      "category": "jewelry",
+      "text": "925 əyarlı gümüş kütlə üzrə 92,5% gümüşdür."
+    },
+    {
+      "category": "jewelry",
+      "text": "Pt platin, Pd palladium deməkdir; bunlar fərqli metallardır."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ağ qızıl qızıl ərintisidir, platin deyil."
+    },
+    {
+      "category": "jewelry",
+      "text": "Qızıl örtük səth qatıdır; altındakı material mütləq qızıl deyil."
+    },
+    {
+      "category": "jewelry",
+      "text": "Gümüş ətrafdakı kükürdlü maddələrlə reaksiyaya girərək qarala bilər."
     }
   ],
   "kk": [
@@ -9462,6 +12054,102 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "units",
       "text": "Цельсийден Фаренгейтке: °F = (°C × 9/5) + 32."
+    },
+    {
+      "category": "jewelry",
+      "text": "375 сынамалы алтынның массасының 37.5%-ы алтын."
+    },
+    {
+      "category": "jewelry",
+      "text": "585 сынамалы алтынның массасының 58.5%-ы алтын."
+    },
+    {
+      "category": "jewelry",
+      "text": "750 сынамалы алтынның массасының 75%-ы алтын."
+    },
+    {
+      "category": "jewelry",
+      "text": "999 сынамалы алтынның массасының 99.9%-ы алтын."
+    },
+    {
+      "category": "jewelry",
+      "text": "585 сынамалы алтынның қалған 41,5%-ы қоспалауыш элементтер, олар міндетті түрде бөгде қоспалар емес."
+    },
+    {
+      "category": "jewelry",
+      "text": "14K алтын массасы бойынша номинал 14/24, шамамен 58,3% алтыннан тұрады; 585 сынама 58,5% дегенді білдіреді."
+    },
+    {
+      "category": "jewelry",
+      "text": "18K алтынның массасының 75%-ы алтын."
+    },
+    {
+      "category": "jewelry",
+      "text": "24K іс жүзінде таза алтынды білдіреді; нақты тазалығы 100%-дан сәл төмен болуы мүмкін."
+    },
+    {
+      "category": "jewelry",
+      "text": "Асыл тастың бір метрлік караты (ct) 0,2 грамға тең."
+    },
+    {
+      "category": "jewelry",
+      "text": "5 ct асыл тастың массасы 1 грамм."
+    },
+    {
+      "category": "jewelry",
+      "text": "Алтын караты тазалықты, ал асыл тас караты массаны өлшейді."
+    },
+    {
+      "category": "jewelry",
+      "text": "Алмас — ерекше кристалдық құрылымы бар көміртек."
+    },
+    {
+      "category": "jewelry",
+      "text": "Алмастың 4C көрсеткіштері: түсі, тазалығы, қырлануы және караттық салмағы."
+    },
+    {
+      "category": "jewelry",
+      "text": "Зертханада өсірілген алмас — алмас; текше цирконий сияқты имитациялар басқа материалдар."
+    },
+    {
+      "category": "jewelry",
+      "text": "Моос қаттылығы сызат түсуге төзімділікті көрсетеді, сынуға емес."
+    },
+    {
+      "category": "jewelry",
+      "text": "Алмас Моос шкаласында 10, бірақ жарылып немесе сынып кетуі мүмкін."
+    },
+    {
+      "category": "jewelry",
+      "text": "Лағыл — қызыл корунд; сапфир — басқа түсті корунд."
+    },
+    {
+      "category": "jewelry",
+      "text": "Зүбәржат — бериллдің жасыл түрі."
+    },
+    {
+      "category": "jewelry",
+      "text": "Інжу — ұлулар түзетін органикалық асыл тас."
+    },
+    {
+      "category": "jewelry",
+      "text": "925 сынамалы күмістің массасының 92,5%-ы күміс."
+    },
+    {
+      "category": "jewelry",
+      "text": "Pt — платина, Pd — палладий; бұл әртүрлі металдар."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ақ алтын — алтын қорытпасы, платина емес."
+    },
+    {
+      "category": "jewelry",
+      "text": "Алтын жалату — беткі қабат; астындағы материал міндетті түрде алтын емес."
+    },
+    {
+      "category": "jewelry",
+      "text": "Күміс қоршаған ортадағы күкіртті заттармен әрекеттесіп қарайуы мүмкін."
     }
   ],
   "zh": [
@@ -9800,6 +12488,102 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "units",
       "text": "摄氏度转华氏度: °F = (°C × 9/5) + 32."
+    },
+    {
+      "category": "jewelry",
+      "text": "成色为375的黄金按质量计含金37.5%。"
+    },
+    {
+      "category": "jewelry",
+      "text": "成色为585的黄金按质量计含金58.5%。"
+    },
+    {
+      "category": "jewelry",
+      "text": "成色为750的黄金按质量计含金75%。"
+    },
+    {
+      "category": "jewelry",
+      "text": "成色为999的黄金按质量计含金99.9%。"
+    },
+    {
+      "category": "jewelry",
+      "text": "585黄金其余41.5%是合金成分，不一定是杂质。"
+    },
+    {
+      "category": "jewelry",
+      "text": "14K金的名义含金量为质量的14/24，约58.3%；成色585表示58.5%。"
+    },
+    {
+      "category": "jewelry",
+      "text": "18K金按质量计含金75%。"
+    },
+    {
+      "category": "jewelry",
+      "text": "24K表示接近纯金，实际纯度可能略低于100%。"
+    },
+    {
+      "category": "jewelry",
+      "text": "宝石的1公制克拉（ct）等于0.2克。"
+    },
+    {
+      "category": "jewelry",
+      "text": "5 ct宝石的质量为1克。"
+    },
+    {
+      "category": "jewelry",
+      "text": "黄金的K数衡量纯度，宝石克拉衡量质量。"
+    },
+    {
+      "category": "jewelry",
+      "text": "钻石是具有特殊晶体结构的碳。"
+    },
+    {
+      "category": "jewelry",
+      "text": "钻石的4Cs是颜色、净度、切工和克拉重量。"
+    },
+    {
+      "category": "jewelry",
+      "text": "实验室培育钻石是真正的钻石；立方氧化锆等仿制品是其他材料。"
+    },
+    {
+      "category": "jewelry",
+      "text": "莫氏硬度反映抗划伤能力，而非抗破裂能力。"
+    },
+    {
+      "category": "jewelry",
+      "text": "钻石莫氏硬度为10，但仍可能崩裂或破碎。"
+    },
+    {
+      "category": "jewelry",
+      "text": "红宝石是红色刚玉，蓝宝石是其他颜色的刚玉。"
+    },
+    {
+      "category": "jewelry",
+      "text": "祖母绿是绿色的绿柱石品种。"
+    },
+    {
+      "category": "jewelry",
+      "text": "珍珠是软体动物形成的有机宝石。"
+    },
+    {
+      "category": "jewelry",
+      "text": "成色925的银按质量计含银92.5%。"
+    },
+    {
+      "category": "jewelry",
+      "text": "Pt表示铂，Pd表示钯；两者是不同金属。"
+    },
+    {
+      "category": "jewelry",
+      "text": "白色K金是黄金合金，不是铂金。"
+    },
+    {
+      "category": "jewelry",
+      "text": "镀金是表面金层，底层材料不一定是金。"
+    },
+    {
+      "category": "jewelry",
+      "text": "银可能因与环境中的含硫物质反应而失去光泽、变暗。"
     }
   ],
   "ja": [
@@ -10138,6 +12922,102 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "units",
       "text": "摂氏から華氏へ: °F = (°C × 9/5) + 32."
+    },
+    {
+      "category": "jewelry",
+      "text": "品位375の金は質量の37.5%が金です。"
+    },
+    {
+      "category": "jewelry",
+      "text": "品位585の金は質量の58.5%が金です。"
+    },
+    {
+      "category": "jewelry",
+      "text": "品位750の金は質量の75%が金です。"
+    },
+    {
+      "category": "jewelry",
+      "text": "品位999の金は質量の99.9%が金です。"
+    },
+    {
+      "category": "jewelry",
+      "text": "585金の残り41.5%は合金成分であり、必ずしも不純物ではありません。"
+    },
+    {
+      "category": "jewelry",
+      "text": "14K金は名目上、質量の14/24、約58.3%が金です。品位585は58.5%を意味します。"
+    },
+    {
+      "category": "jewelry",
+      "text": "18K金は質量の75%が金です。"
+    },
+    {
+      "category": "jewelry",
+      "text": "24Kはほぼ純金を指し、実際の純度は100%をわずかに下回ることがあります。"
+    },
+    {
+      "category": "jewelry",
+      "text": "宝石の1メートルカラット（ct）は0.2グラムです。"
+    },
+    {
+      "category": "jewelry",
+      "text": "5 ctの宝石の質量は1グラムです。"
+    },
+    {
+      "category": "jewelry",
+      "text": "金のカラットは純度、宝石のカラットは質量を表します。"
+    },
+    {
+      "category": "jewelry",
+      "text": "ダイヤモンドは特有の結晶構造を持つ炭素です。"
+    },
+    {
+      "category": "jewelry",
+      "text": "ダイヤモンドの4Csはカラー、クラリティ、カット、カラット重量です。"
+    },
+    {
+      "category": "jewelry",
+      "text": "ラボグロウンダイヤモンドはダイヤモンドです。キュービックジルコニアなどの模造石は異なる素材です。"
+    },
+    {
+      "category": "jewelry",
+      "text": "モース硬度は傷つきにくさを示し、割れにくさを示すものではありません。"
+    },
+    {
+      "category": "jewelry",
+      "text": "ダイヤモンドはモース硬度10ですが、欠けたり割れたりすることがあります。"
+    },
+    {
+      "category": "jewelry",
+      "text": "ルビーは赤いコランダム、サファイアはその他の色のコランダムです。"
+    },
+    {
+      "category": "jewelry",
+      "text": "エメラルドは緑色のベリルです。"
+    },
+    {
+      "category": "jewelry",
+      "text": "真珠は軟体動物が作る有機質の宝石です。"
+    },
+    {
+      "category": "jewelry",
+      "text": "品位925の銀は質量の92.5%が銀です。"
+    },
+    {
+      "category": "jewelry",
+      "text": "Ptはプラチナ、Pdはパラジウムで、異なる金属です。"
+    },
+    {
+      "category": "jewelry",
+      "text": "ホワイトゴールドは金の合金で、プラチナではありません。"
+    },
+    {
+      "category": "jewelry",
+      "text": "金メッキは表面層であり、下の素材が金とは限りません。"
+    },
+    {
+      "category": "jewelry",
+      "text": "銀は環境中の硫黄を含む物質と反応して変色することがあります。"
     }
   ],
   "ko": [
@@ -10476,6 +13356,102 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "units",
       "text": "섭씨에서 화씨로: °F = (°C × 9/5) + 32."
+    },
+    {
+      "category": "jewelry",
+      "text": "순도 표기 375인 금은 질량 기준 37.5%의 금을 함유합니다."
+    },
+    {
+      "category": "jewelry",
+      "text": "순도 표기 585인 금은 질량 기준 58.5%의 금을 함유합니다."
+    },
+    {
+      "category": "jewelry",
+      "text": "순도 표기 750인 금은 질량 기준 75%의 금을 함유합니다."
+    },
+    {
+      "category": "jewelry",
+      "text": "순도 표기 999인 금은 질량 기준 99.9%의 금을 함유합니다."
+    },
+    {
+      "category": "jewelry",
+      "text": "585 금의 나머지 41.5%는 합금 성분이며 반드시 불순물인 것은 아닙니다."
+    },
+    {
+      "category": "jewelry",
+      "text": "14K 금은 명목상 질량의 14/24, 약 58.3%가 금이며 585 표기는 58.5%를 뜻합니다."
+    },
+    {
+      "category": "jewelry",
+      "text": "18K 금은 질량 기준 75%의 금을 함유합니다."
+    },
+    {
+      "category": "jewelry",
+      "text": "24K는 거의 순수한 금을 뜻하며 실제 순도는 100%보다 약간 낮을 수 있습니다."
+    },
+    {
+      "category": "jewelry",
+      "text": "보석의 미터법 1캐럿(ct)은 0.2그램입니다."
+    },
+    {
+      "category": "jewelry",
+      "text": "5 ct 보석의 질량은 1그램입니다."
+    },
+    {
+      "category": "jewelry",
+      "text": "금의 캐럿(K)은 순도를, 보석 캐럿(ct)은 질량을 나타냅니다."
+    },
+    {
+      "category": "jewelry",
+      "text": "다이아몬드는 고유한 결정 구조를 지닌 탄소입니다."
+    },
+    {
+      "category": "jewelry",
+      "text": "다이아몬드의 4Cs는 색상, 투명도, 컷, 캐럿 중량입니다."
+    },
+    {
+      "category": "jewelry",
+      "text": "실험실에서 성장시킨 다이아몬드는 다이아몬드입니다. 큐빅 지르코니아 등 모조석은 다른 물질입니다."
+    },
+    {
+      "category": "jewelry",
+      "text": "모스 경도는 긁힘 저항을 뜻하며 파손 저항을 뜻하지 않습니다."
+    },
+    {
+      "category": "jewelry",
+      "text": "다이아몬드의 모스 경도는 10이지만 깨지거나 이가 나갈 수 있습니다."
+    },
+    {
+      "category": "jewelry",
+      "text": "루비는 붉은 강옥이고 사파이어는 다른 색의 강옥입니다."
+    },
+    {
+      "category": "jewelry",
+      "text": "에메랄드는 녹색 베릴의 한 종류입니다."
+    },
+    {
+      "category": "jewelry",
+      "text": "진주는 연체동물이 만드는 유기질 보석입니다."
+    },
+    {
+      "category": "jewelry",
+      "text": "순도 925의 은은 질량 기준 92.5%의 은을 함유합니다."
+    },
+    {
+      "category": "jewelry",
+      "text": "Pt는 백금, Pd는 팔라듐으로 서로 다른 금속입니다."
+    },
+    {
+      "category": "jewelry",
+      "text": "화이트 골드는 금 합금이며 백금이 아닙니다."
+    },
+    {
+      "category": "jewelry",
+      "text": "금도금은 표면층이며 그 아래 재료가 반드시 금인 것은 아닙니다."
+    },
+    {
+      "category": "jewelry",
+      "text": "은은 주변의 황 함유 물질과 반응하여 변색될 수 있습니다."
     }
   ],
   "hi": [
@@ -10814,6 +13790,102 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "units",
       "text": "सेल्सियस से फ़ारेनहाइट: °F = (°C × 9/5) + 32."
+    },
+    {
+      "category": "jewelry",
+      "text": "375 शुद्धता अंक वाला सोना द्रव्यमान के हिसाब से 37.5% सोना होता है।"
+    },
+    {
+      "category": "jewelry",
+      "text": "585 शुद्धता अंक वाला सोना द्रव्यमान के हिसाब से 58.5% सोना होता है।"
+    },
+    {
+      "category": "jewelry",
+      "text": "750 शुद्धता अंक वाला सोना द्रव्यमान के हिसाब से 75% सोना होता है।"
+    },
+    {
+      "category": "jewelry",
+      "text": "999 शुद्धता अंक वाला सोना द्रव्यमान के हिसाब से 99.9% सोना होता है।"
+    },
+    {
+      "category": "jewelry",
+      "text": "585 सोने का बचा 41.5% मिश्रधातु के घटक हैं, ज़रूरी नहीं कि अशुद्धियाँ हों।"
+    },
+    {
+      "category": "jewelry",
+      "text": "14K सोने में नाममात्र द्रव्यमान का 14/24, लगभग 58.3% सोना होता है; 585 का अंक 58.5% बताता है।"
+    },
+    {
+      "category": "jewelry",
+      "text": "18K सोने में द्रव्यमान के हिसाब से 75% सोना होता है।"
+    },
+    {
+      "category": "jewelry",
+      "text": "24K लगभग शुद्ध सोने को दर्शाता है; वास्तविक शुद्धता 100% से थोड़ी कम हो सकती है।"
+    },
+    {
+      "category": "jewelry",
+      "text": "रत्न का एक मीट्रिक कैरेट (ct) 0.2 ग्राम के बराबर है।"
+    },
+    {
+      "category": "jewelry",
+      "text": "5 ct के रत्न का द्रव्यमान 1 ग्राम होता है।"
+    },
+    {
+      "category": "jewelry",
+      "text": "सोने का कैरेट शुद्धता मापता है, रत्न का कैरेट द्रव्यमान।"
+    },
+    {
+      "category": "jewelry",
+      "text": "हीरा विशेष क्रिस्टलीय संरचना वाला कार्बन है।"
+    },
+    {
+      "category": "jewelry",
+      "text": "हीरे के चार 4Cs मापदंड रंग, स्वच्छता, कट और कैरेट वजन हैं।"
+    },
+    {
+      "category": "jewelry",
+      "text": "प्रयोगशाला में उगाए गए हीरे हीरे ही हैं; क्यूबिक ज़िरकोनिया जैसे नकली रत्न अन्य पदार्थ हैं।"
+    },
+    {
+      "category": "jewelry",
+      "text": "मोह्स कठोरता खरोंच का प्रतिरोध दर्शाती है, टूटने का नहीं।"
+    },
+    {
+      "category": "jewelry",
+      "text": "हीरे की मोह्स कठोरता 10 है, फिर भी वह चटक या टूट सकता है।"
+    },
+    {
+      "category": "jewelry",
+      "text": "माणिक लाल कोरंडम है; नीलम अन्य रंगों का कोरंडम है।"
+    },
+    {
+      "category": "jewelry",
+      "text": "पन्ना बेरिल की हरी किस्म है।"
+    },
+    {
+      "category": "jewelry",
+      "text": "मोती मृदुकाय जीवों द्वारा निर्मित जैविक रत्न हैं।"
+    },
+    {
+      "category": "jewelry",
+      "text": "925 अंक वाली चाँदी में द्रव्यमान के हिसाब से 92.5% चाँदी होती है।"
+    },
+    {
+      "category": "jewelry",
+      "text": "Pt प्लैटिनम और Pd पैलेडियम का प्रतीक है; ये दो अलग धातुएँ हैं।"
+    },
+    {
+      "category": "jewelry",
+      "text": "सफेद सोना सोने की मिश्रधातु है, प्लैटिनम नहीं।"
+    },
+    {
+      "category": "jewelry",
+      "text": "सोने की परत सतह पर होती है; नीचे का पदार्थ ज़रूरी नहीं कि सोना हो।"
+    },
+    {
+      "category": "jewelry",
+      "text": "चाँदी वातावरण में गंधक वाले पदार्थों से प्रतिक्रिया करके काली पड़ सकती है।"
     }
   ],
   "bn": [
@@ -11152,6 +14224,102 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "units",
       "text": "সেলসিয়াস থেকে ফারেনহাইট: °F = (°C × 9/5) + 32."
+    },
+    {
+      "category": "jewelry",
+      "text": "৩৭৫ বিশুদ্ধতার সোনায় ভর অনুযায়ী ৩৭.৫% সোনা থাকে।"
+    },
+    {
+      "category": "jewelry",
+      "text": "৫৮৫ বিশুদ্ধতার সোনায় ভর অনুযায়ী ৫৮.৫% সোনা থাকে।"
+    },
+    {
+      "category": "jewelry",
+      "text": "৭৫০ বিশুদ্ধতার সোনায় ভর অনুযায়ী ৭৫% সোনা থাকে।"
+    },
+    {
+      "category": "jewelry",
+      "text": "৯৯৯ বিশুদ্ধতার সোনায় ভর অনুযায়ী ৯৯.৯% সোনা থাকে।"
+    },
+    {
+      "category": "jewelry",
+      "text": "585 সোনার অবশিষ্ট 41.5% সংকর ধাতুর উপাদান, অগত্যা অশুদ্ধি নয়।"
+    },
+    {
+      "category": "jewelry",
+      "text": "14K সোনায় নামমাত্র ভরের 14/24, প্রায় 58.3% সোনা থাকে; 585 বিশুদ্ধতা মানে 58.5%।"
+    },
+    {
+      "category": "jewelry",
+      "text": "18K সোনায় ভর অনুযায়ী 75% সোনা থাকে।"
+    },
+    {
+      "category": "jewelry",
+      "text": "24K প্রায় বিশুদ্ধ সোনা বোঝায়; প্রকৃত বিশুদ্ধতা 100% থেকে সামান্য কম হতে পারে।"
+    },
+    {
+      "category": "jewelry",
+      "text": "রত্নের এক মেট্রিক ক্যারেট (ct) 0.2 গ্রাম।"
+    },
+    {
+      "category": "jewelry",
+      "text": "5 ct রত্নের ভর 1 গ্রাম।"
+    },
+    {
+      "category": "jewelry",
+      "text": "সোনার ক্যারেট বিশুদ্ধতা মাপে, রত্নের ক্যারেট ভর মাপে।"
+    },
+    {
+      "category": "jewelry",
+      "text": "হীরা বিশেষ স্ফটিক কাঠামোর কার্বন।"
+    },
+    {
+      "category": "jewelry",
+      "text": "হীরার 4Cs হলো রং, স্বচ্ছতা, কাট ও ক্যারেট ওজন।"
+    },
+    {
+      "category": "jewelry",
+      "text": "ল্যাবে তৈরি হীরা হীরাই; কিউবিক জিরকোনিয়ার মতো অনুকরণ অন্য পদার্থ।"
+    },
+    {
+      "category": "jewelry",
+      "text": "মোহস কাঠিন্য আঁচড় প্রতিরোধ বোঝায়, ভাঙা প্রতিরোধ নয়।"
+    },
+    {
+      "category": "jewelry",
+      "text": "মোহস স্কেলে হীরার কাঠিন্য 10, কিন্তু এটি খসে বা ভেঙে যেতে পারে।"
+    },
+    {
+      "category": "jewelry",
+      "text": "রুবি লাল কোরান্ডাম; স্যাফায়ার অন্য রঙের কোরান্ডাম।"
+    },
+    {
+      "category": "jewelry",
+      "text": "পান্না বেরিলের সবুজ জাত।"
+    },
+    {
+      "category": "jewelry",
+      "text": "মুক্তা মোলাস্কের তৈরি জৈব রত্ন।"
+    },
+    {
+      "category": "jewelry",
+      "text": "925 বিশুদ্ধতার রুপায় ভর অনুযায়ী 92.5% রুপা থাকে।"
+    },
+    {
+      "category": "jewelry",
+      "text": "Pt প্ল্যাটিনাম ও Pd প্যালাডিয়ামের প্রতীক; দুটি আলাদা ধাতু।"
+    },
+    {
+      "category": "jewelry",
+      "text": "সাদা সোনা সোনার সংকর ধাতু, প্ল্যাটিনাম নয়।"
+    },
+    {
+      "category": "jewelry",
+      "text": "সোনার প্রলেপ একটি উপরিভাগের স্তর; নিচের পদার্থ অগত্যা সোনা নয়।"
+    },
+    {
+      "category": "jewelry",
+      "text": "পরিবেশে সালফারযুক্ত পদার্থের সঙ্গে বিক্রিয়ায় রুপা কালো হতে পারে।"
     }
   ],
   "ur": [
@@ -11490,6 +14658,102 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "units",
       "text": "سیلسیس سے فارن ہائیٹ: ⁦°F = (°C × 9/5) + 32⁩."
+    },
+    {
+      "category": "jewelry",
+      "text": "375 خالصیت والے سونے میں کمیت کے لحاظ سے 37.5% سونا ہوتا ہے۔"
+    },
+    {
+      "category": "jewelry",
+      "text": "585 خالصیت والے سونے میں کمیت کے لحاظ سے 58.5% سونا ہوتا ہے۔"
+    },
+    {
+      "category": "jewelry",
+      "text": "750 خالصیت والے سونے میں کمیت کے لحاظ سے 75% سونا ہوتا ہے۔"
+    },
+    {
+      "category": "jewelry",
+      "text": "999 خالصیت والے سونے میں کمیت کے لحاظ سے 99.9% سونا ہوتا ہے۔"
+    },
+    {
+      "category": "jewelry",
+      "text": "585 سونے کے باقی 41.5% الائے کے اجزا ہیں، لازماً ناخالصیاں نہیں۔"
+    },
+    {
+      "category": "jewelry",
+      "text": "14K سونے میں اسمی طور پر کمیت کا 14/24، تقریباً 58.3% سونا ہے؛ 585 خالصیت 58.5% بتاتی ہے۔"
+    },
+    {
+      "category": "jewelry",
+      "text": "18K سونے میں کمیت کے لحاظ سے 75% سونا ہے۔"
+    },
+    {
+      "category": "jewelry",
+      "text": "24K تقریباً خالص سونا بتاتا ہے؛ حقیقی خالصیت 100% سے کچھ کم ہو سکتی ہے۔"
+    },
+    {
+      "category": "jewelry",
+      "text": "قیمتی پتھر کا ایک میٹرک قیراط (ct) 0.2 گرام کے برابر ہے۔"
+    },
+    {
+      "category": "jewelry",
+      "text": "5 ct قیمتی پتھر کی کمیت 1 گرام ہے۔"
+    },
+    {
+      "category": "jewelry",
+      "text": "سونے کا قیراط خالصیت جبکہ پتھر کا قیراط کمیت ماپتا ہے۔"
+    },
+    {
+      "category": "jewelry",
+      "text": "ہیرا مخصوص قلمی ساخت والا کاربن ہے۔"
+    },
+    {
+      "category": "jewelry",
+      "text": "ہیرے کے 4Cs رنگ، شفافیت، تراش اور قیراطی وزن ہیں۔"
+    },
+    {
+      "category": "jewelry",
+      "text": "لیبارٹری میں اگائے گئے ہیرے حقیقی ہیرے ہیں؛ کیوبک زرکونیا جیسے نقلی پتھر دیگر مواد ہیں۔"
+    },
+    {
+      "category": "jewelry",
+      "text": "موہس سختی خراش کے خلاف مزاحمت بتاتی ہے، ٹوٹنے کے خلاف نہیں۔"
+    },
+    {
+      "category": "jewelry",
+      "text": "ہیرا موہس پیمانے پر 10 ہے لیکن اس کا کنارہ ٹوٹ سکتا ہے یا یہ شکستہ ہو سکتا ہے۔"
+    },
+    {
+      "category": "jewelry",
+      "text": "یاقوت سرخ کورنڈم ہے؛ نیلم دوسرے رنگوں کا کورنڈم ہے۔"
+    },
+    {
+      "category": "jewelry",
+      "text": "زمرد بیرل کی سبز قسم ہے۔"
+    },
+    {
+      "category": "jewelry",
+      "text": "موتی نرم تن جانوروں کے بنائے ہوئے نامیاتی جواہرات ہیں۔"
+    },
+    {
+      "category": "jewelry",
+      "text": "925 خالصیت والی چاندی میں کمیت کے لحاظ سے 92.5% چاندی ہوتی ہے۔"
+    },
+    {
+      "category": "jewelry",
+      "text": "Pt پلاٹینم اور Pd پیلاڈیم کی علامت ہے؛ یہ دو الگ دھاتیں ہیں۔"
+    },
+    {
+      "category": "jewelry",
+      "text": "سفید سونا سونے کا الائے ہے، پلاٹینم نہیں۔"
+    },
+    {
+      "category": "jewelry",
+      "text": "سونے کی ملمع کاری سطحی تہہ ہے؛ نیچے کا مادہ لازماً سونا نہیں۔"
+    },
+    {
+      "category": "jewelry",
+      "text": "ماحول میں گندھک والے مادوں سے ردعمل کر کے چاندی سیاہ پڑ سکتی ہے۔"
     }
   ],
   "id": [
@@ -11828,6 +15092,102 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "units",
       "text": "Celsius ke Fahrenheit: °F = (°C × 9/5) + 32."
+    },
+    {
+      "category": "jewelry",
+      "text": "Emas dengan kadar 375 mengandung 37,5% emas berdasarkan massa."
+    },
+    {
+      "category": "jewelry",
+      "text": "Emas dengan kadar 585 mengandung 58,5% emas berdasarkan massa."
+    },
+    {
+      "category": "jewelry",
+      "text": "Emas dengan kadar 750 mengandung 75% emas berdasarkan massa."
+    },
+    {
+      "category": "jewelry",
+      "text": "Emas dengan kadar 999 mengandung 99,9% emas berdasarkan massa."
+    },
+    {
+      "category": "jewelry",
+      "text": "Sisa 41,5% dalam emas 585 adalah komponen paduan, bukan selalu pengotor."
+    },
+    {
+      "category": "jewelry",
+      "text": "Emas 14K secara nominal mengandung 14/24 emas berdasarkan massa, sekitar 58,3%; kadar 585 berarti 58,5%."
+    },
+    {
+      "category": "jewelry",
+      "text": "Emas 18K mengandung 75% emas berdasarkan massa."
+    },
+    {
+      "category": "jewelry",
+      "text": "24K menandakan emas hampir murni; kadar sebenarnya bisa sedikit di bawah 100%."
+    },
+    {
+      "category": "jewelry",
+      "text": "Satu karat metrik (ct) batu permata setara dengan 0,2 gram."
+    },
+    {
+      "category": "jewelry",
+      "text": "Batu permata 5 ct bermassa 1 gram."
+    },
+    {
+      "category": "jewelry",
+      "text": "Karat emas mengukur kemurnian, sedangkan karat permata mengukur massa."
+    },
+    {
+      "category": "jewelry",
+      "text": "Berlian adalah karbon dengan struktur kristal khas."
+    },
+    {
+      "category": "jewelry",
+      "text": "4Cs berlian adalah warna, kejernihan, potongan dan berat karat."
+    },
+    {
+      "category": "jewelry",
+      "text": "Berlian yang ditumbuhkan di laboratorium adalah berlian; imitasi seperti zirkonia kubik merupakan bahan lain."
+    },
+    {
+      "category": "jewelry",
+      "text": "Kekerasan Mohs mengukur ketahanan terhadap goresan, bukan pecah."
+    },
+    {
+      "category": "jewelry",
+      "text": "Berlian bernilai 10 pada skala Mohs, tetapi dapat terkelupas atau pecah."
+    },
+    {
+      "category": "jewelry",
+      "text": "Rubi adalah korundum merah; safir adalah korundum warna lain."
+    },
+    {
+      "category": "jewelry",
+      "text": "Zamrud adalah varietas hijau beril."
+    },
+    {
+      "category": "jewelry",
+      "text": "Mutiara adalah permata organik yang dibentuk oleh moluska."
+    },
+    {
+      "category": "jewelry",
+      "text": "Perak kadar 925 mengandung 92,5% perak berdasarkan massa."
+    },
+    {
+      "category": "jewelry",
+      "text": "Pt melambangkan platina dan Pd paladium, dua logam berbeda."
+    },
+    {
+      "category": "jewelry",
+      "text": "Emas putih adalah paduan emas, bukan platina."
+    },
+    {
+      "category": "jewelry",
+      "text": "Pelapisan emas adalah lapisan permukaan; bahan di bawahnya belum tentu emas."
+    },
+    {
+      "category": "jewelry",
+      "text": "Perak dapat menghitam karena reaksi dengan zat yang mengandung sulfur di lingkungan."
     }
   ],
   "vi": [
@@ -12166,6 +15526,102 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "units",
       "text": "Đổi Celsius sang Fahrenheit: °F = (°C × 9/5) + 32."
+    },
+    {
+      "category": "jewelry",
+      "text": "Vàng có độ tinh khiết 375 chứa 37,5% vàng theo khối lượng."
+    },
+    {
+      "category": "jewelry",
+      "text": "Vàng có độ tinh khiết 585 chứa 58,5% vàng theo khối lượng."
+    },
+    {
+      "category": "jewelry",
+      "text": "Vàng có độ tinh khiết 750 chứa 75% vàng theo khối lượng."
+    },
+    {
+      "category": "jewelry",
+      "text": "Vàng có độ tinh khiết 999 chứa 99,9% vàng theo khối lượng."
+    },
+    {
+      "category": "jewelry",
+      "text": "41,5% còn lại của vàng 585 là thành phần hợp kim, không nhất thiết là tạp chất."
+    },
+    {
+      "category": "jewelry",
+      "text": "Vàng 14K danh nghĩa chứa 14/24 vàng theo khối lượng, khoảng 58,3%; độ tinh khiết 585 nghĩa là 58,5%."
+    },
+    {
+      "category": "jewelry",
+      "text": "Vàng 18K chứa 75% vàng theo khối lượng."
+    },
+    {
+      "category": "jewelry",
+      "text": "24K chỉ vàng gần như nguyên chất; độ tinh khiết thực có thể thấp hơn 100% một chút."
+    },
+    {
+      "category": "jewelry",
+      "text": "Một carat hệ mét (ct) đá quý bằng 0,2 gam."
+    },
+    {
+      "category": "jewelry",
+      "text": "Đá quý 5 ct có khối lượng 1 gam."
+    },
+    {
+      "category": "jewelry",
+      "text": "Karat vàng đo độ tinh khiết, carat đá quý đo khối lượng."
+    },
+    {
+      "category": "jewelry",
+      "text": "Kim cương là carbon có cấu trúc tinh thể đặc trưng."
+    },
+    {
+      "category": "jewelry",
+      "text": "4Cs của kim cương là màu sắc, độ tinh khiết, giác cắt và trọng lượng carat."
+    },
+    {
+      "category": "jewelry",
+      "text": "Kim cương nuôi cấy trong phòng thí nghiệm là kim cương; chất mô phỏng như zirconia lập phương là vật liệu khác."
+    },
+    {
+      "category": "jewelry",
+      "text": "Độ cứng Mohs biểu thị khả năng chống trầy xước, không phải chống vỡ."
+    },
+    {
+      "category": "jewelry",
+      "text": "Kim cương có độ cứng Mohs 10 nhưng vẫn có thể mẻ hoặc vỡ."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ruby là corundum đỏ; sapphire là corundum màu khác."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ngọc lục bảo là một biến thể beryl màu xanh lục."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ngọc trai là đá quý hữu cơ được động vật thân mềm tạo ra."
+    },
+    {
+      "category": "jewelry",
+      "text": "Bạc độ tinh khiết 925 chứa 92,5% bạc theo khối lượng."
+    },
+    {
+      "category": "jewelry",
+      "text": "Pt là platin, Pd là paladi; hai kim loại khác nhau."
+    },
+    {
+      "category": "jewelry",
+      "text": "Vàng trắng là hợp kim vàng, không phải platin."
+    },
+    {
+      "category": "jewelry",
+      "text": "Mạ vàng là một lớp bề mặt; vật liệu phía dưới không nhất thiết là vàng."
+    },
+    {
+      "category": "jewelry",
+      "text": "Bạc có thể xỉn màu do phản ứng với các chất chứa lưu huỳnh trong môi trường."
     }
   ],
   "th": [
@@ -12504,6 +15960,102 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "units",
       "text": "เซลเซียสเป็นฟาเรนไฮต์: °F = (°C × 9/5) + 32."
+    },
+    {
+      "category": "jewelry",
+      "text": "ทองคำความบริสุทธิ์ 375 มีทองคำ 37.5% โดยมวล"
+    },
+    {
+      "category": "jewelry",
+      "text": "ทองคำความบริสุทธิ์ 585 มีทองคำ 58.5% โดยมวล"
+    },
+    {
+      "category": "jewelry",
+      "text": "ทองคำความบริสุทธิ์ 750 มีทองคำ 75% โดยมวล"
+    },
+    {
+      "category": "jewelry",
+      "text": "ทองคำความบริสุทธิ์ 999 มีทองคำ 99.9% โดยมวล"
+    },
+    {
+      "category": "jewelry",
+      "text": "ส่วนที่เหลือ 41.5% ของทอง 585 เป็นองค์ประกอบโลหะผสม ไม่จำเป็นต้องเป็นสิ่งเจือปน"
+    },
+    {
+      "category": "jewelry",
+      "text": "ทอง 14K มีทองคำตามสัดส่วน 14/24 โดยมวล หรือประมาณ 58.3%; ค่าความบริสุทธิ์ 585 หมายถึง 58.5%"
+    },
+    {
+      "category": "jewelry",
+      "text": "ทอง 18K มีทองคำ 75% โดยมวล"
+    },
+    {
+      "category": "jewelry",
+      "text": "24K หมายถึงทองเกือบบริสุทธิ์ ความบริสุทธิ์จริงอาจต่ำกว่า 100% เล็กน้อย"
+    },
+    {
+      "category": "jewelry",
+      "text": "กะรัตเมตริก (ct) หนึ่งกะรัตของอัญมณีเท่ากับ 0.2 กรัม"
+    },
+    {
+      "category": "jewelry",
+      "text": "อัญมณี 5 ct มีมวล 1 กรัม"
+    },
+    {
+      "category": "jewelry",
+      "text": "กะรัตของทองวัดความบริสุทธิ์ ส่วนกะรัตอัญมณีวัดมวล"
+    },
+    {
+      "category": "jewelry",
+      "text": "เพชรคือคาร์บอนที่มีโครงสร้างผลึกเฉพาะ"
+    },
+    {
+      "category": "jewelry",
+      "text": "หลัก 4Cs ของเพชรคือสี ความสะอาด การเจียระไน และน้ำหนักกะรัต"
+    },
+    {
+      "category": "jewelry",
+      "text": "เพชรที่ปลูกในห้องปฏิบัติการเป็นเพชร ส่วนวัสดุเลียนแบบเช่นคิวบิกเซอร์โคเนียเป็นวัสดุอื่น"
+    },
+    {
+      "category": "jewelry",
+      "text": "ความแข็งโมส์บอกความทนต่อรอยขีดข่วน ไม่ใช่ความทนต่อการแตก"
+    },
+    {
+      "category": "jewelry",
+      "text": "เพชรมีความแข็ง 10 ตามสเกลโมส์ แต่สามารถบิ่นหรือแตกได้"
+    },
+    {
+      "category": "jewelry",
+      "text": "ทับทิมคือคอรันดัมสีแดง ส่วนแซปไฟร์คือคอรันดัมสีอื่น"
+    },
+    {
+      "category": "jewelry",
+      "text": "มรกตคือเบริลชนิดสีเขียว"
+    },
+    {
+      "category": "jewelry",
+      "text": "ไข่มุกเป็นอัญมณีอินทรีย์ที่เกิดจากสัตว์จำพวกมอลลัสก์"
+    },
+    {
+      "category": "jewelry",
+      "text": "เงินความบริสุทธิ์ 925 มีเงิน 92.5% โดยมวล"
+    },
+    {
+      "category": "jewelry",
+      "text": "Pt คือแพลทินัม ส่วน Pd คือแพลเลเดียม เป็นโลหะต่างชนิดกัน"
+    },
+    {
+      "category": "jewelry",
+      "text": "ทองขาวเป็นโลหะผสมทอง ไม่ใช่แพลทินัม"
+    },
+    {
+      "category": "jewelry",
+      "text": "การชุบทองเป็นชั้นผิว วัสดุด้านล่างไม่จำเป็นต้องเป็นทอง"
+    },
+    {
+      "category": "jewelry",
+      "text": "เงินอาจหมองคล้ำเมื่อทำปฏิกิริยากับสารที่มีกำมะถันในสิ่งแวดล้อม"
     }
   ],
   "fil": [
@@ -12842,6 +16394,102 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "units",
       "text": "Celsius patungong Fahrenheit: °F = (°C × 9/5) + 32."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ang gintong may fineness na 375 ay naglalaman ng 37.5% ginto batay sa masa."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ang gintong may fineness na 585 ay naglalaman ng 58.5% ginto batay sa masa."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ang gintong may fineness na 750 ay naglalaman ng 75% ginto batay sa masa."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ang gintong may fineness na 999 ay naglalaman ng 99.9% ginto batay sa masa."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ang natitirang 41.5% ng 585 gold ay mga sangkap ng haluang metal, hindi laging dumi."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ang 14K na ginto ay nominal na 14/24 ginto batay sa masa, halos 58.3%; ang fineness 585 ay 58.5%."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ang 18K gold ay naglalaman ng 75% ginto batay sa masa."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ang 24K ay halos purong ginto; maaaring bahagyang mas mababa sa 100% ang aktuwal na kadalisayan."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ang isang metric carat (ct) ng batong hiyas ay katumbas ng 0.2 gramo."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ang batong hiyas na 5 ct ay may masang 1 gramo."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ang karat ng ginto ay sukat ng kadalisayan, at ang carat ng hiyas ay sukat ng masa."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ang diyamante ay carbon na may natatanging kristal na estruktura."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ang 4Cs ng diyamante ay kulay, kalinawan, hiwa at bigat sa carat."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ang diyamanteng pinalago sa laboratoryo ay diyamante; ibang materyal ang imitasyong tulad ng cubic zirconia."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ang tigas sa Mohs scale ay paglaban sa gasgas, hindi paglaban sa pagkabasag."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ang diyamante ay may tigas na 10 sa Mohs scale, ngunit maaari itong matapyas o mabasag."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ang ruby ay pulang corundum; ang sapphire ay corundum ng ibang kulay."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ang esmeralda ay berdeng uri ng beryl."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ang perlas ay organikong hiyas na nabubuo sa mga mollusk."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ang pilak na may fineness 925 ay naglalaman ng 92.5% pilak batay sa masa."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ang Pt ay platinum at Pd ay palladium; dalawang magkaibang metal."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ang white gold ay haluang ginto, hindi platinum."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ang gold plating ay patong sa ibabaw; maaaring hindi ginto ang materyal sa ilalim."
+    },
+    {
+      "category": "jewelry",
+      "text": "Maaaring mangitim ang pilak dahil sa reaksyon sa mga sangkap na may sulfur sa kapaligiran."
     }
   ],
   "sw": [
@@ -13180,6 +16828,102 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "units",
       "text": "Selsiasi kuwa Farenhaiti: °F = (°C × 9/5) + 32."
+    },
+    {
+      "category": "jewelry",
+      "text": "Dhahabu yenye kiwango cha usafi 375 ina 37.5% ya dhahabu kwa masi."
+    },
+    {
+      "category": "jewelry",
+      "text": "Dhahabu yenye kiwango cha usafi 585 ina 58.5% ya dhahabu kwa masi."
+    },
+    {
+      "category": "jewelry",
+      "text": "Dhahabu yenye kiwango cha usafi 750 ina 75% ya dhahabu kwa masi."
+    },
+    {
+      "category": "jewelry",
+      "text": "Dhahabu yenye kiwango cha usafi 999 ina 99.9% ya dhahabu kwa masi."
+    },
+    {
+      "category": "jewelry",
+      "text": "Asilimia 41.5% iliyobaki katika dhahabu 585 ni vipengele vya aloi, si lazima uchafu."
+    },
+    {
+      "category": "jewelry",
+      "text": "Dhahabu 14K ina kwa jina sehemu 14/24 za dhahabu kwa masi, takriban 58.3%; usafi 585 unamaanisha 58.5%."
+    },
+    {
+      "category": "jewelry",
+      "text": "Dhahabu 18K ina 75% ya dhahabu kwa masi."
+    },
+    {
+      "category": "jewelry",
+      "text": "24K inaashiria dhahabu karibu safi; usafi halisi unaweza kuwa chini kidogo ya 100%."
+    },
+    {
+      "category": "jewelry",
+      "text": "Karati moja ya metriki (ct) ya vito ni sawa na gramu 0.2."
+    },
+    {
+      "category": "jewelry",
+      "text": "Kito cha 5 ct kina masi ya gramu 1."
+    },
+    {
+      "category": "jewelry",
+      "text": "Karati ya dhahabu hupima usafi, huku karati ya vito ikipima masi."
+    },
+    {
+      "category": "jewelry",
+      "text": "Almasi ni kaboni yenye muundo maalumu wa fuwele."
+    },
+    {
+      "category": "jewelry",
+      "text": "Vipengele vya almasi 4Cs ni rangi, uwazi, ukataji na uzito kwa karati."
+    },
+    {
+      "category": "jewelry",
+      "text": "Almasi zilizokuzwa maabara ni almasi; viigizo kama zirconia ya ujazo ni nyenzo tofauti."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ugumu wa Mohs hupima upinzani dhidi ya kukwaruzwa, si kuvunjika."
+    },
+    {
+      "category": "jewelry",
+      "text": "Almasi ina ugumu wa 10 kwenye kipimo cha Mohs, lakini inaweza kupasuka au kuvunjika."
+    },
+    {
+      "category": "jewelry",
+      "text": "Rubi ni korundamu nyekundu; yakuti ni korundamu ya rangi nyingine."
+    },
+    {
+      "category": "jewelry",
+      "text": "Zumaridi ni aina ya kijani ya berili."
+    },
+    {
+      "category": "jewelry",
+      "text": "Lulu ni vito vya asili vya kikaboni vinavyotengenezwa na moluska."
+    },
+    {
+      "category": "jewelry",
+      "text": "Fedha yenye kiwango cha usafi 925 ina 92.5% ya fedha kwa masi."
+    },
+    {
+      "category": "jewelry",
+      "text": "Pt inamaanisha platinamu na Pd paladiamu, metali mbili tofauti."
+    },
+    {
+      "category": "jewelry",
+      "text": "Dhahabu nyeupe ni aloi ya dhahabu, si platinamu."
+    },
+    {
+      "category": "jewelry",
+      "text": "Mpako wa dhahabu ni tabaka la uso; nyenzo iliyo chini si lazima iwe dhahabu."
+    },
+    {
+      "category": "jewelry",
+      "text": "Fedha inaweza kubadilika rangi kwa kugusana na dutu zenye salfa katika mazingira."
     }
   ],
   "sr": [
@@ -13518,6 +17262,102 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "units",
       "text": "Celzijus u Farenhajt: °F = (°C × 9/5) + 32."
+    },
+    {
+      "category": "jewelry",
+      "text": "Zlato finoće 375 sadrži 37,5% zlata po masi."
+    },
+    {
+      "category": "jewelry",
+      "text": "Zlato finoće 585 sadrži 58,5% zlata po masi."
+    },
+    {
+      "category": "jewelry",
+      "text": "Zlato finoće 750 sadrži 75% zlata po masi."
+    },
+    {
+      "category": "jewelry",
+      "text": "Zlato finoće 999 sadrži 99,9% zlata po masi."
+    },
+    {
+      "category": "jewelry",
+      "text": "Preostalih 41,5% zlata 585 čine legirajuće komponente, ne nužno nečistoće."
+    },
+    {
+      "category": "jewelry",
+      "text": "Zlato 14K nominalno sadrži 14/24 zlata po masi, oko 58,3%; finoća 585 znači 58,5%."
+    },
+    {
+      "category": "jewelry",
+      "text": "Zlato 18K sadrži 75% zlata po masi."
+    },
+    {
+      "category": "jewelry",
+      "text": "24K označava skoro čisto zlato; stvarna finoća može biti malo ispod 100%."
+    },
+    {
+      "category": "jewelry",
+      "text": "Jedan metrički karat (ct) dragog kamena iznosi 0,2 grama."
+    },
+    {
+      "category": "jewelry",
+      "text": "Dragi kamen od 5 ct ima masu 1 gram."
+    },
+    {
+      "category": "jewelry",
+      "text": "Karat zlata označava čistoću, a karat dragog kamena masu."
+    },
+    {
+      "category": "jewelry",
+      "text": "Dijamant je ugljenik posebne kristalne strukture."
+    },
+    {
+      "category": "jewelry",
+      "text": "Četiri osobine dijamanta 4Cs su boja, čistoća, brušenje i masa u karatima."
+    },
+    {
+      "category": "jewelry",
+      "text": "Laboratorijski dijamanti su dijamanti; imitacije poput kubnog cirkonijuma su drugi materijali."
+    },
+    {
+      "category": "jewelry",
+      "text": "Mohsova tvrdoća označava otpornost na grebanje, ne na lom."
+    },
+    {
+      "category": "jewelry",
+      "text": "Dijamant ima tvrdoću 10 po Mohsu, ali može da se okrnji ili slomi."
+    },
+    {
+      "category": "jewelry",
+      "text": "Rubin je crveni korund; safir je korund drugih boja."
+    },
+    {
+      "category": "jewelry",
+      "text": "Smaragd je zelena vrsta berila."
+    },
+    {
+      "category": "jewelry",
+      "text": "Biseri su organski dragulji koje stvaraju mekušci."
+    },
+    {
+      "category": "jewelry",
+      "text": "Srebro finoće 925 sadrži 92,5% srebra po masi."
+    },
+    {
+      "category": "jewelry",
+      "text": "Pt označava platinu, Pd paladijum; to su različiti metali."
+    },
+    {
+      "category": "jewelry",
+      "text": "Belo zlato je legura zlata, ne platina."
+    },
+    {
+      "category": "jewelry",
+      "text": "Pozlata je površinski sloj; materijal ispod ne mora biti zlato."
+    },
+    {
+      "category": "jewelry",
+      "text": "Srebro može potamneti reakcijom sa supstancama koje sadrže sumpor u okolini."
     }
   ]
 };
