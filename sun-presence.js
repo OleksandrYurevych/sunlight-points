@@ -134,10 +134,13 @@
 
 /* Language presentation: opt-in only for verified native language selects. */
 (()=>{'use strict';const s=document.currentScript;if(!s)return;const p=location.pathname.split('/').filter(Boolean),root=p[0],file=p[1]||'index.html';let selectors='',hide='';const subjects=new Set(["education.html","courses.html","mathematics.html","recode.html","physics.html","chemistry.html","biology.html","geography.html","astronomy.html","informatics.html","history.html","logic.html","anatomy.html","ecology.html","geometry.html","literature.html","music.html","art.html","technology.html","economics.html","psychology.html","philosophy.html","law.html","physical-education.html","health.html","drawing.html","geology.html","meteorology.html","archaeology.html","sociology.html","statistics.html","architecture.html","safety.html","genetics.html","microbiology.html","paleontology.html","neurobiology.html","oceanology.html","volcanology.html","botany.html","entomology.html","zoology.html","mycology.html"]);
-if(root==='light-of-the-sun'&&subjects.has(file)){selectors='select#lang,select#course-lang,select#language';if(file==='education.html')hide='#language-flag';}
+if(root==='light-of-the-sun'&&subjects.has(file)&&file!=='education.html'&&file!=='recode.html'){selectors='select#lang,select#course-lang,select#language';if(file==='education.html')hide='#language-flag';}
 else if(root==='charity-for-animals')selectors='select#language';
 else if(root==='sunlight-holidays')selectors='select#lang';
 else if(root==='sunlight-writers')selectors='select#audio-locale';
 else if(root==='sunlight-driving')selectors='select#sd-course-language';
-if(!selectors)return;const e=document.createElement('script');e.src=new URL('language-full-picker.js?v=4fca046',s.src).href;e.defer=true;e.dataset.selectors=selectors;if(hide)e.dataset.hide=hide;document.head.append(e);
+if(!selectors)return;const e=document.createElement('script');e.src=new URL('language-full-picker.js?v=4952f0a',s.src).href;e.defer=true;e.dataset.selectors=selectors;if(hide)e.dataset.hide=hide;document.head.append(e);
 })();
+
+/* Refresh controls: audited route adapters and guarded active sessions. */
+(()=>{'use strict';const s=document.currentScript;if(!s||document.querySelector('script[src*="project-refresh-state.js"]'))return;const e=document.createElement('script');e.src=new URL('project-refresh-state.js?v=2832431',s.src).href;e.defer=true;document.head.append(e)})();
