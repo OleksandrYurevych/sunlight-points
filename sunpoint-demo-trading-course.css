@@ -1,0 +1,47 @@
+/* Fourth academy course and guided demo-trading lessons. */
+#academySection .sl-academy-grid:has(>#sl-demo-trading-track){grid-template-columns:repeat(4,minmax(0,1fr))}
+#academySection .sl-academy-grid:has(>#sl-demo-trading-track)>#sl-currency-track{grid-column:auto}
+#academySection .sl-academy-grid>#sl-demo-trading-track{--spa-card-accent:#e0b5ff;--spa-card-rgb:177,111,232;--spa-card-symbol:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' fill='none' stroke='%23E0B5FF' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 4v24m10-24v24m10-24v24M3 9h6v9H3zM13 13h6v10h-6zM23 6h6v10h-6z'/%3E%3C/svg%3E")}
+#academySection #sl-demo-trading-track .sl-academy-actions{grid-template-columns:minmax(0,1fr);margin-top:auto}
+#academySection .dt-card-progress{font-size:13px;color:#dec1ff;font-weight:700}
+#academySection #sl-demo-trading-track .dt-card-risk{color:#dfc48e!important;font-size:12px}
+#academySection .dt-meter{width:100%;height:10px;accent-color:#a982ef;border-radius:8px;overflow:hidden}
+#academySection .dt-course{scroll-margin-top:20px;padding:clamp(12px,2vw,24px);background:linear-gradient(135deg,#211b31,#16151f);border:1px solid #6a528c;min-width:0;color:#f0e8fc;overflow-wrap:anywhere}
+#academySection .dt-head,#academySection .dt-summary{display:flex;flex-wrap:wrap;align-items:center;gap:12px;justify-content:space-between}
+#academySection .dt-title,#academySection .dt-lesson-title{color:#e4c9ff!important;text-shadow:0 0 14px #a97de44d;margin:0!important;font-size:clamp(19px,2vw,25px)}
+#academySection .dt-risk{font-size:14px;color:#f3d58e;margin:12px 0;line-height:1.5}
+#academySection .dt-summary{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;color:#e6cfff;background:#2a203b;border:1px solid #6d518d;padding:14px;border-radius:12px;margin-bottom:14px}
+#academySection .dt-summary .dt-meter{grid-column:1/-1;grid-row:2}
+#academySection .dt-percentage{grid-column:2;grid-row:1;font-size:18px;font-weight:800}
+#academySection .dt-storage{grid-column:1/-1;color:#c8b9df;font-size:12px}
+#academySection .dt-layout{display:grid;grid-template-columns:minmax(175px,1fr) minmax(0,2.6fr);gap:12px;align-items:start}
+#academySection .dt-nav,#academySection .dt-lesson{border:1px solid #56416f;border-radius:12px;background:#1a1726;padding:clamp(10px,1.8vw,18px);min-width:0}
+#academySection .dt-nav{display:grid;gap:8px}
+#academySection .dt-course button{font:inherit;cursor:pointer;min-width:0;min-height:44px;padding:10px 12px;border-radius:9px;border:1px solid #7c5ba9;background:#2b203e;color:#f4e9ff;overflow-wrap:anywhere;white-space:normal}
+#academySection .dt-nav-button{text-align:start;font-size:13px}
+#academySection .dt-nav-button[aria-current=step]{border-color:#dab5ff!important;background:#4a3268!important;color:#fff!important;font-weight:700}
+#academySection .dt-nav-button.dt-done{color:#9ceac7}
+#academySection .dt-course button:disabled{opacity:.62;cursor:not-allowed}
+#academySection .dt-course button:focus-visible{outline:2px solid #e9d5ff;outline-offset:2px}
+#academySection .dt-lesson{display:grid;gap:14px}
+#academySection .dt-lesson :is(.dt-theory,.dt-practice,.dt-check,.dt-complete){padding:clamp(12px,2vw,18px);border-radius:10px;background:#211b31;border-inline-start:3px solid #b58cef;display:grid;gap:8px}
+#academySection .dt-lesson .dt-practice{border-inline-start-color:#e8c775;background:#292332}
+#academySection .dt-lesson .dt-check{border-inline-start-color:#c5a4ff}
+#academySection .dt-lesson .dt-complete{border-inline-start-color:#82d9b0;background:#193129;color:#baf2d6}
+#academySection .dt-lesson h5{font-size:15px;color:#dfc1ff;margin:0!important}
+#academySection .dt-lesson .dt-practice h5{color:#f5d996}
+#academySection .dt-lesson p{font-size:15px;line-height:1.72;margin:0;color:#e8e1f5}
+#academySection .dt-question{font-weight:650;color:#ead3ff!important}
+#academySection .dt-choices{display:grid;gap:8px}
+#academySection .dt-choice{text-align:start}
+#academySection .dt-choice[data-result=correct]{border-color:#78d6ad!important;background:#19382d!important;color:#acedd0!important}
+#academySection .dt-choice[data-result=wrong]{border-color:#f39ba6!important;background:#442531!important;color:#ffd3da!important}
+#academySection .dt-feedback:empty{display:none}
+#academySection .dt-feedback[data-result=correct]{color:#a6eacb}
+#academySection .dt-feedback[data-result=wrong]{color:#ffd1d9}
+#academySection .dt-controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+#academySection .dt-course .dt-primary{background:#69459f;border-color:#c5a2f5;color:white;font-weight:700}
+@media(max-width:1150px){#academySection .sl-academy-grid:has(>#sl-demo-trading-track){grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){#academySection .dt-layout{grid-template-columns:minmax(0,1fr)}#academySection .dt-nav{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:540px){#academySection .sl-academy-grid:has(>#sl-demo-trading-track){grid-template-columns:minmax(0,1fr)}#academySection .dt-nav{grid-template-columns:minmax(0,1fr)}}
+@media(hover:hover){#academySection .dt-course button:not(:disabled):hover{border-color:#dfbaff;background:#493466}}
