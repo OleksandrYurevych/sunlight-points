@@ -401,6 +401,406 @@
     "Finality": [
       "Finalidade",
       "A finalidade descreve quão firmemente uma rede considera uma transação liquidada. Alguns protocolos oferecem finalidade probabilística e outros finalização explícita sob determinadas premissas."
+    ],
+    "Mempool": [
+      "Mempool",
+      "A mempool é a coleção de transações pendentes de um nó que aguardam inclusão. Os nós podem ter conjuntos diferentes de transações pendentes e a inclusão não é garantida."
+    ],
+    "Gas": [
+      "Gas",
+      "Gas mede o uso de recursos computacionais em redes como Ethereum. O gas utilizado multiplicado pelo preço efetivo do gas determina uma componente da taxa; operações complexas frequentemente exigem mais gas."
+    ],
+    "Smart contract": [
+      "Contrato inteligente",
+      "Um contrato inteligente é código executado pela rede que modifica o estado segundo regras definidas. Um contrato de custódia condicional pode libertar fundos quando as condições codificadas forem cumpridas, mas ainda pode haver falhas ou dados errados."
+    ],
+    "Layer 1": [
+      "Camada 1 (Layer 1)",
+      "A camada 1 é a blockchain de base cujo próprio consenso liquida as transações. Bitcoin e Ethereum são exemplos; a segurança e a capacidade diferem."
+    ],
+    "Layer 2": [
+      "Camada 2 (Layer 2)",
+      "Sistemas de camada 2 processam atividade fora da camada de execução de base e usam L1 para aspetos de liquidação ou segurança. Os modelos têm diferentes premissas de levantamento e confiança."
+    ],
+    "Fork": [
+      "Bifurcação (fork)",
+      "Uma bifurcação é uma divergência no histórico da blockchain ou nas regras do protocolo. Um hard fork pode criar regras incompatíveis; nem sempre cria uma moeda separada e duradoura."
+    ],
+    "Bridge": [
+      "Ponte entre redes",
+      "Uma ponte transfere mensagens ou representações de ativos entre redes. Pode bloquear ativos numa rede e emitir representações noutra; falhas podem causar perdas."
+    ],
+    "Oracle": [
+      "Oráculo",
+      "Um oráculo fornece dados a uma aplicação de blockchain, como um preço externo. Se um contrato de empréstimo recebe um preço incorreto, as decisões podem também ser incorretas."
+    ],
+    "DeFi": [
+      "Finanças descentralizadas (DeFi)",
+      "DeFi refere-se a aplicações financeiras construídas sobre protocolos de blockchain, frequentemente acedidas diretamente através de carteiras. Persistem riscos de código, governação, liquidez e oráculos."
+    ],
+    "CEX": [
+      "Corretora centralizada (CEX)",
+      "Uma CEX é uma plataforma operada por uma organização central, frequentemente detentora de ativos dos clientes. Os saldos podem ser registos internos e não detenções diretas na blockchain."
+    ],
+    "DEX": [
+      "Corretora descentralizada (DEX)",
+      "Uma DEX executa trocas por protocolos de blockchain, normalmente através de carteiras de utilizadores. Algumas usam pools de liquidez, outras livros de ordens; os riscos dos contratos inteligentes permanecem."
+    ],
+    "AMM": [
+      "Criador de mercado automatizado (AMM)",
+      "Um AMM usa uma regra para cotar trocas a partir de ativos agrupados. Um modelo comum usa x×y=k; comprar um ativo altera a proporção e, portanto, o preço cotado."
+    ],
+    "Liquidity pool": [
+      "Pool de liquidez",
+      "Um pool detém ativos disponíveis para trocas ou outras operações do protocolo. O seu tamanho e composição afetam cotações, taxas e a exposição dos fornecedores."
+    ],
+    "Liquidity provider (LP)": [
+      "Fornecedor de liquidez (LP)",
+      "Um LP compromete ativos num mercado ou pool conforme as suas regras. Podem acumular-se taxas, mas alterações dos preços dos ativos e falhas contratuais podem gerar perdas."
+    ],
+    "Impermanent loss": [
+      "Perda impermanente",
+      "A perda impermanente compara a posição do fornecedor de um AMM com a simples detenção dos ativos depositados após mudanças nos preços relativos. Comissões podem compensá-la, mas levantar os ativos pode concretizar a perda."
+    ],
+    "Staking": [
+      "Staking",
+      "O staking do protocolo compromete ativos para apoiar o consenso da rede, podendo gerar recompensas. Bloqueios, penalizações e perdas de preço podem superar as recompensas; produtos de corretoras podem funcionar de forma diferente."
+    ],
+    "Yield farming": [
+      "Cultivo de rendimento (yield farming)",
+      "O yield farming usa posições DeFi para procurar taxas, juros ou tokens de incentivo. Os rendimentos anunciados podem mudar rapidamente e não constituem lucros garantidos."
+    ],
+    "APR": [
+      "Taxa percentual anual (APR)",
+      "A APR anualiza uma taxa sem pressupor reinvestimento no exemplo simples. A 12% de juros simples anuais, 100 rendem 12 num ano antes de taxas; divulgações de crédito podem incluir comissões."
+    ],
+    "APY": [
+      "Rendimento percentual anual composto (APY)",
+      "O APY expressa o crescimento anual com capitalização sob premissas declaradas. Um rendimento constante de 1% ao mês reinvestido resulta em cerca de 12,68% ao ano; os resultados reais podem diferir."
+    ],
+    "TVL": [
+      "Valor total bloqueado (TVL)",
+      "O TVL estima o valor atual dos ativos depositados num protocolo. Pode subir apenas porque os preços dos tokens aumentam; os métodos de cálculo diferem."
+    ],
+    "DAO": [
+      "Organização autónoma descentralizada (DAO)",
+      "Uma DAO coordena decisões através de mecanismos de governação acordados, frequentemente contratos e votações. O poder de voto pode ser concentrado; a descentralização varia consoante o modelo."
+    ],
+    "NFT": [
+      "Token não fungível (NFT)",
+      "Um NFT é um token distinguido por um identificador, em vez de unidades intercambiáveis. Deter um NFT associado a arte não concede automaticamente direitos de autor."
+    ],
+    "Wallet": [
+      "Carteira digital",
+      "Uma carteira gere credenciais ou interfaces para autorizar transações. Os ativos estão registados no registo da rede, não armazenados fisicamente dentro da aplicação da carteira."
+    ],
+    "Public address": [
+      "Endereço público",
+      "Um endereço identifica um destino ou conta na rede. Um endereço compatível com uma cadeia pode não ser seguro noutra; confirme a rede e o destinatário."
+    ],
+    "Private key": [
+      "Chave privada",
+      "Uma chave privada autoriza assinaturas que controlam ativos ou contas. Quem a obtiver pode ganhar controlo; não deve ser partilhada com equipas de suporte nem introduzida em sites desconhecidos."
+    ],
+    "Seed phrase": [
+      "Frase de recuperação (seed phrase)",
+      "Uma frase de recuperação pode regenerar as chaves de uma carteira segundo as regras de derivação. Quem a possuir pode restaurar a carteira; nunca a divulgue em mensagens, capturas de ecrã ou aulas em vídeo."
+    ],
+    "Custodial wallet": [
+      "Carteira sob custódia",
+      "Um custodiante controla as chaves ou o acesso a ativos em nome do utilizador. Recuperar a conta pode ser mais fácil, mas o acesso depende da solvência e políticas do fornecedor."
+    ],
+    "Self-custody": [
+      "Autocustódia",
+      "A autocustódia significa que o utilizador controla as credenciais de assinatura. Perder os dados de recuperação ou assinar uma transação maliciosa pode eliminar permanentemente o acesso aos ativos."
+    ],
+    "Hot wallet": [
+      "Carteira quente",
+      "Uma carteira quente usa credenciais de assinatura num ambiente ligado à Internet. Pode ser prática, mas está exposta a software malicioso e phishing."
+    ],
+    "Cold wallet": [
+      "Carteira fria",
+      "O armazenamento frio mantém as credenciais de assinatura offline. Reduz alguns riscos online, mas ainda pode haver perda física, cópias de segurança inadequadas e autorizações maliciosas."
+    ],
+    "2FA": [
+      "Autenticação de dois fatores (2FA)",
+      "A 2FA exige dois fatores de autenticação distintos, como uma palavra-passe e uma chave física. Ajuda a proteger contas, mas não pode desfazer uma transação assinada com uma chave roubada."
+    ],
+    "Phishing": [
+      "Phishing",
+      "O phishing imita serviços de confiança para roubar credenciais ou autorizações. Uma mensagem falsa de suporte que pede a frase de recuperação é um sinal de alerta, independentemente da marca utilizada."
+    ],
+    "Rug pull": [
+      "Fraude de saída (rug pull)",
+      "Um rug pull é a saída fraudulenta de um projeto, na qual os operadores retiram ou abandonam o valor prometido. Um site bem feito ou uma auditoria não elimina este risco."
+    ],
+    "Pump and dump": [
+      "Manipulação pump and dump",
+      "Um esquema pump and dump promove artificialmente um ativo antes de pessoas ligadas ao esquema venderem aproveitando a procura. Compradores tardios podem perder quando a procura colapsa; a manipulação coordenada pode ser ilegal."
+    ],
+    "FOMO": [
+      "Medo de perder uma oportunidade (FOMO)",
+      "O FOMO é a pressão para agir porque outras pessoas parecem ganhar dinheiro. Uma subida rápida de preço pode causar urgência sem fornecer provas de valor futuro."
+    ],
+    "FUD": [
+      "Medo, incerteza e dúvida (FUD)",
+      "FUD descreve medo, incerteza e dúvida nas discussões de mercado. Notícias negativas podem ser verdadeiras ou enganosas; a designação não permite distingui-las."
+    ],
+    "Token approval": [
+      "Autorização de tokens",
+      "Uma autorização pode permitir a um contrato gastar tokens até um limite. Uma autorização ilimitada pode expor saldos futuros a abusos por quem recebeu a permissão."
+    ],
+    "Smart-contract audit": [
+      "Auditoria de contratos inteligentes",
+      "Uma auditoria analisa código para encontrar defeitos e problemas de segurança dentro de um âmbito. Mesmo concluída, não garante que um contrato seja seguro ou que um token mantenha valor."
+    ],
+    "SunPoints (SP)": [
+      "SunPoints (SP)",
+      "SunPoints são recompensas educativas virtuais internas, não moeda com curso legal nem criptomoeda de blockchain. Um saldo de prática não é um saldo bancário ou promessa de resgate em dinheiro real."
+    ],
+    "ELcoin": [
+      "ELcoin",
+      "ELcoin é a unidade de conversão virtual interna do projeto. Ilustra conversões entre ativos educativos segundo as regras do projeto, não uma criptomoeda negociada publicamente."
+    ],
+    "VIP minutes (MV)": [
+      "Minutos VIP (MV)",
+      "MV representa unidades virtuais de tempo VIP no projeto. Por exemplo, 60 minutos equivalem a uma hora de tempo, não a 60 unidades monetárias."
+    ],
+    "Virtual market": [
+      "Mercado virtual",
+      "Um mercado interno ilustra trocas, ordens e formação de preços com ativos virtuais. Aulas gerais sobre produtos financeiros reais não significam que esses produtos estão disponíveis aqui."
+    ],
+    "Bank deposit": [
+      "Depósito bancário",
+      "Um depósito é dinheiro colocado num banco segundo condições acordadas. Um depósito a prazo pode restringir levantamentos antecipados; juros e proteção dependem do contrato e da jurisdição."
+    ],
+    "Current account": [
+      "Conta à ordem (conta corrente)",
+      "Uma conta à ordem é usada para pagamentos e recebimentos diários. Pode receber o salário e pagar a renda; o saldo não precisa de render juros."
+    ],
+    "Credit limit": [
+      "Limite de crédito",
+      "O limite de crédito é o máximo de empréstimo autorizado num contrato. Com limite de 500 e 200 em dívida, restam normalmente 300, sujeitos a bloqueios e taxas."
+    ],
+    "Grace period": [
+      "Período de carência",
+      "Um período de carência pode permitir reembolso sem juros se as condições forem cumpridas. Falhar um pagamento obrigatório pode desencadear juros; levantamentos em numerário podem estar excluídos."
+    ],
+    "Overdraft": [
+      "Descoberto bancário",
+      "Um descoberto permite gastar além do saldo próprio dentro dos limites acordados. Gastar 120 com 100 disponíveis utiliza 20 de descoberto antes de taxas."
+    ],
+    "Mortgage": [
+      "Empréstimo hipotecário",
+      "Um empréstimo hipotecário é garantido por um imóvel. O mutuário pode perder a propriedade por execução se não cumprir as obrigações de pagamento; os procedimentos dependem da lei local."
+    ],
+    "Amortization schedule": [
+      "Plano de amortização",
+      "Um plano de amortização mostra como os pagamentos reduzem o principal e cobrem juros. Uma prestação de 100 que inclui 30 de juros reduz o principal em 70, sem contar taxas."
+    ],
+    "Refinancing": [
+      "Refinanciamento",
+      "O refinanciamento substitui uma dívida existente por novo financiamento. Uma taxa menor pode reduzir juros, mas um prazo maior ou custos de contratação podem aumentar o custo total."
+    ],
+    "Fixed interest rate": [
+      "Taxa de juro fixa",
+      "Uma taxa fixa permanece inalterada durante o período estipulado no contrato. Um empréstimo a 6% fixos durante três anos não acompanha automaticamente as mudanças das taxas de mercado nesse período."
+    ],
+    "Variable interest rate": [
+      "Taxa de juro variável",
+      "Uma taxa variável ajusta-se a um índice ou regra contratual. Um índice de 3% mais uma margem de 2% resulta em 5%; a subida do índice pode aumentar pagamentos."
+    ],
+    "Credit history": [
+      "Histórico de crédito",
+      "O histórico de crédito regista informações de empréstimos e pagamentos anteriores. Pagamentos atempados e atrasos podem influenciar a avaliação do credor segundo as suas regras."
+    ],
+    "Default": [
+      "Incumprimento (default)",
+      "O incumprimento significa não satisfazer uma obrigação de dívida nos termos acordados. Falhar um pagamento devido de uma obrigação pode constituir incumprimento; as consequências legais variam."
+    ],
+    "Deposit insurance": [
+      "Garantia de depósitos",
+      "Sistemas de proteção de depósitos podem reembolsar depósitos elegíveis até um limite legal se um banco abrangido falir. Normalmente não cobrem perdas de mercado em ações ou criptomoedas."
+    ],
+    "KYC": [
+      "Conheça o seu cliente (KYC)",
+      "Os procedimentos KYC verificam a identidade e, por vezes, a finalidade de uma conta. Um fornecedor regulado pode pedir identificação; nunca envie documentos a contactos não verificados."
+    ],
+    "AML": [
+      "Prevenção do branqueamento de capitais (AML)",
+      "AML abrange controlos destinados a detetar e prevenir o branqueamento de fundos ilícitos. Um banco pode analisar transferências invulgares ou solicitar provas da sua origem segundo as regras aplicáveis."
+    ],
+    "GDP": [
+      "Produto interno bruto (PIB)",
+      "O PIB mede o valor dos bens e serviços finais produzidos numa economia durante um período. Mede produção, não todos os aspetos do nível de vida."
+    ],
+    "Nominal GDP": [
+      "PIB nominal",
+      "O PIB nominal utiliza preços correntes. Se a produção permanece igual mas os preços sobem 10%, o PIB nominal pode subir 10% sem maior produção física."
+    ],
+    "Real GDP": [
+      "PIB real",
+      "O PIB real ajusta a medida da produção às variações de preços. Se a produção aumenta 3% após retirar os efeitos dos preços, o crescimento do PIB real é cerca de 3%."
+    ],
+    "Consumer price index (CPI)": [
+      "Índice de preços no consumidor (IPC)",
+      "O IPC acompanha mudanças no preço de um cabaz representativo de consumo. Uma subida de 100 para 105 significa um aumento de 5% nesse índice, não necessariamente nos custos de cada família."
+    ],
+    "Producer price index (PPI)": [
+      "Índice de preços ao produtor (IPP)",
+      "O IPP mede as variações de preços recebidos pelos produtores segundo uma metodologia estatística. Subidas de preços nas fábricas podem afetar mais tarde o consumidor, mas a transmissão não é automática."
+    ],
+    "Recession": [
+      "Recessão",
+      "Uma recessão é uma queda significativa e ampla da atividade económica durante um período. Dois trimestres de descida do PIB real são uma simplificação comum, não uma definição oficial universal."
+    ],
+    "Stagflation": [
+      "Estagflação",
+      "A estagflação combina atividade económica fraca com inflação elevada. Os preços podem subir enquanto a produção estagna e as condições de emprego pioram."
+    ],
+    "Disinflation": [
+      "Desinflação",
+      "A desinflação significa queda da taxa de inflação, embora os preços possam continuar a subir. Passar de 8% para 3% de inflação é crescimento mais lento dos preços, não queda dos preços."
+    ],
+    "Central bank": [
+      "Banco central",
+      "Um banco central gere funções monetárias, como taxas diretoras e infraestrutura de liquidação. O seu mandato pode incluir estabilidade de preços; não é um banco comercial comum."
+    ],
+    "Policy rate": [
+      "Taxa diretora",
+      "Uma taxa diretora é um instrumento de taxa de juro do banco central. Aumentá-la pode apertar as condições de financiamento, mas as taxas de crédito ao público não têm necessariamente de mudar pelo mesmo montante."
+    ],
+    "Monetary policy": [
+      "Política monetária",
+      "A política monetária usa instrumentos do banco central para influenciar o financiamento e a economia. Mudanças nas taxas podem afetar crédito, procura e inflação com atrasos."
+    ],
+    "Fiscal policy": [
+      "Política orçamental",
+      "A política orçamental diz respeito à despesa pública e à tributação. Aumentar investimento público pode afetar a procura; o financiamento e os efeitos de longo prazo também importam."
+    ],
+    "Budget deficit": [
+      "Défice orçamental",
+      "Um défice público surge quando as despesas superam as receitas num período. Despesa de 120 e receita de 100 dão défice de 20, distinto da dívida total."
+    ],
+    "Public debt": [
+      "Dívida pública",
+      "A dívida pública é o montante de empréstimos ainda em dívida das entidades públicas segundo a definição adotada. É um stock de obrigações, enquanto o défice orçamental é um fluxo no tempo."
+    ],
+    "Quantitative easing (QE)": [
+      "Flexibilização quantitativa (QE)",
+      "O QE geralmente envolve compras de ativos pelo banco central para aliviar condições financeiras. Essas compras podem reduzir rendimentos a longo prazo, mas o impacto económico varia."
+    ],
+    "Currency depreciation": [
+      "Depreciação cambial",
+      "A depreciação é uma queda do valor de câmbio de uma moeda em relação a outra. Se um A compra 0,8 B em vez de 1 B, A depreciou 20% face a B."
+    ],
+    "Trade balance": [
+      "Balança comercial",
+      "A balança comercial é a diferença entre exportações e importações segundo uma medida definida. Exportações de 80 e importações de 100 produzem défice de 20."
+    ],
+    "Stock": [
+      "Ação",
+      "Uma ação representa uma participação na propriedade de uma empresa. O titular pode receber dividendos ou direitos de voto conforme os termos da ação, mas o preço e pagamentos são incertos."
+    ],
+    "Bond": [
+      "Obrigação",
+      "Uma obrigação é um título de dívida com condições de pagamento especificadas. Uma obrigação de valor nominal 1.000 que paga 5% por ano promete 50 anuais segundo os seus termos, sujeita ao risco de incumprimento do emitente."
+    ],
+    "Coupon": [
+      "Cupão",
+      "Um cupão é um pagamento de juros previsto nos termos de uma obrigação. Um cupão anual fixo de 4% sobre valor nominal de 1.000 é 40 por ano, independentemente do preço de mercado."
+    ],
+    "Maturity": [
+      "Maturidade (vencimento)",
+      "A maturidade é a data final programada de um instrumento de dívida. Numa obrigação de cinco anos, o principal geralmente vence nessa data, salvo alteração dos termos ou incumprimento."
+    ],
+    "Face value": [
+      "Valor nominal",
+      "O valor nominal é o principal declarado de um título de dívida. Uma obrigação com nominal de 100 pode ser negociada a 95 ou 105, enquanto o principal contratual continua a ser 100."
+    ],
+    "Yield to maturity (YTM)": [
+      "Rendimento até à maturidade (YTM)",
+      "O YTM é a taxa de desconto que iguala o preço da obrigação aos fluxos de caixa remanescentes prometidos. É uma estimativa sob premissas, não um retorno realizado garantido."
+    ],
+    "Modified duration": [
+      "Duração modificada",
+      "A duração modificada estima a sensibilidade do preço da obrigação à taxa de rendimento. Uma duração de 4 implica uma queda aproximada de 4% se o rendimento aumentar um ponto percentual, mantendo-se o restante constante."
+    ],
+    "Dividend": [
+      "Dividendo",
+      "Um dividendo distribui valor aos acionistas quando declarado segundo as regras da empresa. Um dividendo de 2 por ação sobre 10 ações dá 20 antes de impostos; os pagamentos futuros podem mudar."
+    ],
+    "Dividend yield": [
+      "Rendimento de dividendos",
+      "O rendimento de dividendos compara dividendos anuais por ação com o seu preço atual. Dividendos de 3 para um preço de 60 implicam 5%; um rendimento elevado pode refletir a queda de preços."
+    ],
+    "ETF": [
+      "Fundo negociado em bolsa (ETF)",
+      "Um ETF agrupa ativos e possui participações negociadas em bolsa. Pode seguir um índice ou utilizar uma estratégia ativa; comissões, preços de mercado e riscos subjacentes diferem."
+    ],
+    "Mutual fund": [
+      "Fundo de investimento coletivo",
+      "Um fundo reúne dinheiro dos investidores numa carteira gerida segundo as regras do fundo. Os investidores detêm unidades de participação, não a propriedade direta de cada título subjacente."
+    ],
+    "Index fund": [
+      "Fundo de índice",
+      "Um fundo de índice procura reproduzir a performance de uma referência antes de custos. Erros de seguimento e comissões podem fazer o resultado divergir do índice."
+    ],
+    "Expense ratio": [
+      "Rácio de despesas",
+      "O rácio de despesas relaciona os custos operacionais anuais de um fundo com os seus ativos. Um rácio de 0,5% equivale a cerca de 5 anuais por 1.000 de ativos médios, excluindo outros custos."
+    ],
+    "NAV": [
+      "Valor líquido por participação (NAV)",
+      "O NAV por participação de um fundo é igual aos ativos menos passivos, divididos pelas unidades em circulação. Ativos líquidos de 1.000 divididos por 100 unidades dão NAV de 10."
+    ],
+    "IPO": [
+      "Oferta pública inicial (IPO)",
+      "Uma IPO é a primeira oferta pública de ações de uma empresa. O preço da oferta não garante o preço de mercado após o início da negociação."
+    ],
+    "Stock split": [
+      "Desdobramento de ações",
+      "Um desdobramento altera o número de ações e ajusta proporcionalmente o preço de referência. Num desdobramento de 2 por 1, 10 ações a 100 tornam-se 20 a cerca de 50 antes das variações de mercado."
+    ],
+    "Share buyback": [
+      "Recompra de ações",
+      "Uma recompra ocorre quando a empresa adquire as próprias ações. O número em circulação pode diminuir, mas o efeito no valor para os acionistas depende do preço e do financiamento."
+    ],
+    "Commodity": [
+      "Matéria-prima (commodity)",
+      "Uma commodity é um bem físico amplamente padronizado, como trigo ou cobre. Os preços dependem da oferta, procura, reservas e condições de entrega."
+    ],
+    "REIT": [
+      "Fundo imobiliário (REIT)",
+      "Um REIT é uma entidade que investe em imóveis ou financiamento relacionado conforme as regras da jurisdição. As suas ações podem oscilar mesmo quando possui bens físicos."
+    ],
+    "Option": [
+      "Opção",
+      "Uma opção concede ao comprador o direito contratual, não a obrigação, de negociar em condições específicas. O comprador paga um prémio; os vendedores podem enfrentar perdas substanciais."
+    ],
+    "Call option": [
+      "Opção de compra (call)",
+      "Uma call dá o direito de comprar um ativo subjacente pelo preço de exercício indicado segundo o contrato. Um exercício de 100 e preço do subjacente de 120 no vencimento dão valor intrínseco de 20 antes do prémio."
+    ],
+    "Put option": [
+      "Opção de venda (put)",
+      "Uma put dá o direito de vender um ativo subjacente por um preço de exercício definido. Um exercício de 100 e preço do subjacente de 80 no vencimento dão valor intrínseco de 20 antes do prémio."
+    ],
+    "Strike price": [
+      "Preço de exercício",
+      "O preço de exercício é o preço contratual usado para exercer uma opção ou calcular a liquidação. É distinto do prémio pago pela própria opção."
+    ],
+    "Balance sheet": [
+      "Balanço patrimonial",
+      "Um balanço mostra ativos, passivos e capital próprio numa data específica. Ativos de 100 e passivos de 60 implicam capital próprio de 40."
+    ],
+    "Income statement": [
+      "Demonstração de resultados",
+      "Uma demonstração de resultados resume receitas e despesas reconhecidas num período. Receita de 300 menos despesas reconhecidas de 250 resulta em lucro de 50."
+    ],
+    "Revenue": [
+      "Receita",
+      "A receita é o rendimento das atividades normais antes das despesas relacionadas. Vender dez bens por 20 cada gera 200 de receita, não 200 de lucro."
     ]
   }
 }
