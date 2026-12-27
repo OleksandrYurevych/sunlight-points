@@ -1,0 +1,291 @@
+/* Sun Finance Academy reading cues — presentation only. No course data, translations,
+   forms, grades, calculations, storage, or runtime event handlers are changed.
+   Icons use decorative generated content with empty accessible alternative text. */
+#sm-course, #sl-finance-material, #sl-demo-trading-course, #sm-expanded-analysis, #sf-finance-practice {
+ --sfr-concept:#c7a5ff; --sfr-example:#68d6aa;
+ --sfr-calculation:#91c9fa; --sfr-attention:#ffd77c;
+ --sfr-risk:#ffb99c; --sfr-check:#83e2b5; --sfr-summary:#d8bcff;
+}
+#sm-course :is(.spa-course-body,.sm-course-card:not(.spa-course-enhanced)) > p,
+#sl-demo-trading-course :is(.dt-theory,.dt-practice,.dt-check,.dt-complete) > p,
+#sl-finance-material #academy-terms details[open] > p,
+#sf-finance-practice .sf-practice-definition {line-height:1.7;overflow-wrap:anywhere;}
+#sm-course :is(.spa-course-body,.sm-course-card:not(.spa-course-enhanced)) > h4 + p:not(.sm-course-example),
+#sl-finance-material #academy-terms details[open] > p[lang],
+#sf-finance-practice .sf-practice-definition {--sfr-cue:var(--sfr-concept);--sfr-tint:rgba(163,129,232,.085);}
+#sm-course .sm-course-example {--sfr-cue:var(--sfr-example);--sfr-tint:rgba(68,191,162,.08);}
+#sl-finance-material #academy-terms details[open]:is(
+ [data-sl-finance-detail="Risk"],
+ [data-sl-finance-detail="Leverage"],
+ [data-sl-finance-detail="Liquidation"],
+ [data-sl-finance-detail="Counterparty risk"],
+ [data-sl-finance-detail="Credit risk"],
+ [data-sl-finance-detail="Market risk"],
+ [data-sl-finance-detail="Liquidity risk"],
+ [data-sl-finance-detail="Operational risk"],
+ [data-sl-finance-detail="Concentration risk"],
+ [data-sl-finance-detail="Phishing"],
+ [data-sl-finance-detail="Rug pull"],
+ [data-sl-finance-detail="Pump and dump"],
+ [data-sl-finance-detail="Private key"],
+ [data-sl-finance-detail="Seed phrase"],
+ [data-sl-finance-detail="Token approval"],
+ [data-sl-finance-detail="Recovery scam"],
+ [data-sl-finance-detail="Address poisoning"],
+ [data-sl-finance-detail="Social engineering"],
+ [data-sl-finance-detail="Margin call"],
+ [data-sl-finance-detail="Loss aversion"],
+ [data-sl-finance-detail="Confirmation bias"],
+ [data-sl-finance-detail="Sunk cost fallacy"],
+ [data-sl-finance-detail="Ponzi scheme"],
+ [data-sl-finance-detail="Wash trading"]
+ ) > p[lang] {--sfr-cue:var(--sfr-risk);--sfr-tint:rgba(218,137,104,.075);}
+#sl-finance-material #academy-terms details[open]:is(
+ [data-sl-finance-detail="ROI"],
+ [data-sl-finance-detail="Real return"],
+ [data-sl-finance-detail="Compound interest"],
+ [data-sl-finance-detail="Risk/reward ratio"],
+ [data-sl-finance-detail="Drawdown"],
+ [data-sl-finance-detail="Position size"],
+ [data-sl-finance-detail="Exchange rate"],
+ [data-sl-finance-detail="Market capitalization"],
+ [data-sl-finance-detail="FDV"],
+ [data-sl-finance-detail="Sharpe ratio"],
+ [data-sl-finance-detail="Beta"],
+ [data-sl-finance-detail="VWAP"],
+ [data-sl-finance-detail="Average true range (ATR)"],
+ [data-sl-finance-detail="Loan-to-value (LTV)"],
+ [data-sl-finance-detail="Earnings per share (EPS)"],
+ [data-sl-finance-detail="Price-to-earnings (P/E)"],
+ [data-sl-finance-detail="Price-to-book (P/B)"],
+ [data-sl-finance-detail="Price-to-sales (P/S)"],
+ [data-sl-finance-detail="Enterprise value (EV)"],
+ [data-sl-finance-detail="EV/EBITDA"],
+ [data-sl-finance-detail="Return on equity (ROE)"],
+ [data-sl-finance-detail="Return on assets (ROA)"],
+ [data-sl-finance-detail="Discounted cash flow (DCF)"],
+ [data-sl-finance-detail="Net present value (NPV)"],
+ [data-sl-finance-detail="Internal rate of return (IRR)"],
+ [data-sl-finance-detail="Break-even point"],
+ [data-sl-finance-detail="Gross margin"],
+ [data-sl-finance-detail="Net margin"],
+ [data-sl-finance-detail="Current ratio"],
+ [data-sl-finance-detail="Quick ratio"],
+ [data-sl-finance-detail="Debt-to-equity"],
+ [data-sl-finance-detail="Interest coverage"],
+ [data-sl-finance-detail="APR"],
+ [data-sl-finance-detail="APY"],
+ [data-sl-finance-detail="NAV"],
+ [data-sl-finance-detail="Savings rate"],
+ [data-sl-finance-detail="Contribution margin"],
+ [data-sl-finance-detail="Markup"],
+ [data-sl-finance-detail="Burn rate"],
+ [data-sl-finance-detail="Cash runway"]
+ ) > p[lang] {--sfr-cue:var(--sfr-calculation);--sfr-tint:rgba(112,170,224,.075);}
+#sm-course :is(.spa-course-body,.sm-course-card:not(.spa-course-enhanced)) > h4 + p:not(.sm-course-example),
+#sl-finance-material #academy-terms details[open] > p[lang],
+#sf-finance-practice .sf-practice-definition,
+#sm-course .sm-course-example {
+ box-sizing:border-box;max-width:100%;min-width:0;border-inline-start:3px solid var(--sfr-cue);
+ border-radius:7px;padding:.58em .75em;background-color:var(--sfr-tint);
+}
+#sl-demo-trading-course .dt-theory > h5 {color:var(--sfr-concept);}
+#sl-demo-trading-course .dt-practice > h5 {color:var(--sfr-example);}
+#sl-demo-trading-course .dt-check > h5,#sf-finance-practice .sf-practice-prompt {color:var(--sfr-check);}
+#sl-demo-trading-course .dt-risk,#sm-expanded-analysis .sma-warning {color:#ffe0a1;}
+#sm-expanded-analysis .sma-guide > h4,#sf-finance-practice .sf-practice-result-title {color:var(--sfr-summary);}
+#sm-course .sm-course-calc:has(.sm-course-fields) > summary {color:var(--sfr-calculation);}
+#sm-course .sm-course-calc:has(.sm-psych-check) > summary {color:var(--sfr-check);}
+/* Older browsers without generated-content alternative text retain colour cues and readable text. */
+@supports (content: "💡" / "") {
+#sm-course :is(.spa-course-body,.sm-course-card:not(.spa-course-enhanced)) > h4 + p:not(.sm-course-example)::before,
+#sl-finance-material #academy-terms details[open] > p[lang]::before,
+#sf-finance-practice .sf-practice-definition::before,
+#sl-demo-trading-course .dt-theory > h5::before {content:"💡" / "";}
+#sm-course .sm-course-example::before,
+#sl-demo-trading-course .dt-practice > h5::before {content:"🟢" / "";}
+#sm-course .sm-course-calc:has(.sm-course-fields) > summary::before,
+#sl-finance-material #academy-terms details[open]:is(
+ [data-sl-finance-detail="ROI"],
+ [data-sl-finance-detail="Real return"],
+ [data-sl-finance-detail="Compound interest"],
+ [data-sl-finance-detail="Risk/reward ratio"],
+ [data-sl-finance-detail="Drawdown"],
+ [data-sl-finance-detail="Position size"],
+ [data-sl-finance-detail="Exchange rate"],
+ [data-sl-finance-detail="Market capitalization"],
+ [data-sl-finance-detail="FDV"],
+ [data-sl-finance-detail="Sharpe ratio"],
+ [data-sl-finance-detail="Beta"],
+ [data-sl-finance-detail="VWAP"],
+ [data-sl-finance-detail="Average true range (ATR)"],
+ [data-sl-finance-detail="Loan-to-value (LTV)"],
+ [data-sl-finance-detail="Earnings per share (EPS)"],
+ [data-sl-finance-detail="Price-to-earnings (P/E)"],
+ [data-sl-finance-detail="Price-to-book (P/B)"],
+ [data-sl-finance-detail="Price-to-sales (P/S)"],
+ [data-sl-finance-detail="Enterprise value (EV)"],
+ [data-sl-finance-detail="EV/EBITDA"],
+ [data-sl-finance-detail="Return on equity (ROE)"],
+ [data-sl-finance-detail="Return on assets (ROA)"],
+ [data-sl-finance-detail="Discounted cash flow (DCF)"],
+ [data-sl-finance-detail="Net present value (NPV)"],
+ [data-sl-finance-detail="Internal rate of return (IRR)"],
+ [data-sl-finance-detail="Break-even point"],
+ [data-sl-finance-detail="Gross margin"],
+ [data-sl-finance-detail="Net margin"],
+ [data-sl-finance-detail="Current ratio"],
+ [data-sl-finance-detail="Quick ratio"],
+ [data-sl-finance-detail="Debt-to-equity"],
+ [data-sl-finance-detail="Interest coverage"],
+ [data-sl-finance-detail="APR"],
+ [data-sl-finance-detail="APY"],
+ [data-sl-finance-detail="NAV"],
+ [data-sl-finance-detail="Savings rate"],
+ [data-sl-finance-detail="Contribution margin"],
+ [data-sl-finance-detail="Markup"],
+ [data-sl-finance-detail="Burn rate"],
+ [data-sl-finance-detail="Cash runway"]
+ ) > p[lang]::before {content:"📊" / "";}
+#sl-finance-material #academy-terms details[open]:is(
+ [data-sl-finance-detail="Risk"],
+ [data-sl-finance-detail="Leverage"],
+ [data-sl-finance-detail="Liquidation"],
+ [data-sl-finance-detail="Counterparty risk"],
+ [data-sl-finance-detail="Credit risk"],
+ [data-sl-finance-detail="Market risk"],
+ [data-sl-finance-detail="Liquidity risk"],
+ [data-sl-finance-detail="Operational risk"],
+ [data-sl-finance-detail="Concentration risk"],
+ [data-sl-finance-detail="Phishing"],
+ [data-sl-finance-detail="Rug pull"],
+ [data-sl-finance-detail="Pump and dump"],
+ [data-sl-finance-detail="Private key"],
+ [data-sl-finance-detail="Seed phrase"],
+ [data-sl-finance-detail="Token approval"],
+ [data-sl-finance-detail="Recovery scam"],
+ [data-sl-finance-detail="Address poisoning"],
+ [data-sl-finance-detail="Social engineering"],
+ [data-sl-finance-detail="Margin call"],
+ [data-sl-finance-detail="Loss aversion"],
+ [data-sl-finance-detail="Confirmation bias"],
+ [data-sl-finance-detail="Sunk cost fallacy"],
+ [data-sl-finance-detail="Ponzi scheme"],
+ [data-sl-finance-detail="Wash trading"]
+ ) > p[lang]::before {content:"🛡️" / "";}
+#sl-demo-trading-course .dt-risk::before,
+#sm-expanded-analysis .sma-warning::before {content:"🟡" / "";}
+#sm-course .sm-course-example + strong::before,
+#sm-course .sm-course-calc:has(.sm-psych-check) > summary::before,
+#sl-demo-trading-course .dt-check > h5::before,
+#sf-finance-practice .sf-practice-prompt::before {content:"✅" / "";}
+#sm-expanded-analysis .sma-guide > h4::before,
+#sf-finance-practice .sf-practice-result-title::before,
+#sm-course .spa-outcomes-card > h3::before {content:"✨" / "";}
+#sm-course :is(.spa-course-body,.sm-course-card:not(.spa-course-enhanced)) > h4 + p:not(.sm-course-example)::before,
+#sl-finance-material #academy-terms details[open] > p[lang]::before,
+#sf-finance-practice .sf-practice-definition::before,
+#sl-demo-trading-course .dt-theory > h5::before,
+#sm-course .sm-course-example::before,
+#sl-demo-trading-course .dt-practice > h5::before,
+#sm-course .sm-course-calc:has(.sm-course-fields) > summary::before,
+#sl-finance-material #academy-terms details[open]:is(
+ [data-sl-finance-detail="ROI"],
+ [data-sl-finance-detail="Real return"],
+ [data-sl-finance-detail="Compound interest"],
+ [data-sl-finance-detail="Risk/reward ratio"],
+ [data-sl-finance-detail="Drawdown"],
+ [data-sl-finance-detail="Position size"],
+ [data-sl-finance-detail="Exchange rate"],
+ [data-sl-finance-detail="Market capitalization"],
+ [data-sl-finance-detail="FDV"],
+ [data-sl-finance-detail="Sharpe ratio"],
+ [data-sl-finance-detail="Beta"],
+ [data-sl-finance-detail="VWAP"],
+ [data-sl-finance-detail="Average true range (ATR)"],
+ [data-sl-finance-detail="Loan-to-value (LTV)"],
+ [data-sl-finance-detail="Earnings per share (EPS)"],
+ [data-sl-finance-detail="Price-to-earnings (P/E)"],
+ [data-sl-finance-detail="Price-to-book (P/B)"],
+ [data-sl-finance-detail="Price-to-sales (P/S)"],
+ [data-sl-finance-detail="Enterprise value (EV)"],
+ [data-sl-finance-detail="EV/EBITDA"],
+ [data-sl-finance-detail="Return on equity (ROE)"],
+ [data-sl-finance-detail="Return on assets (ROA)"],
+ [data-sl-finance-detail="Discounted cash flow (DCF)"],
+ [data-sl-finance-detail="Net present value (NPV)"],
+ [data-sl-finance-detail="Internal rate of return (IRR)"],
+ [data-sl-finance-detail="Break-even point"],
+ [data-sl-finance-detail="Gross margin"],
+ [data-sl-finance-detail="Net margin"],
+ [data-sl-finance-detail="Current ratio"],
+ [data-sl-finance-detail="Quick ratio"],
+ [data-sl-finance-detail="Debt-to-equity"],
+ [data-sl-finance-detail="Interest coverage"],
+ [data-sl-finance-detail="APR"],
+ [data-sl-finance-detail="APY"],
+ [data-sl-finance-detail="NAV"],
+ [data-sl-finance-detail="Savings rate"],
+ [data-sl-finance-detail="Contribution margin"],
+ [data-sl-finance-detail="Markup"],
+ [data-sl-finance-detail="Burn rate"],
+ [data-sl-finance-detail="Cash runway"]
+ ) > p[lang]::before,
+#sl-finance-material #academy-terms details[open]:is(
+ [data-sl-finance-detail="Risk"],
+ [data-sl-finance-detail="Leverage"],
+ [data-sl-finance-detail="Liquidation"],
+ [data-sl-finance-detail="Counterparty risk"],
+ [data-sl-finance-detail="Credit risk"],
+ [data-sl-finance-detail="Market risk"],
+ [data-sl-finance-detail="Liquidity risk"],
+ [data-sl-finance-detail="Operational risk"],
+ [data-sl-finance-detail="Concentration risk"],
+ [data-sl-finance-detail="Phishing"],
+ [data-sl-finance-detail="Rug pull"],
+ [data-sl-finance-detail="Pump and dump"],
+ [data-sl-finance-detail="Private key"],
+ [data-sl-finance-detail="Seed phrase"],
+ [data-sl-finance-detail="Token approval"],
+ [data-sl-finance-detail="Recovery scam"],
+ [data-sl-finance-detail="Address poisoning"],
+ [data-sl-finance-detail="Social engineering"],
+ [data-sl-finance-detail="Margin call"],
+ [data-sl-finance-detail="Loss aversion"],
+ [data-sl-finance-detail="Confirmation bias"],
+ [data-sl-finance-detail="Sunk cost fallacy"],
+ [data-sl-finance-detail="Ponzi scheme"],
+ [data-sl-finance-detail="Wash trading"]
+ ) > p[lang]::before,
+#sl-demo-trading-course .dt-risk::before,
+#sm-expanded-analysis .sma-warning::before,
+#sm-course .sm-course-example + strong::before,
+#sm-course .sm-course-calc:has(.sm-psych-check) > summary::before,
+#sl-demo-trading-course .dt-check > h5::before,
+#sf-finance-practice .sf-practice-prompt::before,
+#sm-expanded-analysis .sma-guide > h4::before,
+#sf-finance-practice .sf-practice-result-title::before,
+#sm-course .spa-outcomes-card > h3::before {
+ display:inline-block;font-size:.95em;line-height:1;vertical-align:.02em;margin-inline-end:.42em;
+ font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif;
+ font-weight:400;direction:ltr;unicode-bidi:isolate;pointer-events:none;
+}
+}
+@media(max-width:480px){
+ #sm-course :is(.spa-course-body,.sm-course-card:not(.spa-course-enhanced)) > h4 + p:not(.sm-course-example),
+#sl-finance-material #academy-terms details[open] > p[lang],
+#sf-finance-practice .sf-practice-definition,
+#sm-course .sm-course-example {padding:.5em .6em;line-height:1.62;}
+}
+@media(forced-colors:active){
+ #sm-course :is(.spa-course-body,.sm-course-card:not(.spa-course-enhanced)) > h4 + p:not(.sm-course-example),
+#sl-finance-material #academy-terms details[open] > p[lang],
+#sf-finance-practice .sf-practice-definition,
+#sm-course .sm-course-example {border-inline-start-color:CanvasText;background:Canvas;color:CanvasText;}
+}
+@media print {
+ #sm-course :is(.spa-course-body,.sm-course-card:not(.spa-course-enhanced)) > h4 + p:not(.sm-course-example),
+#sl-finance-material #academy-terms details[open] > p[lang],
+#sf-finance-practice .sf-practice-definition,
+#sm-course .sm-course-example {background:transparent;break-inside:avoid;}
+}
