@@ -14,346 +14,432 @@
   "en": [
     "Cookies & privacy",
     "Essential browser storage keeps your language, settings and session. Optional Google Analytics helps us understand visits. No advertising tracking.",
-    "Allow analytics",
+    "Accept all",
     "Use essential only",
     "Privacy details",
-    "Cookies & privacy settings"
+    "Cookies & privacy settings",
+    "Necessary — language, settings, session",
+    "Optional analytics — Google Analytics"
   ],
   "ru": [
     "Файлы cookie и конфиденциальность",
     "Необходимое хранилище браузера сохраняет язык, настройки и сеанс. Необязательный Google Analytics помогает понять посещаемость. Без рекламного отслеживания.",
-    "Разрешить аналитику",
+    "Принять всё",
     "Только необходимое",
     "Подробнее о конфиденциальности",
-    "Настройки cookie и конфиденциальности"
+    "Настройки cookie и конфиденциальности",
+    "Необходимые — язык, настройки, сеанс",
+    "Необязательная статистика — Google Analytics"
   ],
   "uk": [
     "Файли cookie та конфіденційність",
     "Необхідне сховище браузера зберігає мову, налаштування та сеанс. Необов’язковий Google Analytics допомагає зрозуміти відвідуваність. Без рекламного відстеження.",
-    "Дозволити аналітику",
+    "Прийняти все",
     "Лише необхідне",
     "Докладніше про конфіденційність",
-    "Налаштування cookie та конфіденційності"
+    "Налаштування cookie та конфіденційності",
+    "Необхідні — мова, налаштування, сеанс",
+    "Необов’язкова статистика — Google Analytics"
   ],
   "pl": [
     "Pliki cookie i prywatność",
     "Niezbędna pamięć przeglądarki zachowuje język, ustawienia i sesję. Opcjonalny Google Analytics pomaga analizować odwiedziny. Bez śledzenia reklamowego.",
-    "Zezwól na analitykę",
+    "Zaakceptuj wszystkie",
     "Tylko niezbędne",
     "Informacje o prywatności",
-    "Ustawienia cookie i prywatności"
+    "Ustawienia cookie i prywatności",
+    "Niezbędne — język, ustawienia, sesja",
+    "Opcjonalna analityka — Google Analytics"
   ],
   "ro": [
     "Cookie-uri și confidențialitate",
     "Stocarea esențială în browser păstrează limba, setările și sesiunea. Google Analytics opțional ne ajută să înțelegem vizitele. Fără urmărire publicitară.",
-    "Permite analiza",
+    "Acceptă toate",
     "Doar cele esențiale",
     "Detalii despre confidențialitate",
-    "Setări cookie și confidențialitate"
+    "Setări cookie și confidențialitate",
+    "Esențiale — limbă, setări, sesiune",
+    "Analiză opțională — Google Analytics"
   ],
   "de": [
     "Cookies & Datenschutz",
     "Notwendiger Browserspeicher erhält Sprache, Einstellungen und Sitzung. Optionales Google Analytics hilft uns, Besuche zu verstehen. Kein Werbetracking.",
-    "Analyse erlauben",
+    "Alle akzeptieren",
     "Nur notwendige",
     "Datenschutzdetails",
-    "Cookie- und Datenschutzeinstellungen"
+    "Cookie- und Datenschutzeinstellungen",
+    "Notwendig — Sprache, Einstellungen, Sitzung",
+    "Optionale Analyse — Google Analytics"
   ],
   "fr": [
     "Cookies et confidentialité",
     "Le stockage essentiel du navigateur conserve la langue, les réglages et la session. Google Analytics, facultatif, nous aide à comprendre les visites. Sans suivi publicitaire.",
-    "Autoriser les statistiques",
+    "Tout accepter",
     "Essentiels uniquement",
     "Détails de confidentialité",
-    "Paramètres de cookies et de confidentialité"
+    "Paramètres de cookies et de confidentialité",
+    "Essentiels — langue, réglages, session",
+    "Statistiques facultatives — Google Analytics"
   ],
   "es": [
     "Cookies y privacidad",
     "El almacenamiento esencial del navegador conserva el idioma, los ajustes y la sesión. Google Analytics es opcional y nos ayuda a comprender las visitas. Sin seguimiento publicitario.",
-    "Permitir análisis",
+    "Aceptar todas",
     "Solo esenciales",
     "Detalles de privacidad",
-    "Ajustes de cookies y privacidad"
+    "Ajustes de cookies y privacidad",
+    "Esenciales — idioma, ajustes, sesión",
+    "Analítica opcional — Google Analytics"
   ],
   "it": [
     "Cookie e privacy",
     "La memoria essenziale del browser conserva lingua, impostazioni e sessione. Google Analytics è facoltativo e ci aiuta a capire le visite. Nessun tracciamento pubblicitario.",
-    "Consenti analisi",
+    "Accetta tutti",
     "Solo essenziali",
     "Dettagli sulla privacy",
-    "Impostazioni cookie e privacy"
+    "Impostazioni cookie e privacy",
+    "Necessari — lingua, impostazioni, sessione",
+    "Analisi facoltativa — Google Analytics"
   ],
   "pt": [
     "Cookies e privacidade",
     "O armazenamento essencial do navegador mantém o idioma, as definições e a sessão. O Google Analytics é opcional e ajuda-nos a compreender as visitas. Sem rastreio publicitário.",
-    "Permitir análise",
+    "Aceitar todos",
     "Apenas essenciais",
     "Detalhes de privacidade",
-    "Definições de cookies e privacidade"
+    "Definições de cookies e privacidade",
+    "Essenciais — idioma, definições, sessão",
+    "Análise opcional — Google Analytics"
   ],
   "tr": [
     "Çerezler ve gizlilik",
     "Gerekli tarayıcı depolaması dili, ayarları ve oturumu korur. İsteğe bağlı Google Analytics ziyaretleri anlamamıza yardımcı olur. Reklam takibi yoktur.",
-    "Analize izin ver",
+    "Tümünü kabul et",
     "Yalnızca gerekli olanlar",
     "Gizlilik ayrıntıları",
-    "Çerez ve gizlilik ayarları"
+    "Çerez ve gizlilik ayarları",
+    "Gerekli — dil, ayarlar, oturum",
+    "İsteğe bağlı analiz — Google Analytics"
   ],
   "el": [
     "Cookies και απόρρητο",
     "Η απαραίτητη αποθήκευση του προγράμματος περιήγησης διατηρεί τη γλώσσα, τις ρυθμίσεις και τη συνεδρία. Το προαιρετικό Google Analytics βοηθά στην κατανόηση των επισκέψεων. Χωρίς διαφημιστική παρακολούθηση.",
-    "Να επιτρέπεται η ανάλυση",
+    "Αποδοχή όλων",
     "Μόνο απαραίτητα",
     "Πληροφορίες απορρήτου",
-    "Ρυθμίσεις cookies και απορρήτου"
+    "Ρυθμίσεις cookies και απορρήτου",
+    "Απαραίτητα — γλώσσα, ρυθμίσεις, συνεδρία",
+    "Προαιρετική ανάλυση — Google Analytics"
   ],
   "ar": [
     "ملفات تعريف الارتباط والخصوصية",
     "يحتفظ التخزين الأساسي في المتصفح باللغة والإعدادات والجلسة. تساعدنا Google Analytics الاختيارية على فهم الزيارات. لا يوجد تتبع إعلاني.",
-    "السماح بالتحليلات",
+    "قبول الكل",
     "الضرورية فقط",
     "تفاصيل الخصوصية",
-    "إعدادات ملفات الارتباط والخصوصية"
+    "إعدادات ملفات الارتباط والخصوصية",
+    "ضرورية — اللغة والإعدادات والجلسة",
+    "تحليلات اختيارية — Google Analytics"
   ],
   "he": [
     "עוגיות ופרטיות",
     "אחסון חיוני בדפדפן שומר על השפה, ההגדרות וההתחברות. Google Analytics הוא אופציונלי ועוזר לנו להבין ביקורים. ללא מעקב פרסומי.",
-    "אישור ניתוח נתונים",
+    "אישור הכול",
     "חיוניים בלבד",
     "פרטי פרטיות",
-    "הגדרות עוגיות ופרטיות"
+    "הגדרות עוגיות ופרטיות",
+    "חיוניים — שפה, הגדרות והתחברות",
+    "ניתוח אופציונלי — Google Analytics"
   ],
   "ka": [
     "ქუქი-ფაილები და კონფიდენციალურობა",
     "ბრაუზერის აუცილებელი საცავი ინახავს ენას, პარამეტრებსა და სესიას. არჩევითი Google Analytics გვეხმარება ვიზიტების გაანალიზებაში. სარეკლამო თვალთვალის გარეშე.",
-    "ანალიტიკის დაშვება",
+    "ყველას მიღება",
     "მხოლოდ აუცილებელი",
     "კონფიდენციალურობის დეტალები",
-    "ქუქი-ფაილებისა და კონფიდენციალურობის პარამეტრები"
+    "ქუქი-ფაილებისა და კონფიდენციალურობის პარამეტრები",
+    "აუცილებელი — ენა, პარამეტრები, სესია",
+    "არჩევითი ანალიტიკა — Google Analytics"
   ],
   "hy": [
     "Քուքիներ և գաղտնիություն",
     "Զննարկիչի անհրաժեշտ պահոցը պահպանում է լեզուն, կարգավորումները և աշխատաշրջանը։ Ընտրովի Google Analytics-ը օգնում է հասկանալ այցելությունները։ Առանց գովազդային հետևման։",
-    "Թույլատրել վերլուծությունը",
+    "Ընդունել բոլորը",
     "Միայն անհրաժեշտը",
     "Գաղտնիության մանրամասներ",
-    "Քուքիների և գաղտնիության կարգավորումներ"
+    "Քուքիների և գաղտնիության կարգավորումներ",
+    "Անհրաժեշտ՝ լեզու, կարգավորումներ, աշխատաշրջան",
+    "Ընտրովի վերլուծություն՝ Google Analytics"
   ],
   "az": [
     "Kukilər və məxfilik",
     "Zəruri brauzer yaddaşı dili, parametrləri və sessiyanı saxlayır. İstəyə bağlı Google Analytics ziyarətləri anlamağa kömək edir. Reklam izləməsi yoxdur.",
-    "Analitikaya icazə ver",
+    "Hamısını qəbul et",
     "Yalnız zəruri olanlar",
     "Məxfilik təfərrüatları",
-    "Kuki və məxfilik parametrləri"
+    "Kuki və məxfilik parametrləri",
+    "Zəruri — dil, parametrlər, sessiya",
+    "İstəyə bağlı analitika — Google Analytics"
   ],
   "kk": [
     "Cookie файлдары және құпиялылық",
     "Браузердің қажетті жады тіл, баптаулар мен сессияны сақтайды. Қосымша Google Analytics кіру статистикасын түсінуге көмектеседі. Жарнамалық бақылау жоқ.",
-    "Аналитикаға рұқсат беру",
+    "Барлығын қабылдау",
     "Тек қажеттілері",
     "Құпиялылық туралы мәліметтер",
-    "Cookie және құпиялылық баптаулары"
+    "Cookie және құпиялылық баптаулары",
+    "Қажетті — тіл, баптаулар, сеанс",
+    "Қосымша статистика — Google Analytics"
   ],
   "uz": [
     "Cookie fayllari va maxfiylik",
     "Brauzerning zarur xotirasi til, sozlamalar va seansni saqlaydi. Ixtiyoriy Google Analytics tashriflarni tushunishga yordam beradi. Reklama kuzatuvi yo‘q.",
-    "Tahlilga ruxsat berish",
+    "Barchasini qabul qilish",
     "Faqat zarurlari",
     "Maxfiylik tafsilotlari",
-    "Cookie va maxfiylik sozlamalari"
+    "Cookie va maxfiylik sozlamalari",
+    "Zarur — til, sozlamalar, seans",
+    "Ixtiyoriy tahlil — Google Analytics"
   ],
   "nl": [
     "Cookies en privacy",
     "Essentiële browseropslag bewaart taal, instellingen en sessie. Optionele Google Analytics helpt ons bezoeken te begrijpen. Geen advertentietracking.",
-    "Analyse toestaan",
+    "Alles accepteren",
     "Alleen essentieel",
     "Privacygegevens",
-    "Cookie- en privacyinstellingen"
+    "Cookie- en privacyinstellingen",
+    "Noodzakelijk — taal, instellingen, sessie",
+    "Optionele analyse — Google Analytics"
   ],
   "sv": [
     "Cookies och integritet",
     "Nödvändig webbläsarlagring sparar språk, inställningar och session. Frivillig Google Analytics hjälper oss att förstå besök. Ingen annonsspårning.",
-    "Tillåt analys",
+    "Godkänn alla",
     "Endast nödvändiga",
     "Integritetsinformation",
-    "Cookie- och integritetsinställningar"
+    "Cookie- och integritetsinställningar",
+    "Nödvändiga — språk, inställningar, session",
+    "Valfri analys — Google Analytics"
   ],
   "nb": [
     "Informasjonskapsler og personvern",
     "Nødvendig nettleserlagring beholder språk, innstillinger og økt. Valgfri Google Analytics hjelper oss å forstå besøk. Ingen annonsesporing.",
-    "Tillat analyse",
+    "Godta alle",
     "Kun nødvendige",
     "Personverninformasjon",
-    "Innstillinger for informasjonskapsler og personvern"
+    "Innstillinger for informasjonskapsler og personvern",
+    "Nødvendige — språk, innstillinger, økt",
+    "Valgfri analyse — Google Analytics"
   ],
   "da": [
     "Cookies og privatliv",
     "Nødvendig browserlagring bevarer sprog, indstillinger og session. Valgfri Google Analytics hjælper os med at forstå besøg. Ingen reklamesporing.",
-    "Tillad analyse",
+    "Acceptér alle",
     "Kun nødvendige",
     "Oplysninger om privatliv",
-    "Cookie- og privatlivsindstillinger"
+    "Cookie- og privatlivsindstillinger",
+    "Nødvendige — sprog, indstillinger, session",
+    "Valgfri analyse — Google Analytics"
   ],
   "fi": [
     "Evästeet ja tietosuoja",
     "Välttämätön selaintallennus säilyttää kielen, asetukset ja istunnon. Valinnainen Google Analytics auttaa ymmärtämään käyntejä. Ei mainosseurantaa.",
-    "Salli analytiikka",
+    "Hyväksy kaikki",
     "Vain välttämättömät",
     "Tietosuojatiedot",
-    "Eväste- ja tietosuoja-asetukset"
+    "Eväste- ja tietosuoja-asetukset",
+    "Välttämättömät — kieli, asetukset, istunto",
+    "Valinnainen analytiikka — Google Analytics"
   ],
   "et": [
     "Küpsised ja privaatsus",
     "Vajalik brauserisalvestus säilitab keele, seaded ja seansi. Valikuline Google Analytics aitab mõista külastusi. Reklaamijälgimist ei ole.",
-    "Luba analüütika",
+    "Nõustu kõigiga",
     "Ainult vajalikud",
     "Privaatsusteave",
-    "Küpsiste ja privaatsuse seaded"
+    "Küpsiste ja privaatsuse seaded",
+    "Vajalikud — keel, seaded, seanss",
+    "Valikuline analüütika — Google Analytics"
   ],
   "lv": [
     "Sīkdatnes un privātums",
     "Nepieciešamā pārlūka krātuve saglabā valodu, iestatījumus un sesiju. Izvēles Google Analytics palīdz izprast apmeklējumus. Bez reklāmu izsekošanas.",
-    "Atļaut analītiku",
+    "Piekrist visiem",
     "Tikai nepieciešamās",
     "Privātuma informācija",
-    "Sīkdatņu un privātuma iestatījumi"
+    "Sīkdatņu un privātuma iestatījumi",
+    "Nepieciešamie — valoda, iestatījumi, sesija",
+    "Izvēles analītika — Google Analytics"
   ],
   "lt": [
     "Slapukai ir privatumas",
     "Būtinoji naršyklės saugykla išsaugo kalbą, nustatymus ir seansą. Pasirenkama Google Analytics padeda suprasti apsilankymus. Be reklaminio stebėjimo.",
-    "Leisti analizę",
+    "Priimti visus",
     "Tik būtini",
     "Privatumo informacija",
-    "Slapukų ir privatumo nustatymai"
+    "Slapukų ir privatumo nustatymai",
+    "Būtini — kalba, nustatymai, seansas",
+    "Pasirenkama analizė — Google Analytics"
   ],
   "cs": [
     "Soubory cookie a soukromí",
     "Nezbytné úložiště prohlížeče uchovává jazyk, nastavení a relaci. Volitelná služba Google Analytics pomáhá porozumět návštěvám. Bez reklamního sledování.",
-    "Povolit analytiku",
+    "Přijmout vše",
     "Pouze nezbytné",
     "Informace o soukromí",
-    "Nastavení cookies a soukromí"
+    "Nastavení cookies a soukromí",
+    "Nezbytné — jazyk, nastavení, relace",
+    "Volitelná analytika — Google Analytics"
   ],
   "sk": [
     "Súbory cookie a súkromie",
     "Nevyhnutné úložisko prehliadača uchováva jazyk, nastavenia a reláciu. Voliteľná služba Google Analytics pomáha pochopiť návštevy. Bez reklamného sledovania.",
-    "Povoliť analytiku",
+    "Prijať všetko",
     "Iba nevyhnutné",
     "Informácie o súkromí",
-    "Nastavenia cookies a súkromia"
+    "Nastavenia cookies a súkromia",
+    "Nevyhnutné — jazyk, nastavenia, relácia",
+    "Voliteľná analytika — Google Analytics"
   ],
   "hu": [
     "Sütik és adatvédelem",
     "A szükséges böngészőtárhely megőrzi a nyelvet, beállításokat és munkamenetet. Az opcionális Google Analytics segít a látogatások megértésében. Nincs hirdetési követés.",
-    "Elemzés engedélyezése",
+    "Összes elfogadása",
     "Csak szükségesek",
     "Adatvédelmi tájékoztató",
-    "Süti- és adatvédelmi beállítások"
+    "Süti- és adatvédelmi beállítások",
+    "Szükséges — nyelv, beállítások, munkamenet",
+    "Opcionális elemzés — Google Analytics"
   ],
   "bg": [
     "Бисквитки и поверителност",
     "Необходимото хранилище на браузъра запазва езика, настройките и сесията. Незадължителният Google Analytics помага да разберем посещенията. Без рекламно проследяване.",
-    "Разрешаване на анализи",
+    "Приемане на всички",
     "Само необходимите",
     "Информация за поверителността",
-    "Настройки за бисквитки и поверителност"
+    "Настройки за бисквитки и поверителност",
+    "Необходими — език, настройки, сесия",
+    "Незадължителна статистика — Google Analytics"
   ],
   "hr": [
     "Kolačići i privatnost",
     "Nužna pohrana preglednika čuva jezik, postavke i sesiju. Neobavezni Google Analytics pomaže nam razumjeti posjete. Bez praćenja za oglašavanje.",
-    "Dopusti analitiku",
+    "Prihvati sve",
     "Samo nužni",
     "Informacije o privatnosti",
-    "Postavke kolačića i privatnosti"
+    "Postavke kolačića i privatnosti",
+    "Nužni — jezik, postavke, sesija",
+    "Neobavezna analitika — Google Analytics"
   ],
   "sr": [
     "Колачићи и приватност",
     "Неопходно складиште прегледача чува језик, подешавања и сесију. Опциони Google Analytics помаже да разумемо посете. Без праћења за оглашавање.",
-    "Дозволи аналитику",
+    "Прихвати све",
     "Само неопходни",
     "Информације о приватности",
-    "Подешавања колачића и приватности"
+    "Подешавања колачића и приватности",
+    "Неопходни — језик, подешавања, сесија",
+    "Необавезна аналитика — Google Analytics"
   ],
   "sl": [
     "Piškotki in zasebnost",
     "Nujna shramba brskalnika ohranja jezik, nastavitve in sejo. Izbirni Google Analytics nam pomaga razumeti obiske. Brez oglaševalskega sledenja.",
-    "Dovoli analitiko",
+    "Sprejmi vse",
     "Samo nujni",
     "Podrobnosti o zasebnosti",
-    "Nastavitve piškotkov in zasebnosti"
+    "Nastavitve piškotkov in zasebnosti",
+    "Nujno — jezik, nastavitve, seja",
+    "Izbirna analitika — Google Analytics"
   ],
   "mk": [
     "Колачиња и приватност",
     "Неопходното складиште на прелистувачот ги чува јазикот, поставките и сесијата. Опционалниот Google Analytics ни помага да ги разбереме посетите. Без рекламно следење.",
-    "Дозволи аналитика",
+    "Прифати ги сите",
     "Само неопходните",
     "Информации за приватност",
-    "Поставки за колачиња и приватност"
+    "Поставки за колачиња и приватност",
+    "Неопходни — јазик, поставки, сесија",
+    "Изборна аналитика — Google Analytics"
   ],
   "sq": [
     "Cookies dhe privatësia",
     "Ruajtja thelbësore në shfletues mban gjuhën, cilësimet dhe sesionin. Google Analytics opsional na ndihmon të kuptojmë vizitat. Pa gjurmim reklamash.",
-    "Lejo analitikën",
+    "Prano të gjitha",
     "Vetëm të domosdoshmet",
     "Detajet e privatësisë",
-    "Cilësimet e cookies dhe privatësisë"
+    "Cilësimet e cookies dhe privatësisë",
+    "Të nevojshme — gjuha, cilësimet, sesioni",
+    "Analitikë opsionale — Google Analytics"
   ],
   "zh": [
     "Cookie 与隐私",
     "必要的浏览器存储会保留语言、设置和会话。可选的 Google Analytics 帮助我们了解访问情况。不进行广告跟踪。",
-    "允许分析",
+    "全部接受",
     "仅必要项目",
     "隐私详细信息",
-    "Cookie 和隐私设置"
+    "Cookie 和隐私设置",
+    "必要设置 — 语言、偏好、会话",
+    "可选分析 — Google Analytics"
   ],
   "ja": [
     "Cookie とプライバシー",
     "必要なブラウザーの保存機能は言語、設定、セッションを保持します。任意の Google Analytics は訪問状況の把握に役立ちます。広告追跡は行いません。",
-    "アクセス解析を許可",
+    "すべて同意",
     "必要なもののみ",
     "プライバシーの詳細",
-    "Cookie とプライバシーの設定"
+    "Cookie とプライバシーの設定",
+    "必須 — 言語・設定・セッション",
+    "任意の分析 — Google Analytics"
   ],
   "ko": [
     "쿠키 및 개인정보 보호",
     "필수 브라우저 저장소는 언어, 설정, 세션을 유지합니다. 선택 사항인 Google Analytics는 방문 현황을 파악하는 데 도움이 됩니다. 광고 추적은 하지 않습니다.",
-    "분석 허용",
+    "모두 수락",
     "필수 항목만",
     "개인정보 보호 세부 정보",
-    "쿠키 및 개인정보 보호 설정"
+    "쿠키 및 개인정보 보호 설정",
+    "필수 — 언어, 설정, 세션",
+    "선택적 분석 — Google Analytics"
   ],
   "hi": [
     "कुकीज़ और गोपनीयता",
     "ज़रूरी ब्राउज़र स्टोरेज भाषा, सेटिंग्स और सत्र को बनाए रखता है। वैकल्पिक Google Analytics हमें विज़िट समझने में मदद करता है। विज्ञापन ट्रैकिंग नहीं होती।",
-    "विश्लेषण की अनुमति दें",
+    "सभी स्वीकार करें",
     "केवल ज़रूरी",
     "गोपनीयता की जानकारी",
-    "कुकीज़ और गोपनीयता सेटिंग्स"
+    "कुकीज़ और गोपनीयता सेटिंग्स",
+    "आवश्यक — भाषा, सेटिंग, सत्र",
+    "वैकल्पिक आँकड़े — Google Analytics"
   ],
   "id": [
     "Cookie dan privasi",
     "Penyimpanan browser yang diperlukan menyimpan bahasa, pengaturan, dan sesi. Google Analytics bersifat opsional dan membantu kami memahami kunjungan. Tanpa pelacakan iklan.",
-    "Izinkan analitik",
+    "Terima semua",
     "Hanya yang diperlukan",
     "Rincian privasi",
-    "Pengaturan cookie dan privasi"
+    "Pengaturan cookie dan privasi",
+    "Esensial — bahasa, pengaturan, sesi",
+    "Analitik opsional — Google Analytics"
   ],
   "vi": [
     "Cookie và quyền riêng tư",
     "Bộ nhớ thiết yếu của trình duyệt giữ ngôn ngữ, cài đặt và phiên đăng nhập. Google Analytics tùy chọn giúp chúng tôi hiểu lượt truy cập. Không theo dõi quảng cáo.",
-    "Cho phép phân tích",
+    "Chấp nhận tất cả",
     "Chỉ mục thiết yếu",
     "Chi tiết quyền riêng tư",
-    "Cài đặt cookie và quyền riêng tư"
+    "Cài đặt cookie và quyền riêng tư",
+    "Thiết yếu — ngôn ngữ, cài đặt, phiên",
+    "Phân tích tùy chọn — Google Analytics"
   ],
   "th": [
     "คุกกี้และความเป็นส่วนตัว",
     "พื้นที่จัดเก็บข้อมูลที่จำเป็นของเบราว์เซอร์จะเก็บภาษา การตั้งค่า และเซสชันไว้ Google Analytics ซึ่งเป็นทางเลือกช่วยให้เราเข้าใจการเข้าชม ไม่มีการติดตามเพื่อโฆษณา",
-    "อนุญาตการวิเคราะห์",
+    "ยอมรับทั้งหมด",
     "เฉพาะที่จำเป็น",
     "รายละเอียดความเป็นส่วนตัว",
-    "การตั้งค่าคุกกี้และความเป็นส่วนตัว"
+    "การตั้งค่าคุกกี้และความเป็นส่วนตัว",
+    "จำเป็น — ภาษา การตั้งค่า เซสชัน",
+    "การวิเคราะห์ทางเลือก — Google Analytics"
   ]
 };
   function language() { let saved='';if(settingsPage)try{saved=localStorage.getItem('sl-global-interface-language-v1')||'';}catch(_){}const raw=(saved || document.documentElement.lang || window.SLGlobalLanguage?.get?.() || navigator.language || 'en').toLowerCase().split('-')[0]; const l=({ua:'uk',no:'nb'})[raw]||raw; return words[l] || words.en; }
@@ -386,14 +472,14 @@
     const host=document.createElement('div');host.id='sunlight-analytics-consent';host.style.cssText='position:fixed;left:12px;bottom:max(12px,env(safe-area-inset-bottom));z-index:2147483646;max-width:calc(100vw - 24px);';
     if(settingsPage) host.style.cssText='position:static;margin:20px 0;max-width:100%;';
     const root=host.attachShadow({mode:'open'});
-    const style=document.createElement('style');style.textContent=':host{font:14px/1.45 system-ui,sans-serif;color:#f8efd9}*{box-sizing:border-box}section{width:min(360px,calc(100vw - 24px));background:#14202c;border:1px solid #d9b86b;border-radius:12px;padding:14px;box-shadow:0 4px 22px #0007}strong{font-size:15px}p{margin:7px 0 10px}button,a{font:inherit;color:inherit}#settings{max-width:min(240px,calc(100vw - 24px));white-space:normal;line-height:1.2}button{cursor:pointer;background:#243344;border:1px solid #a9b1bc;border-radius:7px;padding:7px 10px;min-height:40px}button[aria-pressed="true"]{outline:2px solid #d9b86b;outline-offset:1px}button:focus-visible,a:focus-visible{outline:2px solid #ffd36a;outline-offset:2px}.actions{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}.actions button{flex:1 1 135px;min-height:44px;text-align:center}a{color:#f8d180}#settings{background:#14202c;font-size:12px;opacity:.92} [hidden]{display:none!important}@media(max-width:520px){:host{font:13px/1.28 system-ui,sans-serif}section{padding:9px 10px;border-radius:10px}strong{font-size:14px}p{margin:4px 0 6px}.actions{gap:6px;margin:4px 0 3px}.actions button{flex:1 1 115px;min-height:40px;padding:5px 7px;text-align:center}a{font-size:12px}}';
+    const style=document.createElement('style');style.textContent=':host{font:14px/1.45 system-ui,sans-serif;color:#f8efd9}*{box-sizing:border-box}section{width:min(360px,calc(100vw - 24px));background:#14202c;border:1px solid #d9b86b;border-radius:12px;padding:14px;box-shadow:0 4px 22px #0007}strong{font-size:15px}p{margin:7px 0 10px}.cookie-categories{list-style:none;margin:7px 0 9px;padding:0;display:grid;gap:5px}.cookie-categories li{display:block;padding:6px 8px;border:1px solid #a9b1bc55;background:#1c2b39;border-radius:7px;font-size:12px;line-height:1.35;overflow-wrap:anywhere}.cookie-categories li:first-child{border-inline-start:3px solid #9bd3ac}.cookie-categories li:last-child{border-inline-start:3px solid #d9b86b}button,a{font:inherit;color:inherit}#settings{max-width:min(240px,calc(100vw - 24px));white-space:normal;line-height:1.2}button{cursor:pointer;background:#243344;border:1px solid #a9b1bc;border-radius:7px;padding:7px 10px;min-height:40px}button[aria-pressed="true"]{outline:2px solid #d9b86b;outline-offset:1px}button:focus-visible,a:focus-visible{outline:2px solid #ffd36a;outline-offset:2px}.actions{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}.actions button{flex:1 1 135px;min-height:44px;text-align:center}a{color:#f8d180}#settings{background:#14202c;font-size:12px;opacity:.92} [hidden]{display:none!important}@media(max-width:520px){:host{font:13px/1.28 system-ui,sans-serif}section{padding:9px 10px;border-radius:10px}strong{font-size:14px}p{margin:4px 0 6px}.actions{gap:6px;margin:4px 0 3px}.actions button{flex:1 1 115px;min-height:40px;padding:5px 7px;text-align:center}a{font-size:12px}}';
     root.appendChild(style);
     const panel=document.createElement('section');panel.setAttribute('role','region');
     const settings=document.createElement('button');settings.type='button';settings.id='settings';settings.setAttribute('aria-expanded','false');
     const title=document.createElement('strong'), p=document.createElement('p'), actions=document.createElement('div'), yes=document.createElement('button'), no=document.createElement('button'), link=document.createElement('a');
     actions.className='actions';yes.type=no.type='button';link.href=notice;link.target='_blank';link.rel='noopener noreferrer';
-    actions.append(yes,no);panel.append(title,p,actions,link);root.append(panel,settings);
-    let footerLink=null;function labels(){const t=language();[title,p,yes,no,link,settings].forEach((e,i)=>e.textContent=t[i]);if(footerLink)footerLink.textContent=t[5];panel.setAttribute('aria-label',t[0]);}
+    const categoryList=document.createElement('ul'), essential=document.createElement('li'), optional=document.createElement('li');categoryList.className='cookie-categories';categoryList.append(essential,optional);actions.append(yes,no);panel.append(title,p,categoryList,actions,link);root.append(panel,settings);
+    let footerLink=null;function labels(){const t=language();[title,p,yes,no,link,settings].forEach((e,i)=>e.textContent=t[i]);essential.textContent='✓ '+t[6];optional.textContent='◉ '+t[7];if(footerLink)footerLink.textContent=t[5];panel.setAttribute('aria-label',t[0]);}
     function show(open){labels();panel.hidden=!settingsPage&&!open;settings.hidden=settingsPage||!!footerLink||open;host.hidden=panel.hidden&&settings.hidden;if(host.hidden)host.style.setProperty('display','none','important');else host.style.removeProperty('display');settings.setAttribute('aria-expanded',String(!panel.hidden));yes.setAttribute('aria-pressed',String(choice==='yes'));no.setAttribute('aria-pressed',String(choice==='no'));}
     yes.onclick=()=>{save('yes');start();show(false);};
     no.onclick=()=>{decline();show(false);};settings.onclick=()=>show(true);
