@@ -38,6 +38,9 @@ function loadFinancePack(lang){
 // The course groups are fixed curriculum units. Stable English IDs remain the checkpoint keys.
 const financeCourseOrder=Object.freeze(['f','k','y','x','a','e','v','i','r','m','t','c','b','d','s','p']);
 const financeCourseCopy={"en":["Course modules","lessons","Modules completed","Previous module","Next module","Complete all lessons to prepare for the exam."],"uk":["Модулі курсу","уроків","Завершено модулів","Попередній модуль","Наступний модуль","Пройдіть усі уроки, щоб підготуватися до іспиту."],"ru":["Модули курса","уроков","Завершено модулей","Предыдущий модуль","Следующий модуль","Пройдите все уроки, чтобы подготовиться к экзамену."],"pl":["Moduły kursu","lekcji","Ukończone moduły","Poprzedni moduł","Następny moduł","Ukończ wszystkie lekcje, aby przygotować się do egzaminu."],"ar":["وحدات الدورة","دروس","الوحدات المكتملة","الوحدة السابقة","الوحدة التالية","أكمل جميع الدروس للاستعداد للامتحان."],"de":["Kursmodule","Lektionen","Abgeschlossene Module","Vorheriges Modul","Nächstes Modul","Schließe alle Lektionen ab, um dich auf die Prüfung vorzubereiten."],"ka":["კურსის მოდულები","გაკვეთილი","დასრულებული მოდულები","წინა მოდული","შემდეგი მოდული","დაასრულეთ ყველა გაკვეთილი გამოცდისთვის მოსამზადებლად."],"hy":["Դասընթացի մոդուլներ","դաս","Ավարտված մոդուլներ","Նախորդ մոդուլ","Հաջորդ մոդուլ","Ավարտեք բոլոր դասերը՝ քննությանը պատրաստվելու համար։"],"ro":["Modulele cursului","lecții","Module finalizate","Modulul anterior","Modulul următor","Finalizează toate lecțiile pentru a te pregăti pentru examen."],"fr":["Modules du cours","leçons","Modules terminés","Module précédent","Module suivant","Terminez toutes les leçons pour vous préparer à l’examen."],"es":["Módulos del curso","lecciones","Módulos completados","Módulo anterior","Módulo siguiente","Completa todas las lecciones para prepararte para el examen."],"it":["Moduli del corso","lezioni","Moduli completati","Modulo precedente","Modulo successivo","Completa tutte le lezioni per prepararti all’esame."],"pt":["Módulos do curso","lições","Módulos concluídos","Módulo anterior","Módulo seguinte","Conclua todas as lições para se preparar para o exame."],"tr":["Kurs modülleri","ders","Tamamlanan modüller","Önceki modül","Sonraki modül","Sınava hazırlanmak için tüm dersleri tamamlayın."],"el":["Ενότητες του μαθήματος","μαθήματα","Ολοκληρωμένες ενότητες","Προηγούμενη ενότητα","Επόμενη ενότητα","Ολοκληρώστε όλα τα μαθήματα για να προετοιμαστείτε για την εξέταση."],"bg":["Модули на курса","урока","Завършени модули","Предишен модул","Следващ модул","Завършете всички уроци, за да се подготвите за изпита."],"cs":["Moduly kurzu","lekcí","Dokončené moduly","Předchozí modul","Další modul","Dokončete všechny lekce a připravte se na zkoušku."],"sk":["Moduly kurzu","lekcií","Dokončené moduly","Predchádzajúci modul","Nasledujúci modul","Dokončite všetky lekcie, aby ste sa pripravili na skúšku."],"hu":["A tanfolyam moduljai","lecke","Befejezett modulok","Előző modul","Következő modul","Végezd el az összes leckét, hogy felkészülj a vizsgára."],"nl":["Cursusmodules","lessen","Voltooide modules","Vorige module","Volgende module","Rond alle lessen af om je voor te bereiden op het examen."],"sv":["Kursmoduler","lektioner","Slutförda moduler","Föregående modul","Nästa modul","Slutför alla lektioner för att förbereda dig inför provet."],"nb":["Kursmoduler","leksjoner","Fullførte moduler","Forrige modul","Neste modul","Fullfør alle leksjonene for å forberede deg til eksamen."],"da":["Kursusmoduler","lektioner","Gennemførte moduler","Forrige modul","Næste modul","Gennemfør alle lektioner for at forberede dig til eksamen."],"fi":["Kurssimoduulit","oppituntia","Suoritetut moduulit","Edellinen moduuli","Seuraava moduuli","Suorita kaikki oppitunnit valmistautuaksesi kokeeseen."],"et":["Kursuse moodulid","õppetundi","Lõpetatud moodulid","Eelmine moodul","Järgmine moodul","Eksami ettevalmistuseks läbige kõik õppetunnid."],"lv":["Kursa moduļi","nodarbības","Pabeigtie moduļi","Iepriekšējais modulis","Nākamais modulis","Pabeidz visas nodarbības, lai sagatavotos eksāmenam."],"lt":["Kurso moduliai","pamokų","Baigti moduliai","Ankstesnis modulis","Kitas modulis","Baikite visas pamokas, kad pasiruoštumėte egzaminui."],"hr":["Moduli tečaja","lekcija","Završeni moduli","Prethodni modul","Sljedeći modul","Završite sve lekcije kako biste se pripremili za ispit."],"sr":["Модули курса","лекција","Завршени модули","Претходни модул","Следећи модул","Завршите све лекције да бисте се припремили за испит."],"sl":["Moduli tečaja","lekcij","Zaključeni moduli","Prejšnji modul","Naslednji modul","Zaključite vse lekcije, da se pripravite na izpit."],"mk":["Модули на курсот","лекции","Завршени модули","Претходен модул","Следен модул","Завршете ги сите лекции за да се подготвите за испитот."],"sq":["Modulet e kursit","mësime","Modulet e përfunduara","Moduli i mëparshëm","Moduli tjetër","Përfundoni të gjitha mësimet për t'u përgatitur për provim."],"az":["Kurs modulları","dərs","Tamamlanmış modullar","Əvvəlki modul","Növbəti modul","İmtahana hazırlaşmaq üçün bütün dərsləri tamamlayın."],"kk":["Курс модульдері","сабақ","Аяқталған модульдер","Алдыңғы модуль","Келесі модуль","Емтиханға дайындалу үшін барлық сабақты аяқтаңыз."],"uz":["Kurs modullari","dars","Yakunlangan modullar","Oldingi modul","Keyingi modul","Imtihonga tayyorlanish uchun barcha darslarni yakunlang."],"zh":["课程模块","节课程","已完成模块","上一模块","下一模块","完成所有课程，为考试做好准备。"],"ja":["コースモジュール","レッスン","完了したモジュール","前のモジュール","次のモジュール","すべてのレッスンを修了して試験に備えましょう。"],"ko":["과정 모듈","개 수업","완료한 모듈","이전 모듈","다음 모듈","모든 수업을 완료하여 시험을 준비하세요."],"hi":["पाठ्यक्रम के मॉड्यूल","पाठ","पूर्ण मॉड्यूल","पिछला मॉड्यूल","अगला मॉड्यूल","परीक्षा की तैयारी के लिए सभी पाठ पूर्ण करें।"],"id":["Modul kursus","pelajaran","Modul selesai","Modul sebelumnya","Modul berikutnya","Selesaikan semua pelajaran untuk mempersiapkan ujian."]};
+const financeGuidedLabels=Object.freeze({"en":["Understood — next","Lessons in this block","Results","Current lesson","Upcoming"],"uk":["Зрозуміло — далі","Уроків у цьому блоці","Результати","Поточний урок","Далі за порядком"],"ru":["Понял — дальше","Уроков в этом блоке","Результаты","Текущий урок","Следующие уроки"],"pl":["Rozumiem — dalej","Lekcje w tym bloku","Wyniki","Bieżąca lekcja","Nadchodzące"],"ar":["فهمت — التالي","دروس هذه الوحدة","النتائج","الدرس الحالي","الدروس التالية"],"de":["Verstanden — weiter","Lektionen in diesem Modul","Ergebnisse","Aktuelle Lektion","Nächste Lektionen"],"ka":["გასაგებია — შემდეგი","გაკვეთილები ამ მოდულში","შედეგები","მიმდინარე გაკვეთილი","შემდეგი გაკვეთილები"],"hy":["Հասկացա — հաջորդը","Այս մոդուլի դասերը","Արդյունքներ","Ընթացիկ դաս","Հաջորդ դասերը"],"ro":["Am înțeles — mai departe","Lecții în acest modul","Rezultate","Lecția curentă","Lecții următoare"],"fr":["Compris — suivant","Leçons dans ce module","Résultats","Leçon en cours","À venir"],"es":["Entendido — siguiente","Lecciones de este módulo","Resultados","Lección actual","Próximas lecciones"],"it":["Ho capito — avanti","Lezioni in questo modulo","Risultati","Lezione attuale","Prossime lezioni"],"pt":["Entendi — próximo","Lições neste módulo","Resultados","Lição atual","Próximas lições"],"tr":["Anladım — sonraki","Bu modüldeki dersler","Sonuçlar","Geçerli ders","Sonraki dersler"],"el":["Κατάλαβα — συνέχεια","Μαθήματα σε αυτή την ενότητα","Αποτελέσματα","Τρέχον μάθημα","Επόμενα μαθήματα"],"bg":["Разбрах — напред","Уроци в този модул","Резултати","Текущ урок","Следващи уроци"],"cs":["Rozumím — dále","Lekce v tomto modulu","Výsledky","Aktuální lekce","Nadcházející lekce"],"sk":["Rozumiem — ďalej","Lekcie v tomto module","Výsledky","Aktuálna lekcia","Nasledujúce lekcie"],"hu":["Megértettem — tovább","Leckék ebben a modulban","Eredmények","Jelenlegi lecke","Következő leckék"],"nl":["Begrepen — volgende","Lessen in deze module","Resultaten","Huidige les","Volgende lessen"],"sv":["Förstått — nästa","Lektioner i denna modul","Resultat","Aktuell lektion","Kommande lektioner"],"nb":["Forstått — neste","Leksjoner i denne modulen","Resultater","Gjeldende leksjon","Kommende leksjoner"],"da":["Forstået — næste","Lektioner i dette modul","Resultater","Aktuel lektion","Kommende lektioner"],"fi":["Ymmärretty — seuraava","Oppitunnit tässä moduulissa","Tulokset","Nykyinen oppitunti","Tulevat oppitunnit"],"et":["Sain aru — edasi","Õppetunnid selles moodulis","Tulemused","Praegune õppetund","Järgmised õppetunnid"],"lv":["Sapratu — tālāk","Nodarbības šajā modulī","Rezultāti","Pašreizējā nodarbība","Nākamās nodarbības"],"lt":["Supratau — toliau","Pamokos šiame modulyje","Rezultatai","Dabartinė pamoka","Būsimos pamokos"],"hr":["Razumijem — dalje","Lekcije u ovom modulu","Rezultati","Trenutna lekcija","Sljedeće lekcije"],"sr":["Разумем — даље","Лекције у овом модулу","Резултати","Тренутна лекција","Наредне лекције"],"sl":["Razumem — naprej","Lekcije v tem modulu","Rezultati","Trenutna lekcija","Naslednje lekcije"],"mk":["Разбрав — следно","Лекции во овој модул","Резултати","Тековна лекција","Следни лекции"],"sq":["E kuptova — tjetër","Mësimet në këtë modul","Rezultatet","Mësimi aktual","Mësimet e ardhshme"],"az":["Başa düşdüm — növbəti","Bu moduldakı dərslər","Nəticələr","Cari dərs","Növbəti dərslər"],"kk":["Түсіндім — келесі","Осы модульдегі сабақтар","Нәтижелер","Ағымдағы сабақ","Келесі сабақтар"],"uz":["Tushundim — keyingisi","Bu moduldagi darslar","Natijalar","Joriy dars","Keyingi darslar"],"zh":["已理解 — 下一课","本模块课程数","搜索结果","当前课程","后续课程"],"ja":["理解しました — 次へ","このモジュールのレッスン数","検索結果","現在のレッスン","今後のレッスン"],"ko":["이해했어요 — 다음","이 모듈의 수업 수","검색 결과","현재 수업","다음 수업"],"hi":["समझ लिया — अगला","इस मॉड्यूल के पाठ","परिणाम","वर्तमान पाठ","आगामी पाठ"],"id":["Saya paham — berikutnya","Pelajaran dalam modul ini","Hasil","Pelajaran saat ini","Pelajaran berikutnya"]});
+const financeGuidedCopy=lang=>financeGuidedLabels[financeLocale(lang)]||financeGuidedLabels.en;
+const financeGuidedLabel=lang=>financeGuidedCopy(lang)[0];
 const financeCourseRows=Object.freeze(financeCourseOrder.flatMap(id=>rows.filter(r=>r[0]===id)));
 const financeModuleRows=new Map(financeCourseOrder.map(id=>[id,financeCourseRows.filter(r=>r[0]===id)]));
 const states=new WeakMap(),financeKey='sl.finance.glossary.v1',financeValid=new Set(rows.map(r=>r[1]));
@@ -80,7 +83,7 @@ function updateFinanceMarks(){
  const w=financeWords(),snap=financeProgressSnapshot(),modules=new Map(snap.modules.map(m=>[m.id,m])),cp=financeCopy();
  for(const s of document.querySelectorAll('[data-sl-finance-progress]'))s.textContent=w.progress+': '+snap.done+' / '+snap.total+' · '+(financeStatus==='saved'?'☁ ✓ '+w.saved:financeStatus==='syncing'?w.syncing:financeStatus==='offline'?w.offline:w.guest);
  for(const b of document.querySelectorAll('[data-sl-finance-term]')){
-  b.disabled=financeDone.has(b.dataset.slFinanceTerm);b.textContent=b.disabled?'✓ '+w.done:w.mark||'Mark as completed';
+  b.disabled=financeDone.has(b.dataset.slFinanceTerm);b.textContent=b.disabled?'✓ '+w.done:b.dataset.slFinanceGuided==='true'?financeGuidedLabel(b.lang):w.mark||'Mark as completed';
  }
  for(const meter of document.querySelectorAll('[data-sl-finance-overall-meter]')){
   meter.max=snap.total;meter.value=snap.done;meter.setAttribute('aria-label',w.progress+' '+snap.done+' / '+snap.total);
@@ -99,13 +102,17 @@ function updateFinanceMarks(){
  for(const b of document.querySelectorAll('[data-sl-finance-resume]'))b.disabled=snap.completed;
  financeNotifyProgress();
 }
-function recordFinance(term,complete=false){if(!financeValid.has(term))return;financeLast=term;if(complete)financeDone.add(term);persistFinance();if(financeUid&&financeBridge)financeBridge.push('glossary',{union:{done:[...financeDone]},patch:{last:financeLast},finished:financeDone.size===financeValid.size});updateFinanceMarks()}
-readFinance();if(window.SLCourseSync)financeBridge=window.SLCourseSync.connect('finance',{onAccount:uid=>{financeUid=uid;readFinance();updateFinanceMarks()},onRows:rs=>{const r=rs.find(x=>x.scope==='glossary');if(!r)return;if(Array.isArray(r.state?.done))for(const x of r.state.done)if(financeValid.has(x))financeDone.add(x);if(financeValid.has(r.state?.last))financeLast=r.state.last;persistFinance();updateFinanceMarks()},onStatus:s=>{financeStatus=s;updateFinanceMarks()}});
+function recordFinance(term,complete=false,nextTerm=null){if(!financeValid.has(term))return;financeLast=financeValid.has(nextTerm)?nextTerm:term;if(complete)financeDone.add(term);persistFinance();if(financeUid&&financeBridge)financeBridge.push('glossary',{union:{done:[...financeDone]},patch:{last:financeLast},finished:financeDone.size===financeValid.size});updateFinanceMarks()}
+readFinance();if(window.SLCourseSync)financeBridge=window.SLCourseSync.connect('finance',{onAccount:uid=>{financeUid=uid;readFinance();updateFinanceMarks();const list=document.getElementById?.('academy-terms');states.get(list)?.refresh?.()},onRows:rs=>{const r=rs.find(x=>x.scope==='glossary');if(!r)return;const beforeDone=financeDone.size,beforeLast=financeLast;if(Array.isArray(r.state?.done))for(const x of r.state.done)if(financeValid.has(x))financeDone.add(x);if(financeValid.has(r.state?.last))financeLast=r.state.last;persistFinance();updateFinanceMarks();if(financeDone.size!==beforeDone||financeLast!==beforeLast){const list=document.getElementById?.('academy-terms');states.get(list)?.refresh?.()}},onStatus:s=>{financeStatus=s;updateFinanceMarks()}});
 function el(tag,txt){const e=document.createElement(tag);if(txt!==undefined)e.textContent=txt;return e}
 window.renderSunlightAcademy=function(list,lang,originalLabels){
  lang=financeLocale(lang);
- const i=lang==='ru'?1:lang==='uk'?2:0,ui=financeUI(lang),w=ui.words,cp=financeCopy(lang),local=localized[lang]||financePacks.get(lang)||{},course=list.id==='academy-terms';
- const old=states.get(list)||{query:'',group:course?(financeGroupOf(financeNextTerm())||financeCourseOrder[0]):'',open:new Set()};
+ const i=lang==='ru'?1:lang==='uk'?2:0,ui=financeUI(lang),w=ui.words,cp=financeCopy(lang),gc=financeGuidedCopy(lang),local=localized[lang]||financePacks.get(lang)||{},course=list.id==='academy-terms';
+ const old=states.get(list)||{query:'',group:course?(financeGroupOf(financeNextTerm())||financeCourseOrder[0]):'',open:new Set(),owner:financeUid};
+ if(course&&old.owner!==financeUid){old.owner=financeUid;old.completedModule=null;old.group=financeGroupOf(financeNextTerm())||financeCourseOrder[0];old.query='';old.open.clear();}
+ function guided(){return course&&Boolean(select.value)&&!search.value.trim();}
+ function nextInGroup(group,after=null){const items=financeModuleRows.get(group)||[],start=after?items.findIndex(r=>r[1]===after)+1:0;return [...items.slice(start),...items.slice(0,start)].find(r=>r[1]!==after&&!financeDone.has(r[1]))?.[1]||null;}
+ function initialTerm(group){return financeLast&&financeGroupOf(financeLast)===group&&!financeDone.has(financeLast)?financeLast:nextInGroup(group)||(financeModuleRows.get(group)||[])[0]?.[1]||null;}
  const token={};old.token=token;if(old.tools)old.tools.remove();if(old.courseNav)old.courseNav.remove();
  list.replaceChildren();
  const tools=el('div');tools.className='sl-academy-controls';
@@ -126,7 +133,7 @@ window.renderSunlightAcademy=function(list,lang,originalLabels){
  }
  resume.onclick=()=>{const term=financeNextTerm();if(!term)return;
   if(course){search.value='';select.value=financeGroupOf(term);}else{search.value=term;select.value='';}
-  old.open.add(term);draw();
+  if(course)old.open.clear();old.open.add(term);draw();
   if(course)scrollToTerm(term);else list.querySelector('details')?.scrollIntoView({block:'nearest',behavior:'smooth'});
  };
  const complete=financeEmbedded.has(lang)?rows.length:Object.keys(local).length,pending=financePackManifest[lang]&&!financePacks.has(lang)&&!financePackErrors.has(lang);
@@ -135,7 +142,16 @@ window.renderSunlightAcademy=function(list,lang,originalLabels){
  let nav=null,previous=null,next=null,allTopics=null,moduleLabel=null;
  const moduleButtons=new Map();
  function choose(group){
-  search.value='';select.value=group;draw();
+  search.value='';select.value=group;old.completedModule=null;old.open.clear();const term=group?initialTerm(group):null;if(term){old.open.add(term);if(!financeDone.has(term))recordFinance(term);}draw();if(term)scrollToTerm(term);
+ }
+ function advance(term){
+  if(financeDone.has(term))return;
+  if(!guided()){recordFinance(term,true);return;}
+  const group=financeGroupOf(term),j=financeCourseOrder.indexOf(group);let target=nextInGroup(group,term),targetGroup=group;
+  if(!target){const order=[...financeCourseOrder.slice(j+1),...financeCourseOrder.slice(0,j)];for(const id of order){target=nextInGroup(id);if(target){targetGroup=id;break;}}}
+  if(targetGroup!==group||!target){old.completedModule=group;}else old.completedModule=null;
+  recordFinance(term,true,target);old.open.clear();
+  if(target){select.value=targetGroup;old.open.add(target);draw();scrollToTerm(target);}else{draw();moduleLabel?.scrollIntoView({block:'nearest',behavior:'auto'});}
  }
  if(course){
   nav=el('section');nav.className='sf-course-navigation';nav.setAttribute('dir',lang==='ar'?'rtl':'ltr');nav.setAttribute('aria-label',cp[0]);
@@ -173,21 +189,24 @@ window.renderSunlightAcademy=function(list,lang,originalLabels){
   list.before(nav);
  }else tools.append(search,select,count,status,resume,note,refs,coverage);
  list.setAttribute('dir',lang==='ar'?'rtl':'ltr');tools.setAttribute('dir',lang==='ar'?'rtl':'ltr');
- list.before(tools);old.tools=tools;old.courseNav=nav;states.set(list,old);
+ list.before(tools);old.tools=tools;old.courseNav=nav;old.refresh=()=>{if(list.isConnected)window.renderSunlightAcademy(list,lang,originalLabels)};states.set(list,old);
  function updateNavigation(){
   if(!course)return;
   for(const [id,b] of moduleButtons)b.setAttribute('aria-pressed',String(id===old.group));
   const j=financeCourseOrder.indexOf(old.group),m=financeModuleSnapshot(lang)[j];
   previous.disabled=j<=0;next.disabled=j===financeCourseOrder.length-1;
   allTopics.setAttribute('aria-pressed',String(j<0));
-  moduleLabel.textContent=m?(String(m.number).padStart(2,'0')+' / '+financeCourseOrder.length+' · '+m.title+' · '+m.total+' '+cp[1]):w[0]+' · '+rows.length+' '+cp[1];
+  moduleLabel.textContent=(old.completedModule?'✓ '+(ui.groups[old.completedModule]||groups[old.completedModule][i])+' · '+financeWords().done+' — ':'')+(m?(String(m.number).padStart(2,'0')+' / '+financeCourseOrder.length+' · '+m.title+' · '+m.done+' / '+m.total+' '+cp[1]):w[0]+' · '+rows.length+' '+cp[1]);
  }
  function draw(){
-  list.replaceChildren();old.query=search.value;old.group=select.value;updateNavigation();
+  list.replaceChildren();old.query=search.value;old.group=select.value;
+  const active=guided()?initialTerm(old.group):null;
+  if(guided()){const existing=[...old.open].find(term=>financeGroupOf(term)===old.group&&(term===active||financeDone.has(term)));old.open.clear();const term=existing||active;if(term)old.open.add(term);}
+  updateNavigation();
   const q=old.query.trim().toLocaleLowerCase(),source=course?financeCourseRows:rows;
   const found=source.filter(r=>(!old.group||r[0]===old.group)&&(!q||[...r,...(local[r[1]]||[]),originalLabels?.[r[1]]?.join(' ')||''].join(' ').toLocaleLowerCase().includes(q)));
   const moduleTotal=course&&old.group?(financeModuleRows.get(old.group)?.length||rows.length):rows.length;
-  count.textContent=found.length+' / '+moduleTotal+' '+(course?cp[1]:w[2]);
+  count.textContent=course?(guided()?gc[1]+': '+moduleTotal:gc[2]+': '+found.length):found.length+' / '+moduleTotal+' '+w[2];
   if(!found.length){list.append(el('dt',w[6]));updateFinanceMarks();return}
   const fragment=document.createDocumentFragment();
   for(const r of found){
@@ -196,20 +215,21 @@ window.renderSunlightAcademy=function(list,lang,originalLabels){
    if(course){const n=financeModuleRows.get(r[0]).findIndex(x=>x[1]===r[1])+1;const prefix=el('span',String(n).padStart(2,'0')+' · ');prefix.className='sf-course-lesson-number';prefix.setAttribute('aria-hidden','true');dt.prepend(prefix);}
    if(i!==0||title!==r[1]){const alias=el('small',' · '+r[1]);dt.append(alias)}
    if(course){const check=el('span',' ✓');check.className='sf-course-lesson-check';check.dataset.slFinanceLessonCheck=r[1];check.hidden=!financeDone.has(r[1]);check.setAttribute('aria-label',financeWords().done);check.title=financeWords().done;dt.append(check);}
-   const dd=el('dd'),details=el('details');details.dataset.slFinanceDetail=r[1];details.open=old.open.has(r[1]);
-   details.addEventListener('toggle',()=>{if(details.open){old.open.add(r[1]);recordFinance(r[1])}else old.open.delete(r[1])});
-   const summary=el('summary',w[3]),p=el('p',explain),prompt=el('p',w[8]);prompt.className='sl-academy-note';
+   const dd=el('dd'),details=el('details'),locked=guided()&&r[1]!==active&&!financeDone.has(r[1]);details.dataset.slFinanceDetail=r[1];details.open=!locked&&old.open.has(r[1]);if(guided())wrapper.dataset.sfCourseLessonState=financeDone.has(r[1])?'complete':locked?'upcoming':'active';
+   details.addEventListener('toggle',()=>{if(!details.isConnected)return;if(details.open){if(locked){details.open=false;return;}if(guided()){for(const other of list.querySelectorAll('details[data-sl-finance-detail]'))if(other!==details)other.open=false;const already=old.open.has(r[1]);old.open.clear();old.open.add(r[1]);if(!already&&!financeDone.has(r[1]))recordFinance(r[1]);}else if(!old.open.has(r[1])){old.open.add(r[1]);if(!course)recordFinance(r[1]);}}else old.open.delete(r[1]);});
+   const summary=el('summary',locked?'🔒 '+gc[4]:guided()&&!financeDone.has(r[1])?'▶ '+gc[3]:w[3]),p=el('p',explain),prompt=el('p',w[8]);prompt.className='sl-academy-note';
    const button=el('button',w[4]);button.type='button';button.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(title+' — '+explain);button.textContent=w[5]}catch{const range=document.createRange();range.selectNodeContents(p);const selection=window.getSelection();selection.removeAllRanges();selection.addRange(range)}});
+   if(locked){summary.setAttribute('aria-disabled','true');summary.addEventListener('click',e=>e.preventDefault());summary.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' ')e.preventDefault();});}
    details.append(summary);
    if(!full&&translated?.[1]&&!financeEmbedded.has(lang))details.append(el('p',translated[1]));
    if(!full&&!financeEmbedded.has(lang)){const fallback=el('p',ui.status[1]);fallback.className='sl-academy-note';details.append(fallback);p.setAttribute('dir','ltr');p.setAttribute('lang','en');}else p.setAttribute('lang',lang);
-   const mark=el('button');mark.type='button';mark.dataset.slFinanceTerm=r[1];mark.disabled=financeDone.has(r[1]);mark.textContent=mark.disabled?'✓ '+financeWords().done:financeWords().mark||'Mark as completed';mark.onclick=()=>recordFinance(r[1],true);
-   details.append(p,prompt,button,mark);dd.append(details);wrapper.append(dt,dd);fragment.append(wrapper);
+   const mark=el('button');mark.type='button';mark.dataset.slFinanceTerm=r[1];mark.disabled=financeDone.has(r[1]);mark.lang=lang;mark.dataset.slFinanceGuided=String(guided());mark.textContent=mark.disabled?'✓ '+financeWords().done:guided()?financeGuidedLabel(lang):financeWords().mark||'Mark as completed';mark.onclick=()=>advance(r[1]);
+   if(guided()){mark.className='sf-course-understood';if(locked){mark.disabled=true;details.append(p,prompt,button);}else details.append(p,prompt,mark,button);}else if(course)details.append(p,prompt,button);else details.append(p,prompt,button,mark);dd.append(details);wrapper.append(dt,dd);fragment.append(wrapper);
   }
   list.append(fragment);updateFinanceMarks();
  }
  // Typing a query searches all topics; the topic select can subsequently narrow the results.
- search.addEventListener('input',()=>{if(course&&search.value.trim())select.value='';draw()});select.addEventListener('change',draw);
+ search.addEventListener('input',()=>{if(course&&search.value.trim())select.value='';if(course)old.completedModule=null;draw()});select.addEventListener('change',()=>{if(course){old.open.clear();old.completedModule=null;}draw();});
  draw();if(pending)loadFinancePack(lang).then(()=>{if(list.isConnected&&states.get(list)?.token===token)window.renderSunlightAcademy(list,lang,originalLabels)});
 };
 window.sunlightAcademyCount=rows.length;
