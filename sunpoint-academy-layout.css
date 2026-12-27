@@ -220,3 +220,485 @@
 @media(prefers-reduced-motion:reduce){
   #academySection .sl-academy-grid button{transition:none!important}
 }
+
+/* Lesson reading surfaces · crypto modules and the finance glossary share one hierarchy. */
+#academySection {
+  --spa-reading:#e9e2f4;
+  --spa-reading-muted:#c7badc;
+  --spa-reading-accent:#dec1ff;
+  --spa-reading-focus:#e3ccff;
+  --spa-reading-border:#54426f;
+}
+#academySection #sm-course .spa-sidebar,
+#academySection #sm-course .spa-course-body,
+#academySection #sm-course .spa-progress-card,
+#academySection #sm-course .spa-outcomes-card {
+  background:linear-gradient(145deg,#211b31,#191722 78%);
+  border-color:#47385f;
+  border-radius:16px;
+  box-shadow:inset 0 1px #ffffff0d,0 6px 18px #0a081225;
+  padding:clamp(13px,2vw,24px);
+}
+#academySection #sm-course .spa-side-heading {
+  color:var(--spa-reading-accent)!important;
+  font-size:17px;
+  font-weight:750;
+  text-shadow:0 0 11px #a77be52e;
+}
+#academySection #sm-course .spa-module-list {gap:9px}
+#academySection #sm-course .spa-module-button {
+  background:#282038;
+  border-color:#4e3c66;
+  color:#e9dff9;
+  border-radius:10px;
+}
+#academySection #sm-course .spa-module-button[aria-pressed=true] {
+  background:#3b2959;
+  border-color:#ae87e7;
+  color:#f9f1ff;
+  box-shadow:inset 3px 0 #b78bea;
+}
+#academySection #sm-course[dir=rtl] .spa-module-button[aria-pressed=true]{
+  box-shadow:inset -3px 0 #b78bea;
+}
+#academySection #sm-course .spa-lesson-button {
+  border-radius:9px;
+  color:#d3c5e8;
+}
+#academySection #sm-course .spa-lesson-button[aria-current=step] {
+  background:#36254d;
+  border-color:#ac80df;
+  color:#f8edff;
+}
+#academySection #sm-course .spa-step-number{
+  background:#3d2d56;
+  color:#e5ceff;
+}
+#academySection #sm-course .spa-check {color:#9ce5ce}
+#academySection #sm-course .spa-course-body {
+  gap:16px;
+  color:var(--spa-reading);
+  line-height:1.7;
+  font-size:clamp(15px,1.3vw,17px);
+  text-align:start;
+  overflow-wrap:anywhere;
+}
+#academySection #sm-course .spa-course-body > h4:first-child {
+  justify-self:start;
+  display:inline-flex;
+  align-items:center;
+  min-height:34px;
+  max-width:100%;
+  box-sizing:border-box;
+  margin:0 0 1px!important;
+  padding:6px 11px;
+  border:1px solid #7754a1;
+  border-radius:8px;
+  background:#33234b;
+  color:#e3caff!important;
+  font-size:13px;
+  font-weight:700;
+  line-height:1.45;
+  letter-spacing:normal;
+}
+#academySection #sm-course .spa-course-body > h4:not(:first-child) {
+  margin:0!important;
+  padding-bottom:11px;
+  border-bottom:1px solid #624881;
+  color:#ead5ff!important;
+  font-size:clamp(22px,2.15vw,30px);
+  font-weight:760;
+  line-height:1.24;
+  text-shadow:0 0 16px #b087f23a;
+}
+#academySection #sm-course .spa-course-body > p{
+  color:var(--spa-reading);
+  margin:0;
+  max-inline-size:80ch;
+  font-size:clamp(15px,1.3vw,17px);
+  line-height:1.7;
+  overflow-wrap:anywhere;
+  hyphens:auto;
+  text-wrap:pretty;
+}
+#academySection #sm-course .spa-course-body > p.sm-course-example {
+  background:linear-gradient(120deg,#34254b,#2a203c);
+  border:1px solid #593f7d;
+  border-inline-start:4px solid #bd97ff;
+  padding:14px 16px;
+  border-radius:10px;
+  max-inline-size:none;
+  color:#eddfff;
+  line-height:1.67;
+  box-shadow:inset 0 0 14px #b57bff0c;
+}
+#academySection #sm-course .spa-course-body > strong {
+  color:#dec1ff;
+  font-size:16px;
+  font-weight:750;
+  line-height:1.5;
+  margin-top:4px;
+}
+#academySection #sm-course .spa-course-body > strong + p{
+  color:#f1e8fb;
+  font-weight:600;
+  margin-top:-6px;
+}
+#academySection #sm-course .spa-course-body .sm-course-choices {
+  gap:9px;
+}
+#academySection #sm-course .spa-course-body .sm-course-choices > button {
+  display:flex;
+  align-items:center;
+  width:100%;
+  box-sizing:border-box;
+  text-align:start;
+  padding:12px 14px;
+  min-height:48px;
+  border:1px solid #5c477d;
+  border-radius:11px;
+  background:#2a233a;
+  color:#efe7f9;
+  font-size:15px;
+  line-height:1.55;
+  white-space:normal;
+  overflow-wrap:anywhere;
+}
+#academySection #sm-course .spa-course-body .sm-course-choices > button[data-result=correct] {
+  background:#18392e!important;
+  border-color:#66cdaa!important;
+  color:#c7f5e5!important;
+  opacity:1!important;
+}
+#academySection #sm-course .spa-course-body .sm-course-choices > button[data-result=wrong] {
+  background:#49252e!important;
+  border-color:#e98c9e!important;
+  color:#ffdae0!important;
+  opacity:1!important;
+}
+#academySection #sm-course .spa-course-body > p[role=status]{
+  padding:13px 15px;
+  border:1px solid #756392;
+  border-radius:10px;
+  background:#2c2540;
+  color:#e6d7f7;
+  max-inline-size:none;
+  font-weight:650;
+}
+#academySection #sm-course .spa-course-body:has(.sm-course-choices [data-result=correct]) > p[role=status]{
+  background:#18392e;
+  border-color:#66cdaa;
+  color:#c7f5e5;
+}
+#academySection #sm-course .spa-course-body:has(.sm-course-choices [data-result=wrong]) > p[role=status]{
+  background:#49252e;
+  border-color:#e98c9e;
+  color:#ffdae0;
+}
+#academySection #sm-course .spa-course-body .sm-course-nav {
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+}
+#academySection #sm-course .spa-course-body .sm-course-nav button {
+  flex:1 1 105px;
+  min-height:48px;
+  padding:10px 12px;
+  border:1px solid #8d6eb9;
+  border-radius:10px;
+  background:#34264d;
+  color:#e9d9ff;
+  font-size:14px;
+  font-weight:700;
+  white-space:normal;
+  overflow-wrap:anywhere;
+}
+#academySection #sm-course .spa-course-body .sm-course-nav button:last-child:not(:disabled){
+  border-color:#b99ae6;
+  background:#65419e;
+  color:#fff;
+}
+#academySection #sm-course .spa-course-body .sm-course-nav button:disabled{
+  background:#24212c;
+  border-color:#4c4358;
+  color:#b7aac7;
+  opacity:1;
+  cursor:not-allowed;
+}
+#academySection #sm-course .spa-course-body .sm-course-calc{
+  min-width:0;
+  max-width:100%;
+  box-sizing:border-box;
+  margin:0;
+  padding:11px 14px;
+  border:1px solid #594479;
+  border-radius:12px;
+  background:#231c33;
+}
+#academySection #sm-course .spa-course-body .sm-course-calc > summary{
+  padding:8px 2px;
+  min-height:44px;
+  box-sizing:border-box;
+  cursor:pointer;
+  color:#e6cfff;
+  font-size:15px;
+  font-weight:700;
+  line-height:1.5;
+  overflow-wrap:anywhere;
+}
+#academySection #sm-course .spa-course-body .sm-course-calc > summary::marker{color:#bb97f7}
+#academySection #sm-course .spa-course-body .sm-course-calc a{
+  color:#d7bbff;
+  text-underline-offset:3px;
+}
+#academySection #sm-course .spa-course-body .sm-course-fields {
+  gap:11px;
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,145px),1fr));
+}
+#academySection #sm-course .spa-course-body .sm-course-fields label {
+  color:#d4c5eb;
+  font-size:13px;
+  line-height:1.45;
+  overflow-wrap:anywhere;
+  min-width:0;
+}
+#academySection #sm-course .spa-course-body .sm-course-fields input {
+  min-height:44px;
+  padding:9px 10px;
+  border:1px solid #786499;
+  border-radius:8px;
+  background:#1a1625;
+  color:#f2eafa;
+  font:inherit;
+  font-size:16px;
+}
+#academySection #sm-course .spa-course-body .sm-course-result > div{
+  gap:8px;
+  padding:7px 2px;
+  color:#d9cdec;
+  border-bottom:1px solid #4d3f63;
+  overflow-wrap:anywhere;
+}
+#academySection #sm-course .spa-course-body .sm-course-result strong {
+  color:#e5c8ff;
+  font-weight:700;
+  font-variant-numeric:tabular-nums;
+}
+#academySection #sm-course .spa-course-body small {
+  color:#c7badc;
+  font-size:13px;
+  line-height:1.55;
+  opacity:1;
+}
+#academySection #sm-course .spa-overall-value {
+  color:#e0c3ff;
+  text-shadow:0 0 12px #a275dc43;
+}
+#academySection #sm-course .spa-progress-card progress {
+  border-radius:8px;
+  border:1px solid #655079;
+  background:#342843;
+  overflow:hidden;
+  color:#bd97ff;
+}
+#academySection #sm-course .spa-progress-card progress::-webkit-progress-bar {background:#342843;border-radius:8px}
+#academySection #sm-course .spa-progress-card progress::-webkit-progress-value {background:linear-gradient(90deg,#7f54c0,#bf98ff);border-radius:8px}
+#academySection #sm-course .spa-progress-card progress::-moz-progress-bar {background:linear-gradient(90deg,#7f54c0,#bf98ff);border-radius:8px}
+#academySection #sl-finance-material h3#academy-glossary {
+  color:#e4c9ff!important;
+  font-size:clamp(20px,2.2vw,26px);
+  line-height:1.35;
+  text-shadow:0 0 14px #ba88ee35;
+}
+#academySection #sl-finance-material .sl-academy-controls {
+  gap:9px;
+}
+#academySection #sl-finance-material .sl-academy-controls :is(input,select) {
+  box-sizing:border-box;
+  min-height:46px;
+  border:1px solid #71598d;
+  background:#201a2e;
+  color:#f4eafa;
+  border-radius:10px;
+  font-size:16px;
+  line-height:1.4;
+}
+#academySection #sl-finance-material .sl-academy-controls input::placeholder {
+  color:#baa9cf;
+  opacity:1;
+}
+#academySection #sl-finance-material .sl-academy-controls [aria-live] {
+  color:#ddc1ff;
+  font-size:14px;
+  font-variant-numeric:tabular-nums;
+  font-weight:700;
+}
+#academySection #sl-finance-material .sl-academy-controls [data-sl-finance-progress]{
+  color:#dac6f3;
+  font-variant-numeric:tabular-nums;
+}
+#academySection #sl-finance-material .sl-academy-controls .sl-course-import {
+  min-height:44px;
+  width:fit-content;
+  max-width:100%;
+  border:1px solid #a989d9;
+  background:#533780;
+  color:#fff;
+  border-radius:10px;
+  padding:10px 16px;
+  white-space:normal;
+  overflow-wrap:anywhere;
+}
+#academySection #sl-finance-material #academy-terms .sl-academy-entry {
+  box-sizing:border-box;
+  min-width:0;
+  margin:0 0 11px;
+  padding:13px 15px;
+  background:linear-gradient(145deg,#282033,#201b2c 72%);
+  border:1px solid #5b4675;
+  border-radius:12px;
+  scroll-margin-block-start:10px;
+}
+#academySection #sl-finance-material #academy-terms .sl-academy-entry:has(details[open]){
+  border-color:#ad84e2;
+  background:linear-gradient(145deg,#312344,#241c34 72%);
+  box-shadow:inset 0 0 0 1px #a875dc22,0 3px 15px #0b071447;
+}
+#academySection #sl-finance-material .sl-academy-entry > dt {
+  color:#e5ceff!important;
+  font-size:clamp(17px,1.7vw,21px);
+  font-weight:750;
+  line-height:1.45;
+  text-shadow:0 0 8px #a67ada25;
+  text-align:start;
+  overflow-wrap:anywhere;
+  hyphens:auto;
+}
+#academySection #sl-finance-material .sl-academy-entry > dt > small {
+  color:#beafd2;
+  font-size:13px;
+  font-weight:500;
+  opacity:1;
+}
+#academySection #sl-finance-material .sl-academy-entry > dd {
+  min-width:0;
+  margin:8px 0 0!important;
+  text-align:start;
+}
+#academySection #sl-finance-material .sl-academy-entry details > summary {
+  box-sizing:border-box;
+  min-height:44px;
+  padding:10px 12px;
+  border:1px solid #745b99;
+  border-radius:9px;
+  background:#2e2341;
+  color:#e8d3ff;
+  list-style-position:inside;
+  font-size:14px;
+  font-weight:700;
+  line-height:1.45;
+  overflow-wrap:anywhere;
+}
+#academySection #sl-finance-material .sl-academy-entry details > summary::marker{color:#c39dff}
+#academySection #sl-finance-material .sl-academy-entry details[open] > summary{
+  background:#3d2c56;
+  border-color:#ac80e0;
+}
+#academySection #sl-finance-material .sl-academy-entry details > p:not(.sl-academy-note){
+  color:#f0e7f8;
+  font-size:clamp(15px,1.3vw,17px);
+  line-height:1.75;
+  margin:14px 0;
+  padding:0 12px;
+  max-inline-size:79ch;
+  overflow-wrap:anywhere;
+  text-wrap:pretty;
+  hyphens:auto;
+}
+#academySection #sl-finance-material .sl-academy-entry .sl-academy-note{
+  margin:12px 0;
+  padding:10px 12px;
+  border-inline-start:3px solid #b18be8;
+  border-radius:7px;
+  background:#34284a;
+  color:#dfcdef;
+  font-size:13px;
+  line-height:1.55;
+  opacity:1;
+}
+#academySection #sl-finance-material .sl-academy-entry details > button {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:44px;
+  max-width:100%;
+  box-sizing:border-box;
+  margin:3px 6px 4px 0;
+  padding:8px 13px;
+  border:1px solid #8465aa;
+  border-radius:9px;
+  background:#392a50;
+  color:#eadbff;
+  font-size:13px;
+  font-weight:650;
+  line-height:1.4;
+  white-space:normal;
+  overflow-wrap:anywhere;
+  text-align:center;
+}
+#academySection #sl-finance-material[dir=rtl] .sl-academy-entry details > button{margin:3px 0 4px 6px}
+#academySection #sl-finance-material .sl-academy-entry button[data-sl-finance-term]:not(:disabled){
+  background:#65419d;
+  border-color:#b89ae7;
+  color:#fff;
+}
+#academySection #sl-finance-material .sl-academy-entry button[data-sl-finance-term]:disabled{
+  background:#1d3b33;
+  border-color:#75bba6;
+  color:#bcecd9;
+  cursor:default;
+  opacity:1;
+}
+#academySection #sl-finance-material .sl-academy-note {
+  color:#c9bada;
+  font-size:13px;
+  line-height:1.6;
+  opacity:1;
+}
+#academySection #sl-finance-material .sl-academy-note a {
+  color:#e1c4ff;
+  text-underline-offset:3px;
+}
+#academySection #sm-course :is(button,summary,input,a):focus-visible,
+#academySection #sl-finance-material :is(button,summary,input,select,a):focus-visible {
+  outline:2px solid var(--spa-reading-focus)!important;
+  outline-offset:3px;
+}
+@media(hover:hover) {
+  #academySection #sm-course .spa-course-body .sm-course-choices > button:not(:disabled):hover{
+    background:#3e2b58;
+    border-color:#bb97e9;
+  }
+  #academySection #sm-course .spa-course-body .sm-course-nav button:not(:disabled):hover,
+  #academySection #sl-finance-material .sl-academy-entry details > button:not(:disabled):hover{
+    background:#7049aa;
+    color:#fff;
+    border-color:#d6b9ff;
+  }
+  #academySection #sl-finance-material .sl-academy-entry details > summary:hover{
+    background:#422c5b;
+    border-color:#bd97f0;
+  }
+}
+@media(max-width:540px){
+  #academySection #sm-course .spa-course-body{gap:13px;padding:15px}
+  #academySection #sm-course .spa-course-body > h4:not(:first-child){font-size:22px}
+  #academySection #sm-course .spa-course-body .sm-course-example{padding:12px 13px}
+  #academySection #sm-course .spa-course-body .sm-course-choices > button{padding:11px 12px}
+  #academySection #sl-finance-material .sl-academy-controls{grid-template-columns:minmax(0,1fr)}
+  #academySection #sl-finance-material #academy-terms .sl-academy-entry{padding:12px}
+  #academySection #sl-finance-material .sl-academy-entry details > p:not(.sl-academy-note){padding:0 3px}
+}
+@media(max-width:350px){
+  #academySection #sl-finance-material .sl-academy-entry details > button{display:flex;width:100%;margin:6px 0!important}
+}
