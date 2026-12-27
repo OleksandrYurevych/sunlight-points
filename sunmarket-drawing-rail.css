@@ -1,0 +1,70 @@
+/* Compact trading-chart drawing rail. Load after the original candle layout styles. */
+#sunmarket-demo #sm-candle-shell{min-width:0;gap:8px;align-items:start}
+#sm-candle-shell #sm-drawing-tools{
+  display:flex;align-items:center;gap:4px;min-width:0;max-width:100%;padding:5px;
+  border:1px solid #354054;border-radius:10px;background:#141e2b;
+  scrollbar-color:#5e5278 #192231;scrollbar-width:thin;
+}
+#sm-candle-shell #sm-drawing-tools button{
+  box-sizing:border-box;position:relative;display:inline-flex;align-items:center;justify-content:center;
+  min-width:40px;min-height:40px;flex:0 0 auto;gap:6px;padding:6px 8px;font:600 11px/1.25 system-ui,sans-serif;
+  color:#d6dbeb;background:#192432;border:1px solid #39475b;border-radius:7px;cursor:pointer;
+  text-align:center;transition:background-color .13s,border-color .13s;
+}
+#sm-candle-shell #sm-drawing-tools button:hover:not(:disabled){background:#2b3044;border-color:#9183b9;color:#f0eaff}
+#sm-candle-shell #sm-drawing-tools button:focus-visible{outline:2px solid #ccb2ff;outline-offset:2px;z-index:1}
+#sm-candle-shell #sm-drawing-tools button[aria-pressed="true"]{background:#413354;border-color:#c6a6fa;color:#efe6ff;box-shadow:inset 0 0 0 1px #b48dea42}
+#sm-candle-shell #sm-drawing-tools button:disabled{opacity:.45;cursor:default}
+#sm-candle-shell #sm-drawing-tools [data-tool-icon],#sm-candle-shell #sm-drawing-tools .sm-draw-icon{
+  display:inline-grid;place-items:center;flex:0 0 23px;width:23px;height:23px;min-width:23px;line-height:1;font-size:19px;
+}
+#sm-candle-shell #sm-drawing-tools svg{width:23px;height:23px;flex:none;pointer-events:none}
+#sm-candle-shell #sm-drawing-tools [data-tool-label],#sm-candle-shell #sm-drawing-tools .sm-draw-label{overflow-wrap:normal}
+#sm-candle-shell #sm-drawing-tools small{color:#bdc7da;font:11px/1.35 system-ui,sans-serif;min-width:0}
+#sm-candle-shell #sm-demo-chart{min-width:0;max-width:100%;width:100%;display:block}
+#sm-candle-shell #sm-candle-aside{min-width:0;max-width:100%}
+@media (min-width:901px){
+  #sunmarket-demo #sm-candle-shell,#sunmarket-demo.sm-paper-active #sm-candle-shell.has-candle{
+    grid-template-columns:50px minmax(0,1fr);grid-template-rows:auto auto;gap:8px;
+  }
+  #sunmarket-demo #sm-candle-shell > #sm-drawing-tools{
+    grid-column:1;grid-row:1/span 2;align-self:start;flex-direction:column;flex-wrap:nowrap;align-items:center;
+    width:50px;max-block-size:min(75vh,680px);overflow-x:hidden;overflow-y:auto;
+    overscroll-behavior:contain;box-sizing:border-box;padding:4px;gap:3px;
+  }
+  #sunmarket-demo #sm-candle-shell > #sm-demo-chart{grid-column:2;grid-row:1}
+  #sunmarket-demo #sm-candle-shell > #sm-candle-aside{grid-column:2;grid-row:2}
+  #sm-candle-shell #sm-drawing-tools button{
+    width:40px;height:40px;min-width:40px;min-height:40px;padding:3px;flex:0 0 40px;
+  }
+  /* Preserve the textual labels for assistive technology. The button title remains a native tooltip. */
+  #sm-candle-shell #sm-drawing-tools [data-tool-label],#sm-candle-shell #sm-drawing-tools .sm-draw-label{
+    position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;
+    clip:rect(0,0,0,0);clip-path:inset(50%);white-space:nowrap;border:0;
+  }
+  #sm-candle-shell #sm-drawing-tools small{font-size:10px;text-align:center;flex:none;overflow-wrap:anywhere;max-width:100%;padding:3px 0}
+}
+@media (min-width:1050px){
+  #sunmarket-demo:not(.sm-paper-active) #sm-candle-shell.has-candle{
+    grid-template-columns:50px minmax(0,1fr) minmax(230px,300px);
+    grid-template-rows:auto;gap:8px;
+  }
+  #sunmarket-demo:not(.sm-paper-active) #sm-candle-shell.has-candle > #sm-drawing-tools{grid-row:1}
+  #sunmarket-demo:not(.sm-paper-active) #sm-candle-shell.has-candle > #sm-candle-aside{grid-column:3;grid-row:1}
+}
+@media (max-width:900px){
+  #sunmarket-demo #sm-candle-shell,#sunmarket-demo.sm-paper-active #sm-candle-shell.has-candle{
+    grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto auto;
+  }
+  #sunmarket-demo #sm-candle-shell > #sm-drawing-tools{
+    grid-column:1;grid-row:1;flex-direction:row;flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;
+    max-width:100%;padding:5px;gap:4px;overscroll-behavior-inline:contain;touch-action:pan-x;
+  }
+  #sunmarket-demo #sm-candle-shell > #sm-demo-chart{grid-column:1;grid-row:2}
+  #sunmarket-demo #sm-candle-shell > #sm-candle-aside{grid-column:1;grid-row:3}
+  #sm-candle-shell #sm-drawing-tools button{
+    min-width:44px;min-height:44px;flex:0 0 auto;padding:6px 8px;max-width:147px;
+  }
+  #sm-candle-shell #sm-drawing-tools small{flex:0 0 auto;max-width:180px;padding:3px 6px;overflow-wrap:anywhere}
+}
+@media (prefers-reduced-motion:reduce){#sm-candle-shell #sm-drawing-tools button{transition:none}}
