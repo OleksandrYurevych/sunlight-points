@@ -809,7 +809,7 @@
   const aliases={ua:'uk',no:'nb'};
   const language=()=>{let raw=String(w.SLGlobalLanguage?.get?.()||w.SunlightLanguage?.get?.()||d.documentElement.lang||navigator.language||'en').toLowerCase().split('-')[0];return aliases[raw]||raw;};const locale=()=>words[language()]||words.en;
   const facts=Array.from({length:12},(_,i)=>i+3); // 3..14 curated items; 15=date, 16=weather, 17=unread count.
-  let host=null,root=null,line=null,viewport=null,toggle=null,caption=null,active=false,manual=false,inView=false,hover=false,focus=false,index=null,bag=[],timer=0,lastWeatherAttempt=0,lastUnreadCycle=-100,cycle=0;
+  let host=null,root=null,track=null,viewport=null,active=false,manual=false,inView=false,hover=false,focus=false,bag=[],queue=[],lastPicked=null,lastWeatherAttempt=0,lastUnreadCycle=-100,cycle=0,backupTimer=0,animationId=0;
   const motion=w.matchMedia?.('(prefers-reduced-motion: reduce)')||{matches:false};
   const random=arr=>arr[Math.floor(Math.random()*arr.length)];
   const noticeVisible=e=>!!(e&&!e.hidden&&!e.inert&&!e.disabled&&!e.closest?.('[hidden],[inert]')&&(!e.getClientRects||e.getClientRects().length));
@@ -823,67 +823,139 @@
   }
   function weather(){try{const v=w.slWeatherTickerSnapshot?.();const temp=v?.temperature??v?.temp,at=v?.observedAt??v?.at;if(!v||typeof v.city!=='string'||!v.city.trim()||!Number.isFinite(temp)||Math.abs(temp)>100||!Number.isFinite(at)||Date.now()-at>1800000||Date.now()-at< -60000)return null;return {...v,temp};}catch{return null;}}
   function requestWeather(){if(!inView||d.hidden||Date.now()-lastWeatherAttempt<300000)return;lastWeatherAttempt=Date.now();try{Promise.resolve(w.slWeatherTickerRefresh?.()).catch(()=>{});}catch{}}
+
   function choose(initial=false){
-    cycle++;if(!initial&&unread()&&cycle-lastUnreadCycle>=5){lastUnreadCycle=cycle;return 17;}
-    if(!bag.length){bag=[...facts,15,16];for(let i=bag.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[bag[i],bag[j]]=[bag[j],bag[i]];}if(bag[0]===index&&bag.length>1)[bag[0],bag[1]]=[bag[1],bag[0]];}
-    if(initial){const n=random(facts);bag.splice(bag.indexOf(n),1);return n;}
-    let next=bag.shift();if(next===16&&!weather()){requestWeather();next=15;}if(next===index&&bag.length){bag.push(next);next=bag.shift();}return next;
+    cycle++;
+    if(!initial&&unread()&&cycle-lastUnreadCycle>=5&&lastPicked!==17){lastUnreadCycle=cycle;lastPicked=17;return 17;}
+    if(!bag.length){
+      bag=[...facts,15,16];
+      for(let i=bag.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[bag[i],bag[j]]=[bag[j],bag[i]];}
+      if(bag[0]===lastPicked&&bag.length>1)[bag[0],bag[1]]=[bag[1],bag[0]];
+    }
+    if(initial){let n=random(facts.filter(k=>k!==lastPicked));bag.splice(bag.indexOf(n),1);lastPicked=n;return n;}
+    let next=bag.shift();
+    if(next===16&&!weather())requestWeather();
+    if(next===lastPicked&&bag.length){bag.push(next);next=bag.shift();}
+    lastPicked=next;return next;
   }
-  function blocked(){return manual||hover||focus||motion.matches||d.hidden||!inView;}
-  function updateText(){const t=locale();caption.textContent='☀';caption.title=t[2];host.setAttribute('aria-label',t[2]);
-    line.removeAttribute('role');line.removeAttribute('tabindex');line.removeAttribute('title');line.classList.remove('sl-notice');
-    const date=()=>{let formatted;try{formatted=new Intl.DateTimeFormat(language(),{weekday:'long',year:'numeric',month:'long',day:'numeric'}).format(new Date());}catch{formatted=new Intl.DateTimeFormat('en',{dateStyle:'full'}).format(new Date());}return '📅 '+t[15]+': '+formatted;};
-    if(index===15)line.textContent=date();
-    else if(index===16){const v=weather();if(!v)line.textContent=date();else{const code=v.weatherCode??v.code,icon=!Number.isFinite(code)?'🌤️':code===0?(v.isDay===false?'🌙':'☀️'):code<=3?'⛅':code<=48?'🌫️':code<=67?'🌧️':code<=77?'❄️':code<=86?'🌦️':'⛈️';line.textContent=icon+' '+t[16]+': ≈ '+v.city.slice(0,70)+' · '+Math.round(v.temp)+' °C · Open-Meteo / ipwho.is';line.title='Open-Meteo · ipwho.is';}}
-    else if(index===17){const notice=unread();if(!notice){index=choose();return updateText();}line.textContent='🔔 '+t[17]+': '+notice.number;line.setAttribute('role','link');line.setAttribute('tabindex','0');line.classList.add('sl-notice');}
-    else line.textContent=t[index]||words.en[index];toggle.textContent=manual?'▶':'Ⅱ';toggle.title=t[manual?1:0];toggle.setAttribute('aria-label',t[manual?1:0]);toggle.setAttribute('aria-pressed',String(manual));toggle.hidden=!!motion.matches;}
-  function stop(){
-    clearTimeout(timer);timer=0;active=false;host?.classList.remove('sl-moving');
+  function dateText(t){
+    let formatted;try{formatted=new Intl.DateTimeFormat(language(),{weekday:'long',year:'numeric',month:'long',day:'numeric'}).format(new Date());}
+    catch{formatted=new Intl.DateTimeFormat('en',{dateStyle:'full'}).format(new Date());}
+    return '📅 '+t[15]+': '+formatted;
+  }
+  function updateItem(item){
+    const t=locale(),node=item.node;
+    node.removeAttribute('role');node.removeAttribute('tabindex');node.removeAttribute('title');node.classList.remove('sl-notice');
+    if(item.kind===17){
+      const n=unread();
+      if(n){node.textContent='🔔 '+t[17]+': '+n.number;node.classList.add('sl-notice');node.setAttribute('role','link');node.setAttribute('tabindex','0');return;}
+      // Never leave an old account's unread count on screen after sign-out/read.
+      item.kind=choose(true);
+    }
+    if(item.kind===15){node.textContent=dateText(t);return;}
+    if(item.kind===16){
+      const v=weather();
+      if(!v){node.textContent=queue.some(other=>other!==item&&other.kind===15)?t[11]:dateText(t);return;}
+      const code=v.weatherCode??v.code,icon=!Number.isFinite(code)?'🌤️':code===0?(v.isDay===false?'🌙':'☀️'):code<=3?'⛅':code<=48?'🌫️':code<=67?'🌧️':code<=77?'❄️':code<=86?'🌦️':'⛈️';
+      node.textContent=icon+' '+t[16]+': ≈ '+v.city.slice(0,70)+' · '+Math.round(v.temp)+' °C · Open-Meteo / ipwho.is';
+      node.title='Open-Meteo · ipwho.is';return;
+    }
+    node.textContent=t[item.kind]||words.en[item.kind];
+  }
+  function addItem(kind){
+    const node=d.createElement('span'),item={kind,node};
+    node.className='phrase';node.dir='auto';node.setAttribute('aria-live','off');
+    updateItem(item);
+    const open=()=>{if(item.kind===17){const n=unread();if(n)n.button.click();}};
+    node.addEventListener('click',open);node.addEventListener('keydown',e=>{if(item.kind===17&&(e.key==='Enter'||e.key===' ')){e.preventDefault();e.stopPropagation();open();}});
+    queue.push(item);track.append(node);return item;
+  }
+  const blocked=()=>manual||hover||focus||motion.matches||d.hidden||!inView;
+  const showStatic=()=>manual||hover||focus||motion.matches;
+  const itemWidth=item=>Math.max(1,item?.node.getBoundingClientRect().width||1);
+  function fill(){
+    // Geometry is measured only on a phrase boundary/resize, never per frame.
+    // Buffer at least the visible width PLUS one entire departing phrase.
+    if(!queue.length)addItem(choose(true));
+    const minWidth=Math.max(180,viewport.clientWidth||180)+itemWidth(queue[0])+24;
+    let width=queue.reduce((sum,item)=>sum+itemWidth(item),0);
+    while((queue.length<4||width<minWidth)&&queue.length<32){
+      const next=addItem(choose());width+=itemWidth(next);
+    }
+  }
+  function stop(staticMode=showStatic()){
+    clearTimeout(backupTimer);backupTimer=0;animationId++;active=false;
+    if(!host)return;
+    host.classList.remove('sl-moving');host.classList.toggle('sl-static',!!staticMode);
+  }
+  function advance(token){
+    if(token!==animationId||!active||blocked())return;
+    // Exactly one complete phrase has left: remove it, shift the buffer, and
+    // restart from zero. The same visible pixels now occupy the same position.
+    stop(false);const old=queue.shift();old?.node.remove();fill();run();
   }
   function run(){
-    stop();
-    if(blocked()||!host?.isConnected)return;
-    active=true;line.classList.add('sl-measure');const width=line.scrollWidth||400;line.classList.remove('sl-measure');line.style.setProperty('--travel',Math.max(100,width)+'px');
-    const seconds=Math.max(19,Math.min(42,width/22+8));line.style.setProperty('--duration',seconds+'s');
-    // A layout read is performed only once per phrase; no continuous JavaScript animation.
-    void line.offsetWidth;host.classList.add('sl-moving');
-    timer=setTimeout(()=>{if(!active||blocked())return;index=choose();updateText();run();},seconds*1000);
+    stop();if(!host?.isConnected||blocked())return;
+    queue.filter(item=>item.kind>=15).forEach(updateItem);
+    if(queue.some(item=>item.kind===16)&&!weather())requestWeather();
+    fill();
+    const distance=itemWidth(queue[0]);
+    const speed=Math.max(20,Math.min(50,(viewport.clientWidth||375)*0.043));
+    const seconds=Math.max(.1,distance/speed);
+    track.style.setProperty('--distance',distance+'px');
+    track.style.setProperty('--duration',seconds+'s');
+    // Flush the boundary styles once, then let the compositor do the motion.
+    void track.offsetWidth;const token=animationId;active=true;host.classList.add('sl-moving');
+    // Native animationend is the seamless primary signal. A conservative
+    // fallback keeps a browser that suppresses the event from stalling.
+    backupTimer=setTimeout(()=>advance(token),seconds*1000+350);
   }
-  function sync(){updateText();run();}
+  function sync(){
+    const t=locale();host.setAttribute('aria-label',t[2]+' · '+t[0]+' / '+t[1]);
+    host.title=t[2];queue.forEach(updateItem);run();
+  }
   function mount(){
     if(host?.isConnected||!d.body)return;
-    host=d.createElement('aside');host.id=id;host.style.cssText='display:block;box-sizing:border-box;width:100%;max-width:100%;min-width:0;margin:12px 0 0;flex:0 0 100%;clear:both;';host.setAttribute('role','region');
+    host=d.createElement('aside');host.id=id;host.style.cssText='display:block;box-sizing:border-box;width:100%;max-width:100%;min-width:0;margin:9px 0 0;flex:0 0 100%;clear:both;';host.setAttribute('role','region');host.tabIndex=0;
     root=host.attachShadow({mode:'open'});
     const style=d.createElement('style');style.textContent=`
-      :host{display:block;min-width:0;max-width:100%;color:#ffdc91;font:500 clamp(12px,1.4vw,14px)/1.4 system-ui,sans-serif;direction:ltr}
-      *{box-sizing:border-box}.bar{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:9px;max-width:100%;min-width:0;padding:3px 8px;border-block:1px solid rgba(205,163,75,.38);background:linear-gradient(90deg,#20232b,#181c23 55%,#25212a);border-radius:6px;overflow:hidden}
-      .lamp{display:grid;place-items:center;color:#ffd46d;font-size:19px;text-shadow:0 0 7px #f0b93d77;flex:none}.viewport{min-width:0;overflow:hidden;position:relative}.phrase{display:block;max-width:100%;min-width:0;overflow-wrap:anywhere;color:#ffe7ad;text-align:center}
-      button{font:700 14px/1 system-ui;border:1px solid #c5a35f88;border-radius:6px;background:#222730;color:#ffe3a6;min-width:40px;min-height:36px;cursor:pointer}button:focus-visible{outline:2px solid #ffdc80;outline-offset:1px}button[hidden]{display:none}.sl-notice{cursor:pointer;text-decoration:underline;text-underline-offset:3px}.sl-notice:focus-visible{outline:2px solid #ffdb80}.sl-measure{display:inline-block!important;width:max-content!important;max-width:none!important;white-space:nowrap!important;animation:none!important}
-      :host(.sl-moving) .phrase{display:inline-block;width:max-content;max-width:none;white-space:nowrap;animation:slKnowledgeMove var(--duration,22s) linear forwards;will-change:transform}
-      @keyframes slKnowledgeMove{0%,25%{transform:translateX(0)}100%{transform:translateX(calc(-1 * var(--travel,300px)))}}
-      @media(max-width:600px){.bar{gap:6px;padding:3px 5px}.lamp{font-size:16px}button{min-width:37px;min-height:34px}}
-      @media(prefers-reduced-motion:reduce){.phrase{animation:none!important;transform:none!important;white-space:normal!important;max-width:100%!important;width:auto!important}}
+      :host{display:block;min-width:0;max-width:100%;direction:ltr;color:#ffdf96;font:650 clamp(12px,1.35vw,14px)/1.35 system-ui,sans-serif;letter-spacing:.035em;outline:none}
+      :host(:focus-visible){outline:2px solid #d6b15b;outline-offset:2px}
+      *{box-sizing:border-box}
+      .bar{max-width:100%;min-width:0;padding:5px 0;border-block:1px solid #b4812d88;border-radius:2px;background:linear-gradient(100deg,#15151d,#232018 28%,#1c1629 65%,#16171e);box-shadow:inset 0 1px 0 #ecc96b18,inset 0 -1px 0 #a47af21a;overflow:hidden}
+      .viewport{min-width:0;max-width:100%;overflow:hidden;position:relative}
+      .track{display:flex;align-items:center;gap:0;width:max-content;min-width:100%;white-space:nowrap;transform:translateX(0)}
+      .phrase{display:inline-flex;align-items:center;flex:0 0 auto;max-width:none;min-width:0;padding:1px 0 1px 12px;color:#ffe2a0;text-shadow:0 0 7px #e1a74430;white-space:nowrap}
+      .phrase::after{content:'✦';font-size:15px;color:#ffd36b;text-shadow:0 0 7px #ffcf6380,0 0 12px #ac7fe744;display:inline-block;flex:0 0 auto;margin:0 13px 0 22px;direction:ltr}
+      .sl-notice{cursor:pointer;text-decoration:underline;text-underline-offset:3px}.sl-notice:focus-visible{outline:2px solid #ffdb80;outline-offset:1px}
+      :host(.sl-moving) .track{animation:slNewsFlow var(--duration,12s) linear forwards;will-change:transform}
+      @keyframes slNewsFlow{from{transform:translateX(0)}to{transform:translateX(calc(-1 * var(--distance,350px)))}}
+      :host(.sl-static) .track{width:100%;min-width:0;flex-wrap:wrap;justify-content:flex-start;white-space:normal}
+      :host(.sl-static) .phrase{display:inline-block;flex:0 1 auto;max-width:100%;white-space:normal;overflow-wrap:anywhere;padding:2px 10px}
+      :host(.sl-static) .phrase::after{margin-inline:8px}
+      @media(max-width:600px){.bar{padding:4px 0}.phrase{padding-left:8px}.phrase::after{margin:0 10px 0 13px}}
+      @media(prefers-reduced-motion:reduce){.track{animation:none!important;transform:none!important;width:100%;min-width:0;flex-wrap:wrap;white-space:normal}.phrase{display:inline-block;flex:0 1 auto;max-width:100%;white-space:normal;overflow-wrap:anywhere;padding:2px 10px}}
     `;root.append(style);
     const bar=d.createElement('div');bar.className='bar';
-    caption=d.createElement('span');caption.className='lamp';caption.setAttribute('aria-hidden','true');
     viewport=d.createElement('div');viewport.className='viewport';
-    line=d.createElement('span');line.className='phrase';line.dir='auto';line.setAttribute('aria-live','off');
-    toggle=d.createElement('button');toggle.type='button';
-    viewport.append(line);bar.append(caption,viewport,toggle);root.append(bar);
-    // Insert at the end of the page's main/footer container, never over data or controls.
+    track=d.createElement('div');track.className='track';track.setAttribute('aria-live','off');
+    viewport.append(track);bar.append(viewport);root.append(bar);
     const footers=Array.from(d.querySelectorAll('footer')).filter(e=>!e.closest('dialog,[hidden]'));
-    const footer=footers.at(-1);
-    const main=d.querySelector('main');
+    const footer=footers.at(-1),main=d.querySelector('main');
     if(footer)footer.after(host);else if(main)main.append(host);else d.body.append(host);
-    index=index??choose(true);updateText();
-    toggle.addEventListener('click',()=>{manual=!manual;sync();});
-    const openNotice=()=>{if(index===17){const n=unread();if(n)n.button.click();}};line.addEventListener('click',openNotice);line.addEventListener('keydown',e=>{if(index===17&&(e.key==='Enter'||e.key===' ')){e.preventDefault();openNotice();}});
-    // Observe only the existing visible notification controls, never notification content or account records.
-    for(const checkbox of [d.getElementById('header-project-unread'),d.getElementById('header-project-notices'),d.getElementById('sl-holiday-notice-button'),d.getElementById('lp-shared-notice')])if(checkbox&&typeof MutationObserver!=='undefined')new MutationObserver(()=>{if(index===17)sync();}).observe(checkbox,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:['hidden','inert','disabled']});
-    host.addEventListener('pointerenter',e=>{if(e.pointerType!=='touch'){hover=true;stop();}});
+    // Initial buffer contains several different phrases with no visual gap.
+    fill();sync();
+    track.addEventListener('animationend',e=>{if(e.target===track&&e.animationName==='slNewsFlow')advance(animationId);});
+    // No visible pause controls. Hover/focus exposes all queued text; touch users
+    // can tap a non-notification phrase to hold/release the stream.
+    host.addEventListener('pointerenter',e=>{if(e.pointerType!=='touch'){hover=true;stop(true);}});
     host.addEventListener('pointerleave',()=>{hover=false;run();});
-    host.addEventListener('focusin',()=>{focus=true;stop();});
-    host.addEventListener('focusout',()=>{focus=false;run();});
+    host.addEventListener('focusin',()=>{focus=true;stop(true);});
+    host.addEventListener('focusout',e=>{if(e.relatedTarget&&(e.relatedTarget===host||root.contains(e.relatedTarget)))return;focus=false;run();});
+    host.addEventListener('keydown',e=>{if(e.target===host&&(e.key===' '||e.key==='Enter')){e.preventDefault();manual=!manual;run();}});
+    host.addEventListener('click',e=>{if(e.pointerType==='touch'&&!e.composedPath().some(node=>node.classList?.contains('sl-notice'))){manual=!manual;run();}});
+    // Observe only visible header badge controls, not notification content.
+    for(const badge of [d.getElementById('header-project-unread'),d.getElementById('header-project-notices'),d.getElementById('sl-holiday-notice-button'),d.getElementById('lp-shared-notice')])if(badge&&typeof MutationObserver!=='undefined')new MutationObserver(()=>{if(!unread()||!active){queue.filter(item=>item.kind===17).forEach(updateItem);if(active)run();}}).observe(badge,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:['hidden','inert','disabled']});
     if('IntersectionObserver'in w){const io=new IntersectionObserver(entries=>{inView=entries.some(e=>e.isIntersecting);if(inView)run();else stop();},{threshold:0.05});io.observe(host);}else{inView=true;run();}
     d.addEventListener('visibilitychange',()=>{if(d.hidden)stop();else run();});
     motion.addEventListener?.('change',sync);
@@ -893,6 +965,6 @@
     w.addEventListener('storage',e=>{if(e.key==='sl-global-interface-language-v1')sync();});
     w.addEventListener('pagehide',stop);w.addEventListener('pageshow',run);
   }
-  w.SLKnowledgeTicker={version:2,locales:official.length,mount};
+  w.SLKnowledgeTicker={version:3,locales:official.length,mount};
   if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',mount,{once:true});else mount();
 })();
