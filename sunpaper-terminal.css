@@ -93,3 +93,26 @@
 #sun-paper-terminal .paper-course-link{display:inline-flex;justify-content:center;align-items:center;min-height:44px;background:#34245a;border:1px solid #9977e4;color:#f0e6ff;text-decoration:none;border-radius:7px;font-size:13px;font-weight:750;padding:8px 12px}
 #sun-paper-terminal .paper-chart-tools[open] summary{border-bottom:1px solid #3c3453}
 @media(max-width:740px){#sun-paper-terminal .paper-chart-tools summary,#sun-paper-terminal .paper-analysis summary{min-height:44px;display:flex;align-items:center}#sun-paper-terminal .paper-local{display:grid}#sun-paper-terminal .paper-course-link{width:100%}#sun-paper-terminal .paper-chart>header{display:block!important;color:#d9deee!important;text-align:start!important}}
+
+#sun-paper-terminal .paper-market-strip{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px;padding:9px 11px;border:1px solid #33384c;background:#151823;border-radius:9px}
+#sun-paper-terminal .paper-market-strip>div{display:grid;gap:3px;padding:4px 8px;border-inline-end:1px solid #303546}
+#sun-paper-terminal .paper-market-strip>div:last-child{border:0}
+#sun-paper-terminal .paper-market-strip small{color:#a7b0c2;font-size:10px;line-height:1.3}
+#sun-paper-terminal .paper-market-strip strong{font-size:13px;line-height:1.3;white-space:normal;overflow-wrap:anywhere}
+#sun-paper-terminal .paper-view-tabs,#sun-paper-terminal .paper-market-tabs{display:flex;flex-wrap:wrap;gap:4px;padding:6px;border-bottom:1px solid #33384a;background:#171b26}
+#sun-paper-terminal .paper-market-tabs{padding:0 0 8px;margin-bottom:8px;background:transparent}
+#sun-paper-terminal .paper-view-tabs button,#sun-paper-terminal .paper-market-tabs button{flex:auto;min-height:34px;border-color:transparent;background:#202532}
+#sun-paper-terminal .paper-view-tabs button[aria-pressed=true],#sun-paper-terminal .paper-market-tabs button[aria-pressed=true]{border-color:#9b78ef;background:#30234c}
+#sun-paper-terminal #paper-depth-slot{padding:10px;min-height:200px;display:grid;align-content:center;gap:10px}
+#sun-paper-terminal #paper-depth-slot svg{width:100%;height:auto;display:block;border:1px solid #33384a;border-radius:8px;background:#11151e}
+#sun-paper-terminal .paper-price-link{background:transparent!important;border:0!important;padding:2px!important;min-height:20px!important;font-size:inherit;box-shadow:none!important;font-variant-numeric:tabular-nums}
+#sun-paper-terminal .paper-price-link:hover{background:#2d3544!important;text-decoration:underline}
+#sun-paper-terminal .paper-margin-pill{border:1px solid #423862;border-radius:7px;background:#251f36;padding:7px 9px;margin:0 0 9px;display:grid;gap:2px;color:#e3ceff;font-weight:650;font-size:11px}
+#sun-paper-terminal .paper-margin-pill small{color:#b9b4c9;font-size:10px}
+#sun-paper-terminal .paper-usage{display:grid;grid-template-columns:1fr auto;align-items:center;gap:4px 8px;color:#c8cfe0;font-size:11px;padding:0 0 9px}
+#sun-paper-terminal .paper-usage progress{grid-column:1/-1;width:100%;height:5px;accent-color:#a487ed}
+#sun-paper-terminal .paper-usage strong{color:#d9c7ff}
+#sun-paper-terminal .paper-jump{display:none}
+#sun-paper-terminal .paper-market{grid-template-columns:minmax(0,1fr)}
+@media(max-width:1150px){#sun-paper-terminal .paper-market-strip{grid-template-columns:repeat(3,minmax(0,1fr))}#sun-paper-terminal .paper-market-strip>div:nth-child(3){border:0}}
+@media(max-width:740px){#sun-paper-terminal .paper-jump{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;position:sticky;top:0;z-index:8;padding:5px;background:#101219;border-radius:8px}#sun-paper-terminal .paper-jump button{min-height:44px}#sun-paper-terminal .paper-market-strip{grid-template-columns:repeat(2,minmax(0,1fr));padding:7px}#sun-paper-terminal .paper-market-strip>div:nth-child(3){border-inline-end:1px solid #303546}#sun-paper-terminal .paper-market-strip>div:nth-child(even){border:0}#sun-paper-terminal .paper-view-tabs button,#sun-paper-terminal .paper-market-tabs button{min-height:44px}#sun-paper-terminal .paper-price-link{min-height:38px!important}#sun-paper-terminal .paper-market{grid-template-columns:minmax(0,1fr)}}
