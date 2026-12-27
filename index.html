@@ -526,6 +526,7 @@ const entryParams=new URLSearchParams(location.search),entry=entryParams.get('ac
 <script src="./world-currency-exam.js?v=5-account-i18n40" defer></script>
 <script src="./sunpoint-academy-progress.js?v=6aef9ad" defer></script>
 <script src="./sunpoint-academy-layout.js?v=fe21066"></script>
+<script defer src="./sunpoint-demo-trading-course.js?v=f640361"></script>
 <script id="sunmarket-course-ui">
 (()=>{
  const api=window.SunMarketCourse,host=document.getElementById('sm-course'),summaryHost=document.getElementById('sl-crypto-track');if(!api||!host||!summaryHost)return;
@@ -624,6 +625,8 @@ function trackCryptoVisit(p,lesson){if(!cryptoBridge||!cryptoUid||!cryptoLoaded|
 <script src="./sun-crypto-rates.js?v=2-i18n40"></script>
 <script src="./sunpoint-demo-ui-i18n.js?v=d1ef864"></script>
 <script src="./sunpoint-demo-learning-i18n.js?v=2f95b45"></script>
+<script src="./sunpaper-engine.js?v=6a0b0df"></script>
+<script src="./sunpaper-terminal.js?v=80a9341"></script>
 <script id="sunmarket-demo-script">
 (()=>{
  const spLearnWords=(d,l)=>window.SunPointDemoLearningI18n?.expand(d,l)||d[l]||d.en;
@@ -639,13 +642,14 @@ function trackCryptoVisit(p,lesson){if(!cryptoBridge||!cryptoUid||!cryptoLoaded|
  const learning=document.getElementById("sm-demo-learning");learning.innerHTML='<div id="sm-pattern-academy"></div><div id="sm-pattern-quiz"></div><p id="sm-demo-trades"></p>';const patternInfo=document.createElement("div");patternInfo.id="sm-pattern-info";patternInfo.setAttribute("aria-live","polite");ui.querySelector(".sm-terminal").append(patternInfo);
  const realStats=root.querySelector(':scope > .stat-grid'),realChart=root.querySelector(':scope > .market-wrap');if(!realStats||!realChart)return;
  const switcher=document.createElement('div');switcher.id='sm-market-modes';switcher.setAttribute('role','group');
- switcher.innerHTML='<button type="button" id="sm-mode-world" aria-pressed="false">World currencies</button><button type="button" id="sm-mode-crypto" aria-pressed="false">Cryptocurrencies</button><button type="button" id="sm-mode-demo" aria-pressed="true">DEMO</button><button type="button" id="sm-mode-real" aria-pressed="false">Market</button>';
+ switcher.innerHTML='<button type="button" id="sm-mode-world" aria-pressed="false">World currencies</button><button type="button" id="sm-mode-crypto" aria-pressed="false">Cryptocurrencies</button><button type="button" id="sm-mode-trade" aria-pressed="false">📈 Demo trading</button><button type="button" id="sm-mode-demo" aria-pressed="true">DEMO</button><button type="button" id="sm-mode-real" aria-pressed="false">Market</button>';
  realStats.before(switcher,...(fx?[fx.section]:[]),...(cryptoRates?[cryptoRates.section]:[]),ui);switcher.querySelector('#sm-mode-world').hidden=!fx;switcher.querySelector('#sm-mode-crypto').hidden=!cryptoRates;
- let demoMode=true;
+ const paper=window.SunPaperTerminal?.mount(ui,client);document.getElementById("sm-mode-trade").hidden=!paper;
+ let demoMode=true,marketMode="demo";
  const modes={ru:['ДЕМО · Боты','Рынок участников','Режим рынка'],uk:['ДЕМО · Боти','Ринок учасників','Режим ринку'],en:['DEMO · Bots','Participant market','Market mode'],pl:['DEMO · Boty','Rynek uczestników','Tryb rynku'],ar:['تجريبي · الروبوتات','سوق المشاركين','وضع السوق']};
- function modeLabels(){const l=spDemoWords(modes,(document.documentElement.lang||'en').split('-')[0]);document.getElementById('sm-mode-world').textContent='🌐 '+(window.SunWorldRates?.label()||'World currencies');document.getElementById('sm-mode-crypto').textContent='₿ '+(window.SunCryptoRates?.label()||'Cryptocurrencies');document.getElementById('sm-mode-demo').textContent=l[0];document.getElementById('sm-mode-real').textContent=l[1];switcher.setAttribute('aria-label',l[2]);}
- function setMode(mode){if(mode==='world'&&!fx||mode==='crypto'&&!cryptoRates)mode='demo';const demo=mode==='demo',world=mode==='world',cryptoMode=mode==='crypto';if(!demo&&expanded)setExpanded(false);if(demoMode!==demo)coach?.baseline();demoMode=demo;root.classList.toggle('sm-demo-mode',mode!=='real');ui.hidden=!demo;learning.hidden=!demo;document.getElementById('sm-mode-world').setAttribute('aria-pressed',String(world));document.getElementById('sm-mode-crypto').setAttribute('aria-pressed',String(cryptoMode));document.getElementById('sm-mode-demo').setAttribute('aria-pressed',String(demo));document.getElementById('sm-mode-real').setAttribute('aria-pressed',String(mode==='real'));modeLabels();if(world)fx.activate();else fx?.hide();if(cryptoMode)cryptoRates.activate();else cryptoRates?.hide();if(demo)refresh();}
- document.getElementById('sm-mode-world').onclick=()=>setMode('world');document.getElementById('sm-mode-crypto').onclick=()=>setMode('crypto');document.getElementById('sm-mode-demo').onclick=()=>setMode('demo');document.getElementById('sm-mode-real').onclick=()=>setMode('real');
+ function modeLabels(){const l=spDemoWords(modes,(document.documentElement.lang||'en').split('-')[0]);document.getElementById('sm-mode-world').textContent='🌐 '+(window.SunWorldRates?.label()||'World currencies');document.getElementById('sm-mode-crypto').textContent='₿ '+(window.SunCryptoRates?.label()||'Cryptocurrencies');document.getElementById('sm-mode-demo').textContent=l[0];document.getElementById('sm-mode-trade').textContent='📈 '+(paper?.label()||'Demo trading');document.getElementById('sm-mode-real').textContent=l[1];switcher.setAttribute('aria-label',l[2]);}
+ function setMode(mode){if(mode==='world'&&!fx||mode==='crypto'&&!cryptoRates||mode==='trade'&&!paper)mode='demo';const tradeMode=mode==='trade',demo=mode==='demo'||tradeMode,world=mode==='world',cryptoMode=mode==='crypto';if(mode!==marketMode&&expanded)setExpanded(false);if(demoMode!==demo)coach?.baseline();marketMode=mode;demoMode=demo;root.classList.toggle('sm-demo-mode',mode!=='real');ui.hidden=!demo;learning.hidden=mode!=='demo';paper?.setActive(tradeMode);document.getElementById('sm-mode-world').setAttribute('aria-pressed',String(world));document.getElementById('sm-mode-crypto').setAttribute('aria-pressed',String(cryptoMode));document.getElementById('sm-mode-trade').setAttribute('aria-pressed',String(tradeMode));document.getElementById('sm-mode-demo').setAttribute('aria-pressed',String(mode==='demo'));document.getElementById('sm-mode-real').setAttribute('aria-pressed',String(mode==='real'));modeLabels();if(world)fx.activate();else fx?.hide();if(cryptoMode)cryptoRates.activate();else cryptoRates?.hide();if(demo)refresh();}
+ document.getElementById('sm-mode-world').onclick=()=>setMode('world');document.getElementById('sm-mode-crypto').onclick=()=>setMode('crypto');document.getElementById('sm-mode-demo').onclick=()=>setMode('demo');document.getElementById('sm-mode-trade').onclick=()=>setMode('trade');document.getElementById('sm-mode-real').onclick=()=>setMode('real');
  const $=id=>document.getElementById(id);
  const dict={
  ru:['SunMarket Engine · ДЕМО SP/MV','Учебная симуляция: сделки только между ботами. Котировки, объёмы и балансы не относятся к рынку участников. Не обмениваются и не выводятся.','Активен','Остановлен','Запустить','Остановить','Последние демо-сделки','Нет сделок','Ошибка загрузки','Демо-свечи · 1 минута','Демо-баланс','Проверка данных…','Ошибка управления'],
@@ -1262,7 +1266,7 @@ function trackCryptoVisit(p,lesson){if(!cryptoBridge||!cryptoUid||!cryptoLoaded|
  svg.onpointerleave=()=>{hover.setAttribute('visibility','hidden');setHeader(last)};
  }
  $('sm-demo-periods').addEventListener('click',e=>{const b=e.target.closest('button[data-min]');if(!b)return;interval=Number(b.dataset.min);coach?.baseline();drawingPending=[];viewportAnchor=null;viewportCount=60;selectedPattern='';lastPatternCache='';lastLivePatternCache='';candleClock();for(const item of $('sm-demo-periods').querySelectorAll('button'))item.setAttribute('aria-pressed',String(item===b));labels();draw()});
- function render(){labels();$('sm-demo-status').textContent=enabled===null?t()[11]:enabled?t()[2]:t()[3];$('sm-demo-price').textContent=trades.length?n(trades.at(-1).price,4)+' demo SP / MV':'—';$('sm-demo-trades').textContent=t()[6]+': '+(trades.length?trades.slice(-3).reverse().map(r=>r.buyer+' ← '+r.seller+' · '+r.quantity_mv+' MV / '+r.amount_sp+' SP').join(' | '):t()[7]);draw()}
+ function render(){paper?.onQuote(trades,enabled&&!refreshFailed);labels();$('sm-demo-status').textContent=enabled===null?t()[11]:enabled?t()[2]:t()[3];$('sm-demo-price').textContent=trades.length?n(trades.at(-1).price,4)+' demo SP / MV':'—';$('sm-demo-trades').textContent=t()[6]+': '+(trades.length?trades.slice(-3).reverse().map(r=>r.buyer+' ← '+r.seller+' · '+r.quantity_mv+' MV / '+r.amount_sp+' SP').join(' | '):t()[7]);draw()}
  let loading=false,lastTradeFetch=0,lastConfigFetch=0,lastRenderedBucket=-1,refreshFailed=false;
  async function refresh(){
  if(loading)return;loading=true;
@@ -1276,8 +1280,8 @@ function trackCryptoVisit(p,lesson){if(!cryptoBridge||!cryptoUid||!cryptoLoaded|
   if(full){const newest=r.data||[];let older=[];if(newest.length===1000){const page=await makeQuery().lt('id',newest.at(-1).id).order('id',{ascending:false}).limit(1000);if(!page.error)older=page.data||[];}trades=[...older.reverse(),...newest.reverse()];}
   else if(r.data?.length)trades=[...trades,...r.data].slice(-2000);
   lastTradeFetch=Date.now();const bucket=Math.floor(Date.now()/(interval*60000));
-  if(full||r.data?.length||previousEnabled!==enabled||bucket!==lastRenderedBucket||refreshFailed){render();lastRenderedBucket=bucket;refreshFailed=false;}
- }catch{refreshFailed=true;$('sm-demo-status').textContent=t()[8];}finally{loading=false;}
+  if(full||r.data?.length||previousEnabled!==enabled||bucket!==lastRenderedBucket||refreshFailed){refreshFailed=false;render();lastRenderedBucket=bucket;}
+ }catch{refreshFailed=true;paper?.onFailure();$('sm-demo-status').textContent=t()[8];}finally{loading=false;}
 }
  async function role(){const e=++authEpoch;admin=false;labels();const a=await client.auth.getSession();if(e!==authEpoch||!a.data?.session)return;const r=await client.rpc('lp_my_account_badges');if(e!==authEpoch)return;admin=!r.error&&r.data?.role==='admin';labels()}
  $('sm-demo-toggle').addEventListener('click',async()=>{if(!admin||busy||enabled===null)return;busy=true;labels();try{const r=await client.from('sunmarket_demo_config').update({enabled:!enabled}).eq('id',1).select('enabled').single();if(r.error)throw Error();enabled=r.data.enabled;render()}catch{$('sm-demo-status').textContent=t()[12]}finally{busy=false;labels()}});
@@ -1286,7 +1290,7 @@ function trackCryptoVisit(p,lesson){if(!cryptoBridge||!cryptoUid||!cryptoLoaded|
  new MutationObserver(()=>render()).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
  document.addEventListener('visibilitychange',()=>{coach?.baseline();lastLivePatternCache='';});
  setInterval(()=>{if(demoMode&&!document.hidden&&!root.hidden)refresh()},5000);
- renderAcademy();renderQuiz();indicatorTools();navigationTools();drawingTools();labels();setMode(fx?'world':'demo');role().catch(()=>{});
+ renderAcademy();renderQuiz();indicatorTools();navigationTools();drawingTools();labels();setMode(new URLSearchParams(location.search).get('trade')==='demo'&&paper?'trade':fx?'world':'demo');role().catch(()=>{});
 })();
 </script>
 
@@ -1700,6 +1704,8 @@ restart();
 })();
 </script>
 <link rel="stylesheet" href="./sunpoint-academy-layout.css?v=26059a5">
+<link rel="stylesheet" href="./sunpoint-demo-trading-course.css?v=02f2b1e">
+<link rel="stylesheet" href="./sunpaper-terminal.css?v=d92d870">
 <link rel="stylesheet" href="./sunpoint-finance-course.css?v=3">
 <link rel="stylesheet" href="./sunpoint-finance-practice.css?v=1">
 <style id="sm-analysis-reading-v2">
