@@ -28,7 +28,8 @@
   "Unavailable",
   "Outdated",
   "Sunlight takes about 8 minutes 20 seconds to reach Earth on average.",
-  "A light-year is a unit of distance, not time."
+  "A light-year is a unit of distance, not time.",
+  "Crypto · 24h"
  ],
  "ru": [
   "Пауза",
@@ -54,7 +55,8 @@
   "Недоступно",
   "Устаревшие данные",
   "Солнечный свет в среднем достигает Земли за 8 минут 20 секунд.",
-  "Световой год — единица расстояния, а не времени."
+  "Световой год — единица расстояния, а не времени.",
+  "Криптовалюты · 24ч"
  ],
  "uk": [
   "Пауза",
@@ -80,7 +82,8 @@
   "Недоступно",
   "Застарілі дані",
   "Сонячне світло в середньому досягає Землі за 8 хвилин 20 секунд.",
-  "Світловий рік — одиниця відстані, а не часу."
+  "Світловий рік — одиниця відстані, а не часу.",
+  "Криптовалюти · 24 год"
  ],
  "pl": [
   "Wstrzymaj",
@@ -106,7 +109,8 @@
   "Niedostępne",
   "Nieaktualne dane",
   "Światło słoneczne dociera do Ziemi średnio po 8 minutach i 20 sekundach.",
-  "Rok świetlny to jednostka odległości, a nie czasu."
+  "Rok świetlny to jednostka odległości, a nie czasu.",
+  "Kryptowaluty · 24 godz."
  ],
  "ro": [
   "Pauză",
@@ -132,7 +136,8 @@
   "Indisponibil",
   "Date neactualizate",
   "Lumina Soarelui ajunge la Pământ în medie în 8 minute și 20 de secunde.",
-  "Anul-lumină este o unitate de distanță, nu de timp."
+  "Anul-lumină este o unitate de distanță, nu de timp.",
+  "Criptomonede · 24 h"
  ],
  "de": [
   "Anhalten",
@@ -158,7 +163,8 @@
   "Nicht verfügbar",
   "Veraltete Daten",
   "Sonnenlicht braucht im Mittel etwa 8 Minuten und 20 Sekunden zur Erde.",
-  "Ein Lichtjahr ist eine Entfernungseinheit, keine Zeiteinheit."
+  "Ein Lichtjahr ist eine Entfernungseinheit, keine Zeiteinheit.",
+  "Kryptowährungen · 24 Std."
  ],
  "fr": [
   "Pause",
@@ -184,7 +190,8 @@
   "Indisponible",
   "Données anciennes",
   "La lumière du Soleil met en moyenne environ 8 minutes et 20 secondes pour atteindre la Terre.",
-  "L’année-lumière est une unité de distance, pas de temps."
+  "L’année-lumière est une unité de distance, pas de temps.",
+  "Cryptomonnaies · 24 h"
  ],
  "es": [
   "Pausar",
@@ -210,7 +217,8 @@
   "No disponible",
   "Datos desactualizados",
   "La luz solar tarda de media unos 8 minutos y 20 segundos en llegar a la Tierra.",
-  "Un año luz es una unidad de distancia, no de tiempo."
+  "Un año luz es una unidad de distancia, no de tiempo.",
+  "Criptomonedas · 24 h"
  ],
  "it": [
   "Pausa",
@@ -236,7 +244,8 @@
   "Non disponibile",
   "Dati non aggiornati",
   "La luce solare impiega in media circa 8 minuti e 20 secondi per raggiungere la Terra.",
-  "L’anno luce è un’unità di distanza, non di tempo."
+  "L’anno luce è un’unità di distanza, non di tempo.",
+  "Criptovalute · 24 h"
  ],
  "pt": [
   "Pausar",
@@ -262,7 +271,8 @@
   "Indisponível",
   "Dados desatualizados",
   "A luz solar demora, em média, cerca de 8 minutos e 20 segundos a chegar à Terra.",
-  "Um ano-luz é uma unidade de distância, não de tempo."
+  "Um ano-luz é uma unidade de distância, não de tempo.",
+  "Criptomoedas · 24 h"
  ],
  "tr": [
   "Duraklat",
@@ -288,7 +298,8 @@
   "Kullanılamıyor",
   "Güncel olmayan veriler",
   "Güneş ışığı Dünya’ya ortalama 8 dakika 20 saniyede ulaşır.",
-  "Işık yılı bir zaman değil, uzaklık birimidir."
+  "Işık yılı bir zaman değil, uzaklık birimidir.",
+  "Kripto paralar · 24 sa."
  ],
  "el": [
   "Παύση",
@@ -314,7 +325,8 @@
   "Μη διαθέσιμο",
   "Παλαιά δεδομένα",
   "Το ηλιακό φως φτάνει στη Γη σε περίπου 8 λεπτά και 20 δευτερόλεπτα κατά μέσο όρο.",
-  "Το έτος φωτός είναι μονάδα απόστασης, όχι χρόνου."
+  "Το έτος φωτός είναι μονάδα απόστασης, όχι χρόνου.",
+  "Κρυπτονομίσματα · 24 ώρες"
  ],
  "ar": [
   "إيقاف مؤقت",
@@ -340,7 +352,8 @@
   "غير متاح",
   "بيانات قديمة",
   "يصل ضوء الشمس إلى الأرض في نحو ٨ دقائق و٢٠ ثانية في المتوسط.",
-  "السنة الضوئية وحدة مسافة وليست وحدة زمن."
+  "السنة الضوئية وحدة مسافة وليست وحدة زمن.",
+  "العملات المشفرة · ٢٤ ساعة"
  ],
  "he": [
   "השהיה",
@@ -366,7 +379,8 @@
   "לא זמין",
   "נתונים לא מעודכנים",
   "אור השמש מגיע לכדור הארץ תוך כ־8 דקות ו־20 שניות בממוצע.",
-  "שנת אור היא יחידת מרחק, לא יחידת זמן."
+  "שנת אור היא יחידת מרחק, לא יחידת זמן.",
+  "מטבעות קריפטו · 24 שעות"
  ],
  "ka": [
   "შეჩერება",
@@ -392,7 +406,8 @@
   "მიუწვდომელია",
   "მოძველებული მონაცემები",
   "მზის სინათლე დედამიწამდე საშუალოდ დაახლოებით 8 წუთსა და 20 წამში აღწევს.",
-  "სინათლის წელი მანძილის და არა დროის ერთეულია."
+  "სინათლის წელი მანძილის და არა დროის ერთეულია.",
+  "კრიპტოვალუტები · 24 სთ"
  ],
  "hy": [
   "Դադար",
@@ -418,7 +433,8 @@
   "Անհասանելի",
   "Հնացած տվյալներ",
   "Արեգակի լույսը Երկիր է հասնում միջինը մոտ 8 րոպե 20 վայրկյանում։",
-  "Լուսատարին հեռավորության, ոչ թե ժամանակի միավոր է։"
+  "Լուսատարին հեռավորության, ոչ թե ժամանակի միավոր է։",
+  "Կրիպտոարժույթներ · 24 ժ"
  ],
  "az": [
   "Fasilə",
@@ -444,7 +460,8 @@
   "Mövcud deyil",
   "Köhnəlmiş məlumatlar",
   "Günəş işığı Yerə orta hesabla təxminən 8 dəqiqə 20 saniyədə çatır.",
-  "İşıq ili zaman deyil, məsafə vahididir."
+  "İşıq ili zaman deyil, məsafə vahididir.",
+  "Kriptovalyutalar · 24 saat"
  ],
  "kk": [
   "Кідірту",
@@ -470,7 +487,8 @@
   "Қолжетімсіз",
   "Ескірген деректер",
   "Күн сәулесі Жерге орта есеппен шамамен 8 минут 20 секундта жетеді.",
-  "Жарық жылы — уақыт емес, қашықтық бірлігі."
+  "Жарық жылы — уақыт емес, қашықтық бірлігі.",
+  "Криптовалюталар · 24 сағ."
  ],
  "nl": [
   "Pauzeren",
@@ -496,7 +514,8 @@
   "Niet beschikbaar",
   "Verouderde gegevens",
   "Zonlicht doet er gemiddeld ongeveer 8 minuten en 20 seconden over om de aarde te bereiken.",
-  "Een lichtjaar is een eenheid van afstand, niet van tijd."
+  "Een lichtjaar is een eenheid van afstand, niet van tijd.",
+  "Cryptovaluta · 24 uur"
  ],
  "sv": [
   "Pausa",
@@ -522,7 +541,8 @@
   "Inte tillgängligt",
   "Inaktuella data",
   "Solljus tar i genomsnitt ungefär 8 minuter och 20 sekunder att nå jorden.",
-  "Ett ljusår är en längdenhet, inte en tidsenhet."
+  "Ett ljusår är en längdenhet, inte en tidsenhet.",
+  "Kryptovalutor · 24 h"
  ],
  "nb": [
   "Pause",
@@ -548,7 +568,8 @@
   "Ikke tilgjengelig",
   "Utdaterte data",
   "Sollyset bruker i gjennomsnitt rundt 8 minutter og 20 sekunder på å nå jorden.",
-  "Et lysår er en avstandsenhet, ikke en tidsenhet."
+  "Et lysår er en avstandsenhet, ikke en tidsenhet.",
+  "Kryptovaluta · 24 t"
  ],
  "da": [
   "Pause",
@@ -574,7 +595,8 @@
   "Ikke tilgængelig",
   "Forældede data",
   "Sollyset bruger i gennemsnit omkring 8 minutter og 20 sekunder på at nå Jorden.",
-  "Et lysår er en afstandsenhed, ikke en tidsenhed."
+  "Et lysår er en afstandsenhed, ikke en tidsenhed.",
+  "Kryptovalutaer · 24 t"
  ],
  "fi": [
   "Tauko",
@@ -600,7 +622,8 @@
   "Ei saatavilla",
   "Vanhentuneet tiedot",
   "Auringon valo saavuttaa Maan keskimäärin noin 8 minuutissa ja 20 sekunnissa.",
-  "Valovuosi on etäisyyden eikä ajan yksikkö."
+  "Valovuosi on etäisyyden eikä ajan yksikkö.",
+  "Kryptovaluutat · 24 h"
  ],
  "et": [
   "Paus",
@@ -626,7 +649,8 @@
   "Pole saadaval",
   "Vananenud andmed",
   "Päikesevalgusel kulub Maale jõudmiseks keskmiselt umbes 8 minutit ja 20 sekundit.",
-  "Valgusaasta on kauguse, mitte aja ühik."
+  "Valgusaasta on kauguse, mitte aja ühik.",
+  "Krüptovaluutad · 24 t"
  ],
  "lv": [
   "Pauze",
@@ -652,7 +676,8 @@
   "Nav pieejams",
   "Novecojuši dati",
   "Saules gaisma sasniedz Zemi vidēji aptuveni 8 minūtēs un 20 sekundēs.",
-  "Gaismas gads ir attāluma, nevis laika mērvienība."
+  "Gaismas gads ir attāluma, nevis laika mērvienība.",
+  "Kriptovalūtas · 24 h"
  ],
  "lt": [
   "Pristabdyti",
@@ -678,7 +703,8 @@
   "Nepasiekiama",
   "Pasenę duomenys",
   "Saulės šviesa Žemę pasiekia vidutiniškai maždaug per 8 minutes ir 20 sekundžių.",
-  "Šviesmetis yra atstumo, o ne laiko matavimo vienetas."
+  "Šviesmetis yra atstumo, o ne laiko matavimo vienetas.",
+  "Kriptovaliutos · 24 val."
  ],
  "cs": [
   "Pozastavit",
@@ -704,7 +730,8 @@
   "Nedostupné",
   "Zastaralé údaje",
   "Sluneční světlo dosáhne Země v průměru přibližně za 8 minut a 20 sekund.",
-  "Světelný rok je jednotka vzdálenosti, nikoli času."
+  "Světelný rok je jednotka vzdálenosti, nikoli času.",
+  "Kryptoměny · 24 h"
  ],
  "sk": [
   "Pozastaviť",
@@ -730,7 +757,8 @@
   "Nedostupné",
   "Zastarané údaje",
   "Slnečné svetlo dorazí na Zem v priemere približne za 8 minút a 20 sekúnd.",
-  "Svetelný rok je jednotka vzdialenosti, nie času."
+  "Svetelný rok je jednotka vzdialenosti, nie času.",
+  "Kryptomeny · 24 h"
  ],
  "hu": [
   "Szünet",
@@ -756,7 +784,8 @@
   "Nem elérhető",
   "Elavult adatok",
   "A napfény átlagosan körülbelül 8 perc 20 másodperc alatt éri el a Földet.",
-  "A fényév a távolság, nem az idő mértékegysége."
+  "A fényév a távolság, nem az idő mértékegysége.",
+  "Kriptovaluták · 24 óra"
  ],
  "bg": [
   "Пауза",
@@ -782,7 +811,8 @@
   "Недостъпно",
   "Остарели данни",
   "Слънчевата светлина достига Земята средно за около 8 минути и 20 секунди.",
-  "Светлинната година е единица за разстояние, а не за време."
+  "Светлинната година е единица за разстояние, а не за време.",
+  "Криптовалути · 24 ч."
  ],
  "hr": [
   "Pauza",
@@ -808,7 +838,8 @@
   "Nije dostupno",
   "Zastarjeli podaci",
   "Sunčeva svjetlost do Zemlje u prosjeku stiže za oko 8 minuta i 20 sekundi.",
-  "Svjetlosna godina je jedinica udaljenosti, a ne vremena."
+  "Svjetlosna godina je jedinica udaljenosti, a ne vremena.",
+  "Kriptovalute · 24 h"
  ],
  "sr": [
   "Пауза",
@@ -834,7 +865,8 @@
   "Недоступно",
   "Застарели подаци",
   "Сунчева светлост стиже до Земље у просеку за око 8 минута и 20 секунди.",
-  "Светлосна година је јединица удаљености, а не времена."
+  "Светлосна година је јединица удаљености, а не времена.",
+  "Криптовалуте · 24 ч."
  ],
  "sl": [
   "Premor",
@@ -860,7 +892,8 @@
   "Ni na voljo",
   "Zastareli podatki",
   "Sončna svetloba doseže Zemljo v povprečju v približno 8 minutah in 20 sekundah.",
-  "Svetlobno leto je enota za razdaljo, ne za čas."
+  "Svetlobno leto je enota za razdaljo, ne za čas.",
+  "Kriptovalute · 24 h"
  ],
  "zh": [
   "暂停",
@@ -886,7 +919,8 @@
   "暂不可用",
   "数据已过时",
   "太阳光平均约需 8 分 20 秒到达地球。",
-  "光年是距离单位，而非时间单位。"
+  "光年是距离单位，而非时间单位。",
+  "加密货币 · 24 小时"
  ],
  "ja": [
   "一時停止",
@@ -912,7 +946,8 @@
   "取得できません",
   "古いデータ",
   "太陽の光が地球に届くまで平均約8分20秒かかります。",
-  "光年は時間ではなく距離の単位です。"
+  "光年は時間ではなく距離の単位です。",
+  "暗号資産 · 24時間"
  ],
  "ko": [
   "일시 정지",
@@ -938,7 +973,8 @@
   "사용할 수 없음",
   "오래된 데이터",
   "태양빛이 지구에 도달하는 데 평균 약 8분 20초가 걸립니다.",
-  "광년은 시간이 아니라 거리의 단위입니다."
+  "광년은 시간이 아니라 거리의 단위입니다.",
+  "암호화폐 · 24시간"
  ],
  "hi": [
   "रोकें",
@@ -964,7 +1000,8 @@
   "उपलब्ध नहीं",
   "पुराने आँकड़े",
   "सूर्य का प्रकाश औसतन लगभग 8 मिनट 20 सेकंड में पृथ्वी तक पहुँचता है।",
-  "प्रकाश वर्ष दूरी की इकाई है, समय की नहीं।"
+  "प्रकाश वर्ष दूरी की इकाई है, समय की नहीं।",
+  "क्रिप्टोकरेंसी · 24 घंटे"
  ],
  "id": [
   "Jeda",
@@ -990,7 +1027,8 @@
   "Tidak tersedia",
   "Data kedaluwarsa",
   "Cahaya dari Matahari rata-rata membutuhkan sekitar 8 menit 20 detik untuk mencapai Bumi.",
-  "Tahun cahaya adalah satuan jarak, bukan waktu."
+  "Tahun cahaya adalah satuan jarak, bukan waktu.",
+  "Kripto · 24 jam"
  ],
  "vi": [
   "Tạm dừng",
@@ -1016,7 +1054,8 @@
   "Không có dữ liệu",
   "Dữ liệu đã cũ",
   "Ánh sáng Mặt Trời mất trung bình khoảng 8 phút 20 giây để đến Trái Đất.",
-  "Năm ánh sáng là đơn vị đo khoảng cách, không phải thời gian."
+  "Năm ánh sáng là đơn vị đo khoảng cách, không phải thời gian.",
+  "Tiền mã hóa · 24 giờ"
  ],
  "th": [
   "หยุดชั่วคราว",
@@ -1042,19 +1081,189 @@
   "ไม่พร้อมใช้งาน",
   "ข้อมูลเก่า",
   "แสงอาทิตย์เดินทางมาถึงโลกโดยเฉลี่ยประมาณ 8 นาที 20 วินาที",
-  "ปีแสงเป็นหน่วยวัดระยะทาง ไม่ใช่เวลา"
+  "ปีแสงเป็นหน่วยวัดระยะทาง ไม่ใช่เวลา",
+  "คริปโทเคอร์เรนซี · 24 ชม."
+ ],
+ "no": [
+  "Pause",
+  "Fortsett",
+  "Dagens kunnskap",
+  "Små skritt fører til reell fremgang.",
+  "10 % av et tall er tallet delt på 10.",
+  "Bruk et nytt ord i en setning for å huske det bedre.",
+  "Se fremover i god tid for å forberede en myk stopp.",
+  "Bier frakter pollen mellom blomster.",
+  "Vann støtter kroppens normale funksjoner.",
+  "1 liter = 1000 milliliter.",
+  "I planet er vinkelsummen i en trekant 180°.",
+  "Et godt spørsmål åpner en ny dør.",
+  "Et soldøgn varer omtrent 24 timer.",
+  "Å lytte oppmerksomt er en del av en respektfull samtale.",
+  "En blokkjede kobler poster i en rekke blokker.",
+  "I dag",
+  "Vær",
+  "Uleste varsler",
+  "Referansevalutakurser",
+  "Laster…",
+  "Ikke tilgjengelig",
+  "Utdaterte data",
+  "Sollyset bruker i gjennomsnitt rundt 8 minutter og 20 sekunder på å nå jorden.",
+  "Et lysår er en avstandsenhet, ikke en tidsenhet.",
+  "Kryptovaluta · 24 t"
+ ],
+ "fa": [
+  "مکث",
+  "ادامه",
+  "دانستنی امروز",
+  "قدم‌های کوچک به پیشرفت واقعی می‌انجامند.",
+  "۱۰٪ یک عدد برابر با آن عدد تقسیم بر ۱۰ است.",
+  "برای به‌خاطر سپردن بهتر یک واژهٔ جدید، آن را در جمله به کار ببرید.",
+  "از قبل به جلو نگاه کنید تا برای توقف نرم آماده باشید.",
+  "زنبورها گرده را میان گل‌ها جابه‌جا می‌کنند.",
+  "آب به عملکرد طبیعی بدن کمک می‌کند.",
+  "۱ لیتر = ۱۰۰۰ میلی‌لیتر.",
+  "در هندسهٔ مسطح، مجموع زاویه‌های مثلث ۱۸۰ درجه است.",
+  "یک پرسش خوب دری تازه می‌گشاید.",
+  "یک شبانه‌روز خورشیدی تقریباً ۲۴ ساعت طول می‌کشد.",
+  "با دقت گوش دادن بخشی از گفت‌وگوی محترمانه است.",
+  "زنجیرهٔ بلوکی داده‌ها را در دنباله‌ای از بلوک‌های به‌هم‌پیوسته ثبت می‌کند.",
+  "امروز",
+  "آب‌وهوا",
+  "اعلان‌های خوانده‌نشده",
+  "نرخ‌های مرجع ارز",
+  "در حال بارگیری…",
+  "در دسترس نیست",
+  "داده‌های قدیمی",
+  "نور خورشید به‌طور متوسط حدود ۸ دقیقه و ۲۰ ثانیه طول می‌کشد تا به زمین برسد.",
+  "سال نوری واحد فاصله است، نه زمان.",
+  "رمزارزها · ۲۴ ساعت"
+ ],
+ "bn": [
+  "বিরতি",
+  "চালিয়ে যান",
+  "আজকের জ্ঞান",
+  "ছোট পদক্ষেপই প্রকৃত অগ্রগতির দিকে নিয়ে যায়।",
+  "কোনো সংখ্যার ১০% হলো সংখ্যাটিকে ১০ দিয়ে ভাগ করার ফল।",
+  "নতুন শব্দ মনে রাখতে সেটি বাক্যে ব্যবহার করুন।",
+  "মসৃণভাবে থামার প্রস্তুতি নিতে আগেভাগে সামনের দিকে তাকান।",
+  "মৌমাছি ফুলে ফুলে পরাগ বহন করে।",
+  "পানি দেহের স্বাভাবিক কার্যক্রমে সহায়তা করে।",
+  "১ লিটার = ১০০০ মিলিলিটার।",
+  "সমতলে ত্রিভুজের কোণগুলোর যোগফল ১৮০°।",
+  "একটি ভালো প্রশ্ন নতুন দরজা খুলে দেয়।",
+  "একটি সৌর দিন প্রায় ২৪ ঘণ্টা দীর্ঘ।",
+  "মনোযোগ দিয়ে শোনা সম্মানজনক কথোপকথনের অংশ।",
+  "ব্লকচেইন ধারাবাহিক সংযুক্ত ব্লকে তথ্য সংরক্ষণ করে।",
+  "আজ",
+  "আবহাওয়া",
+  "অপঠিত বিজ্ঞপ্তি",
+  "রেফারেন্স বিনিময় হার",
+  "লোড হচ্ছে…",
+  "উপলব্ধ নয়",
+  "পুরোনো তথ্য",
+  "সূর্যের আলো পৃথিবীতে পৌঁছাতে গড়ে প্রায় ৮ মিনিট ২০ সেকেন্ড লাগে।",
+  "আলোকবর্ষ দূরত্বের একক, সময়ের নয়।",
+  "ক্রিপ্টো · ২৪ ঘণ্টা"
+ ],
+ "ur": [
+  "وقفہ",
+  "جاری رکھیں",
+  "آج کا علم",
+  "چھوٹے قدم حقیقی پیش رفت کی طرف لے جاتے ہیں۔",
+  "کسی عدد کا ۱۰٪ اس عدد کو ۱۰ سے تقسیم کرنے کے برابر ہے۔",
+  "نیا لفظ بہتر یاد رکھنے کے لیے اسے جملے میں استعمال کریں۔",
+  "آرام سے رکنے کی تیاری کے لیے پہلے سے آگے کی طرف دیکھیں۔",
+  "شہد کی مکھیاں پھولوں کے درمیان زرِ گل منتقل کرتی ہیں۔",
+  "پانی جسم کے معمول کے افعال میں مدد کرتا ہے۔",
+  "۱ لیٹر = ۱۰۰۰ ملی لیٹر۔",
+  "سطح پر مثلث کے زاویوں کا مجموعہ ۱۸۰° ہوتا ہے۔",
+  "ایک اچھا سوال نیا دروازہ کھولتا ہے۔",
+  "ایک شمسی دن تقریباً ۲۴ گھنٹوں کا ہوتا ہے۔",
+  "توجہ سے سننا احترام پر مبنی گفتگو کا حصہ ہے۔",
+  "بلاک چین ریکارڈز کو ایک دوسرے سے جڑے بلاکس کی ترتیب میں رکھتا ہے۔",
+  "آج",
+  "موسم",
+  "نہ پڑھے گئے نوٹیفکیشن",
+  "حوالہ جاتی شرحِ مبادلہ",
+  "لوڈ ہو رہا ہے…",
+  "دستیاب نہیں",
+  "پرانے اعداد و شمار",
+  "سورج کی روشنی اوسطاً ۸ منٹ ۲۰ سیکنڈ میں زمین تک پہنچتی ہے۔",
+  "نوری سال فاصلے کی اکائی ہے، وقت کی نہیں۔",
+  "کرپٹو کرنسیاں · ۲۴ گھنٹے"
+ ],
+ "fil": [
+  "I-pause",
+  "Ipagpatuloy",
+  "Kaalaman ngayong araw",
+  "Ang maliliit na hakbang ay humahantong sa tunay na pag-unlad.",
+  "Ang 10% ng isang bilang ay ang bilang na hinati sa 10.",
+  "Gamitin ang bagong salita sa pangungusap upang mas madaling matandaan.",
+  "Tumingin nang maaga sa unahan upang makapaghanda sa maayos na paghinto.",
+  "Naglilipat ng polen ang mga bubuyog mula sa isang bulaklak patungo sa iba.",
+  "Sinusuportahan ng tubig ang normal na paggana ng katawan.",
+  "1 litro = 1000 mililitro.",
+  "Sa patag na heometriya, 180° ang kabuuan ng mga anggulo ng tatsulok.",
+  "Ang isang magandang tanong ay nagbubukas ng bagong pinto.",
+  "Ang isang araw na solar ay tumatagal nang humigit-kumulang 24 oras.",
+  "Ang pakikinig nang mabuti ay bahagi ng magalang na pag-uusap.",
+  "Iniuugnay ng blockchain ang mga tala sa sunud-sunod na bloke.",
+  "Ngayong araw",
+  "Panahon",
+  "Mga hindi pa nababasang abiso",
+  "Mga sangguniang palitan ng pera",
+  "Naglo-load…",
+  "Hindi magagamit",
+  "Lumang datos",
+  "Karaniwang umaabot sa Daigdig ang liwanag ng Araw sa loob ng 8 minuto at 20 segundo.",
+  "Ang light-year ay yunit ng distansya, hindi ng oras.",
+  "Kripto · 24 oras"
+ ],
+ "sw": [
+  "Sitisha",
+  "Endelea",
+  "Maarifa ya leo",
+  "Hatua ndogo huleta maendeleo ya kweli.",
+  "Asilimia 10 ya namba ni namba hiyo ikigawanywa kwa 10.",
+  "Tumia neno jipya katika sentensi ili kulikumbuka vizuri.",
+  "Tazama mbele mapema ili kujiandaa kusimama kwa utulivu.",
+  "Nyuki husafirisha chavua kati ya maua.",
+  "Maji husaidia mwili kufanya kazi kwa kawaida.",
+  "Lita 1 = mililita 1000.",
+  "Katika jiometri ya tambarare, jumla ya pembe za pembetatu ni 180°.",
+  "Swali zuri hufungua mlango mpya.",
+  "Siku ya jua hudumu takribani saa 24.",
+  "Kusikiliza kwa makini ni sehemu ya mazungumzo yenye heshima.",
+  "Blockchain huunganisha rekodi katika mfululizo wa vitalu.",
+  "Leo",
+  "Hali ya hewa",
+  "Arifa ambazo hazijasomwa",
+  "Viwango vya marejeo vya ubadilishaji fedha",
+  "Inapakia…",
+  "Haipatikani",
+  "Data ya zamani",
+  "Mwanga wa Jua hufika Duniani kwa wastani baada ya dakika 8 na sekunde 20.",
+  "Mwaka-nuru ni kipimo cha umbali, si cha muda.",
+  "Sarafu za kripto · saa 24"
  ]
 };
-  const official=["en","ru","uk","pl","sr","sl","el","tr","az","ar","he","kk","de","fr","es","it","pt","ro","nl","cs","sk","bg","hr","sv","nb","da","fi","et","hu","hi","hy","id","ja","ka","lt","lv","zh","ko","vi","th"];
-  const aliases={ua:'uk',no:'nb'};
+  const official=["en","uk","ru","ka","ar","hy","pl","ro","de","fr","es","it","pt","nl","sv","no","da","fi","cs","sk","hu","bg","el","tr","he","fa","az","kk","zh","ja","ko","hi","bn","ur","id","vi","th","fil","sw","sr"];
+  const aliases={ua:'uk',nb:'no',tl:'fil'};
   const language=()=>{let raw=String(w.SLGlobalLanguage?.get?.()||w.SunlightLanguage?.get?.()||d.documentElement.lang||navigator.language||'en').toLowerCase().split('-')[0];return aliases[raw]||raw;};const locale=()=>words[language()]||words.en;
   const facts=[...Array.from({length:12},(_,i)=>i+3),22,23]; // 15=date, 16=weather, 17=unread, 18=FX; 22–23 are astrophysics.
-  const baseCategories={3:'wisdom',4:'finance',5:'language',6:'driving',7:'animals',8:'health',9:'culinary',10:'math',11:'wisdom',12:'astronomy',13:'etiquette',14:'crypto',15:'date',16:'weather',17:'notice',18:'finance',22:'astronomy',23:'astronomy'};
-  const extraRows=()=>{const pool=w.SLKnowledgeExtraFacts;return Array.isArray(pool?.[language()])?pool[language()]:Array.isArray(pool?.en)?pool.en:[];};
-  const extraAt=id=>{if(typeof id!=='string'||!id.startsWith('extra:'))return null;const i=Number(id.slice(6));if(!Number.isInteger(i)||i<0||i>2000)return null;const row=extraRows()[i]||w.SLKnowledgeExtraFacts?.en?.[i];return row&&typeof row.text==='string'&&row.text.trim()?row:null;};
-  const allFacts=()=>facts.concat(extraRows().slice(0,2001).flatMap((row,i)=>row&&typeof row.text==='string'&&row.text.trim()?['extra:'+i]:[]));
+  const baseCategories={3:'wisdom',4:'finance',5:'language',6:'driving',7:'animals',8:'health',9:'culinary',10:'math',11:'wisdom',12:'astronomy',13:'etiquette',14:'crypto',15:'date',16:'weather',17:'notice',18:'finance',22:'astronomy',23:'astronomy',24:'crypto'};
+  const extraRows=()=>{const pool=w.SLKnowledgeExtraFacts,l=language(),rows=pool?.[l]||(l==='no'?pool?.nb:null);return Array.isArray(rows)?rows:[];};
+  const extraAt=id=>{if(typeof id!=='string'||!id.startsWith('extra:'))return null;const i=Number(id.slice(6));if(!Number.isInteger(i)||i<0||i>2000)return null;const row=extraRows()[i];return row&&typeof row.text==='string'&&row.text.trim()?row:null;};
+  function allFacts(){
+    const rows=extraRows(),en=w.SLKnowledgeExtraFacts?.en;
+    // The shared corpus has these exact semantic duplicates at stable indices.
+    // Retain standalone base facts when the current locale has no matching corpus.
+    const duplicates=new Set();
+    for(const [base,i,match] of [[10,0,/triangle.*180/i],[14,22,/blockchain.*blocks/i],[22,13,/sunlight.*8 minutes.*20 seconds/i]])if(extraAt('extra:'+i)&&match.test(en?.[i]?.text||''))duplicates.add(base);
+    return facts.filter(id=>!duplicates.has(id)).concat(rows.slice(0,2001).flatMap((row,i)=>row&&typeof row.text==='string'&&row.text.trim()?['extra:'+i]:[]));
+  }
   function category(id){const c=String(extraAt(id)?.category||baseCategories[id]||'general').toLowerCase();return ({astrophysics:'astronomy',space:'astronomy',mathematics:'math',cars:'driving',automotive:'driving',nutrition:'health',inspiration:'wisdom',motivation:'wisdom',currency:'finance',fx:'finance',blockchain:'crypto'})[c]||c;}
-  let host=null,root=null,track=null,viewport=null,active=false,manual=false,inView=false,bag=[],queue=[],lastPicked=null,lastWeatherAttempt=0,lastFxAttempt=0,weatherStatus='idle',fxStatus='idle',lastUnreadCycle=0,cycle=0,backupTimer=0,animationId=0;
+  let host=null,root=null,track=null,viewport=null,active=false,manual=false,inView=false,bag=[],queue=[],lastPicked=null,lastWeatherAttempt=0,lastFxAttempt=0,lastCryptoAttempt=0,weatherStatus='idle',fxStatus='idle',cryptoStatus='idle',lastUnreadCycle=0,lastCryptoCycle=0,cycle=0,backupTimer=0,animationId=0;
   const motion=w.matchMedia?.('(prefers-reduced-motion: reduce)')||{matches:false};
   const random=arr=>arr[Math.floor(Math.random()*arr.length)];
   const noticeVisible=e=>!!(e&&!e.hidden&&!e.inert&&!e.disabled&&!e.closest?.('[hidden],[inert]')&&(!e.getClientRects||e.getClientRects().length));
@@ -1079,8 +1288,10 @@
       return {values,at,stale:!!v.stale||Date.now()-at>3*86400000,source:v.source==='ExchangeRate-API'?'ExchangeRate-API':''};
     }catch{return null;}
   }
+  const coinOrder=['BTC','ETH','BNB','SOL','XRP'];
+  function crypto(){try{const v=w.slKnowledgeCryptoSnapshot?.(),updatedAt=v?.updatedAt,checkedAt=v?.checkedAt;if(!v||!Array.isArray(v.coins)||!Number.isFinite(updatedAt)||!Number.isFinite(checkedAt)||updatedAt<=0||checkedAt<=0||updatedAt>Date.now()+60000||checkedAt>Date.now()+60000||Date.now()-checkedAt>86400000)return null;const coins=coinOrder.flatMap(symbol=>{const c=v.coins.find(row=>row?.symbol===symbol);return c&&Number.isFinite(c.price)&&c.price>0&&Number.isFinite(c.change24h)?[{symbol,price:c.price,change24h:c.change24h}]:[]});return coins.length?{coins,at:updatedAt,stale:!!v.stale||Date.now()-updatedAt>900000||Date.now()-checkedAt>300000,source:v.source==='CoinLore'?'CoinLore':''}:null;}catch{return null;}}
   function providerDone(kind){
-    if(kind===16)weatherStatus=weather()?'ready':'unavailable';else fxStatus=fx()?'ready':'unavailable';
+    if(kind===16)weatherStatus=weather()?'ready':'unavailable';else if(kind===18)fxStatus=fx()?'ready':'unavailable';else if(kind===24)cryptoStatus=crypto()?'ready':'unavailable';
     // No mutation while a strip is translating; the next exact item boundary updates it.
     if(host?.isConnected&&!active&&inView&&!d.hidden)sync();
   }
@@ -1095,7 +1306,8 @@
     lastFxAttempt=Date.now();fxStatus='loading';
     try{Promise.resolve(w.slKnowledgeFxRefresh()).then(()=>providerDone(18),()=>providerDone(18));}catch{Promise.resolve().then(()=>providerDone(18));}
   }
-  function pending(t,kind){return t[(kind===16?weatherStatus:fxStatus)==='loading'?19:20];}
+  function requestCrypto(){const v=crypto();if(!inView||d.hidden||v&&!v.stale||cryptoStatus==='loading'||typeof w.slKnowledgeCryptoRefresh!=='function'||Date.now()-lastCryptoAttempt<120000)return;lastCryptoAttempt=Date.now();cryptoStatus='loading';try{Promise.resolve(w.slKnowledgeCryptoRefresh()).then(()=>providerDone(24),()=>providerDone(24));}catch{Promise.resolve().then(()=>providerDone(24));}}
+  function pending(t,kind){return t[(kind===16?weatherStatus:kind===18?fxStatus:cryptoStatus)==='loading'?19:20];}
   function shuffle(items){
     const result=items.slice();for(let i=result.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[result[i],result[j]]=[result[j],result[i]];}
     return result;
@@ -1103,6 +1315,7 @@
 
   function choose(initial=false){
     cycle++;
+    if(!initial&&cycle-lastCryptoCycle>=12&&lastPicked!==24&&category(lastPicked)!=='crypto'){lastCryptoCycle=cycle;lastPicked=24;requestCrypto();return 24;}
     if(!initial&&unread()&&cycle-lastUnreadCycle>=5&&lastPicked!==17){lastUnreadCycle=cycle;lastPicked=17;return 17;}
     if(!bag.length){
       bag=shuffle([...allFacts(),15,16,18]);
@@ -1111,7 +1324,7 @@
     if(initial){const available=allFacts(),eligible=bag.filter(k=>available.includes(k)&&k!==lastPicked&&category(k)!==category(lastPicked));let n=random(eligible.length?eligible:available.filter(k=>k!==lastPicked&&category(k)!==category(lastPicked)));if(n===undefined)n=random(available.filter(k=>k!==lastPicked));const i=bag.indexOf(n);if(i>=0)bag.splice(i,1);lastPicked=n;return n;}
     let pick=bag.findIndex(k=>k!==lastPicked&&category(k)!==category(lastPicked));if(pick<0)pick=bag.findIndex(k=>k!==lastPicked);if(pick<0)pick=0;
     let next=bag.splice(pick,1)[0];
-    if(next===16&&!weather())requestWeather();if(next===18)requestFx();
+    if(next===16&&!weather())requestWeather();if(next===18)requestFx();if(next===24)requestCrypto();
     lastPicked=next;return next;
   }
   function dateText(t){
@@ -1142,6 +1355,15 @@
       let date,fmt;try{date=new Intl.DateTimeFormat(language(),{day:'numeric',month:'short',year:'numeric'}).format(new Date(v.at));fmt=new Intl.NumberFormat(language(),{maximumSignificantDigits:5});}catch{date=new Intl.DateTimeFormat('en',{dateStyle:'medium'}).format(new Date(v.at));fmt=new Intl.NumberFormat('en',{maximumSignificantDigits:5});}
       const text=v.values.map(([code,value])=>fmt.format(value)+' '+code).join(' · ');
       node.textContent='💱 '+t[18]+': 1 USD = '+text+' · '+date+(v.stale?' · '+t[21]:'')+(v.source?' · '+v.source:'');
+      if(v.source)node.title=v.source;return;
+    }
+    if(item.kind===24){
+      const v=crypto();if(!v){node.textContent='₿ '+t[24]+': '+pending(t,24);return;}
+      let stamp,priceFmt,changeFmt;
+      try{stamp=new Intl.DateTimeFormat(language(),{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}).format(new Date(v.at));priceFmt=new Intl.NumberFormat(language(),{style:'currency',currency:'USD',currencyDisplay:'code',maximumSignificantDigits:6});changeFmt=new Intl.NumberFormat(language(),{style:'percent',minimumFractionDigits:2,maximumFractionDigits:2,signDisplay:'always'});}
+      catch{stamp=new Intl.DateTimeFormat('en',{dateStyle:'medium',timeStyle:'short'}).format(new Date(v.at));priceFmt=new Intl.NumberFormat('en',{style:'currency',currency:'USD',currencyDisplay:'code',maximumSignificantDigits:6});changeFmt=new Intl.NumberFormat('en',{style:'percent',minimumFractionDigits:2,maximumFractionDigits:2,signDisplay:'always'});}
+      const text=v.coins.map(c=>c.symbol+' '+priceFmt.format(c.price)+' ('+changeFmt.format(c.change24h/100)+')').join(' · ');
+      node.textContent='₿ '+t[24]+': '+text+' · '+stamp+(v.stale?' · '+t[21]:'')+(v.source?' · '+v.source:'');
       if(v.source)node.title=v.source;return;
     }
     if(typeof item.kind==='string'){const row=extraAt(item.kind);if(row){node.textContent=row.text;return;}item.kind=choose(true);return updateItem(item);}
@@ -1181,8 +1403,8 @@
   }
   function run(){
     stop();if(!host?.isConnected)return;
-    if(inView&&!d.hidden){if(queue.some(item=>item.kind===16))requestWeather();if(queue.some(item=>item.kind===18))requestFx();}
-    queue.filter(item=>[15,16,17,18].includes(item.kind)).forEach(updateItem);
+    if(inView&&!d.hidden){if(queue.some(item=>item.kind===16))requestWeather();if(queue.some(item=>item.kind===18))requestFx();if(queue.some(item=>item.kind===24))requestCrypto();}
+    queue.filter(item=>[15,16,17,18,24].includes(item.kind)).forEach(updateItem);
     if(blocked())return;
     fill();
     const distance=itemWidth(queue[0]);
@@ -1202,7 +1424,7 @@
     const t=locale();host.setAttribute('aria-label',t[2]+' · '+t[0]+' / '+t[1]);
     host.title=t[2];queue.forEach(updateItem);run();
   }
-  function syncLanguage(){if(renderedLanguage!==language()||renderedDirection!==(d.documentElement.dir||''))sync();}
+  function syncLanguage(){if(renderedLanguage!==language()){bag=shuffle(allFacts());sync();}else if(renderedDirection!==(d.documentElement.dir||''))sync();}
   let fittedWidth=0;
   function fitWidth(){
     const width=Math.floor(d.documentElement.clientWidth||w.innerWidth||0);
@@ -1242,8 +1464,8 @@
     // The document's bottom, not a narrow centered card or footer. Use clientWidth
     // (excludes classic scrollbars) and measured offset for a safe viewport breakout.
     d.body.append(host);fitWidth();
-    // Exact first three on every entry/reload, then a fresh shuffled learning pool.
-    bag=shuffle(allFacts());addItem(15);addItem(16);addItem(18);lastPicked=18;
+    // Exact first four on every entry/reload, then a fresh shuffled learning pool.
+    bag=shuffle(allFacts());addItem(15);addItem(16);addItem(18);addItem(24);lastPicked=24;
     fill();sync();
     track.addEventListener('animationend',e=>{if(e.target===track&&e.animationName==='slNewsFlow')advance(animationId);});
     // No pointer- or focus-driven pauses. The stream keeps moving while a
@@ -1283,6 +1505,6 @@
     w.addEventListener('storage',e=>{if(e.key==='sl-global-interface-language-v1')syncLanguage();});
     w.addEventListener('pagehide',()=>stop());w.addEventListener('pageshow',()=>{fitWidth();checkVisible();if(inView&&!active)run();});
   }
-  w.SLKnowledgeTicker={version:4,locales:official.length,mount};
+  w.SLKnowledgeTicker={version:5,locales:official.length,mount};
   if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',mount,{once:true});else mount();
 })();
