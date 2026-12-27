@@ -1281,6 +1281,230 @@
     "Treasury bill": [
       "Bon du Trésor",
       "Un bon du Trésor est un titre de dette publique à court terme, souvent vendu sous sa valeur nominale. Acheter à 98 et recevoir 100 à l'échéance rapporte 2 avant frais."
+    ],
+    "Convertible bond": [
+      "Obligation convertible",
+      "Une obligation convertible peut être échangée contre des actions désignées suivant ses conditions. Sa valeur dépend des perspectives de remboursement et des droits de conversion."
+    ],
+    "Forward contract": [
+      "Contrat à terme de gré à gré (forward)",
+      "Un forward fixe aujourd'hui une transaction ou un règlement à une date future. Contrairement aux contrats à terme standardisés négociés en bourse, les forwards sont souvent négociés individuellement et exposent les parties au risque de contrepartie."
+    ],
+    "Swap contract": [
+      "Contrat d'échange (swap)",
+      "Un swap échange des flux de trésorerie ou expositions convenus entre parties. Un swap de taux d'intérêt peut échanger des paiements à taux fixe contre des paiements à taux variable selon un contrat."
+    ],
+    "Option premium": [
+      "Prime d'option",
+      "La prime est le prix payé pour une option. Payer 3 par unité pour un call dont la valeur intrinsèque à l'échéance est de 5 donne un résultat net de 2 par unité avant frais."
+    ],
+    "Gross profit": [
+      "Bénéfice brut",
+      "Le bénéfice brut est le chiffre d'affaires diminué du coût des ventes correspondant. Des recettes de 250 et un coût des ventes de 150 donnent un bénéfice brut de 100 avant autres charges."
+    ],
+    "Operating profit": [
+      "Résultat d'exploitation",
+      "Le résultat d'exploitation mesure les résultats des activités selon la présentation comptable applicable. Un bénéfice brut de 100 moins des charges d'exploitation de 60 donne 40 dans un exemple simplifié."
+    ],
+    "Retained earnings": [
+      "Bénéfices non distribués",
+      "Les bénéfices non distribués cumulent les profits comptabilisés moins les distributions et ajustements pertinents. Un bénéfice de 50 et des dividendes de 20 augmentent les bénéfices non distribués de 30 avant autres modifications."
+    ],
+    "Inventory": [
+      "Stocks",
+      "Les stocks comprennent les biens ou matières détenus pour la vente ou la production. Acheter dix articles à 5 crée un coût de stock de 50 avant autres coûts éligibles ou dépréciations."
+    ],
+    "Accrual accounting": [
+      "Comptabilité d'engagement",
+      "La comptabilité d'engagement reconnaît les événements économiques lorsque les critères de comptabilisation sont remplis, et non uniquement lors du mouvement des fonds. Un service livré peut générer du chiffre d'affaires avant son paiement."
+    ],
+    "Cash accounting": [
+      "Comptabilité de trésorerie",
+      "La comptabilité de trésorerie enregistre généralement les encaissements et décaissements lorsque les fonds changent de mains selon ses règles. Un client payant le mois prochain peut décaler l'enregistrement de la recette à ce mois-là."
+    ],
+    "Contribution margin": [
+      "Marge sur coûts variables",
+      "La marge sur coûts variables correspond au chiffre d'affaires moins les coûts variables. Vendre à 20 avec un coût variable de 12 laisse 8 pour couvrir les coûts fixes et le bénéfice."
+    ],
+    "Markup": [
+      "Taux de marge sur coût (markup)",
+      "Le markup mesure la majoration par rapport au coût, généralement en pourcentage de ce coût. Un coût de 80 et un prix de vente de 100 donnent un markup de 25 %, mais une marge brute de 20 %."
+    ],
+    "Burn rate": [
+      "Rythme de consommation de trésorerie (burn rate)",
+      "Le burn rate net décrit la vitesse à laquelle les réserves de liquidités diminuent. Si une jeune entreprise dépense 50 et encaisse 20 par mois, sa consommation nette simplifiée est de 30 par mois."
+    ],
+    "Cash runway": [
+      "Autonomie de trésorerie (runway)",
+      "Le runway estime combien de temps la trésorerie disponible dure au rythme de consommation supposé. Une trésorerie de 300 et une consommation nette mensuelle de 30 donnent dix mois si les conditions restent inchangées."
+    ],
+    "Tick size": [
+      "Pas de cotation (tick size)",
+      "Le pas de cotation est l'incrément minimal de prix autorisé sur une plateforme. Avec un pas de 0,05, les prix 10,00 et 10,05 peuvent être valides, mais pas 10,03."
+    ],
+    "Lot size": [
+      "Taille de lot",
+      "Une taille de lot définit une quantité négociée ou un incrément de quantité autorisé. Un lot de 10 unités peut impliquer de passer des ordres par multiples de 10 selon les règles du marché."
+    ],
+    "Notional value": [
+      "Valeur notionnelle",
+      "La valeur notionnelle mesure l'exposition sous-jacente d'une position. Un contrat de 20 unités cotées 50 a une valeur notionnelle de 1 000, qui n'est pas nécessairement la marge versée."
+    ],
+    "Good-till-cancelled (GTC)": [
+      "Ordre valable jusqu'à annulation (GTC)",
+      "Un GTC maintient l'ordre actif jusqu'à l'exécution, l'annulation ou une échéance définie par la plateforme. Cette mention ne garantit pas une validité illimitée sur toutes les plateformes."
+    ],
+    "Immediate-or-cancel (IOC)": [
+      "Exécution immédiate ou annulation (IOC)",
+      "Un IOC s'exécute immédiatement dans la mesure autorisée et annule la partie restante. Si seules 30 unités sur 50 sont exécutables, les 20 restantes sont annulées selon les règles IOC habituelles."
+    ],
+    "Fill-or-kill (FOK)": [
+      "Exécution totale ou annulation (FOK)",
+      "Un FOK exige une exécution complète immédiate ou une annulation. Un ordre de 50 avec seulement 30 disponibles ne sera pas exécuté partiellement suivant les règles FOK habituelles."
+    ],
+    "Mark price": [
+      "Prix de référence (mark price)",
+      "Certaines plateformes de dérivés utilisent un prix de référence calculé pour les résultats latents ou la liquidation. Il peut différer du dernier prix négocié selon la méthode de calcul de la plateforme."
+    ],
+    "Margin call": [
+      "Appel de marge",
+      "Un appel de marge exige des garanties supplémentaires ou une réduction de l'exposition lorsqu'un seuil requis n'est plus respecté. Certaines plateformes liquident automatiquement sans laisser le temps de réagir."
+    ],
+    "Doji": [
+      "Doji",
+      "Un doji présente des prix d'ouverture et de clôture égaux ou très proches. Il décrit l'indécision ou l'équilibre pendant un intervalle, et non un retournement garanti."
+    ],
+    "Hammer candlestick": [
+      "Chandelier marteau",
+      "Le marteau a un petit corps proche du sommet et une longue mèche inférieure ; on l'évoque souvent après une baisse. Il décrit un rejet de prix pendant une période, sans prouver une reprise."
+    ],
+    "Engulfing pattern": [
+      "Figure d'avalement",
+      "Une figure d'avalement désigne généralement le recouvrement du corps réel précédent par le deuxième corps dans le sens opposé. Son interprétation dépend du contexte et n'est pas une certitude prédictive."
+    ],
+    "Momentum": [
+      "Momentum",
+      "Le momentum décrit la vitesse ou la force des mouvements de prix récents. Une hausse de 100 à 110 sur cinq périodes donne un momentum simple de prix de 10 selon cette mesure."
+    ],
+    "Stochastic oscillator": [
+      "Oscillateur stochastique",
+      "L'oscillateur stochastique compare le cours de clôture à la fourchette récente entre plus haut et plus bas. Une clôture à 90 dans une fourchette de 50 à 100 donne un %K brut de 80 selon la formule usuelle."
+    ],
+    "False breakout": [
+      "Faux franchissement",
+      "Un faux franchissement se produit lorsque le cours dépasse un niveau mais retourne ensuite dans la fourchette précédente. Dépasser 100 puis retomber à 98 peut l'illustrer rétrospectivement."
+    ],
+    "Market risk": [
+      "Risque de marché",
+      "Le risque de marché est l'exposition aux variations des prix de marché, des taux ou des taux de change. Un actif valant 100 qui tombe à 80 illustre une perte de marché possible de 20."
+    ],
+    "Credit risk": [
+      "Risque de crédit",
+      "Le risque de crédit est la possibilité qu'un emprunteur ou émetteur ne respecte pas les obligations de paiement convenues. Une obligation peut perdre de la valeur si la capacité de remboursement de l'émetteur se dégrade."
+    ],
+    "Liquidity risk": [
+      "Risque de liquidité",
+      "Le risque de liquidité inclut la difficulté à vendre un actif à un prix raisonnable ou à honorer des paiements à leur échéance. Une valeur apparente de 100 n'aide pas lorsqu'aucun acheteur n'est disponible au moment où les fonds sont nécessaires."
+    ],
+    "Operational risk": [
+      "Risque opérationnel",
+      "Le risque opérationnel découle de processus, personnes ou systèmes défaillants ou d'événements externes. Une panne du système de paiement peut entraîner des pertes même lorsque les prix des actifs sont stables."
+    ],
+    "Concentration risk": [
+      "Risque de concentration",
+      "Le risque de concentration désigne une exposition excessive à un actif, un émetteur ou une source de risque commune. Détenir cinq actifs du même secteur peut encore laisser une forte exposition commune."
+    ],
+    "Scenario analysis": [
+      "Analyse de scénarios",
+      "L'analyse de scénarios examine les résultats dans différentes conditions supposées. Comparer des baisses de ventes de 5 %, 15 % et 30 % aide à explorer les sensibilités sans prédire leurs probabilités."
+    ],
+    "Stress testing": [
+      "Tests de résistance",
+      "Les tests de résistance examinent la résilience dans des conditions sévères mais plausibles. Tester une forte baisse des prix et des retards de paiement peut révéler des fragilités ; cela ne couvre pas tous les événements futurs."
+    ],
+    "Total token supply": [
+      "Offre totale de jetons",
+      "L'offre totale compte généralement les jetons émis moins les destructions reconnues. Si 1 000 ont été créés et 100 détruits, l'offre totale est de 900 selon cette définition ; une partie peut rester bloquée."
+    ],
+    "Initial coin offering (ICO)": [
+      "Offre initiale de jetons (ICO)",
+      "Une ICO distribue des jetons afin de lever des ressources pour un projet. Les droits attachés aux jetons, les informations divulguées, le traitement réglementaire et le risque d'échec du projet varient considérablement."
+    ],
+    "Utility token": [
+      "Jeton utilitaire",
+      "Un jeton utilitaire est généralement conçu pour fournir un accès à un service ou une fonctionnalité. Son appellation seule ne détermine ni sa classification juridique, ni ses droits de rachat, ni la stabilité de son prix."
+    ],
+    "Tokenized asset": [
+      "Actif tokenisé",
+      "La tokenisation représente un actif ou une créance associée au moyen de jetons numériques. Un jeton lié à un bien immobilier ne confère pas automatiquement sa propriété juridique ; la documentation et les droits opposables comptent."
+    ],
+    "Real-world assets (RWA)": [
+      "Actifs du monde réel (RWA)",
+      "Dans le domaine des cryptomonnaies, les RWA désignent les actifs ou créances hors chaîne représentés ou utilisés dans des systèmes de chaînes de blocs. Un jeton lié à une obligation dépend des dispositifs juridiques et de garde hors chaîne."
+    ],
+    "Digital signature": [
+      "Signature numérique",
+      "Une signature cryptographique permet de vérifier l'autorisation et l'intégrité d'un message à l'aide d'une clé publique. Modifier une transaction signée invalide généralement sa signature ; elle ne dissimule pas le message."
+    ],
+    "Merkle tree": [
+      "Arbre de Merkle",
+      "Un arbre de Merkle combine des empreintes en une racine qui engage un ensemble de données. Une preuve d'inclusion permet de vérifier un enregistrement avec un petit ensemble d'empreintes au lieu de télécharger tous les enregistrements."
+    ],
+    "Chain reorganization": [
+      "Réorganisation de chaîne",
+      "Une réorganisation remplace un historique de chaîne récemment accepté par un autre historique valide suivant les règles du consensus. Des transactions précédemment incluses peuvent redevenir en attente ou être incluses ailleurs."
+    ],
+    "Account abstraction": [
+      "Abstraction de compte",
+      "L'abstraction de compte permet une autorisation programmable des transactions plutôt que de dépendre uniquement d'une clé. Un compte intelligent peut exiger plusieurs approbations ou permettre une récupération suivant son code."
+    ],
+    "Maximal extractable value (MEV)": [
+      "Valeur extractible maximale (MEV)",
+      "La MEV désigne la valeur pouvant être obtenue par des choix d'inclusion et d'ordonnancement des transactions dans les blocs. De telles incitations peuvent affecter les coûts d'exécution des utilisateurs et la conception des réseaux."
+    ],
+    "EVM": [
+      "Machine virtuelle Ethereum (EVM)",
+      "L'EVM est l'environnement d'exécution du bytecode des contrats intelligents Ethereum. Les nœuds traitent les opérations selon des règles communes afin de s'accorder sur les changements d'état."
+    ],
+    "Liquidity mining": [
+      "Minage de liquidité",
+      "Le minage de liquidité récompense les fournisseurs de liquidité éligibles avec des incitations, souvent des jetons. Les récompenses peuvent perdre de la valeur et ne pas couvrir les pertes de la position sous-jacente."
+    ],
+    "Health factor": [
+      "Facteur de santé",
+      "Certains protocoles de prêt calculent un facteur de santé à partir de la valeur ajustée des garanties et de la dette. Une valeur proche du seuil de liquidation indique une vulnérabilité ; les formules diffèrent."
+    ],
+    "Price impact": [
+      "Impact sur le prix",
+      "L'impact sur le prix est la variation de la cotation disponible causée par la propre taille d'une transaction. Un échange important face à un pool peu profond peut donner un prix moyen moins favorable même sans transactions externes."
+    ],
+    "Protocol treasury": [
+      "Trésorerie du protocole",
+      "La trésorerie d'un protocole détient des ressources destinées à des usages approuvés tels que le développement ou les incitations. Ses avoirs ne sont pas nécessairement distribuables aux détenteurs de jetons."
+    ],
+    "Social engineering": [
+      "Ingénierie sociale",
+      "L'ingénierie sociale manipule les individus pour qu'ils révèlent des informations ou autorisent des actions. Une prétendue demande urgente du support peut viser à contourner les vérifications habituelles."
+    ],
+    "Address poisoning": [
+      "Empoisonnement d'adresse",
+      "L'empoisonnement d'adresse cherche à faire apparaître une adresse trompeuse dans l'historique des transactions. Comparer l'adresse de destination intégrale à une adresse vérifiée indépendamment aide à éviter les transferts erronés."
+    ],
+    "Recovery scam": [
+      "Arnaque à la récupération",
+      "Les arnaques à la récupération promettent de récupérer des actifs perdus en échange de frais ou d'informations sensibles. Une promesse de récupération garantie ne prouve pas cette capacité ; ne pas divulguer les secrets du portefeuille."
+    ],
+    "Loss aversion": [
+      "Aversion aux pertes",
+      "L'aversion aux pertes décrit la tendance à ressentir plus fortement les pertes que les gains équivalents. Perdre 10 peut sembler plus douloureux que gagner 10 n'est gratifiant, ce qui influence les décisions."
+    ],
+    "Confirmation bias": [
+      "Biais de confirmation",
+      "Le biais de confirmation favorise les informations confortant des convictions existantes. Une personne peut remarquer les prévisions positives concernant un actif détenu tout en écartant des éléments contraires crédibles."
+    ],
+    "Sunk cost fallacy": [
+      "Biais des coûts irrécupérables",
+      "Ce biais considère les dépenses passées irrécupérables comme un motif de poursuivre. L'argent déjà dépensé ne peut pas être récupéré simplement en engageant davantage de dépenses ; les coûts et bénéfices futurs constituent une question distincte."
     ]
   }
 }
