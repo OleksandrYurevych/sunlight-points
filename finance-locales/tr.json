@@ -401,6 +401,406 @@
     "Finality": [
       "Kesinlik (finality)",
       "Kesinlik, ağın işlemi ne kadar kesin olarak tamamlanmış saydığını anlatır. Bazı protokoller olasılıksal kesinlik, diğerleri belirli varsayımlar altında açık kesinleştirme sağlar."
+    ],
+    "Mempool": [
+      "İşlem havuzu (mempool)",
+      "Mempool, bir düğümün bloğa dahil edilmeyi bekleyen işlemler koleksiyonudur. Düğümler farklı bekleyen işlem kümeleri tutabilir; bloğa dahil edilme garanti değildir."
+    ],
+    "Gas": [
+      "Gas (işlem kaynağı)",
+      "Gas, Ethereum gibi ağlarda hesaplama kaynağı kullanımını ölçer. Kullanılan gas ile etkili gas fiyatının çarpımı ücret bileşenini belirler; karmaşık işlemler daha fazla gas gerektirebilir."
+    ],
+    "Smart contract": [
+      "Akıllı sözleşme",
+      "Akıllı sözleşme, belirli kurallarla durumu değiştiren ağ üzerinde çalışan koddur. Emanet sözleşmesi kodlanan şartlar karşılanınca fonları serbest bırakabilir ancak kod hataları ve yanlış girdiler mümkündür."
+    ],
+    "Layer 1": [
+      "Katman 1 (Layer 1)",
+      "Katman 1, kendi mutabakatıyla işlemleri sonuçlandıran temel blokzincirdir. Bitcoin ve Ethereum örnektir; güvenlikleri ve kapasiteleri farklıdır."
+    ],
+    "Layer 2": [
+      "Katman 2 (Layer 2)",
+      "Katman 2 sistemleri, temel yürütme katmanı dışında işlemleri işler ve sonuçlandırma veya güvenliğin bazı bölümlerinde L1'i kullanır. Tasarımların çekim ve güven varsayımları farklıdır."
+    ],
+    "Fork": [
+      "Çatallanma (fork)",
+      "Çatallanma, blokzincir geçmişi veya protokol kurallarındaki ayrışmadır. Sert çatallanma uyumsuz kurallar oluşturabilir; her zaman ayrı ve kalıcı bir para üretmez."
+    ],
+    "Bridge": [
+      "Zincirler arası köprü",
+      "Köprü, ağlar arasında mesaj veya varlık temsillerini aktarır. Bir ağda varlıkları kilitleyip diğerinde temsillerini ihraç edebilir; başarısızlıklar kayıplara yol açabilir."
+    ],
+    "Oracle": [
+      "Veri kahini (oracle)",
+      "Oracle, blokzincir uygulamasına dış fiyat gibi veri sağlar. Borç verme sözleşmesi yanlış fiyat alırsa kararları da yanlış olabilir."
+    ],
+    "DeFi": [
+      "Merkeziyetsiz finans (DeFi)",
+      "DeFi, genellikle cüzdanlar üzerinden doğrudan erişilen blokzincir protokolleri üzerine kurulmuş finans uygulamalarıdır. Kod, yönetişim, likidite ve oracle riskleri devam eder."
+    ],
+    "CEX": [
+      "Merkezi borsa (CEX)",
+      "CEX, çoğunlukla müşteri varlıklarını tutan merkezi bir kuruluşun işlettiği borsadır. Hesap bakiyeleri doğrudan blokzincir varlığı yerine iç kayıt olabilir."
+    ],
+    "DEX": [
+      "Merkeziyetsiz borsa (DEX)",
+      "DEX, genellikle kullanıcı cüzdanlarıyla blokzincir protokolleri üzerinden takas yapar. Bazıları likidite havuzu, bazıları emir defteri kullanır; akıllı sözleşme riskleri devam eder."
+    ],
+    "AMM": [
+      "Otomatik piyasa yapıcı (AMM)",
+      "AMM, havuzdaki varlıklardan takas fiyatı belirlemek için kural kullanır. Yaygın bir model x×y=k'dir; bir varlığı almak oranı ve dolayısıyla kotasyonu değiştirir."
+    ],
+    "Liquidity pool": [
+      "Likidite havuzu",
+      "Havuz, protokol takasları veya diğer işlemler için mevcut varlıkları tutar. Büyüklüğü ve bileşimi fiyatları, ücretleri ve sağlayıcıların maruziyetini etkiler."
+    ],
+    "Liquidity provider (LP)": [
+      "Likidite sağlayıcısı (LP)",
+      "LP, piyasa veya havuzun kurallarına göre varlık taahhüt eder. Ücretler birikebilir ancak fiyat değişimleri ve sözleşme hataları zarar doğurabilir."
+    ],
+    "Impermanent loss": [
+      "Geçici kayıp",
+      "Geçici kayıp, nispi fiyatlar değiştikten sonra AMM sağlayıcısının pozisyonunu yatırdığı varlıkları sadece elde tutmakla karşılaştırır. Ücretler farkı karşılayabilir, fakat çekim açığı gerçekleşmiş hale getirebilir."
+    ],
+    "Staking": [
+      "Hisseleme (staking)",
+      "Protokol staking'i, olası ödüller karşılığında ağ mutabakatını desteklemek için varlık taahhüt eder. Kilitler, cezalar ve fiyat kayıpları ödülleri aşabilir; borsa ürünleri farklı işleyebilir."
+    ],
+    "Yield farming": [
+      "Getiri çiftçiliği (yield farming)",
+      "Yield farming, ücret, faiz veya teşvik tokeni aramak için DeFi pozisyonlarını kullanır. İlan edilen getiriler hızla değişebilir ve garanti kâr değildir."
+    ],
+    "APR": [
+      "Yıllık yüzde oranı (APR)",
+      "APR, basit örnekte yeniden yatırımı varsaymadan oranı yıllıklaştırır. Yıllık %12 basit faizle 100, ücretler öncesinde bir yılda 12 kazandırır; kredi açıklamalarında ücretler dahil olabilir."
+    ],
+    "APY": [
+      "Bileşik yıllık getiri (APY)",
+      "APY, belirtilen varsayımlar altında bileşik yıllık büyümeyi ifade eder. Her ay sabit %1 yeniden yatırıldığında yılda yaklaşık %12,68 eder; gerçek sonuçlar farklı olabilir."
+    ],
+    "TVL": [
+      "Kilitli toplam değer (TVL)",
+      "TVL, protokole yatırılan varlıkların güncel değerini tahmin eder. Protokolün TVL'si yalnızca token fiyatları yükseldiği için artabilir; hesaplama yöntemleri farklıdır."
+    ],
+    "DAO": [
+      "Merkeziyetsiz özerk kuruluş (DAO)",
+      "DAO, genellikle sözleşmeler ve oylama gibi mutabık kalınan yönetişim mekanizmalarıyla kararları koordine eder. Oy gücü yoğunlaşabilir; merkeziyetsizlik tasarıma göre değişir."
+    ],
+    "NFT": [
+      "Değiştirilemez token (NFT)",
+      "NFT, birbirinin yerine geçebilen birimler yerine tanımlayıcısıyla ayırt edilen tokendir. Sanatla bağlantılı NFT'ye sahip olmak otomatik telif hakkı vermez."
+    ],
+    "Wallet": [
+      "Dijital cüzdan",
+      "Cüzdan, işlemleri yetkilendirmek için kimlik bilgilerini veya arayüzleri yönetir. Varlıklar cüzdan uygulamasının içinde fiziksel olarak değil kayıt defterinde bulunur."
+    ],
+    "Public address": [
+      "Açık adres",
+      "Adres, ağdaki bir hedefi veya hesabı tanımlar. Bir zincirle uyumlu adres diğerinde güvenli olmayabilir; ağı ve alıcıyı doğrulayın."
+    ],
+    "Private key": [
+      "Özel anahtar",
+      "Özel anahtar, varlıkları veya hesapları kontrol eden imzaları yetkilendirir. Elde eden herkes kontrolü alabilir; destek personeliyle paylaşılmamalı veya bilinmeyen sitelere girilmemelidir."
+    ],
+    "Seed phrase": [
+      "Kurtarma ifadesi (seed phrase)",
+      "Kurtarma ifadesi, türetme kuralları uyarınca cüzdan anahtarlarını yeniden oluşturabilir. Bu ifadeye sahip olan herkes cüzdanı geri yükleyebilir; mesajlarda, ekran görüntülerinde veya video derslerinde asla paylaşmayın."
+    ],
+    "Custodial wallet": [
+      "Saklamalı cüzdan",
+      "Saklama hizmeti sağlayıcısı kullanıcı adına anahtarları veya varlık erişimini kontrol eder. Hesap kurtarma kolay olabilir, ancak erişim sağlayıcının ödeme gücüne ve politikalarına bağlıdır."
+    ],
+    "Self-custody": [
+      "Kendi kendine saklama",
+      "Kullanıcı imza kimlik bilgilerini kendisi kontrol eder. Kurtarma bilgilerini kaybetmek veya kötü niyetli işlem imzalamak varlık erişimini kalıcı olarak ortadan kaldırabilir."
+    ],
+    "Hot wallet": [
+      "Sıcak cüzdan",
+      "Sıcak cüzdan, internet bağlantılı ortamda imza kimlik bilgilerini kullanır. Kullanışlı olabilir, ancak kötü amaçlı yazılım ve kimlik avına açıktır."
+    ],
+    "Cold wallet": [
+      "Soğuk cüzdan",
+      "Soğuk saklama imza kimlik bilgilerini çevrimdışı tutar. Bazı çevrimiçi riskleri azaltır; fiziksel kayıp, yetersiz yedek ve kötü niyetli onaylar hâlâ mümkündür."
+    ],
+    "2FA": [
+      "İki faktörlü doğrulama (2FA)",
+      "2FA, parola ve donanım anahtarı gibi iki ayrı kimlik doğrulama faktörü gerektirir. Hesapların korunmasına yardım eder ancak çalıntı anahtarla imzalanmış işlemi geri alamaz."
+    ],
+    "Phishing": [
+      "Kimlik avı (phishing)",
+      "Kimlik avı, kimlik bilgilerini veya onayları çalmak için güvenilir servisleri taklit eder. Kurtarma ifadesini isteyen sahte destek mesajı, markası ne olursa olsun uyarı işaretidir."
+    ],
+    "Rug pull": [
+      "Çıkış dolandırıcılığı (rug pull)",
+      "Rug pull, işletmecilerin vadedilen değeri boşalttığı veya terk ettiği aldatıcı proje çıkışıdır. Özenli site veya denetim bu riski ortadan kaldırmaz."
+    ],
+    "Pump and dump": [
+      "Şişir ve sat (pump and dump)",
+      "Bu düzen, içeridekiler mevcut talebe satmadan önce varlığı yapay biçimde teşvik eder. Talep çöktüğünde geç alıcılar kaybedebilir; koordineli manipülasyon yasa dışı olabilir."
+    ],
+    "FOMO": [
+      "Fırsatı kaçırma korkusu (FOMO)",
+      "FOMO, başkaları kazanıyor gibi göründüğü için harekete geçme baskısıdır. Hızlı fiyat artışı gelecekteki değer hakkında kanıt sunmadan aciliyet duygusu yaratabilir."
+    ],
+    "FUD": [
+      "Korku, belirsizlik ve şüphe (FUD)",
+      "FUD, piyasa tartışmalarındaki korku, belirsizlik ve şüpheyi ifade eder. Olumsuz haber gerçek veya yanıltıcı olabilir; etiket hangisi olduğunu belirlemez."
+    ],
+    "Token approval": [
+      "Token harcama yetkisi",
+      "Bir onay, sözleşmeye belirli sınıra kadar token harcama yetkisi verebilir. Sınırsız onay gelecekteki bakiyeleri yetkili harcayıcının kötüye kullanımına açabilir."
+    ],
+    "Smart-contract audit": [
+      "Akıllı sözleşme denetimi",
+      "Denetim, belirli kapsamda kusurları ve güvenlik sorunlarını bulmak için kodu inceler. Tamamlanmış denetim bile sözleşmenin güvenli olduğunu veya tokenin değerini koruyacağını garanti edemez."
+    ],
+    "SunPoints (SP)": [
+      "SunPoints (SP)",
+      "SunPoints, yasal ödeme aracı veya blokzincir kripto parası değil, dahili sanal eğitim ödülleridir. Alıştırma bakiyesi banka bakiyesi veya gerçek paraya çevirme vaadi değildir."
+    ],
+    "ELcoin": [
+      "ELcoin",
+      "ELcoin, projenin dahili sanal dönüştürme birimidir. Halka açık işlem gören kripto para değil, proje kurallarına göre eğitim varlıkları arasındaki dönüşümü gösterir."
+    ],
+    "VIP minutes (MV)": [
+      "VIP dakikaları (MV)",
+      "MV, projede VIP zamanının sanal birimlerini temsil eder. Örneğin 60 dakika bir saatlik zamandır, 60 para birimi değildir."
+    ],
+    "Virtual market": [
+      "Sanal piyasa",
+      "Dahili piyasa, sanal varlıklarla takas, emir ve fiyat oluşumunu gösterir. Gerçek finansal ürünlerle ilgili genel dersler, bu ürünlerin burada mevcut olduğu anlamına gelmez."
+    ],
+    "Bank deposit": [
+      "Banka mevduatı",
+      "Mevduat, mutabık kalınan koşullarla bankaya yatırılan paradır. Vadeli mevduat erken çekimi kısıtlayabilir; faiz ve koruma sözleşmeye ve hukuka bağlıdır."
+    ],
+    "Current account": [
+      "Vadesiz hesap",
+      "Vadesiz hesap günlük ödeme ve tahsilatta kullanılır. Maaş buraya yatabilir ve kira buradan ödenebilir; bakiyenin faiz getirmesi gerekmez."
+    ],
+    "Credit limit": [
+      "Kredi limiti",
+      "Kredi limiti, sözleşme kapsamında izin verilen azami borçlanmadır. Limit 500, mevcut borç 200 olduğunda bloke ve ücretlere bağlı olarak genellikle 300 kalır."
+    ],
+    "Grace period": [
+      "Faizsiz ödeme süresi",
+      "Koşullar karşılandığında ek süre faizsiz geri ödeme sağlayabilir. Gerekli ödeme kaçırılırsa faiz doğabilir; nakit çekimler hariç tutulabilir."
+    ],
+    "Overdraft": [
+      "Ek hesap (overdraft)",
+      "Ek hesap, anlaşılan sınırlar içinde hesap bakiyesini aşan harcamaya izin verir. Mevcut 100 ile 120 harcamak masraflardan önce 20 ek hesap kullanır."
+    ],
+    "Mortgage": [
+      "İpotekli kredi",
+      "İpotekli kredi gayrimenkulle güvenceye alınır. Geri ödeme yükümlülükleri yerine getirilmezse borçlu icra yoluyla mülkü kaybedebilir; süreç yerel hukuka bağlıdır."
+    ],
+    "Amortization schedule": [
+      "Amortisman tablosu",
+      "Geri ödeme tablosu, ödemelerin anaparayı nasıl düşürdüğünü ve faizi karşıladığını gösterir. İçinde 30 faiz olan 100 ödeme, ücretler hariç anaparayı 70 azaltır."
+    ],
+    "Refinancing": [
+      "Yeniden finansman",
+      "Yeniden finansman, mevcut borcu yeni finansmanla değiştirir. Daha düşük oran faizi azaltabilir, ancak daha uzun vade veya başlangıç ücretleri toplam maliyeti artırabilir."
+    ],
+    "Fixed interest rate": [
+      "Sabit faiz oranı",
+      "Sabit oran, sözleşmede belirtilen süre boyunca değişmez. Üç yıl boyunca %6 sabit faizli kredi bu dönemde piyasa faizini otomatik izlemez."
+    ],
+    "Variable interest rate": [
+      "Değişken faiz oranı",
+      "Değişken oran, referans veya sözleşme kuralına göre ayarlanır. %3 referans artı %2 marj, %5 eder; referans yükselirse ödemeler artabilir."
+    ],
+    "Credit history": [
+      "Kredi geçmişi",
+      "Kredi geçmişi, önceki borçlanma ve geri ödeme bilgilerini kaydeder. Zamanında ödemeler ve gecikmeler, kurallarına bağlı olarak kredi verenin değerlendirmesini etkileyebilir."
+    ],
+    "Default": [
+      "Temerrüt",
+      "Temerrüt, borç yükümlülüğünün koşullarına göre yerine getirilmemesidir. Gerekli tahvil ödemesinin kaçırılması temerrüt oluşturabilir; hukuki sonuçlar değişir."
+    ],
+    "Deposit insurance": [
+      "Mevduat sigortası",
+      "Mevduat koruma sistemleri, kapsanan banka batarsa uygun mevduatı yasal sınıra kadar geri ödeyebilir. Normalde hisse veya kripto piyasa kayıplarını korumaz."
+    ],
+    "KYC": [
+      "Müşterini tanı (KYC)",
+      "KYC süreçleri kimliği ve bazen hesabın amacını doğrular. Düzenlemeye tabi sağlayıcı kimlik isteyebilir; doğrulanmamış kişilere belge göndermeyin."
+    ],
+    "AML": [
+      "Kara para aklamayı önleme (AML)",
+      "AML, yasa dışı fonların aklanmasını tespit ve önleme amaçlı kontrolleri kapsar. Banka, geçerli kurallara göre olağan dışı transferleri inceleyebilir veya kaynağın kanıtını isteyebilir."
+    ],
+    "GDP": [
+      "Gayrisafi yurt içi hasıla (GSYH)",
+      "GSYH, bir ekonomide bir dönemde üretilen nihai mal ve hizmetlerin değerini ölçer. Üretimi ölçer, yaşam standardının tüm boyutlarını değil."
+    ],
+    "Nominal GDP": [
+      "Nominal GSYH",
+      "Nominal GSYH güncel fiyatları kullanır. Üretim aynı kalır, fiyatlar %10 artarsa fiziksel üretim artmadan nominal GSYH %10 yükselebilir."
+    ],
+    "Real GDP": [
+      "Reel GSYH",
+      "Reel GSYH, üretim ölçülerini fiyat değişimlerine göre düzeltir. Fiyat etkileri çıkarıldıktan sonra üretim %3 artıyorsa reel GSYH büyümesi yaklaşık %3'tür."
+    ],
+    "Consumer price index (CPI)": [
+      "Tüketici fiyat endeksi (TÜFE)",
+      "TÜFE, temsilî tüketim sepetinin fiyat değişimlerini izler. 100'den 105'e yükseliş, endekste %5 artıştır; her hanenin maliyetinde aynı artış olması gerekmez."
+    ],
+    "Producer price index (PPI)": [
+      "Üretici fiyat endeksi (ÜFE)",
+      "ÜFE, istatistiksel yöntemle üreticilerin elde ettiği fiyat değişimlerini ölçer. Fabrika fiyatlarının artması daha sonra tüketiciyi etkileyebilir ancak geçiş otomatik değildir."
+    ],
+    "Recession": [
+      "Durgunluk (resesyon)",
+      "Resesyon, ekonomik faaliyetin belirli süre boyunca geniş kapsamlı ve önemli daralmasıdır. İki çeyrek reel GSYH düşüşü yaygın kısa tanımdır; evrensel resmî tanım değildir."
+    ],
+    "Stagflation": [
+      "Stagflasyon",
+      "Stagflasyon, zayıf ekonomik faaliyet ile yüksek enflasyonun birleşimidir. Üretim durgunlaşırken ve istihdam koşulları kötüleşirken fiyatlar artabilir."
+    ],
+    "Disinflation": [
+      "Dezenflasyon",
+      "Dezenflasyon, fiyatlar artmaya devam edebilse de enflasyon hızının düşmesidir. %8'den %3'e düşüş, fiyat düşüşü değil daha yavaş fiyat artışıdır."
+    ],
+    "Central bank": [
+      "Merkez bankası",
+      "Merkez bankası, politika faizleri ve ödeme altyapısı gibi parasal işlevleri yönetir. Görevleri fiyat istikrarını içerebilir; normal bir perakende banka değildir."
+    ],
+    "Policy rate": [
+      "Politika faizi",
+      "Politika faizi merkez bankasının faiz oranı aracıdır. Artması finansman koşullarını sıkılaştırabilir ancak perakende kredi faizlerinin aynı tutarda değişmesi gerekmez."
+    ],
+    "Monetary policy": [
+      "Para politikası",
+      "Para politikası, finansman koşullarını ve ekonomiyi etkilemek için merkez bankası araçlarını kullanır. Faiz değişimleri borçlanmayı, talebi ve enflasyonu gecikmeli etkileyebilir."
+    ],
+    "Fiscal policy": [
+      "Maliye politikası",
+      "Maliye politikası kamu harcamaları ve vergileriyle ilgilidir. Kamu yatırımlarını artırmak talebi etkileyebilir; finansman ve uzun vadeli etkiler de önemlidir."
+    ],
+    "Budget deficit": [
+      "Bütçe açığı",
+      "Bir dönemde kamu giderleri gelirleri aştığında açık oluşur. 120 harcama ve 100 gelir, toplam borçtan farklı olarak 20 açık verir."
+    ],
+    "Public debt": [
+      "Kamu borcu",
+      "Kamu borcu, belirtilen tanım kapsamında devlet kurumlarının ödenmemiş borçlanmasıdır. Yükümlülük stokudur; bütçe açığı ise zaman içindeki akıştır."
+    ],
+    "Quantitative easing (QE)": [
+      "Niceliksel gevşeme (QE)",
+      "QE genellikle finansal koşulları gevşetmek için merkez bankasının varlık alımlarını içerir. Alımlar uzun vadeli getirileri düşürebilir ancak ekonomik etkileri değişir."
+    ],
+    "Currency depreciation": [
+      "Paranın değer kaybı",
+      "Değer kaybı, bir paranın diğerine karşı kur değerinin düşmesidir. Bir A önceden 1 B alabiliyorken 0,8 B alıyorsa B karşısında %20 değer kaybetmiştir."
+    ],
+    "Trade balance": [
+      "Dış ticaret dengesi",
+      "Ticaret dengesi, belirli ölçüye göre ihracattan ithalatın çıkarılmasıdır. İhracat 80, ithalat 100 olduğunda 20 açık oluşur."
+    ],
+    "Stock": [
+      "Hisse senedi",
+      "Hisse senedi, şirkette mülkiyet payını temsil eder. Koşullarına göre kâr payı veya oy hakkı sağlayabilir; fiyatı ve ödemeleri belirsizdir."
+    ],
+    "Bond": [
+      "Tahvil",
+      "Tahvil, belirli ödeme koşulları olan borçlanma aracıdır. Nominal değeri 1.000, yıllık faizi %5 olan tahvil koşullarına göre yılda 50 vadeder; ihraççının temerrüt riski vardır."
+    ],
+    "Coupon": [
+      "Kupon",
+      "Kupon, tahvilin koşullarında belirtilen faiz ödemesidir. 1.000 nominal tutara yıllık %4 sabit kupon, güncel piyasa fiyatından bağımsız olarak yılda 40'tır."
+    ],
+    "Maturity": [
+      "Vade",
+      "Vade, borçlanma aracının planlanan bitiş tarihidir. Beş yıllık tahvilde anapara genellikle o tarihte ödenir; koşullar veya temerrüt sonucu değiştirebilir."
+    ],
+    "Face value": [
+      "Nominal değer",
+      "Nominal değer, borçlanma senedinde belirtilen anaparadır. Nominali 100 olan tahvil 95 veya 105'ten işlem görebilirken sözleşmedeki anapara 100 kalır."
+    ],
+    "Yield to maturity (YTM)": [
+      "Vadeye kadar getiri (YTM)",
+      "YTM, tahvilin fiyatını kalan vaat edilmiş nakit akışlarına eşitleyen iskonto oranıdır. Varsayımlara dayalı tahmindir; gerçekleşecek getiri garantisi değildir."
+    ],
+    "Modified duration": [
+      "Değiştirilmiş süre (modified duration)",
+      "Değiştirilmiş süre, tahvil fiyatının getiri oranına duyarlılığını tahmin eder. Süre 4 ise diğer koşullar eşitken bir puanlık getiri artışı fiyatın yaklaşık %4 düşmesini ifade eder."
+    ],
+    "Dividend": [
+      "Temettü",
+      "Temettü, şirket kurallarıyla ilan edildiğinde pay sahiplerine değer dağıtır. 10 hisseye hisse başı 2 temettü, vergilerden önce 20 verir; gelecekteki ödemeler değişebilir."
+    ],
+    "Dividend yield": [
+      "Temettü verimi",
+      "Temettü verimi, hisse başına yıllık temettüyü güncel hisse fiyatıyla karşılaştırır. 60 fiyata 3 temettü %5 anlamına gelir; yüksek verim düşen fiyatı yansıtabilir."
+    ],
+    "ETF": [
+      "Borsa yatırım fonu (ETF)",
+      "ETF, varlıkları bir araya toplar ve payları borsada işlem görür. Endeks izleyebilir veya aktif strateji kullanabilir; ücretler, piyasa fiyatları ve dayanak riskleri farklıdır."
+    ],
+    "Mutual fund": [
+      "Yatırım fonu",
+      "Yatırım fonu, yatırımcı parasını fon kurallarına göre yönetilen portföyde toplar. Yatırımcı her dayanak menkul kıymetin değil, fon katılma paylarının sahibidir."
+    ],
+    "Index fund": [
+      "Endeks fonu",
+      "Endeks fonu, maliyetler öncesinde referans performansını çoğaltmayı amaçlar. İzleme hatası ve ücretler nedeniyle sonucu referanstan farklı olabilir."
+    ],
+    "Expense ratio": [
+      "Gider oranı",
+      "Gider oranı, yıllık fon işletme giderlerini varlıklara oranlar. %0,5 oran, diğer maliyetler hariç ortalama 1.000 varlık başına yılda yaklaşık 5'e karşılık gelir."
+    ],
+    "NAV": [
+      "Net varlık değeri (NAV)",
+      "Fonun pay başına NAV'ı, varlıklardan yükümlülüklerin çıkarılıp mevcut pay sayısına bölünmesidir. 1.000 net varlık, 100 paya bölündüğünde 10 NAV verir."
+    ],
+    "IPO": [
+      "Halka arz (IPO)",
+      "IPO, şirket hisselerinin ilk kez halka sunulmasıdır. Arz fiyatı, işlemler başladıktan sonraki piyasa fiyatını garanti etmez."
+    ],
+    "Stock split": [
+      "Hisse bölünmesi",
+      "Bölünme, hisse sayısını değiştirip referans fiyatı orantılı ayarlar. 2'ye 1 bölünmede 100 fiyatla 10 hisse, piyasa hareketlerinden önce yaklaşık 50 fiyatla 20 hisse olur."
+    ],
+    "Share buyback": [
+      "Hisse geri alımı",
+      "Geri alım, şirket kendi hisselerini satın aldığında gerçekleşir. Mevcut hisse sayısı azalabilir; hissedar değeri üzerindeki etki fiyat ve finansmana bağlıdır."
+    ],
+    "Commodity": [
+      "Emtia",
+      "Emtia, buğday veya bakır gibi geniş ölçüde standartlaştırılmış fiziksel maldır. Fiyat arz, talep, stoklar ve teslim koşullarına bağlıdır."
+    ],
+    "REIT": [
+      "Gayrimenkul yatırım ortaklığı (REIT)",
+      "REIT, bir hukuk düzeninin kurallarına göre gayrimenkul veya ilgili finansmana yatırım yapan kuruluştur. Fiziksel mülkü olsa bile hisseleri dalgalanabilir."
+    ],
+    "Option": [
+      "Opsiyon",
+      "Opsiyon, alıcısına belirli koşullarla işlem yapma yükümlülüğü değil sözleşmesel hak verir. Alıcı prim öder; satıcılar büyük kayıplar yaşayabilir."
+    ],
+    "Call option": [
+      "Alım opsiyonu (call)",
+      "Call, sözleşme koşullarına göre dayanak varlığı belirlenmiş kullanım fiyatından alma hakkı verir. 100 kullanım fiyatı ve vadede 120 dayanak fiyatı, primden önce 20 içsel değer sağlar."
+    ],
+    "Put option": [
+      "Satım opsiyonu (put)",
+      "Put, dayanak varlığı belirli kullanım fiyatından satma hakkı verir. 100 kullanım fiyatı ve vadede 80 dayanak fiyatı, primden önce 20 içsel değer sağlar."
+    ],
+    "Strike price": [
+      "Kullanım fiyatı",
+      "Kullanım fiyatı, opsiyonu kullanırken veya takası hesaplarken kullanılan sözleşme fiyatıdır. Opsiyon için ödenen primden farklıdır."
+    ],
+    "Balance sheet": [
+      "Bilanço",
+      "Bilanço, belirli tarihteki varlıkları, yükümlülükleri ve özkaynağı gösterir. 100 varlık ve 60 yükümlülük, 40 özkaynak anlamına gelir."
+    ],
+    "Income statement": [
+      "Gelir tablosu",
+      "Gelir tablosu, bir dönemin muhasebeleştirilen gelir ve giderlerini özetler. 300 gelirden 250 gider çıkarılınca 50 kâr kalır."
+    ],
+    "Revenue": [
+      "Hasılat",
+      "Hasılat, ilgili giderler öncesinde olağan faaliyetlerden elde edilen gelirdir. On ürünü 20'şerden satmak 200 hasılat yaratır, 200 kâr değil."
     ]
   }
 }
