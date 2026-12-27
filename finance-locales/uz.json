@@ -1,0 +1,1510 @@
+{
+  "version": 1,
+  "locale": "uz",
+  "entries": {
+    "Budget": [
+      "Byudjet",
+      "Byudjet ma’lum davrdagi daromad va xarajatlarni rejalashtiradi. Daromad 1 000, xarajat 800 bo‘lsa, taqsimlash uchun 200 qoladi."
+    ],
+    "Savings": [
+      "Jamg‘arma",
+      "Jamg‘arma kelajakdagi ehtiyojlar uchun ajratilgan mablag‘lardir. 12 oy davomida oyiga 50 jamg‘arilsa, foiz hisoblanishidan oldin 600 yig‘iladi."
+    ],
+    "Inflation": [
+      "Inflyatsiya",
+      "Inflyatsiya umumiy narx darajasining davomli o‘sishi bo‘lib, xarid qobiliyatini pasaytiradi. Savat oldin 100, keyin 110 tursa, narxi 10% oshgan."
+    ],
+    "Liquidity": [
+      "Likvidlik",
+      "Likvidlik narxni keskin o‘zgartirmasdan tez savdo qilish imkoniyatidir. Joriy narxga yaqin ko‘p xaridorlari bor bozor bitta uzoq narxdagi taklifli bozordan likvidroq."
+    ],
+    "Interest": [
+      "Foiz",
+      "Foiz qarz olish qiymati yoki kapitalni qarzga berish uchun haqdir. Yillik oddiy foiz 5% bo‘lsa, 1 000 bir yilda komissiyalardan oldin 50 daromad yoki xarajat keltiradi."
+    ],
+    "Diversification": [
+      "Diversifikatsiya",
+      "Diversifikatsiya tavakkalchilikni turli manbalar o‘rtasida taqsimlaydi. Hodisalarga turlicha javob beruvchi uch aktivni saqlash konsentratsiyani kamaytirishi mumkin, ammo zararni yo‘qqa chiqarmaydi."
+    ],
+    "Risk": [
+      "Tavakkalchilik",
+      "Tavakkalchilik natijalarning noaniqligi, jumladan zarar, kechikkan foydalanish yoki muvaffaqiyatsizlikdir. 20% pasayishi mumkin bo‘lgan aktiv o‘sishi mumkinligiga qaramay zarar xavfiga ega."
+    ],
+    "Cash flow": [
+      "Pul oqimi",
+      "Pul oqimi amalda olingan va to‘langan mablag‘larni o‘lchaydi. Shu hafta 300 olib, 400 to‘lagan korxonaning sof pul oqimi −100, hatto hisobda foyda ko‘rsatilgan bo‘lsa ham."
+    ],
+    "Asset": [
+      "Aktiv",
+      "Aktiv iqtisodiy naf keltira oladigan, nazorat qilinadigan yoki egalik qilinadigan resursdir. Pul, uskunalar yoki moliyaviy talab aktiv bo‘lishi mumkin; qiymatlari o‘zgaradi."
+    ],
+    "Liability": [
+      "Majburiyat",
+      "Majburiyat resurslarni berish bo‘yicha mavjud burchdir. Qarz qoldig‘i 500 bo‘lsa, hatto kelasi yil to‘lanadigan bo‘lsa ham majburiyat hisoblanadi."
+    ],
+    "Order": [
+      "Savdo buyrug‘i",
+      "Buyruq bozorga belgilangan shartlarda sotib olish yoki sotish ko‘rsatmasini beradi. 100 birlikni boshqa aktivning 50 birligiga taklif qilish buyruq yaratadi, ammo bitim albatta yakunlanmaydi."
+    ],
+    "Limit order": [
+      "Limitli buyruq",
+      "Xarid limiti eng yuqori, sotuv limiti eng past narxni belgilaydi. Xarid limiti 10 bo‘lsa, 10 yoki undan kam narxga ruxsat beradi, ammo bajarilmasligi mumkin. SunPoint Center avtomatik moslashtirishda aniq narx va miqdordan foydalanadi."
+    ],
+    "Order book": [
+      "Buyurtmalar kitobi",
+      "Buyurtmalar kitobi turli narx va miqdorlardagi ochiq xarid-sotuv takliflarini ko‘rsatadi. 10 birlikni 5 dan xarid qilish taklifi 5 narxida bitim allaqachon bo‘lganini isbotlamaydi."
+    ],
+    "Trading pair": [
+      "Savdo juftligi",
+      "Savdo juftligi bir aktivning narxini boshqasida ifodalaydi. A/B = 2 bo‘lsa, bitta A ikki B turadi. SP va MV loyihadagi virtual aktivlarga misoldir."
+    ],
+    "Trading volume": [
+      "Savdo hajmi",
+      "Hajm davrda bajarilgan bitimlarni birlik yoki kotirovka qiymatida o‘lchaydi. 10 va 15 birlik bitimlari 25 birlik hajm beradi; ochiq buyruqlar hisoblanmaydi."
+    ],
+    "Candlestick": [
+      "Yapon shami",
+      "Sham intervaldagi ochilish, eng yuqori, eng past va yopilish narxlarini jamlaydi. O=10, H=14, L=9, C=12 bo‘lsa, tana 10–12 oralig‘ida, soyalar 9 va 14 gacha yetadi."
+    ],
+    "Spread": [
+      "Spred",
+      "Spred eng yaxshi sotuv va xarid narxlari orasidagi farqdir. Xaridor 98 taklif qilsa, sotuvchi 100 so‘rasa, spred 2; bu yashirin savdo xarajati, komissiya emas."
+    ],
+    "Reserved assets": [
+      "Rezervlangan aktivlar",
+      "Ochiq buyruq uchun rezervlangan aktivlarni qayta sarflab bo‘lmaydi. 100 qoldiqdan 30 rezervlangan bo‘lsa, bajarilguncha yoki bo‘shatilguncha faqat 70 mavjud."
+    ],
+    "Volatility": [
+      "Volatillik",
+      "Volatillik narx o‘zgarishlarining kattaligini, yo‘nalishini emas, ifodalaydi. 100 dan 120 ga, so‘ng 90 ga tushadigan narx 100 atrofida qoladigan narxdan o‘zgaruvchanroq."
+    ],
+    "Commission": [
+      "Komissiya",
+      "Komissiya xizmat yoki savdo uchun aniq to‘lovdir. 100 ga 2% komissiyada to‘lov 2; haqiqiy to‘lovlar amaldagi qoidalarga bog‘liq."
+    ],
+    "Income": [
+      "Daromad",
+      "Daromad muayyan davrda topilgan qiymatdir. 800 maosh va mustaqil ishdan 100 ajratmalardan oldin 900 daromad beradi."
+    ],
+    "Expense": [
+      "Xarajat",
+      "Xarajat ehtiyojni qondirish yoki biznesni yuritish uchun sarflanadigan mablag‘dir. 300 ijara va 200 oziq-ovqat xarajati jami 500 bo‘ladi."
+    ],
+    "Profit": [
+      "Foyda",
+      "Foyda davrdagi tushumdan tegishli xarajatlar ayirilgan miqdordir. 500 tushumdan 350 xarajat ayirilsa, hisoblanmagan soliqlardan oldin 150 foyda qoladi."
+    ],
+    "Loss": [
+      "Zarar",
+      "Xarajatlar daromaddan oshsa yoki aktiv tannarxidan arzon sotilsa zarar yuzaga keladi. 100 ga olib, 80 ga sotish komissiyalardan oldin 20 zarar keltiradi."
+    ],
+    "Net worth": [
+      "Sof boylik",
+      "Sof boylik aktivlardan majburiyatlar ayirilganiga teng. 5 000 aktiv va 2 000 qarz 3 000 sof boylik qoldiradi."
+    ],
+    "Principal": [
+      "Asosiy qarz summasi",
+      "Asosiy summa foizdan tashqari boshlang‘ich yoki to‘lanmagan qarz miqdoridir. 1 000 qarz va 50 foiz bo‘lsa, boshlang‘ich asosiy summa 1 000."
+    ],
+    "Compound interest": [
+      "Murakkab foiz",
+      "Murakkab foiz asosiy summa va yig‘ilgan daromadga ham hisoblanadi. Yiliga doimiy 10% da 100 avval 110, ikki yildan keyin 121 bo‘ladi, komissiyasiz."
+    ],
+    "Purchasing power": [
+      "Xarid qobiliyati",
+      "Xarid qobiliyati muayyan summa evaziga nima sotib olish mumkinligini bildiradi. Non 2 dan 2,5 ga qimmatlashsa, o‘sha 10 ga beshta emas, to‘rtta non olinadi."
+    ],
+    "Deflation": [
+      "Deflyatsiya",
+      "Deflyatsiya umumiy narx darajasining davomli pasayishidir. Narxlarning umumiy 2% tushishi bitta mahsulot chegirmasidan farq qiladi; qarz yuki real hisobda oshishi mumkin."
+    ],
+    "Emergency fund": [
+      "Favqulodda zaxira",
+      "Favqulodda zaxira kutilmagan xarajatlar yoki daromad yo‘qolishida foydalanish mumkin bo‘lgan jamg‘armadir. To‘satdan 300 turadigan ta’mir likvidlik nima uchun muhimligini ko‘rsatadi."
+    ],
+    "Debt": [
+      "Qarz",
+      "Qarz kelishilgan shartlarda boshqa tomonga qaytarilishi lozim bo‘lgan olingan qiymatdir. 1 000 kreditni besh marta 220 dan qaytarish asosiy summadan 100 ortiq turadi."
+    ],
+    "Collateral": [
+      "Garov",
+      "Garov majburiyatni ta’minlaydi va to‘lov amalga oshmasa kelishuv bo‘yicha olinishi yoki sotilishi mumkin. 200 qiymatli aktiv bilan ta’minlangan qarz ushbu aktivni xavf ostiga qo‘yishi mumkin."
+    ],
+    "Exchange rate": [
+      "Valyuta kursi",
+      "Valyuta kursi bir valyutaning narxini boshqasida ifodalaydi. A uchun 2 B kursda 10 A spred va to‘lovlardan oldin 20 B ga aylanadi."
+    ],
+    "Real return": [
+      "Real daromadlilik",
+      "Real daromadlilik nominal natijani inflyatsiyaga moslaydi. Nominal 10% o‘sish va 5% inflyatsiyada real natija taxminan 4,76%: 1,10/1,05−1."
+    ],
+    "ROI": [
+      "Investitsiya rentabelligi (ROI)",
+      "ROI sof daromadni dastlabki xarajat bilan taqqoslaydi. Xarajat 100 va sof tushum 120 bo‘lsa, ROI 20%; o‘zi vaqtni hisobga olmaydi."
+    ],
+    "Portfolio": [
+      "Portfel",
+      "Portfel egalik qilinayotgan aktivlar to‘plamidir. 60 va 40 qiymatli aktivlar jami 100 bo‘lsa, boshlang‘ich ulushlari 60% va 40%."
+    ],
+    "Drawdown": [
+      "Cho‘qqidan pasayish (drawdown)",
+      "Drawdown avvalgi eng yuqori nuqtadan pasayishni o‘lchaydi. 1 000 dan 750 ga tushgan portfel 25% pasaygan; 1 000 ga qaytish uchun 33,3% o‘sish kerak."
+    ],
+    "Position size": [
+      "Pozitsiya hajmi",
+      "Pozitsiya hajmi savdoga qo‘yilgan summa yoki miqdordir. 100 birlik 2 dan olinsa, nominal ekspozitsiya 200; bu ehtimoliy zarardan farq qiladi."
+    ],
+    "Risk/reward ratio": [
+      "Xavf va daromad nisbati",
+      "Nisbat rejalangan zarar bilan mumkin bo‘lgan foydani taqqoslaydi. 20 foyda uchun 10 xavfga qo‘yish 1:2 nisbatdir; muvaffaqiyat ehtimolini bildirmaydi."
+    ],
+    "Bid": [
+      "Xarid narxi (bid)",
+      "Bid xaridor taklif qilgan narxdir. Faol buyruqlar 9 va 10 bo‘lsa, 10 eng yaxshi xarid narxi hisoblanadi."
+    ],
+    "Ask": [
+      "Sotuv narxi (ask)",
+      "Ask sotuvchi so‘ragan narxdir. Faol takliflar 11 va 12 bo‘lsa, eng yaxshi sotuv narxi 11."
+    ],
+    "Market order": [
+      "Bozor buyrug‘i",
+      "Bozor buyrug‘i mavjud buyruqlarga qarshi darhol bajarishni ko‘zlaydi, narxni kafolatlamaydi. Katta buyruq bir necha narxda bajarilishi mumkin."
+    ],
+    "Stop order": [
+      "Stop-buyruq",
+      "Stop-buyruq bozor qoidalariga muvofiq ishga tushirish narxiga yetganda faollashadi. Stop-market 90 da ishga tushsa, tez pasayishda 90 dan pastda bajarilishi mumkin."
+    ],
+    "Stop-limit order": [
+      "Stop-limit buyrug‘i",
+      "Trigger bozor buyrug‘i o‘rniga limitli buyruqni faollashtiradi. 90 sotuv stopi va 88 limitli buyruq narx 85 ga sakrasa bajarilmay qolishi mumkin."
+    ],
+    "Fill": [
+      "Buyruqning bajarilishi",
+      "Bajarilish buyruqning amalga oshirilgan qismidir. 100 birlikdan 30 tasi savdo qilinsa, qisman bajarilish 30, qoldiq 70 bo‘ladi, agar qisman bajarish qo‘llansa."
+    ],
+    "Maker": [
+      "Meyker (maker)",
+      "Meyker buyurtmalar kitobiga kutuvchi buyruq qo‘shadi. Eng yaxshi sotuv narxidan past xarid limiti ko‘pincha darhol savdo qilmay, likvidlikni oshiradi."
+    ],
+    "Taker": [
+      "Teyker (taker)",
+      "Teyker mavjud buyruqqa qarshi savdo qilib, likvidlikni sarflaydi. Mavjud sotuv buyrug‘iga mos keluvchi bozor xaridi odatiy misoldir."
+    ],
+    "Slippage": [
+      "Narx sirpanishi (slippage)",
+      "Sirpanish kutilgan va haqiqiy bajarilish narxi o‘rtasidagi farqdir. 10 kutilib, 10,2 to‘lansa, birlik uchun noqulay sirpanish 0,2 bo‘ladi."
+    ],
+    "Market depth": [
+      "Bozor chuqurligi",
+      "Chuqurlik turli narx darajalarida taklif etilgan miqdordir. Faqat 5 birlik 10 dan, 20 birlik 11 dan mavjud bo‘lsa, 10 birlik xaridi ikkinchi darajaga yetishi mumkin."
+    ],
+    "Spot market": [
+      "Spot bozor",
+      "Spot bozorda aktivlar maydonning odatiy hisob-kitob qoidalari bo‘yicha yetkazib berish uchun savdo qilinadi. Spotda tangani sotib olish uning narxini kuzatuvchi shartnoma xarididan farq qiladi."
+    ],
+    "Futures": [
+      "Fyuchers shartnomasi",
+      "Fyuchers standart shartlarda kelajakdagi hisob-kitob uchun aktivga ekspozitsiyani belgilaydi. Asosiy aktivga egalik qilmasdan ham uning qiymati oshishi yoki kamayishi mumkin."
+    ],
+    "Perpetual contract": [
+      "Muddatsiz shartnoma",
+      "Muddatsiz derivativ odatda qat’iy tugash sanasiga ega emas. Moliyalashtirish to‘lovlari va marja qoidalari xarajatlariga ta’sir qiladi; pozitsiyalar likvidatsiya qilinishi mumkin."
+    ],
+    "Leverage": [
+      "Moliyaviy yelka",
+      "Moliyaviy yelka kapitalga nisbatan ekspozitsiyani oshiradi. 100 marja va 5× yelkada ekspozitsiya 500; noqulay 10% harakat boshqa xarajatlardan oldin 50 ga teng."
+    ],
+    "Margin": [
+      "Marja",
+      "Marja yelkali ekspozitsiyani ta’minlash uchun zarur garovdir. Boshlang‘ich va saqlash talablari farqlanadi; saqlash marjasidan pastlash likvidatsiyani boshlashi mumkin."
+    ],
+    "Liquidation": [
+      "Majburiy likvidatsiya",
+      "Likvidatsiya garov qoidalari asosida pozitsiyani majburan qisqartirish yoki yopishdir. Yelkali pozitsiya egasi chiqishga qaror qilishidan oldin yopilishi mumkin; to‘lov va narx uzilishlari zararni kuchaytirishi mumkin."
+    ],
+    "Long position": [
+      "Uzun pozitsiya (long)",
+      "Uzun pozitsiya odatda aktiv narxi oshganda foyda, tushganda zarar keltiradi. 10 ga olib, 12 ga sotish xarajatlardan oldin birlikka 2 beradi."
+    ],
+    "Short position": [
+      "Qisqa pozitsiya (short)",
+      "Qisqa pozitsiya odatda narx pasayganda foyda, oshganda zarar keltiradi. Qarzga olingan aktivni 10 ga sotib, 8 ga qayta olish xarajatlardan oldin 2 beradi; zarar katta bo‘lishi mumkin."
+    ],
+    "Funding rate": [
+      "Moliyalashtirish stavkasi",
+      "Moliyalashtirish ko‘plab muddatsiz bozorlarda ikki tomon o‘rtasidagi davriy to‘lovdir. Ishorasi va hisoblash usuli kim to‘lashini belgilaydi; u takroran o‘zgarishi mumkin."
+    ],
+    "OHLC": [
+      "OHLC",
+      "OHLC ochilish, eng yuqori, eng past va yopilish narxlarini anglatadi. 10, 13, 8, 11 qiymatlari davrni jamlaydi, ammo narxlarning davr ichidagi ketma-ketligini ko‘rsatmaydi."
+    ],
+    "Timeframe": [
+      "Vaqt oralig‘i",
+      "Vaqt oralig‘i grafik ustunchasi ifodalaydigan intervaldir. To‘rtta 15 daqiqalik ustun bir soatni qamraydi, ammo bitta soatlik sham ularning ichki o‘zgarishlarini yashiradi."
+    ],
+    "Trend": [
+      "Trend",
+      "Trend kuzatilgan davrda narxlarning davomli yo‘nalishidir. Yuqoriroq cho‘qqi va pastki nuqtalar o‘sish trendini tasvirlashi mumkin, ammo davom etishini kafolatlamaydi."
+    ],
+    "Support": [
+      "Qo‘llab-quvvatlash",
+      "Qo‘llab-quvvatlash avval xaridlar pasayishni sekinlashtirgan narx hududidir. 90 atrofidagi bir necha qaytish tayanchni ko‘rsatishi mumkin, ammo daraja buzilishi mumkin."
+    ],
+    "Resistance": [
+      "Qarshilik",
+      "Qarshilik avval sotuvlar o‘sishni sekinlashtirgan hududdir. 110 atrofidagi qaytishlar kelajakdagi narxlarni bashorat qilmasdan qarshilikni ko‘rsatishi mumkin."
+    ],
+    "Moving average (MA)": [
+      "Sirg‘aluvchi o‘rtacha (MA)",
+      "Oddiy sirg‘aluvchi o‘rtacha belgilangan sondagi so‘nggi kuzatuvlarni silliqlaydi. 10, 12, 14 narxlarining uch davrlik o‘rtachasi 12; u narxdan ortda qoladi."
+    ],
+    "EMA": [
+      "Eksponensial sirg‘aluvchi o‘rtacha (EMA)",
+      "EMA so‘nggi narxlarga avvalgilaridan ko‘proq vazn beradi. Bir xil uzunlikdagi oddiy o‘rtachadan tezroq javob beradi, ammo chalg‘ituvchi signallar berishi mumkin."
+    ],
+    "RSI": [
+      "Nisbiy kuch indeksi (RSI)",
+      "RSI so‘nggi o‘sish va pasayishlarni 0–100 shkalada taqqoslovchi momentum ossillyatoridir. 70 dan yuqori qiymat yaqinda kuchli o‘sishni anglatishi mumkin, avtomatik sotuv signali emas."
+    ],
+    "MACD": [
+      "MACD",
+      "MACD odatda tezroq EMA dan sekinroq EMA ni ayirib, signal chizig‘i bilan taqqoslaydi. Trend momentumini tasvirlaydi; chiziqlar kesishuvi kafolatlangan bashorat emas."
+    ],
+    "Bull market": [
+      "Buqa bozori",
+      "Buqa bozori davomli davrda keng ko‘lamda o‘suvchi bozordir. Bitta ijobiy kun uni aniqlash uchun yetarli emas."
+    ],
+    "Bear market": [
+      "Ayiq bozori",
+      "Ayiq bozori keng ko‘lamdagi davomli pasayishdir. Unda vaqtincha tiklanishlar uzoqroq pasayishni tugatmasdan yuz berishi mumkin."
+    ],
+    "Consolidation": [
+      "Konsolidatsiya",
+      "Konsolidatsiya trenddan keyin yoki trendlar orasida nisbatan tor narx harakati davridir. 95 va 105 orasida tebranuvchi narxlar diapazonni ko‘rsatishi mumkin."
+    ],
+    "ATH / ATL": [
+      "Tarixiy maksimum va minimum (ATH/ATL)",
+      "ATH va ATL belgilangan tarixdagi eng yuqori va eng past qayd etilgan narxlardir. Ular maydon va ma’lumot qamroviga bog‘liq hamda yangilanishi mumkin."
+    ],
+    "Blockchain": [
+      "Blokcheyn",
+      "Blokcheyn tartiblangan yozuvlarni tarmoq qoidalari bo‘yicha tekshiriladigan bog‘langan bloklarda saqlaydi. Eski yozuvni o‘zgartirish odatda tarmoq xavfsizlik farazlarini yengishni talab qiladi; u sehrli tarzda o‘zgarmas emas."
+    ],
+    "Cryptocurrency": [
+      "Kriptovalyuta",
+      "Kriptovalyuta o‘tkazmalari kriptografik ruxsat va tarmoq reyestridan foydalanuvchi raqamli aktivdir. Bozor qiymati o‘zgarishi mumkin va bank depoziti bilan bir narsa emas."
+    ],
+    "Bitcoin (BTC)": [
+      "Bitkoin (BTC)",
+      "Bitkoin o‘zining BTC aktiviga ega, ish isbotidan foydalanuvchi teng huquqli tarmoqdir. Tranzaksiyalar blokcheynda qayd etiladi; egalik va narx alohida masalalardir."
+    ],
+    "Ethereum (ETH)": [
+      "Ethereum (ETH)",
+      "Ethereum tarmoq to‘lovlari va ulush isboti xavfsizligi uchun ETH ishlatadigan dasturlanadigan blokcheyndir. Ilovalar faqat balans ko‘chirishdan tashqari aqlli shartnomalarni ham bajarishi mumkin."
+    ],
+    "Coin": [
+      "Koin (tanga)",
+      "Koin odatda blokcheynning mahalliy aktivi, masalan, Bitkoindagi BTC yoki Ethereumdagi ETH. Mahalliy koinlar tarmoq to‘lovlarini qoplash uchun ishlatilishi mumkin."
+    ],
+    "Token": [
+      "Token",
+      "Blokcheyn tokeni odatda mavjud tarmoqdagi shartnoma yoki protokol boshqaradigan huquq yoki balanslarni ifodalaydi. Alohida blokcheyn yoki bozor qiymatiga ega bo‘lishi shart emas."
+    ],
+    "Altcoin": [
+      "Altkoin",
+      "Altkoin Bitkoindan boshqa kriptovalyutalarning norasmiy atamasidir, qo‘llanishi farqlanadi. Atama o‘zi sifat yoki xavf haqida hech narsa demaydi."
+    ],
+    "Stablecoin": [
+      "Steyblkoin",
+      "Steyblkoin ko‘pincha fiat valyutasi bo‘lgan referens qiymatni kuzatishga intiladi. Zaxira, garov yoki algoritm bog‘lanishni qo‘llab-quvvatlashi mumkin, ammo token uni yo‘qotishi ham mumkin."
+    ],
+    "Depeg": [
+      "Narx bog‘lanishining buzilishi (depeg)",
+      "Depeg aktiv maqsad narxidan uzoqlashganda yuz beradi. Dollarga bog‘langan token 0,85 dollarda savdo qilinsa, maqsaddan 15% past bo‘ladi."
+    ],
+    "Tokenomics": [
+      "Tokenomika",
+      "Tokenomika token tizimining taklifi, taqsimoti, chiqarish jadvallari va iqtisodiy rag‘batlarini tavsiflaydi. Yaqinlashayotgan katta qulf ochilishi aylanma taklifni oshirishi mumkin, narx tushishini kafolatlamaydi."
+    ],
+    "Market capitalization": [
+      "Bozor kapitallashuvi",
+      "Bozor kapitallashuvi odatda muomaladagi taklifning joriy narxga ko‘paytmasiga teng. Bir million birlik 2 dan 2 million beradi; bu investitsiya qilingan yoki yechib olinadigan pul emas."
+    ],
+    "Circulating supply": [
+      "Muomaladagi taklif",
+      "Muomaladagi taklif ma’lumot yetkazuvchining usuli bo‘yicha ommaga mavjud birliklarni baholaydi. 1 000 token mavjud bo‘lib, 400 tasi qulflangan deb chiqarilsa, muomaladagi taklif 600 bo‘lishi mumkin."
+    ],
+    "Maximum supply": [
+      "Maksimal taklif",
+      "Maksimal taklif mavjud bo‘lsa, protokol qoidalari bo‘yicha emissiyaning yuqori chegarasidir. 1 000 limit barcha 1 000 birlik chiqarilganini anglatmaydi."
+    ],
+    "FDV": [
+      "To‘liq suyultirilgan baholash (FDV)",
+      "FDV kengroq taklif o‘lchovi, ko‘pincha maksimal taklifni joriy narxga ko‘paytirib qiymatni baholaydi. 1 000 limit 2 narxda 2 000 beradi, ma’lumot yetkazuvchi ta’rifiga bog‘liq."
+    ],
+    "Minting": [
+      "Token zarb qilish (minting)",
+      "Minting token yoki protokol qoidalari bo‘yicha yangi birliklar yaratadi. 100 yangi token chiqarilishi, boshqa o‘zgarishlar qoplamasa, umumiy taklifni 100 ga oshiradi."
+    ],
+    "Token burn": [
+      "Token yoqish",
+      "Yoqish tokenlarni protokol qoidalari bo‘yicha sarflanadigan taklifdan chiqaradi. 1 000 dan 100 yoqilsa, boshqa o‘zgarish bo‘lmasa 900 sarflanadigan birlik qoladi; narx oshishi shart emas."
+    ],
+    "Vesting": [
+      "Bosqichma-bosqich ochish (vesting)",
+      "Vesting ajratilgan tokenlarni shart yoki jadval bo‘yicha foydalanishga ochadi. 120 token 12 teng oy davomida oyma-oy chiqarilsa, oyiga 10 beriladi."
+    ],
+    "Halving": [
+      "Halving",
+      "Halving protokol belgilagan emissiya mukofotini ikki baravar kamaytiradi. Mukofot 6 dan 3 ga tushsa, emissiyaning shu qismi kamayadi, mavjud balanslar emas."
+    ],
+    "Hash": [
+      "Xesh",
+      "Xesh xesh-funksiya yordamida ma’lumotlardan hisoblangan qat’iy uzunlikdagi dayjestdir. Kirishdagi juda kichik o‘zgarish odatda xeshni keskin o‘zgartiradi; xeshlash shifrlash emas."
+    ],
+    "Block": [
+      "Blok",
+      "Blok blokcheyn qoidalari bo‘yicha yozuvlar va metama’lumotlarni birlashtiradi. Odatda avvalgi blokka murojaat qiladi; tarmoqlar bloklarning qabul qilinish usulida farqlanadi."
+    ],
+    "Node": [
+      "Tugun (node)",
+      "Tugun tarmoqda ishtirok etuvchi dastur yoki qurilmadir. Ayrim tugunlar yozuvlarni mustaqil tekshiradi, boshqalari yengil mijozlarga xizmat qiladi yoki ma’lumot uzatadi."
+    ],
+    "Consensus": [
+      "Konsensus",
+      "Konsensus ishtirokchilarning reyestrning haqiqiy holatiga kelishish imkonini beruvchi qoida va mexanizmlardir. Turli protokollar raqobatlashuvchi tarixlarni turlicha hal qiladi."
+    ],
+    "Proof of Work (PoW)": [
+      "Ish isboti (PoW)",
+      "PoW raqobatlashuvchi blok tarixlarini taklif qilishni qimmatga tushirish uchun hisoblash ishidan foydalanadi. Bitkoin maynerlari haqiqiy xeshlarni izlaydi, tugunlar natijalarni tekshiradi."
+    ],
+    "Proof of Stake (PoS)": [
+      "Ulush isboti (PoS)",
+      "PoS validatorlarni tanlash yoki intizomga chaqirish uchun bog‘langan ulush va protokol rag‘batlaridan foydalanadi. Qoidalar farqlanadi; vijdonsiz harakat jarimalarga olib kelishi mumkin."
+    ],
+    "Mining": [
+      "Mayning",
+      "PoW mayningi hisoblash orqali haqiqiy bloklar yaratish uchun raqobatni anglatadi. Mukofot, uskuna va energiya xarajatlari iqtisodiy natijani belgilaydi; foyda kafolatlanmaydi."
+    ],
+    "Validator": [
+      "Validator",
+      "Validator konsensus qoidalari bo‘yicha bloklarni tekshirish yoki taklif qilishda qatnashadi. Ko‘pgina PoS tizimlarida aktivlarni bog‘lashi va mavjudlik talablariga javob berishi kerak."
+    ],
+    "Transaction ID (TxID)": [
+      "Tranzaksiya identifikatori (TxID)",
+      "Tranzaksiya identifikatori tarmoq tranzaksiyasini belgilaydi va uning holatini eksplorerdan topishga yordam beradi. ID ning o‘zi bajarish muvaffaqiyatli ekanini isbotlamaydi."
+    ],
+    "Confirmation": [
+      "Tasdiqlash",
+      "Tasdiqlash tarmoq qoidalari bo‘yicha tranzaksiya kiritilishi yoki keyingi bloklar qo‘shilishini bildiradi. Ko‘proq tasdiqlar qaytarilish xavfini ko‘pincha kamaytiradi, ammo qabul siyosati farqlanadi."
+    ],
+    "Finality": [
+      "Yakuniylik",
+      "Yakuniylik tarmoq tranzaksiyani qanchalik qat’iy hisob-kitob qilingan deb bilishini ifodalaydi. Ayrim protokollar ehtimoliy yakuniylik, boshqalari farazlar asosida aniq yakunlashni taklif etadi."
+    ],
+    "Mempool": [
+      "Mempul",
+      "Mempul tugunning blokka kiritilishini kutayotgan tranzaksiyalari to‘plamidir. Tugunlarda turli kutuvchi tranzaksiyalar bo‘lishi mumkin; blokka kiritilish kafolatlanmaydi."
+    ],
+    "Gas": [
+      "Gas",
+      "Gas Ethereum kabi tarmoqlarda hisoblash resurslari sarfini o‘lchaydi. Sarflangan gasni samarali gas narxiga ko‘paytirish to‘lov qismini belgilaydi; murakkab operatsiyalar ko‘pincha ko‘proq gas talab qiladi."
+    ],
+    "Smart contract": [
+      "Aqlli shartnoma",
+      "Aqlli shartnoma belgilangan qoidalar bo‘yicha holatni o‘zgartiruvchi, tarmoqda bajariladigan koddir. Eskrou shartnomasi koddagi shartlar bajarilganda mablag‘ni bo‘shata oladi, ammo xato va noto‘g‘ri kirishlar bo‘lishi mumkin."
+    ],
+    "Layer 1": [
+      "Birinchi qatlam (Layer 1)",
+      "Layer 1 tranzaksiyalarni o‘z konsensusi bilan hisob-kitob qiluvchi asosiy blokcheyndir. Bitkoin va Ethereum misol bo‘la oladi; xavfsizlik va sig‘imi farq qiladi."
+    ],
+    "Layer 2": [
+      "Ikkinchi qatlam (Layer 2)",
+      "Layer 2 tizimlari faoliyatni asosiy ijro qatlamidan tashqarida qayta ishlaydi va hisob-kitob yoki xavfsizlik qismlarida L1 dan foydalanadi. Tuzilmalar yechib olish va ishonch farazlarida farqlanadi."
+    ],
+    "Fork": [
+      "Fork (tarmoqlanish)",
+      "Fork blokcheyn tarixi yoki protokol qoidalarining ajralishidir. Hard fork mos kelmaydigan qoidalar yaratishi mumkin; u har doim alohida barqaror valyuta yaratmaydi."
+    ],
+    "Bridge": [
+      "Blokcheyn ko‘prigi",
+      "Ko‘prik tarmoqlar o‘rtasida xabarlar yoki aktiv ifodalarini uzatadi. Bir tarmoqda aktivni qulflab, boshqasida ifodasini chiqarishi mumkin; nosozliklar zarar keltirishi mumkin."
+    ],
+    "Oracle": [
+      "Orakul",
+      "Orakul blokcheyn ilovasiga tashqi narx kabi ma’lumotlarni taqdim etadi. Kredit shartnomasi noto‘g‘ri narx olsa, qarorlari ham noto‘g‘ri bo‘lishi mumkin."
+    ],
+    "DeFi": [
+      "Markazlashmagan moliya (DeFi)",
+      "DeFi blokcheyn protokollarida qurilgan, ko‘pincha hamyon orqali bevosita kiriladigan moliyaviy ilovalarni anglatadi. Kod, boshqaruv, likvidlik va orakul xavflari saqlanadi."
+    ],
+    "CEX": [
+      "Markazlashgan birja (CEX)",
+      "CEX markaziy tashkilot boshqaradigan, ko‘pincha mijoz aktivlarini saqlaydigan birjadir. Hisob balanslari blokcheyndagi bevosita egalik emas, ichki yozuvlar bo‘lishi mumkin."
+    ],
+    "DEX": [
+      "Markazlashmagan birja (DEX)",
+      "DEX odatda foydalanuvchi hamyonlari yordamida blokcheyn protokollari orqali ayirboshlashni bajaradi. Ba’zilari likvidlik havzalarini, boshqalari buyurtmalar kitobini ishlatadi; aqlli shartnoma xavfi qoladi."
+    ],
+    "AMM": [
+      "Avtomatlashtirilgan market-meyker (AMM)",
+      "AMM havzadagi aktivlardan ayirboshlash narxini hisoblash qoidasini ishlatadi. Keng tarqalgan model x×y=k; bir aktiv xaridi nisbatni va shu orqali kotirovkani o‘zgartiradi."
+    ],
+    "Liquidity pool": [
+      "Likvidlik havzasi",
+      "Havza protokol orqali ayirboshlash yoki boshqa operatsiyalar uchun mavjud aktivlarni saqlaydi. Hajmi va aktiv tarkibi kotirovka, to‘lov hamda ta’minotchilar ekspozitsiyasiga ta’sir qiladi."
+    ],
+    "Liquidity provider (LP)": [
+      "Likvidlik ta’minotchisi (LP)",
+      "LP bozor yoki havzaga uning qoidalari asosida aktiv ajratadi. To‘lovlardan daromad yig‘ilishi mumkin, ammo aktiv narxlari o‘zgarishi va shartnoma nosozligi zarar keltirishi mumkin."
+    ],
+    "Impermanent loss": [
+      "Vaqtinchalik zarar (impermanent loss)",
+      "Vaqtinchalik zarar nisbiy narxlar o‘zgargach AMM ta’minotchisi pozitsiyasini kiritilgan aktivlarni shunchaki saqlash bilan taqqoslaydi. To‘lovlar uni qoplashi mumkin, ammo yechib olish kamomadni haqiqiy zararga aylantiradi."
+    ],
+    "Staking": [
+      "Steyking",
+      "Protokol steykingi tarmoq konsensusini qo‘llash uchun aktivlarni bog‘laydi va mukofot berishi mumkin. Qulflar, jarima va narx yo‘qotishi mukofotdan ortishi mumkin; birja mahsulotlari boshqacha ishlashi mumkin."
+    ],
+    "Yield farming": [
+      "Daromad yetishtirish (yield farming)",
+      "Yield farming to‘lov, foiz yoki rag‘bat tokenlarini olish maqsadida DeFi pozitsiyalaridan foydalanadi. Ko‘rsatilgan rentabellik tez o‘zgarishi mumkin va kafolatlangan foyda emas."
+    ],
+    "APR": [
+      "Yillik foiz stavkasi (APR)",
+      "APR oddiy misolda qayta investitsiyani faraz qilmasdan stavkani yillikka keltiradi. 12% oddiy yillik foizda 100 bir yilda to‘lovlardan oldin 12 keltiradi; kredit ma’lumotlari komissiyalarni ham qamrashi mumkin."
+    ],
+    "APY": [
+      "Samarali yillik daromadlilik (APY)",
+      "APY ko‘rsatilgan farazlarda murakkab foizli yillik o‘sishni ifodalaydi. Oyiga doimiy 1% qayta investitsiya qilinsa, yiliga taxminan 12,68% beradi; haqiqiy natija farqlanishi mumkin."
+    ],
+    "TVL": [
+      "Umumiy qulflangan qiymat (TVL)",
+      "TVL protokolga kiritilgan aktivlarning joriy qiymatini baholaydi. TVL faqat tokenlar narxi oshgani uchun ko‘payishi mumkin; hisoblash usullari farqlanadi."
+    ],
+    "DAO": [
+      "Markazlashmagan avtonom tashkilot (DAO)",
+      "DAO kelishilgan boshqaruv mexanizmlari, ko‘pincha shartnomalar va ovoz berish orqali qarorlarni muvofiqlashtiradi. Ovoz kuchi bir joyga to‘planishi mumkin; markazlashmaganlik tuzilmaga bog‘liq."
+    ],
+    "NFT": [
+      "Almashtirib bo‘lmaydigan token (NFT)",
+      "NFT o‘zaro almashtiriladigan birliklar o‘rniga identifikatori bilan farqlanuvchi tokendir. San’atga bog‘liq NFT ga egalik avtomatik ravishda mualliflik huquqini bermaydi."
+    ],
+    "Wallet": [
+      "Kriptohamyon",
+      "Hamyon tranzaksiyalarga ruxsat berish uchun rekvizitlar yoki interfeyslarni boshqaradi. Aktivlar reyestrda qayd etiladi, hamyon ilovasi ichida jismonan saqlanmaydi."
+    ],
+    "Public address": [
+      "Ochiq manzil",
+      "Manzil tarmoqdagi manzil yoki hisobni belgilaydi. Bir zanjirga mos manzilni boshqasida ishlatish xavfsiz bo‘lmasligi mumkin; tarmoq va oluvchini tasdiqlang."
+    ],
+    "Private key": [
+      "Maxfiy kalit",
+      "Maxfiy kalit aktiv yoki hisoblarni boshqaruvchi imzolarni tasdiqlaydi. Uni olgan har kim nazoratga ega bo‘lishi mumkin; yordam xodimlari bilan bo‘lishmang va noma’lum saytlarga kiritmang."
+    ],
+    "Seed phrase": [
+      "Tiklash iborasi (seed phrase)",
+      "Tiklash iborasi hosil qilish qoidalari bo‘yicha hamyon kalitlarini qayta yaratishi mumkin. Uni bilgan har kim hamyonni tiklashi mumkin; xabar, ekran surati yoki videodarslarda oshkor qilmang."
+    ],
+    "Custodial wallet": [
+      "Kastodial hamyon",
+      "Saqlovchi foydalanuvchi nomidan kalitlar yoki aktivlarga kirishni boshqaradi. Hisobni tiklash osonroq bo‘lishi mumkin, ammo kirish ta’minotchining to‘lovga qobiliyati va siyosatiga bog‘liq."
+    ],
+    "Self-custody": [
+      "Mustaqil saqlash (self-custody)",
+      "Mustaqil saqlashda foydalanuvchi imzolash rekvizitlarini o‘zi boshqaradi. Tiklash ma’lumotini yo‘qotish yoki zararli tranzaksiyani imzolash aktivga kirishni butunlay yo‘qotishi mumkin."
+    ],
+    "Hot wallet": [
+      "Issiq hamyon",
+      "Issiq hamyon imzolash rekvizitlarini internetga ulangan muhitda ishlatadi. Qulay bo‘lishi mumkin, ammo zararli dastur va fishing xavfiga duch keladi."
+    ],
+    "Cold wallet": [
+      "Sovuq hamyon",
+      "Sovuq saqlash imzolash rekvizitlarini oflayn saqlaydi. Ba’zi onlayn xavflarni kamaytiradi, ammo jismoniy yo‘qotish, yomon zaxira nusxalari va zararli ruxsatlar mumkinligicha qoladi."
+    ],
+    "2FA": [
+      "Ikki omilli autentifikatsiya (2FA)",
+      "2FA parol va apparat kaliti kabi ikki alohida autentifikatsiya omilini talab qiladi. Hisoblarni himoyalashga yordam beradi, ammo o‘g‘irlangan kalit bilan imzolangan tranzaksiyani ortga qaytarmaydi."
+    ],
+    "Phishing": [
+      "Fishing",
+      "Fishing rekvizit yoki ruxsatlarni o‘g‘irlash uchun ishonchli xizmatni taqlid qiladi. Tiklash iborasini so‘rovchi soxta yordam xabari, brendidan qat’i nazar, ogohlantirish belgisidir."
+    ],
+    "Rug pull": [
+      "Firibgarona loyiha tark etilishi (rug pull)",
+      "Rug pull loyiha boshqaruvchilari va’da qilingan qiymatni tortib olishi yoki tashlab ketishidir. Chiroyli sayt yoki audit bu xavfni yo‘qotmaydi."
+    ],
+    "Pump and dump": [
+      "Narxni sun’iy ko‘tarish va tushirish (pump and dump)",
+      "Bunday sxema ichki ishtirokchilar talabga sotishidan oldin aktivni sun’iy reklama qiladi. Talab qulaganda kech xaridorlar zarar ko‘rishi mumkin; muvofiqlashtirilgan manipulyatsiya noqonuniy bo‘lishi mumkin."
+    ],
+    "FOMO": [
+      "Imkoniyatni o‘tkazib yuborish qo‘rquvi (FOMO)",
+      "FOMO boshqalar foyda olayotgandek ko‘ringani uchun harakat qilish bosimidir. Narxning tez o‘sishi kelajak qiymati haqida dalilsiz shoshilinchlik uyg‘otishi mumkin."
+    ],
+    "FUD": [
+      "Qo‘rquv, noaniqlik va shubha (FUD)",
+      "FUD bozor muhokamasidagi qo‘rquv, noaniqlik va shubhani tasvirlaydi. Salbiy xabarlar haqiqiy yoki chalg‘ituvchi bo‘lishi mumkin; atama qaysi biri ekanini belgilamaydi."
+    ],
+    "Token approval": [
+      "Token sarflashga ruxsat",
+      "Ruxsat shartnomaga belgilangan limitgacha token sarflash huquqini berishi mumkin. Cheklanmagan ruxsat kelajakdagi balanslarni vakolatli sarflovchining suiiste’moliga duchor qilishi mumkin."
+    ],
+    "Smart-contract audit": [
+      "Aqlli shartnoma auditi",
+      "Audit belgilangan doirada koddagi nuqsonlar va xavfsizlik muammolarini tekshiradi. Tugallangan audit ham shartnoma xavfsizligini yoki token o‘z qiymatini saqlashini kafolatlamaydi."
+    ],
+    "SunPoints (SP)": [
+      "SunPoints (SP)",
+      "SunPoints ichki virtual ta’lim mukofotlari, qonuniy to‘lov vositasi yoki blokcheyn kriptovalyutasi emas. Mashq balansi bank balansi yoki haqiqiy pulga almashtirish va’dasi emas."
+    ],
+    "ELcoin": [
+      "ELcoin",
+      "ELcoin loyihaning ichki virtual konversiya birligidir. U loyiha qoidalari bo‘yicha ta’lim aktivlari orasidagi konversiyani misollaydi, ommaviy savdo qilinadigan kriptovalyuta emas."
+    ],
+    "VIP minutes (MV)": [
+      "VIP daqiqalari (MV)",
+      "MV loyihadagi VIP vaqtining virtual birliklarini ifodalaydi. Masalan, 60 daqiqa bir soat vaqtga teng, 60 pul birligiga emas."
+    ],
+    "Virtual market": [
+      "Virtual bozor",
+      "Ichki bozor virtual aktivlar yordamida ayirboshlash, buyruq va narx shakllanishini ko‘rsatadi. Haqiqiy moliyaviy mahsulotlar haqida umumiy darslar bu mahsulotlar shu yerda mavjudligini anglatmaydi."
+    ],
+    "Bank deposit": [
+      "Bank omonati",
+      "Omonat kelishilgan shartlarda bankka joylashtirilgan puldir. Muddatli omonat erta yechishni cheklashi mumkin; foiz va himoya shartnoma hamda yurisdiksiyaga bog‘liq."
+    ],
+    "Current account": [
+      "Joriy hisob",
+      "Joriy hisob kundalik to‘lov va tushumlar uchun ishlatiladi. Unga maosh tushishi va undan ijara to‘lanishi mumkin; balans foiz keltirishi shart emas."
+    ],
+    "Credit limit": [
+      "Kredit limiti",
+      "Kredit limiti kelishuv bo‘yicha ruxsat etilgan maksimal qarz miqdoridir. Limit 500 va to‘lanmagan qarz 200 bo‘lsa, bloklangan summalar va to‘lovlarga bog‘liq holda odatda 300 qoladi."
+    ],
+    "Grace period": [
+      "Imtiyozli davr",
+      "Imtiyozli davr shartlar bajarilsa foizsiz qaytarishga imkon berishi mumkin. Majburiy to‘lovni o‘tkazib yuborish foizni boshlashi mumkin; naqd yechish istisno qilinishi mumkin."
+    ],
+    "Overdraft": [
+      "Overdraft",
+      "Overdraft kelishilgan chegarada hisob balansidan ortiq sarflashga imkon beradi. 100 mavjud bo‘lib, 120 sarflansa, komissiyadan oldin 20 overdraft ishlatiladi."
+    ],
+    "Mortgage": [
+      "Ipoteka",
+      "Ipoteka krediti ko‘chmas mulk bilan ta’minlanadi. Qaytarish majburiyatlari bajarilmasa, qarz oluvchi majburiy undirishda mulkni yo‘qotishi mumkin; amaliyot mahalliy qonunga bog‘liq."
+    ],
+    "Amortization schedule": [
+      "Qarzni qaytarish jadvali",
+      "Jadval to‘lovlar asosiy summani qanday kamaytirishi va foizni qoplashini ko‘rsatadi. 100 to‘lov ichida 30 foiz bo‘lsa, komissiyasiz asosiy summa 70 ga kamayadi."
+    ],
+    "Refinancing": [
+      "Qayta moliyalashtirish",
+      "Qayta moliyalashtirish mavjud qarzni yangi moliyalashtirish bilan almashtiradi. Pastroq stavka foizni kamaytirishi mumkin, ammo uzoqroq muddat yoki rasmiylashtirish to‘lovlari umumiy xarajatni oshirishi mumkin."
+    ],
+    "Fixed interest rate": [
+      "Qat’iy foiz stavkasi",
+      "Qat’iy stavka shartnomada ko‘rsatilgan davrda o‘zgarmaydi. Uch yilga 6% da belgilangan kredit shu davrda bozor stavkalari o‘zgarishini avtomatik kuzatmaydi."
+    ],
+    "Variable interest rate": [
+      "O‘zgaruvchan foiz stavkasi",
+      "O‘zgaruvchan stavka referens yoki shartnoma qoidasiga muvofiq moslashadi. Referens 3% va ustama 2% 5% beradi; referens oshishi to‘lovni oshirishi mumkin."
+    ],
+    "Credit history": [
+      "Kredit tarixi",
+      "Kredit tarixi oldingi qarz olish va qaytarish ma’lumotlarini qayd etadi. O‘z vaqtida to‘lovlar va kechikishlar kreditor qoidalariga ko‘ra baholashga ta’sir qilishi mumkin."
+    ],
+    "Default": [
+      "Defolt",
+      "Defolt qarz majburiyatini uning shartlariga ko‘ra bajarmaslikdir. Obligatsiya bo‘yicha majburiy to‘lovni o‘tkazish defolt bo‘lishi mumkin; huquqiy oqibatlar farqlanadi."
+    ],
+    "Deposit insurance": [
+      "Omonat sug‘urtasi",
+      "Omonat himoyasi tizimlari qamrab olingan bank barbod bo‘lsa, tegishli omonatlarni qonuniy limitgacha qoplashi mumkin. Odatda aksiyalar yoki kripto bozori zararlarini himoya qilmaydi."
+    ],
+    "KYC": [
+      "Mijozni bilish (KYC)",
+      "KYC jarayonlari shaxsni va ba’zan hisob maqsadini tekshiradi. Tartibga solinadigan ta’minotchi shaxsni tasdiqlash hujjatini so‘rashi mumkin; tekshirilmagan kontaktlarga hujjat yubormang."
+    ],
+    "AML": [
+      "Pul yuvishga qarshi kurash (AML)",
+      "AML noqonuniy mablag‘larni yuvishni aniqlash va oldini olishga qaratilgan nazoratlarni qamraydi. Bank amaldagi qoidalarga ko‘ra noodatiy o‘tkazmalarni tekshirishi yoki kelib chiqish dalilini so‘rashi mumkin."
+    ],
+    "GDP": [
+      "Yalpi ichki mahsulot (YAIM)",
+      "YAIM davr mobaynida iqtisodiyotda ishlab chiqarilgan yakuniy tovar va xizmatlar qiymatini o‘lchaydi. U ishlab chiqarishni o‘lchaydi, turmush darajasining hamma jihatini emas."
+    ],
+    "Nominal GDP": [
+      "Nominal YAIM",
+      "Nominal YAIM joriy narxlardan foydalanadi. Ishlab chiqarish o‘zgarmasa, narxlar 10% oshsa, jismoniy mahsulot ko‘paymasdan nominal YAIM 10% oshishi mumkin."
+    ],
+    "Real GDP": [
+      "Real YAIM",
+      "Real YAIM ishlab chiqarish o‘lchovlarini narx o‘zgarishiga moslaydi. Narx ta’siri chiqarilgach ishlab chiqarish 3% o‘ssa, real YAIM o‘sishi taxminan 3%."
+    ],
+    "Consumer price index (CPI)": [
+      "Iste’mol narxlari indeksi (CPI)",
+      "CPI vakillik iste’mol savati narxi o‘zgarishini kuzatadi. 100 dan 105 ga o‘sish indeksning 5% oshishini anglatadi, har bir uy xo‘jaligi xarajatini emas."
+    ],
+    "Producer price index (PPI)": [
+      "Ishlab chiqaruvchi narxlari indeksi (PPI)",
+      "PPI statistik metodologiya bo‘yicha ishlab chiqaruvchilar oladigan narx o‘zgarishlarini o‘lchaydi. Zavod narxlari oshishi keyinroq iste’mol narxlariga ta’sir qilishi mumkin, ammo uzatilish avtomatik emas."
+    ],
+    "Recession": [
+      "Retsessiya",
+      "Retsessiya muayyan davrda iqtisodiy faollikning sezilarli keng pasayishidir. Real YAIM ikki chorak tushishi odatiy qisqa mezon, universal rasmiy ta’rif emas."
+    ],
+    "Stagflation": [
+      "Stagflyatsiya",
+      "Stagflyatsiya zaif iqtisodiy faollik va yuqori inflyatsiyani birlashtiradi. Ishlab chiqarish turg‘un va bandlik sharoiti yomonlashganida ham narxlar oshishi mumkin."
+    ],
+    "Disinflation": [
+      "Dezinflyatsiya",
+      "Dezinflyatsiya inflyatsiya sur’ati pasayishini anglatadi, narxlar hali oshishi mumkin. Inflyatsiya 8% dan 3% ga tushsa, narxlar sekinroq oshadi, pasaymaydi."
+    ],
+    "Central bank": [
+      "Markaziy bank",
+      "Markaziy bank siyosat stavkalari va hisob-kitob infratuzilmasi kabi pul funksiyalarini boshqaradi. Mandati narx barqarorligini qamrashi mumkin; oddiy chakana bank emas."
+    ],
+    "Policy rate": [
+      "Asosiy foiz stavkasi",
+      "Asosiy stavka markaziy bankning foiz siyosati vositasidir. Uni oshirish moliyalashtirishni qat’iylashtirishi mumkin, ammo aholiga kredit stavkalari aynan shu miqdorda o‘zgarishi shart emas."
+    ],
+    "Monetary policy": [
+      "Pul-kredit siyosati",
+      "Pul-kredit siyosati markaziy bank vositalari yordamida moliyalashtirish sharoiti va iqtisodiyotga ta’sir qiladi. Stavka o‘zgarishi qarz olish, talab va inflyatsiyaga kechikib ta’sir qilishi mumkin."
+    ],
+    "Fiscal policy": [
+      "Fiskal siyosat",
+      "Fiskal siyosat davlat xarajatlari va soliqqa tortish bilan bog‘liq. Davlat investitsiyasi o‘sishi talabga ta’sir qilishi mumkin; moliyalashtirish va uzoq muddatli ta’sirlar ham muhim."
+    ],
+    "Budget deficit": [
+      "Byudjet taqchilligi",
+      "Davlat byudjeti taqchilligi davrda xarajatlar daromaddan oshganda paydo bo‘ladi. 120 xarajat va 100 daromad 20 taqchillik beradi, bu umumiy qarzdan farq qiladi."
+    ],
+    "Public debt": [
+      "Davlat qarzi",
+      "Davlat qarzi belgilangan ta’rif bo‘yicha davlat subyektlarining to‘lanmagan qarzidir. Bu majburiyatlar zaxirasi, byudjet taqchilligi esa vaqt bo‘yicha oqimdir."
+    ],
+    "Quantitative easing (QE)": [
+      "Miqdoriy yumshatish (QE)",
+      "QE odatda moliyaviy sharoitni yumshatish uchun markaziy bank aktiv xaridlarini anglatadi. Xaridlar uzoqroq muddatli daromadlilikni pasaytirishi mumkin, ammo iqtisodiy ta’siri turlicha."
+    ],
+    "Currency depreciation": [
+      "Valyutaning qadrsizlanishi",
+      "Qadrsizlanish valyutaning boshqasiga nisbatan almashuv qiymati pasayishidir. Bir A 1 B o‘rniga 0,8 B sotib olsa, A ning B ga nisbatan qadri 20% tushgan."
+    ],
+    "Trade balance": [
+      "Savdo balansi",
+      "Savdo balansi belgilangan o‘lchov bo‘yicha eksportdan import ayirilgan miqdordir. 80 eksport va 100 import 20 taqchillik keltiradi."
+    ],
+    "Stock": [
+      "Aksiya",
+      "Aksiya kompaniyadagi mulkiy ulushni ifodalaydi. Egasi aksiya shartlariga ko‘ra dividend yoki ovoz huquqini olishi mumkin, ammo narx va to‘lovlar noaniq."
+    ],
+    "Bond": [
+      "Obligatsiya",
+      "Obligatsiya belgilangan to‘lov shartlariga ega qarz qimmatli qog‘ozidir. Nominali 1 000 bo‘lgan, yiliga 5% to‘lovchi obligatsiya shartlariga ko‘ra yiliga 50 va’da qiladi, emitent defolti xavfi mavjud."
+    ],
+    "Coupon": [
+      "Kupon",
+      "Kupon obligatsiya shartlari belgilagan foiz to‘lovidir. 1 000 nominaldagi qat’iy yillik 4% kupon joriy bozor narxidan qat’i nazar yiliga 40."
+    ],
+    "Maturity": [
+      "So‘ndirish muddati",
+      "So‘ndirish muddati qarz vositasining rejalangan yakun sanasidir. Besh yillik obligatsiyada shu sanada asosiy summa odatda to‘lanadi, shart yoki defolt natijani o‘zgartirmasa."
+    ],
+    "Face value": [
+      "Nominal qiymat",
+      "Nominal qiymat qarz qimmatli qog‘ozining ko‘rsatilgan asosiy summasidir. Nominali 100 obligatsiya 95 yoki 105 da savdo qilinishi mumkin, shartnomaviy asosiy summa esa 100 qoladi."
+    ],
+    "Yield to maturity (YTM)": [
+      "So‘ndirishgacha daromadlilik (YTM)",
+      "YTM obligatsiya narxini va’da qilingan qolgan pul oqimlariga tenglashtiruvchi diskont stavkasidir. U farazlarga asoslangan baho, kafolatlangan haqiqiy daromad emas."
+    ],
+    "Modified duration": [
+      "Modifikatsiyalangan duratsiya",
+      "Modifikatsiyalangan duratsiya obligatsiya narxining daromadlilikka sezgirligini baholaydi. Duratsiya 4 bo‘lsa, qolgan sharoit o‘zgarmaganda daromadlilik bir foiz punkt oshishi narxning taxminan 4% tushishini anglatadi."
+    ],
+    "Dividend": [
+      "Dividend",
+      "Dividend kompaniya qoidalari bo‘yicha e’lon qilinganda aksiyadorlarga qiymat taqsimlaydi. 10 aksiyaning har biriga 2 dividend soliqlardan oldin 20 beradi; kelajakdagi to‘lovlar o‘zgarishi mumkin."
+    ],
+    "Dividend yield": [
+      "Dividend daromadliligi",
+      "Dividend daromadliligi yillik aksiya dividendini joriy aksiya narxi bilan taqqoslaydi. Narxi 60 bo‘lgan aksiyadagi 3 dividend 5% ni anglatadi; yuqori daromadlilik pasayuvchi narxni aks ettirishi mumkin."
+    ],
+    "ETF": [
+      "Birja fondi (ETF)",
+      "ETF aktivlarni birlashtiradi va uning ulushlari birjada savdo qilinadi. Fond indeksni kuzatishi yoki faol strategiyani qo‘llashi mumkin; to‘lovlar, narxlar va asosiy xavflar farqlanadi."
+    ],
+    "Mutual fund": [
+      "O‘zaro investitsiya fondi",
+      "O‘zaro fond investor pullarini fond qoidalari bo‘yicha boshqariladigan portfelda birlashtiradi. Investorlar har bir asosiy qimmatli qog‘ozga bevosita emas, fond ulushlariga egalik qiladi."
+    ],
+    "Index fund": [
+      "Indeks fondi",
+      "Indeks fondi xarajatlardan oldin benchmark natijasini takrorlashga intiladi. Kuzatish xatolari va to‘lovlar uning natijasini benchmarkdan farqlashi mumkin."
+    ],
+    "Expense ratio": [
+      "Xarajatlar koeffitsiyenti",
+      "Xarajat koeffitsiyenti fondning yillik operatsion xarajatlarini aktivlarga nisbatlaydi. 0,5% koeffitsiyent boshqa xarajatlarni hisoblamaganda har 1 000 o‘rtacha aktivga yiliga taxminan 5 ga teng."
+    ],
+    "NAV": [
+      "Sof aktiv qiymati (NAV)",
+      "Fond NAV i bir ulush uchun aktivlardan majburiyatlar ayirilib, muomaladagi ulushlar soniga bo‘linishidir. 1 000 sof aktiv 100 ulushga bo‘linsa, NAV 10."
+    ],
+    "IPO": [
+      "Birlamchi ommaviy taklif (IPO)",
+      "IPO kompaniya aksiyalarining dastlabki ommaviy taklifidir. Taklif narxi savdo boshlanganidan keyingi bozor narxini kafolatlamaydi."
+    ],
+    "Stock split": [
+      "Aksiyalarni bo‘lish",
+      "Bo‘lish aksiyalar sonini o‘zgartiradi va referens narxni mutanosib moslaydi. 2 ga 1 nisbatda bo‘lishda 100 narxdagi 10 aksiya bozor harakatlaridan oldin taxminan 50 narxdagi 20 aksiyaga aylanadi."
+    ],
+    "Share buyback": [
+      "Aksiyalarni qayta sotib olish",
+      "Qayta sotib olish kompaniya o‘z aksiyalarini xarid qilganda yuz beradi. Muomaladagi aksiyalar kamayishi mumkin, ammo aksiyador qiymatiga ta’sir narx va moliyalashtirishga bog‘liq."
+    ],
+    "Commodity": [
+      "Xomashyo tovari",
+      "Xomashyo tovari bug‘doy yoki mis kabi keng standartlashtirilgan jismoniy tovardir. Narxlar taklif, talab, zaxira va yetkazish shartlariga bog‘liq."
+    ],
+    "REIT": [
+      "Ko‘chmas mulk investitsiya fondi (REIT)",
+      "REIT yurisdiksiya qoidalari asosida ko‘chmas mulkka yoki tegishli moliyalashtirishga investitsiya qiluvchi subyektdir. Jismoniy mulkka ega bo‘lsa ham uning aksiyalari tebranishi mumkin."
+    ],
+    "Option": [
+      "Opsion",
+      "Opsion xaridorga belgilangan shartlarda bitim qilish majburiyatini emas, shartnomaviy huquqini beradi. Xaridor mukofot (premiya) to‘laydi; sotuvchi katta zarar ko‘rishi mumkin."
+    ],
+    "Call option": [
+      "Xarid opsioni (call)",
+      "Call shartnoma bo‘yicha asosiy aktivni belgilangan ijro narxida sotib olish huquqini beradi. Muddat yakunida ijro narxi 100, aktiv narxi 120 bo‘lsa, premiyadan oldin ichki qiymat 20."
+    ],
+    "Put option": [
+      "Sotuv opsioni (put)",
+      "Put asosiy aktivni belgilangan ijro narxida sotish huquqini beradi. Muddat yakunida ijro narxi 100, aktiv narxi 80 bo‘lsa, premiyadan oldin ichki qiymat 20."
+    ],
+    "Strike price": [
+      "Opsion ijro narxi (strike)",
+      "Strike opsionni amalga oshirish yoki hisob-kitobni hisoblash uchun ishlatiladigan shartnomaviy narxdir. Opsionning o‘zi uchun to‘langan premiyadan farqlanadi."
+    ],
+    "Balance sheet": [
+      "Buxgalteriya balansi",
+      "Balans muayyan vaqtdagi aktivlar, majburiyatlar va xususiy kapitalni ko‘rsatadi. Aktivlar 100 va majburiyatlar 60 bo‘lsa, kapital 40."
+    ],
+    "Income statement": [
+      "Foyda va zarar hisoboti",
+      "Hisobot davrda tan olingan tushum va xarajatlarni jamlaydi. 300 tushumdan 250 tan olingan xarajat ayrilsa, 50 foyda chiqadi."
+    ],
+    "Revenue": [
+      "Sotuvdan tushum",
+      "Tushum bog‘liq xarajatlardan oldin odatiy faoliyatdan olingan daromaddir. O‘nta tovar 20 dan sotilsa, 200 tushum keladi, 200 foyda emas."
+    ],
+    "Cost of goods sold (COGS)": [
+      "Sotilgan tovarlar tannarxi (COGS)",
+      "COGS haqiqatan sotilgan tovarlarning hisobga olingan tannarxidir. 12 turadigan mahsulot 20 ga sotilsa, boshqa biznes xarajatlaridan oldin COGS 12."
+    ],
+    "Gross margin": [
+      "Yalpi marja",
+      "Yalpi marja yalpi foydaning tushumdagi ulushidir. Tushum 100 va COGS 60 bo‘lsa, yalpi marja 40%; boshqa xarajatlar hali qoplanishi kerak."
+    ],
+    "Net margin": [
+      "Sof marja",
+      "Sof marja sof foydani tushumga nisbatlaydi. 100 tushumga sof foyda 15 bo‘lsa, sof natijaga kiritilgan xarajatlardan keyin marja 15%."
+    ],
+    "EBITDA": [
+      "EBITDA",
+      "EBITDA belgilangan hisoblash bo‘yicha foizlar, soliqlar va moddiy hamda nomoddiy aktivlar amortizatsiyasidan oldingi foydani o‘lchaydi. Bu erkin pul oqimi emas va katta kapital xarajatlarini chetda qoldirishi mumkin."
+    ],
+    "CAPEX": [
+      "Kapital xarajatlari (CAPEX)",
+      "CAPEX uzoq muddatli aktivlarni sotib olish yoki yaxshilash xarajatlaridir. 1 000 ga uskuna xaridi hozir pul sarflaydi, hisobdagi xarajat esa yillarga taqsimlanishi mumkin."
+    ],
+    "OPEX": [
+      "Operatsion xarajatlar (OPEX)",
+      "OPEX ijara yoki ish haqi kabi takroriy operatsion xarajatlarni qamraydi. Uskuna xarididan farqli ravishda oylik 200 ijara odatda operatsion xarajat hisoblanadi."
+    ],
+    "Depreciation expense": [
+      "Amortizatsiya xarajati",
+      "Amortizatsiya aktivning eskirish qiymatini foydalanish muddati bo‘yicha taqsimlaydi. Besh yilda qoldiq qiymati nol bo‘lgan 1 000 lik uskuna to‘g‘ri chiziqli usulda yiliga 200 xarajat beradi."
+    ],
+    "Working capital": [
+      "Aylanma kapital",
+      "Sof aylanma kapital joriy aktivlardan joriy majburiyatlarni ayirishdir. 500 joriy aktiv va 300 joriy majburiyat 200 beradi; bu naqd pul bilan aynan bir xil emas."
+    ],
+    "Break-even point": [
+      "Zararsizlik nuqtasi",
+      "Zararsizlik nuqtasi tushum xarajatlarni qoplaydigan sotuv darajasidir. 100 doimiy xarajat va birlikka 5 hissa oddiy modelda zararsizlik uchun 20 birlikni talab qiladi."
+    ],
+    "Accounts receivable": [
+      "Debitorlik qarzlari",
+      "Debitorlik qarzlari mijozlar yoki boshqa tomonlarning biznesga to‘lashi kerak bo‘lgan summalaridir. 100 ga hisob-faktura berilgan, ammo to‘lanmagan sotuv pul tushumi emas, talab yaratadi."
+    ],
+    "Accounts payable": [
+      "Kreditorlik qarzlari",
+      "Kreditorlik qarzlari korxonaning yetkazuvchilar yoki boshqa tomonlarga qarzdor summalaridir. Yetkazuvchining to‘lanmagan 80 lik hisob-fakturasi hisob-kitobgacha majburiyatdir."
+    ],
+    "Free cash flow": [
+      "Erkin pul oqimi",
+      "Erkin pul oqimining keng tarqalgan o‘lchovi operatsion pul oqimidan kapital xarajatlarni ayiradi. 200 operatsion oqimdan 70 CAPEX ayirilsa, shu ta’rif bo‘yicha 130 qoladi."
+    ],
+    "Correlation": [
+      "Korrelyatsiya",
+      "Korrelyatsiya −1 dan +1 gacha bo‘lgan shkalada chiziqli birgalikdagi harakatni o‘lchaydi. +1 ga yaqin qiymat tanlamadagi o‘xshash harakatlarni bildiradi, sababiyat yoki kelajak aniqligini emas."
+    ],
+    "Sharpe ratio": [
+      "Sharp koeffitsiyenti",
+      "Sharp koeffitsiyenti mos davrlardagi o‘rtacha ortiqcha daromadlilikni standart og‘ishi bilan taqqoslaydi. Mos yillik ko‘rsatkichlarda 6% ortiqcha daromad va 12% volatillik 0,5 beradi."
+    ],
+    "Beta": [
+      "Beta",
+      "Beta aktiv daromadining benchmark daromadiga sezgirligini baholaydi. 1,2 beta moslashtirilgan modelda kuchliroq o‘rtacha birgalikdagi harakatni bildiradi, kafolatlangan narx reaksiyasini emas."
+    ],
+    "Rebalancing": [
+      "Portfelni qayta muvozanatlash",
+      "Qayta muvozanatlash aktiv ulushlarini tanlangan taqsimotga moslaydi. 50/50 portfel 60/40 ga aylansa, savdo yoki yangi badallar ulushlarni tiklashi mumkin; xarajat va soliqlar yuzaga kelishi mumkin."
+    ],
+    "Hedging": [
+      "Xedjirlash",
+      "Xedjirlash muayyan xavfni kamaytirish uchun boshqa pozitsiya yoki kelishuvdan foydalanadi. Chet el valyutasidagi majburiyatlari bor biznes kelajak kursini belgilab qo‘yishi mumkin; xedjning ham xarajat va cheklovlari bor."
+    ],
+    "Counterparty risk": [
+      "Kontragent xavfi",
+      "Kontragent xavfi boshqa tomon majburiyatlarini bajarmasligi ehtimolidir. Foydali shartnoma ham to‘lashi kerak bo‘lgan tomon to‘lolmasa zarar keltirishi mumkin."
+    ],
+    "Opportunity cost": [
+      "Muqobil xarajat",
+      "Muqobil xarajat voz kechilgan eng yaxshi variant qiymatidir. Bo‘sh bir soatni bir vazifaga sarflash shu soatning eng yaxshi boshqa ishlatilishidan keladigan nafni yo‘qotishni anglatadi."
+    ],
+    "Dollar-cost averaging (DCA)": [
+      "Teng summalarda davriy investitsiya (DCA)",
+      "DCA teng pul summalari bilan interval bo‘yicha xarid qilishdir. 10 va 20 narxlarda 100 dan sarflash o‘rtacha 13,33 narxda jami 15 birlik olib beradi; zararni yo‘qotmaydi."
+    ],
+    "Arbitrage": [
+      "Arbitraj",
+      "Arbitraj ekvivalent ekspozitsiyalardagi nomutanosib narxlardan foyda izlaydi. 2 narx farqi komissiyalar, o‘tkazma kechikishi va bajarish xavfidan keyin yo‘qolishi mumkin."
+    ],
+    "Settlement": [
+      "Hisob-kitob",
+      "Hisob-kitob bitimdan keyingi aktiv va to‘lov almashinuvining yakunlanishidir. Bozor qoidalariga ko‘ra bajarilgan bitim yakuniy yetkazib berishdan oldin bo‘lishi mumkin."
+    ],
+    "Time in force": [
+      "Buyruqning amal qilish muddati",
+      "Amal qilish muddati buyruq qachon tugashi yoki bekor qilinishini belgilaydi. Kunlik buyruq bajarilmasa odatda maydon sessiyasi yakunida tugaydi."
+    ],
+    "Open interest": [
+      "Ochiq pozitsiyalar soni (open interest)",
+      "Open interest kunlik barcha savdolarni emas, ochiq derivativ shartnomalarni sanaydi. Yangi mos shartnoma ochilishi sonni bittaga oshiradi, bittasi yopilishi bittaga tushiradi."
+    ],
+    "VWAP": [
+      "Hajm bilan vaznlangan o‘rtacha narx (VWAP)",
+      "VWAP davrdagi bajarilish narxlarini hajm bo‘yicha vaznlaydi. 5 dan o‘nta birlik va 8 dan yigirmata (50+160)/30 = 7 beradi, oddiy o‘rtacha 6,5 emas."
+    ],
+    "Bollinger Bands": [
+      "Bollinjer tasmalari",
+      "Bu tasmalar standart og‘ish yordamida sirg‘aluvchi o‘rtacha atrofida yuqori va pastki chegaralarni joylaydi. Kengroq tasma yaqindagi kattaroq tarqoqlikni bildiradi; tasmaga tegish kafolatlangan burilish emas."
+    ],
+    "Average true range (ATR)": [
+      "O‘rtacha haqiqiy diapazon (ATR)",
+      "ATR avvalgi yopilishdan narx uzilishlarini ham o‘z ichiga olgan haqiqiy diapazonlarni silliqlaydi. Yuqori ATR yaqindagi katta narx oralig‘ini ko‘rsatadi, kelajak yo‘nalishini emas."
+    ],
+    "Price gap": [
+      "Narx uzilishi (gap)",
+      "Gap kuzatilgan ma’lumotlarda oraliq narxlarda savdo bo‘lmagan ketma-ket savdo diapazonlari orasidagi sakrashdir. Avvalgi maksimum 100 va keyingi minimum 105 yuqoriga uzilishni tasvirlaydi."
+    ],
+    "Breakout": [
+      "Darajani yorib o‘tish (breakout)",
+      "Breakout narxning avval kuzatilgan diapazon yoki darajadan tashqariga chiqishini anglatadi. 100 qarshiligidan yuqoriga chiqish yorib o‘tish deyilishi mumkin, ammo narx qaytib pastlashishi mumkin."
+    ],
+    "Airdrop": [
+      "Airdrop",
+      "Airdrop loyiha qoidalari bo‘yicha munosib manzillar yoki foydalanuvchilarga token tarqatadi. Olish shartlari bo‘lishi mumkin; kutilmagan olish havolalari firibgarlik bo‘lishi mumkin."
+    ],
+    "Token unlock": [
+      "Token qulfini ochish",
+      "Qulf ochilishi avval cheklangan tokenlarni foydalanish yoki o‘tkazish uchun bo‘shatadi. 100 birlikni ochish yangi birliklar zarb qilinishini yoki barchasi sotilishini anglatmaydi."
+    ],
+    "Wrapped token": [
+      "O‘ralgan token (wrapped token)",
+      "O‘ralgan token ko‘prik, saqlovchi yoki protokol kelishuvi asosida boshqa aktivni ifodalaydi. Qiymati mexanizm va qaytarish yoki ta’minotni saqlash imkoniyatiga bog‘liq."
+    ],
+    "Governance token": [
+      "Boshqaruv tokeni",
+      "Boshqaruv tokeni protokolda ovoz berish yoki taklif kiritish huquqini berishi mumkin. Ovozlar to‘plangan bo‘lsa, token kapital, daromad huquqi yoki mazmunli nazoratni ifodalashi shart emas."
+    ],
+    "CBDC": [
+      "Markaziy bank raqamli valyutasi (CBDC)",
+      "CBDC markaziy bank majburiyati sifatida chiqarilgan raqamli puldir. Ommaviy blokcheynni ishlatishi shart emas va xususiy chiqarilgan steyblkoinlardan farq qiladi."
+    ],
+    "Nonce": [
+      "Nonce",
+      "Ethereumda hisob nonce si ketma-ket chiquvchi tranzaksiyalarni sanaydi va takroriy ijroning oldini olishga yordam beradi. Mayningda nonce haqiqiy xeshni izlashda o‘zgartiriladigan qiymat sifatida boshqa vazifaga ega."
+    ],
+    "UTXO": [
+      "Sarflanmagan tranzaksiya chiqishi (UTXO)",
+      "UTXO keyingi tranzaksiyada kirish sifatida ishlatiladigan sarflanmagan tranzaksiya chiqishidir. 10 chiqishni sarflash komissiya ayirilgach oluvchi chiqishi va qaytim yaratishi mumkin."
+    ],
+    "Rollup": [
+      "Rollup",
+      "Rollup tranzaksiyalarni L1 dan tashqarida bajaradi yoki jamlaydi va tuzilmasiga ko‘ra ma’lumot yoki kriptografik majburiyatlarni joylaydi. Tekshirish va yechib olish qoidalari rollup turiga bog‘liq."
+    ],
+    "Zero-knowledge proof": [
+      "Nol bilimli isbot",
+      "Nol bilimli isbot bayonotni uning o‘zidan keladigan ma’lumotdan ortiq maxfiy guvohni ochmasdan isbotlashi mumkin. Masalan, sirni oshkor qilmasdan uni bilishni isbotlash mumkin."
+    ],
+    "Slashing": [
+      "Ulushni jarima qilish (slashing)",
+      "Slashing validatorning ayrim qoidabuzarliklarini protokol bo‘yicha ulushini kamaytirib jazolaydi. Har bir uzilish slashingga olib kelmaydi; aniq jarimalar tarmoq bo‘yicha farqlanadi."
+    ],
+    "Block explorer": [
+      "Blokcheyn eksploreri",
+      "Eksplorer indekslangan ochiq reyestr ma’lumotlarini ko‘rsatadi. Tranzaksiya identifikatori holatini tekshirishga xizmat qiladi, ammo eksplorerning o‘zi konsensus hokimiyati emas."
+    ],
+    "Overcollateralization": [
+      "Ortiqcha garovlash",
+      "Ortiqcha garovlash garov qiymati qarzdan ko‘pligini bildiradi. 100 qarzni ta’minlovchi 150 garov 150% garov nisbatini beradi; narx tushishi baribir likvidatsiyaga olib kelishi mumkin."
+    ],
+    "Loan-to-value (LTV)": [
+      "Kreditning garov qiymatiga nisbati (LTV)",
+      "LTV to‘lanmagan qarzni garov qiymatiga bo‘ladi. 100 garovga 60 qarz 60% beradi; garov 80 ga tushsa, LTV 75% ga oshadi."
+    ],
+    "Flash loan": [
+      "Bir tranzaksiyali tezkor qarz (flash loan)",
+      "Flash loan ayni atomar tranzaksiyada qaytarilishi shart bo‘lgan protokol qarzidir, aks holda tranzaksiya qoidalar bo‘yicha ortga qaytadi. Oddiy uzoq muddatli qarz emas."
+    ],
+    "Liquid staking": [
+      "Likvid steyking",
+      "Likvid steyking odatda steykingdagi aktivlarga bog‘liq talabni ifodalovchi o‘tkaziladigan token beradi. U qo‘shimcha shartnoma, qaytarish va narx xavflarini kiritadi."
+    ],
+    "Multisig": [
+      "Ko‘p imzoli tasdiq (multisig)",
+      "Multisig tranzaksiyani tasdiqlash uchun belgilangan sondagi ruxsatlarni talab qiladi. 3 dan 2 siyosati uch vakolatli imzochidan ikkitasi imzosini talab qiladi; juda ko‘p kalit yo‘qolishi kirishni bloklashi mumkin."
+    ],
+    "Proof of reserves": [
+      "Zaxiralar isboti",
+      "Zaxiralar isboti muayyan vaqtdagi ayrim aktivlarni tasdiqlashi mumkin. Majburiyat va nazorat haqida ishonchli ma’lumotsiz u o‘zi to‘lovga qobiliyatni isbotlamaydi."
+    ],
+    "Ponzi scheme": [
+      "Pontsi sxemasi",
+      "Pontsi sxemasi soxta daromadni haqiqiy barqaror foyda o‘rniga yangi ishtirokchilar pulidan to‘laydi. Kirayotgan pul va’da qilingan to‘lovlarni qoplay olmaganda qulaydi."
+    ],
+    "Wash trading": [
+      "Soxta savdo (wash trading)",
+      "Wash trading haqiqiy yakuniy egalik o‘zgarmasdan chalg‘ituvchi savdo faolligini yaratadi. Katta qayd etilgan hajm real talabni oshirib ko‘rsatishi mumkin; bu xatti-harakat bozor qoidalarini buzishi mumkin."
+    ],
+    "Earnings per share (EPS)": [
+      "Aksiyaga to‘g‘ri keladigan foyda (EPS)",
+      "EPS oddiy aksiyadorlarga tegishli foydani aksiyalarning vaznlangan o‘rtacha soniga nisbatlaydi. 100 aksiyaga 200 foyda asosiy EPS 2 ni beradi."
+    ],
+    "Price-to-earnings (P/E)": [
+      "Narxning foydaga nisbati (P/E)",
+      "P/E aksiya narxini aksiyaga to‘g‘ri keladigan foydaga bo‘ladi. 60 narx va yillik EPS 3 bo‘lsa, 20 chiqadi; bu kafolatlangan qoplash muddati emas."
+    ],
+    "Price-to-book (P/B)": [
+      "Narxning balans qiymatiga nisbati (P/B)",
+      "P/B kapitalning bozor qiymatini balansdagi kapital bilan taqqoslaydi. Bozor qiymati 200 va balans kapitali 100 bo‘lsa, 2; hisob qiymati iqtisodiy qiymatdan farqlanishi mumkin."
+    ],
+    "Price-to-sales (P/S)": [
+      "Narxning sotuv tushumiga nisbati (P/S)",
+      "P/S bozor kapitallashuvini yillik tushumga bo‘ladi. Qiymat 300 va tushum 150 bo‘lsa, 2; sotuvning o‘zi foydalilikni ko‘rsatmaydi."
+    ],
+    "Enterprise value (EV)": [
+      "Korxona qiymati (EV)",
+      "Soddalashtirilgan EV kapitalning bozor qiymati va qarzni qo‘shib, pulni ayiradi. Kapital 500, qarz 100 va pul 50 bo‘lsa, EV 550; to‘liqroq ta’riflar boshqa talablarni ham qamraydi."
+    ],
+    "EV/EBITDA": [
+      "EV/EBITDA",
+      "Bu multiplikator korxona qiymatini EBITDA bilan taqqoslaydi. EV 600 va EBITDA 100 bo‘lsa, 6; kapital xarajatlari va qarzdagi farqlar hali ham muhim."
+    ],
+    "Return on equity (ROE)": [
+      "Xususiy kapital rentabelligi (ROE)",
+      "ROE sof foydani o‘rtacha xususiy kapital bilan taqqoslaydi. 100 o‘rtacha kapitalga 20 foyda 20% beradi; qarz olish bu nisbatga ta’sir qilishi mumkin."
+    ],
+    "Return on assets (ROA)": [
+      "Aktivlar rentabelligi (ROA)",
+      "Keng tarqalgan ROA hisoblash usuli sof foydani o‘rtacha aktivlarga bo‘ladi. Aktiv 200 va foyda 10 bo‘lsa, 5%; hisoblash qoidalari farqlanishi mumkin."
+    ],
+    "Current ratio": [
+      "Joriy likvidlik koeffitsiyenti",
+      "Joriy aktivlarni joriy majburiyatlarga bo‘lish qisqa muddatli balans qoplamasini o‘lchaydi. 150 aktiv va 100 majburiyat 1,5 beradi, to‘lovlar vaqtida to‘lanishini isbotlamaydi."
+    ],
+    "Quick ratio": [
+      "Tezkor likvidlik koeffitsiyenti",
+      "Tezkor likvidlik tez sotiladigan joriy aktivlarni joriy majburiyatlar bilan taqqoslaydi, odatda zaxiralarni chiqarib tashlaydi. 100 majburiyatga 80 tezkor aktiv 0,8 beradi."
+    ],
+    "Debt-to-equity": [
+      "Qarzning xususiy kapitalga nisbati",
+      "Bu nisbat belgilangan qarzni xususiy kapitalga bo‘ladi. Qarz 75 va kapital 50 bo‘lsa, 1,5; qarz ta’rifi farqlanadi, manfiy kapital talqinni murakkablashtiradi."
+    ],
+    "Interest coverage": [
+      "Foizlarni qoplash koeffitsiyenti",
+      "Keng tarqalgan o‘lchov foiz va soliqlardan oldingi operatsion foydani foiz xarajatiga bo‘ladi. EBIT 80 va foiz 20 bo‘lsa, 4 marta qoplash chiqadi."
+    ],
+    "Discounted cash flow (DCF)": [
+      "Diskontlangan pul oqimi (DCF)",
+      "DCF kelajakdagi pul oqimlari va diskont stavkalaridan joriy qiymatni baholaydi. 10% diskont stavkasida bir yildan keyin 110 olishning joriy qiymati 100; prognozlar noaniq."
+    ],
+    "Net present value (NPV)": [
+      "Sof joriy qiymat (NPV)",
+      "NPV kirimlarning joriy qiymatidan chiqimlarning joriy qiymatini ayiradi. 100 turadigan, diskontlangan tushumi 120 investitsiya farazlariga ko‘ra NPV 20 ga ega."
+    ],
+    "Internal rate of return (IRR)": [
+      "Ichki daromadlilik me’yori (IRR)",
+      "IRR NPV nolga teng bo‘ladigan diskont stavkasidir. Hozir 100 to‘lab, bir yildan keyin 115 olish IRR 15% beradi; murakkab pul oqimlari bir nechta yechimga ega bo‘lishi mumkin."
+    ],
+    "Payback period": [
+      "Qoplash muddati",
+      "Oddiy qoplash muddati yig‘ilgan sof pul tushumlari boshlang‘ich xarajatni qachon qoplashini taxmin qiladi. 120 sarflab, har yili 30 olish diskont va keyingi oqimlarsiz to‘rt yil beradi."
+    ],
+    "Book value": [
+      "Balans qiymati",
+      "Balans qiymati hisob qoidalari bo‘yicha qayd qilingan qiymatdir. 500 ga olingan, yig‘ilgan amortizatsiyasi 200 uskuna boshqa tuzatishlardan oldin 300 balans qiymatiga ega."
+    ],
+    "Goodwill": [
+      "Gudvill",
+      "Gudvill biznes xaridida to‘lanadigan qiymat hisob qoidalari bo‘yicha aniqlanadigan sof aktivlardan oshganda paydo bo‘lishi mumkin. Keyinchalik qadrsizlanishi mumkin; u naqd pul emas."
+    ],
+    "Tax base": [
+      "Soliq bazasi",
+      "Soliq bazasi soliq hisoblanadigan summa yoki qiymatdir. Tegishli baza 500 va yagona stavka 10% bo‘lsa, tuzatishlardan oldin soliq 50."
+    ],
+    "Marginal tax rate": [
+      "Chegaraviy soliq stavkasi",
+      "Chegaraviy stavka soliqqa tortiladigan daromadning qo‘shimcha qismiga qo‘llanadi. Chegaraviy 20% stavka barcha daromad 20% da soliqlanishini anglatishi shart emas."
+    ],
+    "Effective tax rate": [
+      "Samarali soliq stavkasi",
+      "Samarali stavka jami soliqni tanlangan daromad bazasiga nisbatlaydi. 1 000 daromadga 150 soliq 15% ga teng, eng yuqori chegaraviy stavka kattaroq bo‘lsa ham."
+    ],
+    "Progressive tax": [
+      "Progressiv soliq",
+      "Progressiv soliq bazaning yuqoriroq qismlariga yuqori stavkalarni qo‘llaydi. Faraziy tizimda birinchi 100 ga 10% va keyingi 100 ga 20% jami 30 soliq beradi."
+    ],
+    "Tax deduction": [
+      "Soliq chegirmasi",
+      "Ruxsat etilgan chegirma odatda soliqqa tortiladigan bazani kamaytiradi. 500 bazadan tegishli 100 chegirma ayirilsa, 400 qoladi; haqiqiy talablar yurisdiksiyaga xos."
+    ],
+    "Tax credit": [
+      "Soliq krediti",
+      "Ayrim tizimlarda soliq krediti hisoblangan soliqni bevosita kamaytiradi. 80 soliqdan tegishli 20 kredit ayirilsa, mahalliy qoidalarga ko‘ra 60 qoladi."
+    ],
+    "VAT": [
+      "Qo‘shilgan qiymat solig‘i (QQS)",
+      "QQS odatda ishlab chiqarish va taqsimot bosqichlarida kirim solig‘ini tegishli hisobga olish bilan undiriladigan iste’mol solig‘idir. Faraziy 20% stavkada 100 sof narx 120 bo‘ladi."
+    ],
+    "Capital gain": [
+      "Kapital o‘sishidan daromad",
+      "Kapital o‘sishidan daromad aktivning tannarx bazasiga nisbatan amalga oshgan yoki o‘lchangan qiymat o‘sishidir. 100 ga olib, 130 ga sotish tuzatishlardan oldin 30 daromad beradi; soliq qoidalari turlicha."
+    ],
+    "Withholding tax": [
+      "Manbada ushlab qolinadigan soliq",
+      "Ushlab qolishda to‘lovchi soliq uchun summani ushlab, talabga ko‘ra o‘tkazadi. 100 yalpi to‘lovdan 10 ushlansa, 90 olinadi; yakuniy majburiyat farqlanishi mumkin."
+    ],
+    "Tax residency": [
+      "Soliq rezidentligi",
+      "Soliq rezidentligi shaxs yoki subyektning amaldagi qonun va shartnomalar bo‘yicha soliq maqomini belgilaydi. Fuqarolikning o‘zi uni har doim belgilamaydi; jismoniy mavjudlik va boshqa aloqalar muhim bo‘lishi mumkin."
+    ],
+    "Insurance premium": [
+      "Sug‘urta mukofoti",
+      "Sug‘urta mukofoti sug‘urta himoyasi uchun to‘lanadigan narxdir. Stavka qat’iy qolsa, oyiga 20 yiliga 240 turadi; qoplama polis shartlariga bog‘liq."
+    ],
+    "Insurance deductible": [
+      "Sug‘urta franshizasi",
+      "Franshiza tegishli qoplashdan oldin sug‘urtalangan shaxs o‘zi ko‘taradigan summadir. 500 qoplangan zarar va 100 franshizada oddiy polis 400 to‘lashi mumkin."
+    ],
+    "Coverage limit": [
+      "Sug‘urta qoplamasi limiti",
+      "Qoplama limiti polis shartlari bo‘yicha belgilangan zarar to‘lovini cheklaydi. 1 500 qoplangan zarar va 1 000 limitda kamida 500 to‘lanmay qolishi mumkin."
+    ],
+    "Insurance exclusion": [
+      "Sug‘urta istisnosi",
+      "Istisno polis qoplamaydigan holat yoki zararni belgilaydi. Masalan, suv toshqini istisnosi boshqa suv zarari qoplansa ham toshqin zararini to‘lanmagan qoldirishi mumkin."
+    ],
+    "Insurance claim": [
+      "Sug‘urta talabi",
+      "Talab qoplangan hodisadan keyin sug‘urta polisi bo‘yicha to‘lov so‘rashdir. Talab topshirish baholashni boshlaydi, tasdiqlanishni kafolatlamaydi."
+    ],
+    "Underwriting": [
+      "Anderrayting",
+      "Anderrayting xavfni baholaydi va qoplama yoki moliyalashtirish berish-bermaslikni hamda shartlarini belgilaydi. Tekshiruv boshqa mukofot, limit yoki rad javobiga olib kelishi mumkin."
+    ],
+    "Reinsurance": [
+      "Qayta sug‘urtalash",
+      "Qayta sug‘urtalash sug‘urtalovchining xavfining bir qismini shartnoma asosida boshqa sug‘urtalovchiga o‘tkazadi. Bu katta zararni taqsimlashga yordam beradi, ammo qayta sug‘urtalovchi xavfini qo‘shadi."
+    ],
+    "Debit card": [
+      "Debet karta",
+      "Debet karta odatda kredit karta qarzini yaratish o‘rniga bog‘langan hisobdagi mablag‘larni ishlatadi. To‘lov hisobdan yakuniy yechilishidan oldin tasdiqlanishi mumkin."
+    ],
+    "Credit card": [
+      "Kredit karta",
+      "Kredit karta to‘lovlar uchun kelishilgan limit doirasida qarz olish imkonini beradi. 50 lik xarid to‘lanmagan qarzni 50 ga oshirishi mumkin; foiz qaytarish va shartnoma shartlariga bog‘liq."
+    ],
+    "Payment authorization": [
+      "To‘lov avtorizatsiyasi",
+      "Avtorizatsiya to‘lov qabul qilinishi mumkinligini tekshiradi va vaqtinchalik rezerv qo‘yishi mumkin. Bu savdogarga pulning yakuniy o‘tkazilishi bo‘lishi shart emas."
+    ],
+    "Clearing": [
+      "Kliring",
+      "Kliring yakuniy hisob-kitobdan oldin majburiyatlarni hisoblaydi va moslashtiradi. Ikki tomon bir-biriga 100 va 70 qarz bo‘lsa, ruxsat etilgan o‘zaro hisoblash 30 to‘lov majburiyatini qoldirishi mumkin."
+    ],
+    "Chargeback": [
+      "Karta to‘lovini nizoli qaytarish (chargeback)",
+      "Chargeback tarmoq qoidalari bo‘yicha nizo jarayonida karta to‘lovini qaytaradi. Savdogarning ixtiyoriy pul qaytarishidan farq qiladi va har bir nizoda kafolatlanmaydi."
+    ],
+    "Refund": [
+      "Pulni qaytarish",
+      "Pulni qaytarish avvalgi to‘lovning hammasi yoki bir qismini qaytaradi. 50 xariddan 20 qaytarilsa, boshqa to‘lovlarsiz sof to‘lov 30 qoladi."
+    ],
+    "IBAN": [
+      "IBAN",
+      "IBAN ishtirokchi bank tizimlarida qo‘llanadigan standart hisob identifikatoridir. U hisobni, parolini emas, belgilaydi; o‘tkazishdan oldin oluvchi ma’lumotlarini tekshiring."
+    ],
+    "SWIFT": [
+      "SWIFT",
+      "SWIFT moliyaviy muassasalar o‘rtasida standartlashtirilgan xavfsiz xabar almashuvini ta’minlaydi. Xabarlar to‘lov ko‘rsatmalarini uzatadi; haqiqiy o‘tkazma tegishli hisob yoki tizimlar orqali yakunlanadi."
+    ],
+    "SEPA": [
+      "SEPA",
+      "SEPA ishtirokchi mamlakat va muassasalardagi ayrim yevro to‘lovlarini uyg‘unlashtiradi. Har xalqaro o‘tkazma SEPA emas; muvofiqlik sxemaga bog‘liq."
+    ],
+    "Remittance": [
+      "Pul o‘tkazmasi",
+      "Pul o‘tkazmasi odatda boshqa kishiga, ko‘pincha chet elga pul yuborishdir. 100 yuborish va 3 komissiya yuboruvchiga to‘lov hisoblanishiga ko‘ra 103 turishi mumkin."
+    ],
+    "Payment gateway": [
+      "To‘lov shlyuzi",
+      "Shlyuz savdogar va to‘lov xizmatlari orasida to‘lov ma’lumotlarini yo‘naltiradi. Tranzaksiya so‘rovini yuborishga yordam beradi, ammo mablag‘ saqlaydigan muassasa bo‘lishi shart emas."
+    ],
+    "Acquiring": [
+      "Ekvayring",
+      "Ekvayring savdogar tomonida karta to‘lovlarini qabul qilish va bog‘liq qayta ishlash xizmatidir. Do‘kon hisob-kitobdan keyin sotuv tushumidan shartnoma to‘lovlari ayrilgan miqdorni olishi mumkin."
+    ],
+    "Escrow": [
+      "Eskrou",
+      "Eskrou pul yoki aktivlarni kelishilgan bo‘shatish shartlari bajarilguncha saqlaydi. Masalan, vositachi hujjatlashtirilgan yetkazib berishdan keyin to‘lovni bo‘shatishi mumkin; shart va xavflar farq qiladi."
+    ],
+    "Payment reconciliation": [
+      "To‘lovlarni solishtirish",
+      "Solishtirish to‘lov yozuvlarini ko‘chirma va hisob-fakturalar bilan taqqoslaydi. Yozuv 100 ni ko‘rsatsa, bank 97 kiritsa, farq to‘lov yoki tekshirilishi kerak bo‘lgan xato bo‘lishi mumkin."
+    ],
+    "Fixed expenses": [
+      "Doimiy xarajatlar",
+      "Doimiy xarajatlar tanlangan davr yoki faoliyat oralig‘ida nisbatan barqaror qoladi. Oylik 400 ijara oziq-ovqat xarajati o‘zgarsa ham doimiy bo‘lishi mumkin."
+    ],
+    "Variable expenses": [
+      "O‘zgaruvchan xarajatlar",
+      "O‘zgaruvchan xarajatlar faoliyat yoki iste’mol bilan o‘zgaradi. Har safarga 2 to‘lash o‘nta safarda transportni 20, yigirmata safarda 40 qiladi."
+    ],
+    "Disposable income": [
+      "Ixtiyordagi daromad",
+      "Ixtiyordagi daromad amaldagi bevosita soliqlar va o‘xshash ushlanmalardan so‘ng tanlangan ta’rif bo‘yicha qoladigan daromaddir. 1 000 daromaddan 150 ayrilsa, sarflash yoki jamg‘arishga 850 qoladi."
+    ],
+    "Savings rate": [
+      "Jamg‘arish darajasi",
+      "Jamg‘arish darajasi jamg‘armani belgilangan daromad o‘lchoviga nisbatlaydi. 500 ixtiyordagi daromaddan 100 jamg‘arish 20% daraja beradi."
+    ],
+    "Sinking fund": [
+      "Maqsadli jamg‘arma",
+      "Maqsadli jamg‘arma ma’lum kelajak xarajati uchun pul ajratadi. O‘n ikki oyda 240 to‘lov rejalansa, oyiga 20 jamg‘arib qoplash mumkin."
+    ],
+    "Cash reserve": [
+      "Pul zaxirasi",
+      "Pul zaxirasi noaniq ehtiyojlarga qarshi saqlangan, tez foydalaniladigan mablag‘lardan iborat. Ish haqi to‘lovidagi uzilishlar uchun 300 saqlovchi biznes zaxira tutadi, investitsiya qilishi shart emas."
+    ],
+    "Debt consolidation": [
+      "Qarzlarni birlashtirish",
+      "Birlashtirish bir nechta qarzni bitta moliyalashtirish kelishuviga qo‘shadi. Kamroq to‘lov ma’muriy ishni soddalashtirishi mumkin, ammo yangi umumiy xarajat yuqoriroq bo‘lishi mumkin."
+    ],
+    "Loan term": [
+      "Kredit muddati",
+      "Kredit muddati qarzni qaytarish uchun kelishilgan vaqt davomiyligidir. Boshqa sharoitlar o‘xshash bo‘lsa, uzoqroq muddat har bir to‘lovni kamaytirishi, jami foizni oshirishi mumkin."
+    ],
+    "Installment": [
+      "Bo‘lib to‘lash badali",
+      "Badal majburiyat hisobiga rejalangan qisman to‘lovdir. Qo‘shimcha to‘lovlar bo‘lmasa, 50 dan oltita badal 300 ni qoplaydi."
+    ],
+    "Arrears": [
+      "Muddati o‘tgan to‘lovlar",
+      "Bular belgilangan sanadan keyin to‘lanmagan, muddati kelgan summalardir. 40 to‘lov o‘tkazilsa, 40 va tegishli xarajatlar miqdorida kechikkan qarz hosil bo‘lishi mumkin."
+    ],
+    "Debt service": [
+      "Qarzga xizmat ko‘rsatish",
+      "Qarzga xizmat ko‘rsatish davrda to‘lanadigan asosiy summa va foizdir. Bir oyda 80 asosiy summa va 20 foiz to‘lash boshqa to‘lovlardan oldin 100 xizmat miqdorini beradi."
+    ],
+    "Unemployment rate": [
+      "Ishsizlik darajasi",
+      "Ishsizlik darajasi statistik ta’rif bo‘yicha ishchi kuchining ishsiz ulushidir. 5 ishsiz va 95 band kishida u 5%, butun aholining 5% i emas."
+    ],
+    "Productivity": [
+      "Unumdorlik",
+      "Unumdorlik ishlab chiqarishni ishlangan soat kabi sarflangan resursga nisbatlaydi. O‘n soatda 60 birlik ishlab chiqarish sotuv narxidan qat’i nazar soatiga olti birlik beradi."
+    ],
+    "Business cycle": [
+      "Iqtisodiy sikl",
+      "Iqtisodiy sikl iqtisodiy faollikning kengayish va qisqarish davrlari almashishini tasvirlaydi. Uning bosqichlari qat’iy kalendar yoki bashorat qilinadigan muddatga bo‘ysunmaydi."
+    ],
+    "Money supply": [
+      "Pul massasi",
+      "Pul massasi belgilangan agregatlar yordamida pulga o‘xshash balanslarni o‘lchaydi. Naqd pul va tegishli bank omonatlari kiritilishi mumkin; turli agregatlar turli vositalarni qamraydi."
+    ],
+    "Quantitative tightening (QT)": [
+      "Miqdoriy qat’iylashtirish (QT)",
+      "QT markaziy bank aktivlarini kamaytiradi, masalan, qimmatli qog‘ozlarni to‘liq qayta investitsiyasiz muddatiga yetkazish orqali. Likvidlik va stavkalarga ta’siri sharoitlarga bog‘liq."
+    ],
+    "Yield curve": [
+      "Daromadlilik egri chizig‘i",
+      "Egri chiziq o‘xshash qarz vositalarining turli muddatdagi daromadliligini taqqoslaydi. Bir yillik 3% va o‘n yillik 4% daromadlilik bu nuqtalarda yuqoriga og‘ishni ko‘rsatadi."
+    ],
+    "Primary market": [
+      "Birlamchi bozor",
+      "Birlamchi bozor yangi chiqarilgan qimmatli qog‘ozlarni investorlarga sotadi. Yangi aksiya chiqargan kompaniya tushum olishi mumkin; keyingi qayta sotuv alohida tranzaksiyadir."
+    ],
+    "Secondary market": [
+      "Ikkilamchi bozor",
+      "Ikkilamchi bozor avval chiqarilgan qimmatli qog‘ozlarni egalari o‘rtasida savdo qiladi. Boshqa investordan mavjud aksiyani olish odatda emitentni bevosita moliyalashtirmaydi."
+    ],
+    "Issuer": [
+      "Emitent",
+      "Emitent amaldagi qoidalar bo‘yicha qimmatli qog‘oz yoki vositalarni chiqaradi. Obligatsiya chiqaruvchi kompaniya egalariga nisbatan shartnomaviy majburiyatlarni qabul qiladi."
+    ],
+    "Broker": [
+      "Broker",
+      "Broker xizmat shartlari bo‘yicha mijozlar tranzaksiyalarida vositachilik qiladi. Komissiya yoki boshqa haq olishi mumkin; bajarish va saqlash tartiblari turlicha."
+    ],
+    "Benchmark index": [
+      "Referens indeks",
+      "Referens indeks belgilangan savat yoki bozor segmentini kuzatadi. Portfel 6% daromad bersa, tegishli indeks 8% bersa, ikki foiz punkt ortda qolgan bo‘ladi."
+    ],
+    "Treasury bill": [
+      "Davlat g‘aznachilik vekseli",
+      "G‘aznachilik vekseli ko‘pincha nominaldan pastda sotiladigan qisqa muddatli davlat qarz vositasidir. 98 ga sotib olib, muddatda 100 olish xarajatlardan oldin 2 daromad beradi."
+    ],
+    "Convertible bond": [
+      "Konvertatsiyalanadigan obligatsiya",
+      "Konvertatsiyalanadigan obligatsiya o‘z shartlari bo‘yicha belgilangan aksiyalarga almashtirilishi mumkin. Qiymati qarzni qaytarish istiqboli va konversiya huquqlariga bog‘liq."
+    ],
+    "Forward contract": [
+      "Forvard shartnomasi",
+      "Forvard bugun kelajak sanasidagi bitim yoki hisob-kitob haqida kelishadi. Birjadagi standart fyucherslardan farqli ravishda forvardlar ko‘pincha individual kelishiladi va kontragent xavfiga ega."
+    ],
+    "Swap contract": [
+      "Svop shartnomasi",
+      "Svop tomonlar o‘rtasida kelishilgan pul oqimlari yoki ekspozitsiyalarni ayirboshlaydi. Foiz svopi shartnomada qat’iy stavkali to‘lovlarni o‘zgaruvchan stavkali to‘lovlarga almashtirishi mumkin."
+    ],
+    "Option premium": [
+      "Opsion premiyasi",
+      "Premiya opsion uchun to‘langan narxdir. Muddat yakunida ichki qiymati 5 bo‘lgan call uchun birlikka 3 to‘lash komissiyalardan oldin birlikka 2 sof natija beradi."
+    ],
+    "Gross profit": [
+      "Yalpi foyda",
+      "Yalpi foyda tushumdan tegishli sotuv tannarxi ayirilgan miqdordir. 250 tushum va 150 sotuv tannarxi boshqa xarajatlardan oldin 100 yalpi foyda beradi."
+    ],
+    "Operating profit": [
+      "Operatsion foyda",
+      "Operatsion foyda amaldagi hisob taqdimoti bo‘yicha faoliyat natijasini o‘lchaydi. Soddalashtirilgan misolda 100 yalpi foydadan 60 operatsion xarajat ayirilsa, 40 qoladi."
+    ],
+    "Retained earnings": [
+      "Taqsimlanmagan foyda",
+      "Taqsimlanmagan foyda tan olingan foydalardan taqsimot va tegishli tuzatishlar ayirilgan yig‘indidir. 50 foyda va 20 dividend boshqa o‘zgarishlardan oldin taqsimlanmagan foydani 30 ga oshiradi."
+    ],
+    "Inventory": [
+      "Tovar-moddiy zaxiralar",
+      "Zaxiralar sotuv yoki ishlab chiqarish uchun saqlanadigan tovar va materiallarni o‘z ichiga oladi. O‘nta buyumni 5 dan olish boshqa tegishli xarajat yoki qiymat pasayishidan oldin 50 zaxira tannarxini yaratadi."
+    ],
+    "Accrual accounting": [
+      "Hisoblash usulidagi buxgalteriya",
+      "Hisoblash usuli iqtisodiy hodisalarni faqat pul harakatida emas, tan olish mezoni bajarilganda qayd etadi. Yetkazilgan xizmat mijoz to‘lashidan oldin tushum yaratishi mumkin."
+    ],
+    "Cash accounting": [
+      "Kassa usulidagi buxgalteriya",
+      "Kassa usuli odatda pul qo‘ldan qo‘lga o‘tganda tushum va to‘lovni qoidalariga ko‘ra qayd etadi. Keyingi oy to‘laydigan mijoz qayd etilgan tushumni o‘sha oyga ko‘chirishi mumkin."
+    ],
+    "Contribution margin": [
+      "Qoplash hissasi (contribution margin)",
+      "Qoplash hissasi sotuv tushumidan o‘zgaruvchan xarajatlar ayirilganidir. 20 ga sotish va 12 o‘zgaruvchan xarajat doimiy xarajatlar va foydaga 8 qoldiradi."
+    ],
+    "Markup": [
+      "Tannarx ustamasi (markup)",
+      "Ustama odatda tannarxga nisbatan foizda uning ustidagi o‘sishni o‘lchaydi. Tannarx 80, sotuv narxi 100 bo‘lsa, ustama 25%, yalpi marja esa 20%."
+    ],
+    "Burn rate": [
+      "Pul sarflanish tezligi (burn rate)",
+      "Sof burn rate pul zaxiralari qanchalik tez kamayishini tasvirlaydi. Startap oyiga 50 sarflab, 20 olsa, soddalashtirilgan sof sarf oyiga 30."
+    ],
+    "Cash runway": [
+      "Pul zaxirasining yetish muddati (runway)",
+      "Runway faraziy sarflanish tezligida mavjud pul qancha muddat yetishini baholaydi. 300 pul va oyiga 30 sof sarf sharoit o‘zgarmasa o‘n oyni anglatadi."
+    ],
+    "Tick size": [
+      "Minimal narx qadami (tick size)",
+      "Tick size savdo maydonidagi minimal ruxsat etilgan narx qadamidir. Qadam 0,05 bo‘lsa, 10,00 va 10,05 kotirovkalari to‘g‘ri, 10,03 esa noto‘g‘ri bo‘lishi mumkin."
+    ],
+    "Lot size": [
+      "Lot hajmi",
+      "Lot hajmi savdo miqdori yoki ruxsat etilgan miqdor qadamini belgilaydi. 10 birlik lot bozor qoidalariga ko‘ra buyruqlar 10 ga karrali bo‘lishini anglatishi mumkin."
+    ],
+    "Notional value": [
+      "Nominal pozitsiya qiymati",
+      "Nominal qiymat pozitsiyaning asosiy ekspozitsiyasini o‘lchaydi. 50 narxdagi 20 birlik shartnomasi 1 000 nominal qiymatga ega, to‘langan marjaga teng bo‘lishi shart emas."
+    ],
+    "Good-till-cancelled (GTC)": [
+      "Bekor qilinmaguncha amal qiladi (GTC)",
+      "GTC buyruqni bajarilguncha, bekor qilinmaguncha yoki maydon belgilagan muddatgacha faol tutadi. Atama barcha platformada cheksiz amal qilishni kafolatlamaydi."
+    ],
+    "Immediate-or-cancel (IOC)": [
+      "Darhol bajarish yoki bekor qilish (IOC)",
+      "IOC buyruqni mumkin bo‘lgan miqdorda darhol bajaradi va bajarilmagan qoldiqni bekor qiladi. 50 dan faqat 30 bajarilsa, odatiy IOC qoidasida qolgan 20 bekor qilinadi."
+    ],
+    "Fill-or-kill (FOK)": [
+      "To‘liq bajarish yoki bekor qilish (FOK)",
+      "FOK darhol to‘liq bajarish yoki bekor qilishni talab qiladi. 50 lik buyruqda faqat 30 mavjud bo‘lsa, odatiy FOK qoidalariga ko‘ra qisman bajarilmaydi."
+    ],
+    "Mark price": [
+      "Hisoblash narxi (mark price)",
+      "Ayrim derivativ maydonlar amalga oshmagan natijalar yoki likvidatsiya uchun hisoblangan referens narxdan foydalanadi. Maydon metodologiyasiga bog‘liq holda oxirgi savdo narxidan farqlanishi mumkin."
+    ],
+    "Margin call": [
+      "Marjani to‘ldirish talabi (margin call)",
+      "Margin call talab buzilgach qo‘shimcha garov yoki ekspozitsiyani kamaytirishni so‘raydi. Ayrim platformalar javob berishga vaqt bermasdan avtomatik likvidatsiya qiladi."
+    ],
+    "Doji": [
+      "Doji",
+      "Doji ochilish va yopilish narxlari teng yoki juda yaqin bo‘lgan shamdir. Intervaldagi ikkilanish yoki muvozanatni tasvirlaydi, kafolatlangan burilish nuqtasini emas."
+    ],
+    "Hammer candlestick": [
+      "Bolg‘a shaklidagi sham",
+      "Bolg‘a kichik yuqori tana va uzun pastki soyaga ega, ko‘pincha pasayishdan keyin muhokama qilinadi. Davr ichida narxning rad etilishini tasvirlaydi, tiklanish isbotini emas."
+    ],
+    "Engulfing pattern": [
+      "Qamrab oluvchi sham modeli (engulfing)",
+      "Engulfing odatda ikkinchi haqiqiy tana avvalgi tanani teskari yo‘nalishda qoplashini anglatadi. Talqini kontekstga bog‘liq va bashorat aniqligi emas."
+    ],
+    "Momentum": [
+      "Momentum",
+      "Momentum yaqindagi narx harakatining tezligi yoki kuchini tasvirlaydi. Besh davrda 100 dan 110 ga o‘sish shu oddiy narx o‘lchovida 10 momentumga ega."
+    ],
+    "Stochastic oscillator": [
+      "Stoxastik ossillyator",
+      "Stoxastik ossillyator yopilish narxini yaqin davrdagi yuqori-past diapazon bilan taqqoslaydi. 50–100 diapazonda 90 yopilish odatiy formulada xom %K 80 ni beradi."
+    ],
+    "False breakout": [
+      "Soxta yorib o‘tish",
+      "Soxta yorib o‘tish narx darajadan oshib, keyin avvalgi diapazonga qaytganda yuz beradi. 100 dan yuqoriga chiqib, 98 ga qaytish buni ortga qarab tasvirlashi mumkin."
+    ],
+    "Market risk": [
+      "Bozor xavfi",
+      "Bozor xavfi bozor narxlari, stavkalar yoki valyuta kursi o‘zgarishlariga duchorlikdir. 100 turadigan aktivning 80 ga tushishi 20 ehtimoliy bozor zararini ko‘rsatadi."
+    ],
+    "Credit risk": [
+      "Kredit xavfi",
+      "Kredit xavfi qarz oluvchi yoki emitentning kelishilgan majburiyatlarni to‘lamasligi ehtimolidir. Emitentning qaytarish qobiliyati yomonlashsa, obligatsiya qiymatini yo‘qotishi mumkin."
+    ],
+    "Liquidity risk": [
+      "Likvidlik xavfi",
+      "Likvidlik xavfi aktivni oqilona narxda sotish yoki muddati kelgan to‘lovni bajarish qiyinligini qamraydi. Pul kerakligida xaridor topilmasa, 100 ko‘rinma qiymat yordam bermaydi."
+    ],
+    "Operational risk": [
+      "Operatsion xavf",
+      "Operatsion xavf jarayonlar, odamlar, tizimlar yoki tashqi hodisalar muvaffaqiyatsizligidan kelib chiqadi. To‘lov tizimi uzilishi aktivlar narxi barqaror bo‘lsa ham zarar keltirishi mumkin."
+    ],
+    "Concentration risk": [
+      "Konsentratsiya xavfi",
+      "Konsentratsiya xavfi bitta aktiv, emitent yoki umumiy xavf manbaiga haddan tashqari ekspozitsiyadir. Bir sohadagi beshta aktivni saqlash ham sezilarli umumiy xavf qoldirishi mumkin."
+    ],
+    "Scenario analysis": [
+      "Ssenariy tahlili",
+      "Ssenariy tahlili turli faraziy sharoitlardagi natijalarni o‘rganadi. Sotuvning 5%, 15% va 30% pasayishlarini taqqoslash ehtimollarni bashorat qilmasdan sezgirlikni o‘rganishga yordam beradi."
+    ],
+    "Stress testing": [
+      "Stress-test",
+      "Stress-test og‘ir, ammo mumkin bo‘lgan farazlar ostida bardoshlilikni tekshiradi. Katta narx pasayishi va kechikkan to‘lovlarni sinash zaifliklarni ochishi mumkin; har bir kelajak hodisasini qamramaydi."
+    ],
+    "Total token supply": [
+      "Tokenlarning umumiy taklifi",
+      "Umumiy taklif odatda chiqarilgan tokenlardan tan olingan yoqishlarni ayiradi. 1 000 zarb qilinib, 100 yoqilsa, shu ta’rifda umumiy taklif 900; ayrimlari qulflangan qolishi mumkin."
+    ],
+    "Initial coin offering (ICO)": [
+      "Tokenlarning birlamchi taklifi (ICO)",
+      "ICO loyiha uchun resurs to‘plash maqsadida token tarqatadi. Token huquqlari, ma’lumot oshkor qilish, tartibga solish va loyiha muvaffaqiyatsizligi ehtimoli keskin farq qiladi."
+    ],
+    "Utility token": [
+      "Foydalanish tokeni (utility token)",
+      "Utility token odatda xizmat yoki funksiyaga kirish berish uchun yaratiladi. Atamaning o‘zi huquqiy tasnif, qaytarish huquqi yoki narx barqarorligini belgilamaydi."
+    ],
+    "Tokenized asset": [
+      "Tokenlashtirilgan aktiv",
+      "Tokenlashtirish aktiv yoki bog‘liq talabni raqamli tokenlar bilan ifodalaydi. Mulkka bog‘langan token avtomatik huquqiy egalikni bermaydi; hujjatlar va ijro qilinadigan huquqlar muhim."
+    ],
+    "Real-world assets (RWA)": [
+      "Haqiqiy dunyo aktivlari (RWA)",
+      "Kriptoda RWA blokcheyn tizimida ifodalangan yoki foydalanilgan zanjirdan tashqari aktiv yoki talabni anglatadi. Obligatsiyaga bog‘liq token zanjir tashqarisidagi huquqiy va saqlash kelishuvlariga bog‘liq."
+    ],
+    "Digital signature": [
+      "Raqamli imzo",
+      "Kriptografik imzo boshqalarga ochiq kalit yordamida ruxsat va xabar yaxlitligini tekshirish imkonini beradi. Imzolangan tranzaksiyani o‘zgartirish odatda imzoni haqiqiy emas qiladi; xabarni yashirmaydi."
+    ],
+    "Merkle tree": [
+      "Merkle daraxti",
+      "Merkle daraxti xeshlarni ma’lumotlar to‘plamiga kriptografik bog‘langan ildizga birlashtiradi. Kiritilganlik isboti barcha yozuvlarni yuklamasdan kichik xeshlar to‘plami bilan bitta yozuvni tekshirishi mumkin."
+    ],
+    "Chain reorganization": [
+      "Zanjir qayta tashkil etilishi",
+      "Qayta tashkil etish yaqinda qabul qilingan zanjir tarixini konsensus bo‘yicha boshqa haqiqiy tarix bilan almashtiradi. Avval kiritilgan tranzaksiyalar kutishga qaytishi yoki boshqa joyga kiritilishi mumkin."
+    ],
+    "Account abstraction": [
+      "Hisob abstraksiyasi",
+      "Hisob abstraksiyasi faqat bitta kalitga tayanish o‘rniga tranzaksiyani dasturlanadigan tasdiqlashga imkon beradi. Aqlli hisob bir nechta tasdiq talab qilishi yoki kod asosida tiklanishni qo‘llashi mumkin."
+    ],
+    "Maximal extractable value (MEV)": [
+      "Maksimal ajratib olinadigan qiymat (MEV)",
+      "MEV tranzaksiyalarni blokka kiritish va tartiblash tanlovlaridan olinishi mumkin bo‘lgan qiymatdir. Bunday rag‘batlar foydalanuvchi bajarish xarajatlari va tarmoq dizayniga ta’sir qilishi mumkin."
+    ],
+    "EVM": [
+      "Ethereum virtual mashinasi (EVM)",
+      "EVM Ethereum aqlli shartnomalari bayt-kodining ijro muhitidir. Tugunlar holat o‘zgarishlarida kelisha olish uchun operatsiyalarni umumiy qoidalar bo‘yicha bajaradi."
+    ],
+    "Liquidity mining": [
+      "Likvidlik mayningi",
+      "Likvidlik mayningi mos likvidlik ta’minotini rag‘batlar, ko‘pincha tokenlar bilan mukofotlaydi. Mukofot qiymati tushishi va asosiy pozitsiya zararini qoplamasligi mumkin."
+    ],
+    "Health factor": [
+      "Pozitsiya salomatlik koeffitsiyenti",
+      "Ba’zi kredit protokollari salomatlik koeffitsiyentini moslashtirilgan garov va qarzdan hisoblaydi. Protokolning likvidatsiya chegarasiga yaqin qiymat zaiflikni bildiradi; formulalar farqlanadi."
+    ],
+    "Price impact": [
+      "Narxga ta’sir",
+      "Narxga ta’sir bitimning o‘z hajmi sabab mavjud kotirovka o‘zgarishidir. Sayoz havzada katta almashinuv tashqi bitimlarsiz ham yomonroq o‘rtacha narx berishi mumkin."
+    ],
+    "Protocol treasury": [
+      "Protokol g‘aznasi",
+      "Protokol g‘aznasi rivojlantirish yoki rag‘bat kabi tasdiqlangan maqsadlar uchun resurslarni saqlaydi. Uning aktivlari token egalariga taqsimlanishi shart emas."
+    ],
+    "Social engineering": [
+      "Ijtimoiy muhandislik",
+      "Ijtimoiy muhandislik odamlarni ma’lumot oshkor qilish yoki harakatga ruxsat berishga manipulyatsiya qiladi. Go‘yoki shoshilinch yordam so‘rovi odatiy tekshiruvni chetlab o‘tish uchun yaratilgan bo‘lishi mumkin."
+    ],
+    "Address poisoning": [
+      "Manzilni zaharlash",
+      "Manzilni zaharlash chalg‘ituvchi manzilni tranzaksiya tarixida ko‘rsatishga urinishdir. To‘liq manzilni mustaqil tekshirilgan manzil bilan taqqoslash xato o‘tkazmalardan saqlanishga yordam beradi."
+    ],
+    "Recovery scam": [
+      "Tiklash firibgarligi",
+      "Tiklash firibgarligi yo‘qolgan aktivlarni haq yoki maxfiy ma’lumot evaziga qaytarishni va’da qiladi. Kafolatlangan tiklash da’vosi qobiliyatning isboti emas; hamyon sirlarini oshkor qilmang."
+    ],
+    "Loss aversion": [
+      "Zarardan qochish moyilligi",
+      "Zarardan qochish moyilligi teng foydaga qaraganda zararni kuchliroq sezishni anglatadi. 10 yo‘qotish 10 yutishdan ko‘ra og‘irroq tuyulishi va qarorlarga ta’sir qilishi mumkin."
+    ],
+    "Confirmation bias": [
+      "Tasdiqlash tarafkashligi",
+      "Tasdiqlash tarafkashligi mavjud e’tiqodni qo‘llovchi ma’lumotga ustunlik beradi. Kishi egalik qilayotgan aktiv haqida ijobiy prognozni sezib, ishonchli qarshi dalilga e’tibor bermasligi mumkin."
+    ],
+    "Sunk cost fallacy": [
+      "Qaytarilmas xarajatlar xatosi",
+      "Qaytarilmas xarajatlar xatosi o‘tgan qaytarib bo‘lmaydigan sarflarni davom etish sababi deb biladi. Sarflangan pulni shunchaki yana mablag‘ ajratish bilan qaytarib bo‘lmaydi; kelajak xarajatlari va manfaatlari alohida."
+    ]
+  }
+}
