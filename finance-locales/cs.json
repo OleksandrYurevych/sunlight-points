@@ -1,0 +1,1510 @@
+{
+  "version": 1,
+  "locale": "cs",
+  "entries": {
+    "Budget": [
+      "Rozpočet",
+      "Rozpočet plánuje příjmy a výdaje za určité období. Při příjmu 1 000 a výdajích 800 zbývá 200 k rozdělení."
+    ],
+    "Savings": [
+      "Úspory",
+      "Úspory představují prostředky odložené na budoucí potřeby. Odkládáním 50 měsíčně po dobu 12 měsíců vznikne 600 před započtením úroků."
+    ],
+    "Inflation": [
+      "Inflace",
+      "Inflace je trvalý růst celkové cenové hladiny, který snižuje kupní sílu. Pokud koš zboží stojí 100 a později 110, jeho cena vzrostla o 10 %."
+    ],
+    "Liquidity": [
+      "Likvidita",
+      "Likvidita je schopnost rychle obchodovat bez výrazného pohybu ceny. Trh s mnoha kupujícími poblíž aktuální ceny je likvidnější než trh s jedinou vzdálenou poptávkou."
+    ],
+    "Interest": [
+      "Úrok",
+      "Úrok je cena za vypůjčení kapitálu nebo odměna za jeho poskytnutí. Při jednoduchém ročním úroku 5 % přinese nebo stojí 1 000 za rok 50 před poplatky."
+    ],
+    "Diversification": [
+      "Diverzifikace",
+      "Diverzifikace rozkládá expozici mezi různé zdroje rizika. Držení tří aktiv s odlišnou reakcí na události může snížit koncentraci, ale nevyloučí ztráty."
+    ],
+    "Risk": [
+      "Riziko",
+      "Riziko je nejistota výsledku, včetně ztráty, zpožděného přístupu či selhání. Aktivum s možným poklesem o 20 % má riziko ztráty, i když může růst."
+    ],
+    "Cash flow": [
+      "Peněžní tok",
+      "Peněžní tok měří skutečně přijaté a vydané peníze. Podnik, který tento týden přijme 300 a zaplatí 400, má čistý peněžní tok −100, i pokud účetně vykázal zisk."
+    ],
+    "Asset": [
+      "Aktivum",
+      "Aktivum je ovládaný nebo vlastněný zdroj schopný přinést ekonomický užitek. Hotovost, vybavení či finanční pohledávka mohou být aktivy; jejich hodnota se může měnit."
+    ],
+    "Liability": [
+      "Závazek",
+      "Závazek je existující povinnost převést zdroje. Zůstatek půjčky 500 je závazkem i tehdy, když je splatná až příští rok."
+    ],
+    "Order": [
+      "Obchodní příkaz",
+      "Příkaz dává trhu pokyn k nákupu nebo prodeji za stanovených podmínek. Nabídka 100 jednotek za 50 jednotek jiného aktiva je příkaz, nikoli nutně uskutečněný obchod."
+    ],
+    "Limit order": [
+      "Limitní příkaz",
+      "Nákupní limit určuje nejvyšší cenu, prodejní limit nejnižší. Nákupní limit 10 dovoluje nákup za 10 nebo méně, ale nemusí se vyplnit. Automatické párování SunPoint Center používá přesnou cenu a množství."
+    ],
+    "Order book": [
+      "Kniha objednávek",
+      "Kniha objednávek zobrazuje nevyřízené poptávky a nabídky v různých cenách a množstvích. Poptávka po 10 jednotkách za 5 nedokazuje, že obchod za 5 už proběhl."
+    ],
+    "Trading pair": [
+      "Obchodní pár",
+      "Pár vyjadřuje cenu jednoho aktiva v jiném. U A/B za 2 stojí jedno A dvě B. SP a MV jsou příklady virtuálních aktiv projektu."
+    ],
+    "Trading volume": [
+      "Objem obchodů",
+      "Objem měří uskutečněné obchody za období, v jednotkách nebo v kótované hodnotě. Obchody o 10 a 15 jednotkách tvoří objem 25 jednotek; otevřené příkazy se nepočítají."
+    ],
+    "Candlestick": [
+      "Svíčka",
+      "Svíčka shrnuje otevírací, nejvyšší, nejnižší a zavírací cenu za interval. Při O=10, H=14, L=9, C=12 je tělo mezi 10–12 a knoty sahají k 9 a 14."
+    ],
+    "Spread": [
+      "Spread",
+      "Spread je rozdíl mezi nejlepší prodejní a nejlepší nákupní cenou. Nabízejí-li kupující 98 a prodejci požadují 100, spread je 2; jde o nepřímý náklad obchodu, nikoli poplatek."
+    ],
+    "Reserved assets": [
+      "Rezervovaná aktiva",
+      "Aktiva rezervovaná pro otevřený příkaz nelze znovu utratit. Má-li zůstatek 100 rezervovaných 30, je do provedení či uvolnění dostupných pouze 70."
+    ],
+    "Volatility": [
+      "Volatilita",
+      "Volatilita popisuje velikost cenových změn, nikoli jejich směr. Cena pohybující se ze 100 na 120 a pak na 90 je proměnlivější než cena setrvávající poblíž 100."
+    ],
+    "Commission": [
+      "Provize",
+      "Provize je výslovný poplatek za službu nebo obchod. Při poplatku 2 % ze 100 činí poplatek 2; skutečné poplatky závisí na příslušných pravidlech."
+    ],
+    "Income": [
+      "Příjem",
+      "Příjem je hodnota získaná za určité období. Mzda 800 a 100 za práci na volné noze znamenají příjem 900 před srážkami."
+    ],
+    "Expense": [
+      "Výdaj",
+      "Výdaj je náklad vynaložený na uspokojení potřeby nebo provoz podniku. Nájem 300 a jídlo 200 představují dohromady 500 výdajů."
+    ],
+    "Profit": [
+      "Zisk",
+      "Zisk je výnos snížený o příslušné náklady za období. Příjem 500 minus náklady 350 znamená zisk 150 před nezapočtenými daněmi."
+    ],
+    "Loss": [
+      "Ztráta",
+      "Ztráta vzniká, když náklady převýší příjmy nebo se aktivum prodá pod pořizovací cenou. Nákup za 100 a prodej za 80 přinese ztrátu 20 před poplatky."
+    ],
+    "Net worth": [
+      "Čisté jmění",
+      "Čisté jmění se rovná aktivům minus závazky. Aktiva 5 000 a dluhy 2 000 dávají čisté jmění 3 000."
+    ],
+    "Principal": [
+      "Jistina",
+      "Jistina je původní nebo nesplacená částka bez úroků. U půjčky 1 000 s úrokem 50 je počáteční jistina 1 000."
+    ],
+    "Compound interest": [
+      "Složené úročení",
+      "Při složeném úročení se výnosy počítají z jistiny i nahromaděných výnosů. Při stálých 10 % ročně se 100 změní na 110 a za dva roky na 121, bez poplatků."
+    ],
+    "Purchasing power": [
+      "Kupní síla",
+      "Kupní síla vyjadřuje, co lze za částku koupit. Zdraží-li chléb ze 2 na 2,5, za stejných 10 koupíte čtyři bochníky místo pěti."
+    ],
+    "Deflation": [
+      "Deflace",
+      "Deflace je trvalý pokles celkové cenové hladiny. Plošný pokles cen o 2 % se liší od slevy na jednom výrobku; reálná tíha dluhů může růst."
+    ],
+    "Emergency fund": [
+      "Nouzová rezerva",
+      "Nouzová rezerva jsou dostupné úspory pro neočekávané výdaje nebo ztrátu příjmu. Náhlá oprava za 300 ukazuje, proč záleží na likviditě."
+    ],
+    "Debt": [
+      "Dluh",
+      "Dluh je vypůjčená hodnota dlužná jiné straně za dohodnutých podmínek. Půjčka 1 000 s pěti splátkami po 220 stojí o 100 více než jistina."
+    ],
+    "Collateral": [
+      "Zajištění",
+      "Zajištění kryje závazek a může být podle smlouvy převzato či prodáno při nesplacení. Půjčka zajištěná aktivem v hodnotě 200 může toto aktivum ohrozit."
+    ],
+    "Exchange rate": [
+      "Směnný kurz",
+      "Směnný kurz vyjadřuje cenu jedné měny v jiné. Při kurzu 2 B za A se 10 A převede na 20 B před spreadem a poplatky."
+    ],
+    "Real return": [
+      "Reálný výnos",
+      "Reálný výnos upravuje nominální výnos o inflaci. Nominální růst 10 % při inflaci 5 % je reálně přibližně 4,76 %: 1,10/1,05−1."
+    ],
+    "ROI": [
+      "Návratnost investice (ROI)",
+      "ROI porovnává čistý zisk s počátečním nákladem. Náklad 100 a čistý výtěžek 120 znamenají ROI 20 %; samy o sobě nezohledňují čas."
+    ],
+    "Portfolio": [
+      "Portfolio",
+      "Portfolio je soubor držených aktiv. Pokud držby 60 a 40 dávají celkem 100, jejich počáteční váhy jsou 60 % a 40 %."
+    ],
+    "Drawdown": [
+      "Pokles od maxima (drawdown)",
+      "Drawdown měří pokles od předchozího vrcholu. Portfolio klesající z 1 000 na 750 má drawdown 25 %; návrat na 1 000 pak vyžaduje růst o 33,3 %."
+    ],
+    "Position size": [
+      "Velikost pozice",
+      "Velikost pozice udává expozici v obchodě. U 100 jednotek koupených za 2 je nominální expozice 200; liší se od potenciální ztráty."
+    ],
+    "Risk/reward ratio": [
+      "Poměr rizika a výnosu",
+      "Poměr porovnává plánovanou ztrátu s možným ziskem. Riskování 10 pro možný zisk 20 je 1:2; nic nevypovídá o pravděpodobnosti úspěchu."
+    ],
+    "Bid": [
+      "Nákupní nabídka (bid)",
+      "Bid je cena nabízená kupujícím. Aktivní poptávky za 9 a 10 znamenají nejlepší nákupní cenu 10."
+    ],
+    "Ask": [
+      "Prodejní nabídka (ask)",
+      "Ask je cena požadovaná prodávajícím. Aktivní nabídky za 11 a 12 znamenají nejlepší prodejní cenu 11."
+    ],
+    "Market order": [
+      "Tržní příkaz",
+      "Tržní příkaz usiluje o okamžité provedení proti dostupným příkazům, nezaručuje však cenu. Velký příkaz se může vyplnit na několika cenových úrovních."
+    ],
+    "Stop order": [
+      "Stop příkaz",
+      "Stop příkaz se aktivuje při dosažení spouštěcí ceny podle pravidel platformy. Stop-market příkaz s hranicí 90 se může při rychlém poklesu provést pod 90."
+    ],
+    "Stop-limit order": [
+      "Stop-limit příkaz",
+      "Spouštěcí cena aktivuje limitní, nikoli tržní příkaz. Prodejní stop 90 s limitem 88 se může nevyplnit, pokud cena skočí na 85."
+    ],
+    "Fill": [
+      "Vyplnění příkazu",
+      "Vyplnění je provedená část příkazu. Pokud se zobchoduje 30 ze 100 jednotek, příkaz má částečné vyplnění 30 a zbývá 70, je-li částečné provedení podporováno."
+    ],
+    "Maker": [
+      "Maker",
+      "Maker přidává čekající příkaz do knihy objednávek. Nákupní limit pod nejlepší prodejní cenou často přidává likviditu místo okamžitého obchodu."
+    ],
+    "Taker": [
+      "Taker",
+      "Taker obchoduje proti existujícímu příkazu a spotřebovává dostupnou likviditu. Typickým příkladem je tržní nákup spárovaný s existujícím prodejním příkazem."
+    ],
+    "Slippage": [
+      "Skluz ceny (slippage)",
+      "Skluz je rozdíl mezi očekávanou a skutečnou cenou provedení. Očekáváte-li cenu 10, ale zaplatíte 10,2, nepříznivý skluz je 0,2 na jednotku."
+    ],
+    "Market depth": [
+      "Hloubka trhu",
+      "Hloubka udává množství nabízené na různých cenových hladinách. Je-li dostupných jen 5 jednotek za 10 a 20 za 11, nákup 10 může dosáhnout druhé hladiny."
+    ],
+    "Spot market": [
+      "Spotový trh",
+      "Na spotovém trhu se obchodují aktiva s dodáním podle běžných pravidel vypořádání platformy. Nákup mince na spotu se liší od nákupu kontraktu sledujícího její cenu."
+    ],
+    "Futures": [
+      "Futures",
+      "Futures kontrakt stanovuje expozici vůči aktivu pro budoucí vypořádání za standardizovaných podmínek. Jeho hodnota se může měnit bez vlastnictví podkladového aktiva."
+    ],
+    "Perpetual contract": [
+      "Perpetuální kontrakt",
+      "Perpetuální derivát zpravidla nemá pevnou splatnost. Platby financování a pravidla marže ovlivňují jeho náklady a pozice mohou být zlikvidovány."
+    ],
+    "Leverage": [
+      "Finanční páka",
+      "Páka zvětšuje expozici vzhledem ke kapitálu. Při marži 100 a páce 5× činí expozice 500; nepříznivý pohyb o 10 % odpovídá 50 před dalšími náklady."
+    ],
+    "Margin": [
+      "Marže",
+      "Marže je zajištění potřebné pro pákovou expozici. Počáteční a udržovací požadavky se liší; pokles pod udržovací hodnotu může spustit likvidaci."
+    ],
+    "Liquidation": [
+      "Likvidace",
+      "Likvidace je nucené snížení nebo uzavření pozice podle pravidel zajištění. Páková pozice se může uzavřít před rozhodnutím jejího vlastníka; poplatky a cenové mezery mohou ztráty zhoršit."
+    ],
+    "Long position": [
+      "Dlouhá pozice",
+      "Dlouhá pozice obvykle získává při růstu ceny aktiva a ztrácí při poklesu. Nákup za 10 a prodej za 12 přináší 2 na jednotku před náklady."
+    ],
+    "Short position": [
+      "Krátká pozice",
+      "Krátká pozice obvykle získává při poklesu ceny a ztrácí při růstu. Prodej vypůjčených aktiv za 10 a zpětný nákup za 8 přináší 2 před náklady; ztráty mohou být značné."
+    ],
+    "Funding rate": [
+      "Sazba financování",
+      "Financování je pravidelná platba mezi stranami mnoha perpetuálních trhů. Znaménko a výpočet určují, kdo platí; sazba se může opakovaně měnit."
+    ],
+    "OHLC": [
+      "OHLC",
+      "OHLC označuje otevírací, nejvyšší, nejnižší a zavírací cenu. Hodnoty 10, 13, 8, 11 shrnují období, ale neukazují pořadí cen v jeho průběhu."
+    ],
+    "Timeframe": [
+      "Časový rámec",
+      "Časový rámec je interval zobrazený jednou svíčkou grafu. Čtyři 15minutové svíčky pokrývají hodinu, jediná hodinová svíčka však skrývá jejich vnitřní proměnlivost."
+    ],
+    "Trend": [
+      "Trend",
+      "Trend je trvalejší směr cen ve sledovaném období. Vyšší maxima a vyšší minima mohou charakterizovat rostoucí trend, nikoli zaručit pokračování."
+    ],
+    "Support": [
+      "Podpora",
+      "Podpora je oblast, kde nákupy dříve zpomalily pokles. Několik odrazů kolem 90 může označovat podporu, ale tato hladina se může prolomit."
+    ],
+    "Resistance": [
+      "Rezistence",
+      "Rezistence je oblast, kde prodeje dříve zpomalovaly růst. Odmítnutí ceny kolem 110 může naznačit rezistenci, aniž předpovídá budoucí ceny."
+    ],
+    "Moving average (MA)": [
+      "Klouzavý průměr (MA)",
+      "Jednoduchý klouzavý průměr vyhlazuje pevný počet posledních pozorování. Ceny 10, 12, 14 mají tříperiodový průměr 12; vůči ceně se opožďuje."
+    ],
+    "EMA": [
+      "EMA",
+      "EMA dává nedávným cenám vyšší váhu než starším. Reaguje rychleji než stejně dlouhý jednoduchý průměr, ale může také poskytovat zavádějící signály."
+    ],
+    "RSI": [
+      "RSI",
+      "RSI je oscilátor momenta porovnávající nedávné zisky a ztráty na škále 0–100. Hodnota nad 70 může ukazovat silné nedávné zisky, nikoli automatický prodejní signál."
+    ],
+    "MACD": [
+      "MACD",
+      "MACD obvykle odečítá pomalejší EMA od rychlejší EMA a porovnává výsledek se signální linií. Popisuje momentum trendu; překřížení linií není zaručená předpověď."
+    ],
+    "Bull market": [
+      "Býčí trh",
+      "Býčí trh je široce rostoucí trh po delší dobu. Jeden kladný den k jeho určení nestačí."
+    ],
+    "Bear market": [
+      "Medvědí trh",
+      "Medvědí trh představuje trvalejší plošný pokles. Mohou v něm nastat dočasná oživení, aniž skončí delší pokles."
+    ],
+    "Consolidation": [
+      "Konsolidace",
+      "Konsolidace popisuje období poměrně úzkého pohybu cen po trendech nebo mezi nimi. Ceny oscilující mezi 95 a 105 mohou ilustrovat cenové pásmo."
+    ],
+    "ATH / ATL": [
+      "ATH / ATL",
+      "ATH a ATL jsou nejvyšší a nejnižší zaznamenané ceny v určité historii. Závisí na platformě a rozsahu dat a mohou být překonány."
+    ],
+    "Blockchain": [
+      "Blockchain",
+      "Blockchain ukládá seřazené záznamy do propojených bloků ověřovaných pravidly sítě. Změna starého záznamu obvykle vyžaduje překonání bezpečnostních předpokladů sítě; nejde o magickou neměnnost."
+    ],
+    "Cryptocurrency": [
+      "Kryptoměna",
+      "Kryptoměna je digitální aktivum, jehož převody využívají kryptografické ověření a účetní knihu sítě. Její tržní hodnota může kolísat a nejde o bankovní vklad."
+    ],
+    "Bitcoin (BTC)": [
+      "Bitcoin (BTC)",
+      "Bitcoin je síť peer-to-peer s nativním aktivem BTC, využívající proof of work. Transakce se zapisují do jeho blockchainu; vlastnictví a cena jsou oddělené otázky."
+    ],
+    "Ethereum (ETH)": [
+      "Ethereum (ETH)",
+      "Ethereum je programovatelný blockchain, který používá ETH pro síťové poplatky a zabezpečení pomocí proof of stake. Aplikace mohou spouštět chytré kontrakty, nejen převádět zůstatky."
+    ],
+    "Coin": [
+      "Mince (coin)",
+      "Mince obvykle představuje nativní aktivum blockchainu, například BTC na Bitcoinu nebo ETH na Ethereu. Nativní mince mohou sloužit k úhradě síťových poplatků."
+    ],
+    "Token": [
+      "Token",
+      "Blockchainový token zpravidla představuje práva nebo zůstatky spravované kontraktem či protokolem v existující síti. Nemusí mít vlastní blockchain ani tržní hodnotu."
+    ],
+    "Altcoin": [
+      "Altcoin",
+      "Altcoin je neformální označení kryptoměn jiných než Bitcoin, jehož použití se liší. Samo označení nevypovídá nic o kvalitě ani riziku."
+    ],
+    "Stablecoin": [
+      "Stablecoin",
+      "Stablecoin se snaží sledovat referenční hodnotu, často fiat měnu. Vazbu mohou podporovat rezervy, zajištění či algoritmy, token ji však může ztratit."
+    ],
+    "Depeg": [
+      "Ztráta cenové vazby (depeg)",
+      "Depeg nastává, když se aktivum odchýlí od cílové ceny. Token navázaný na dolar obchodovaný za 0,85 dolaru ilustruje odchylku 15 % pod cílem."
+    ],
+    "Tokenomics": [
+      "Tokenomika",
+      "Tokenomika popisuje nabídku, rozdělení, harmonogram uvolňování a ekonomické pobídky tokenového systému. Velké plánované odemčení může zvýšit nabídku v oběhu, aniž zaručí pokles ceny."
+    ],
+    "Market capitalization": [
+      "Tržní kapitalizace",
+      "Tržní kapitalizace se běžně rovná nabídce v oběhu krát aktuální cena. Milion jednotek za 2 dává 2 miliony; nejde o skutečně investované ani k výběru dostupné peníze."
+    ],
+    "Circulating supply": [
+      "Nabídka v oběhu",
+      "Nabídka v oběhu odhaduje veřejně dostupné jednotky podle metodiky poskytovatele dat. Existuje-li 1 000 tokenů, ale 400 je vyloučeno jako uzamčené, nabídka v oběhu může být 600."
+    ],
+    "Maximum supply": [
+      "Maximální nabídka",
+      "Maximální nabídka je horní hranice emise podle pravidel protokolu, pokud existuje. Limit 1 000 neznamená, že všech 1 000 bylo již vydáno."
+    ],
+    "FDV": [
+      "Plně zředěná valuace (FDV)",
+      "FDV odhaduje ocenění pomocí širšího měřítka nabídky, často maximální nabídky, krát aktuální cena. Limit 1 000 při ceně 2 dává 2 000 podle definice poskytovatele dat."
+    ],
+    "Minting": [
+      "Ražba tokenů (minting)",
+      "Ražba vytváří nové jednotky podle pravidel tokenu nebo protokolu. Vydání 100 nových tokenů zvýší celkovou nabídku o 100, pokud to nevyrovnají jiné změny."
+    ],
+    "Token burn": [
+      "Spalování tokenů",
+      "Spalování odstraňuje tokeny z použitelné nabídky podle pravidel protokolu. Spálení 100 z 1 000 ponechá 900 použitelných, pokud se nic jiného nezmění; cena nemusí růst."
+    ],
+    "Vesting": [
+      "Postupné uvolňování (vesting)",
+      "Vesting zpřístupňuje přidělené tokeny podle podmínek nebo harmonogramu. Příděl 120 uvolňovaný měsíčně ve 12 stejných měsících dává 10 za měsíc."
+    ],
+    "Halving": [
+      "Půlení odměny (halving)",
+      "Halving snižuje stanovenou emisní odměnu protokolu na polovinu. Pokles odměny ze 6 na 3 snižuje tuto složku emise, nikoli existující zůstatky."
+    ],
+    "Hash": [
+      "Hash",
+      "Hash je otisk pevné délky vypočítaný z dat hashovací funkcí. Malá změna vstupu obvykle otisk výrazně změní; hashování není šifrování."
+    ],
+    "Block": [
+      "Blok",
+      "Blok seskupuje záznamy a metadata podle pravidel blockchainu. Zpravidla odkazuje na předchozí blok; sítě se liší způsobem přijímání bloků."
+    ],
+    "Node": [
+      "Uzel",
+      "Uzel je software nebo zařízení účastnící se sítě. Některé uzly samostatně ověřují záznamy, jiné obsluhují lehké klienty nebo předávají data."
+    ],
+    "Consensus": [
+      "Konsensus",
+      "Konsensus zahrnuje pravidla a mechanismy, které účastníkům umožňují dohodnout se na platném stavu účetní knihy. Protokoly používají odlišné způsoby řešení konkurenčních historií."
+    ],
+    "Proof of Work (PoW)": [
+      "Proof of Work (PoW)",
+      "PoW využívá výpočetní práci, aby bylo navrhování konkurenčních historií bloků nákladné. Těžaři Bitcoinu hledají platné hashe, uzly výsledky ověřují."
+    ],
+    "Proof of Stake (PoS)": [
+      "Proof of Stake (PoS)",
+      "PoS používá vložený kapitál a pobídky protokolu pro výběr nebo postih validátorů. Pravidla se liší a nepoctivé chování může vést k sankcím."
+    ],
+    "Mining": [
+      "Těžba",
+      "Těžba v PoW zahrnuje soutěž o vytvoření platných bloků pomocí výpočtů. Ekonomický výsledek určují odměny, náklady na hardware a energii; zisk není zaručen."
+    ],
+    "Validator": [
+      "Validátor",
+      "Validátor se účastní ověřování nebo navrhování bloků podle pravidel konsensu. V mnoha systémech PoS musí vložit aktiva a splnit požadavky na dostupnost."
+    ],
+    "Transaction ID (TxID)": [
+      "Identifikátor transakce (TxID)",
+      "ID transakce identifikuje síťovou transakci a pomáhá zjistit její stav v průzkumníku. Samotné ID nedokazuje úspěšné provedení."
+    ],
+    "Confirmation": [
+      "Potvrzení",
+      "Potvrzení označuje zahrnutí transakce nebo další bloky podle pravidel sítě. Více potvrzení často snižuje riziko zvrácení, pravidla přijetí se však liší."
+    ],
+    "Finality": [
+      "Finalita",
+      "Finalita vyjadřuje, jak pevně síť považuje transakci za vypořádanou. Některé protokoly mají pravděpodobnostní finalitu, jiné explicitní finalizaci za daných předpokladů."
+    ],
+    "Mempool": [
+      "Mempool",
+      "Mempool je soubor čekajících transakcí uzlu, které ještě nebyly zahrnuty do bloku. Jednotlivé uzly mohou mít různé soubory čekajících transakcí a jejich zahrnutí není zaručeno."
+    ],
+    "Gas": [
+      "Gas",
+      "Gas měří využití výpočetních prostředků v sítích, jako je Ethereum. Spotřebovaný gas krát efektivní cena gasu určuje jednu část poplatku; složitější operace často vyžadují více gasu."
+    ],
+    "Smart contract": [
+      "Chytrý kontrakt",
+      "Chytrý kontrakt je kód spouštěný sítí, který mění její stav podle stanovených pravidel. Kontrakt úschovy může uvolnit prostředky po splnění naprogramovaných podmínek, ale možné jsou chyby kódu či nesprávné vstupy."
+    ],
+    "Layer 1": [
+      "Vrstva 1 (L1)",
+      "Vrstva 1 je základní blockchain, jehož vlastní konsensus vypořádává transakce. Příklady jsou Bitcoin a Ethereum; jejich zabezpečení a kapacita se liší."
+    ],
+    "Layer 2": [
+      "Vrstva 2 (L2)",
+      "Systémy vrstvy 2 zpracovávají aktivitu mimo základní výkonnou vrstvu a využívají L1 pro některé aspekty vypořádání nebo bezpečnosti. Návrhy se liší podmínkami výběru a důvěryhodnostními předpoklady."
+    ],
+    "Fork": [
+      "Fork",
+      "Fork je rozvětvení historie blockchainu nebo pravidel protokolu. Hard fork může vytvořit nekompatibilní pravidla; ne vždy vytvoří samostatnou trvalou měnu."
+    ],
+    "Bridge": [
+      "Most (bridge)",
+      "Most přenáší zprávy nebo reprezentace aktiv mezi sítěmi. Může uzamknout aktiva v jedné síti a vydat jejich reprezentace v jiné; selhání mohou způsobit ztráty."
+    ],
+    "Oracle": [
+      "Orákulum",
+      "Orákulum dodává blockchainové aplikaci údaje, například externí cenu. Pokud úvěrový kontrakt dostane chybnou cenu, jeho rozhodnutí mohou být rovněž chybná."
+    ],
+    "DeFi": [
+      "Decentralizované finance (DeFi)",
+      "DeFi označuje finanční aplikace založené na blockchainových protokolech, často dostupné přímo prostřednictvím peněženek. Nadále existují rizika kódu, správy, likvidity a orákul."
+    ],
+    "CEX": [
+      "Centralizovaná burza (CEX)",
+      "CEX je burza provozovaná centrální organizací, která často drží aktiva klientů. Zůstatky účtů mohou být interními záznamy, nikoli přímými držbami na blockchainu."
+    ],
+    "DEX": [
+      "Decentralizovaná burza (DEX)",
+      "DEX provádí směny prostřednictvím blockchainových protokolů, běžně s použitím uživatelských peněženek. Některé používají fondy likvidity, jiné knihy objednávek; rizika chytrých kontraktů přetrvávají."
+    ],
+    "AMM": [
+      "Automatizovaný tvůrce trhu (AMM)",
+      "AMM používá pravidlo pro stanovení směnných cen z aktiv ve fondu. Běžný model používá x×y=k; nákup jednoho aktiva mění poměr a tím kotovanou cenu."
+    ],
+    "Liquidity pool": [
+      "Fond likvidity",
+      "Fond drží aktiva dostupná ke směnám v protokolu nebo jiným operacím. Jeho velikost a složení aktiv ovlivňují kotace, poplatky a expozici poskytovatelů."
+    ],
+    "Liquidity provider (LP)": [
+      "Poskytovatel likvidity (LP)",
+      "LP vkládá aktiva do trhu nebo fondu podle jeho pravidel. Mohou mu plynout poplatky, ale změny cen aktiv a selhání kontraktů mohou vést ke ztrátám."
+    ],
+    "Impermanent loss": [
+      "Nestálá ztráta (impermanent loss)",
+      "Nestálá ztráta porovnává pozici poskytovatele AMM s pouhým držením vložených aktiv po změně jejich relativních cen. Poplatky ji mohou vyrovnat, výběr však může rozdíl realizovat."
+    ],
+    "Staking": [
+      "Staking",
+      "Staking v protokolu váže aktiva na podporu konsensu sítě a může přinášet odměny. Uzamčení, sankce a cenové ztráty mohou odměny převýšit; produkty burz mohou fungovat jinak."
+    ],
+    "Yield farming": [
+      "Farmaření výnosů",
+      "Yield farming využívá pozice v DeFi k získávání poplatků, úroků nebo motivačních tokenů. Uváděné výnosy se mohou rychle měnit a nejsou zaručeným ziskem."
+    ],
+    "APR": [
+      "Roční procentní sazba (APR)",
+      "APR v jednoduchém příkladu převádí sazbu na roční bez předpokladu reinvestice. Při jednoduchém ročním úroku 12 % přinese 100 za rok 12 před poplatky; informace o úvěru mohou poplatky zahrnovat."
+    ],
+    "APY": [
+      "Roční procentní výnos (APY)",
+      "APY vyjadřuje roční růst se složeným úročením za daných předpokladů. Stálé 1 % měsíčně při reinvestici dává přibližně 12,68 % ročně; skutečné výsledky se mohou lišit."
+    ],
+    "TVL": [
+      "Celková uzamčená hodnota (TVL)",
+      "TVL odhaduje aktuální hodnotu aktiv vložených v protokolu. TVL může vzrůst pouze kvůli růstu cen tokenů; metody započítávání se liší."
+    ],
+    "DAO": [
+      "Decentralizovaná autonomní organizace (DAO)",
+      "DAO koordinuje rozhodování pomocí dohodnutých mechanismů správy, často kontraktů a hlasování. Hlasovací moc může být koncentrovaná; míra decentralizace se liší podle návrhu."
+    ],
+    "NFT": [
+      "Nezaměnitelný token (NFT)",
+      "NFT je token rozlišený identifikátorem místo zaměnitelných jednotek. Vlastnictví NFT spojeného s uměním automaticky nezakládá autorská práva."
+    ],
+    "Wallet": [
+      "Kryptopeněženka",
+      "Peněženka spravuje přihlašovací údaje nebo rozhraní k autorizaci transakcí. Aktiva jsou zaznamenána v účetní knize sítě, nejsou fyzicky uložena v aplikaci peněženky."
+    ],
+    "Public address": [
+      "Veřejná adresa",
+      "Adresa identifikuje cíl nebo účet v síti. Adresa kompatibilní s jedním blockchainem nemusí být bezpečná pro jiný; ověřte síť i příjemce."
+    ],
+    "Private key": [
+      "Soukromý klíč",
+      "Soukromý klíč autorizuje podpisy ovládající aktiva nebo účty. Kdokoli jej získá, může získat kontrolu; nesmí být sdílen s podporou ani zadán na neznámých stránkách."
+    ],
+    "Seed phrase": [
+      "Obnovovací fráze (seed phrase)",
+      "Obnovovací fráze může podle pravidel odvození obnovit klíče peněženky. Kdokoli ji má, může peněženku obnovit; nikdy ji neprozrazujte ve zprávách, snímcích obrazovky ani videolekcích."
+    ],
+    "Custodial wallet": [
+      "Spravovaná peněženka",
+      "Správce ovládá klíče nebo přístup k aktivům jménem uživatele. Obnovení účtu může být jednodušší, ale přístup závisí na solventnosti a pravidlech poskytovatele."
+    ],
+    "Self-custody": [
+      "Vlastní správa (self-custody)",
+      "Vlastní správa znamená, že podpisové údaje ovládá uživatel. Ztráta obnovovacích údajů nebo podepsání škodlivé transakce může trvale zamezit přístupu k aktivům."
+    ],
+    "Hot wallet": [
+      "Online peněženka (hot wallet)",
+      "Hot wallet používá podpisové údaje v prostředí připojeném k internetu. Může být pohodlná, je však vystavena malwaru a phishingu."
+    ],
+    "Cold wallet": [
+      "Offline peněženka (cold wallet)",
+      "Offline úložiště uchovává podpisové údaje mimo internet. Snižuje některá online rizika, ale fyzická ztráta, špatné zálohy a škodlivá schválení zůstávají možná."
+    ],
+    "2FA": [
+      "Dvoufaktorové ověření (2FA)",
+      "2FA vyžaduje dva odlišné ověřovací faktory, například heslo a hardwarový klíč. Pomáhá chránit účty, ale nemůže zvrátit transakci podepsanou odcizeným klíčem."
+    ],
+    "Phishing": [
+      "Phishing",
+      "Phishing napodobuje důvěryhodné služby s cílem odcizit přihlašovací údaje nebo schválení. Falešná zpráva podpory žádající obnovovací frázi je varovným signálem bez ohledu na její vzhled."
+    ],
+    "Rug pull": [
+      "Podvodný únik (rug pull)",
+      "Rug pull je podvodné ukončení projektu, při němž provozovatelé vyčerpají nebo opustí slibovanou hodnotu. Profesionální web či audit toto riziko nevylučuje."
+    ],
+    "Pump and dump": [
+      "Pump and dump",
+      "Schéma pump and dump uměle propaguje aktivum, než zasvěcení prodají do vzniklé poptávky. Pozdější kupující mohou při zhroucení poptávky utrpět ztráty; koordinovaná manipulace může být nezákonná."
+    ],
+    "FOMO": [
+      "Strach ze zmeškání (FOMO)",
+      "FOMO je tlak jednat, protože se zdá, že ostatní vydělávají. Rychlý cenový růst může vyvolat naléhavost bez důkazů o budoucí hodnotě."
+    ],
+    "FUD": [
+      "Strach, nejistota a pochybnosti (FUD)",
+      "FUD popisuje strach, nejistotu a pochybnosti v diskusi o trhu. Negativní zprávy mohou být pravdivé nebo zavádějící; toto označení nerozhoduje, které jsou které."
+    ],
+    "Token approval": [
+      "Schválení tokenů",
+      "Schválení může autorizovat kontrakt ke spotřebování tokenů do určitého limitu. Neomezené schválení může vystavit budoucí zůstatky zneužití oprávněným subjektem."
+    ],
+    "Smart-contract audit": [
+      "Audit chytrého kontraktu",
+      "Audit posuzuje kód kvůli vadám a bezpečnostním problémům ve vymezeném rozsahu. Ani dokončený audit nezaručuje bezpečnost kontraktu nebo zachování hodnoty tokenu."
+    ],
+    "SunPoints (SP)": [
+      "SunPoints (SP)",
+      "SunPoints jsou interní virtuální výukové odměny, nikoli zákonné platidlo nebo blockchainová kryptoměna. Cvičný zůstatek není bankovním zůstatkem ani příslibem směny za skutečné peníze."
+    ],
+    "ELcoin": [
+      "ELcoin",
+      "ELcoin je interní virtuální převodní jednotka projektu. Ilustruje převod mezi výukovými aktivy podle pravidel projektu, nikoli veřejně obchodovanou kryptoměnu."
+    ],
+    "VIP minutes (MV)": [
+      "VIP minuty (MV)",
+      "MV představuje virtuální jednotky času VIP v projektu. Například 60 minut se rovná jedné hodině času, nikoli 60 jednotkám peněz."
+    ],
+    "Virtual market": [
+      "Virtuální trh",
+      "Interní trh ilustruje směnu, příkazy a tvorbu cen pomocí virtuálních aktiv. Obecné lekce o skutečných finančních produktech neznamenají, že jsou zde tyto produkty dostupné."
+    ],
+    "Bank deposit": [
+      "Bankovní vklad",
+      "Vklad jsou peníze uložené v bance za dohodnutých podmínek. Termínovaný vklad může omezovat předčasný výběr; úrok a ochrana závisí na smlouvě a jurisdikci."
+    ],
+    "Current account": [
+      "Běžný účet",
+      "Běžný účet slouží pro každodenní platby a příjmy. Může na něj chodit mzda a lze z něj platit nájem; zůstatek nemusí být úročen."
+    ],
+    "Credit limit": [
+      "Úvěrový limit",
+      "Úvěrový limit je maximální povolená výpůjčka podle smlouvy. Při limitu 500 a nesplacené výpůjčce 200 obvykle zbývá 300, s výhradou blokací a poplatků."
+    ],
+    "Grace period": [
+      "Bezúročné období",
+      "Bezúročné období může umožnit splacení bez úroků při splnění podmínek. Zmeškání požadované splátky může spustit úročení; výběry hotovosti mohou být vyloučeny."
+    ],
+    "Overdraft": [
+      "Kontokorent",
+      "Kontokorent umožňuje utrácet nad vlastní zůstatek účtu v dohodnutém limitu. Útrata 120 při dostupnosti 100 využije 20 kontokorentu před poplatky."
+    ],
+    "Mortgage": [
+      "Hypotéka",
+      "Hypoteční úvěr je zajištěn nemovitostí. Dlužník může přijít o nemovitost při vymáhání, pokud nesplní povinnosti splácení; postupy závisí na místním právu."
+    ],
+    "Amortization schedule": [
+      "Splátkový kalendář",
+      "Splátkový kalendář ukazuje, jak splátky snižují jistinu a kryjí úroky. Splátka 100 obsahující úrok 30 sníží jistinu o 70 bez poplatků."
+    ],
+    "Refinancing": [
+      "Refinancování",
+      "Refinancování nahrazuje existující dluh novým financováním. Nižší sazba může snížit úroky, ale delší doba či vstupní poplatky mohou navýšit celkové náklady."
+    ],
+    "Fixed interest rate": [
+      "Fixní úroková sazba",
+      "Fixní sazba zůstává nezměněná po dobu uvedenou ve smlouvě. Úvěr fixovaný na 6 % po tři roky po tuto dobu automaticky nekopíruje změny tržních sazeb."
+    ],
+    "Variable interest rate": [
+      "Proměnlivá úroková sazba",
+      "Proměnlivá sazba se upravuje podle referenční sazby či smluvního pravidla. Referenční sazba 3 % plus marže 2 % dává 5 %; její růst může zvýšit splátky."
+    ],
+    "Credit history": [
+      "Úvěrová historie",
+      "Úvěrová historie zaznamenává informace o minulých výpůjčkách a splácení. Včasné platby a prodlení mohou ovlivnit posouzení věřitele podle jeho pravidel."
+    ],
+    "Default": [
+      "Nesplácení (default)",
+      "Default znamená nesplnění dluhové povinnosti podle jejích podmínek. Neuhrazení povinné platby dluhopisu může představovat default; právní důsledky se liší."
+    ],
+    "Deposit insurance": [
+      "Pojištění vkladů",
+      "Systémy ochrany vkladů mohou nahradit způsobilé vklady do zákonného limitu při selhání pojištěné banky. Obvykle nechrání akcie ani před tržními ztrátami kryptoměn."
+    ],
+    "KYC": [
+      "Ověření klienta (KYC)",
+      "Postupy KYC ověřují totožnost a někdy účel účtu. Regulovaný poskytovatel může vyžadovat doklad totožnosti; nikdy neposílejte dokumenty neověřeným kontaktům."
+    ],
+    "AML": [
+      "Opatření proti praní peněz (AML)",
+      "AML zahrnuje opatření k odhalování a prevenci praní nezákonných prostředků. Banka může podle platných pravidel přezkoumat neobvyklé převody nebo požadovat doklad o původu prostředků."
+    ],
+    "GDP": [
+      "Hrubý domácí produkt (HDP)",
+      "HDP měří hodnotu finálních výrobků a služeb vytvořených v ekonomice za určité období. Měří produkci, nikoli každý aspekt životní úrovně."
+    ],
+    "Nominal GDP": [
+      "Nominální HDP",
+      "Nominální HDP používá běžné ceny. Pokud produkce zůstane stejná, ale ceny vzrostou o 10 %, může nominální HDP vzrůst o 10 % bez vyššího fyzického výstupu."
+    ],
+    "Real GDP": [
+      "Reálný HDP",
+      "Reálný HDP upravuje měřítka produkce o cenové změny. Pokud produkce po odstranění cenových vlivů vzroste o 3 %, reálný růst HDP je asi 3 %."
+    ],
+    "Consumer price index (CPI)": [
+      "Index spotřebitelských cen (CPI)",
+      "CPI sleduje změny ceny reprezentativního spotřebního koše. Růst ze 100 na 105 znamená zvýšení indexu o 5 %, nikoli nutně růst nákladů každé domácnosti."
+    ],
+    "Producer price index (PPI)": [
+      "Index cen výrobců (PPI)",
+      "PPI měří změny cen obdržených výrobci podle statistické metodiky. Růst továrních cen může později ovlivnit spotřebitelské ceny, přenos však není automatický."
+    ],
+    "Recession": [
+      "Recese",
+      "Recese je významný plošný pokles ekonomické aktivity po určitou dobu. Dvě čtvrtletí poklesu reálného HDP jsou častá zkratka, nikoli univerzální oficiální definice."
+    ],
+    "Stagflation": [
+      "Stagflace",
+      "Stagflace kombinuje slabou ekonomickou aktivitu s vysokou inflací. Ceny mohou růst, i když produkce stagnuje a podmínky zaměstnanosti se zhoršují."
+    ],
+    "Disinflation": [
+      "Dezinflace",
+      "Dezinflace znamená pokles míry inflace, zatímco ceny mohou dále růst. Pokles inflace z 8 % na 3 % je pomalejší růst cen, nikoli pokles cen."
+    ],
+    "Central bank": [
+      "Centrální banka",
+      "Centrální banka spravuje měnové funkce, například základní sazby a infrastrukturu vypořádání. Jejím mandátem může být cenová stabilita; není běžnou retailovou bankou."
+    ],
+    "Policy rate": [
+      "Měnověpolitická sazba",
+      "Měnověpolitická sazba je úrokový nástroj centrální banky. Její zvýšení může zpřísnit podmínky financování, ale retailové úvěrové sazby se nemusí změnit stejně."
+    ],
+    "Monetary policy": [
+      "Měnová politika",
+      "Měnová politika využívá nástroje centrální banky k ovlivnění podmínek financování a ekonomiky. Změny sazeb mohou se zpožděním ovlivnit výpůjčky, poptávku a inflaci."
+    ],
+    "Fiscal policy": [
+      "Fiskální politika",
+      "Fiskální politika se týká vládních výdajů a zdanění. Zvýšení veřejných investic může ovlivnit poptávku; záleží i na financování a dlouhodobých dopadech."
+    ],
+    "Budget deficit": [
+      "Rozpočtový deficit",
+      "Deficit veřejného rozpočtu vzniká, když výdaje za období převýší příjmy. Výdaje 120 a příjmy 100 dávají deficit 20, který se liší od celkového dluhu."
+    ],
+    "Public debt": [
+      "Veřejný dluh",
+      "Veřejný dluh představuje nesplacené výpůjčky vládních subjektů podle dané definice. Jde o stav závazků, zatímco rozpočtový deficit je tok v čase."
+    ],
+    "Quantitative easing (QE)": [
+      "Kvantitativní uvolňování (QE)",
+      "QE obvykle zahrnuje nákupy aktiv centrální bankou za účelem uvolnění finančních podmínek. Nákupy mohou snížit dlouhodobé výnosy, jejich ekonomický dopad se však liší."
+    ],
+    "Currency depreciation": [
+      "Depreciace měny",
+      "Depreciace je pokles směnné hodnoty měny vůči jiné. Pokud jedno A koupí 0,8 B místo 1 B, A vůči B oslabilo o 20 %."
+    ],
+    "Trade balance": [
+      "Obchodní bilance",
+      "Obchodní bilance je vývoz minus dovoz podle stanoveného měřítka. Vývoz 80 a dovoz 100 vytvářejí deficit 20."
+    ],
+    "Stock": [
+      "Akcie",
+      "Akcie představuje vlastnický podíl ve společnosti. Držitel může získat dividendy nebo hlasovací práva podle podmínek akcie, ale cena i výplaty jsou nejisté."
+    ],
+    "Bond": [
+      "Dluhopis",
+      "Dluhopis je dluhový cenný papír se stanovenými platebními podmínkami. Dluhopis s nominální hodnotou 1 000 a 5 % ročně slibuje 50 ročně podle podmínek s rizikem nesplácení emitenta."
+    ],
+    "Coupon": [
+      "Kupón",
+      "Kupón je úroková platba stanovená podmínkami dluhopisu. Fixní roční kupón 4 % z nominální hodnoty 1 000 činí 40 ročně bez ohledu na aktuální tržní cenu."
+    ],
+    "Maturity": [
+      "Splatnost",
+      "Splatnost je plánované datum ukončení dluhového nástroje. Pětiletý dluhopis má zpravidla k tomuto datu splatnou jistinu, pokud podmínky či nesplácení výsledek nezmění."
+    ],
+    "Face value": [
+      "Nominální hodnota",
+      "Nominální hodnota je uvedená jistina dluhového cenného papíru. Dluhopis s nominální hodnotou 100 se může obchodovat za 95 nebo 105, zatímco smluvní jistina zůstává 100."
+    ],
+    "Yield to maturity (YTM)": [
+      "Výnos do splatnosti (YTM)",
+      "YTM je diskontní sazba, která vyrovnává cenu dluhopisu s příslibem zbývajících peněžních toků. Je odhadem za jistých předpokladů, nikoli zaručeným realizovaným výnosem."
+    ],
+    "Modified duration": [
+      "Modifikovaná durace",
+      "Modifikovaná durace odhaduje citlivost ceny dluhopisu na výnos. Durace 4 znamená přibližný pokles ceny o 4 % při růstu výnosu o jeden procentní bod za jinak stejných podmínek."
+    ],
+    "Dividend": [
+      "Dividenda",
+      "Dividenda rozděluje hodnotu akcionářům, pokud byla vyhlášena podle pravidel společnosti. Dividenda 2 na akcii při 10 akciích dává 20 před daněmi; budoucí výplaty se mohou měnit."
+    ],
+    "Dividend yield": [
+      "Dividendový výnos",
+      "Dividendový výnos porovnává roční dividendy na akcii s aktuální cenou akcie. Dividendy 3 při ceně 60 znamenají 5 %; vysoký výnos může odrážet pokles cen."
+    ],
+    "ETF": [
+      "Burzovně obchodovaný fond (ETF)",
+      "ETF sdružuje aktiva a jeho podíly se obchodují na burze. Fond může sledovat index nebo využívat aktivní strategii; poplatky, tržní ceny a podkladová rizika se liší."
+    ],
+    "Mutual fund": [
+      "Podílový fond",
+      "Podílový fond sdružuje prostředky investorů v portfoliu spravovaném podle pravidel fondu. Investoři vlastní podílové listy, nikoli přímo každý podkladový cenný papír."
+    ],
+    "Index fund": [
+      "Indexový fond",
+      "Indexový fond se snaží napodobit výkonnost referenčního indexu před náklady. Odchylky sledování a poplatky znamenají, že výsledek se může od indexu lišit."
+    ],
+    "Expense ratio": [
+      "Nákladovost fondu",
+      "Ukazatel nákladovosti vztahuje roční provozní náklady fondu k aktivům. Sazba 0,5 % odpovídá asi 5 ročně na 1 000 průměrných aktiv, bez dalších nákladů."
+    ],
+    "NAV": [
+      "Čistá hodnota aktiv (NAV)",
+      "NAV fondu na jednotku se rovná aktivům minus závazky děleno počtem vydaných jednotek. Čistá aktiva 1 000 dělená 100 jednotkami dávají NAV 10."
+    ],
+    "IPO": [
+      "První veřejná nabídka (IPO)",
+      "IPO je prvotní veřejná nabídka akcií společnosti. Nabídková cena nezaručuje tržní cenu po zahájení obchodování."
+    ],
+    "Stock split": [
+      "Štěpení akcií (split)",
+      "Split mění počet akcií a poměrně upravuje referenční cenu. Při štěpení 2 za 1 se 10 akcií za 100 změní na 20 za přibližně 50 před tržními pohyby."
+    ],
+    "Share buyback": [
+      "Zpětný odkup akcií",
+      "Zpětný odkup nastává, když společnost odkupuje své vlastní akcie. Počet akcií v oběhu může klesnout, ale dopad na hodnotu pro akcionáře závisí na ceně a financování."
+    ],
+    "Commodity": [
+      "Komodita",
+      "Komodita je široce standardizované fyzické zboží, například pšenice nebo měď. Ceny závisí na nabídce, poptávce, zásobách a dodacích podmínkách."
+    ],
+    "REIT": [
+      "Realitní investiční fond (REIT)",
+      "REIT je subjekt investující do nemovitostí nebo souvisejícího financování podle pravidel jurisdikce. Jeho akcie mohou kolísat, i když vlastní fyzické nemovitosti."
+    ],
+    "Option": [
+      "Opce",
+      "Opce dává kupujícímu smluvní právo, nikoli povinnost, provést transakci podle stanovených podmínek. Kupující platí prémii; prodávající mohou čelit značným ztrátám."
+    ],
+    "Call option": [
+      "Kupní opce (call)",
+      "Call dává právo koupit podkladové aktivum za stanovenou realizační cenu podle smlouvy. Strike 100 a cena podkladu 120 při expiraci dávají vnitřní hodnotu 20 před prémií."
+    ],
+    "Put option": [
+      "Prodejní opce (put)",
+      "Put dává právo prodat podkladové aktivum za stanovenou realizační cenu. Strike 100 a cena podkladu 80 při expiraci dávají vnitřní hodnotu 20 před prémií."
+    ],
+    "Strike price": [
+      "Realizační cena (strike)",
+      "Strike je smluvní cena používaná k uplatnění opce nebo výpočtu vypořádání. Liší se od prémie placené za samotnou opci."
+    ],
+    "Balance sheet": [
+      "Rozvaha",
+      "Rozvaha zobrazuje aktiva, závazky a vlastní kapitál k určitému datu. Aktiva 100 a závazky 60 znamenají vlastní kapitál 40."
+    ],
+    "Income statement": [
+      "Výkaz zisku a ztráty",
+      "Výkaz zisku a ztráty shrnuje vykázané výnosy a náklady za období. Výnosy 300 minus vykázané náklady 250 dávají zisk 50."
+    ],
+    "Revenue": [
+      "Tržby",
+      "Tržby jsou výnosy z běžných činností před souvisejícími výdaji. Prodej deseti výrobků po 20 vytváří tržby 200, nikoli zisk 200."
+    ],
+    "Cost of goods sold (COGS)": [
+      "Náklady na prodané zboží (COGS)",
+      "COGS jsou vykázané náklady na skutečně prodané zboží. Pokud se výrobek s náklady 12 prodá za 20, jeho COGS je 12 před ostatními podnikatelskými výdaji."
+    ],
+    "Gross margin": [
+      "Hrubá marže",
+      "Hrubá marže je podíl hrubého zisku na tržbách. Tržby 100 s COGS 60 vytvářejí hrubou marži 40 %; ostatní náklady je stále nutné pokrýt."
+    ],
+    "Net margin": [
+      "Čistá marže",
+      "Čistá marže vztahuje čistý zisk k tržbám. Pokud čistý zisk činí 15 při tržbách 100, marže je 15 % po výdajích zahrnutých do čistého výsledku."
+    ],
+    "EBITDA": [
+      "EBITDA",
+      "EBITDA měří zisk před úroky, daněmi a odpisy hmotného i nehmotného majetku podle stanoveného výpočtu. Nejde o volný peněžní tok a může opomíjet velké kapitálové výdaje."
+    ],
+    "CAPEX": [
+      "Kapitálové výdaje (CAPEX)",
+      "CAPEX jsou výdaje na pořízení či zlepšení dlouhodobých aktiv. Nákup vybavení za 1 000 spotřebuje hotovost nyní, účetní náklad se může rozložit na roky."
+    ],
+    "OPEX": [
+      "Provozní výdaje (OPEX)",
+      "OPEX zahrnuje opakující se provozní náklady jako nájem nebo mzdy. Měsíční nájem 200 je zpravidla provozní náklad na rozdíl od nákupu vybavení."
+    ],
+    "Depreciation expense": [
+      "Odpisy",
+      "Odpisy rozkládají odepisovatelnou hodnotu aktiva po dobu použitelnosti. Vybavení za 1 000 s nulovou zůstatkovou hodnotou za pět let má rovnoměrný roční odpis 200."
+    ],
+    "Working capital": [
+      "Pracovní kapitál",
+      "Čistý pracovní kapitál je oběžný majetek minus krátkodobé závazky. Oběžná aktiva 500 a krátkodobé závazky 300 dávají 200; nejde o totéž co hotovost."
+    ],
+    "Break-even point": [
+      "Bod zvratu",
+      "Bod zvratu je úroveň prodeje, při níž tržby pokryjí náklady. Fixní náklady 100 a příspěvek na úhradu 5 na jednotku vyžadují v jednoduchém modelu 20 jednotek do bodu zvratu."
+    ],
+    "Accounts receivable": [
+      "Pohledávky",
+      "Pohledávky jsou částky, které podniku dluží zákazníci nebo jiné strany. Fakturovaný, ale nezaplacený prodej za 100 vytváří pohledávku, nikoli přijatou hotovost."
+    ],
+    "Accounts payable": [
+      "Závazky vůči dodavatelům",
+      "Závazky jsou částky, které podnik dluží dodavatelům nebo jiným stranám. Neuhrazená dodavatelská faktura 80 je závazkem do vypořádání."
+    ],
+    "Free cash flow": [
+      "Volný peněžní tok",
+      "Běžná definice volného peněžního toku odečítá kapitálové výdaje od provozního peněžního toku. Provozní peněžní tok 200 minus CAPEX 70 dává podle této definice 130."
+    ],
+    "Correlation": [
+      "Korelace",
+      "Korelace měří lineární souběh pohybů na škále od −1 do +1. Hodnota blízko +1 znamená podobné pohyby ve vzorku, nikoli příčinnou souvislost nebo jistotu budoucího chování."
+    ],
+    "Sharpe ratio": [
+      "Sharpeův poměr",
+      "Sharpeův poměr porovnává průměrný nadvýnos s jeho směrodatnou odchylkou za srovnatelná období. Nadvýnos 6 % a volatilita 12 % dávají 0,5 při odpovídajících ročních údajích."
+    ],
+    "Beta": [
+      "Beta",
+      "Beta odhaduje citlivost výnosů aktiva na výnosy referenčního indexu. Beta 1,2 naznačuje v odhadnutém modelu silnější průměrný souběh pohybů, nikoli zaručenou cenovou reakci."
+    ],
+    "Rebalancing": [
+      "Rebalancování",
+      "Rebalancování upravuje váhy aktiv směrem ke zvolenému rozložení. Pokud se portfolio 50/50 změní na 60/40, obchody nebo nové vklady mohou obnovit váhy, případně s náklady a daněmi."
+    ],
+    "Hedging": [
+      "Zajišťování rizika (hedging)",
+      "Hedging využívá jinou pozici či dohodu ke snížení určitého rizika. Podnik se závazky v cizí měně může zafixovat budoucí kurz; zajišťování má také náklady a omezení."
+    ],
+    "Counterparty risk": [
+      "Riziko protistrany",
+      "Riziko protistrany je možnost, že jiná strana nesplní své závazky. Ziskový kontrakt může stále způsobit ztráty, pokud strana dlužící platbu nedokáže zaplatit."
+    ],
+    "Opportunity cost": [
+      "Náklady obětované příležitosti",
+      "Jde o hodnotu nejlepší nevyužité alternativy. Věnovat volnou hodinu jedné činnosti znamená vzdát se přínosu nejlepšího jiného využití této hodiny."
+    ],
+    "Dollar-cost averaging (DCA)": [
+      "Pravidelné investování (DCA)",
+      "DCA znamená nakupování v intervalech za stejné peněžní částky. Útrata 100 při cenách 10 a 20 koupí celkem 15 jednotek s průměrnou cenou 13,33; ztráty nevylučuje."
+    ],
+    "Arbitrage": [
+      "Arbitráž",
+      "Arbitráž hledá zisk z rozdílných cen ekvivalentních expozic. Cenový rozdíl 2 může zmizet po započtení poplatků, zpoždění převodu a rizika provedení."
+    ],
+    "Settlement": [
+      "Vypořádání",
+      "Vypořádání je dokončení výměny aktiv a platby po obchodu. Provedený obchod může podle tržních pravidel předcházet konečnému dodání."
+    ],
+    "Time in force": [
+      "Platnost příkazu",
+      "Platnost příkazu určuje dobu, kdy příkaz vyprší nebo bude zrušen. Denní příkaz zpravidla vyprší na konci obchodní seance platformy, pokud se neprovede."
+    ],
+    "Open interest": [
+      "Otevřené pozice (open interest)",
+      "Open interest počítá nesplacené derivátové kontrakty, nikoli všechny denní obchody. Otevření jednoho nového spárovaného kontraktu zvýší hodnotu o jeden, uzavření jednoho ji o jeden sníží."
+    ],
+    "VWAP": [
+      "VWAP",
+      "VWAP váží ceny uskutečněných obchodů jejich objemem za období. Deset jednotek za 5 a dvacet za 8 dává (50+160)/30 = 7, nikoli jednoduchý průměr 6,5."
+    ],
+    "Bollinger Bands": [
+      "Bollingerova pásma",
+      "Tato pásma stanovují horní a dolní hranici kolem klouzavého průměru pomocí směrodatné odchylky. Širší pásma znamenají větší nedávný rozptyl; dotyk pásma nezaručuje obrat."
+    ],
+    "Average true range (ATR)": [
+      "Průměrné skutečné rozpětí (ATR)",
+      "ATR vyhlazuje skutečná rozpětí zahrnující mezery vůči předchozí zavírací ceně. Vyšší ATR znamená větší nedávná cenová rozpětí, nikoli směr budoucího pohybu."
+    ],
+    "Price gap": [
+      "Cenová mezera (gap)",
+      "Gap je skok mezi po sobě následujícími obchodními rozpětími bez obchodů na mezilehlých cenách v pozorovaných datech. Předchozí maximum 100 a další minimum 105 ilustrují mezeru směrem nahoru."
+    ],
+    "Breakout": [
+      "Průraz (breakout)",
+      "Průraz označuje pohyb ceny mimo dříve pozorované pásmo či úroveň. Pohyb nad rezistenci 100 lze označit za průraz, ale cena se může vrátit pod ni."
+    ],
+    "Airdrop": [
+      "Airdrop",
+      "Airdrop rozděluje tokeny způsobilým adresám nebo uživatelům podle pravidel projektu. Uplatnění nároku může mít podmínky; nevyžádané odkazy mohou být podvodné."
+    ],
+    "Token unlock": [
+      "Odemčení tokenů",
+      "Odemčení zpřístupní dříve omezené tokeny k použití nebo převodu. Odemčení 100 jednotek nemusí znamenat vydání nových jednotek ani to, že budou všechny prodány."
+    ],
+    "Wrapped token": [
+      "Obalený token (wrapped token)",
+      "Wrapped token představuje jiný majetek v rámci řešení mostu, správce nebo protokolu. Jeho hodnota závisí na mechanismu a možnosti směny zpět či udržení krytí."
+    ],
+    "Governance token": [
+      "Správní token (governance token)",
+      "Správní token může udělovat hlasovací nebo návrhová práva v protokolu. Nemusí znamenat vlastnický podíl, právo na příjmy ani skutečnou kontrolu, pokud jsou hlasy koncentrované."
+    ],
+    "CBDC": [
+      "Digitální měna centrální banky (CBDC)",
+      "CBDC jsou digitální peníze vydávané jako závazek centrální banky. Nemusí používat veřejný blockchain a liší se od soukromě vydaných stablecoinů."
+    ],
+    "Nonce": [
+      "Nonce",
+      "V Ethereu nonce účtu počítá odchozí transakce v pořadí a pomáhá zabránit jejich opakovanému přehrání. V těžbě má nonce jinou roli jako hodnota měněná při hledání platného hashe."
+    ],
+    "UTXO": [
+      "Neutracený výstup transakce (UTXO)",
+      "UTXO je neutracený výstup transakce použitelný jako vstup do další transakce. Utracení výstupu 10 může vytvořit výstup pro příjemce a zbytek pro odesílatele, po odečtení poplatku."
+    ],
+    "Rollup": [
+      "Rollup",
+      "Rollup provádí či agreguje transakce mimo L1 a zveřejňuje data nebo závazné otisky podle svého návrhu. Pravidla ověření a výběrů závisí na typu rollupu."
+    ],
+    "Zero-knowledge proof": [
+      "Důkaz s nulovou znalostí",
+      "Důkaz s nulovou znalostí může potvrdit tvrzení bez odhalení soukromých důkazních údajů nad rámec toho, co tvrzení implikuje. Například lze prokázat znalost tajemství bez jeho zveřejnění."
+    ],
+    "Slashing": [
+      "Slashing",
+      "Slashing postihuje určitá porušení validátorů snížením vkladu podle pravidel protokolu. Ne každý výpadek vede ke slashingu; přesné sankce se liší podle sítě."
+    ],
+    "Block explorer": [
+      "Průzkumník blockchainu",
+      "Průzkumník blockchainu zobrazuje indexované veřejné informace z účetní knihy. Pomocí identifikátoru transakce lze zkontrolovat její stav, průzkumník sám však není autoritou konsensu."
+    ],
+    "Overcollateralization": [
+      "Nadměrné zajištění",
+      "Nadměrné zajištění znamená, že hodnota kolaterálu převyšuje dluh. Zajištění 150 kryjící dluh 100 znamená poměr zajištění 150 %; pokles cen stále může vyvolat likvidaci."
+    ],
+    "Loan-to-value (LTV)": [
+      "Poměr úvěru k hodnotě zajištění (LTV)",
+      "LTV dělí nesplacený dluh hodnotou kolaterálu. Dluh 60 vůči zajištění 100 dává 60 %; klesne-li zajištění na 80, LTV stoupne na 75 %."
+    ],
+    "Flash loan": [
+      "Flash půjčka",
+      "Flash půjčku poskytuje protokol a musí být splacena v téže atomické transakci, jinak se podle pravidel transakce zvrátí. Nejde o běžnou dlouhodobou půjčku."
+    ],
+    "Liquid staking": [
+      "Likvidní staking",
+      "Likvidní staking obvykle poskytuje převoditelný token představující nárok spojený se stakovanými aktivy. Zavádí další rizika kontraktů, zpětné směny a ceny."
+    ],
+    "Multisig": [
+      "Vícepodpis (multisig)",
+      "Vícepodpisové uspořádání vyžaduje stanovený počet schválení k autorizaci transakcí. Pravidlo 2 ze 3 vyžaduje dva ze tří oprávněných podpisovatelů; ztráta příliš mnoha klíčů může zablokovat přístup."
+    ],
+    "Proof of reserves": [
+      "Důkaz rezerv",
+      "Důkaz rezerv může potvrdit určitá aktiva k určitému okamžiku. Bez spolehlivých údajů o závazcích a kontrole aktiv sám neprokazuje solventnost."
+    ],
+    "Ponzi scheme": [
+      "Ponziho schéma",
+      "Ponziho schéma vyplácí domnělé výnosy z peněz nových účastníků namísto skutečných udržitelných výnosů. Zhroutí se, když přicházející peníze nepokryjí slíbené platby."
+    ],
+    "Wash trading": [
+      "Fiktivní obchodování (wash trading)",
+      "Wash trading vytváří zavádějící obchodní aktivitu bez skutečné změny skutečného vlastníka. Velký vykazovaný objem proto může nadhodnocovat reálnou poptávku; takové jednání může porušovat tržní pravidla."
+    ],
+    "Earnings per share (EPS)": [
+      "Zisk na akcii (EPS)",
+      "EPS vztahuje zisk připadající běžným akcionářům k váženému průměru akcií. Zisk 200 při 100 akciích dává základní EPS 2."
+    ],
+    "Price-to-earnings (P/E)": [
+      "Poměr ceny k zisku (P/E)",
+      "P/E dělí cenu akcie ziskem na akcii. Cena 60 a roční EPS 3 znamenají 20; nejde o zaručenou dobu návratnosti."
+    ],
+    "Price-to-book (P/B)": [
+      "Poměr ceny k účetní hodnotě (P/B)",
+      "P/B porovnává tržní hodnotu vlastního kapitálu s účetním vlastním kapitálem. Tržní hodnota 200 a účetní vlastní kapitál 100 znamenají 2; účetní a ekonomické hodnoty se mohou lišit."
+    ],
+    "Price-to-sales (P/S)": [
+      "Poměr ceny k tržbám (P/S)",
+      "P/S dělí tržní kapitalizaci ročními tržbami. Hodnota 300 a tržby 150 dávají 2; samotné tržby neukazují ziskovost."
+    ],
+    "Enterprise value (EV)": [
+      "Hodnota podniku (EV)",
+      "Zjednodušená EV sčítá tržní hodnotu vlastního kapitálu a dluh a odečítá hotovost. Při vlastním kapitálu 500, dluhu 100 a hotovosti 50 je EV 550; úplnější definice zahrnují další nároky."
+    ],
+    "EV/EBITDA": [
+      "EV/EBITDA",
+      "Tento násobek porovnává hodnotu podniku s EBITDA. EV 600 a EBITDA 100 znamenají 6; rozdíly v kapitálových výdajích a dluhu nadále záleží."
+    ],
+    "Return on equity (ROE)": [
+      "Rentabilita vlastního kapitálu (ROE)",
+      "ROE porovnává čistý zisk s průměrným vlastním kapitálem. Zisk 20 při průměrném vlastním kapitálu 100 dává 20 %; výpůjčky mohou tento poměr ovlivnit."
+    ],
+    "Return on assets (ROA)": [
+      "Rentabilita aktiv (ROA)",
+      "Běžný výpočet ROA dělí čistý zisk průměrnými aktivy. Zisk 10 při aktivech 200 dává 5 %; konvence výpočtu se mohou lišit."
+    ],
+    "Current ratio": [
+      "Běžná likvidita",
+      "Oběžná aktiva dělená krátkodobými závazky měří krátkodobé bilanční krytí. Aktiva 150 a závazky 100 dávají 1,5, nikoli důkaz, že lze včas platit účty."
+    ],
+    "Quick ratio": [
+      "Pohotová likvidita",
+      "Pohotová likvidita porovnává rychle zpeněžitelná oběžná aktiva s krátkodobými závazky, obvykle bez zásob. Pohotová aktiva 80 a závazky 100 dávají 0,8."
+    ],
+    "Debt-to-equity": [
+      "Poměr dluhu k vlastnímu kapitálu",
+      "Tento poměr dělí definovaný dluh vlastním kapitálem. Dluh 75 a vlastní kapitál 50 dávají 1,5; definice dluhu se liší a záporný kapitál komplikuje interpretaci."
+    ],
+    "Interest coverage": [
+      "Úrokové krytí",
+      "Běžné měřítko krytí dělí provozní zisk před úrokem a zdaněním úrokovými náklady. EBIT 80 a úroky 20 dávají čtyřnásobné krytí."
+    ],
+    "Discounted cash flow (DCF)": [
+      "Diskontované peněžní toky (DCF)",
+      "DCF odhaduje současnou hodnotu z budoucích peněžních toků a diskontních sazeb. Přijetí 110 za rok při diskontní sazbě 10 % má současnou hodnotu 100; prognózy jsou nejisté."
+    ],
+    "Net present value (NPV)": [
+      "Čistá současná hodnota (NPV)",
+      "NPV odečítá současnou hodnotu odtoků od současné hodnoty přítoků. Investice s nákladem 100 a diskontovanými příjmy 120 má NPV 20 podle svých předpokladů."
+    ],
+    "Internal rate of return (IRR)": [
+      "Vnitřní výnosové procento (IRR)",
+      "IRR je diskontní sazba, při níž se NPV rovná nule. Zaplatit 100 nyní a přijmout 115 za rok dává IRR 15 %; složité peněžní toky mohou mít více řešení."
+    ],
+    "Payback period": [
+      "Doba návratnosti",
+      "Jednoduchá doba návratnosti odhaduje, kdy kumulované čisté peněžní příjmy pokryjí počáteční náklad. Výdaj 120 a příjem 30 každý rok dávají čtyři roky bez diskontování a pozdějších toků."
+    ],
+    "Book value": [
+      "Účetní hodnota",
+      "Účetní hodnota je vykazovaná hodnota podle účetních pravidel. Vybavení zakoupené za 500 s kumulovanými odpisy 200 má účetní hodnotu 300 před jinými úpravami."
+    ],
+    "Goodwill": [
+      "Goodwill",
+      "Goodwill může vzniknout při akvizicích, pokud protihodnota převýší identifikovatelná čistá aktiva podle účetních pravidel. Může později dojít ke snížení jeho hodnoty; nejde o hotovost."
+    ],
+    "Tax base": [
+      "Základ daně",
+      "Základ daně je částka či hodnota, z níž se daň počítá. Při příslušném základu 500 a jednotné sazbě 10 % činí daň 50 před úpravami."
+    ],
+    "Marginal tax rate": [
+      "Mezní daňová sazba",
+      "Mezní sazba se vztahuje na dodatečnou část zdanitelného příjmu. Mezní sazba 20 % nemusí znamenat, že se veškerý příjem zdaňuje 20 %."
+    ],
+    "Effective tax rate": [
+      "Efektivní daňová sazba",
+      "Efektivní sazba vztahuje celkovou daň ke zvolené příjmové základně. Daň 150 z příjmu 1 000 odpovídá 15 %, i když je nejvyšší mezní sazba vyšší."
+    ],
+    "Progressive tax": [
+      "Progresivní daň",
+      "Progresivní daň používá vyšší sazby pro vyšší části základu. V hypotetickém systému prvních 100 při 10 % a dalších 100 při 20 % vytváří celkovou daň 30."
+    ],
+    "Tax deduction": [
+      "Daňový odpočet",
+      "Odpočet zpravidla snižuje zdanitelný základ, je-li povolen. Základ 500 minus způsobilý odpočet 100 činí 400; skutečná způsobilost závisí na jurisdikci."
+    ],
+    "Tax credit": [
+      "Sleva na dani",
+      "V některých systémech sleva přímo snižuje vypočtenou daň. Daň 80 minus přiznaná sleva 20 dává 60 podle místních pravidel."
+    ],
+    "VAT": [
+      "Daň z přidané hodnoty (DPH)",
+      "DPH je spotřební daň běžně vybíraná ve fázích výroby a distribuce s oprávněnými odpočty daně na vstupu. Při hypotetické sazbě 20 % se čistá cena 100 zvýší na 120."
+    ],
+    "Capital gain": [
+      "Kapitálový zisk",
+      "Kapitálový zisk je realizované nebo měřené zvýšení hodnoty aktiva vzhledem k jeho pořizovací ceně. Prodej za 130 po nákupu za 100 dává zisk 30 před úpravami; daňová pravidla se liší."
+    ],
+    "Withholding tax": [
+      "Srážková daň",
+      "Srážka znamená, že plátce zadrží částku na daň a odvede ji podle požadavků. Hrubá platba 100 se srážkou 10 dává příjem 90; konečná povinnost se může lišit."
+    ],
+    "Tax residency": [
+      "Daňová rezidence",
+      "Daňová rezidence určuje daňový status osoby nebo subjektu podle platných zákonů a smluv. Samotné občanství ji vždy neurčuje; záležet může na fyzické přítomnosti a dalších vazbách."
+    ],
+    "Insurance premium": [
+      "Pojistné",
+      "Pojistné je cena placená za pojistné krytí. Platba 20 měsíčně stojí za rok 240 při nezměněné sazbě; krytí závisí na podmínkách smlouvy."
+    ],
+    "Insurance deductible": [
+      "Spoluúčast",
+      "Spoluúčast je částka, kterou pojištěný nese před příslušnou náhradou. Při kryté škodě 500 a spoluúčasti 100 může jednoduchá pojistka vyplatit 400."
+    ],
+    "Coverage limit": [
+      "Limit pojistného plnění",
+      "Limit krytí omezuje platbu za stanovené škody podle podmínek pojistky. Krytá škoda 1 500 při limitu 1 000 může ponechat nejméně 500 neuhrazených."
+    ],
+    "Insurance exclusion": [
+      "Výluka z pojištění",
+      "Výluka stanoví okolnosti nebo škody, které pojistka nekryje. Například výluka povodní může ponechat škody způsobené povodní neuhrazené, i když jsou jiné škody způsobené vodou kryty."
+    ],
+    "Insurance claim": [
+      "Pojistná událost a nárok",
+      "Pojistný nárok je žádost o plnění podle pojistky po kryté události. Podání nároku zahájí posouzení; nezaručuje schválení."
+    ],
+    "Underwriting": [
+      "Posouzení rizika (underwriting)",
+      "Underwriting vyhodnocuje riziko a určuje, zda a za jakých podmínek nabídnout krytí nebo financování. Posouzení může vést k jinému pojistnému, limitu nebo odmítnutí."
+    ],
+    "Reinsurance": [
+      "Zajištění pojištění (reinsurance)",
+      "Zajištění převádí část rizika pojistitele na jiného pojistitele podle smlouvy. Může pomoci rozložit velké ztráty, ale přidává expozici vůči zajistiteli."
+    ],
+    "Debit card": [
+      "Debetní karta",
+      "Debetní karta obvykle používá prostředky z připojeného účtu místo vytvoření úvěru na kreditní kartě. Platba může být autorizována před konečným odepsáním z účtu."
+    ],
+    "Credit card": [
+      "Kreditní karta",
+      "Kreditní karta umožňuje výpůjčky v dohodnutém limitu pro platby. Nákup 50 může zvýšit nesplacený dluh o 50; úrok závisí na splácení a podmínkách smlouvy."
+    ],
+    "Payment authorization": [
+      "Autorizace platby",
+      "Autorizace ověřuje, zda lze platbu přijmout, a může zavést dočasnou blokaci. Nejde nutně o konečný převod peněz obchodníkovi."
+    ],
+    "Clearing": [
+      "Clearing",
+      "Clearing vypočítává a odsouhlasuje závazky před vypořádáním. Pokud si dva účastníci navzájem dluží 100 a 70, způsobilé započtení může ponechat platební povinnost 30."
+    ],
+    "Chargeback": [
+      "Zpětné zúčtování (chargeback)",
+      "Chargeback zvrací kartovou platbu prostřednictvím procesu řešení sporu podle pravidel sítě. Liší se od dobrovolné refundace obchodníka a nezaručuje se pro každý spor."
+    ],
+    "Refund": [
+      "Vrácení platby (refundace)",
+      "Refundace vrací celou předchozí platbu nebo její část. Vrácení 20 z nákupu 50 ponechá čistou platbu 30 bez zohlednění dalších poplatků."
+    ],
+    "IBAN": [
+      "IBAN",
+      "IBAN je standardizovaný identifikátor účtu používaný v účastnických bankovních systémech. Identifikuje účet, nikoli heslo; před převodem ověřte údaje příjemce."
+    ],
+    "SWIFT": [
+      "SWIFT",
+      "SWIFT poskytuje standardizované zabezpečené zprávy mezi finančními institucemi. Zprávy předávají platební pokyny; vlastní převod se vypořádává prostřednictvím příslušných účtů nebo systémů."
+    ],
+    "SEPA": [
+      "SEPA",
+      "SEPA harmonizuje určité platby v eurech napříč zúčastněnými zeměmi a institucemi. Ne každý mezinárodní převod je převodem SEPA; způsobilost závisí na schématu."
+    ],
+    "Remittance": [
+      "Remitence",
+      "Remitence obvykle znamená peníze zaslané jiné osobě, často do zahraničí. Odeslání 100 s poplatkem 3 může odesílatele stát 103 podle způsobu účtování poplatků."
+    ],
+    "Payment gateway": [
+      "Platební brána",
+      "Platební brána směruje platební údaje mezi obchodníkem a platebními službami. Pomáhá odesílat požadavky na transakce, nemusí však být institucí držící prostředky."
+    ],
+    "Acquiring": [
+      "Akceptace platebních karet (acquiring)",
+      "Acquiring je služba na straně obchodníka pro přijímání kartových plateb a související zpracování. Obchod může po vypořádání získat tržby snížené o smluvní poplatky."
+    ],
+    "Escrow": [
+      "Úschova (escrow)",
+      "Úschova drží peníze či aktiva do splnění dohodnutých podmínek uvolnění. Zprostředkovatel může například uvolnit platbu po doloženém dodání; podmínky a rizika se liší."
+    ],
+    "Payment reconciliation": [
+      "Odsouhlasení plateb",
+      "Odsouhlasení porovnává platební záznamy s výpisy a fakturami. Pokud záznamy ukazují 100, ale banka připíše 97, rozdíl může být poplatek nebo chyba vyžadující prověření."
+    ],
+    "Fixed expenses": [
+      "Fixní výdaje",
+      "Fixní výdaje zůstávají relativně stabilní po zvolenou dobu nebo rozsah činnosti. Měsíční nájem 400 může být fixní, i když se výdaje na potraviny mění."
+    ],
+    "Variable expenses": [
+      "Variabilní výdaje",
+      "Variabilní výdaje se mění podle aktivity nebo spotřeby. Platba 2 za cestu znamená náklady na dopravu 20 za deset cest a 40 za dvacet."
+    ],
+    "Disposable income": [
+      "Disponibilní příjem",
+      "Disponibilní příjem je příjem zbývající po příslušných přímých daních a podobných srážkách podle použité definice. Příjem 1 000 minus 150 dává 850 na utrácení nebo spoření."
+    ],
+    "Savings rate": [
+      "Míra úspor",
+      "Míra úspor vztahuje úspory k definovanému měřítku příjmu. Úspora 100 z disponibilního příjmu 500 dává míru 20 %."
+    ],
+    "Sinking fund": [
+      "Účelová rezerva",
+      "Účelová rezerva odkládá peníze na známý budoucí výdaj. Plánovaný účet 240 za dvanáct měsíců lze pokrýt odkládáním 20 měsíčně."
+    ],
+    "Cash reserve": [
+      "Peněžní rezerva",
+      "Peněžní rezerva sestává ze snadno dostupných prostředků držených pro nejisté potřeby. Podnik držící 300 kvůli výpadkům při výplatách mezd udržuje rezervu, nikoli nutně investici."
+    ],
+    "Debt consolidation": [
+      "Konsolidace dluhů",
+      "Konsolidace spojuje několik dluhů do jednoho finančního uspořádání. Méně plateb může zjednodušit správu, ale nové celkové náklady mohou být vyšší."
+    ],
+    "Loan term": [
+      "Doba splatnosti úvěru",
+      "Doba splatnosti úvěru je dohodnuté období splácení. Delší doba může snížit každou splátku a zároveň za jinak podobných podmínek zvýšit celkové úroky."
+    ],
+    "Installment": [
+      "Splátka",
+      "Splátka je plánovaná částečná platba závazku. Šest splátek po 50 pokryje 300, nejsou-li další poplatky."
+    ],
+    "Arrears": [
+      "Nedoplatky",
+      "Nedoplatky jsou částky splatné, ale neuhrazené po požadovaném datu. Zmeškaná platba 40 může vytvořit nedoplatek 40 plus příslušné poplatky."
+    ],
+    "Debt service": [
+      "Dluhová služba",
+      "Dluhová služba je jistina a úroky splatné za určité období. Úhrada 80 jistiny a 20 úroků za měsíc vytváří dluhovou službu 100 před ostatními poplatky."
+    ],
+    "Unemployment rate": [
+      "Míra nezaměstnanosti",
+      "Míra nezaměstnanosti je podíl nezaměstnaných na pracovní síle podle statistické definice. Při 5 nezaměstnaných a 95 zaměstnaných činí 5 %, nikoli 5 % celého obyvatelstva."
+    ],
+    "Productivity": [
+      "Produktivita",
+      "Produktivita vztahuje výstup ke vstupu, například odpracovaným hodinám. Výroba 60 jednotek za deset hodin dává šest jednotek za hodinu nezávisle na prodejní ceně."
+    ],
+    "Business cycle": [
+      "Hospodářský cyklus",
+      "Hospodářský cyklus popisuje střídání období expanze a útlumu ekonomické aktivity. Jeho fáze nemají pevný kalendář ani předvídatelné trvání."
+    ],
+    "Money supply": [
+      "Peněžní zásoba",
+      "Peněžní zásoba měří zůstatky podobné penězům pomocí definovaných agregátů. Může zahrnovat hotovost a vhodné bankovní vklady; různé agregáty pokrývají různé nástroje."
+    ],
+    "Quantitative tightening (QT)": [
+      "Kvantitativní utahování (QT)",
+      "QT snižuje objem aktiv držených centrální bankou, například ponecháním cenných papírů dojít do splatnosti bez plné reinvestice. Účinky na likviditu a sazby závisí na podmínkách."
+    ],
+    "Yield curve": [
+      "Výnosová křivka",
+      "Výnosová křivka porovnává výnosy srovnatelných dluhových nástrojů s různou splatností. Jednoletý výnos 3 % a desetiletý 4 % ilustrují rostoucí sklon v těchto bodech."
+    ],
+    "Primary market": [
+      "Primární trh",
+      "Primární trh prodává nově emitované cenné papíry investorům. Společnost vydávající nové akcie může získat výtěžek; pozdější prodej je samostatnou transakcí."
+    ],
+    "Secondary market": [
+      "Sekundární trh",
+      "Na sekundárním trhu držitelé obchodují s dříve vydanými cennými papíry. Nákup existující akcie od jiného investora obvykle nefinancuje emitenta přímo."
+    ],
+    "Issuer": [
+      "Emitent",
+      "Emitent vytváří cenné papíry nebo nástroje podle platných pravidel. Společnost vydávající dluhopisy přebírá smluvní závazky vůči držitelům dluhopisů."
+    ],
+    "Broker": [
+      "Makléř (broker)",
+      "Makléř zprostředkovává transakce klientů za podmínek služby. Může účtovat provize nebo dostávat jiné odměny; uspořádání provedení a úschovy se liší."
+    ],
+    "Benchmark index": [
+      "Referenční index",
+      "Referenční index sleduje definovaný koš nebo segment trhu. Portfolio s výnosem 6 %, jehož odpovídající index přinesl 8 %, zaostalo o dva procentní body."
+    ],
+    "Treasury bill": [
+      "Státní pokladniční poukázka",
+      "Státní pokladniční poukázka je krátkodobý vládní dluhový nástroj, často prodávaný pod nominální hodnotou. Nákup za 98 a přijetí 100 při splatnosti přinese 2 před náklady."
+    ],
+    "Convertible bond": [
+      "Konvertibilní dluhopis",
+      "Konvertibilní dluhopis lze podle podmínek směnit za stanovené akcie. Jeho hodnota závisí na vyhlídkách splacení dluhu a konverzních právech."
+    ],
+    "Forward contract": [
+      "Forwardový kontrakt",
+      "Forward dnes sjednává transakci nebo vypořádání k budoucímu datu. Na rozdíl od standardizovaných burzovních futures jsou forwardy často sjednávány individuálně a vystavují strany riziku protistrany."
+    ],
+    "Swap contract": [
+      "Swapový kontrakt",
+      "Swap vyměňuje dohodnuté peněžní toky nebo expozice mezi stranami. Úrokový swap může podle smlouvy směňovat platby s pevnou sazbou za platby s proměnlivou sazbou."
+    ],
+    "Option premium": [
+      "Opční prémie",
+      "Prémie je cena placená za opci. Platba 3 za jednotku za call s vnitřní hodnotou 5 při expiraci dává čisté plnění 2 na jednotku před poplatky."
+    ],
+    "Gross profit": [
+      "Hrubý zisk",
+      "Hrubý zisk jsou tržby minus příslušné náklady na prodané výrobky či zboží. Tržby 250 a náklady na prodej 150 dávají hrubý zisk 100 před ostatními výdaji."
+    ],
+    "Operating profit": [
+      "Provozní zisk",
+      "Provozní zisk měří výsledky provozu podle příslušného způsobu účetního vykazování. Hrubý zisk 100 minus provozní výdaje 60 dávají ve zjednodušeném příkladu 40."
+    ],
+    "Retained earnings": [
+      "Nerozdělený zisk",
+      "Nerozdělený zisk kumuluje vykázané zisky po odečtení výplat a příslušných úprav. Zisk 50 s dividendami 20 zvyšuje nerozdělený zisk o 30 před dalšími změnami."
+    ],
+    "Inventory": [
+      "Zásoby",
+      "Zásoby zahrnují zboží či materiály držené k prodeji nebo výrobě. Nákup deseti položek po 5 vytváří cenu zásob 50 před dalšími započitatelnými náklady nebo snížením hodnoty."
+    ],
+    "Accrual accounting": [
+      "Akruální účetnictví",
+      "Akruální účetnictví zachycuje ekonomické události při splnění kritérií vykázání, nikoli pouze při pohybu peněz. Poskytnutá služba může vytvořit výnos před zaplacením zákazníkem."
+    ],
+    "Cash accounting": [
+      "Účetnictví na peněžní bázi",
+      "Účetnictví na peněžní bázi obecně zachycuje příjmy a výdaje při pohybu hotovosti podle svých pravidel. Platba zákazníka příští měsíc může posunout evidovaný příjem do tohoto měsíce."
+    ],
+    "Contribution margin": [
+      "Příspěvek na úhradu",
+      "Příspěvek na úhradu se rovná tržbám minus variabilní náklady. Prodej za 20 s variabilními náklady 12 ponechá 8 na pokrytí fixních nákladů a zisk."
+    ],
+    "Markup": [
+      "Přirážka",
+      "Přirážka měří zvýšení nad náklady, obvykle v procentech nákladů. Náklad 80 a prodejní cena 100 dávají přirážku 25 %, ale hrubou marži 20 %."
+    ],
+    "Burn rate": [
+      "Tempo úbytku hotovosti (burn rate)",
+      "Čistý burn rate popisuje rychlost poklesu peněžních rezerv. Pokud startup měsíčně vynakládá 50 a přijímá 20, zjednodušený čistý úbytek je 30 měsíčně."
+    ],
+    "Cash runway": [
+      "Doba do vyčerpání hotovosti (runway)",
+      "Runway odhaduje, jak dlouho vystačí dostupná hotovost při předpokládaném tempu úbytku. Hotovost 300 a měsíční čistý úbytek 30 znamenají deset měsíců, zůstanou-li podmínky stejné."
+    ],
+    "Tick size": [
+      "Minimální cenový krok (tick size)",
+      "Tick size je nejmenší povolený cenový přírůstek na platformě. Při kroku 0,05 mohou být kotace 10,00 a 10,05 platné, ale 10,03 nikoli."
+    ],
+    "Lot size": [
+      "Velikost lotu",
+      "Velikost lotu stanoví obchodované množství nebo povolený přírůstek množství. Lot 10 jednotek může podle tržních pravidel znamenat zadávání příkazů v násobcích 10."
+    ],
+    "Notional value": [
+      "Nominální hodnota pozice",
+      "Nominální hodnota měří podkladovou expozici pozice. Kontrakt na 20 jednotek s cenou 50 má nominální hodnotu 1 000, nikoli nutně zaplacenou marži."
+    ],
+    "Good-till-cancelled (GTC)": [
+      "Příkaz platný do zrušení (GTC)",
+      "GTC udržuje příkaz aktivní do provedení, zrušení nebo vypršení stanoveného platformou. Označení nezaručuje neomezenou platnost na každé platformě."
+    ],
+    "Immediate-or-cancel (IOC)": [
+      "Okamžitě nebo zrušit (IOC)",
+      "IOC provede okamžitě povolenou část a zruší nevyplněný zbytek. Pokud se může vyplnit jen 30 z 50, zbývajících 20 se podle typických pravidel IOC zruší."
+    ],
+    "Fill-or-kill (FOK)": [
+      "Vyplnit vše nebo zrušit (FOK)",
+      "FOK vyžaduje okamžité úplné provedení, nebo zrušení. Příkaz na 50 při dostupnosti pouze 30 se podle typických pravidel FOK částečně neprovede."
+    ],
+    "Mark price": [
+      "Referenční cena (mark price)",
+      "Některé derivátové platformy používají vypočtenou referenční cenu pro nerealizované výsledky nebo likvidaci. Podle metodiky platformy se může lišit od poslední obchodované ceny."
+    ],
+    "Margin call": [
+      "Výzva k doplnění marže (margin call)",
+      "Margin call požaduje dodatečné zajištění nebo snížení expozice po porušení požadavku. Některé platformy likvidují automaticky bez času na reakci."
+    ],
+    "Doji": [
+      "Doji",
+      "Doji má otevírací a zavírací ceny stejné nebo velice blízké. Popisuje nerozhodnost nebo rovnováhu v intervalu, nikoli zaručený bod obratu."
+    ],
+    "Hammer candlestick": [
+      "Kladivo (hammer)",
+      "Kladivo je tvar s malým tělem blízko horní části a dlouhým dolním knotem, často probíraný po poklesu. Popisuje odmítnutí ceny během období, nikoli důkaz oživení."
+    ],
+    "Engulfing pattern": [
+      "Pohlcující formace (engulfing)",
+      "Pohlcující formace obvykle znamená, že druhé skutečné tělo překrývá předchozí tělo v opačném směru. Interpretace závisí na kontextu, nejde o jistou předpověď."
+    ],
+    "Momentum": [
+      "Momentum",
+      "Momentum popisuje rychlost nebo sílu nedávného cenového pohybu. Růst ze 100 na 110 za pět období má podle tohoto jednoduchého měřítka cenové momentum 10."
+    ],
+    "Stochastic oscillator": [
+      "Stochastický oscilátor",
+      "Stochastický oscilátor porovnává zavírací cenu s nedávným rozpětím maxima a minima. Zavírací cena 90 v rozpětí 50–100 dává podle běžného vzorce hrubé %K 80."
+    ],
+    "False breakout": [
+      "Falešný průraz",
+      "Falešný průraz nastane, když se cena pohne za úroveň, ale následně se vrátí do předchozího pásma. Pohyb nad 100 a pokles zpět na 98 jej může zpětně ilustrovat."
+    ],
+    "Market risk": [
+      "Tržní riziko",
+      "Tržní riziko je expozice vůči změnám tržních cen, sazeb nebo směnných kurzů. Aktivum v hodnotě 100, které klesne na 80, ukazuje možnou tržní ztrátu 20."
+    ],
+    "Credit risk": [
+      "Úvěrové riziko",
+      "Úvěrové riziko je možnost, že dlužník či emitent nezaplatí dohodnuté závazky. Dluhopis může ztratit hodnotu, zhorší-li se schopnost emitenta splácet."
+    ],
+    "Liquidity risk": [
+      "Riziko likvidity",
+      "Riziko likvidity zahrnuje potíže s prodejem aktiva za rozumné ceny nebo splněním splatných plateb. Zdánlivá hodnota 100 nepomůže, pokud při potřebě hotovosti není kupující."
+    ],
+    "Operational risk": [
+      "Operační riziko",
+      "Operační riziko vzniká ze selhání procesů, lidí, systémů nebo vnějších událostí. Výpadek platebního systému může způsobit ztráty, i když jsou ceny aktiv stabilní."
+    ],
+    "Concentration risk": [
+      "Riziko koncentrace",
+      "Riziko koncentrace je nadměrná expozice vůči jednomu aktivu, emitentovi nebo společnému zdroji rizika. Držení pěti aktiv z jednoho odvětví může stále představovat výraznou společnou expozici."
+    ],
+    "Scenario analysis": [
+      "Analýza scénářů",
+      "Analýza scénářů zkoumá výsledky za různých předpokládaných podmínek. Porovnání poklesů prodeje o 5 %, 15 % a 30 % pomáhá zkoumat citlivosti bez předpovídání pravděpodobnosti."
+    ],
+    "Stress testing": [
+      "Zátěžové testování",
+      "Zátěžové testování zkoumá odolnost v závažných, ale věrohodných předpokladech. Test velkého cenového poklesu a zpožděných plateb může odhalit slabiny; nepokrývá každou budoucí událost."
+    ],
+    "Total token supply": [
+      "Celková nabídka tokenů",
+      "Celková nabídka obvykle počítá vydané tokeny po odečtení uznaných spálení. Bylo-li 1 000 vydáno a 100 spáleno, celková nabídka podle této definice je 900; některé mohou zůstat uzamčeny."
+    ],
+    "Initial coin offering (ICO)": [
+      "Prvotní nabídka mincí (ICO)",
+      "ICO rozděluje tokeny za účelem získání zdrojů pro projekt. Práva k tokenům, zveřejňované informace, regulační zacházení a pravděpodobnost selhání projektu se značně liší."
+    ],
+    "Utility token": [
+      "Užitkový token (utility token)",
+      "Užitkový token je běžně navržen pro poskytnutí přístupu ke službě nebo funkci. Samotné označení neurčuje jeho právní klasifikaci, práva na zpětnou směnu ani cenovou stabilitu."
+    ],
+    "Tokenized asset": [
+      "Tokenizované aktivum",
+      "Tokenizace reprezentuje aktivum nebo související nárok digitálními tokeny. Token spojený s nemovitostí automaticky nepřevádí právní vlastnictví; důležité jsou dokumenty a vymahatelná práva."
+    ],
+    "Real-world assets (RWA)": [
+      "Aktiva reálného světa (RWA)",
+      "V kryptoměnách RWA označuje mimořetězcová aktiva nebo nároky reprezentované či využívané v blockchainových systémech. Token spojený s dluhopisem závisí na právním a správcovském uspořádání mimo blockchain."
+    ],
+    "Digital signature": [
+      "Digitální podpis",
+      "Kryptografický podpis umožňuje ostatním pomocí veřejného klíče ověřit autorizaci a integritu zprávy. Změna podepsané transakce obvykle zneplatní podpis; podpis zprávu neskrývá."
+    ],
+    "Merkle tree": [
+      "Merkleův strom",
+      "Merkleův strom kombinuje hashe do kořene zavazujícího k určitému souboru dat. Důkaz zahrnutí může ověřit jeden záznam pomocí malé sady hashů namísto stažení všech záznamů."
+    ],
+    "Chain reorganization": [
+      "Reorganizace blockchainu",
+      "Reorganizace nahrazuje nedávno přijatou historii řetězce jinou platnou historií podle pravidel konsensu. Dříve zahrnuté transakce se mohou vrátit mezi čekající nebo být zahrnuty jinde."
+    ],
+    "Account abstraction": [
+      "Abstrakce účtu",
+      "Abstrakce účtu umožňuje programovatelnou autorizaci transakcí namísto spoléhání výhradně na jediný klíč. Chytrý účet může vyžadovat vícenásobná schválení nebo podle kódu podporovat obnovu."
+    ],
+    "Maximal extractable value (MEV)": [
+      "Maximálně extrahovatelná hodnota (MEV)",
+      "MEV označuje hodnotu získatelnou volbami při zahrnování a řazení transakcí v blocích. Takové pobídky mohou ovlivnit náklady uživatelů na provedení a návrh sítě."
+    ],
+    "EVM": [
+      "Virtuální stroj Ethereum (EVM)",
+      "EVM je výkonné prostředí pro bajtkód chytrých kontraktů Ethereum. Uzly zpracovávají operace podle společných pravidel, aby se mohly shodnout na změnách stavu."
+    ],
+    "Liquidity mining": [
+      "Těžba likvidity",
+      "Těžba likvidity odměňuje způsobilé poskytování likvidity pobídkami, často tokeny. Odměny mohou ztratit hodnotu a nemusí pokrýt ztráty podkladové pozice."
+    ],
+    "Health factor": [
+      "Ukazatel zdraví pozice (health factor)",
+      "Některé úvěrové protokoly počítají ukazatel zdraví z upraveného zajištění a dluhu. Hodnota blízko likvidační hranice protokolu naznačuje zranitelnost; vzorce se liší."
+    ],
+    "Price impact": [
+      "Dopad na cenu",
+      "Dopad na cenu je změna dostupné kotace způsobená velikostí samotného obchodu. Větší směna proti mělkému fondu může přinést horší průměrnou cenu i bez vnějších obchodů."
+    ],
+    "Protocol treasury": [
+      "Pokladna protokolu",
+      "Pokladna protokolu drží prostředky pro schválené účely jako vývoj či pobídky. Její aktiva nemusejí být rozdělitelná vlastníkům tokenů."
+    ],
+    "Social engineering": [
+      "Sociální inženýrství",
+      "Sociální inženýrství manipuluje lidmi k prozrazení informací nebo schválení akcí. Domnělý naléhavý požadavek podpory může být navržen k obejití běžného ověřování."
+    ],
+    "Address poisoning": [
+      "Podvržení adresy (address poisoning)",
+      "Address poisoning se snaží v historii transakcí zobrazit zavádějící adresu. Porovnání celé cílové adresy s nezávisle ověřenou adresou pomáhá zamezit chybným převodům."
+    ],
+    "Recovery scam": [
+      "Podvod s obnovou prostředků",
+      "Podvody s obnovou slibují získání ztracených aktiv výměnou za poplatky nebo citlivé údaje. Tvrzení o zaručené obnově nedokazuje schopnost ji provést; nesdělujte tajné údaje peněženky."
+    ],
+    "Loss aversion": [
+      "Averze ke ztrátě",
+      "Averze ke ztrátě popisuje sklon pociťovat ztráty silněji než rovnocenné zisky. Ztráta 10 může bolet více, než stejný zisk 10 potěší, a ovlivnit rozhodování."
+    ],
+    "Confirmation bias": [
+      "Konfirmační zkreslení",
+      "Konfirmační zkreslení upřednostňuje informace podporující stávající přesvědčení. Člověk si může všímat příznivých prognóz o vlastněném aktivu a přehlížet věrohodné protichůdné důkazy."
+    ],
+    "Sunk cost fallacy": [
+      "Klam utopených nákladů",
+      "Klam utopených nákladů považuje nevratné dřívější výdaje za důvod k pokračování. Již utracené peníze nelze získat zpět pouhým vynaložením dalších; budoucí náklady a přínosy jsou oddělené."
+    ]
+  }
+}
