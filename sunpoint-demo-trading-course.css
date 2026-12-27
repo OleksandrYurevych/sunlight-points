@@ -45,3 +45,13 @@
 @media(max-width:650px){#academySection .dt-layout{grid-template-columns:minmax(0,1fr)}#academySection .dt-nav{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:540px){#academySection .sl-academy-grid:has(>#sl-demo-trading-track){grid-template-columns:minmax(0,1fr)}#academySection .dt-nav{grid-template-columns:minmax(0,1fr)}}
 @media(hover:hover){#academySection .dt-course button:not(:disabled):hover{border-color:#dfbaff;background:#493466}}
+
+/* Practical learning badge, direct terminal CTA and standard share actions. */
+#academySection #sl-demo-trading-track .dt-practical-badge{align-self:flex-start;display:inline-flex;align-items:center;min-height:25px;padding:4px 9px;border:1px solid #b38af0;border-radius:999px;background:#322344;color:#e9c9ff;font-size:11px;font-weight:750;line-height:1.4;letter-spacing:.025em;box-shadow:0 0 9px #a36cf03d}
+#academySection .dt-terminal-cta{min-height:44px;display:flex;align-items:center;justify-content:center;box-sizing:border-box;text-decoration:none;text-align:center;padding:9px 12px;line-height:1.4;border:1px solid #9ca6d9;border-radius:10px;background:#263246;color:#d8e8ff!important;font-weight:700;font-size:14px;overflow-wrap:anywhere}
+#academySection .dt-practice .dt-terminal-cta{justify-self:start;max-width:100%;margin-top:4px}
+#academySection .dt-terminal-cta:focus-visible{outline:2px solid #e9d5ff;outline-offset:2px}
+#academySection #sl-demo-trading-track .sl-academy-share-row{margin-top:0}
+#academySection #sl-demo-trading-track .sl-academy-share-row button{flex:1}
+#academySection #sl-demo-trading-track .sl-academy-share-row button:last-of-type{flex:0 0 44px}
+@media(hover:hover){#academySection .dt-terminal-cta:hover{background:#344b61;border-color:#e2ccff}}
