@@ -148,7 +148,7 @@ if(!selectors)return;const e=document.createElement('script');e.src=new URL('lan
 /* Bottom learning stream: providers are lazy and loaded before the ticker. */
 (()=>{'use strict';const base=document.currentScript;if(!base)return;
 function inject(path,options={}){return new Promise(resolve=>{const e=document.createElement('script');e.src=new URL(path,base.src).href;e.defer=true;for(const[k,v]of Object.entries(options))e.dataset[k]=v;e.addEventListener('load',resolve,{once:true});e.addEventListener('error',resolve,{once:true});document.head.append(e)})}
-function addTicker(){if(window.SLKnowledgeTicker||document.querySelector('script[src*="project-knowledge-ticker.js"]'))return;inject('project-knowledge-ticker.js?v=219ae7e')}
-function ready(){const deps=[];if(!window.slWeatherTickerSnapshot)deps.push(inject('weather-widget.js?v=866d92a',{tickerOnly:'1'}));if(!window.slKnowledgeFxSnapshot)deps.push(inject('knowledge-fx.js?v=619d8fa'));if(!window.SLKnowledgeExtraFacts)deps.push(inject('knowledge-extra-facts.js?v=1ce7d60'));if(!window.slKnowledgeCryptoSnapshot)deps.push(inject('knowledge-crypto.js?v=46439c1'));Promise.all(deps).then(addTicker)}
+function addTicker(){if(window.SLKnowledgeTicker||document.querySelector('script[src*="project-knowledge-ticker.js"]'))return;inject('project-knowledge-ticker.js?v=55fb0ac')}
+function ready(){const deps=[];if(!window.slWeatherTickerSnapshot)deps.push(inject('weather-widget.js?v=866d92a',{tickerOnly:'1'}));if(!window.slKnowledgeFxSnapshot)deps.push(inject('knowledge-fx.js?v=619d8fa'));if(!window.SLKnowledgeExtraFacts)deps.push(inject('knowledge-extra-facts.js?v=bacd054'));if(!window.slKnowledgeCryptoSnapshot)deps.push(inject('knowledge-crypto.js?v=46439c1'));Promise.all(deps).then(addTicker)}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',ready,{once:true});else ready()
 })();
