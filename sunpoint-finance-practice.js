@@ -7,6 +7,17 @@ const make=(tag,cls,value)=>{const n=document.createElement(tag);if(cls)n.classN
 const rand=Math.random;
 function shuffle(source,rng=rand){const list=source.slice();for(let i=list.length-1;i>0;i--){const j=Math.max(0,Math.min(i,Math.floor(rng()*(i+1))));[list[i],list[j]]=[list[j],list[i]];}return list;}
 function normalize(s){return String(s||'').trim().normalize('NFKC').toLowerCase();}
+function maskAnswer(record){
+ let text=String(record.explanation||'');
+ const terms=new Set([record.title,record.id,...String(record.title||'').matchAll(/\(([^)]+)\)/g)].map(x=>Array.isArray(x)?x[1]:x).filter(Boolean).map(x=>String(x).trim()));
+ for(const term of [...terms].sort((a,b)=>b.length-a.length)){
+  if(term.length<2)continue;
+  const escaped=term.replace(/[.*+?^${}()|[\]\\]/g,'\\function buildQuestions(records,moduleId,rng=rand){');
+  if(/^[A-Za-z0-9]{2,4}$/.test(term)){const re=new RegExp('(^|[^\\p{L}\\p{N}])('+escaped+')(?=$|[^\\p{L}\\p{N}])','giu');text=text.replace(re,(_,before)=>before+'____');}
+  else text=text.replace(new RegExp(escaped,'giu'),'____');
+ }
+ return text;
+}
 function buildQuestions(records,moduleId,rng=rand){
  const valid=records.filter(r=>r?.translated&&r.id&&r.title&&r.explanation),pool=valid.filter(r=>r.group===moduleId),chosen=shuffle(pool,rng).slice(0,Math.min(5,pool.length));
  return chosen.map(answer=>{
@@ -14,7 +25,7 @@ function buildQuestions(records,moduleId,rng=rand){
   for(const candidate of [...shuffle(pool.filter(x=>x.id!==answer.id),rng),...shuffle(valid.filter(x=>x.group!==moduleId),rng)]){
    const title=normalize(candidate.title);if(!title||used.has(title))continue;used.add(title);alternatives.push({id:candidate.id,title:candidate.title});if(alternatives.length>=3)break;
   }
-  return Object.freeze({id:answer.id,explanation:answer.explanation,correctId:answer.id,options:Object.freeze(shuffle([{id:answer.id,title:answer.title},...alternatives],rng).map(x=>Object.freeze(x)))});
+  return Object.freeze({id:answer.id,explanation:maskAnswer(answer),fullExplanation:answer.explanation,correctId:answer.id,options:Object.freeze(shuffle([{id:answer.id,title:answer.title},...alternatives],rng).map(x=>Object.freeze(x)))});
  }).filter(q=>q.options.length>=2);
 }
 function mount(){
@@ -68,7 +79,7 @@ function mount(){
     b.setAttribute('aria-pressed','true');
     for(const item of buttonList){item.disabled=true;if(item.dataset.choiceId===q.correctId)item.dataset.correct='true';else if(item===b)item.dataset.wrong='true';}
     const answer=q.options.find(x=>x.id===q.correctId)?.title||'';
-    feedback.textContent=correct?'✓ '+w[5]:'✕ '+w[6]+' '+answer;feedback.dataset.correct=String(correct);feedback.hidden=false;advance.hidden=false;progress.value=position+1;advance.focus?.();
+    definition.textContent=q.fullExplanation;feedback.textContent=correct?'✓ '+w[5]:'✕ '+w[6]+' '+answer;feedback.dataset.correct=String(correct);feedback.hidden=false;advance.hidden=false;progress.value=position+1;advance.focus?.();
    };
    options.append(b);buttonList.push(b);
   }
