@@ -1,0 +1,12 @@
+#sun-paper-terminal .sun-daily-result{display:grid;gap:12px;min-width:0;padding:clamp(12px,2vw,22px);border:1px solid #665083;border-radius:12px;background:linear-gradient(145deg,#211b31,#161722);color:#f1e9fc}
+#sun-paper-terminal .sun-daily-result[hidden]{display:none!important}
+#sun-paper-terminal .sun-daily-result h3{color:#e0c4ff!important;font-size:clamp(18px,2vw,24px);margin:0!important}
+#sun-paper-terminal .sdr-preview{display:block;width:min(100%,560px);height:auto;max-width:100%;margin-inline:auto;aspect-ratio:4/5;border-radius:12px;border:1px solid #594679}
+#sun-paper-terminal .sdr-description{color:#c8bddc;font-size:12px;line-height:1.55}
+#sun-paper-terminal .sdr-actions{display:grid;gap:8px;grid-template-columns:repeat(5,minmax(0,1fr))}
+#sun-paper-terminal .sdr-actions button{min-height:44px;background:#342546;border:1px solid #9373c6;color:#f3eaff;font-size:13px;font-weight:650;border-radius:8px;overflow-wrap:anywhere}
+#sun-paper-terminal .sdr-actions button:focus-visible{outline:2px solid #e0c4ff;outline-offset:2px}
+#sun-paper-terminal .sdr-status{color:#b7edd0;font-size:13px;min-height:0}
+#sun-paper-terminal .sdr-status:empty{display:none}
+@media(max-width:840px){#sun-paper-terminal .sdr-actions{grid-template-columns:repeat(2,minmax(0,1fr))}#sun-paper-terminal .sdr-actions button:last-child{grid-column:1/-1}}
+@media(max-width:340px){#sun-paper-terminal .sdr-actions{grid-template-columns:minmax(0,1fr)}}
