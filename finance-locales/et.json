@@ -1,0 +1,1510 @@
+{
+  "version": 1,
+  "locale": "et",
+  "entries": {
+    "Budget": [
+      "Eelarve",
+      "Eelarve planeerib tulusid ja kulusid kindla ajavahemiku jooksul. Kui tulu on 1000 ja kulud 800, jääb muude eesmärkide jaoks 200."
+    ],
+    "Savings": [
+      "Säästud",
+      "Säästud on tulevasteks vajadusteks kõrvale pandud vahendid. Iga kuu 50 säästes koguneb 12 kuuga enne intressi 600."
+    ],
+    "Inflation": [
+      "Inflatsioon",
+      "Inflatsioon on üldise hinnataseme püsiv tõus, mis vähendab ostujõudu. Kui ostukorv maksis 100 ja hiljem 110, tõusis selle hind 10%."
+    ],
+    "Liquidity": [
+      "Likviidsus",
+      "Likviidsus on võimalus kiiresti kaubelda ilma hinda oluliselt mõjutamata. Turg, kus on palju hetkehinnale lähedasi ostjaid, on likviidsem kui üksiku kauge ostupakkumisega turg."
+    ],
+    "Interest": [
+      "Intress",
+      "Intress on laenamise kulu või kapitali väljalaenamise tasu. 5% aastase lihtintressi korral teenib või maksab 1000 ühe aastaga enne tasusid 50."
+    ],
+    "Diversification": [
+      "Hajutamine",
+      "Hajutamine jaotab riskipositsioone erinevate riskiallikate vahel. Kolme sündmustele erinevalt reageeriva vara hoidmine võib vähendada koondumist, kuid ei kõrvalda kahjusid."
+    ],
+    "Risk": [
+      "Risk",
+      "Risk on tulemuste ebakindlus, sealhulgas kahjum, viivitatud ligipääs või rike. Varal, mis võib langeda 20%, on langusrisk ka siis, kui selle väärtus võib tõusta."
+    ],
+    "Cash flow": [
+      "Rahavoog",
+      "Rahavoog mõõdab tegelikult laekunud ja välja makstud raha. Kui ettevõte saab nädalaga 300 ja maksab 400, on netorahavoog −100 ka siis, kui raamatupidamises kajastati kasumit."
+    ],
+    "Asset": [
+      "Vara",
+      "Vara on kontrolli all olev või omandatud ressurss, mis võib anda majanduslikku kasu. Raha, seadmed või finantsnõue võivad olla varad; nende väärtus võib muutuda."
+    ],
+    "Liability": [
+      "Kohustis",
+      "Kohustis on olemasolev kohustus anda üle ressursse. Laenujääk 500 on kohustis ka siis, kui tagasimakse tähtaeg on järgmisel aastal."
+    ],
+    "Order": [
+      "Korraldus",
+      "Korraldus annab turule juhise osta või müüa kindlatel tingimustel. Pakkumine vahetada 100 ühikut teise vara 50 ühiku vastu loob korralduse, mitte tingimata lõpetatud tehingu."
+    ],
+    "Limit order": [
+      "Limiitkorraldus",
+      "Ostulimiit määrab maksimumhinna, müügilimiit miinimumhinna. Ostulimiit 10 lubab hinda 10 või vähem, kuid korraldus võib täitmata jääda. SunPoint Centeri automaatne sobitamine kasutab hinna ja koguse täpset vastavust."
+    ],
+    "Order book": [
+      "Korralduste raamat",
+      "Korralduste raamat näitab aktiivseid ostu- ja müügipakkumisi erinevate hindade ja koguste juures. Pakkumine osta 10 ühikut hinnaga 5 ei tõenda, et tehing hinnaga 5 on juba toimunud."
+    ],
+    "Trading pair": [
+      "Kauplemispaar",
+      "Paar näitab ühe vara hinda teises varas. Kui A/B = 2, maksab üks A kaks B-d. SP ja MV on projekti virtuaalsete varade näited."
+    ],
+    "Trading volume": [
+      "Kauplemismaht",
+      "Maht mõõdab perioodil täidetud tehinguid ühikutes või noteeritud väärtuses. 10 ja 15 ühiku tehingud annavad mahuks 25 ühikut; avatud korraldusi ei arvestata."
+    ],
+    "Candlestick": [
+      "Küünal",
+      "Küünal koondab ajavahemiku avamis-, kõrgeima, madalaima ja sulgemishinna. Kui O=10, H=14, L=9, C=12, ulatub keha 10–12 ning varjud 9 ja 14 juurde."
+    ],
+    "Spread": [
+      "Hinnavahe (spread)",
+      "Hinnavahe on parima müügi- ja ostupakkumise vahe. Kui ostjad pakuvad 98 ja müüjad küsivad 100, on hinnavahe 2; see on kaudne kauplemiskulu, mitte teenustasu."
+    ],
+    "Reserved assets": [
+      "Reserveeritud varad",
+      "Avatud korralduse jaoks reserveeritud varasid ei saa uuesti kulutada. Kui 100 saldost on 30 reserveeritud, on kuni täitmise või vabastamiseni saadaval ainult 70."
+    ],
+    "Volatility": [
+      "Volatiilsus",
+      "Volatiilsus kirjeldab hinnamuutuste suurust, mitte suunda. Hind, mis liigub 100-lt 120-le ja seejärel 90-le, kõigub rohkem kui 100 lähedal püsiv hind."
+    ],
+    "Commission": [
+      "Komisjonitasu",
+      "Komisjonitasu on teenuse või tehingu eest otseselt võetav tasu. Kui 100 pealt võetakse 2%, on tasu 2; tegelik tasu sõltub kehtivatest reeglitest."
+    ],
+    "Income": [
+      "Tulu",
+      "Tulu on perioodil teenitud väärtus. Palk 800 ning vabakutselise töö tulu 100 annavad enne mahaarvamisi kokku 900."
+    ],
+    "Expense": [
+      "Väljaminek",
+      "Väljaminek on vajaduse rahuldamiseks või ettevõtte käitamiseks tehtud väljaminek. Üür 300 ja toit 200 annavad kokku 500 kulu."
+    ],
+    "Profit": [
+      "Kasum",
+      "Kasum on perioodi tulu, millest on lahutatud asjakohased kulud. Tulust 500 kulude 350 lahutamisel jääb enne arvestamata makse kasumiks 150."
+    ],
+    "Loss": [
+      "Kahjum",
+      "Kahjum tekib, kui kulud ületavad tulu või vara müüakse soetamismaksumusest odavamalt. Ost hinnaga 100 ja müük hinnaga 80 tekitavad enne tasusid 20 kahjumit."
+    ],
+    "Net worth": [
+      "Netovara",
+      "Netovara võrdub varade ja kohustiste vahega. Kui vara on 5000 ja võlgu 2000, on netovara 3000."
+    ],
+    "Principal": [
+      "Põhisumma",
+      "Põhisumma on algne või tasumata summa enne intressi. Kui laen on 1000 ja intress 50, on algne põhisumma 1000."
+    ],
+    "Compound interest": [
+      "Liitintress",
+      "Liitintressiga arvestatakse tootlust nii põhisummalt kui kogunenud tootluselt. Püsiva 10% aastamäära korral kasvab 100 esmalt 110-ni ja kahe aasta lõpuks 121-ni, tasudeta."
+    ],
+    "Purchasing power": [
+      "Ostujõud",
+      "Ostujõud näitab, mida kindla summa eest osta saab. Kui leiva hind tõuseb 2-lt 2,5-le, saab sama 10 eest viie leiva asemel neli."
+    ],
+    "Deflation": [
+      "Deflatsioon",
+      "Deflatsioon on üldise hinnataseme püsiv langus. Ulatuslik 2% hinnalangus erineb ühe toote sooduskampaaniast; võlakoormus võib reaalväärtuses kasvada."
+    ],
+    "Emergency fund": [
+      "Hädaabifond",
+      "Hädaabifond on kättesaadavad säästud ootamatute kulude või kaotatud sissetuleku jaoks. Ootamatu remont hinnaga 300 näitab, miks likviidsus on oluline."
+    ],
+    "Debt": [
+      "Võlg",
+      "Võlg on kokkulepitud tingimustel teisele osapoolele tagastatav laenatud väärtus. Laenu 1000 tagastamine viie 220-suuruse maksena maksab põhisummast 100 rohkem."
+    ],
+    "Collateral": [
+      "Tagatis",
+      "Tagatis kindlustab kohustise ning maksmata jätmise korral võib selle lepingu alusel võõrandada või müüa. Varaga väärtuses 200 tagatud laen võib selle vara ohtu seada."
+    ],
+    "Exchange rate": [
+      "Vahetuskurss",
+      "Vahetuskurss väljendab ühe valuuta hinda teises. Kursiga 2 B ühe A kohta saab 10 A eest enne hinnavahet ja tasusid 20 B."
+    ],
+    "Real return": [
+      "Reaaltootlus",
+      "Reaaltootlus korrigeerib nominaaltootlust inflatsiooniga. 10% nominaalkasv 5% inflatsiooni korral annab umbes 4,76% reaaltootlust: 1,10/1,05−1."
+    ],
+    "ROI": [
+      "Investeeringutasuvus (ROI)",
+      "ROI võrdleb puhaskasumit algse kuluga. Kui kulu on 100 ja puhastulu 120, on ROI 20%; iseenesest see aega ei arvesta."
+    ],
+    "Portfolio": [
+      "Portfell",
+      "Portfell on hoitavate varade kogum. Kui positsioonid 60 ja 40 annavad kokku 100, on nende algsed osakaalud 60% ja 40%."
+    ],
+    "Drawdown": [
+      "Tipust langus (drawdown)",
+      "Drawdown mõõdab langust eelmisest tipust. Portfelli langus 1000-lt 750-le tähendab 25% langust; tagasi 1000-ni jõudmiseks on seejärel vaja 33,3% kasvu."
+    ],
+    "Position size": [
+      "Positsiooni suurus",
+      "Positsiooni suurus on tehingus võetud riskipositsiooni ulatus. Kui 100 ühikut ostetakse hinnaga 2, on nominaalne riskipositsioon 200; see erineb võimalikust kahjumist."
+    ],
+    "Risk/reward ratio": [
+      "Riski ja tasu suhe",
+      "Suhe võrdleb kavandatud kahjumit võimaliku kasumiga. Riskides 10-ga võimaliku 20 kasumi nimel, on suhe 1:2; see ei näita õnnestumise tõenäosust."
+    ],
+    "Bid": [
+      "Ostupakkumine (bid)",
+      "Bid on ostja pakutud hind. Pakkumiste 9 ja 10 korral on parim ostuhind 10, eeldusel et korraldused on aktiivsed."
+    ],
+    "Ask": [
+      "Müügipakkumine (ask)",
+      "Ask on müüja küsitud hind. Aktiivsete pakkumiste 11 ja 12 korral on parim müügihind 11."
+    ],
+    "Market order": [
+      "Turukorraldus",
+      "Turukorraldus taotleb kohest täitmist saadaolevate korralduste vastu, mitte garanteeritud hinda. Suur korraldus võib täituda mitme hinnaga."
+    ],
+    "Stop order": [
+      "Stoppkorraldus",
+      "Stoppkorraldus aktiveerub käivitushinna saavutamisel kauplemiskoha reeglite alusel. Turustopp käivitushinnaga 90 võib kiire languse korral täituda alla 90."
+    ],
+    "Stop-limit order": [
+      "Stopp-limiitkorraldus",
+      "Käivitushind vabastab turukorralduse asemel limiitkorralduse. Müügistopp 90 limiidiga 88 võib jääda täitmata, kui hind hüppab 85-ni."
+    ],
+    "Fill": [
+      "Täitmine (fill)",
+      "Täitmine on korralduse täidetud osa. Kui kaubeldakse 30 ühikuga 100-st, on korraldus osaliselt täidetud 30 ulatuses ja 70 jääb alles, kui osalist täitmist toetatakse."
+    ],
+    "Maker": [
+      "Likviidsuse lisaja (maker)",
+      "Maker lisab ootele jääva korralduse korralduste raamatusse. Parimast müügihinnast madalam ostulimiit lisab sageli likviidsust, selle asemel et kohe kaubelda."
+    ],
+    "Taker": [
+      "Likviidsuse võtja (taker)",
+      "Taker kaupleb olemasoleva korralduse vastu, kasutades saadaolevat likviidsust. Tüüpiline näide on turuost, mis sobitatakse olemasoleva müügikorraldusega."
+    ],
+    "Slippage": [
+      "Hinnanihe (slippage)",
+      "Hinnanihe on oodatud ja tegeliku täitmishinna erinevus. Kui oodati hinda 10, kuid maksti 10,2, on ebasoodne hinnanihe 0,2 ühiku kohta."
+    ],
+    "Market depth": [
+      "Turu sügavus",
+      "Sügavus on eri hinnatasemetel pakutav kogus. Kui hinnaga 10 on saada ainult 5 ühikut ning hinnaga 11 on 20, võib 10 ühiku ost ulatuda teisele tasemele."
+    ],
+    "Spot market": [
+      "Hetketurg (spot)",
+      "Hetketurul kaubeldakse varadega kauplemiskoha tavapäraste arveldusreeglite kohase üleandmisega. Mündi ost hetketurult erineb selle hinda jälgiva lepingu ostust."
+    ],
+    "Futures": [
+      "Futuurileping",
+      "Futuurileping määrab varaga seotud riskipositsiooni tulevaseks arvelduseks standardtingimustel. See võib väärtust võita või kaotada alusvara omamata."
+    ],
+    "Perpetual contract": [
+      "Tähtajatu leping",
+      "Tähtajatul tuletisinstrumendil ei ole üldjuhul fikseeritud lõppkuupäeva. Rahastamismaksed ja tagatisreeglid mõjutavad selle kulu ning positsioonid võidakse sundlikvideerida."
+    ],
+    "Leverage": [
+      "Finantsvõimendus",
+      "Võimendus suurendab riskipositsiooni kapitaliga võrreldes. Kui tagatis on 100 ja võimendus 5×, on riskipositsioon 500; 10% ebasoodne liikumine vastab enne muid kulusid 50-le."
+    ],
+    "Margin": [
+      "Marginaal ehk tagatis",
+      "Marginaal on finantsvõimendusega riskipositsiooni toetamiseks vajalik tagatis. Alg- ja säilitusnõuded erinevad; alla säilitustaseme langemine võib käivitada likvideerimise."
+    ],
+    "Liquidation": [
+      "Sundlikvideerimine",
+      "Likvideerimine on tagatisreeglite alusel sundvähendamine või sulgemine. Võimendusega positsioon võidakse sulgeda enne, kui omanik valib väljumise; tasud ja hinnahüpped võivad kahjumit suurendada."
+    ],
+    "Long position": [
+      "Pikk positsioon",
+      "Pikk positsioon saab üldiselt kasu vara hinna tõusust ja kaotab hinna langemisel. Ost hinnaga 10 ning müük hinnaga 12 annavad enne kulusid 2 ühiku kohta."
+    ],
+    "Short position": [
+      "Lühike positsioon",
+      "Lühike positsioon teenib üldiselt hinnalangusest ja kaotab hinnatõusul. Laenatud vara müük hinnaga 10 ja tagasiost hinnaga 8 annavad enne kulusid 2; kahjum võib olla märkimisväärne."
+    ],
+    "Funding rate": [
+      "Rahastamismäär",
+      "Rahastamine on paljudel tähtajatute lepingute turgudel pooltevaheline perioodiline makse. Selle märk ja arvutus määravad, kes maksab; see võib korduvalt muutuda."
+    ],
+    "OHLC": [
+      "Avamis-, kõrgeim, madalaim ja sulgemishind (OHLC)",
+      "OHLC tähistab avamis-, kõrgeimat, madalaimat ja sulgemishinda. Väärtused 10, 13, 8, 11 võtavad perioodi kokku, kuid ei näita selle sees hindade järjestust."
+    ],
+    "Timeframe": [
+      "Ajaraam",
+      "Ajaraam on graafiku ühe tulba esindatud ajavahemik. Neli 15-minutilist tulpa katavad ühe tunni, kuid üks tunniküünal varjab nende sisemise kõikumise."
+    ],
+    "Trend": [
+      "Trend",
+      "Trend on hindade püsiv suund vaadeldaval perioodil. Kõrgemad tipud ja kõrgemad põhjad võivad kirjeldada tõusutrendi, kuid ei garanteeri selle jätkumist."
+    ],
+    "Support": [
+      "Toetustase",
+      "Toetustase on piirkond, kus ostmine varem langust aeglustas. Mitu põrget 90 lähedal võib näidata toetust, kuid tase võib murduda."
+    ],
+    "Resistance": [
+      "Vastupanutase",
+      "Vastupanutase on piirkond, kus müümine varem tõusu aeglustas. Hinna tagasipöördumine 110 lähedal võib osutada vastupanule, ennustamata tulevast hinda."
+    ],
+    "Moving average (MA)": [
+      "Libisev keskmine (MA)",
+      "Lihtne libisev keskmine silub viimase kindla arvu vaatlusi. Hindade 10, 12, 14 kolme perioodi keskmine on 12; see jääb hinnast maha."
+    ],
+    "EMA": [
+      "Eksponentsiaalne libisev keskmine (EMA)",
+      "EMA annab uuematele hindadele suurema kaalu kui vanematele. See reageerib sama pikkusega lihtkeskmisest kiiremini, kuid võib siiski anda eksitavaid signaale."
+    ],
+    "RSI": [
+      "Suhtelise tugevuse indeks (RSI)",
+      "RSI on impulsiostsillaator, mis võrdleb hiljutisi tõuse ja langusi skaalal 0–100. Näit üle 70 võib viidata tugevale hiljutisele tõusule, mitte automaatsele müügisignaalile."
+    ],
+    "MACD": [
+      "Liikuvate keskmiste lähenemine ja lahknemine (MACD)",
+      "MACD lahutab tavaliselt kiiremast EMA-st aeglasema ja võrdleb tulemust signaalijoonega. See kirjeldab trendi impulssi; joonte ristumised ei ole garanteeritud prognoosid."
+    ],
+    "Bull market": [
+      "Pulliturg",
+      "Pulliturg on pikema perioodi vältel üldiselt tõusev turg. Ühest positiivsest päevast ei piisa selle tuvastamiseks."
+    ],
+    "Bear market": [
+      "Karuturg",
+      "Karuturg on püsiv ulatuslik langus. Ajutised taastumised võivad toimuda ka pikema languse lõppemiseta."
+    ],
+    "Consolidation": [
+      "Konsolideerumine",
+      "Konsolideerumine kirjeldab suhteliselt kitsast hinnaliikumise perioodi trendide järel või vahel. 95 ja 105 vahel kõikuvaid hindu võib pidada vahemiku näiteks."
+    ],
+    "ATH / ATL": [
+      "Ajalooline maksimum ja miinimum (ATH / ATL)",
+      "ATH ja ATL on kindlas ajalooperioodis registreeritud kõrgeim ja madalaim hind. Need sõltuvad kauplemiskohast ja andmete ulatusest ning neid võib ületada."
+    ],
+    "Blockchain": [
+      "Plokiahel",
+      "Plokiahel talletab järjestatud kirjeid seotud plokkides, mida kontrollitakse võrgu reeglite järgi. Vana kirje muutmine nõuab üldjuhul võrgu turvaeelduste ületamist; see ei ole võluväel muutumatu."
+    ],
+    "Cryptocurrency": [
+      "Krüptovaluuta",
+      "Krüptovaluuta on digitaalne vara, mille ülekanded kasutavad krüptograafilist autoriseerimist ja võrgu pearaamatut. Selle turuväärtus võib kõikuda ja see ei ole sama mis pangahoius."
+    ],
+    "Bitcoin (BTC)": [
+      "Bitcoin (BTC)",
+      "Bitcoin on võrdõigusvõrk, mille oma vara on BTC ja mis kasutab töötõendit. Tehingud registreeritakse selle plokiahelas; omand ja hind on eraldi küsimused."
+    ],
+    "Ethereum (ETH)": [
+      "Ethereum (ETH)",
+      "Ethereum on programmeeritav plokiahel, mis kasutab ETH-d võrgutasudeks ja panusetõendiga turvalisuseks. Rakendused saavad pelga saldode ülekandmise asemel kasutada nutilepinguid."
+    ],
+    "Coin": [
+      "Krüptomünt",
+      "Münt on tavaliselt plokiahela oma vara, näiteks BTC Bitcoini või ETH Ethereumi võrgus. Oma müntidega võib tasuda võrgutasusid."
+    ],
+    "Token": [
+      "Token",
+      "Plokiahela token tähistab üldjuhul olemasoleva võrgu lepingu või protokolli hallatavaid õigusi või saldosid. Sellel ei pea olema oma plokiahelat ega turuväärtust."
+    ],
+    "Altcoin": [
+      "Altcoin",
+      "Altcoin on muude krüptovaluutade kui Bitcoini mitteametlik nimetus, mille kasutus võib erineda. Nimetus ise ei näita kvaliteeti ega riski."
+    ],
+    "Stablecoin": [
+      "Stabiilne krüptoraha (stablecoin)",
+      "Stablecoin püüab jälgida võrdlusväärtust, sageli tavavaluutat. Reservid, tagatised või algoritmid võivad seotust toetada, kuid token võib selle siiski kaotada."
+    ],
+    "Depeg": [
+      "Hinnaseose kadumine (depeg)",
+      "Depeg tekib, kui vara hind eemaldub sihthinnast. Dollariga seotud tokeni kauplemine 0,85 dollariga tähendab 15% kõrvalekallet allapoole sihti."
+    ],
+    "Tokenomics": [
+      "Tokenoomika",
+      "Tokenoomika kirjeldab tokensüsteemi pakkumist, jaotust, vabastamisgraafikuid ja majanduslikke stiimuleid. Eelseisev suur vabastamine võib suurendada ringluses olevat pakkumist hinnalangust garanteerimata."
+    ],
+    "Market capitalization": [
+      "Turukapitalisatsioon",
+      "Turukapitalisatsioon võrdub tavaliselt ringluses oleva pakkumise ja hetkehinna korrutisega. Miljon ühikut hinnaga 2 annab 2 miljonit; see ei ole sisse pandud ega väljamaksmiseks saadaval olev raha."
+    ],
+    "Circulating supply": [
+      "Ringluses olev pakkumine",
+      "Ringluses olev pakkumine hindab andmeteenuse pakkuja meetodil avalikkusele kättesaadavaid ühikuid. Kui olemas on 1000 tokenit, kuid 400 on lukustatuna välja jäetud, võib ringluses olla 600."
+    ],
+    "Maximum supply": [
+      "Maksimaalne pakkumine",
+      "Maksimaalne pakkumine on protokolli reeglite kohane väljalaske ülempiir, kui see on olemas. Ülempiir 1000 ei tähenda, et kõik 1000 on juba välja lastud."
+    ],
+    "FDV": [
+      "Täielikult lahjendatud väärtus (FDV)",
+      "FDV hindab väärtust laiema pakkumisnäitaja, sageli maksimaalse pakkumise korrutamisel hetkehinnaga. Ülempiir 1000 hinnaga 2 annab 2000 vastavalt andmeteenuse definitsioonile."
+    ],
+    "Minting": [
+      "Tokenite vermimine (minting)",
+      "Vermimine loob uusi ühikuid tokeni või protokolli reeglite järgi. 100 uue tokeni väljalaskmine suurendab kogupakkumist 100 võrra, kui muud muutused seda ei tasakaalusta."
+    ],
+    "Token burn": [
+      "Tokenite põletamine",
+      "Põletamine eemaldab tokenid protokolli reeglite järgi kulutatavast pakkumisest. 100 põletamisel 1000-st jääb muid muutusi eeldamata alles 900 kulutatavat ühikut; hind ei pea tõusma."
+    ],
+    "Vesting": [
+      "Järkjärguline vabastamine (vesting)",
+      "Vesting muudab eraldatud tokenid kättesaadavaks vastavalt tingimustele või ajakavale. Kui 120 ühikut vabastatakse 12 võrdse kuu jooksul, saadakse 10 kuus."
+    ],
+    "Halving": [
+      "Poolitamine (halving)",
+      "Poolitamine vähendab poole võrra protokolli määratud väljalasketasu. Tasu langus 6-lt 3-le vähendab seda emissioonikomponenti, mitte olemasolevaid saldosid."
+    ],
+    "Hash": [
+      "Räsi",
+      "Räsi on räsifunktsiooniga andmetest arvutatud kindla pikkusega sõrmejälg. Väike sisendi muudatus muudab räsi tavaliselt märgatavalt; räsimine ei ole krüpteerimine."
+    ],
+    "Block": [
+      "Plokk",
+      "Plokk koondab kirjeid ja metaandmeid plokiahela reeglite järgi. Tavaliselt viitab see eelmisele plokile; võrgud erinevad plokkide vastuvõtu viisi poolest."
+    ],
+    "Node": [
+      "Sõlm",
+      "Sõlm on võrgus osalev tarkvara või masin. Mõned sõlmed kontrollivad kirjeid iseseisvalt, teised teenindavad kergkliente või edastavad andmeid."
+    ],
+    "Consensus": [
+      "Konsensus",
+      "Konsensus hõlmab reegleid ja mehhanisme, mis võimaldavad osalejatel kokku leppida pearaamatu kehtivas seisundis. Protokollid lahendavad konkureerivaid ajalugusid erinevalt."
+    ],
+    "Proof of Work (PoW)": [
+      "Töötõend (PoW)",
+      "PoW kasutab arvutustööd, et konkureerivate plokiajalugude pakkumine oleks kulukas. Bitcoini kaevandajad otsivad kehtivaid räsisid, sõlmed aga kontrollivad tulemusi."
+    ],
+    "Proof of Stake (PoS)": [
+      "Panusetõend (PoS)",
+      "PoS kasutab seotud panust ja protokolli stiimuleid valideerijate valimiseks või karistamiseks. Reeglid varieeruvad ja ebaaus käitumine võib tuua karistusi."
+    ],
+    "Mining": [
+      "Kaevandamine",
+      "PoW kaevandamisel võisteldakse arvutamise teel kehtivate plokkide loomises. Majandustulemuse määravad tasud, riistvara ja energia kulud; kasum ei ole kindel."
+    ],
+    "Validator": [
+      "Valideerija",
+      "Valideerija osaleb plokkide kontrollimises või pakkumises konsensusreeglite alusel. Paljudes PoS süsteemides peab ta varasid panustama ja täitma kättesaadavusnõudeid."
+    ],
+    "Transaction ID (TxID)": [
+      "Tehingu tunnus (TxID)",
+      "Tehingu tunnus identifitseerib võrgutehingu ja aitab leida selle staatuse plokiahela uurijast. Tunnus üksi ei tõenda edukat täitmist."
+    ],
+    "Confirmation": [
+      "Kinnitus",
+      "Kinnitus näitab tehingu plokki lisamist või täiendavaid plokke võrgu reeglite järgi. Rohkem kinnitusi vähendab sageli tehingu tagasipööramise riski, kuid vastuvõtupoliitika erineb."
+    ],
+    "Finality": [
+      "Lõplikkus (finality)",
+      "Lõplikkus kirjeldab, kui kindlalt võrk tehingu arveldatuks loeb. Mõned protokollid pakuvad tõenäosuslikku lõplikkust, teiste puhul toimub selgesõnaline lõplik kinnitamine eelduste alusel."
+    ],
+    "Mempool": [
+      "Ootel tehingute kogum (mempool)",
+      "Mempool on sõlme kogum ootel tehingutest, mis ootavad plokki lisamist. Sõlmedel võivad olla erinevad ootel tehingute kogumid ja plokki lisamine ei ole tagatud."
+    ],
+    "Gas": [
+      "Gaas (gas)",
+      "Gaas mõõdab arvutusressursi kasutust näiteks Ethereumi võrgus. Kasutatud gaasi ja efektiivse gaasihinna korrutis määrab tasu ühe komponendi; keerukamad toimingud nõuavad sageli rohkem gaasi."
+    ],
+    "Smart contract": [
+      "Nutileping",
+      "Nutileping on võrgus käivitatav kood, mis muudab seisundit kindlate reeglite järgi. Tingdeponeerimisleping võib vabastada raha, kui koodis sätestatud tingimused on täidetud, kuid vead või halvad sisendid on endiselt võimalikud."
+    ],
+    "Layer 1": [
+      "Esimene kiht (Layer 1)",
+      "Layer 1 on põhiplokiahel, kus tehingud arveldatakse oma konsensuse järgi. Näited on Bitcoin ja Ethereum; nende turvalisus ja läbilaskevõime erinevad."
+    ],
+    "Layer 2": [
+      "Teine kiht (Layer 2)",
+      "Layer 2 süsteemid töötlevad tegevust väljaspool põhilist täitmiskihti ning kasutavad L1-te arvelduse või turvalisuse teatud osade jaoks. Lahendustel on erinevad väljamakse- ja usaldamise eeldused."
+    ],
+    "Fork": [
+      "Hargnemine (fork)",
+      "Fork on plokiahela ajaloo või protokolli reeglite lahknemine. Kõva hargnemine võib luua ühildumatud reeglid; see ei tekita alati eraldi püsivat valuutat."
+    ],
+    "Bridge": [
+      "Sild (bridge)",
+      "Sild edastab võrkude vahel sõnumeid või varade esindusi. See võib varad ühes võrgus lukustada ja teises esindusühikuid emiteerida; rikked võivad põhjustada kahju."
+    ],
+    "Oracle": [
+      "Oraakel",
+      "Oraakel edastab plokiahela rakendusele andmeid, näiteks välise hinna. Kui laenuleping saab vale hinna, võivad ka selle otsused olla valed."
+    ],
+    "DeFi": [
+      "Detsentraliseeritud rahandus (DeFi)",
+      "DeFi tähistab plokiahela protokollidele ehitatud finantsrakendusi, millele pääseb sageli otse rahakoti kaudu. Koodi, halduse, likviidsuse ja oraaklite riskid jäävad alles."
+    ],
+    "CEX": [
+      "Tsentraliseeritud börs (CEX)",
+      "CEX on keskse organisatsiooni käitatav börs, mis sageli hoiab klientide varasid. Kontosaldod võivad olla sisemised kirjed, mitte otsesed omandid plokiahelas."
+    ],
+    "DEX": [
+      "Detsentraliseeritud börs (DEX)",
+      "DEX täidab vahetusi plokiahela protokollide kaudu, tavaliselt kasutajate rahakotte kasutades. Mõned kasutavad likviidsuskogumeid, teised korralduste raamatuid; nutilepingute riskid jäävad."
+    ],
+    "AMM": [
+      "Automaatne turutegija (AMM)",
+      "AMM kasutab ühendatud varade vahetushinna määramiseks reeglit. Levinud mudel on x×y=k; ühe vara ost muudab suhet ja seega pakutavat hinda."
+    ],
+    "Liquidity pool": [
+      "Likviidsuskogum",
+      "Kogum hoiab protokolli vahetusteks või muudeks toiminguteks saadaolevaid varasid. Selle suurus ja varade koosseis mõjutavad hindu, tasusid ja pakkujate riskipositsiooni."
+    ],
+    "Liquidity provider (LP)": [
+      "Likviidsuse pakkuja (LP)",
+      "LP kohustab varasid turu või kogumi kasutusse selle reeglite kohaselt. Tasud võivad koguneda, kuid varahindade muutus ja lepingurikked võivad põhjustada kahju."
+    ],
+    "Impermanent loss": [
+      "Ajutine kahjum (impermanent loss)",
+      "Ajutine kahjum võrdleb pärast suhteliste hindade muutust AMM-i pakkuja positsiooni lihtsalt hoiustatud varade hoidmisega. Tasud võivad seda kompenseerida, kuid väljavõtmine võib puudujäägi realiseerida."
+    ],
+    "Staking": [
+      "Panustamine (staking)",
+      "Protokollis panustamine seob varasid võrgu konsensuse toetamiseks, mille eest võib saada tasu. Lukustusperioodid, karistused ja hinnalangus võivad tasud ületada; börsitooted võivad toimida teisiti."
+    ],
+    "Yield farming": [
+      "Tootlusfarmimine (yield farming)",
+      "Tootlusfarmimine kasutab DeFi positsioone tasude, intressi või stiimulitokenite saamiseks. Noteeritud tootlus võib kiiresti muutuda ega ole garanteeritud kasum."
+    ],
+    "APR": [
+      "Aastane protsendimäär (APR)",
+      "APR teisendab määra aasta baasile, eeldamata lihtsas näites reinvesteerimist. 12% aastase lihtintressiga teenib 100 aastas enne tasusid 12; laenutingimuste avalikustamine võib sisaldada tasusid."
+    ],
+    "APY": [
+      "Aastane protsenditootlus (APY)",
+      "APY väljendab aastast kasvu koos liitintressiga esitatud eeldustel. Kui püsiv 1% kuus reinvesteerida, on aastane kasv umbes 12,68%; tegelik tulemus võib erineda."
+    ],
+    "TVL": [
+      "Lukustatud koguväärtus (TVL)",
+      "TVL hindab protokolli paigutatud varade hetkeväärtust. Protokolli TVL võib kasvada üksnes tokenihindade tõusu tõttu; arvestusmeetodid erinevad."
+    ],
+    "DAO": [
+      "Detsentraliseeritud autonoomne organisatsioon (DAO)",
+      "DAO koordineerib otsuseid kokkulepitud haldusmehhanismide, sageli lepingute ja hääletamise abil. Hääletusõigus võib olla koondunud; detsentraliseeritus sõltub ülesehitusest."
+    ],
+    "NFT": [
+      "Mitteasendatav token (NFT)",
+      "NFT on identifikaatori järgi eristatav token, mitte omavahel asendatavad ühikud. Kunstiga seotud NFT omamine ei anna automaatselt autoriõigust."
+    ],
+    "Wallet": [
+      "Rahakott",
+      "Rahakott haldab tehingute autoriseerimiseks vajalikke tunnuseid või liideseid. Varad on kirjas pearaamatus, neid ei hoita füüsiliselt rahakotirakenduses."
+    ],
+    "Public address": [
+      "Avalik aadress",
+      "Aadress identifitseerib võrgus sihtkoha või konto. Ühe ahelaga ühilduvat aadressi ei pruugi olla ohutu teises kasutada; kontrolli võrku ja saajat."
+    ],
+    "Private key": [
+      "Privaatvõti",
+      "Privaatvõti autoriseerib allkirju, millega juhitakse varasid või kontosid. Selle kätte saaja võib saada kontrolli; seda ei tohi jagada klienditoega ega sisestada tundmatutel saitidel."
+    ],
+    "Seed phrase": [
+      "Taastamisfraas (seed phrase)",
+      "Taastamisfraasi abil saab rahakoti võtmed selle tuletusreeglite järgi uuesti luua. Igaüks, kellel on fraas, võib rahakoti taastada; ära avalda seda sõnumites, kuvatõmmistel ega videoõppetundides."
+    ],
+    "Custodial wallet": [
+      "Hooldusrahakott (custodial wallet)",
+      "Haldur kontrollib võtmeid või varadele ligipääsu kasutaja nimel. Konto taastamine võib olla lihtsam, kuid ligipääs sõltub teenusepakkuja maksevõimest ja reeglitest."
+    ],
+    "Self-custody": [
+      "Iseseisev varahoid (self-custody)",
+      "Iseseisev varahoid tähendab, et allkirjastamistunnuseid kontrollib kasutaja. Taastamisandmete kaotamine või pahatahtliku tehingu allkirjastamine võib varadele ligipääsu jäädavalt eemaldada."
+    ],
+    "Hot wallet": [
+      "Kuum rahakott",
+      "Kuum rahakott kasutab allkirjastamistunnuseid internetiga ühendatud keskkonnas. See võib olla mugav, kuid on avatud pahavarale ja andmepüügile."
+    ],
+    "Cold wallet": [
+      "Külm rahakott",
+      "Külmhoid hoiab allkirjastamistunnused võrgust väljas. See vähendab osa võrguriskidest, kuid füüsiline kaotus, halvad varukoopiad ja pahatahtlikud kinnitused jäävad võimalikuks."
+    ],
+    "2FA": [
+      "Kahefaktoriline autentimine (2FA)",
+      "2FA nõuab kaht erinevat autentimistegurit, näiteks salasõna ja riistvaravõtit. See aitab kontosid kaitsta, kuid ei saa varastatud võtmega allkirjastatud tehingut tagasi pöörata."
+    ],
+    "Phishing": [
+      "Andmepüük (phishing)",
+      "Andmepüük teeskleb usaldusväärset teenust, et varastada autentimisandmeid või kinnitusi. Taastamisfraasi küsiv võlts klienditoe sõnum on hoiatusmärk, olenemata selle kaubamärgist."
+    ],
+    "Rug pull": [
+      "Petlik projektist lahkumine (rug pull)",
+      "Rug pull on petlik projektist lahkumine, mille puhul korraldajad võtavad välja või hülgavad lubatud väärtuse. Viimistletud veebisait või audit ei kõrvalda seda riski."
+    ],
+    "Pump and dump": [
+      "Hinna ülespumpamine ja mahamüümine (pump and dump)",
+      "Skeem surub vara kunstlikult esile, enne kui siseringi liikmed selle tekitatud nõudlusse müüvad. Hilisemad ostjad võivad nõudluse kokkuvarisemisel kahju saada; koordineeritud manipuleerimine võib olla ebaseaduslik."
+    ],
+    "FOMO": [
+      "Ilmajäämishirm (FOMO)",
+      "FOMO on surve tegutseda, sest teised näivad kasumit teenivat. Kiire hinnatõus võib tekitada kiireloomulisuse tunde, andmata tõendeid tulevase väärtuse kohta."
+    ],
+    "FUD": [
+      "Hirm, ebakindlus ja kahtlus (FUD)",
+      "FUD kirjeldab turuaruteludes hirmu, ebakindlust ja kahtlust. Negatiivsed uudised võivad olla tõesed või eksitavad; silt ei määra, kummaga on tegemist."
+    ],
+    "Token approval": [
+      "Tokeni kasutusluba",
+      "Kasutusluba võib autoriseerida lepingu tokeneid kulutama kuni piirsummani. Piiramatu luba võib seada ka tulevased saldod volitatud kulutaja väärkasutuse ohtu."
+    ],
+    "Smart-contract audit": [
+      "Nutilepingu audit",
+      "Audit kontrollib kindlas ulatuses koodi vigu ja turvaprobleeme. Ka lõpetatud audit ei taga, et leping on ohutu või token säilitab väärtuse."
+    ],
+    "SunPoints (SP)": [
+      "SunPoints (SP) – päikesepunktid",
+      "SunPoints on sisemised virtuaalsed õppepreemiad, mitte seaduslik maksevahend ega plokiahela krüptovaluuta. Harjutussaldo ei ole pangakonto saldo ega lubadus lunastada seda pärisrahaks."
+    ],
+    "ELcoin": [
+      "ELcoin – virtuaalne vahetusühik",
+      "ELcoin on projekti sisemine virtuaalne vahetusühik. See näitlikustab õppevarade vahetamist projekti reeglite alusel, mitte avalikul turul kaubeldavat krüptovaluutat."
+    ],
+    "VIP minutes (MV)": [
+      "VIP-minutid (MV)",
+      "MV tähistab projektis VIP-aja virtuaalseid ühikuid. Näiteks 60 minutit võrdub ühe tunni, mitte 60 rahaühikuga."
+    ],
+    "Virtual market": [
+      "Virtuaalturg",
+      "Siseturg näitlikustab virtuaalsete varadega vahetust, korraldusi ja hindade kujunemist. Üldised õppetunnid tegelikest finantstoodetest ei tähenda, et need tooted oleksid siin saadaval."
+    ],
+    "Bank deposit": [
+      "Pangahoius",
+      "Hoius on kokkulepitud tingimustel panka paigutatud raha. Tähtajaline hoius võib varajast väljavõtmist piirata; intress ja kaitse sõltuvad lepingust ning jurisdiktsioonist."
+    ],
+    "Current account": [
+      "Arvelduskonto",
+      "Arvelduskontot kasutatakse igapäevaste maksete ja laekumiste jaoks. Sinna võib laekuda palk ja sealt saab maksta üüri; saldo ei pea teenima intressi."
+    ],
+    "Credit limit": [
+      "Krediidilimiit",
+      "Krediidilimiit on lepingu alusel lubatud maksimaalne laenusumma. Kui limiit on 500 ja kasutatud krediit 200, on alles olev limiit tavaliselt 300, sõltuvalt broneeringutest ja tasudest."
+    ],
+    "Grace period": [
+      "Ajapikendus (grace period)",
+      "Ajapikendus võib tingimuste täitmisel võimaldada intressivaba tagasimakset. Kohustusliku makse tegemata jätmine võib käivitada intressi; sularaha väljavõtted võivad olla välistatud."
+    ],
+    "Overdraft": [
+      "Arvelduskrediit",
+      "Arvelduskrediit võimaldab kontol kulutada üle oma saldo kokkulepitud piirides. Kui saadaval on 100 ja kulutatakse 120, kasutatakse enne tasusid 20 arvelduskrediiti."
+    ],
+    "Mortgage": [
+      "Hüpoteeklaen",
+      "Hüpoteeklaen on kinnisvaraga tagatud laen. Tagasimaksekohustuste täitmata jätmisel võib laenusaaja täitemenetluse käigus kinnisvara kaotada; menetlused sõltuvad kohalikust õigusest."
+    ],
+    "Amortization schedule": [
+      "Laenu tagasimaksegraafik",
+      "Tagasimaksegraafik näitab, kuidas maksed vähendavad põhisummat ja katavad intressi. Makse 100, mis sisaldab 30 intressi, vähendab põhisummat 70 võrra, arvestamata tasusid."
+    ],
+    "Refinancing": [
+      "Refinantseerimine",
+      "Refinantseerimine asendab olemasoleva võla uue rahastusega. Madalam intress võib intressikulu vähendada, kuid pikem tähtaeg või vormistamistasud võivad suurendada kogukulu."
+    ],
+    "Fixed interest rate": [
+      "Fikseeritud intressimäär",
+      "Fikseeritud määr püsib lepingus määratud perioodi jooksul muutumatu. Kolmeks aastaks 6% juures fikseeritud laen ei järgi selle jooksul automaatselt turuintresside muutusi."
+    ],
+    "Variable interest rate": [
+      "Muutuv intressimäär",
+      "Muutuv määr muutub vastavalt võrdlusmäärale või lepingureeglile. 3% võrdlusmäär pluss 2% marginaali annab 5%; võrdlusmäära tõus võib makseid suurendada."
+    ],
+    "Credit history": [
+      "Krediidiajalugu",
+      "Krediidiajalugu kajastab varasemaid laenu- ja tagasimakseandmeid. Õigeaegsed maksed ja võlgnevused võivad sõltuvalt laenuandja reeglitest mõjutada tema hinnangut."
+    ],
+    "Default": [
+      "Kohustise täitmata jätmine (default)",
+      "Default tähendab võlakohustise tingimuste täitmata jätmist. Kohustusliku võlakirjamakse vahelejätmine võib olla rikkumine; õiguslikud tagajärjed erinevad."
+    ],
+    "Deposit insurance": [
+      "Hoiuste tagamine",
+      "Hoiuste tagatisskeemid võivad tagatud panga maksejõuetuse korral hüvitada kõlblikud hoiused seadusliku piirmäärani. Need ei kaitse tavaliselt aktsiaid ega krüptoturu kahjusid."
+    ],
+    "KYC": [
+      "Kliendi tundmise kohustus (KYC)",
+      "KYC menetlused kontrollivad isikusamasust ja mõnikord konto eesmärki. Reguleeritud teenusepakkuja võib küsida isikut tõendavat dokumenti; ära kunagi saada dokumente kontrollimata kontaktidele."
+    ],
+    "AML": [
+      "Rahapesu tõkestamine (AML)",
+      "AML hõlmab ebaseaduslike vahendite pesu avastamise ja vältimise kontrollimeetmeid. Pank võib vastavalt kehtivatele reeglitele uurida ebatavalisi ülekandeid või küsida tõendeid nende päritolu kohta."
+    ],
+    "GDP": [
+      "Sisemajanduse koguprodukt (SKP, GDP)",
+      "SKP mõõdab majanduses kindlal perioodil toodetud lõppkaupade ja -teenuste väärtust. See mõõdab tootmist, mitte elatustaseme kõiki aspekte."
+    ],
+    "Nominal GDP": [
+      "Nominaalne SKP",
+      "Nominaalne SKP kasutab jooksvaid hindu. Kui tootmine jääb samaks, aga hinnad tõusevad 10%, võib nominaalne SKP ilma füüsilise toodangu kasvuta tõusta 10%."
+    ],
+    "Real GDP": [
+      "Reaalne SKP",
+      "Reaalne SKP korrigeerib tootmisnäitajaid hinnamuutustega. Kui toodang kasvab pärast hinnamõju eemaldamist 3%, on reaalse SKP kasv umbes 3%."
+    ],
+    "Consumer price index (CPI)": [
+      "Tarbijahinnaindeks (THI, CPI)",
+      "THI jälgib esindusliku tarbijakorvi hinnamuutusi. Tõus 100-lt 105-le tähendab, et indeks kasvas 5%, mitte tingimata iga majapidamise kulud."
+    ],
+    "Producer price index (PPI)": [
+      "Tootjahinnaindeks (PPI)",
+      "PPI mõõdab tootjate saadavate hindade muutusi statistilise metoodika järgi. Tehasehindade tõus võib hiljem mõjutada tarbijahindu, kuid ülekandumine ei ole automaatne."
+    ],
+    "Recession": [
+      "Majanduslangus",
+      "Majanduslangus on majandustegevuse märkimisväärne ulatuslik langus perioodi jooksul. Reaalse SKP kaks languskvartalit on levinud lühikokkuvõte, mitte üldkehtiv ametlik määratlus."
+    ],
+    "Stagflation": [
+      "Stagflatsioon",
+      "Stagflatsioon ühendab nõrga majandustegevuse kõrge inflatsiooniga. Hinnad võivad tõusta isegi siis, kui tootmine stagneerub ja tööhõiveolud halvenevad."
+    ],
+    "Disinflation": [
+      "Desinflatsioon",
+      "Desinflatsioon tähendab inflatsioonimäära langust, kuigi hinnad võivad edasi tõusta. Inflatsiooni langemine 8%-lt 3%-le tähendab aeglasemat hinnatõusu, mitte hinnalangust."
+    ],
+    "Central bank": [
+      "Keskpank",
+      "Keskpank haldab rahanduslikke funktsioone, näiteks baasintresse ja arveldustaristut. Selle ülesannete hulka võib kuuluda hinnastabiilsus; see ei ole tavaline jaepank."
+    ],
+    "Policy rate": [
+      "Rahapoliitiline intressimäär",
+      "Baasintress on keskpanga intressimäärainstrument. Selle tõstmine võib rahastamistingimusi karmistada, kuid jaelaenude intressid ei pea muutuma sama palju."
+    ],
+    "Monetary policy": [
+      "Rahapoliitika",
+      "Rahapoliitika kasutab keskpanga vahendeid rahastamistingimuste ja majanduse mõjutamiseks. Intressimuutused võivad laenamist, nõudlust ja inflatsiooni mõjutada viivitusega."
+    ],
+    "Fiscal policy": [
+      "Eelarvepoliitika",
+      "Eelarvepoliitika puudutab valitsuse kulutusi ja maksustamist. Avalike investeeringute suurendamine võib mõjutada nõudlust; oluline on ka rahastamine ja pikaajaline mõju."
+    ],
+    "Budget deficit": [
+      "Eelarvepuudujääk",
+      "Riigieelarve puudujääk tekib, kui perioodi kulud ületavad tulusid. Kulud 120 ja tulud 100 annavad puudujäägiks 20; see erineb koguvõlast."
+    ],
+    "Public debt": [
+      "Riigivõlg",
+      "Riigivõlg on määratluse kohaselt valitsusasutuste tasumata laenud. See on kohustiste seis, eelarvepuudujääk aga voog ajas."
+    ],
+    "Quantitative easing (QE)": [
+      "Kvantitatiivne lõdvendamine (QE)",
+      "QE hõlmab üldjuhul keskpanga varaoste finantstingimuste leevendamiseks. Ostud võivad vähendada pikaajalist tootlust, kuid nende majanduslik mõju varieerub."
+    ],
+    "Currency depreciation": [
+      "Valuuta odavnemine",
+      "Odavnemine on valuuta vahetusväärtuse langus teise valuuta suhtes. Kui ühe A eest saab 1 B asemel 0,8 B, on A B suhtes odavnenud 20%."
+    ],
+    "Trade balance": [
+      "Kaubandusbilanss",
+      "Kaubandusbilanss on kindla mõõtmisviisi kohaselt eksport miinus import. Eksport 80 ja import 100 annavad puudujäägiks 20."
+    ],
+    "Stock": [
+      "Aktsia",
+      "Aktsia esindab omandiosa ettevõttes. Selle omanik võib aktsia tingimuste kohaselt saada dividende või hääleõiguse, kuid hind ja väljamaksed on ebakindlad."
+    ],
+    "Bond": [
+      "Võlakiri",
+      "Võlakiri on kindlate maksetingimustega võlaväärtpaber. Võlakiri nimiväärtusega 1000, mis maksab aastas 5%, lubab oma tingimustel 50 aastas, arvestades emitendi maksejõuetuse riski."
+    ],
+    "Coupon": [
+      "Kupong",
+      "Kupong on võlakirja tingimustes määratud intressimakse. Fikseeritud aastakupong 4% nimiväärtuselt 1000 on 40 aastas, olenemata hetke turuhinnast."
+    ],
+    "Maturity": [
+      "Lunastustähtaeg",
+      "Lunastustähtaeg on võlainstrumendi kavandatud lõppkuupäev. Viieaastase võlakirja põhisumma tuleb üldjuhul sel kuupäeval tasuda, kui tingimused või maksejõuetus ei muuda tulemust."
+    ],
+    "Face value": [
+      "Nimiväärtus",
+      "Nimiväärtus on võlaväärtpaberi deklareeritud põhisumma. Võlakiri nimiväärtusega 100 võib kaubelda hinnaga 95 või 105, kuid lepinguline põhisumma jääb 100-ks."
+    ],
+    "Yield to maturity (YTM)": [
+      "Lunastustähtajani tootlus (YTM)",
+      "YTM on diskontomäär, mis võrdsustab võlakirja hinna lubatud järelejäänud rahavoogudega. See on eeldustel põhinev hinnang, mitte garanteeritud tegelik tootlus."
+    ],
+    "Modified duration": [
+      "Modifitseeritud kestus",
+      "Modifitseeritud kestus hindab võlakirja hinna tundlikkust tootluse suhtes. Kestus 4 viitab ligikaudu 4% hinnalangusele tootluse tõusmisel ühe protsendipunkti võrra, muudel võrdsetel tingimustel."
+    ],
+    "Dividend": [
+      "Dividend",
+      "Dividend jaotab aktsionäridele väärtust, kui see kuulutatakse välja ettevõtte reeglite järgi. Dividend 2 aktsia kohta 10 aktsia puhul annab enne makse 20; tulevased maksed võivad muutuda."
+    ],
+    "Dividend yield": [
+      "Dividenditootlus",
+      "Dividenditootlus võrdleb aastadividendi aktsia kohta selle hetkehinnaga. Dividend 3 hinna 60 juures tähendab 5%; kõrge tootlus võib peegeldada hinnalangust."
+    ],
+    "ETF": [
+      "Börsil kaubeldav fond (ETF)",
+      "ETF ühendab varasid ja selle osakutega kaubeldakse börsil. Fond võib jälgida indeksit või kasutada aktiivset strateegiat; tasud, turuhinnad ja alusvarade riskid erinevad."
+    ],
+    "Mutual fund": [
+      "Investeerimisfond",
+      "Investeerimisfond ühendab investorite raha fondi reeglite järgi hallatavas portfellis. Investorid omavad fondiosakuid, mitte otseselt kõiki alusväärtpabereid."
+    ],
+    "Index fund": [
+      "Indeksifond",
+      "Indeksifond püüab enne kulusid taastoota võrdlusindeksi tulemust. Jälgimisvead ja tasud võivad põhjustada tulemuslikkuse erinevusi võrdlusindeksist."
+    ],
+    "Expense ratio": [
+      "Kulusuhtarv",
+      "Kulusuhtarv seob fondi aastased tegevuskulud varadega. Suhtarv 0,5% vastab ligikaudu 5-le aastas 1000 keskmiste varade kohta, arvestamata muid kulusid."
+    ],
+    "NAV": [
+      "Vara puhasväärtus (NAV)",
+      "Fondi NAV osaku kohta võrdub varade ja kohustiste vahega, mis jagatakse käibel olevate osakutega. Netovara 1000 jagatuna 100 osakuga annab NAV-i 10."
+    ],
+    "IPO": [
+      "Aktsiate esmane avalik pakkumine (IPO)",
+      "IPO on ettevõtte esimene avalik aktsiapakkumine. Pakkumishind ei garanteeri turuhinda pärast kauplemise algust."
+    ],
+    "Stock split": [
+      "Aktsiate jagamine (split)",
+      "Jagamine muudab aktsiate arvu ja korrigeerib võrdlushinda proportsionaalselt. 2:1 jagamisel saab 10 aktsiast hinnaga 100 enne turuliikumisi 20 aktsiat hinnaga umbes 50."
+    ],
+    "Share buyback": [
+      "Oma aktsiate tagasiost",
+      "Tagasiost toimub, kui ettevõte ostab oma aktsiaid tagasi. Käibel olevate aktsiate arv võib väheneda, kuid mõju aktsionäride väärtusele sõltub hinnast ja rahastamisest."
+    ],
+    "Commodity": [
+      "Tooraine (commodity)",
+      "Tooraine on üldiselt standarditud füüsiline kaup, näiteks nisu või vask. Hinnad sõltuvad pakkumisest, nõudlusest, varudest ja tarnetingimustest."
+    ],
+    "REIT": [
+      "Kinnisvarainvesteeringute fond (REIT)",
+      "REIT on üksus, mis investeerib jurisdiktsiooni reeglite järgi kinnisvarasse või seotud rahastamisse. Selle aktsiahinnad võivad kõikuda ka füüsilist kinnisvara omades."
+    ],
+    "Option": [
+      "Optsioon",
+      "Optsioon annab ostjale lepingulise õiguse, mitte kohustuse, teha tehing kindlatel tingimustel. Ostja maksab preemiat; müüjad võivad kanda suuri kahjusid."
+    ],
+    "Call option": [
+      "Ostuoptsioon (call)",
+      "Call annab õiguse osta alusvara kindlaksmääratud täitmishinnaga lepingutingimustel. Täitmishind 100 ja alusvara hind tähtaja lõpus 120 annavad enne preemiat sisemiseks väärtuseks 20."
+    ],
+    "Put option": [
+      "Müügioptsioon (put)",
+      "Put annab õiguse müüa alusvara kindlaksmääratud täitmishinnaga. Täitmishind 100 ja alusvara hind tähtaja lõpus 80 annavad enne preemiat sisemiseks väärtuseks 20."
+    ],
+    "Strike price": [
+      "Täitmishind (strike)",
+      "Täitmishind on lepinguline hind optsiooni realiseerimisel või arvelduse arvutamisel. See erineb optsiooni enda eest tasutud preemiast."
+    ],
+    "Balance sheet": [
+      "Bilanss",
+      "Bilanss näitab kindlal ajahetkel varasid, kohustisi ja omakapitali. Varad 100 ja kohustised 60 tähendavad omakapitali 40."
+    ],
+    "Income statement": [
+      "Kasumiaruanne",
+      "Kasumiaruanne võtab kokku perioodil kajastatud tulud ja kulud. Tuludest 300 kajastatud kulude 250 lahutamisel tekib kasum 50."
+    ],
+    "Revenue": [
+      "Müügitulu",
+      "Müügitulu on tavategevusest saadav tulu enne seotud kulusid. Kümne kauba müümine hinnaga 20 tükk annab 200 müügitulu, mitte 200 kasumit."
+    ],
+    "Cost of goods sold (COGS)": [
+      "Müüdud kaupade kulu (COGS)",
+      "COGS on tegelikult müüdud kaupade kajastatud kulu. Kui toode maksumusega 12 müüakse hinnaga 20, on selle COGS enne muid ärikulusid 12."
+    ],
+    "Gross margin": [
+      "Brutomarginaal",
+      "Brutomarginaal on brutokasumi osakaal müügitulus. Müügitulu 100 ja COGS 60 annavad brutomarginaaliks 40%; muud kulud tuleb veel katta."
+    ],
+    "Net margin": [
+      "Netomarginaal",
+      "Netomarginaal võrdleb puhaskasumit müügituluga. Kui puhaskasum on 15 müügitulu 100 juures, on marginaal 15% pärast netotulemuses sisalduvaid kulusid."
+    ],
+    "EBITDA": [
+      "Kasum enne intresse, makse ja kulumit (EBITDA)",
+      "EBITDA mõõdab kindla arvutusviisi järgi kasumit enne intresse, makse, amortisatsiooni ja kulumit. See ei ole vaba rahavoog ning võib jätta kõrvale suured kapitalikulud."
+    ],
+    "CAPEX": [
+      "Kapitalikulud (CAPEX)",
+      "CAPEX on pika kasutuseaga varade soetamiseks või parendamiseks tehtud kulutused. Seadmete ost 1000 eest kasutab raha kohe, samas kui raamatupidamiskulu võidakse jaotada aastatele."
+    ],
+    "OPEX": [
+      "Tegevuskulud (OPEX)",
+      "OPEX hõlmab korduvaid tegevuskulusid, näiteks üüri või palku. Kuuüür 200 on üldjuhul tegevuskulu, erinevalt seadmete ostust."
+    ],
+    "Depreciation expense": [
+      "Amortisatsioonikulu",
+      "Amortisatsioon jaotab vara amortiseeritava maksumuse kasulikule elueale. Seade maksumusega 1000, jääkväärtusega null ja kasutuseaga viis aastat annab lineaarsel meetodil aastakuluks 200."
+    ],
+    "Working capital": [
+      "Käibekapital",
+      "Puhaskäibekapital on käibevara ja lühiajaliste kohustiste vahe. Käibevara 500 ning lühiajalised kohustised 300 annavad 200; see ei ole sama mis raha."
+    ],
+    "Break-even point": [
+      "Tasuvuspunkt",
+      "Tasuvuspunkt on müügitase, kus müügitulu katab kulud. Püsikulude 100 ning ühiku katte 5 korral on lihtsas mudelis tasuvuspunktiks vaja 20 ühikut."
+    ],
+    "Accounts receivable": [
+      "Nõuded ostjate vastu",
+      "Nõuded on summad, mida kliendid või muud osapooled ettevõttele võlgnevad. Müük arvega 100, mida pole tasutud, tekitab nõude, mitte raha laekumise."
+    ],
+    "Accounts payable": [
+      "Võlad tarnijatele",
+      "Võlad on summad, mida ettevõte tarnijatele või teistele osapooltele võlgneb. Tasumata tarnijaarve 80 on kohustis kuni tasumiseni."
+    ],
+    "Free cash flow": [
+      "Vaba rahavoog",
+      "Levinud vaba rahavoo näitaja lahutab äritegevuse rahavoost kapitalikulutused. Äritegevuse rahavoog 200 miinus CAPEX 70 annab selle määratluse järgi 130."
+    ],
+    "Correlation": [
+      "Korrelatsioon",
+      "Korrelatsioon mõõdab lineaarset koosliikumist skaalal −1 kuni +1. Väärtus +1 lähedal viitab valimis sarnastele liikumistele, mitte põhjuslikkusele ega tulevase käitumise kindlusele."
+    ],
+    "Sharpe ratio": [
+      "Sharpe'i suhtarv",
+      "Sharpe'i suhtarv võrdleb keskmist liigtootlust selle standardhälbega ühtsetel ajavahemikel. Liigtootlus 6% ja volatiilsus 12% annavad võrreldavate aastanäitajate puhul 0,5."
+    ],
+    "Beta": [
+      "Beeta",
+      "Beeta hindab vara tootluse tundlikkust võrdlusindeksi tootluse suhtes. Beeta 1,2 viitab sobitatud mudelis tugevamale keskmisele koosliikumisele, mitte garanteeritud hinnareaktsioonile."
+    ],
+    "Rebalancing": [
+      "Tasakaalustamine",
+      "Tasakaalustamine korrigeerib varade kaale valitud jaotuse suunas. Kui 50/50 portfell muutub 60/40 portfelliks, võivad tehingud või uued sissemaksed kaale taastada võimalike kulude ja maksudega."
+    ],
+    "Hedging": [
+      "Riskimaandamine (hedging)",
+      "Riskimaandamine kasutab teist positsiooni või kokkulepet konkreetse riski vähendamiseks. Välisvaluutas kohustistega ettevõte võib fikseerida tulevase vahetuskursi; maandamisel on ka kulud ja piirangud."
+    ],
+    "Counterparty risk": [
+      "Vastaspoole risk",
+      "Vastaspoole risk on võimalus, et teine osapool ei täida oma kohustisi. Isegi kasumlik leping võib põhjustada kahju, kui makset võlgnev osapool ei suuda maksta."
+    ],
+    "Opportunity cost": [
+      "Alternatiivkulu",
+      "Alternatiivkulu on parima loobutud võimaluse väärtus. Vaba tunni kulutamine ühele ülesandele tähendab loobumist selle tunni parima muu kasutuse hüvest."
+    ],
+    "Dollar-cost averaging (DCA)": [
+      "Regulaarne võrdsete summadega ostmine (DCA)",
+      "DCA tähendab ostmist ajavahemike järel võrdsete rahasummadega. Kui kulutada mõlemal hinnatasemel 10 ja 20 summa 100, saab kokku 15 ühikut keskmise kuluga 13,33; see ei kõrvalda kahjusid."
+    ],
+    "Arbitrage": [
+      "Arbitraaž",
+      "Arbitraaž püüab teenida kasu võrdväärsete riskipositsioonide lahknevatest hindadest. Hinnavahe 2 võib tasude, ülekandeviivituste ja täitmisriski tõttu kaduda."
+    ],
+    "Settlement": [
+      "Arveldus",
+      "Arveldus on varade ja makse vahetuse lõpetamine pärast tehingut. Täidetud tehing võib sõltuvalt turureeglitest eelneda lõplikule üleandmisele."
+    ],
+    "Time in force": [
+      "Korralduse kehtivusaeg",
+      "Kehtivusaeg määrab, millal korraldus aegub või tühistatakse. Päevakorraldus aegub tavaliselt kauplemissessiooni lõpus, kui seda ei täideta."
+    ],
+    "Open interest": [
+      "Avatud positsioonide maht (open interest)",
+      "Avatud maht loendab kehtivaid tuletislepinguid, mitte kõiki päeva tehinguid. Uue sobitatud lepingu avamine suurendab seda ühe võrra; ühe sulgemine vähendab ühe võrra."
+    ],
+    "VWAP": [
+      "Mahuga kaalutud keskmine hind (VWAP)",
+      "VWAP kaalub perioodil täidetud hindu mahu järgi. Kümme ühikut hinnaga 5 ja kakskümmend hinnaga 8 annavad (50+160)/30 = 7, mitte lihtkeskmise 6,5."
+    ],
+    "Bollinger Bands": [
+      "Bollingeri vööndid",
+      "Need vööndid seavad libiseva keskmise ümber standardhälbe alusel ülemise ja alumise piiri. Laiemad vööndid viitavad suuremale hiljutisele hajuvusele; vööndi puudutamine ei garanteeri pöördumist."
+    ],
+    "Average true range (ATR)": [
+      "Keskmine tegelik vahemik (ATR)",
+      "ATR silub tegelikke vahemikke, mis sisaldavad lõhesid eelmise sulgemishinnaga võrreldes. Kõrgem ATR näitab suuremaid hiljutisi hinnavahemikke, mitte tulevase liikumise suunda."
+    ],
+    "Price gap": [
+      "Hinnalünk (gap)",
+      "Lünk on hüpe järjestikuste kaubeldud vahemike vahel, mille puhul vahepealsetel hindadel vaadeldud andmetes tehinguid ei ole. Varasem maksimum 100 ja järgmine miinimum 105 näitlikustavad ülespoole lünka."
+    ],
+    "Breakout": [
+      "Läbimurre",
+      "Läbimurre kirjeldab hinna liikumist üle varem täheldatud vahemiku või taseme. Liikumist üle vastupanutaseme 100 võib nimetada läbimurdeks, kuid hind võib sellest uuesti allapoole naasta."
+    ],
+    "Airdrop": [
+      "Tasuta tokenijaotus (airdrop)",
+      "Airdrop jagab projekti reeglite kohaselt tokeneid kõlblikele aadressidele või kasutajatele. Kättesaamisel võivad olla tingimused; soovimatud lunastuslingid võivad olla pettused."
+    ],
+    "Token unlock": [
+      "Tokenite vabastamine",
+      "Vabastamine teeb varem piiratud tokenid kasutamiseks või ülekandmiseks kättesaadavaks. 100 ühiku vabastamine ei tähenda tingimata uute ühikute vermimist ega seda, et kõik müüakse."
+    ],
+    "Wrapped token": [
+      "Pakendatud token (wrapped token)",
+      "Pakendatud token esindab teist vara silla, halduri või protokolli korralduse kaudu. Selle väärtus sõltub mehhanismist ning suutlikkusest lunastada token või säilitada kate."
+    ],
+    "Governance token": [
+      "Juhtimistoken",
+      "Juhtimistoken võib anda protokollis hääleõiguse või ettepanekute esitamise õiguse. See ei pea esindama omakapitali, tuluõigust ega sisulist kontrolli, kui hääled on koondunud."
+    ],
+    "CBDC": [
+      "Keskpanga digitaalraha (CBDC)",
+      "CBDC on digitaalraha, mis väljastatakse keskpanga kohustisena. See ei pea kasutama avalikku plokiahelat ning erineb eraemitentide stablecoinidest."
+    ],
+    "Nonce": [
+      "Nonce (järjenumber)",
+      "Ethereumil loendab konto nonce järjestikku väljaminevaid tehinguid ja aitab vältida taasesitust. Kaevandamisel on nonce'il teine roll: see on väärtus, mida muudetakse kehtiva räsi otsimisel."
+    ],
+    "UTXO": [
+      "Kulutamata tehinguväljund (UTXO)",
+      "UTXO on kulutamata tehinguväljund, mida kasutatakse hilisema tehingu sisendina. Väljundi 10 kulutamine võib luua saaja väljundi ja tagastusraha, millest lahutatakse tasu."
+    ],
+    "Rollup": [
+      "Koondlahendus (rollup)",
+      "Rollup täidab või koondab tehinguid väljaspool L1 ning avaldab andmeid või krüptograafilisi sidumisi vastavalt ülesehitusele. Kontrollimise ja väljavõtu reeglid sõltuvad lahenduse tüübist."
+    ],
+    "Zero-knowledge proof": [
+      "Nullteadmustõestus",
+      "Nullteadmustõestus võib tõendada väidet, avaldamata privaatset tunnistajat rohkem, kui väitest endast järeldub. Näiteks saab tõendada saladuse teadmist seda avaldamata."
+    ],
+    "Slashing": [
+      "Panuse kärpimine (slashing)",
+      "Slashing karistab teatud valideerijate rikkumisi protokolli reeglite kohaselt panuse vähendamisega. Kogu seisakuaeg ei käivita kärpimist; täpsed karistused erinevad võrguti."
+    ],
+    "Block explorer": [
+      "Plokiahela uurija",
+      "Plokiahela uurija kuvab indekseeritud avalikku pearaamatuinfot. Tehingu tunnusega saab uurida selle staatust, kuid uurija ise ei ole konsensuse otsustaja."
+    ],
+    "Overcollateralization": [
+      "Ületagatus",
+      "Ületagatus tähendab, et tagatise väärtus ületab võla. Tagatis 150 võla 100 kindlustamiseks annab 150% tagatise suhte; hinnalangus võib siiski põhjustada likvideerimise."
+    ],
+    "Loan-to-value (LTV)": [
+      "Laenu ja tagatise väärtuse suhe (LTV)",
+      "LTV jagab tasumata võla tagatise väärtusega. Võlg 60 tagatise 100 vastu annab 60%; kui tagatis langeb 80-ni, tõuseb LTV 75%-ni."
+    ],
+    "Flash loan": [
+      "Kiirlaen (flash loan)",
+      "Flash loan on protokollilaen, mis tuleb tagasi maksta sama atomaarse tehingu jooksul, vastasel juhul pööratakse tehing reeglite järgi tagasi. See ei ole tavapärane pikaajaline laen."
+    ],
+    "Liquid staking": [
+      "Likviidne panustamine",
+      "Likviidne panustamine annab tavaliselt ülekantava tokeni, mis esindab panustatud varadega seotud nõuet. See lisab lepingu-, lunastus- ja hinnariski."
+    ],
+    "Multisig": [
+      "Mitme allkirja nõue (multisig)",
+      "Multisig-korraldus nõuab tehingu autoriseerimiseks määratud arvu kinnitusi. 2/3 poliitika nõuab kaht kolmest volitatud allkirjastajast; liiga paljude võtmete kaotus võib ligipääsu blokeerida."
+    ],
+    "Proof of reserves": [
+      "Reservide tõendus",
+      "Reservide tõendus võib kinnitada teatud varade olemasolu kindlal hetkel. Ilma usaldusväärse kohustiste ja kontrolli infota ei tõenda see üksinda maksevõimet."
+    ],
+    "Ponzi scheme": [
+      "Ponzi skeem",
+      "Ponzi skeem maksab näilist tootlust uute osalejate rahast, mitte tegelikust jätkusuutlikust tulust. See variseb kokku, kui laekuv raha ei kata lubatud makseid."
+    ],
+    "Wash trading": [
+      "Näiline kauplemine (wash trading)",
+      "Wash trading tekitab eksitavat kauplemistegevust tegeliku kasusaaja omandi muutuseta. Suur teatatud maht võib seetõttu tegelikku nõudlust üle hinnata; selline käitumine võib rikkuda turureegleid."
+    ],
+    "Earnings per share (EPS)": [
+      "Kasum aktsia kohta (EPS)",
+      "EPS seob lihtaktsionäridele kuuluva kasumi aktsiate kaalutud keskmise arvuga. Kasum 200 jagatuna 100 aktsiaga annab tava-EPS-iks 2."
+    ],
+    "Price-to-earnings (P/E)": [
+      "Hinna ja kasumi suhe (P/E)",
+      "P/E jagab aktsia hinna kasumiga aktsia kohta. Hind 60 ja aastane EPS 3 annavad 20; see ei ole garanteeritud tasuvusaeg."
+    ],
+    "Price-to-book (P/B)": [
+      "Hinna ja bilansilise väärtuse suhe (P/B)",
+      "P/B võrdleb turu omakapitali väärtust bilansilise omakapitaliga. Turuväärtus 200 ja omakapital bilansis 100 annavad 2; raamatupidamisväärtused võivad majandusväärtustest erineda."
+    ],
+    "Price-to-sales (P/S)": [
+      "Hinna ja müügitulu suhe (P/S)",
+      "P/S jagab turukapitalisatsiooni aastase müügituluga. Väärtus 300 ja müügitulu 150 annavad 2; ainuüksi müük ei näita kasumlikkust."
+    ],
+    "Enterprise value (EV)": [
+      "Ettevõtte väärtus (EV)",
+      "Lihtsustatud EV liidab omakapitali turuväärtuse ja võla ning lahutab raha. Omakapital 500, võlg 100 ja raha 50 annavad EV-ks 550; täielikumad määratlused hõlmavad muid nõudeid."
+    ],
+    "EV/EBITDA": [
+      "Ettevõtte väärtuse ja EBITDA suhe (EV/EBITDA)",
+      "See kordaja võrdleb ettevõtte väärtust EBITDA-ga. EV 600 ja EBITDA 100 annavad 6; kapitalikulude ja võla erinevused jäävad oluliseks."
+    ],
+    "Return on equity (ROE)": [
+      "Omakapitali tootlus (ROE)",
+      "ROE võrdleb puhaskasumit keskmise omakapitaliga. Kasum 20 keskmiselt omakapitalilt 100 annab 20%; laenamine võib seda suhtarvu mõjutada."
+    ],
+    "Return on assets (ROA)": [
+      "Varade tootlus (ROA)",
+      "Üks levinud ROA arvutus jagab puhaskasumi keskmiste varadega. Kasum 10 varadelt 200 annab 5%; arvutuskokkulepped võivad erineda."
+    ],
+    "Current ratio": [
+      "Lühiajaliste kohustiste kattekordaja",
+      "Käibevara jagamine lühiajaliste kohustistega mõõdab lühiajalist bilansilist katet. Varad 150 ja kohustised 100 annavad 1,5, mitte tõendit arvete õigeaegse tasumise kohta."
+    ],
+    "Quick ratio": [
+      "Maksevõime kordaja (quick ratio)",
+      "Kordaja võrdleb kergesti realiseeritavaid käibevarasid lühiajaliste kohustistega, tavaliselt varusid arvestamata. Kiiresti realiseeritavad varad 80 kohustiste 100 vastu annavad 0,8."
+    ],
+    "Debt-to-equity": [
+      "Võla ja omakapitali suhe",
+      "See suhtarv jagab määratletud võla omakapitaliga. Võlg 75 ja omakapital 50 annavad 1,5; võla määratlused erinevad ja negatiivne omakapital raskendab tõlgendamist."
+    ],
+    "Interest coverage": [
+      "Intresside kattekordaja",
+      "Levinud kattekordaja jagab intressi- ja maksueelse ärikasumi intressikuluga. EBIT 80 ja intress 20 annavad 4-kordse katte."
+    ],
+    "Discounted cash flow (DCF)": [
+      "Diskonteeritud rahavoog (DCF)",
+      "DCF hindab nüüdisväärtust tulevaste rahavoogude ja diskontomäärade põhjal. 110 saamine ühe aasta pärast 10% diskontomääraga annab nüüdisväärtuseks 100; prognoosid on ebakindlad."
+    ],
+    "Net present value (NPV)": [
+      "Neto nüüdisväärtus (NPV)",
+      "NPV lahutab laekumiste nüüdisväärtusest väljamaksete nüüdisväärtuse. Investeering maksumusega 100, mille diskonteeritud laekumised on 120, annab nende eeldustega NPV 20."
+    ],
+    "Internal rate of return (IRR)": [
+      "Sisemine tasuvusmäär (IRR)",
+      "IRR on diskontomäär, mille puhul NPV võrdub nulliga. 100 maksmine praegu ja 115 saamine aasta pärast annab IRR-iks 15%; keerulistel rahavoogudel võib olla mitu lahendust."
+    ],
+    "Payback period": [
+      "Tasuvusaeg",
+      "Lihtne tasuvusaeg hindab, millal kumulatiivne netolaekumine katab algkulu. 120 kulutamine ja 30 saamine igal aastal annab neli aastat, arvestamata diskonteerimist ja hilisemaid vooge."
+    ],
+    "Book value": [
+      "Bilansiline väärtus",
+      "Bilansiline väärtus on raamatupidamisreeglite kohane kajastatav summa. Seadmed soetusmaksumusega 500 ja akumuleeritud kulumiga 200 annavad enne muid korrigeerimisi bilansiliseks väärtuseks 300."
+    ],
+    "Goodwill": [
+      "Firmaväärtus (goodwill)",
+      "Firmaväärtus võib tekkida ettevõtete omandamisel, kui makstud tasu ületab raamatupidamisreeglite kohaselt tuvastatavate netovarade väärtust. See võib hiljem alla hinnatud saada; see ei ole raha."
+    ],
+    "Tax base": [
+      "Maksubaas",
+      "Maksubaas on summa või väärtus, millele rakendatakse maksuarvutust. Kui baas on 500 ja ühtne määr 10%, on maks enne korrektsioone 50."
+    ],
+    "Marginal tax rate": [
+      "Marginaalne maksumäär",
+      "Marginaalne maksumäär rakendub maksustatava tulu täiendavale osale. 20% marginaalmäär ei tähenda tingimata kogu tulu maksustamist 20%-ga."
+    ],
+    "Effective tax rate": [
+      "Efektiivne maksumäär",
+      "Efektiivne maksumäär seob kogu maksu valitud tulubaasiga. Maks 150 tulult 1000 vastab 15%-le, isegi kui kõrgeim marginaalmäär on suurem."
+    ],
+    "Progressive tax": [
+      "Progressiivne maks",
+      "Progressiivne maks kasutab oma baasi kõrgemate osade jaoks kõrgemaid määrasid. Hüpoteetilises süsteemis annab esimene 100 määraga 10% ja järgmine 100 määraga 20% kogumaksuks 30."
+    ],
+    "Tax deduction": [
+      "Maksusoodustus (mahaarvamine)",
+      "Mahaarvamine vähendab lubatud juhtudel üldjuhul maksustatavat baasi. Baas 500 miinus kõlblik mahaarvamine 100 annab 400; tegelik kõlblikkus sõltub jurisdiktsioonist."
+    ],
+    "Tax credit": [
+      "Maksukrediit",
+      "Mõnes süsteemis vähendab maksukrediit otseselt arvutatud maksu. Maksust 80 kõlbliku krediidi 20 lahutamisel jääb alles 60, sõltuvalt kohalikest reeglitest."
+    ],
+    "VAT": [
+      "Käibemaks (VAT)",
+      "Käibemaks on tarbimismaks, mida kogutakse tavaliselt tootmis- ja turustamisetappides kõlblike sisendkäibemaksu mahaarvamistega. Hüpoteetilise 20% määraga muutub netohind 100 hinnaks 120."
+    ],
+    "Capital gain": [
+      "Kapitalikasum",
+      "Kapitalikasum on vara realiseeritud või mõõdetud väärtuse kasv selle soetusmaksumusega võrreldes. Müük hinnaga 130 pärast ostu hinnaga 100 annab enne korrigeerimisi kasumi 30; maksureeglid erinevad."
+    ],
+    "Withholding tax": [
+      "Kinnipeetav maks",
+      "Kinnipidamine tähendab, et maksja peab summa maksuks kinni ja kannab selle nõutult edasi. Brutomakse 100, millest peetakse kinni 10, annab laekumiseks 90; lõplik kohustis võib erineda."
+    ],
+    "Tax residency": [
+      "Maksuresidentsus",
+      "Maksuresidentsus määrab kohaldatava õiguse ja lepingute alusel isiku või üksuse maksustaatuse. Üksnes kodakondsus ei määra seda alati; füüsiline viibimine ja muud sidemed võivad olla olulised."
+    ],
+    "Insurance premium": [
+      "Kindlustusmakse",
+      "Kindlustusmakse on kindlustuskaitse eest makstav hind. 20 maksmine kuus maksab määra püsimisel aastaga 240; kaitse sõltub poliisi tingimustest."
+    ],
+    "Insurance deductible": [
+      "Omavastutus",
+      "Omavastutus on summa, mille kindlustatu kannab enne kohaldatavat hüvitist. Kaetud kahju 500 ja omavastutus 100 võivad lihtsa poliisi puhul anda hüvitiseks 400."
+    ],
+    "Coverage limit": [
+      "Kindlustuskaitse piir",
+      "Kindlustuskaitse piir piirab kindlaksmääratud kahjude hüvitamist poliisi tingimuste järgi. Kaetud kahju 1500 piirmääraga 1000 võib jätta vähemalt 500 hüvitamata."
+    ],
+    "Insurance exclusion": [
+      "Kindlustuse välistus",
+      "Välistus määrab asjaolud või kahjud, mida poliis ei kata. Näiteks üleujutuse välistus võib jätta üleujutuskahju hüvitamata isegi siis, kui muud veekahjud on kaetud."
+    ],
+    "Insurance claim": [
+      "Kindlustusnõue",
+      "Nõue on taotlus kindlustuslepingu kohase hüvitise saamiseks pärast kaetud juhtumit. Nõude esitamine alustab hindamist; see ei garanteeri heakskiitu."
+    ],
+    "Underwriting": [
+      "Riskihindamine (underwriting)",
+      "Riskihindamine hindab riski ning määrab, kas ja millistel tingimustel kaitset või rahastust pakkuda. Tulemus võib olla erinev kindlustusmakse, piirmäär või keeldumine."
+    ],
+    "Reinsurance": [
+      "Edasikindlustus",
+      "Edasikindlustus annab lepingu alusel osa kindlustusandja riskist teisele kindlustusandjale üle. See aitab hajutada suuri kahjusid, kuid lisab edasikindlustaja riski."
+    ],
+    "Debit card": [
+      "Deebetkaart",
+      "Deebetkaart kasutab tavaliselt seotud konto vahendeid, selle asemel et luua krediitkaardilaen. Makse võidakse autoriseerida enne konto lõplikku debiteerimist."
+    ],
+    "Credit card": [
+      "Krediitkaart",
+      "Krediitkaart võimaldab makseteks kokkulepitud limiidi piires laenata. Ost 50 võib suurendada tasumata võlga 50 võrra; intress sõltub tagasimaksest ja lepingust."
+    ],
+    "Payment authorization": [
+      "Makse autoriseerimine",
+      "Autoriseerimine kontrollib, kas makset saab aktsepteerida, ja võib teha ajutise broneeringu. See ei ole tingimata raha lõplik ülekanne kaupmehele."
+    ],
+    "Clearing": [
+      "Kliiring",
+      "Kliiring arvutab ja võrdleb kohustisi enne arveldust. Kui kaks osalejat võlgnevad teineteisele 100 ja 70, võib lubatud tasaarvestus jätta maksekohustiseks 30."
+    ],
+    "Chargeback": [
+      "Kaardimakse tagasinõue (chargeback)",
+      "Tagasinõue pöörab kaardimakse võrgureeglite kohase vaidlusmenetluse kaudu tagasi. See erineb kaupmehe vabatahtlikust tagasimaksest ega ole iga vaidluse puhul tagatud."
+    ],
+    "Refund": [
+      "Tagasimakse",
+      "Tagasimakse tagastab kogu või osa varasemast maksest. Ostust 50 summa 20 tagastamine jätab netomakseks 30, arvestamata muid tasusid."
+    ],
+    "IBAN": [
+      "Rahvusvaheline pangakonto number (IBAN)",
+      "IBAN on osalevates pangasüsteemides kasutatav standardne kontoidentifikaator. See identifitseerib konto, mitte selle salasõna; enne ülekannet kontrolli saaja andmeid."
+    ],
+    "SWIFT": [
+      "Pankadevaheline sõnumisüsteem (SWIFT)",
+      "SWIFT võimaldab finantsasutustele standardset turvalist sõnumivahetust. Sõnumid edastavad maksejuhiseid; tegelik ülekanne arveldatakse asjakohaste kontode või süsteemide kaudu."
+    ],
+    "SEPA": [
+      "Ühtne euromaksete piirkond (SEPA)",
+      "SEPA ühtlustab teatud euromakseid osalevates riikides ja asutustes. Mitte iga rahvusvaheline ülekanne ei ole SEPA makse; kõlblikkus sõltub skeemist."
+    ],
+    "Remittance": [
+      "Raha saatmine (remittance)",
+      "Rahaülekanne tähendab tavaliselt teisele inimesele, sageli välismaale, saadetud raha. 100 saatmine tasuga 3 võib saatjale maksta 103, sõltuvalt tasude arvestamise viisist."
+    ],
+    "Payment gateway": [
+      "Maksevärav",
+      "Maksevärav suunab makseinfot kaupmehe ja makseteenuste vahel. See aitab esitada tehingutaotlusi, kuid ei ole tingimata vahendeid hoidev asutus."
+    ],
+    "Acquiring": [
+      "Kaardimaksete vastuvõtuteenus (acquiring)",
+      "Acquiring on kaupmehepoolne teenus kaardimaksete vastuvõtmiseks ja seotud töötlemiseks. Pood võib pärast arveldust saada müügitulu, millest arvatakse maha lepingutasud."
+    ],
+    "Escrow": [
+      "Tingdeponeerimine (escrow)",
+      "Escrow hoiab raha või varasid kuni kokkulepitud vabastamistingimuste täitumiseni. Näiteks võib vahendaja makse vabastada pärast dokumenteeritud tarnet; tingimused ja riskid erinevad."
+    ],
+    "Payment reconciliation": [
+      "Maksete võrdlus ja kooskõlastamine",
+      "Kooskõlastamine võrdleb maksekirjeid väljavõtete ja arvetega. Kui kirjed näitavad 100, kuid pank krediteerib 97, võib vahe olla tasu või uurimist vajav viga."
+    ],
+    "Fixed expenses": [
+      "Püsikulud",
+      "Püsikulud jäävad valitud perioodi või tegevusmahu vahemikus suhteliselt stabiilseks. Kuuüür 400 võib olla püsiv isegi siis, kui toidukulud muutuvad."
+    ],
+    "Variable expenses": [
+      "Muutuvkulud",
+      "Muutuvkulud muutuvad koos tegevuse või tarbimisega. Sõidu eest 2 maksmine tähendab kümne sõidu puhul transpordikulu 20 ning kahekümne puhul 40."
+    ],
+    "Disposable income": [
+      "Kasutatav tulu",
+      "Kasutatav tulu on valitud määratluse järgi pärast kohaldatavaid otseseid makse ja sarnaseid mahaarvamisi alles jäänud tulu. Tulust 1000 summa 150 lahutamisel jääb kulutamiseks või säästmiseks 850."
+    ],
+    "Savings rate": [
+      "Säästumäär",
+      "Säästumäär võrdleb sääste kindlaksmääratud tulunäitajaga. Kui kasutatavast tulust 500 säästa 100, on säästumäär 20%."
+    ],
+    "Sinking fund": [
+      "Sihtotstarbeline säästufond",
+      "Sihtotstarbeline fond paneb raha kõrvale teadaoleva tulevase kulu jaoks. Kaheteistkümne kuu pärast kavandatud arve 240 saab rahastada igakuiselt 20 säästes."
+    ],
+    "Cash reserve": [
+      "Rahareserv",
+      "Rahareserv koosneb lihtsasti kättesaadavatest vahenditest ebakindlate vajaduste katteks. Ettevõte, mis hoiab 300 palgamaksete häirete jaoks, hoiab reservi ega tee tingimata investeeringut."
+    ],
+    "Debt consolidation": [
+      "Võlgade ühendamine",
+      "Ühendamine koondab mitu võlga ühte rahastamiskokkuleppesse. Vähem makseid võib lihtsustada haldamist, kuid uus kogukulu võib olla suurem."
+    ],
+    "Loan term": [
+      "Laenutähtaeg",
+      "Laenutähtaeg on kokkulepitud tagasimakse kestus. Pikem tähtaeg võib vähendada iga osamakset, suurendades muude sarnaste tingimuste korral koguintressi."
+    ],
+    "Installment": [
+      "Osamakse",
+      "Osamakse on kavandatud osaline makse kohustise täitmiseks. Kuus 50-suurust osamakset katavad 300, kui lisatasusid ei ole."
+    ],
+    "Arrears": [
+      "Võlgnevus",
+      "Võlgnevus on pärast nõutud kuupäeva tasumata summa. Tegemata makse 40 võib tekitada võlgnevuse 40 koos kohaldatavate tasudega."
+    ],
+    "Debt service": [
+      "Võlateenindus",
+      "Võlateenindus hõlmab perioodil tasutavat põhisummat ja intressi. Ühes kuus põhisumma 80 ja intressi 20 tasumine annab võlateeninduseks enne muid tasusid 100."
+    ],
+    "Unemployment rate": [
+      "Töötuse määr",
+      "Töötuse määr on töötute osakaal tööjõust statistilise määratluse alusel. Kui töötuid on 5 ja hõivatuid 95, on määr 5%, mitte 5% kogu elanikkonnast."
+    ],
+    "Productivity": [
+      "Tootlikkus",
+      "Tootlikkus seob toodangu sisendiga, näiteks töötundidega. 60 ühiku tootmine kümne tunniga annab kuus ühikut tunnis, olenemata müügihinnast."
+    ],
+    "Business cycle": [
+      "Majandustsükkel",
+      "Majandustsükkel kirjeldab majandustegevuse laienemise ja kahanemise vahelduvaid perioode. Selle faasid ei järgi kindlat kalendrit ega prognoositavat kestust."
+    ],
+    "Money supply": [
+      "Rahapakkumine",
+      "Rahapakkumine mõõdab rahalaadseid saldosid määratletud agregaatide abil. See võib hõlmata sularaha ja kõlblikke pangahoiuseid; eri agregaadid hõlmavad eri instrumente."
+    ],
+    "Quantitative tightening (QT)": [
+      "Kvantitatiivne karmistamine (QT)",
+      "QT vähendab keskpanga varasid, näiteks lastes väärtpaberitel lunastustähtajani jõuda neid täielikult reinvesteerimata. Mõju likviidsusele ja intressimääradele sõltub tingimustest."
+    ],
+    "Yield curve": [
+      "Tootluskõver",
+      "Tootluskõver võrdleb võrreldavate võlainstrumentide tootlusi erinevate tähtaegade lõikes. Üheaastane tootlus 3% ja kümneaastane 4% näitlikustavad nendes punktides tõusvat kõverat."
+    ],
+    "Primary market": [
+      "Esmane turg",
+      "Esmasel turul müüakse investoritele äsja emiteeritud väärtpabereid. Uusi aktsiaid emiteeriv ettevõte võib saada müügitulu; hilisem edasimüük on eraldi tehing."
+    ],
+    "Secondary market": [
+      "Teisene turg",
+      "Teisesel turul kaubeldakse varem emiteeritud väärtpaberitega nende omanike vahel. Olemasoleva aktsia ost teiselt investorilt üldjuhul emitenti otseselt ei rahasta."
+    ],
+    "Issuer": [
+      "Emitent",
+      "Emitent loob kehtivate reeglite järgi väärtpabereid või muid instrumente. Võlakirju emiteeriv ettevõte võtab võlakirjaomanike ees lepingulised kohustised."
+    ],
+    "Broker": [
+      "Maakler",
+      "Maakler vahendab tehinguid klientidele oma teenusetingimuste järgi. Ta võib võtta komisjonitasusid või saada muud hüvitist; täitmise ja varahoiu korraldus varieerub."
+    ],
+    "Benchmark index": [
+      "Võrdlusindeks",
+      "Võrdlusindeks jälgib määratletud korvi või turusegmenti. Portfell, mille tootlus oli 6% asjakohase võrdlusindeksi 8% juures, jäi maha kahe protsendipunkti võrra."
+    ],
+    "Treasury bill": [
+      "Riigivõlatäht",
+      "Riigivõlatäht on lühiajaline valitsuse võlainstrument, mida müüakse sageli alla nimiväärtuse. Ost hinnaga 98 ja 100 saamine lunastustähtajal annavad enne kulusid 2."
+    ],
+    "Convertible bond": [
+      "Vahetusvõlakiri",
+      "Vahetusvõlakirja saab tingimuste kohaselt vahetada kindlaksmääratud aktsiate vastu. Selle väärtus sõltub võla tagasimakse väljavaadetest ja vahetamisõigustest."
+    ],
+    "Forward contract": [
+      "Forvardleping",
+      "Forvardis lepitakse täna kokku tulevase kuupäeva tehing või arveldus. Erinevalt standardsetest börsil kaubeldavatest futuuridest lepitakse forvardid sageli eraldi läbi ning need seavad osapooled vastaspoole riski alla."
+    ],
+    "Swap contract": [
+      "Vahetusleping (swap)",
+      "Swap vahetab osapoolte vahel kokkulepitud rahavooge või riskipositsioone. Intressivahetusleping võib lepingu alusel vahetada fikseeritud intressiga maksed muutuva intressiga maksete vastu."
+    ],
+    "Option premium": [
+      "Optsioonipreemia",
+      "Preemia on optsiooni eest makstav hind. Kui ostuoptsiooni, mille sisemine väärtus tähtaja lõpus on 5, eest maksta 3 ühiku kohta, on netoväljamakse enne tasusid 2 ühiku kohta."
+    ],
+    "Gross profit": [
+      "Brutokasum",
+      "Brutokasum on müügitulu miinus asjakohane müüdud kaupade kulu. Müügitulu 250 ja müügikulu 150 annavad enne muid kulusid brutokasumiks 100."
+    ],
+    "Operating profit": [
+      "Ärikasum",
+      "Ärikasum mõõdab tegevustulemust kohaldatava raamatupidamisesituse järgi. Lihtsustatud näites annab brutokasum 100 miinus tegevuskulud 60 tulemuseks 40."
+    ],
+    "Retained earnings": [
+      "Jaotamata kasum",
+      "Jaotamata kasum kogub kajastatud kasumeid, millest lahutatakse väljamaksed ja asjakohased korrektsioonid. Kasum 50 dividendidega 20 suurendab enne muid muutusi jaotamata kasumit 30 võrra."
+    ],
+    "Inventory": [
+      "Varud",
+      "Varud hõlmavad müügiks või tootmiseks hoitavaid kaupu või materjale. Kümne eseme ostmine hinnaga 5 tekitab enne muid kvalifitseeruvaid kulusid või allahindlusi varude maksumuseks 50."
+    ],
+    "Accrual accounting": [
+      "Tekkepõhine arvestus",
+      "Tekkepõhine arvestus kajastab majandussündmusi kajastamiskriteeriumide täitumisel, mitte üksnes raha liikumisel. Osutatud teenus võib tekitada tulu enne kliendi makset."
+    ],
+    "Cash accounting": [
+      "Kassapõhine arvestus",
+      "Kassapõhine arvestus registreerib üldjuhul laekumised ja maksed raha liikumise ajal vastavalt reeglitele. Järgmisel kuul maksev klient võib nihutada registreeritud laekumise järgmisse kuusse."
+    ],
+    "Contribution margin": [
+      "Kattemarginaal",
+      "Kattemarginaal on müügitulu miinus muutuvkulud. Müük hinnaga 20 muutuvkuluga 12 jätab 8 püsikulude ja kasumi katteks."
+    ],
+    "Markup": [
+      "Juurdehindlus",
+      "Juurdehindlus mõõdab kulust suuremat hinnatõusu, tavaliselt protsendina kulust. Kulu 80 ja müügihind 100 annavad 25% juurdehindluse, kuid 20% brutomarginaali."
+    ],
+    "Burn rate": [
+      "Raha kulumise kiirus (burn rate)",
+      "Neto burn rate kirjeldab, kui kiiresti rahareserv väheneb. Kui idufirma kulutab kuus 50 ja saab 20, on selle lihtsustatud netokulu 30 kuus."
+    ],
+    "Cash runway": [
+      "Raha jätkumise aeg (cash runway)",
+      "Runway hindab, kui kaua raha eeldatava kulukiiruse juures jätkub. Raha 300 ja netokulu 30 kuus tähendavad kümmet kuud, kui tingimused ei muutu."
+    ],
+    "Tick size": [
+      "Hinnasamm (tick size)",
+      "Hinnasamm on minimaalne lubatud hinnamuutus kauplemiskohas. Sammuga 0,05 võivad hinnad 10,00 ja 10,05 olla lubatud, aga 10,03 mitte."
+    ],
+    "Lot size": [
+      "Tehingupartii suurus (lot size)",
+      "Partii suurus määrab kauplemiskoguse või lubatud kogusesammu. 10 ühikuga partii võib tähendada, et korraldused esitatakse turureeglite järgi 10 kordsetena."
+    ],
+    "Notional value": [
+      "Nominaalne riskipositsioon (notional value)",
+      "Nominaalväärtus mõõdab positsiooni aluseks olevat riskipositsiooni. Leping 20 ühiku kohta hinnaga 50 on nominaalväärtusega 1000, mis ei pea olema makstud marginaal."
+    ],
+    "Good-till-cancelled (GTC)": [
+      "Kuni tühistamiseni kehtiv korraldus (GTC)",
+      "GTC hoiab korralduse aktiivsena täitmise, tühistamise või kauplemiskoha määratud aegumiseni. Nimetus ei taga igal platvormil tähtajatut kehtivust."
+    ],
+    "Immediate-or-cancel (IOC)": [
+      "Kohe täita või tühistada (IOC)",
+      "IOC täidab korralduse kohe lubatud ulatuses ja tühistab täitmata jäägi. Kui 50-st saab täita ainult 30, tühistatakse tüüpilise IOC reegli järgi ülejäänud 20."
+    ],
+    "Fill-or-kill (FOK)": [
+      "Täielikult kohe täita või tühistada (FOK)",
+      "FOK nõuab kohest täielikku täitmist või tühistamist. Korraldust kogusele 50, kui saadaval on ainult 30, tüüpilised FOK reeglid osaliselt ei täida."
+    ],
+    "Mark price": [
+      "Märgistushind (mark price)",
+      "Mõned tuletisinstrumentide turud kasutavad realiseerimata tulemuse või likvideerimise jaoks arvutatud võrdlushinda. See võib erineda viimasest tehinguhinnast, sõltuvalt metoodikast."
+    ],
+    "Margin call": [
+      "Tagatise lisamise nõue (margin call)",
+      "Margin call nõuab pärast nõude rikkumist täiendavat tagatist või riskipositsiooni vähendamist. Mõned platvormid likvideerivad automaatselt, andmata reageerimisaega."
+    ],
+    "Doji": [
+      "Doji-küünal",
+      "Doji avamis- ja sulgemishind on võrdsed või väga lähedased. See kirjeldab ebakindlust või tasakaalu ajavahemikus, mitte garanteeritud pöördepunkti."
+    ],
+    "Hammer candlestick": [
+      "Haamriküünal",
+      "Haamrikujulisel küünlal on ülaosas väike keha ja pikk alumine vari; seda käsitletakse sageli pärast langust. See kirjeldab hinnataseme tõrjumist perioodi jooksul, mitte tõendit taastumise kohta."
+    ],
+    "Engulfing pattern": [
+      "Neelav küünlamuster",
+      "Neelav muster tähendab tavaliselt, et teine tegelik keha katab eelneva keha vastupidises suunas. Tõlgendus sõltub kontekstist ega ole kindel ennustus."
+    ],
+    "Momentum": [
+      "Momentum (hinnaliikumise hoog)",
+      "Momentum kirjeldab hiljutise hinnaliikumise kiirust või tugevust. Tõus 100-lt 110-le viie perioodi jooksul annab selle näitaja järgi lihtsaks hinnamomendiks 10."
+    ],
+    "Stochastic oscillator": [
+      "Stohhastiline ostsillaator",
+      "Stohhastiline ostsillaator võrdleb sulgemishinda hiljutise maksimumi ja miinimumi vahemikuga. Sulgemine 90 juures vahemikus 50–100 annab tavavalemi järgi tooreks %K väärtuseks 80."
+    ],
+    "False breakout": [
+      "Valeläbimurre",
+      "Valeläbimurre tekib, kui hind ületab taseme, kuid naaseb hiljem endisesse vahemikku. Liikumine üle 100 ja langemine tagasi 98-ni võib seda tagantjärele näitlikustada."
+    ],
+    "Market risk": [
+      "Tururisk",
+      "Tururisk on kokkupuude turuhindade, intressimäärade või vahetuskursside muutustega. Vara väärtusega 100, mis langeb 80-ni, näitab võimalikku turukahjumit 20."
+    ],
+    "Credit risk": [
+      "Krediidirisk",
+      "Krediidirisk on võimalus, et laenuvõtja või emitent ei tasu kokkulepitud kohustisi. Võlakiri võib väärtust kaotada, kui emitendi tagasimaksevõime halveneb."
+    ],
+    "Liquidity risk": [
+      "Likviidsusrisk",
+      "Likviidsusrisk hõlmab raskust müüa vara mõistliku hinnaga või tasuda makseid tähtajal. Näiline väärtus 100 ei aita, kui raha vajamise hetkel ostja puudub."
+    ],
+    "Operational risk": [
+      "Operatsioonirisk",
+      "Operatsioonirisk tuleneb ebaõnnestunud protsessidest, inimestest, süsteemidest või välistest sündmustest. Maksesüsteemi rike võib põhjustada kahju ka stabiilsete varahindade korral."
+    ],
+    "Concentration risk": [
+      "Kontsentratsioonirisk",
+      "Kontsentratsioonirisk on liiga suur riskipositsioon ühe vara, emitendi või ühise riskiallika suhtes. Viie sama sektori vara hoidmine võib siiski jätta olulise ühise riskipositsiooni."
+    ],
+    "Scenario analysis": [
+      "Stsenaariumianalüüs",
+      "Stsenaariumianalüüs uurib tulemusi eri eeldatud tingimustel. Müügi languse 5%, 15% ja 30% võrdlemine aitab uurida tundlikkust tõenäosusi ennustamata."
+    ],
+    "Stress testing": [
+      "Stressitestimine",
+      "Stressitestimine uurib vastupidavust raskete, kuid usutavate eelduste korral. Suure hinnalanguse ja viivitatud maksete testimine võib paljastada nõrkused; see ei hõlma iga tulevast sündmust."
+    ],
+    "Total token supply": [
+      "Tokenite kogupakkumine",
+      "Kogupakkumine loendab tavaliselt välja lastud tokeneid miinus tunnustatud põletamised. Kui 1000 vermiti ja 100 põletati, on selle määratluse kohaselt kogupakkumine 900; osa võib jääda lukustatuks."
+    ],
+    "Initial coin offering (ICO)": [
+      "Esmane tokenipakkumine (ICO)",
+      "ICO jagab tokeneid projekti jaoks vahendite kaasamiseks. Tokeni õigused, teabe avaldamine, regulatiivne käsitlus ja projekti ebaõnnestumise võimalus erinevad suuresti."
+    ],
+    "Utility token": [
+      "Kasutustoken (utility token)",
+      "Kasutustoken on tavaliselt loodud teenusele või funktsioonile ligipääsu andmiseks. Selle nimetus üksi ei määra õiguslikku liigitust, lunastusõigusi ega hinnastabiilsust."
+    ],
+    "Tokenized asset": [
+      "Tokeniseeritud vara",
+      "Tokeniseerimine esindab vara või seotud nõuet digitaalsete tokenitega. Kinnisvaraga seotud token ei anna automaatselt õiguslikku omandit; tähtsad on dokumentatsioon ja jõustatavad õigused."
+    ],
+    "Real-world assets (RWA)": [
+      "Reaalmaailma varad (RWA)",
+      "Krüptos tähendab RWA ahelaväliseid varasid või nõudeid, mida plokiahelas esindatakse või kasutatakse. Võlakirjaga seotud token sõltub ahelavälistest õigus- ja varahoiu korraldustest."
+    ],
+    "Digital signature": [
+      "Digiallkiri",
+      "Krüptograafiline allkiri võimaldab avaliku võtmega kontrollida autoriseerimist ja sõnumi terviklust. Allkirjastatud tehingu muutmine muudab allkirja üldjuhul kehtetuks; see ei varja sõnumit."
+    ],
+    "Merkle tree": [
+      "Merkle'i puu",
+      "Merkle'i puu ühendab räsid juureks, mis seob krüptograafiliselt andmekogumiga. Kaasamistõendiga saab kontrollida üht kirjet väikese räside kogumi abil kõiki kirjeid alla laadimata."
+    ],
+    "Chain reorganization": [
+      "Ahela ümberkorraldamine",
+      "Ümberkorraldamine asendab hiljuti aktsepteeritud ahela ajaloo teise kehtiva ajalooga konsensusreeglite järgi. Varem lisatud tehingud võivad naasta ootele või olla lisatud mujale."
+    ],
+    "Account abstraction": [
+      "Konto abstraktsioon",
+      "Konto abstraktsioon võimaldab programmeeritavat tehingu autoriseerimist ühe võtme ainsa kasutamise asemel. Nutikonto võib nõuda mitut kinnitust või toetada taastamist vastavalt koodile."
+    ],
+    "Maximal extractable value (MEV)": [
+      "Maksimaalne väljavõetav väärtus (MEV)",
+      "MEV tähistab väärtust, mida võib saada tehingute plokkidesse lisamise ja järjestamise valikutest. Sellised stiimulid võivad mõjutada kasutajate täitmiskulusid ja võrgu ülesehitust."
+    ],
+    "EVM": [
+      "Ethereumi virtuaalmasin (EVM)",
+      "EVM on Ethereumi nutilepingute baitkoodi täitmiskeskkond. Sõlmed töötlevad operatsioone ühiste reeglite järgi, et seisundimuutustes kokku leppida."
+    ],
+    "Liquidity mining": [
+      "Likviidsuse kaevandamine",
+      "Likviidsuse kaevandamine premeerib kõlblikku likviidsuse pakkumist stiimulite, sageli tokenitega. Preemiate väärtus võib langeda ning need ei pruugi katta aluspositsiooni kahjusid."
+    ],
+    "Health factor": [
+      "Tagatise tervisetegur (health factor)",
+      "Mõned laenuprotokollid arvutavad terviseteguri korrigeeritud tagatise ja võla põhjal. Protokolli likvideerimiskünnise lähedal olev väärtus näitab haavatavust; valemid erinevad."
+    ],
+    "Price impact": [
+      "Hinnamõju",
+      "Hinnamõju on tehingu enda suurusest tingitud muutus saadaolevas hinnapakkumises. Suurem vahetus väikese sügavusega kogumis võib tekitada halvema keskmise hinna ka väliste tehinguteta."
+    ],
+    "Protocol treasury": [
+      "Protokolli varakamber",
+      "Protokolli varakamber hoiab vahendeid heakskiidetud eesmärkidel, näiteks arenduseks või stiimuliteks. Selle varad ei ole tingimata tokeniomanikele jaotatavad."
+    ],
+    "Social engineering": [
+      "Sotsiaalne manipulatsioon (social engineering)",
+      "Sotsiaalne manipulatsioon veenab inimesi teavet avaldama või toiminguid kinnitama. Väidetavalt kiireloomuline klienditoe pöördumine võib olla kavandatud tavapärasest kontrollist möödahiilimiseks."
+    ],
+    "Address poisoning": [
+      "Aadressi mürgitamine",
+      "Aadressi mürgitamine püüab tehinguajaloosse tekitada eksitava aadressi. Täieliku sihtaadressi võrdlemine sõltumatult kontrollitud aadressiga aitab vältida ekslikke ülekandeid."
+    ],
+    "Recovery scam": [
+      "Taastamispettus",
+      "Taastamispettused lubavad tasude või tundliku info eest kaotatud varad taastada. Garanteeritud taastamise väide ei tõenda suutlikkust; ära avalda rahakoti saladusi."
+    ],
+    "Loss aversion": [
+      "Kahjumikartlikkus",
+      "Kahjumikartlikkus kirjeldab kalduvust kogeda kahjusid tugevamalt kui võrdväärseid kasumeid. 10 kaotamine võib tunduda valusam kui 10 võitmine rahuldust pakub, mõjutades otsuseid."
+    ],
+    "Confirmation bias": [
+      "Kinnituskalle",
+      "Kinnituskalle eelistab olemasolevaid uskumusi toetavat infot. Inimene võib märgata positiivseid prognoose enda vara kohta ja jätta tähelepanuta usaldusväärsed vastupidised tõendid."
+    ],
+    "Sunk cost fallacy": [
+      "Pöördumatute kulude eksijäreldus",
+      "Pöördumatute kulude eksijäreldus käsitleb juba kaotatud kulutusi põhjusena jätkata. Juba kulutatud raha pelgalt täiendava kulutamisega tagasi ei saa; tulevased kulud ja hüved on eraldi."
+    ]
+  }
+}
