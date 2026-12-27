@@ -1,4 +1,4 @@
-/* Localized knowledge ticker facts; stable 40 original facts plus Academy and Driving source definitions. */
+/* Localized knowledge ticker facts; stable original 70 and 14 unit conversion facts. */
 window.SLKnowledgeExtraFacts={
   "en": [
     {
@@ -280,6 +280,62 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "automobile",
       "text": "Traction motor — Converts electrical energy into mechanical energy and can act as a generator during regeneration."
+    },
+    {
+      "category": "units",
+      "text": "Statute mile: 1 mi = 1.609344 km."
+    },
+    {
+      "category": "units",
+      "text": "Kilometer: 1 km ≈ 0.621371 mi."
+    },
+    {
+      "category": "units",
+      "text": "Foot: 1 ft = 30.48 cm."
+    },
+    {
+      "category": "units",
+      "text": "Inch: 1 in = 2.54 cm."
+    },
+    {
+      "category": "units",
+      "text": "Yard: 1 yd = 0.9144 m."
+    },
+    {
+      "category": "units",
+      "text": "Pound: 1 lb ≈ 0.453592 kg."
+    },
+    {
+      "category": "units",
+      "text": "Kilogram: 1 kg ≈ 2.20462 lb."
+    },
+    {
+      "category": "units",
+      "text": "Ounce (mass, avoirdupois): 1 oz ≈ 28.3495 g."
+    },
+    {
+      "category": "units",
+      "text": "US liquid gallon: 1 US gal ≈ 3.785 L."
+    },
+    {
+      "category": "units",
+      "text": "UK imperial gallon: 1 UK gal ≈ 4.546 L."
+    },
+    {
+      "category": "units",
+      "text": "Temperature conversion: 0 °C = 32 °F."
+    },
+    {
+      "category": "units",
+      "text": "Hectare: 1 ha = 10 000 m²."
+    },
+    {
+      "category": "units",
+      "text": "Nautical mile: 1 nmi = 1 852 m."
+    },
+    {
+      "category": "units",
+      "text": "Celsius to Fahrenheit: °F = (°C × 9/5) + 32."
     }
   ],
   "uk": [
@@ -562,6 +618,62 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "automobile",
       "text": "Тяговий електродвигун — Перетворює електричну енергію на механічну, а під час рекуперації може працювати генератором."
+    },
+    {
+      "category": "units",
+      "text": "Сухопутна миля: 1 mi = 1.609344 km."
+    },
+    {
+      "category": "units",
+      "text": "Кілометр: 1 km ≈ 0.621371 mi."
+    },
+    {
+      "category": "units",
+      "text": "Фут: 1 ft = 30.48 cm."
+    },
+    {
+      "category": "units",
+      "text": "Дюйм: 1 in = 2.54 cm."
+    },
+    {
+      "category": "units",
+      "text": "Ярд: 1 yd = 0.9144 m."
+    },
+    {
+      "category": "units",
+      "text": "Фунт: 1 lb ≈ 0.453592 kg."
+    },
+    {
+      "category": "units",
+      "text": "Кілограм: 1 kg ≈ 2.20462 lb."
+    },
+    {
+      "category": "units",
+      "text": "Унція маси (авуардюпуа): 1 oz ≈ 28.3495 g."
+    },
+    {
+      "category": "units",
+      "text": "Рідинний галон США: 1 US gal ≈ 3.785 L."
+    },
+    {
+      "category": "units",
+      "text": "Британський імперський галон: 1 UK gal ≈ 4.546 L."
+    },
+    {
+      "category": "units",
+      "text": "Переведення температури: 0 °C = 32 °F."
+    },
+    {
+      "category": "units",
+      "text": "Гектар: 1 ha = 10 000 m²."
+    },
+    {
+      "category": "units",
+      "text": "Морська миля: 1 nmi = 1 852 m."
+    },
+    {
+      "category": "units",
+      "text": "Цельсій у Фаренгейт: °F = (°C × 9/5) + 32."
     }
   ],
   "ru": [
@@ -844,6 +956,62 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "automobile",
       "text": "Тяговый электродвигатель — Преобразует электрическую энергию в механическую, а при рекуперации может работать генератором."
+    },
+    {
+      "category": "units",
+      "text": "Сухопутная миля: 1 mi = 1.609344 km."
+    },
+    {
+      "category": "units",
+      "text": "Километр: 1 km ≈ 0.621371 mi."
+    },
+    {
+      "category": "units",
+      "text": "Фут: 1 ft = 30.48 cm."
+    },
+    {
+      "category": "units",
+      "text": "Дюйм: 1 in = 2.54 cm."
+    },
+    {
+      "category": "units",
+      "text": "Ярд: 1 yd = 0.9144 m."
+    },
+    {
+      "category": "units",
+      "text": "Фунт: 1 lb ≈ 0.453592 kg."
+    },
+    {
+      "category": "units",
+      "text": "Килограмм: 1 kg ≈ 2.20462 lb."
+    },
+    {
+      "category": "units",
+      "text": "Унция массы (авердюпуа): 1 oz ≈ 28.3495 g."
+    },
+    {
+      "category": "units",
+      "text": "Жидкостный галлон США: 1 US gal ≈ 3.785 L."
+    },
+    {
+      "category": "units",
+      "text": "Британский имперский галлон: 1 UK gal ≈ 4.546 L."
+    },
+    {
+      "category": "units",
+      "text": "Перевод температуры: 0 °C = 32 °F."
+    },
+    {
+      "category": "units",
+      "text": "Гектар: 1 ha = 10 000 m²."
+    },
+    {
+      "category": "units",
+      "text": "Морская миля: 1 nmi = 1 852 m."
+    },
+    {
+      "category": "units",
+      "text": "Цельсий в Фаренгейт: °F = (°C × 9/5) + 32."
     }
   ],
   "ka": [
@@ -1126,6 +1294,62 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "automobile",
       "text": "წევის ელექტროძრავა — ელექტრულ ენერგიას მექანიკურად გარდაქმნის; რეგენერაციული დამუხრუჭებისას შეუძლია გენერატორად მუშაობა."
+    },
+    {
+      "category": "units",
+      "text": "სახმელეთო მილი: 1 mi = 1.609344 km."
+    },
+    {
+      "category": "units",
+      "text": "კილომეტრი: 1 km ≈ 0.621371 mi."
+    },
+    {
+      "category": "units",
+      "text": "ფუტი: 1 ft = 30.48 cm."
+    },
+    {
+      "category": "units",
+      "text": "დუიმი: 1 in = 2.54 cm."
+    },
+    {
+      "category": "units",
+      "text": "იარდი: 1 yd = 0.9144 m."
+    },
+    {
+      "category": "units",
+      "text": "ფუნტი: 1 lb ≈ 0.453592 kg."
+    },
+    {
+      "category": "units",
+      "text": "კილოგრამი: 1 kg ≈ 2.20462 lb."
+    },
+    {
+      "category": "units",
+      "text": "მასის უნცია (ავერდიუპუა): 1 oz ≈ 28.3495 g."
+    },
+    {
+      "category": "units",
+      "text": "აშშ-ის თხევადი გალონი: 1 US gal ≈ 3.785 L."
+    },
+    {
+      "category": "units",
+      "text": "ბრიტანული იმპერიული გალონი: 1 UK gal ≈ 4.546 L."
+    },
+    {
+      "category": "units",
+      "text": "ტემპერატურის გადაყვანა: 0 °C = 32 °F."
+    },
+    {
+      "category": "units",
+      "text": "ჰექტარი: 1 ha = 10 000 m²."
+    },
+    {
+      "category": "units",
+      "text": "საზღვაო მილი: 1 nmi = 1 852 m."
+    },
+    {
+      "category": "units",
+      "text": "ცელსიუსიდან ფარენჰაიტში: °F = (°C × 9/5) + 32."
     }
   ],
   "ar": [
@@ -1408,6 +1632,62 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "automobile",
       "text": "محرك الجر الكهربائي — يحول الطاقة الكهربائية إلى ميكانيكية ويمكن أن يعمل مولدًا عند استعادة الطاقة بالكبح."
+    },
+    {
+      "category": "units",
+      "text": "ميل بري: ⁦1 mi = 1.609344 km⁩."
+    },
+    {
+      "category": "units",
+      "text": "كيلومتر: ⁦1 km ≈ 0.621371 mi⁩."
+    },
+    {
+      "category": "units",
+      "text": "قدم: ⁦1 ft = 30.48 cm⁩."
+    },
+    {
+      "category": "units",
+      "text": "بوصة: ⁦1 in = 2.54 cm⁩."
+    },
+    {
+      "category": "units",
+      "text": "ياردة: ⁦1 yd = 0.9144 m⁩."
+    },
+    {
+      "category": "units",
+      "text": "رطل: ⁦1 lb ≈ 0.453592 kg⁩."
+    },
+    {
+      "category": "units",
+      "text": "كيلوغرام: ⁦1 kg ≈ 2.20462 lb⁩."
+    },
+    {
+      "category": "units",
+      "text": "أونصة كتلة (أفوردوبوا): ⁦1 oz ≈ 28.3495 g⁩."
+    },
+    {
+      "category": "units",
+      "text": "غالون سائل أمريكي: ⁦1 US gal ≈ 3.785 L⁩."
+    },
+    {
+      "category": "units",
+      "text": "غالون إمبراطوري بريطاني: ⁦1 UK gal ≈ 4.546 L⁩."
+    },
+    {
+      "category": "units",
+      "text": "تحويل درجة الحرارة: ⁦0 °C = 32 °F⁩."
+    },
+    {
+      "category": "units",
+      "text": "هكتار: ⁦1 ha = 10 000 m²⁩."
+    },
+    {
+      "category": "units",
+      "text": "ميل بحري: ⁦1 nmi = 1 852 m⁩."
+    },
+    {
+      "category": "units",
+      "text": "من سلسيوس إلى فهرنهايت: ⁦°F = (°C × 9/5) + 32⁩."
     }
   ],
   "hy": [
@@ -1690,6 +1970,62 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "automobile",
       "text": "Քարշային էլեկտրաշարժիչ — Էլեկտրական էներգիան վերածում է մեխանիկականի և վերականգնողական արգելակման ժամանակ կարող է գործել որպես գեներատոր։"
+    },
+    {
+      "category": "units",
+      "text": "Ցամաքային մղոն: 1 mi = 1.609344 km."
+    },
+    {
+      "category": "units",
+      "text": "Կիլոմետր: 1 km ≈ 0.621371 mi."
+    },
+    {
+      "category": "units",
+      "text": "Ֆուտ: 1 ft = 30.48 cm."
+    },
+    {
+      "category": "units",
+      "text": "Դյույմ: 1 in = 2.54 cm."
+    },
+    {
+      "category": "units",
+      "text": "Յարդ: 1 yd = 0.9144 m."
+    },
+    {
+      "category": "units",
+      "text": "Ֆունտ: 1 lb ≈ 0.453592 kg."
+    },
+    {
+      "category": "units",
+      "text": "Կիլոգրամ: 1 kg ≈ 2.20462 lb."
+    },
+    {
+      "category": "units",
+      "text": "Զանգվածի ունցիա (ավուարդյուպուա): 1 oz ≈ 28.3495 g."
+    },
+    {
+      "category": "units",
+      "text": "ԱՄՆ հեղուկ գալոն: 1 US gal ≈ 3.785 L."
+    },
+    {
+      "category": "units",
+      "text": "Բրիտանական կայսերական գալոն: 1 UK gal ≈ 4.546 L."
+    },
+    {
+      "category": "units",
+      "text": "Ջերմաստիճանի փոխարկում: 0 °C = 32 °F."
+    },
+    {
+      "category": "units",
+      "text": "Հեկտար: 1 ha = 10 000 m²."
+    },
+    {
+      "category": "units",
+      "text": "Ծովային մղոն: 1 nmi = 1 852 m."
+    },
+    {
+      "category": "units",
+      "text": "Ցելսիուսից Ֆարենհայթ: °F = (°C × 9/5) + 32."
     }
   ],
   "pl": [
@@ -1972,6 +2308,62 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "automobile",
       "text": "Silnik trakcyjny — Przekształca energię elektryczną w mechaniczną, a podczas rekuperacji może pracować jako generator."
+    },
+    {
+      "category": "units",
+      "text": "Mila lądowa: 1 mi = 1.609344 km."
+    },
+    {
+      "category": "units",
+      "text": "Kilometr: 1 km ≈ 0.621371 mi."
+    },
+    {
+      "category": "units",
+      "text": "Stopa: 1 ft = 30.48 cm."
+    },
+    {
+      "category": "units",
+      "text": "Cal: 1 in = 2.54 cm."
+    },
+    {
+      "category": "units",
+      "text": "Jard: 1 yd = 0.9144 m."
+    },
+    {
+      "category": "units",
+      "text": "Funt: 1 lb ≈ 0.453592 kg."
+    },
+    {
+      "category": "units",
+      "text": "Kilogram: 1 kg ≈ 2.20462 lb."
+    },
+    {
+      "category": "units",
+      "text": "Uncja masy (avoirdupois): 1 oz ≈ 28.3495 g."
+    },
+    {
+      "category": "units",
+      "text": "Galon amerykański ciekły: 1 US gal ≈ 3.785 L."
+    },
+    {
+      "category": "units",
+      "text": "Galon imperialny brytyjski: 1 UK gal ≈ 4.546 L."
+    },
+    {
+      "category": "units",
+      "text": "Przeliczanie temperatury: 0 °C = 32 °F."
+    },
+    {
+      "category": "units",
+      "text": "Hektar: 1 ha = 10 000 m²."
+    },
+    {
+      "category": "units",
+      "text": "Mila morska: 1 nmi = 1 852 m."
+    },
+    {
+      "category": "units",
+      "text": "Celsjusz na Fahrenheita: °F = (°C × 9/5) + 32."
     }
   ],
   "ro": [
@@ -2254,6 +2646,62 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "automobile",
       "text": "Motor electric de tracțiune — Transformă energia electrică în energie mecanică și poate funcționa ca generator în timpul recuperării energiei."
+    },
+    {
+      "category": "units",
+      "text": "Milă terestră: 1 mi = 1.609344 km."
+    },
+    {
+      "category": "units",
+      "text": "Kilometru: 1 km ≈ 0.621371 mi."
+    },
+    {
+      "category": "units",
+      "text": "Picior: 1 ft = 30.48 cm."
+    },
+    {
+      "category": "units",
+      "text": "Țol: 1 in = 2.54 cm."
+    },
+    {
+      "category": "units",
+      "text": "Yard: 1 yd = 0.9144 m."
+    },
+    {
+      "category": "units",
+      "text": "Livră: 1 lb ≈ 0.453592 kg."
+    },
+    {
+      "category": "units",
+      "text": "Kilogram: 1 kg ≈ 2.20462 lb."
+    },
+    {
+      "category": "units",
+      "text": "Uncie de masă (avoirdupois): 1 oz ≈ 28.3495 g."
+    },
+    {
+      "category": "units",
+      "text": "Galon lichid american: 1 US gal ≈ 3.785 L."
+    },
+    {
+      "category": "units",
+      "text": "Galon imperial britanic: 1 UK gal ≈ 4.546 L."
+    },
+    {
+      "category": "units",
+      "text": "Conversia temperaturii: 0 °C = 32 °F."
+    },
+    {
+      "category": "units",
+      "text": "Hectar: 1 ha = 10 000 m²."
+    },
+    {
+      "category": "units",
+      "text": "Milă marină: 1 nmi = 1 852 m."
+    },
+    {
+      "category": "units",
+      "text": "Celsius în Fahrenheit: °F = (°C × 9/5) + 32."
     }
   ],
   "de": [
@@ -2536,6 +2984,62 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "automobile",
       "text": "Traktionselektromotor — Wandelt elektrische in mechanische Energie um und kann bei der Rekuperation als Generator arbeiten."
+    },
+    {
+      "category": "units",
+      "text": "Landmeile: 1 mi = 1.609344 km."
+    },
+    {
+      "category": "units",
+      "text": "Kilometer: 1 km ≈ 0.621371 mi."
+    },
+    {
+      "category": "units",
+      "text": "Fuß: 1 ft = 30.48 cm."
+    },
+    {
+      "category": "units",
+      "text": "Zoll: 1 in = 2.54 cm."
+    },
+    {
+      "category": "units",
+      "text": "Yard: 1 yd = 0.9144 m."
+    },
+    {
+      "category": "units",
+      "text": "Pfund (lb): 1 lb ≈ 0.453592 kg."
+    },
+    {
+      "category": "units",
+      "text": "Kilogramm: 1 kg ≈ 2.20462 lb."
+    },
+    {
+      "category": "units",
+      "text": "Massenunze (Avoirdupois): 1 oz ≈ 28.3495 g."
+    },
+    {
+      "category": "units",
+      "text": "US-Flüssiggallone: 1 US gal ≈ 3.785 L."
+    },
+    {
+      "category": "units",
+      "text": "Britische Imperial-Gallone: 1 UK gal ≈ 4.546 L."
+    },
+    {
+      "category": "units",
+      "text": "Temperaturumrechnung: 0 °C = 32 °F."
+    },
+    {
+      "category": "units",
+      "text": "Hektar: 1 ha = 10 000 m²."
+    },
+    {
+      "category": "units",
+      "text": "Seemeile: 1 nmi = 1 852 m."
+    },
+    {
+      "category": "units",
+      "text": "Celsius in Fahrenheit: °F = (°C × 9/5) + 32."
     }
   ],
   "fr": [
@@ -2818,6 +3322,62 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "automobile",
       "text": "Moteur électrique de traction — Transforme l'énergie électrique en énergie mécanique et peut fonctionner en générateur lors de la récupération d'énergie."
+    },
+    {
+      "category": "units",
+      "text": "Mille terrestre: 1 mi = 1.609344 km."
+    },
+    {
+      "category": "units",
+      "text": "Kilomètre: 1 km ≈ 0.621371 mi."
+    },
+    {
+      "category": "units",
+      "text": "Pied: 1 ft = 30.48 cm."
+    },
+    {
+      "category": "units",
+      "text": "Pouce: 1 in = 2.54 cm."
+    },
+    {
+      "category": "units",
+      "text": "Yard: 1 yd = 0.9144 m."
+    },
+    {
+      "category": "units",
+      "text": "Livre (lb): 1 lb ≈ 0.453592 kg."
+    },
+    {
+      "category": "units",
+      "text": "Kilogramme: 1 kg ≈ 2.20462 lb."
+    },
+    {
+      "category": "units",
+      "text": "Once de masse (avoirdupois): 1 oz ≈ 28.3495 g."
+    },
+    {
+      "category": "units",
+      "text": "Gallon liquide américain: 1 US gal ≈ 3.785 L."
+    },
+    {
+      "category": "units",
+      "text": "Gallon impérial britannique: 1 UK gal ≈ 4.546 L."
+    },
+    {
+      "category": "units",
+      "text": "Conversion de température: 0 °C = 32 °F."
+    },
+    {
+      "category": "units",
+      "text": "Hectare: 1 ha = 10 000 m²."
+    },
+    {
+      "category": "units",
+      "text": "Mille marin: 1 nmi = 1 852 m."
+    },
+    {
+      "category": "units",
+      "text": "Celsius en Fahrenheit: °F = (°C × 9/5) + 32."
     }
   ],
   "es": [
@@ -3100,6 +3660,62 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "automobile",
       "text": "Motor eléctrico de tracción — Convierte la energía eléctrica en mecánica y puede actuar como generador durante la recuperación de energía."
+    },
+    {
+      "category": "units",
+      "text": "Milla terrestre: 1 mi = 1.609344 km."
+    },
+    {
+      "category": "units",
+      "text": "Kilómetro: 1 km ≈ 0.621371 mi."
+    },
+    {
+      "category": "units",
+      "text": "Pie: 1 ft = 30.48 cm."
+    },
+    {
+      "category": "units",
+      "text": "Pulgada: 1 in = 2.54 cm."
+    },
+    {
+      "category": "units",
+      "text": "Yarda: 1 yd = 0.9144 m."
+    },
+    {
+      "category": "units",
+      "text": "Libra: 1 lb ≈ 0.453592 kg."
+    },
+    {
+      "category": "units",
+      "text": "Kilogramo: 1 kg ≈ 2.20462 lb."
+    },
+    {
+      "category": "units",
+      "text": "Onza de masa (avoirdupois): 1 oz ≈ 28.3495 g."
+    },
+    {
+      "category": "units",
+      "text": "Galón líquido estadounidense: 1 US gal ≈ 3.785 L."
+    },
+    {
+      "category": "units",
+      "text": "Galón imperial británico: 1 UK gal ≈ 4.546 L."
+    },
+    {
+      "category": "units",
+      "text": "Conversión de temperatura: 0 °C = 32 °F."
+    },
+    {
+      "category": "units",
+      "text": "Hectárea: 1 ha = 10 000 m²."
+    },
+    {
+      "category": "units",
+      "text": "Milla náutica: 1 nmi = 1 852 m."
+    },
+    {
+      "category": "units",
+      "text": "Celsius a Fahrenheit: °F = (°C × 9/5) + 32."
     }
   ],
   "it": [
@@ -3382,6 +3998,62 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "automobile",
       "text": "Motore elettrico di trazione — Trasforma l'energia elettrica in meccanica e può funzionare da generatore durante il recupero di energia."
+    },
+    {
+      "category": "units",
+      "text": "Miglio terrestre: 1 mi = 1.609344 km."
+    },
+    {
+      "category": "units",
+      "text": "Chilometro: 1 km ≈ 0.621371 mi."
+    },
+    {
+      "category": "units",
+      "text": "Piede: 1 ft = 30.48 cm."
+    },
+    {
+      "category": "units",
+      "text": "Pollice: 1 in = 2.54 cm."
+    },
+    {
+      "category": "units",
+      "text": "Iarda: 1 yd = 0.9144 m."
+    },
+    {
+      "category": "units",
+      "text": "Libbra: 1 lb ≈ 0.453592 kg."
+    },
+    {
+      "category": "units",
+      "text": "Chilogrammo: 1 kg ≈ 2.20462 lb."
+    },
+    {
+      "category": "units",
+      "text": "Oncia di massa (avoirdupois): 1 oz ≈ 28.3495 g."
+    },
+    {
+      "category": "units",
+      "text": "Gallone liquido statunitense: 1 US gal ≈ 3.785 L."
+    },
+    {
+      "category": "units",
+      "text": "Gallone imperiale britannico: 1 UK gal ≈ 4.546 L."
+    },
+    {
+      "category": "units",
+      "text": "Conversione della temperatura: 0 °C = 32 °F."
+    },
+    {
+      "category": "units",
+      "text": "Ettaro: 1 ha = 10 000 m²."
+    },
+    {
+      "category": "units",
+      "text": "Miglio nautico: 1 nmi = 1 852 m."
+    },
+    {
+      "category": "units",
+      "text": "Da Celsius a Fahrenheit: °F = (°C × 9/5) + 32."
     }
   ],
   "pt": [
@@ -3664,6 +4336,62 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "automobile",
       "text": "Motor elétrico de tração — Converte energia elétrica em mecânica e pode funcionar como gerador durante a recuperação de energia."
+    },
+    {
+      "category": "units",
+      "text": "Milha terrestre: 1 mi = 1.609344 km."
+    },
+    {
+      "category": "units",
+      "text": "Quilómetro: 1 km ≈ 0.621371 mi."
+    },
+    {
+      "category": "units",
+      "text": "Pé: 1 ft = 30.48 cm."
+    },
+    {
+      "category": "units",
+      "text": "Polegada: 1 in = 2.54 cm."
+    },
+    {
+      "category": "units",
+      "text": "Jarda: 1 yd = 0.9144 m."
+    },
+    {
+      "category": "units",
+      "text": "Libra: 1 lb ≈ 0.453592 kg."
+    },
+    {
+      "category": "units",
+      "text": "Quilograma: 1 kg ≈ 2.20462 lb."
+    },
+    {
+      "category": "units",
+      "text": "Onça de massa (avoirdupois): 1 oz ≈ 28.3495 g."
+    },
+    {
+      "category": "units",
+      "text": "Galão líquido dos EUA: 1 US gal ≈ 3.785 L."
+    },
+    {
+      "category": "units",
+      "text": "Galão imperial britânico: 1 UK gal ≈ 4.546 L."
+    },
+    {
+      "category": "units",
+      "text": "Conversão de temperatura: 0 °C = 32 °F."
+    },
+    {
+      "category": "units",
+      "text": "Hectare: 1 ha = 10 000 m²."
+    },
+    {
+      "category": "units",
+      "text": "Milha náutica: 1 nmi = 1 852 m."
+    },
+    {
+      "category": "units",
+      "text": "Celsius para Fahrenheit: °F = (°C × 9/5) + 32."
     }
   ],
   "nl": [
@@ -3946,6 +4674,62 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "automobile",
       "text": "Elektrische tractiemotor — Zet elektrische energie om in mechanische energie en kan bij energieterugwinning als generator werken."
+    },
+    {
+      "category": "units",
+      "text": "Landmijl: 1 mi = 1.609344 km."
+    },
+    {
+      "category": "units",
+      "text": "Kilometer: 1 km ≈ 0.621371 mi."
+    },
+    {
+      "category": "units",
+      "text": "Voet: 1 ft = 30.48 cm."
+    },
+    {
+      "category": "units",
+      "text": "Inch: 1 in = 2.54 cm."
+    },
+    {
+      "category": "units",
+      "text": "Yard: 1 yd = 0.9144 m."
+    },
+    {
+      "category": "units",
+      "text": "Pond (lb): 1 lb ≈ 0.453592 kg."
+    },
+    {
+      "category": "units",
+      "text": "Kilogram: 1 kg ≈ 2.20462 lb."
+    },
+    {
+      "category": "units",
+      "text": "Massa-ounce (avoirdupois): 1 oz ≈ 28.3495 g."
+    },
+    {
+      "category": "units",
+      "text": "Amerikaanse vloeibare gallon: 1 US gal ≈ 3.785 L."
+    },
+    {
+      "category": "units",
+      "text": "Britse imperial gallon: 1 UK gal ≈ 4.546 L."
+    },
+    {
+      "category": "units",
+      "text": "Temperatuuromrekening: 0 °C = 32 °F."
+    },
+    {
+      "category": "units",
+      "text": "Hectare: 1 ha = 10 000 m²."
+    },
+    {
+      "category": "units",
+      "text": "Zeemijl: 1 nmi = 1 852 m."
+    },
+    {
+      "category": "units",
+      "text": "Celsius naar Fahrenheit: °F = (°C × 9/5) + 32."
     }
   ],
   "sv": [
@@ -4228,6 +5012,62 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "automobile",
       "text": "Elektrisk drivmotor — Omvandlar elektrisk energi till mekanisk energi och kan fungera som generator vid energiåtervinning."
+    },
+    {
+      "category": "units",
+      "text": "Engelsk mil (landmil): 1 mi = 1.609344 km."
+    },
+    {
+      "category": "units",
+      "text": "Kilometer: 1 km ≈ 0.621371 mi."
+    },
+    {
+      "category": "units",
+      "text": "Fot: 1 ft = 30.48 cm."
+    },
+    {
+      "category": "units",
+      "text": "Tum: 1 in = 2.54 cm."
+    },
+    {
+      "category": "units",
+      "text": "Yard: 1 yd = 0.9144 m."
+    },
+    {
+      "category": "units",
+      "text": "Pund (lb): 1 lb ≈ 0.453592 kg."
+    },
+    {
+      "category": "units",
+      "text": "Kilogram: 1 kg ≈ 2.20462 lb."
+    },
+    {
+      "category": "units",
+      "text": "Massuns (avoirdupois): 1 oz ≈ 28.3495 g."
+    },
+    {
+      "category": "units",
+      "text": "Amerikansk vätskegallon: 1 US gal ≈ 3.785 L."
+    },
+    {
+      "category": "units",
+      "text": "Brittisk imperial gallon: 1 UK gal ≈ 4.546 L."
+    },
+    {
+      "category": "units",
+      "text": "Temperaturomvandling: 0 °C = 32 °F."
+    },
+    {
+      "category": "units",
+      "text": "Hektar: 1 ha = 10 000 m²."
+    },
+    {
+      "category": "units",
+      "text": "Sjömil: 1 nmi = 1 852 m."
+    },
+    {
+      "category": "units",
+      "text": "Celsius till Fahrenheit: °F = (°C × 9/5) + 32."
     }
   ],
   "no": [
@@ -4510,6 +5350,62 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "automobile",
       "text": "Elektrisk fremdriftsmotor — Omdanner elektrisk energi til mekanisk energi og kan fungere som generator ved energigjenvinning."
+    },
+    {
+      "category": "units",
+      "text": "Engelsk mil (landmil): 1 mi = 1.609344 km."
+    },
+    {
+      "category": "units",
+      "text": "Kilometer: 1 km ≈ 0.621371 mi."
+    },
+    {
+      "category": "units",
+      "text": "Fot: 1 ft = 30.48 cm."
+    },
+    {
+      "category": "units",
+      "text": "Tomme: 1 in = 2.54 cm."
+    },
+    {
+      "category": "units",
+      "text": "Yard: 1 yd = 0.9144 m."
+    },
+    {
+      "category": "units",
+      "text": "Pund (lb): 1 lb ≈ 0.453592 kg."
+    },
+    {
+      "category": "units",
+      "text": "Kilogram: 1 kg ≈ 2.20462 lb."
+    },
+    {
+      "category": "units",
+      "text": "Masseunse (avoirdupois): 1 oz ≈ 28.3495 g."
+    },
+    {
+      "category": "units",
+      "text": "Amerikansk flytende gallon: 1 US gal ≈ 3.785 L."
+    },
+    {
+      "category": "units",
+      "text": "Britisk imperial gallon: 1 UK gal ≈ 4.546 L."
+    },
+    {
+      "category": "units",
+      "text": "Temperaturomregning: 0 °C = 32 °F."
+    },
+    {
+      "category": "units",
+      "text": "Hektar: 1 ha = 10 000 m²."
+    },
+    {
+      "category": "units",
+      "text": "Nautisk mil: 1 nmi = 1 852 m."
+    },
+    {
+      "category": "units",
+      "text": "Celsius til Fahrenheit: °F = (°C × 9/5) + 32."
     }
   ],
   "da": [
@@ -4792,6 +5688,62 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "automobile",
       "text": "Elektrisk drivmotor — Omdanner elektrisk energi til mekanisk energi og kan fungere som generator ved energigenvinding."
+    },
+    {
+      "category": "units",
+      "text": "Engelsk mil (landmil): 1 mi = 1.609344 km."
+    },
+    {
+      "category": "units",
+      "text": "Kilometer: 1 km ≈ 0.621371 mi."
+    },
+    {
+      "category": "units",
+      "text": "Fod: 1 ft = 30.48 cm."
+    },
+    {
+      "category": "units",
+      "text": "Tomme: 1 in = 2.54 cm."
+    },
+    {
+      "category": "units",
+      "text": "Yard: 1 yd = 0.9144 m."
+    },
+    {
+      "category": "units",
+      "text": "Pund (lb): 1 lb ≈ 0.453592 kg."
+    },
+    {
+      "category": "units",
+      "text": "Kilogram: 1 kg ≈ 2.20462 lb."
+    },
+    {
+      "category": "units",
+      "text": "Masseounce (avoirdupois): 1 oz ≈ 28.3495 g."
+    },
+    {
+      "category": "units",
+      "text": "Amerikansk væskegallon: 1 US gal ≈ 3.785 L."
+    },
+    {
+      "category": "units",
+      "text": "Britisk imperial gallon: 1 UK gal ≈ 4.546 L."
+    },
+    {
+      "category": "units",
+      "text": "Temperaturomregning: 0 °C = 32 °F."
+    },
+    {
+      "category": "units",
+      "text": "Hektar: 1 ha = 10 000 m²."
+    },
+    {
+      "category": "units",
+      "text": "Sømil: 1 nmi = 1 852 m."
+    },
+    {
+      "category": "units",
+      "text": "Celsius til Fahrenheit: °F = (°C × 9/5) + 32."
     }
   ],
   "fi": [
@@ -5074,6 +6026,62 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "automobile",
       "text": "Sähköinen ajomoottori — Muuntaa sähköenergian mekaaniseksi energiaksi ja voi toimia generaattorina energian talteenotossa."
+    },
+    {
+      "category": "units",
+      "text": "Maamaili: 1 mi = 1.609344 km."
+    },
+    {
+      "category": "units",
+      "text": "Kilometri: 1 km ≈ 0.621371 mi."
+    },
+    {
+      "category": "units",
+      "text": "Jalka: 1 ft = 30.48 cm."
+    },
+    {
+      "category": "units",
+      "text": "Tuuma: 1 in = 2.54 cm."
+    },
+    {
+      "category": "units",
+      "text": "Jaardi: 1 yd = 0.9144 m."
+    },
+    {
+      "category": "units",
+      "text": "Naula (lb): 1 lb ≈ 0.453592 kg."
+    },
+    {
+      "category": "units",
+      "text": "Kilogramma: 1 kg ≈ 2.20462 lb."
+    },
+    {
+      "category": "units",
+      "text": "Massan unssi (avoirdupois): 1 oz ≈ 28.3495 g."
+    },
+    {
+      "category": "units",
+      "text": "Yhdysvaltain nestegallona: 1 US gal ≈ 3.785 L."
+    },
+    {
+      "category": "units",
+      "text": "Brittiläinen imperiaalinen gallona: 1 UK gal ≈ 4.546 L."
+    },
+    {
+      "category": "units",
+      "text": "Lämpötilan muunnos: 0 °C = 32 °F."
+    },
+    {
+      "category": "units",
+      "text": "Hehtaari: 1 ha = 10 000 m²."
+    },
+    {
+      "category": "units",
+      "text": "Merimaili: 1 nmi = 1 852 m."
+    },
+    {
+      "category": "units",
+      "text": "Celsius Fahrenheitiksi: °F = (°C × 9/5) + 32."
     }
   ],
   "cs": [
@@ -5356,6 +6364,62 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "automobile",
       "text": "Trakční elektromotor — Mění elektrickou energii na mechanickou a při rekuperaci může pracovat jako generátor."
+    },
+    {
+      "category": "units",
+      "text": "Pozemní míle: 1 mi = 1.609344 km."
+    },
+    {
+      "category": "units",
+      "text": "Kilometr: 1 km ≈ 0.621371 mi."
+    },
+    {
+      "category": "units",
+      "text": "Stopa: 1 ft = 30.48 cm."
+    },
+    {
+      "category": "units",
+      "text": "Palec: 1 in = 2.54 cm."
+    },
+    {
+      "category": "units",
+      "text": "Yard: 1 yd = 0.9144 m."
+    },
+    {
+      "category": "units",
+      "text": "Libra: 1 lb ≈ 0.453592 kg."
+    },
+    {
+      "category": "units",
+      "text": "Kilogram: 1 kg ≈ 2.20462 lb."
+    },
+    {
+      "category": "units",
+      "text": "Unce hmotnosti (avoirdupois): 1 oz ≈ 28.3495 g."
+    },
+    {
+      "category": "units",
+      "text": "Americký kapalný galon: 1 US gal ≈ 3.785 L."
+    },
+    {
+      "category": "units",
+      "text": "Britský imperiální galon: 1 UK gal ≈ 4.546 L."
+    },
+    {
+      "category": "units",
+      "text": "Převod teploty: 0 °C = 32 °F."
+    },
+    {
+      "category": "units",
+      "text": "Hektar: 1 ha = 10 000 m²."
+    },
+    {
+      "category": "units",
+      "text": "Námořní míle: 1 nmi = 1 852 m."
+    },
+    {
+      "category": "units",
+      "text": "Celsius na Fahrenheit: °F = (°C × 9/5) + 32."
     }
   ],
   "sk": [
@@ -5638,6 +6702,62 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "automobile",
       "text": "Trakčný elektromotor — Mení elektrickú energiu na mechanickú a pri rekuperácii môže pracovať ako generátor."
+    },
+    {
+      "category": "units",
+      "text": "Pozemná míľa: 1 mi = 1.609344 km."
+    },
+    {
+      "category": "units",
+      "text": "Kilometer: 1 km ≈ 0.621371 mi."
+    },
+    {
+      "category": "units",
+      "text": "Stopa: 1 ft = 30.48 cm."
+    },
+    {
+      "category": "units",
+      "text": "Palec: 1 in = 2.54 cm."
+    },
+    {
+      "category": "units",
+      "text": "Yard: 1 yd = 0.9144 m."
+    },
+    {
+      "category": "units",
+      "text": "Libra: 1 lb ≈ 0.453592 kg."
+    },
+    {
+      "category": "units",
+      "text": "Kilogram: 1 kg ≈ 2.20462 lb."
+    },
+    {
+      "category": "units",
+      "text": "Unca hmotnosti (avoirdupois): 1 oz ≈ 28.3495 g."
+    },
+    {
+      "category": "units",
+      "text": "Americký kvapalný galón: 1 US gal ≈ 3.785 L."
+    },
+    {
+      "category": "units",
+      "text": "Britský imperiálny galón: 1 UK gal ≈ 4.546 L."
+    },
+    {
+      "category": "units",
+      "text": "Prevod teploty: 0 °C = 32 °F."
+    },
+    {
+      "category": "units",
+      "text": "Hektár: 1 ha = 10 000 m²."
+    },
+    {
+      "category": "units",
+      "text": "Námorná míľa: 1 nmi = 1 852 m."
+    },
+    {
+      "category": "units",
+      "text": "Celzius na Fahrenheit: °F = (°C × 9/5) + 32."
     }
   ],
   "hu": [
@@ -5920,6 +7040,62 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "automobile",
       "text": "Hajtó villanymotor — Az elektromos energiát mechanikaivá alakítja, és rekuperációkor generátorként működhet."
+    },
+    {
+      "category": "units",
+      "text": "Szárazföldi mérföld: 1 mi = 1.609344 km."
+    },
+    {
+      "category": "units",
+      "text": "Kilométer: 1 km ≈ 0.621371 mi."
+    },
+    {
+      "category": "units",
+      "text": "Láb: 1 ft = 30.48 cm."
+    },
+    {
+      "category": "units",
+      "text": "Hüvelyk: 1 in = 2.54 cm."
+    },
+    {
+      "category": "units",
+      "text": "Yard: 1 yd = 0.9144 m."
+    },
+    {
+      "category": "units",
+      "text": "Font (lb): 1 lb ≈ 0.453592 kg."
+    },
+    {
+      "category": "units",
+      "text": "Kilogramm: 1 kg ≈ 2.20462 lb."
+    },
+    {
+      "category": "units",
+      "text": "Tömeguncia (avoirdupois): 1 oz ≈ 28.3495 g."
+    },
+    {
+      "category": "units",
+      "text": "Amerikai folyadékgallon: 1 US gal ≈ 3.785 L."
+    },
+    {
+      "category": "units",
+      "text": "Brit birodalmi gallon: 1 UK gal ≈ 4.546 L."
+    },
+    {
+      "category": "units",
+      "text": "Hőmérséklet-átváltás: 0 °C = 32 °F."
+    },
+    {
+      "category": "units",
+      "text": "Hektár: 1 ha = 10 000 m²."
+    },
+    {
+      "category": "units",
+      "text": "Tengeri mérföld: 1 nmi = 1 852 m."
+    },
+    {
+      "category": "units",
+      "text": "Celsiusból Fahrenheitbe: °F = (°C × 9/5) + 32."
     }
   ],
   "bg": [
@@ -6202,6 +7378,62 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "automobile",
       "text": "Тягов електродвигател — Преобразува електрическата енергия в механична, а при рекуперация може да работи като генератор."
+    },
+    {
+      "category": "units",
+      "text": "Сухопътна миля: 1 mi = 1.609344 km."
+    },
+    {
+      "category": "units",
+      "text": "Километър: 1 km ≈ 0.621371 mi."
+    },
+    {
+      "category": "units",
+      "text": "Фут: 1 ft = 30.48 cm."
+    },
+    {
+      "category": "units",
+      "text": "Инч: 1 in = 2.54 cm."
+    },
+    {
+      "category": "units",
+      "text": "Ярд: 1 yd = 0.9144 m."
+    },
+    {
+      "category": "units",
+      "text": "Фунт: 1 lb ≈ 0.453592 kg."
+    },
+    {
+      "category": "units",
+      "text": "Килограм: 1 kg ≈ 2.20462 lb."
+    },
+    {
+      "category": "units",
+      "text": "Унция за маса (авоардюпоа): 1 oz ≈ 28.3495 g."
+    },
+    {
+      "category": "units",
+      "text": "Американски течен галон: 1 US gal ≈ 3.785 L."
+    },
+    {
+      "category": "units",
+      "text": "Британски имперски галон: 1 UK gal ≈ 4.546 L."
+    },
+    {
+      "category": "units",
+      "text": "Преобразуване на температурата: 0 °C = 32 °F."
+    },
+    {
+      "category": "units",
+      "text": "Хектар: 1 ha = 10 000 m²."
+    },
+    {
+      "category": "units",
+      "text": "Морска миля: 1 nmi = 1 852 m."
+    },
+    {
+      "category": "units",
+      "text": "Целзий към Фаренхайт: °F = (°C × 9/5) + 32."
     }
   ],
   "el": [
@@ -6484,6 +7716,62 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "automobile",
       "text": "Ηλεκτροκινητήρας έλξης — Μετατρέπει την ηλεκτρική ενέργεια σε μηχανική και κατά την ανάκτηση ενέργειας μπορεί να λειτουργεί ως γεννήτρια."
+    },
+    {
+      "category": "units",
+      "text": "Χερσαίο μίλι: 1 mi = 1.609344 km."
+    },
+    {
+      "category": "units",
+      "text": "Χιλιόμετρο: 1 km ≈ 0.621371 mi."
+    },
+    {
+      "category": "units",
+      "text": "Πόδι: 1 ft = 30.48 cm."
+    },
+    {
+      "category": "units",
+      "text": "Ίντσα: 1 in = 2.54 cm."
+    },
+    {
+      "category": "units",
+      "text": "Γιάρδα: 1 yd = 0.9144 m."
+    },
+    {
+      "category": "units",
+      "text": "Λίβρα: 1 lb ≈ 0.453592 kg."
+    },
+    {
+      "category": "units",
+      "text": "Χιλιόγραμμο: 1 kg ≈ 2.20462 lb."
+    },
+    {
+      "category": "units",
+      "text": "Ουγγιά μάζας (avoirdupois): 1 oz ≈ 28.3495 g."
+    },
+    {
+      "category": "units",
+      "text": "Αμερικανικό γαλόνι υγρών: 1 US gal ≈ 3.785 L."
+    },
+    {
+      "category": "units",
+      "text": "Βρετανικό αυτοκρατορικό γαλόνι: 1 UK gal ≈ 4.546 L."
+    },
+    {
+      "category": "units",
+      "text": "Μετατροπή θερμοκρασίας: 0 °C = 32 °F."
+    },
+    {
+      "category": "units",
+      "text": "Εκτάριο: 1 ha = 10 000 m²."
+    },
+    {
+      "category": "units",
+      "text": "Ναυτικό μίλι: 1 nmi = 1 852 m."
+    },
+    {
+      "category": "units",
+      "text": "Κελσίου σε Φαρενάιτ: °F = (°C × 9/5) + 32."
     }
   ],
   "tr": [
@@ -6766,6 +8054,62 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "automobile",
       "text": "Çekiş elektrik motoru — Elektrik enerjisini mekanik enerjiye dönüştürür; rejeneratif frenlemede jeneratör olarak çalışabilir."
+    },
+    {
+      "category": "units",
+      "text": "Kara mili: 1 mi = 1.609344 km."
+    },
+    {
+      "category": "units",
+      "text": "Kilometre: 1 km ≈ 0.621371 mi."
+    },
+    {
+      "category": "units",
+      "text": "Fit: 1 ft = 30.48 cm."
+    },
+    {
+      "category": "units",
+      "text": "İnç: 1 in = 2.54 cm."
+    },
+    {
+      "category": "units",
+      "text": "Yarda: 1 yd = 0.9144 m."
+    },
+    {
+      "category": "units",
+      "text": "Pound (libre): 1 lb ≈ 0.453592 kg."
+    },
+    {
+      "category": "units",
+      "text": "Kilogram: 1 kg ≈ 2.20462 lb."
+    },
+    {
+      "category": "units",
+      "text": "Kütle onsu (avoirdupois): 1 oz ≈ 28.3495 g."
+    },
+    {
+      "category": "units",
+      "text": "ABD sıvı galonu: 1 US gal ≈ 3.785 L."
+    },
+    {
+      "category": "units",
+      "text": "İngiliz emperyal galonu: 1 UK gal ≈ 4.546 L."
+    },
+    {
+      "category": "units",
+      "text": "Sıcaklık dönüşümü: 0 °C = 32 °F."
+    },
+    {
+      "category": "units",
+      "text": "Hektar: 1 ha = 10 000 m²."
+    },
+    {
+      "category": "units",
+      "text": "Deniz mili: 1 nmi = 1 852 m."
+    },
+    {
+      "category": "units",
+      "text": "Celsius'tan Fahrenheit'a: °F = (°C × 9/5) + 32."
     }
   ],
   "he": [
@@ -7048,6 +8392,62 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "automobile",
       "text": "מנוע חשמלי להנעה — ממיר אנרגיה חשמלית לאנרגיה מכנית ויכול לשמש גנרטור בעת בלימה רגנרטיבית."
+    },
+    {
+      "category": "units",
+      "text": "מייל יבשתי: ⁦1 mi = 1.609344 km⁩."
+    },
+    {
+      "category": "units",
+      "text": "קילומטר: ⁦1 km ≈ 0.621371 mi⁩."
+    },
+    {
+      "category": "units",
+      "text": "רגל: ⁦1 ft = 30.48 cm⁩."
+    },
+    {
+      "category": "units",
+      "text": "אינץ׳: ⁦1 in = 2.54 cm⁩."
+    },
+    {
+      "category": "units",
+      "text": "יארד: ⁦1 yd = 0.9144 m⁩."
+    },
+    {
+      "category": "units",
+      "text": "ליברה: ⁦1 lb ≈ 0.453592 kg⁩."
+    },
+    {
+      "category": "units",
+      "text": "קילוגרם: ⁦1 kg ≈ 2.20462 lb⁩."
+    },
+    {
+      "category": "units",
+      "text": "אונקיית מסה (אוורדופואה): ⁦1 oz ≈ 28.3495 g⁩."
+    },
+    {
+      "category": "units",
+      "text": "גלון נוזלים אמריקאי: ⁦1 US gal ≈ 3.785 L⁩."
+    },
+    {
+      "category": "units",
+      "text": "גלון אימפריאלי בריטי: ⁦1 UK gal ≈ 4.546 L⁩."
+    },
+    {
+      "category": "units",
+      "text": "המרת טמפרטורה: ⁦0 °C = 32 °F⁩."
+    },
+    {
+      "category": "units",
+      "text": "הקטאר: ⁦1 ha = 10 000 m²⁩."
+    },
+    {
+      "category": "units",
+      "text": "מייל ימי: ⁦1 nmi = 1 852 m⁩."
+    },
+    {
+      "category": "units",
+      "text": "מצלזיוס לפרנהייט: ⁦°F = (°C × 9/5) + 32⁩."
     }
   ],
   "fa": [
@@ -7330,6 +8730,62 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "automobile",
       "text": "موتور الکتریکی محرک — انرژی الکتریکی را به انرژی مکانیکی تبدیل می‌کند و در ترمز احیاکننده می‌تواند مانند ژنراتور عمل کند."
+    },
+    {
+      "category": "units",
+      "text": "مایل زمینی: ⁦1 mi = 1.609344 km⁩."
+    },
+    {
+      "category": "units",
+      "text": "کیلومتر: ⁦1 km ≈ 0.621371 mi⁩."
+    },
+    {
+      "category": "units",
+      "text": "فوت: ⁦1 ft = 30.48 cm⁩."
+    },
+    {
+      "category": "units",
+      "text": "اینچ: ⁦1 in = 2.54 cm⁩."
+    },
+    {
+      "category": "units",
+      "text": "یارد: ⁦1 yd = 0.9144 m⁩."
+    },
+    {
+      "category": "units",
+      "text": "پوند: ⁦1 lb ≈ 0.453592 kg⁩."
+    },
+    {
+      "category": "units",
+      "text": "کیلوگرم: ⁦1 kg ≈ 2.20462 lb⁩."
+    },
+    {
+      "category": "units",
+      "text": "اونس جرم (آوُردوپوا): ⁦1 oz ≈ 28.3495 g⁩."
+    },
+    {
+      "category": "units",
+      "text": "گالن مایع آمریکا: ⁦1 US gal ≈ 3.785 L⁩."
+    },
+    {
+      "category": "units",
+      "text": "گالن امپراتوری بریتانیا: ⁦1 UK gal ≈ 4.546 L⁩."
+    },
+    {
+      "category": "units",
+      "text": "تبدیل دما: ⁦0 °C = 32 °F⁩."
+    },
+    {
+      "category": "units",
+      "text": "هکتار: ⁦1 ha = 10 000 m²⁩."
+    },
+    {
+      "category": "units",
+      "text": "مایل دریایی: ⁦1 nmi = 1 852 m⁩."
+    },
+    {
+      "category": "units",
+      "text": "سلسیوس به فارنهایت: ⁦°F = (°C × 9/5) + 32⁩."
     }
   ],
   "az": [
@@ -7612,6 +9068,62 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "automobile",
       "text": "Dartı elektrik mühərriki — Elektrik enerjisini mexaniki enerjiyə çevirir və regenerativ əyləcləmə zamanı generator kimi işləyə bilər."
+    },
+    {
+      "category": "units",
+      "text": "Quru mili: 1 mi = 1.609344 km."
+    },
+    {
+      "category": "units",
+      "text": "Kilometr: 1 km ≈ 0.621371 mi."
+    },
+    {
+      "category": "units",
+      "text": "Fut: 1 ft = 30.48 cm."
+    },
+    {
+      "category": "units",
+      "text": "Düym: 1 in = 2.54 cm."
+    },
+    {
+      "category": "units",
+      "text": "Yard: 1 yd = 0.9144 m."
+    },
+    {
+      "category": "units",
+      "text": "Funt: 1 lb ≈ 0.453592 kg."
+    },
+    {
+      "category": "units",
+      "text": "Kiloqram: 1 kg ≈ 2.20462 lb."
+    },
+    {
+      "category": "units",
+      "text": "Kütlə unsiyası (avoirdupois): 1 oz ≈ 28.3495 g."
+    },
+    {
+      "category": "units",
+      "text": "ABŞ maye qallonu: 1 US gal ≈ 3.785 L."
+    },
+    {
+      "category": "units",
+      "text": "Britaniya imperiya qallonu: 1 UK gal ≈ 4.546 L."
+    },
+    {
+      "category": "units",
+      "text": "Temperatur çevirməsi: 0 °C = 32 °F."
+    },
+    {
+      "category": "units",
+      "text": "Hektar: 1 ha = 10 000 m²."
+    },
+    {
+      "category": "units",
+      "text": "Dəniz mili: 1 nmi = 1 852 m."
+    },
+    {
+      "category": "units",
+      "text": "Selsidən Farenheytə: °F = (°C × 9/5) + 32."
     }
   ],
   "kk": [
@@ -7894,6 +9406,62 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "automobile",
       "text": "Тартқыш электр қозғалтқышы — Электр энергиясын механикалық энергияға айналдырады; рекуперативті тежеу кезінде генератор ретінде жұмыс істей алады."
+    },
+    {
+      "category": "units",
+      "text": "Құрлық милі: 1 mi = 1.609344 km."
+    },
+    {
+      "category": "units",
+      "text": "Километр: 1 km ≈ 0.621371 mi."
+    },
+    {
+      "category": "units",
+      "text": "Фут: 1 ft = 30.48 cm."
+    },
+    {
+      "category": "units",
+      "text": "Дюйм: 1 in = 2.54 cm."
+    },
+    {
+      "category": "units",
+      "text": "Ярд: 1 yd = 0.9144 m."
+    },
+    {
+      "category": "units",
+      "text": "Фунт: 1 lb ≈ 0.453592 kg."
+    },
+    {
+      "category": "units",
+      "text": "Килограмм: 1 kg ≈ 2.20462 lb."
+    },
+    {
+      "category": "units",
+      "text": "Масса унциясы (авердюпуа): 1 oz ≈ 28.3495 g."
+    },
+    {
+      "category": "units",
+      "text": "АҚШ сұйық галлоны: 1 US gal ≈ 3.785 L."
+    },
+    {
+      "category": "units",
+      "text": "Британдық империялық галлон: 1 UK gal ≈ 4.546 L."
+    },
+    {
+      "category": "units",
+      "text": "Температураны түрлендіру: 0 °C = 32 °F."
+    },
+    {
+      "category": "units",
+      "text": "Гектар: 1 ha = 10 000 m²."
+    },
+    {
+      "category": "units",
+      "text": "Теңіз милі: 1 nmi = 1 852 m."
+    },
+    {
+      "category": "units",
+      "text": "Цельсийден Фаренгейтке: °F = (°C × 9/5) + 32."
     }
   ],
   "zh": [
@@ -8176,6 +9744,62 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "automobile",
       "text": "驱动电机 — 将电能转换为机械能，并可在再生制动时作为发电机运行。"
+    },
+    {
+      "category": "units",
+      "text": "法定英里（陆地）: 1 mi = 1.609344 km."
+    },
+    {
+      "category": "units",
+      "text": "千米: 1 km ≈ 0.621371 mi."
+    },
+    {
+      "category": "units",
+      "text": "英尺: 1 ft = 30.48 cm."
+    },
+    {
+      "category": "units",
+      "text": "英寸: 1 in = 2.54 cm."
+    },
+    {
+      "category": "units",
+      "text": "码: 1 yd = 0.9144 m."
+    },
+    {
+      "category": "units",
+      "text": "磅: 1 lb ≈ 0.453592 kg."
+    },
+    {
+      "category": "units",
+      "text": "千克: 1 kg ≈ 2.20462 lb."
+    },
+    {
+      "category": "units",
+      "text": "质量盎司（常衡）: 1 oz ≈ 28.3495 g."
+    },
+    {
+      "category": "units",
+      "text": "美制液体加仑: 1 US gal ≈ 3.785 L."
+    },
+    {
+      "category": "units",
+      "text": "英制加仑: 1 UK gal ≈ 4.546 L."
+    },
+    {
+      "category": "units",
+      "text": "温度换算: 0 °C = 32 °F."
+    },
+    {
+      "category": "units",
+      "text": "公顷: 1 ha = 10 000 m²."
+    },
+    {
+      "category": "units",
+      "text": "海里: 1 nmi = 1 852 m."
+    },
+    {
+      "category": "units",
+      "text": "摄氏度转华氏度: °F = (°C × 9/5) + 32."
     }
   ],
   "ja": [
@@ -8458,6 +10082,62 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "automobile",
       "text": "駆動モーター — 電気エネルギーを機械エネルギーに変換し、回生制動時には発電機としても働く。"
+    },
+    {
+      "category": "units",
+      "text": "陸上マイル（法定マイル）: 1 mi = 1.609344 km."
+    },
+    {
+      "category": "units",
+      "text": "キロメートル: 1 km ≈ 0.621371 mi."
+    },
+    {
+      "category": "units",
+      "text": "フィート: 1 ft = 30.48 cm."
+    },
+    {
+      "category": "units",
+      "text": "インチ: 1 in = 2.54 cm."
+    },
+    {
+      "category": "units",
+      "text": "ヤード: 1 yd = 0.9144 m."
+    },
+    {
+      "category": "units",
+      "text": "ポンド: 1 lb ≈ 0.453592 kg."
+    },
+    {
+      "category": "units",
+      "text": "キログラム: 1 kg ≈ 2.20462 lb."
+    },
+    {
+      "category": "units",
+      "text": "質量オンス（常用オンス）: 1 oz ≈ 28.3495 g."
+    },
+    {
+      "category": "units",
+      "text": "米国液量ガロン: 1 US gal ≈ 3.785 L."
+    },
+    {
+      "category": "units",
+      "text": "英国インペリアルガロン: 1 UK gal ≈ 4.546 L."
+    },
+    {
+      "category": "units",
+      "text": "温度換算: 0 °C = 32 °F."
+    },
+    {
+      "category": "units",
+      "text": "ヘクタール: 1 ha = 10 000 m²."
+    },
+    {
+      "category": "units",
+      "text": "海里: 1 nmi = 1 852 m."
+    },
+    {
+      "category": "units",
+      "text": "摂氏から華氏へ: °F = (°C × 9/5) + 32."
     }
   ],
   "ko": [
@@ -8740,6 +10420,62 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "automobile",
       "text": "구동 모터 — 전기 에너지를 기계 에너지로 변환하고 회생 제동 시 발전기로 작동할 수 있다."
+    },
+    {
+      "category": "units",
+      "text": "육상 마일: 1 mi = 1.609344 km."
+    },
+    {
+      "category": "units",
+      "text": "킬로미터: 1 km ≈ 0.621371 mi."
+    },
+    {
+      "category": "units",
+      "text": "피트: 1 ft = 30.48 cm."
+    },
+    {
+      "category": "units",
+      "text": "인치: 1 in = 2.54 cm."
+    },
+    {
+      "category": "units",
+      "text": "야드: 1 yd = 0.9144 m."
+    },
+    {
+      "category": "units",
+      "text": "파운드: 1 lb ≈ 0.453592 kg."
+    },
+    {
+      "category": "units",
+      "text": "킬로그램: 1 kg ≈ 2.20462 lb."
+    },
+    {
+      "category": "units",
+      "text": "질량 온스(상용): 1 oz ≈ 28.3495 g."
+    },
+    {
+      "category": "units",
+      "text": "미국 액량 갤런: 1 US gal ≈ 3.785 L."
+    },
+    {
+      "category": "units",
+      "text": "영국 임페리얼 갤런: 1 UK gal ≈ 4.546 L."
+    },
+    {
+      "category": "units",
+      "text": "온도 변환: 0 °C = 32 °F."
+    },
+    {
+      "category": "units",
+      "text": "헥타르: 1 ha = 10 000 m²."
+    },
+    {
+      "category": "units",
+      "text": "해리: 1 nmi = 1 852 m."
+    },
+    {
+      "category": "units",
+      "text": "섭씨에서 화씨로: °F = (°C × 9/5) + 32."
     }
   ],
   "hi": [
@@ -9022,6 +10758,62 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "automobile",
       "text": "ड्राइव मोटर — विद्युत ऊर्जा को यांत्रिक ऊर्जा में बदलती है और पुनर्योजी ब्रेकिंग में जनरेटर की तरह काम कर सकती है।"
+    },
+    {
+      "category": "units",
+      "text": "स्थलीय मील: 1 mi = 1.609344 km."
+    },
+    {
+      "category": "units",
+      "text": "किलोमीटर: 1 km ≈ 0.621371 mi."
+    },
+    {
+      "category": "units",
+      "text": "फ़ुट: 1 ft = 30.48 cm."
+    },
+    {
+      "category": "units",
+      "text": "इंच: 1 in = 2.54 cm."
+    },
+    {
+      "category": "units",
+      "text": "यार्ड: 1 yd = 0.9144 m."
+    },
+    {
+      "category": "units",
+      "text": "पाउंड: 1 lb ≈ 0.453592 kg."
+    },
+    {
+      "category": "units",
+      "text": "किलोग्राम: 1 kg ≈ 2.20462 lb."
+    },
+    {
+      "category": "units",
+      "text": "द्रव्यमान औंस (अवोर्डुप्वा): 1 oz ≈ 28.3495 g."
+    },
+    {
+      "category": "units",
+      "text": "अमेरिकी तरल गैलन: 1 US gal ≈ 3.785 L."
+    },
+    {
+      "category": "units",
+      "text": "ब्रिटिश इम्पीरियल गैलन: 1 UK gal ≈ 4.546 L."
+    },
+    {
+      "category": "units",
+      "text": "तापमान रूपांतरण: 0 °C = 32 °F."
+    },
+    {
+      "category": "units",
+      "text": "हेक्टेयर: 1 ha = 10 000 m²."
+    },
+    {
+      "category": "units",
+      "text": "समुद्री मील: 1 nmi = 1 852 m."
+    },
+    {
+      "category": "units",
+      "text": "सेल्सियस से फ़ारेनहाइट: °F = (°C × 9/5) + 32."
     }
   ],
   "bn": [
@@ -9304,6 +11096,62 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "automobile",
       "text": "ড্রাইভ মোটর — বৈদ্যুতিক শক্তিকে যান্ত্রিক শক্তিতে রূপান্তর করে এবং রিজেনারেটিভ ব্রেকিংয়ে জেনারেটর হিসেবে কাজ করতে পারে।"
+    },
+    {
+      "category": "units",
+      "text": "স্থল মাইল: 1 mi = 1.609344 km."
+    },
+    {
+      "category": "units",
+      "text": "কিলোমিটার: 1 km ≈ 0.621371 mi."
+    },
+    {
+      "category": "units",
+      "text": "ফুট: 1 ft = 30.48 cm."
+    },
+    {
+      "category": "units",
+      "text": "ইঞ্চি: 1 in = 2.54 cm."
+    },
+    {
+      "category": "units",
+      "text": "গজ: 1 yd = 0.9144 m."
+    },
+    {
+      "category": "units",
+      "text": "পাউন্ড: 1 lb ≈ 0.453592 kg."
+    },
+    {
+      "category": "units",
+      "text": "কিলোগ্রাম: 1 kg ≈ 2.20462 lb."
+    },
+    {
+      "category": "units",
+      "text": "ভরের আউন্স (অ্যাভয়ারডুপোয়া): 1 oz ≈ 28.3495 g."
+    },
+    {
+      "category": "units",
+      "text": "মার্কিন তরল গ্যালন: 1 US gal ≈ 3.785 L."
+    },
+    {
+      "category": "units",
+      "text": "ব্রিটিশ ইম্পেরিয়াল গ্যালন: 1 UK gal ≈ 4.546 L."
+    },
+    {
+      "category": "units",
+      "text": "তাপমাত্রা রূপান্তর: 0 °C = 32 °F."
+    },
+    {
+      "category": "units",
+      "text": "হেক্টর: 1 ha = 10 000 m²."
+    },
+    {
+      "category": "units",
+      "text": "নটিক্যাল মাইল: 1 nmi = 1 852 m."
+    },
+    {
+      "category": "units",
+      "text": "সেলসিয়াস থেকে ফারেনহাইট: °F = (°C × 9/5) + 32."
     }
   ],
   "ur": [
@@ -9586,6 +11434,62 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "automobile",
       "text": "ڈرائیو موٹر — برقی توانائی کو میکانکی توانائی میں بدلتی اور ری جنریٹو بریکنگ کے وقت جنریٹر بن سکتی ہے۔"
+    },
+    {
+      "category": "units",
+      "text": "زمینی میل: ⁦1 mi = 1.609344 km⁩."
+    },
+    {
+      "category": "units",
+      "text": "کلومیٹر: ⁦1 km ≈ 0.621371 mi⁩."
+    },
+    {
+      "category": "units",
+      "text": "فٹ: ⁦1 ft = 30.48 cm⁩."
+    },
+    {
+      "category": "units",
+      "text": "انچ: ⁦1 in = 2.54 cm⁩."
+    },
+    {
+      "category": "units",
+      "text": "گز: ⁦1 yd = 0.9144 m⁩."
+    },
+    {
+      "category": "units",
+      "text": "پاؤنڈ: ⁦1 lb ≈ 0.453592 kg⁩."
+    },
+    {
+      "category": "units",
+      "text": "کلوگرام: ⁦1 kg ≈ 2.20462 lb⁩."
+    },
+    {
+      "category": "units",
+      "text": "کمیت کا اونس (ایورڈوپوائز): ⁦1 oz ≈ 28.3495 g⁩."
+    },
+    {
+      "category": "units",
+      "text": "امریکی مائع گیلن: ⁦1 US gal ≈ 3.785 L⁩."
+    },
+    {
+      "category": "units",
+      "text": "برطانوی امپیریل گیلن: ⁦1 UK gal ≈ 4.546 L⁩."
+    },
+    {
+      "category": "units",
+      "text": "درجہ حرارت کی تبدیلی: ⁦0 °C = 32 °F⁩."
+    },
+    {
+      "category": "units",
+      "text": "ہیکٹر: ⁦1 ha = 10 000 m²⁩."
+    },
+    {
+      "category": "units",
+      "text": "سمندری میل: ⁦1 nmi = 1 852 m⁩."
+    },
+    {
+      "category": "units",
+      "text": "سیلسیس سے فارن ہائیٹ: ⁦°F = (°C × 9/5) + 32⁩."
     }
   ],
   "id": [
@@ -9868,6 +11772,62 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "automobile",
       "text": "Motor penggerak — Mengubah energi listrik menjadi energi mekanis dan dapat berfungsi sebagai generator saat pengereman regeneratif."
+    },
+    {
+      "category": "units",
+      "text": "Mil darat: 1 mi = 1.609344 km."
+    },
+    {
+      "category": "units",
+      "text": "Kilometer: 1 km ≈ 0.621371 mi."
+    },
+    {
+      "category": "units",
+      "text": "Kaki: 1 ft = 30.48 cm."
+    },
+    {
+      "category": "units",
+      "text": "Inci: 1 in = 2.54 cm."
+    },
+    {
+      "category": "units",
+      "text": "Yard: 1 yd = 0.9144 m."
+    },
+    {
+      "category": "units",
+      "text": "Pound (lb): 1 lb ≈ 0.453592 kg."
+    },
+    {
+      "category": "units",
+      "text": "Kilogram: 1 kg ≈ 2.20462 lb."
+    },
+    {
+      "category": "units",
+      "text": "Ounce massa (avoirdupois): 1 oz ≈ 28.3495 g."
+    },
+    {
+      "category": "units",
+      "text": "Galon cair AS: 1 US gal ≈ 3.785 L."
+    },
+    {
+      "category": "units",
+      "text": "Galon imperial Britania: 1 UK gal ≈ 4.546 L."
+    },
+    {
+      "category": "units",
+      "text": "Konversi suhu: 0 °C = 32 °F."
+    },
+    {
+      "category": "units",
+      "text": "Hektare: 1 ha = 10 000 m²."
+    },
+    {
+      "category": "units",
+      "text": "Mil laut: 1 nmi = 1 852 m."
+    },
+    {
+      "category": "units",
+      "text": "Celsius ke Fahrenheit: °F = (°C × 9/5) + 32."
     }
   ],
   "vi": [
@@ -10150,6 +12110,62 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "automobile",
       "text": "Mô-tơ kéo — Chuyển điện năng thành cơ năng và có thể hoạt động như máy phát khi phanh tái sinh."
+    },
+    {
+      "category": "units",
+      "text": "Dặm đường bộ: 1 mi = 1.609344 km."
+    },
+    {
+      "category": "units",
+      "text": "Kilômét: 1 km ≈ 0.621371 mi."
+    },
+    {
+      "category": "units",
+      "text": "Foot: 1 ft = 30.48 cm."
+    },
+    {
+      "category": "units",
+      "text": "Inch: 1 in = 2.54 cm."
+    },
+    {
+      "category": "units",
+      "text": "Yard: 1 yd = 0.9144 m."
+    },
+    {
+      "category": "units",
+      "text": "Pao (lb): 1 lb ≈ 0.453592 kg."
+    },
+    {
+      "category": "units",
+      "text": "Kilôgam: 1 kg ≈ 2.20462 lb."
+    },
+    {
+      "category": "units",
+      "text": "Ounce khối lượng (avoirdupois): 1 oz ≈ 28.3495 g."
+    },
+    {
+      "category": "units",
+      "text": "Gallon chất lỏng Mỹ: 1 US gal ≈ 3.785 L."
+    },
+    {
+      "category": "units",
+      "text": "Gallon Anh (hệ Imperial): 1 UK gal ≈ 4.546 L."
+    },
+    {
+      "category": "units",
+      "text": "Quy đổi nhiệt độ: 0 °C = 32 °F."
+    },
+    {
+      "category": "units",
+      "text": "Hecta: 1 ha = 10 000 m²."
+    },
+    {
+      "category": "units",
+      "text": "Hải lý: 1 nmi = 1 852 m."
+    },
+    {
+      "category": "units",
+      "text": "Đổi Celsius sang Fahrenheit: °F = (°C × 9/5) + 32."
     }
   ],
   "th": [
@@ -10432,6 +12448,62 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "automobile",
       "text": "มอเตอร์ขับเคลื่อน — เปลี่ยนพลังงานไฟฟ้าเป็นพลังงานกลและทำหน้าที่เป็นเครื่องกำเนิดไฟฟ้าขณะเบรกแบบสร้างพลังงานกลับได้"
+    },
+    {
+      "category": "units",
+      "text": "ไมล์บก: 1 mi = 1.609344 km."
+    },
+    {
+      "category": "units",
+      "text": "กิโลเมตร: 1 km ≈ 0.621371 mi."
+    },
+    {
+      "category": "units",
+      "text": "ฟุต: 1 ft = 30.48 cm."
+    },
+    {
+      "category": "units",
+      "text": "นิ้ว: 1 in = 2.54 cm."
+    },
+    {
+      "category": "units",
+      "text": "หลา: 1 yd = 0.9144 m."
+    },
+    {
+      "category": "units",
+      "text": "ปอนด์: 1 lb ≈ 0.453592 kg."
+    },
+    {
+      "category": "units",
+      "text": "กิโลกรัม: 1 kg ≈ 2.20462 lb."
+    },
+    {
+      "category": "units",
+      "text": "ออนซ์มวล (avoirdupois): 1 oz ≈ 28.3495 g."
+    },
+    {
+      "category": "units",
+      "text": "แกลลอนของเหลวสหรัฐฯ: 1 US gal ≈ 3.785 L."
+    },
+    {
+      "category": "units",
+      "text": "แกลลอนอิมพีเรียลอังกฤษ: 1 UK gal ≈ 4.546 L."
+    },
+    {
+      "category": "units",
+      "text": "การแปลงอุณหภูมิ: 0 °C = 32 °F."
+    },
+    {
+      "category": "units",
+      "text": "เฮกตาร์: 1 ha = 10 000 m²."
+    },
+    {
+      "category": "units",
+      "text": "ไมล์ทะเล: 1 nmi = 1 852 m."
+    },
+    {
+      "category": "units",
+      "text": "เซลเซียสเป็นฟาเรนไฮต์: °F = (°C × 9/5) + 32."
     }
   ],
   "fil": [
@@ -10714,6 +12786,62 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "automobile",
       "text": "Drive motor — Ginagawang mekanikal na enerhiya ang elektrikal na enerhiya at maaaring magsilbing generator sa regenerative braking."
+    },
+    {
+      "category": "units",
+      "text": "Milyang panlupa: 1 mi = 1.609344 km."
+    },
+    {
+      "category": "units",
+      "text": "Kilometro: 1 km ≈ 0.621371 mi."
+    },
+    {
+      "category": "units",
+      "text": "Talampakan: 1 ft = 30.48 cm."
+    },
+    {
+      "category": "units",
+      "text": "Pulgada: 1 in = 2.54 cm."
+    },
+    {
+      "category": "units",
+      "text": "Yarda: 1 yd = 0.9144 m."
+    },
+    {
+      "category": "units",
+      "text": "Libra (lb): 1 lb ≈ 0.453592 kg."
+    },
+    {
+      "category": "units",
+      "text": "Kilo (kg): 1 kg ≈ 2.20462 lb."
+    },
+    {
+      "category": "units",
+      "text": "Onsa ng masa (avoirdupois): 1 oz ≈ 28.3495 g."
+    },
+    {
+      "category": "units",
+      "text": "Galon ng likido sa US: 1 US gal ≈ 3.785 L."
+    },
+    {
+      "category": "units",
+      "text": "Imperial gallon ng Britanya: 1 UK gal ≈ 4.546 L."
+    },
+    {
+      "category": "units",
+      "text": "Pagkumberte ng temperatura: 0 °C = 32 °F."
+    },
+    {
+      "category": "units",
+      "text": "Ektarya: 1 ha = 10 000 m²."
+    },
+    {
+      "category": "units",
+      "text": "Milyang pandagat: 1 nmi = 1 852 m."
+    },
+    {
+      "category": "units",
+      "text": "Celsius patungong Fahrenheit: °F = (°C × 9/5) + 32."
     }
   ],
   "sw": [
@@ -10996,6 +13124,62 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "automobile",
       "text": "Mota ya kuendesha — Hubadilisha nishati ya umeme kuwa nishati ya kimakanika na inaweza kufanya kazi kama jenereta wakati wa breki za kurejesha nishati."
+    },
+    {
+      "category": "units",
+      "text": "Maili ya nchi kavu: 1 mi = 1.609344 km."
+    },
+    {
+      "category": "units",
+      "text": "Kilomita: 1 km ≈ 0.621371 mi."
+    },
+    {
+      "category": "units",
+      "text": "Futi: 1 ft = 30.48 cm."
+    },
+    {
+      "category": "units",
+      "text": "Inchi: 1 in = 2.54 cm."
+    },
+    {
+      "category": "units",
+      "text": "Yadi: 1 yd = 0.9144 m."
+    },
+    {
+      "category": "units",
+      "text": "Pauni: 1 lb ≈ 0.453592 kg."
+    },
+    {
+      "category": "units",
+      "text": "Kilogramu: 1 kg ≈ 2.20462 lb."
+    },
+    {
+      "category": "units",
+      "text": "Aunsi ya masi (avoirdupois): 1 oz ≈ 28.3495 g."
+    },
+    {
+      "category": "units",
+      "text": "Galoni ya kimiminika ya Marekani: 1 US gal ≈ 3.785 L."
+    },
+    {
+      "category": "units",
+      "text": "Galoni ya kifalme ya Uingereza: 1 UK gal ≈ 4.546 L."
+    },
+    {
+      "category": "units",
+      "text": "Ubadilishaji wa halijoto: 0 °C = 32 °F."
+    },
+    {
+      "category": "units",
+      "text": "Hekta: 1 ha = 10 000 m²."
+    },
+    {
+      "category": "units",
+      "text": "Maili ya baharini: 1 nmi = 1 852 m."
+    },
+    {
+      "category": "units",
+      "text": "Selsiasi kuwa Farenhaiti: °F = (°C × 9/5) + 32."
     }
   ],
   "sr": [
@@ -11278,6 +13462,62 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "automobile",
       "text": "Pogonski elektromotor — Pretvara električnu energiju u mehaničku i može raditi kao generator pri regenerativnom kočenju."
+    },
+    {
+      "category": "units",
+      "text": "Kopnena milja: 1 mi = 1.609344 km."
+    },
+    {
+      "category": "units",
+      "text": "Kilometar: 1 km ≈ 0.621371 mi."
+    },
+    {
+      "category": "units",
+      "text": "Stopa: 1 ft = 30.48 cm."
+    },
+    {
+      "category": "units",
+      "text": "Inč: 1 in = 2.54 cm."
+    },
+    {
+      "category": "units",
+      "text": "Jard: 1 yd = 0.9144 m."
+    },
+    {
+      "category": "units",
+      "text": "Funta: 1 lb ≈ 0.453592 kg."
+    },
+    {
+      "category": "units",
+      "text": "Kilogram: 1 kg ≈ 2.20462 lb."
+    },
+    {
+      "category": "units",
+      "text": "Unca mase (avoirdupois): 1 oz ≈ 28.3495 g."
+    },
+    {
+      "category": "units",
+      "text": "Američki tečni galon: 1 US gal ≈ 3.785 L."
+    },
+    {
+      "category": "units",
+      "text": "Britanski imperijalni galon: 1 UK gal ≈ 4.546 L."
+    },
+    {
+      "category": "units",
+      "text": "Pretvaranje temperature: 0 °C = 32 °F."
+    },
+    {
+      "category": "units",
+      "text": "Hektar: 1 ha = 10 000 m²."
+    },
+    {
+      "category": "units",
+      "text": "Nautička milja: 1 nmi = 1 852 m."
+    },
+    {
+      "category": "units",
+      "text": "Celzijus u Farenhajt: °F = (°C × 9/5) + 32."
     }
   ]
 };
