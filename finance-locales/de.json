@@ -212,7 +212,7 @@
     ],
     "Leverage": [
       "Hebelwirkung (Leverage)",
-      "Ein Hebel vergrößert das Engagement im Verhältnis zum eingesetzten Kapital. Mit einer Margin von 100 und fünffachem Hebel beträgt das Engagement 500; eine ungünstige Kursbewegung um 10 % entspricht 50 vor weiteren Kosten."
+      "Ein Hebel vergrößert das Engagement im Verhältnis zum eingesetzten Kapital. Mit einer Margin von 100 und einem Hebel von 5× beträgt das Engagement 500; eine ungünstige Kursbewegung um 10 % entspricht 50 vor weiteren Kosten."
     ],
     "Margin": [
       "Margin (Sicherheitsleistung)",
@@ -961,6 +961,550 @@
     "Block explorer": [
       "Blockchain-Explorer",
       "Ein Blockchain-Explorer zeigt indexierte öffentliche Registerinformationen. Eine Transaktions-ID kann zur Überprüfung ihres Status genutzt werden, doch der Explorer selbst ist nicht die Konsensinstanz."
+    ],
+    "Overcollateralization": [
+      "Überbesicherung",
+      "Überbesicherung bedeutet, dass der Wert der Sicherheiten die Schulden übersteigt. Sicherheiten von 150 für Schulden von 100 ergeben eine Besicherungsquote von 150 %; sinkende Preise können dennoch eine Liquidation verursachen."
+    ],
+    "Loan-to-value (LTV)": [
+      "Beleihungsauslauf (LTV)",
+      "Der LTV teilt die ausstehenden Schulden durch den Wert der Sicherheiten. Schulden von 60 bei Sicherheiten von 100 ergeben 60 %; sinkt der Sicherheitenwert auf 80, steigt der LTV auf 75 %."
+    ],
+    "Flash loan": [
+      "Blitzkredit (Flash Loan)",
+      "Ein Flash Loan ist ein Protokollkredit, der innerhalb derselben atomaren Transaktion zurückgezahlt werden muss; andernfalls wird die Transaktion nach den Regeln des Protokolls rückgängig gemacht. Er ist kein gewöhnlicher langfristiger Kredit."
+    ],
+    "Liquid staking": [
+      "Liquides Staking",
+      "Liquides Staking stellt üblicherweise einen übertragbaren Token bereit, der einen Anspruch im Zusammenhang mit hinterlegten Vermögenswerten repräsentiert. Dadurch entstehen zusätzliche Vertrags-, Einlösungs- und Preisrisiken."
+    ],
+    "Multisig": [
+      "Mehrfachsignatur (Multisig)",
+      "Bei einem Multisignatur-Verfahren ist eine bestimmte Anzahl von Genehmigungen zur Autorisierung von Transaktionen erforderlich. Eine 2-von-3-Regel erfordert zwei der drei autorisierten Signierenden; der Verlust zu vieler Schlüssel kann den Zugang blockieren."
+    ],
+    "Proof of reserves": [
+      "Reservennachweis (Proof of Reserves)",
+      "Ein Reservennachweis kann bestimmte Vermögenswerte zu einem Zeitpunkt belegen. Ohne zuverlässige Informationen zu Verbindlichkeiten und Verfügungsgewalt beweist er allein keine Zahlungsfähigkeit."
+    ],
+    "Ponzi scheme": [
+      "Schneeballsystem (Ponzi-System)",
+      "Ein Ponzi-System erbringt vermeintliche Renditen aus dem Geld neuer Teilnehmer statt aus echten nachhaltigen Erträgen. Es bricht zusammen, wenn neue Zuflüsse die versprochenen Zahlungen nicht mehr decken."
+    ],
+    "Wash trading": [
+      "Wash Trading (Scheingeschäfte)",
+      "Wash Trading erzeugt irreführende Handelsaktivität ohne tatsächlichen Wechsel des wirtschaftlichen Eigentums. Hohes gemeldetes Handelsvolumen kann daher die reale Nachfrage überzeichnen; ein solches Verhalten kann gegen Marktregeln verstoßen."
+    ],
+    "Earnings per share (EPS)": [
+      "Gewinn je Aktie (EPS)",
+      "Der EPS setzt den den Stammaktionären zurechenbaren Gewinn ins Verhältnis zur gewichteten durchschnittlichen Aktienzahl. Ein Gewinn von 200 bei 100 Aktien ergibt einen unverwässerten EPS von 2."
+    ],
+    "Price-to-earnings (P/E)": [
+      "Kurs-Gewinn-Verhältnis (KGV/P/E)",
+      "Das KGV teilt den Aktienkurs durch den Gewinn je Aktie. Ein Kurs von 60 und ein Jahres-EPS von 3 ergeben 20; das ist keine garantierte Amortisationsdauer."
+    ],
+    "Price-to-book (P/B)": [
+      "Kurs-Buchwert-Verhältnis (KBV/P/B)",
+      "Das KBV vergleicht den Marktwert des Eigenkapitals mit dessen Buchwert. Ein Marktwert von 200 und ein Eigenkapitalbuchwert von 100 ergeben 2; Buchwerte können von wirtschaftlichen Werten abweichen."
+    ],
+    "Price-to-sales (P/S)": [
+      "Kurs-Umsatz-Verhältnis (KUV/P/S)",
+      "Das KUV teilt die Marktkapitalisierung durch den Jahresumsatz. Ein Wert von 300 und Umsatz von 150 ergeben 2; Umsätze allein zeigen keine Profitabilität."
+    ],
+    "Enterprise value (EV)": [
+      "Unternehmenswert (Enterprise Value, EV)",
+      "Ein vereinfachter EV addiert den Marktwert des Eigenkapitals und die Schulden und zieht liquide Mittel ab. Bei 500 Eigenkapital, 100 Schulden und 50 liquiden Mitteln beträgt der EV 550; umfassendere Definitionen beziehen weitere Ansprüche ein."
+    ],
+    "EV/EBITDA": [
+      "EV/EBITDA-Multiplikator",
+      "Dieser Multiplikator vergleicht den Unternehmenswert mit dem EBITDA. Ein EV von 600 und ein EBITDA von 100 ergeben 6; Unterschiede bei Investitionsausgaben und Schulden bleiben relevant."
+    ],
+    "Return on equity (ROE)": [
+      "Eigenkapitalrendite (ROE)",
+      "Der ROE vergleicht den Nettogewinn mit dem durchschnittlichen Eigenkapital. Ein Gewinn von 20 auf ein durchschnittliches Eigenkapital von 100 ergibt 20 %; Fremdfinanzierung kann die Kennzahl beeinflussen."
+    ],
+    "Return on assets (ROA)": [
+      "Vermögensrendite (ROA)",
+      "Eine verbreitete ROA-Berechnung teilt den Nettogewinn durch das durchschnittliche Gesamtvermögen. Ein Gewinn von 10 bei Vermögenswerten von 200 ergibt 5 %; die Berechnungskonventionen können unterschiedlich sein."
+    ],
+    "Current ratio": [
+      "Liquidität dritten Grades (Current Ratio)",
+      "Umlaufvermögen geteilt durch kurzfristige Verbindlichkeiten misst deren kurzfristige bilanzielle Deckung. Vermögenswerte von 150 und Verbindlichkeiten von 100 ergeben 1,5, beweisen aber nicht, dass Rechnungen pünktlich bezahlt werden können."
+    ],
+    "Quick ratio": [
+      "Liquidität zweiten Grades (Quick Ratio)",
+      "Die Quick Ratio vergleicht kurzfristig realisierbares Umlaufvermögen mit kurzfristigen Verbindlichkeiten und schließt üblicherweise Vorräte aus. Kurzfristig realisierbare Vermögenswerte von 80 bei Verbindlichkeiten von 100 ergeben 0,8."
+    ],
+    "Debt-to-equity": [
+      "Verschuldungsgrad (Debt-to-Equity)",
+      "Diese Kennzahl teilt die definierten Schulden durch das Eigenkapital. Schulden von 75 und Eigenkapital von 50 ergeben 1,5; Schuldendefinitionen variieren, und negatives Eigenkapital erschwert die Interpretation."
+    ],
+    "Interest coverage": [
+      "Zinsdeckungsgrad",
+      "Eine verbreitete Deckungskennzahl teilt das operative Ergebnis vor Zinsen und Steuern durch den Zinsaufwand. Ein EBIT von 80 und Zinsen von 20 ergeben eine Deckung von 4×."
+    ],
+    "Discounted cash flow (DCF)": [
+      "Diskontierte Zahlungsströme (DCF)",
+      "DCF schätzt den Gegenwartswert anhand künftiger Zahlungsströme und Diskontierungssätze. Eine Zahlung von 110 in einem Jahr hat bei einem Diskontierungssatz von 10 % einen Gegenwartswert von 100; Prognosen sind unsicher."
+    ],
+    "Net present value (NPV)": [
+      "Nettobarwert (NPV)",
+      "Der NPV zieht den Gegenwartswert der Auszahlungen vom Gegenwartswert der Einzahlungen ab. Eine Investition mit Kosten von 100 und diskontierten Einnahmen von 120 hat unter ihren Annahmen einen NPV von 20."
+    ],
+    "Internal rate of return (IRR)": [
+      "Interner Zinsfuß (IRR)",
+      "Der IRR ist ein Diskontierungssatz, bei dem der Nettobarwert null entspricht. Wer heute 100 zahlt und in einem Jahr 115 erhält, erzielt einen IRR von 15 %; komplexe Zahlungsströme können mehrere Lösungen aufweisen."
+    ],
+    "Payback period": [
+      "Amortisationsdauer",
+      "Die einfache Amortisationsdauer schätzt, wann kumulierte Nettozahlungen die Anschaffungskosten decken. Bei Ausgaben von 120 und jährlichen Einnahmen von 30 beträgt sie vier Jahre, ohne Diskontierung und spätere Zahlungsströme zu berücksichtigen."
+    ],
+    "Book value": [
+      "Buchwert",
+      "Der Buchwert ist der Wertansatz nach Rechnungslegungsvorschriften. Für 500 erworbene Ausrüstung mit kumulierten Abschreibungen von 200 hat vor weiteren Anpassungen einen Buchwert von 300."
+    ],
+    "Goodwill": [
+      "Geschäfts- oder Firmenwert (Goodwill)",
+      "Goodwill kann bei Unternehmensübernahmen entstehen, wenn die Gegenleistung nach Rechnungslegungsregeln den Wert der identifizierbaren Nettovermögenswerte übersteigt. Er kann später wertgemindert werden und ist kein liquides Geld."
+    ],
+    "Tax base": [
+      "Steuerbemessungsgrundlage",
+      "Die Steuerbemessungsgrundlage ist der Betrag oder Wert, auf den eine Steuerberechnung angewendet wird. Bei einer Bemessungsgrundlage von 500 und einem einheitlichen Steuersatz von 10 % beträgt die Steuer vor Anpassungen 50."
+    ],
+    "Marginal tax rate": [
+      "Grenzsteuersatz",
+      "Der Grenzsteuersatz gilt für einen zusätzlichen Teil des steuerpflichtigen Einkommens. Ein Grenzsteuersatz von 20 % bedeutet nicht unbedingt, dass das gesamte Einkommen mit 20 % besteuert wird."
+    ],
+    "Effective tax rate": [
+      "Effektiver Steuersatz",
+      "Der effektive Steuersatz setzt die gesamte Steuer zur gewählten Einkommensbasis ins Verhältnis. Eine Steuer von 150 bei einem Einkommen von 1.000 entspricht 15 %, auch wenn der höchste Grenzsteuersatz höher liegt."
+    ],
+    "Progressive tax": [
+      "Progressive Besteuerung",
+      "Bei progressiver Besteuerung gelten höhere Sätze für höhere Teile der Bemessungsgrundlage. In einem hypothetischen System ergeben die ersten 100 zu 10 % und die nächsten 100 zu 20 % insgesamt 30 Steuer."
+    ],
+    "Tax deduction": [
+      "Steuerlicher Abzug",
+      "Ein steuerlicher Abzug verringert bei Zulässigkeit im Allgemeinen die Bemessungsgrundlage. Eine Grundlage von 500 minus zulässigem Abzug von 100 ergibt 400; die tatsächliche Berechtigung hängt vom Rechtsgebiet ab."
+    ],
+    "Tax credit": [
+      "Steuergutschrift",
+      "In manchen Systemen reduziert eine Steuergutschrift direkt die berechnete Steuer. Von einer Steuer von 80 verbleiben nach einer zulässigen Gutschrift von 20 noch 60, vorbehaltlich örtlicher Regeln."
+    ],
+    "VAT": [
+      "Mehrwertsteuer (MwSt.)",
+      "Die Mehrwertsteuer ist eine Verbrauchsteuer, die üblicherweise entlang der Produktions- und Vertriebsstufen mit zulässigem Vorsteuerabzug erhoben wird. Bei einem hypothetischen Steuersatz von 20 % wird aus einem Nettopreis von 100 ein Bruttopreis von 120."
+    ],
+    "Capital gain": [
+      "Veräußerungsgewinn (Kapitalgewinn)",
+      "Ein Kapitalgewinn ist ein realisierter oder gemessener Wertzuwachs eines Vermögenswerts gegenüber seiner Kostenbasis. Ein Verkauf zu 130 nach einem Kauf zu 100 ergibt vor Anpassungen einen Gewinn von 30; Steuerregeln unterscheiden sich."
+    ],
+    "Withholding tax": [
+      "Quellensteuer",
+      "Bei der Quellensteuer behält der Zahlende einen Betrag für Steuern ein und führt ihn vorschriftsgemäß ab. Von einer Bruttozahlung von 100 mit 10 Quellensteuer werden 90 empfangen; die endgültige Steuerpflicht kann abweichen."
+    ],
+    "Tax residency": [
+      "Steuerliche Ansässigkeit",
+      "Die steuerliche Ansässigkeit bestimmt den Steuerstatus einer Person oder Organisation nach geltenden Gesetzen und Abkommen. Die Staatsangehörigkeit allein bestimmt sie nicht immer; tatsächlicher Aufenthalt und andere Verbindungen können relevant sein."
+    ],
+    "Insurance premium": [
+      "Versicherungsprämie",
+      "Eine Prämie ist der für Versicherungsschutz gezahlte Preis. Bei 20 pro Monat fallen jährlich 240 an, sofern der Satz unverändert bleibt; der Versicherungsschutz hängt von den Vertragsbedingungen ab."
+    ],
+    "Insurance deductible": [
+      "Selbstbeteiligung",
+      "Eine Selbstbeteiligung ist der Betrag, den der Versicherte vor einer möglichen Erstattung selbst trägt. Bei einem gedeckten Schaden von 500 und einem Selbstbehalt von 100 kann eine einfache Police 400 auszahlen."
+    ],
+    "Coverage limit": [
+      "Deckungsgrenze",
+      "Eine Deckungsgrenze begrenzt die Zahlung für bestimmte Schäden nach Versicherungsbedingungen. Ein gedeckter Schaden von 1.500 bei einer Obergrenze von 1.000 kann dazu führen, dass mindestens 500 unbezahlt bleiben."
+    ],
+    "Insurance exclusion": [
+      "Versicherungsausschluss",
+      "Ein Ausschluss definiert Umstände oder Schäden, die von einer Police nicht gedeckt werden. Beispielsweise kann ein Hochwasserausschluss dazu führen, dass Hochwasserschäden nicht erstattet werden, auch wenn andere Wasserschäden gedeckt sind."
+    ],
+    "Insurance claim": [
+      "Versicherungsanspruch",
+      "Ein Versicherungsanspruch ist eine Leistungsanforderung aufgrund einer Versicherungspolice nach einem gedeckten Ereignis. Die Schadenmeldung leitet eine Prüfung ein und garantiert keine Genehmigung."
+    ],
+    "Underwriting": [
+      "Risikoprüfung (Underwriting)",
+      "Underwriting bewertet Risiken und entscheidet, ob und zu welchen Bedingungen Versicherungsschutz oder Finanzierung angeboten werden. Eine Prüfung kann zu einer anderen Prämie, einem anderen Limit oder einer Ablehnung führen."
+    ],
+    "Reinsurance": [
+      "Rückversicherung",
+      "Eine Rückversicherung überträgt vertraglich einen Teil des Risikos eines Versicherers auf einen anderen Versicherer. Sie kann dazu beitragen, große Verluste zu verteilen, schafft aber zusätzliches Engagement gegenüber dem Rückversicherer."
+    ],
+    "Debit card": [
+      "Debitkarte",
+      "Eine Debitkarte verwendet normalerweise Guthaben eines verbundenen Kontos, statt einen Kredit über die Karte aufzunehmen. Eine Zahlung kann autorisiert werden, bevor das Konto endgültig belastet wird."
+    ],
+    "Credit card": [
+      "Kreditkarte",
+      "Eine Kreditkarte ermöglicht Kreditaufnahmen zur Zahlung innerhalb eines vereinbarten Rahmens. Ein Kauf von 50 kann die ausstehenden Schulden um 50 erhöhen; Zinsen hängen von Rückzahlung und Vertragsbedingungen ab."
+    ],
+    "Payment authorization": [
+      "Zahlungsautorisierung",
+      "Die Autorisierung prüft, ob eine Zahlung angenommen werden kann, und kann eine vorläufige Reservierung auslösen. Sie bedeutet nicht unbedingt, dass das Geld endgültig an den Händler übertragen wurde."
+    ],
+    "Clearing": [
+      "Clearing (Verrechnung)",
+      "Das Clearing berechnet und stimmt Verpflichtungen vor der Abwicklung ab. Schulden sich zwei Teilnehmer 100 und 70 gegenseitig, kann bei zulässiger Saldierung eine Nettozahlungsverpflichtung von 30 verbleiben."
+    ],
+    "Chargeback": [
+      "Rückbuchung (Chargeback)",
+      "Ein Chargeback macht eine Kartenzahlung über ein Streitbeilegungsverfahren nach Netzwerkregeln rückgängig. Es unterscheidet sich von einer freiwilligen Händlererstattung und ist nicht in jedem Streitfall garantiert."
+    ],
+    "Refund": [
+      "Rückerstattung",
+      "Eine Rückerstattung zahlt einen Teil oder den gesamten zuvor gezahlten Betrag zurück. Eine Rückerstattung von 20 auf einen Kauf von 50 ergibt ohne weitere Gebühren eine Nettozahlung von 30."
+    ],
+    "IBAN": [
+      "Internationale Bankkontonummer (IBAN)",
+      "Die IBAN ist eine standardisierte Kontokennung in teilnehmenden Banksystemen. Sie identifiziert ein Konto, nicht dessen Passwort; Empfängerdaten sind vor Überweisungen zu prüfen."
+    ],
+    "SWIFT": [
+      "SWIFT",
+      "SWIFT bietet standardisierte sichere Nachrichtenübermittlung zwischen Finanzinstituten. Nachrichten übermitteln Zahlungsanweisungen; die eigentliche Übertragung wird über die jeweiligen Konten oder Systeme abgewickelt."
+    ],
+    "SEPA": [
+      "Einheitlicher Euro-Zahlungsraum (SEPA)",
+      "SEPA harmonisiert bestimmte Euro-Zahlungen über teilnehmende Länder und Institute hinweg. Nicht jede internationale Überweisung ist eine SEPA-Überweisung; die Berechtigung hängt vom jeweiligen Verfahren ab."
+    ],
+    "Remittance": [
+      "Geldüberweisung (Remittance)",
+      "Remittance bezeichnet üblicherweise Geld, das an eine andere Person, oft ins Ausland, gesendet wird. Beim Senden von 100 mit einer Gebühr von 3 können dem Absender Kosten von 103 entstehen, abhängig von der Gebührenberechnung."
+    ],
+    "Payment gateway": [
+      "Zahlungsgateway",
+      "Ein Zahlungsgateway leitet Zahlungsinformationen zwischen Händler und Zahlungsdiensten weiter. Es hilft, Transaktionsanfragen zu übermitteln, ist aber nicht unbedingt das Institut, das das Geld verwahrt."
+    ],
+    "Acquiring": [
+      "Acquiring (Kartenakzeptanz)",
+      "Acquiring ist die händlerseitige Dienstleistung zur Annahme von Kartenzahlungen und deren Verarbeitung. Ein Geschäft kann nach Abwicklung die Verkaufserlöse abzüglich der Vertragsgebühren erhalten."
+    ],
+    "Escrow": [
+      "Treuhandkonto (Escrow)",
+      "Bei einem Treuhandverfahren werden Geld oder Vermögenswerte gehalten, bis vereinbarte Freigabebedingungen erfüllt sind. Beispielsweise kann ein Vermittler nach dokumentierter Lieferung die Zahlung freigeben; Bedingungen und Risiken unterscheiden sich."
+    ],
+    "Payment reconciliation": [
+      "Zahlungsabstimmung",
+      "Die Zahlungsabstimmung vergleicht Zahlungsaufzeichnungen mit Kontoauszügen und Rechnungen. Weisen Aufzeichnungen 100 aus, die Bank schreibt jedoch 97 gut, kann die Differenz eine Gebühr oder ein zu untersuchender Fehler sein."
+    ],
+    "Fixed expenses": [
+      "Fixkosten",
+      "Fixkosten bleiben innerhalb eines gewählten Zeitraums oder Tätigkeitsbereichs relativ konstant. Eine monatliche Miete von 400 kann fix sein, auch wenn sich die Lebensmittelausgaben ändern."
+    ],
+    "Variable expenses": [
+      "Variable Kosten",
+      "Variable Kosten verändern sich mit Aktivität oder Verbrauch. Bei 2 je Fahrt betragen die Transportkosten für zehn Fahrten 20 und für zwanzig Fahrten 40."
+    ],
+    "Disposable income": [
+      "Verfügbares Einkommen",
+      "Verfügbares Einkommen ist das Einkommen nach Abzug der nach der verwendeten Definition geltenden direkten Steuern und ähnlichen Abzüge. Bei einem Einkommen von 1.000 minus 150 verbleiben 850 zum Ausgeben oder Sparen."
+    ],
+    "Savings rate": [
+      "Sparquote",
+      "Die Sparquote setzt Ersparnisse zu einer bestimmten Einkommensgröße ins Verhältnis. Wer bei verfügbarem Einkommen von 500 insgesamt 100 spart, erzielt eine Sparquote von 20 %."
+    ],
+    "Sinking fund": [
+      "Zweckgebundene Rücklage (Sinking Fund)",
+      "Eine zweckgebundene Rücklage legt Geld für eine bekannte künftige Ausgabe zurück. Eine geplante Rechnung von 240 in zwölf Monaten lässt sich durch monatliche Ersparnisse von 20 finanzieren."
+    ],
+    "Cash reserve": [
+      "Liquiditätsreserve",
+      "Eine Liquiditätsreserve besteht aus unmittelbar verfügbaren Mitteln für ungewisse Bedürfnisse. Ein Unternehmen, das 300 für mögliche Störungen der Gehaltszahlungen zurückhält, unterhält eine Reserve und tätigt damit nicht unbedingt eine Investition."
+    ],
+    "Debt consolidation": [
+      "Schuldenkonsolidierung",
+      "Eine Konsolidierung bündelt mehrere Schulden in einer Finanzierungsvereinbarung. Weniger Zahlungen können die Verwaltung erleichtern, doch die neuen Gesamtkosten können höher ausfallen."
+    ],
+    "Loan term": [
+      "Kreditlaufzeit",
+      "Die Kreditlaufzeit ist die vereinbarte Dauer bis zur Rückzahlung. Eine längere Laufzeit kann bei ansonsten ähnlichen Bedingungen die einzelne Rate senken und zugleich die gesamten Zinsen erhöhen."
+    ],
+    "Installment": [
+      "Rate (Teilzahlung)",
+      "Eine Rate ist eine planmäßige Teilzahlung auf eine Verpflichtung. Sechs Raten von je 50 decken 300 ab, wenn keine zusätzlichen Gebühren anfallen."
+    ],
+    "Arrears": [
+      "Zahlungsrückstände",
+      "Rückstände sind Beträge, die nach dem erforderlichen Termin fällig, aber unbezahlt sind. Eine versäumte Zahlung von 40 kann Rückstände von 40 plus geltenden Gebühren erzeugen."
+    ],
+    "Debt service": [
+      "Schuldendienst",
+      "Schuldendienst sind der zu zahlende Kapitalbetrag und die Zinsen innerhalb eines Zeitraums. Eine monatliche Tilgung von 80 plus Zinsen von 20 ergibt vor weiteren Gebühren einen Schuldendienst von 100."
+    ],
+    "Unemployment rate": [
+      "Arbeitslosenquote",
+      "Die Arbeitslosenquote ist der Anteil der Arbeitslosen an den Erwerbspersonen nach statistischer Definition. Bei 5 Arbeitslosen und 95 Erwerbstätigen beträgt sie 5 %, nicht 5 % der gesamten Bevölkerung."
+    ],
+    "Productivity": [
+      "Produktivität",
+      "Produktivität setzt die Produktion ins Verhältnis zum Einsatz, etwa den Arbeitsstunden. Die Produktion von 60 Einheiten in zehn Stunden ergibt sechs Einheiten pro Stunde, unabhängig vom Verkaufspreis."
+    ],
+    "Business cycle": [
+      "Konjunkturzyklus",
+      "Ein Konjunkturzyklus beschreibt sich abwechselnde Phasen wachsender und schrumpfender Wirtschaftstätigkeit. Seine Phasen folgen keinem festen Kalender und haben keine vorhersehbare Dauer."
+    ],
+    "Money supply": [
+      "Geldmenge",
+      "Die Geldmenge misst geldähnliche Bestände anhand definierter Aggregate. Bargeld und berücksichtigungsfähige Bankeinlagen können enthalten sein; unterschiedliche Aggregate umfassen verschiedene Instrumente."
+    ],
+    "Quantitative tightening (QT)": [
+      "Quantitative Straffung (QT)",
+      "QT verringert die Vermögenswertbestände einer Zentralbank, beispielsweise indem Wertpapiere ohne vollständige Wiederanlage fällig werden. Auswirkungen auf Liquidität und Zinsen hängen von den Umständen ab."
+    ],
+    "Yield curve": [
+      "Zinsstrukturkurve",
+      "Eine Zinsstrukturkurve vergleicht die Renditen vergleichbarer Schuldinstrumente über unterschiedliche Laufzeiten hinweg. Eine einjährige Rendite von 3 % und eine zehnjährige Rendite von 4 % veranschaulichen an diesen Punkten eine aufwärts gerichtete Kurve."
+    ],
+    "Primary market": [
+      "Primärmarkt",
+      "Auf dem Primärmarkt werden neu ausgegebene Wertpapiere an Anleger verkauft. Ein Unternehmen, das neue Aktien ausgibt, kann daraus Erlöse erzielen; ihr späterer Weiterverkauf ist ein gesondertes Geschäft."
+    ],
+    "Secondary market": [
+      "Sekundärmarkt",
+      "Auf dem Sekundärmarkt werden bereits ausgegebene Wertpapiere unter Inhabern gehandelt. Der Kauf einer bestehenden Aktie von einem anderen Anleger finanziert gewöhnlich nicht direkt den Emittenten."
+    ],
+    "Issuer": [
+      "Emittent",
+      "Ein Emittent gibt Wertpapiere oder Instrumente nach geltenden Regeln aus. Ein Unternehmen, das Anleihen ausgibt, übernimmt vertragliche Verpflichtungen gegenüber den Anleihegläubigern."
+    ],
+    "Broker": [
+      "Broker",
+      "Ein Broker vermittelt Geschäfte für Kunden nach seinen Dienstleistungsbedingungen. Er kann Provisionen oder andere Vergütungen erhalten; Ausführung und Verwahrung unterscheiden sich je nach Modell."
+    ],
+    "Benchmark index": [
+      "Vergleichsindex (Benchmark)",
+      "Ein Vergleichsindex bildet einen definierten Warenkorb oder Marktabschnitt ab. Erzielt ein Portfolio 6 % Rendite, sein geeigneter Vergleichsindex jedoch 8 %, bleibt es um zwei Prozentpunkte zurück."
+    ],
+    "Treasury bill": [
+      "Schatzwechsel (Treasury Bill)",
+      "Ein Schatzwechsel ist ein kurzfristiges staatliches Schuldinstrument, das häufig unter dem Nennwert verkauft wird. Ein Kauf zu 98 und Erhalt von 100 bei Fälligkeit ergeben vor Kosten 2 Ertrag."
+    ],
+    "Convertible bond": [
+      "Wandelanleihe",
+      "Eine Wandelanleihe kann nach ihren Bedingungen in bestimmte Aktien umgetauscht werden. Ihr Wert hängt von den Aussichten auf Schuldenrückzahlung und den Wandlungsrechten ab."
+    ],
+    "Forward contract": [
+      "Außerbörslicher Terminkontrakt (Forward)",
+      "Bei einem Forward wird heute ein Geschäft oder dessen Abwicklung zu einem künftigen Termin vereinbart. Anders als standardisierte börsengehandelte Futures werden Forwards häufig individuell ausgehandelt und setzen die Parteien einem Kontrahentenrisiko aus."
+    ],
+    "Swap contract": [
+      "Swap-Vertrag",
+      "Ein Swap tauscht vereinbarte Zahlungsströme oder Engagements zwischen Parteien aus. Bei einem Zinsswap können vertraglich Zahlungen mit festem Zinssatz gegen Zahlungen mit variablem Zinssatz getauscht werden."
+    ],
+    "Option premium": [
+      "Optionsprämie",
+      "Die Prämie ist der für eine Option gezahlte Preis. Wer je Einheit 3 für einen Call mit einem inneren Wert von 5 am Verfallstag zahlt, erhält vor Gebühren einen Nettoertrag von 2 pro Einheit."
+    ],
+    "Gross profit": [
+      "Bruttogewinn",
+      "Der Bruttogewinn entspricht dem Umsatz abzüglich der relevanten Umsatzkosten. Umsatzerlöse von 250 und Umsatzkosten von 150 ergeben vor weiteren Aufwendungen einen Bruttogewinn von 100."
+    ],
+    "Operating profit": [
+      "Betriebsergebnis",
+      "Das Betriebsergebnis misst die Ergebnisse aus der Geschäftstätigkeit nach der anwendbaren Rechnungslegung. Bruttogewinn von 100 minus Betriebsausgaben von 60 ergibt in einem vereinfachten Beispiel 40."
+    ],
+    "Retained earnings": [
+      "Einbehaltene Gewinne (Gewinnrücklagen)",
+      "Einbehaltene Gewinne sammeln erfasste Gewinne abzüglich Ausschüttungen und relevanter Anpassungen an. Ein Gewinn von 50 und Dividenden von 20 erhöhen die einbehaltenen Gewinne vor weiteren Änderungen um 30."
+    ],
+    "Inventory": [
+      "Vorräte",
+      "Vorräte umfassen Waren oder Materialien, die zum Verkauf oder zur Produktion gehalten werden. Der Kauf von zehn Artikeln zu je 5 ergibt Vorratskosten von 50 vor weiteren anzusetzenden Kosten oder Wertminderungen."
+    ],
+    "Accrual accounting": [
+      "Periodengerechte Rechnungslegung",
+      "Bei periodengerechter Rechnungslegung werden wirtschaftliche Ereignisse erfasst, wenn die Ansatzkriterien erfüllt sind, nicht erst bei einer Geldbewegung. Eine erbrachte Dienstleistung kann schon vor der Zahlung des Kunden einen Erlös erzeugen."
+    ],
+    "Cash accounting": [
+      "Zahlungsorientierte Buchführung",
+      "Zahlungsorientierte Buchführung erfasst nach ihren Regeln Einzahlungen und Auszahlungen im Allgemeinen zum Zeitpunkt des Geldflusses. Zahlt ein Kunde erst im nächsten Monat, kann der erfasste Zahlungseingang in diesen Monat verschoben werden."
+    ],
+    "Contribution margin": [
+      "Deckungsbeitrag",
+      "Der Deckungsbeitrag ist der Umsatzerlös abzüglich der variablen Kosten. Bei einem Verkaufspreis von 20 und variablen Kosten von 12 bleiben 8 zur Deckung der Fixkosten und als Gewinn."
+    ],
+    "Markup": [
+      "Preisaufschlag (Markup)",
+      "Der Preisaufschlag misst den Zuwachs über den Kosten, meist als Prozentsatz der Kosten. Kosten von 80 und ein Verkaufspreis von 100 ergeben 25 % Preisaufschlag, aber 20 % Bruttomarge."
+    ],
+    "Burn rate": [
+      "Mittelverbrauchsrate (Burn Rate)",
+      "Die Netto-Burn-Rate gibt an, wie schnell die Liquiditätsreserven schrumpfen. Gibt ein Start-up monatlich 50 aus und erhält 20, beträgt sein vereinfachter monatlicher Netto-Mittelverbrauch 30."
+    ],
+    "Cash runway": [
+      "Liquiditätsreichweite (Runway)",
+      "Die Liquiditätsreichweite schätzt, wie lange verfügbares Geld bei einem angenommenen Mittelverbrauch reicht. Liquide Mittel von 300 und ein monatlicher Nettoverbrauch von 30 ergeben zehn Monate, sofern sich die Bedingungen nicht ändern."
+    ],
+    "Tick size": [
+      "Minimale Preisstufe (Tick Size)",
+      "Die Tick Size ist die kleinste erlaubte Preisänderung eines Handelsplatzes. Bei einer Schrittweite von 0,05 können Kurse von 10,00 und 10,05 gültig sein, während 10,03 unzulässig sein kann."
+    ],
+    "Lot size": [
+      "Losgröße (Lot Size)",
+      "Eine Losgröße legt die Handelsmenge oder den erlaubten Mengenschritt fest. Ein Los von 10 Einheiten kann bedeuten, dass nach den Marktregeln nur Orders in Vielfachen von 10 aufgegeben werden dürfen."
+    ],
+    "Notional value": [
+      "Nominalwert des Engagements (Notional Value)",
+      "Der Nominalwert misst das zugrunde liegende Engagement einer Position. Ein Kontrakt über 20 Einheiten zu 50 hat einen Nominalwert von 1.000, nicht unbedingt die tatsächlich gezahlte Margin."
+    ],
+    "Good-till-cancelled (GTC)": [
+      "Gültig bis Widerruf (GTC)",
+      "GTC hält eine Order bis zur Ausführung, Stornierung oder einem vom Handelsplatz festgelegten Verfall aktiv. Die Kennzeichnung garantiert nicht auf jeder Plattform eine unbegrenzte Gültigkeit."
+    ],
+    "Immediate-or-cancel (IOC)": [
+      "Sofort oder stornieren (IOC)",
+      "IOC führt eine Order unverzüglich im zulässigen Umfang aus und storniert den unausgeführten Rest. Können nur 30 von 50 Einheiten ausgeführt werden, werden nach typischen IOC-Regeln die übrigen 20 storniert."
+    ],
+    "Fill-or-kill (FOK)": [
+      "Vollständig oder gar nicht (FOK)",
+      "FOK verlangt sofortige vollständige Ausführung oder Stornierung. Sind für eine Order über 50 nur 30 verfügbar, wird sie nach typischen FOK-Regeln nicht teilweise ausgeführt."
+    ],
+    "Mark price": [
+      "Markierungs- bzw. Referenzpreis (Mark Price)",
+      "Manche Derivatehandelsplätze verwenden einen berechneten Referenzpreis für nicht realisierte Ergebnisse oder Liquidationen. Er kann je nach Methodik des Handelsplatzes vom letzten gehandelten Preis abweichen."
+    ],
+    "Margin call": [
+      "Nachschussaufforderung (Margin Call)",
+      "Ein Margin Call verlangt zusätzliche Sicherheiten oder eine Reduzierung des Engagements, nachdem eine Anforderung unterschritten wurde. Manche Plattformen liquidieren automatisch, ohne Zeit für eine Reaktion zu lassen."
+    ],
+    "Doji": [
+      "Doji-Kerze",
+      "Ein Doji hat identische oder sehr ähnliche Eröffnungs- und Schlusskurse. Er beschreibt Unentschlossenheit oder Gleichgewicht in einem Intervall, nicht einen garantierten Wendepunkt."
+    ],
+    "Hammer candlestick": [
+      "Hammer-Kerze",
+      "Die Hammerform hat einen kleinen Kerzenkörper nahe dem oberen Ende und einen langen unteren Schatten; sie wird oft nach einem Kursrückgang betrachtet. Sie beschreibt die Zurückweisung tieferer Kurse innerhalb eines Zeitraums, beweist aber keine Erholung."
+    ],
+    "Engulfing pattern": [
+      "Engulfing-Muster (Umfassungsmuster)",
+      "Ein Engulfing-Muster bedeutet gewöhnlich, dass der zweite Kerzenkörper den vorherigen Körper in entgegengesetzter Richtung vollständig umfasst. Die Interpretation des Musters hängt vom Kontext ab und bietet keine Prognosesicherheit."
+    ],
+    "Momentum": [
+      "Momentum",
+      "Momentum bezeichnet die Geschwindigkeit oder Stärke einer jüngsten Kursbewegung. Ein Anstieg von 100 auf 110 über fünf Perioden hat nach der einfachen Preismessmethode ein Momentum von 10."
+    ],
+    "Stochastic oscillator": [
+      "Stochastischer Oszillator",
+      "Der stochastische Oszillator vergleicht einen Schlusskurs mit der jüngsten Hoch-Tief-Spanne. Ein Schlusskurs von 90 innerhalb einer Spanne von 50–100 ergibt nach der üblichen Formel einen unbereinigten %K-Wert von 80."
+    ],
+    "False breakout": [
+      "Fehlausbruch",
+      "Ein Fehlausbruch liegt vor, wenn der Kurs über eine Marke steigt oder darunter fällt, anschließend aber zur vorherigen Spanne zurückkehrt. Das Überschreiten von 100 und der anschließende Rückgang auf 98 können dies im Nachhinein veranschaulichen."
+    ],
+    "Market risk": [
+      "Marktrisiko",
+      "Marktrisiko ist das Engagement gegenüber Änderungen von Marktpreisen, Zinssätzen oder Wechselkursen. Ein Vermögenswert mit einem Wert von 100, der auf 80 fällt, verdeutlicht einen möglichen Marktverlust von 20."
+    ],
+    "Credit risk": [
+      "Kreditrisiko",
+      "Kreditrisiko bezeichnet die Möglichkeit, dass ein Kreditnehmer oder Emittent seine vereinbarten Zahlungsverpflichtungen nicht erfüllt. Eine Anleihe kann Wert verlieren, wenn sich die Rückzahlungsfähigkeit des Emittenten verschlechtert."
+    ],
+    "Liquidity risk": [
+      "Liquiditätsrisiko",
+      "Liquiditätsrisiko umfasst Schwierigkeiten, einen Vermögenswert zu angemessenen Preisen zu verkaufen oder fällige Zahlungen zu leisten. Ein scheinbarer Wert von 100 hilft nicht, wenn kein Käufer verfügbar ist, sobald Geld benötigt wird."
+    ],
+    "Operational risk": [
+      "Operationelles Risiko",
+      "Operationelles Risiko entsteht durch versagende Prozesse, Menschen, Systeme oder externe Ereignisse. Der Ausfall eines Zahlungssystems kann selbst bei stabilen Vermögenswertpreisen Verluste verursachen."
+    ],
+    "Concentration risk": [
+      "Konzentrationsrisiko",
+      "Konzentrationsrisiko bedeutet übermäßiges Engagement in einem Vermögenswert, Emittenten oder einer gemeinsamen Risikoquelle. Der Besitz von fünf Vermögenswerten aus einer Branche kann weiterhin ein erhebliches gemeinsames Risiko darstellen."
+    ],
+    "Scenario analysis": [
+      "Szenarioanalyse",
+      "Eine Szenarioanalyse untersucht Ergebnisse unter verschiedenen angenommenen Bedingungen. Der Vergleich von Umsatzrückgängen um 5 %, 15 % und 30 % hilft, Empfindlichkeiten zu analysieren, ohne Wahrscheinlichkeiten vorherzusagen."
+    ],
+    "Stress testing": [
+      "Stresstest",
+      "Ein Stresstest untersucht die Widerstandsfähigkeit unter schweren, aber plausiblen Annahmen. Ein starker Kursrückgang und verspätete Zahlungen können Schwachstellen offenlegen; dabei werden nicht alle künftigen Ereignisse erfasst."
+    ],
+    "Total token supply": [
+      "Gesamtes Token-Angebot",
+      "Das Gesamtangebot zählt üblicherweise ausgegebene Token abzüglich anerkannter Verbrennungen. Wurden 1.000 Token erzeugt und 100 verbrannt, beträgt das Gesamtangebot nach dieser Definition 900; manche können weiterhin gesperrt sein."
+    ],
+    "Initial coin offering (ICO)": [
+      "Initial Coin Offering (ICO)",
+      "Ein ICO verteilt Token, um Ressourcen für ein Projekt zu beschaffen. Tokenrechte, Offenlegung, regulatorische Behandlung und die Wahrscheinlichkeit des Scheiterns eines Projekts variieren erheblich."
+    ],
+    "Utility token": [
+      "Nutzungs-Token (Utility Token)",
+      "Ein Utility Token soll üblicherweise den Zugang zu einem Dienst oder einer Funktion ermöglichen. Seine Bezeichnung allein bestimmt weder die rechtliche Einordnung noch Einlösungsrechte oder Preisstabilität."
+    ],
+    "Tokenized asset": [
+      "Tokenisierter Vermögenswert",
+      "Bei der Tokenisierung wird ein Vermögenswert oder ein damit verbundener Anspruch durch digitale Token repräsentiert. Ein mit einer Immobilie verknüpfter Token verleiht nicht automatisch rechtliches Eigentum; Dokumentation und durchsetzbare Rechte sind entscheidend."
+    ],
+    "Real-world assets (RWA)": [
+      "Realwelt-Vermögenswerte (RWA)",
+      "Im Kryptobereich bezeichnet RWA Vermögenswerte oder Ansprüche außerhalb der Blockchain, die in Blockchain-Systemen repräsentiert oder genutzt werden. Ein an eine Anleihe gekoppelter Token hängt von rechtlichen und verwahrungsbezogenen Vereinbarungen außerhalb der Blockchain ab."
+    ],
+    "Digital signature": [
+      "Digitale Signatur",
+      "Eine kryptografische Signatur ermöglicht anderen, mithilfe eines öffentlichen Schlüssels die Autorisierung und Integrität einer Nachricht zu prüfen. Änderungen an einer signierten Transaktion machen ihre Signatur üblicherweise ungültig; die Nachricht wird dadurch nicht verborgen."
+    ],
+    "Merkle tree": [
+      "Merkle-Baum",
+      "Ein Merkle-Baum kombiniert Hashwerte zu einer Wurzel, die eine Datenmenge kryptografisch bindet. Ein Einschlussbeweis kann einen einzelnen Datensatz mit wenigen Hashwerten überprüfen, ohne alle Datensätze herunterladen zu müssen."
+    ],
+    "Chain reorganization": [
+      "Reorganisation der Blockchain (Reorg)",
+      "Bei einer Reorganisation wird eine kürzlich akzeptierte Blockchainhistorie nach Konsensregeln durch eine andere gültige ersetzt. Zuvor aufgenommene Transaktionen können wieder als ausstehend gelten oder an anderer Stelle aufgenommen werden."
+    ],
+    "Account abstraction": [
+      "Kontoabstraktion (Account Abstraction)",
+      "Account Abstraction ermöglicht programmierbare Transaktionsautorisierung, statt ausschließlich auf einem einzelnen Schlüssel zu beruhen. Ein Smart Account kann nach seinem Code mehrere Genehmigungen verlangen oder Wiederherstellung unterstützen."
+    ],
+    "Maximal extractable value (MEV)": [
+      "Maximal extrahierbarer Wert (MEV)",
+      "MEV bezeichnet den Wert, der durch Entscheidungen über Aufnahme und Reihenfolge von Transaktionen in Blöcken gewonnen werden kann. Solche Anreize können die Ausführungskosten für Nutzer und das Netzwerkdesign beeinflussen."
+    ],
+    "EVM": [
+      "Ethereum Virtual Machine (EVM)",
+      "Die EVM ist die Ausführungsumgebung für den Bytecode von Ethereum-Smart-Contracts. Knoten verarbeiten Operationen nach gemeinsamen Regeln, um sich über Zustandsänderungen einigen zu können."
+    ],
+    "Liquidity mining": [
+      "Liquidity Mining",
+      "Liquidity Mining belohnt berechtigte Liquiditätsbereitstellung mit Anreizen, häufig Token. Belohnungen können an Wert verlieren und Verluste der zugrunde liegenden Position möglicherweise nicht decken."
+    ],
+    "Health factor": [
+      "Gesundheitsfaktor (Health Factor)",
+      "Einige Kreditprotokolle berechnen einen Gesundheitsfaktor anhand angepasster Sicherheiten und Schulden. Ein Wert nahe der Liquidationsschwelle des Protokolls weist auf Anfälligkeit hin; Formeln unterscheiden sich."
+    ],
+    "Price impact": [
+      "Preisauswirkung (Price Impact)",
+      "Die Preisauswirkung ist die durch die Größe eines Geschäfts selbst verursachte Veränderung des verfügbaren Angebotskurses. Ein größerer Tausch gegen einen Pool mit geringer Liquidität kann auch ohne fremde Geschäfte zu einem schlechteren Durchschnittspreis führen."
+    ],
+    "Protocol treasury": [
+      "Protokollkasse (Treasury)",
+      "Eine Protokollkasse hält Ressourcen für genehmigte Verwendungszwecke wie Entwicklung oder Anreize vor. Ihre Bestände sind nicht unbedingt an die Token-Inhaber ausschüttbar."
+    ],
+    "Social engineering": [
+      "Social Engineering",
+      "Social Engineering manipuliert Menschen, damit sie Informationen preisgeben oder Aktionen freigeben. Eine vermeintlich dringende Support-Anfrage kann darauf abzielen, normale Verifikationsschritte zu umgehen."
+    ],
+    "Address poisoning": [
+      "Adressvergiftung (Address Poisoning)",
+      "Address Poisoning versucht, eine irreführende Adresse in der Transaktionshistorie erscheinen zu lassen. Der Vergleich der vollständigen Zieladresse mit einer unabhängig verifizierten Adresse hilft, fehlerhafte Überweisungen zu vermeiden."
+    ],
+    "Recovery scam": [
+      "Wiederherstellungsbetrug",
+      "Bei Wiederherstellungsbetrug wird versprochen, verlorene Vermögenswerte gegen Gebühren oder sensible Informationen zurückzuholen. Eine behauptete Wiederherstellungsgarantie ist kein Beweis für die Fähigkeit dazu; Wallet-Geheimnisse dürfen nicht offengelegt werden."
+    ],
+    "Loss aversion": [
+      "Verlustaversion",
+      "Verlustaversion beschreibt die Tendenz, Verluste stärker zu empfinden als gleich hohe Gewinne. Der Verlust von 10 kann schmerzhafter sein, als ein Gewinn von 10 erfreulich ist, und so Entscheidungen beeinflussen."
+    ],
+    "Confirmation bias": [
+      "Bestätigungsfehler (Confirmation Bias)",
+      "Der Bestätigungsfehler begünstigt Informationen, die bestehende Überzeugungen stützen. So kann eine Person positive Prognosen über eine von ihr gehaltene Anlage beachten und glaubwürdige gegenteilige Belege ignorieren."
+    ],
+    "Sunk cost fallacy": [
+      "Fehlschluss versunkener Kosten (Sunk Cost Fallacy)",
+      "Dieser Fehlschluss behandelt nicht rückholbare frühere Ausgaben als Grund zum Weitermachen. Bereits ausgegebenes Geld kann nicht durch bloßes Nachschießen weiterer Mittel zurückgeholt werden; künftige Kosten und Vorteile sind davon getrennt zu beurteilen."
     ]
   }
 }
