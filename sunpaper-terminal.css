@@ -116,3 +116,11 @@
 #sun-paper-terminal .paper-market{grid-template-columns:minmax(0,1fr)}
 @media(max-width:1150px){#sun-paper-terminal .paper-market-strip{grid-template-columns:repeat(3,minmax(0,1fr))}#sun-paper-terminal .paper-market-strip>div:nth-child(3){border:0}}
 @media(max-width:740px){#sun-paper-terminal .paper-jump{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;position:sticky;top:0;z-index:8;padding:5px;background:#101219;border-radius:8px}#sun-paper-terminal .paper-jump button{min-height:44px}#sun-paper-terminal .paper-market-strip{grid-template-columns:repeat(2,minmax(0,1fr));padding:7px}#sun-paper-terminal .paper-market-strip>div:nth-child(3){border-inline-end:1px solid #303546}#sun-paper-terminal .paper-market-strip>div:nth-child(even){border:0}#sun-paper-terminal .paper-view-tabs button,#sun-paper-terminal .paper-market-tabs button{min-height:44px}#sun-paper-terminal .paper-price-link{min-height:38px!important}#sun-paper-terminal .paper-market{grid-template-columns:minmax(0,1fr)}}
+
+#sun-paper-terminal .paper-type{grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
+#sun-paper-terminal .paper-type button{padding:8px 4px;font-size:11px}
+#sun-paper-terminal .paper-submit-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+#sun-paper-terminal .paper-submit-row .paper-submit{min-width:0;font-size:12px!important;padding-inline:5px;line-height:1.25}
+#sun-paper-terminal #paper-close-all:not([hidden]){margin-inline-start:auto;border-color:#c3566f;color:#ffadb9;background:#482533}
+#sun-paper-terminal .paper-records th{white-space:normal;max-width:150px}
+@media(max-width:740px){#sun-paper-terminal .paper-type button{min-height:44px}#sun-paper-terminal .paper-submit-row .paper-submit{min-height:48px!important}#sun-paper-terminal .paper-tabs #paper-close-all:not([hidden]){margin-inline-start:0}}
