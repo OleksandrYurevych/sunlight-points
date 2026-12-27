@@ -1,0 +1,406 @@
+{
+  "version": 1,
+  "locale": "pt",
+  "entries": {
+    "Budget": [
+      "Orçamento",
+      "Um orçamento planeia rendimentos e despesas ao longo de um período. Com rendimentos de 1.000 e despesas de 800, sobram 200 para distribuir."
+    ],
+    "Savings": [
+      "Poupança",
+      "A poupança consiste em recursos reservados para necessidades futuras. Poupar 50 por mês durante 12 meses acumula 600 antes dos juros."
+    ],
+    "Inflation": [
+      "Inflação",
+      "A inflação é uma subida sustentada do nível geral de preços, reduzindo o poder de compra. Se um cabaz custa 100 e depois 110, o seu preço subiu 10%."
+    ],
+    "Liquidity": [
+      "Liquidez",
+      "A liquidez é a capacidade de negociar rapidamente sem alterar muito o preço. Um mercado com muitos compradores perto do preço atual é mais líquido do que um com uma única oferta distante."
+    ],
+    "Interest": [
+      "Juros",
+      "Os juros são o custo de tomar empréstimos ou a remuneração do capital emprestado. A 5% de juros simples anuais, 1.000 rendem ou custam 50 num ano antes de comissões."
+    ],
+    "Diversification": [
+      "Diversificação",
+      "A diversificação distribui a exposição por diferentes fontes de risco. Manter três ativos que reagem de forma diferente aos acontecimentos pode reduzir a concentração, mas não eliminar perdas."
+    ],
+    "Risk": [
+      "Risco",
+      "O risco é a incerteza dos resultados, incluindo perdas, atrasos de acesso ou falhas. Um ativo que pode cair 20% apresenta risco de perda mesmo que também possa subir."
+    ],
+    "Cash flow": [
+      "Fluxo de caixa",
+      "O fluxo de caixa mede o dinheiro efetivamente recebido e pago. Uma empresa que recebe 300 e paga 400 esta semana tem um fluxo líquido de −100, mesmo que tenha registado lucro."
+    ],
+    "Asset": [
+      "Ativo",
+      "Um ativo é um recurso controlado ou detido que pode gerar benefício económico. Dinheiro, equipamento ou um crédito financeiro podem ser ativos e os seus valores podem mudar."
+    ],
+    "Liability": [
+      "Passivo",
+      "Um passivo é uma obrigação existente de transferir recursos. Uma dívida de 500 é um passivo mesmo que o pagamento vença no próximo ano."
+    ],
+    "Order": [
+      "Ordem",
+      "Uma ordem dá ao mercado instruções de compra ou venda em condições especificadas. Oferecer 100 unidades por 50 unidades de outro ativo cria uma ordem, não necessariamente uma transação concluída."
+    ],
+    "Limit order": [
+      "Ordem limitada",
+      "Uma ordem de compra limitada fixa o preço máximo; uma de venda fixa o mínimo. Um limite de compra de 10 permite 10 ou menos, mas pode não ser executado. O SunPoint Center cruza ordens automaticamente pelo preço e quantidade exatos."
+    ],
+    "Order book": [
+      "Livro de ordens",
+      "O livro de ordens apresenta ofertas de compra e venda pendentes a diferentes preços e quantidades. Uma oferta de compra de 10 unidades a 5 não prova que já ocorreu uma transação a 5."
+    ],
+    "Trading pair": [
+      "Par de negociação",
+      "Um par expressa o preço de um ativo em outro. Em A/B a 2, um A custa dois B. SP e MV são exemplos de ativos virtuais do projeto."
+    ],
+    "Trading volume": [
+      "Volume de negociação",
+      "O volume mede as transações executadas num período, em unidades ou valor cotado. Transações de 10 e 15 unidades geram volume de 25 unidades; ordens abertas não contam."
+    ],
+    "Candlestick": [
+      "Vela japonesa",
+      "Uma vela resume abertura, máximo, mínimo e fecho durante um intervalo. Com O=10, H=14, L=9 e C=12, o corpo vai de 10 a 12 e as sombras atingem 9 e 14."
+    ],
+    "Spread": [
+      "Spread",
+      "O spread é a diferença entre a melhor oferta de venda e a melhor oferta de compra. Se compradores oferecem 98 e vendedores pedem 100, o spread é 2: um custo implícito, não uma comissão."
+    ],
+    "Reserved assets": [
+      "Ativos reservados",
+      "Ativos reservados para uma ordem aberta não podem ser gastos novamente. Se um saldo de 100 tem 30 reservados, apenas 70 ficam disponíveis até execução ou libertação."
+    ],
+    "Volatility": [
+      "Volatilidade",
+      "A volatilidade descreve a dimensão das variações de preço, não a direção. Um preço que passa de 100 para 120 e depois 90 é mais variável do que um que permanece junto de 100."
+    ],
+    "Commission": [
+      "Comissão",
+      "Uma comissão é uma taxa explícita por um serviço ou transação. Com uma taxa de 2% sobre 100, a comissão é 2; as taxas reais dependem das regras aplicáveis."
+    ],
+    "Income": [
+      "Rendimento",
+      "O rendimento é valor ganho durante um período. Um salário de 800 mais 100 de trabalho independente gera rendimento de 900 antes de deduções."
+    ],
+    "Expense": [
+      "Despesa",
+      "Uma despesa é um custo incorrido para satisfazer uma necessidade ou gerir um negócio. Renda de 300 e alimentação de 200 totalizam 500 em despesas."
+    ],
+    "Profit": [
+      "Lucro",
+      "O lucro é a receita menos as despesas aplicáveis durante um período. Receitas de 500 menos custos de 350 dão lucro de 150 antes de impostos ainda não contabilizados."
+    ],
+    "Loss": [
+      "Perda",
+      "Uma perda ocorre quando custos excedem rendimentos ou um ativo é vendido abaixo do custo. Comprar a 100 e vender a 80 gera uma perda de 20 antes de comissões."
+    ],
+    "Net worth": [
+      "Património líquido",
+      "O património líquido corresponde aos ativos menos os passivos. Ativos de 5.000 e dívidas de 2.000 deixam um património líquido de 3.000."
+    ],
+    "Principal": [
+      "Capital principal",
+      "O principal é o montante original ou em dívida antes dos juros. Num empréstimo de 1.000 com 50 de juros, o capital inicial é 1.000."
+    ],
+    "Compound interest": [
+      "Juros compostos",
+      "A capitalização aplica rendimentos ao capital e aos ganhos já acumulados. A uma taxa constante de 10% por ano, 100 tornam-se 110 e depois 121 ao fim de dois anos, sem comissões."
+    ],
+    "Purchasing power": [
+      "Poder de compra",
+      "O poder de compra é o que uma quantia permite adquirir. Se o pão sobe de 2 para 2,5, os mesmos 10 compram quatro pães em vez de cinco."
+    ],
+    "Deflation": [
+      "Deflação",
+      "A deflação é uma descida sustentada do nível geral de preços. Uma queda generalizada de 2% difere de uma promoção num produto; o peso real da dívida pode aumentar."
+    ],
+    "Emergency fund": [
+      "Fundo de emergência",
+      "Um fundo de emergência é uma poupança acessível para despesas imprevistas ou perda de rendimento. Uma reparação inesperada de 300 ilustra a importância da liquidez."
+    ],
+    "Debt": [
+      "Dívida",
+      "Dívida é valor emprestado devido a outra parte segundo termos acordados. Um empréstimo de 1.000 pago em cinco prestações de 220 custa 100 além do principal."
+    ],
+    "Collateral": [
+      "Garantia",
+      "Uma garantia assegura uma obrigação e pode ser apreendida ou vendida nos termos do contrato em caso de incumprimento. Um empréstimo garantido por um ativo de 200 pode colocar esse ativo em risco."
+    ],
+    "Exchange rate": [
+      "Taxa de câmbio",
+      "Uma taxa de câmbio expressa o preço de uma moeda em outra. A 2 B por A, 10 A convertem-se em 20 B antes do spread e comissões."
+    ],
+    "Real return": [
+      "Retorno real",
+      "O retorno real ajusta o retorno nominal à inflação. Um ganho nominal de 10% com inflação de 5% equivale a cerca de 4,76% real: 1,10/1,05−1."
+    ],
+    "ROI": [
+      "Retorno sobre investimento (ROI)",
+      "O ROI compara o ganho líquido com o custo inicial. Um custo de 100 e receitas líquidas de 120 dão ROI de 20%; por si só, não considera o tempo."
+    ],
+    "Portfolio": [
+      "Carteira de investimentos",
+      "Uma carteira é um conjunto de ativos detidos. Se duas posições de 60 e 40 totalizam 100, os pesos iniciais são 60% e 40%."
+    ],
+    "Drawdown": [
+      "Drawdown",
+      "O drawdown mede a queda desde um pico anterior. Uma carteira que desce de 1.000 para 750 tem drawdown de 25%; regressar a 1.000 exige então crescimento de 33,3%."
+    ],
+    "Position size": [
+      "Dimensão da posição",
+      "A dimensão da posição é o montante exposto numa transação. Com 100 unidades compradas a 2, a exposição nocional é 200; é diferente da perda potencial."
+    ],
+    "Risk/reward ratio": [
+      "Relação risco/recompensa",
+      "Esta relação compara uma perda planeada com um ganho possível. Arriscar 10 por um ganho possível de 20 corresponde a 1:2; não indica a probabilidade de êxito."
+    ],
+    "Bid": [
+      "Oferta de compra",
+      "Uma oferta de compra é o preço proposto por um comprador. Ofertas ativas a 9 e 10 tornam 10 a melhor oferta de compra."
+    ],
+    "Ask": [
+      "Oferta de venda",
+      "Uma oferta de venda é o preço pedido por um vendedor. Ofertas ativas a 11 e 12 tornam 11 a melhor oferta de venda."
+    ],
+    "Market order": [
+      "Ordem a mercado",
+      "Uma ordem a mercado procura execução imediata contra ordens disponíveis, não um preço garantido. Uma ordem grande pode ser executada a vários preços."
+    ],
+    "Stop order": [
+      "Ordem stop",
+      "Uma ordem stop é ativada quando se atinge o preço de ativação, segundo as regras da plataforma. Um stop a mercado a 90 pode ser executado abaixo de 90 durante uma queda rápida."
+    ],
+    "Stop-limit order": [
+      "Ordem stop-limitada",
+      "A ativação liberta uma ordem limitada em vez de uma ordem a mercado. Um stop de venda a 90 com limite 88 pode não ser executado se o preço saltar para 85."
+    ],
+    "Fill": [
+      "Execução de ordem",
+      "Uma execução é a parte efetivamente negociada de uma ordem. Se 30 de 100 unidades são negociadas, a execução parcial é 30 e sobram 70, quando essa modalidade é permitida."
+    ],
+    "Maker": [
+      "Maker (fornecedor de liquidez)",
+      "Um maker acrescenta uma ordem pendente ao livro de ordens. Uma compra limitada abaixo da melhor oferta de venda costuma acrescentar liquidez em vez de executar imediatamente."
+    ],
+    "Taker": [
+      "Taker (tomador de liquidez)",
+      "Um taker negoceia contra uma ordem existente, consumindo liquidez disponível. Uma compra a mercado que cruza com uma ordem de venda existente é um exemplo típico."
+    ],
+    "Slippage": [
+      "Deslizamento de preço (slippage)",
+      "O deslizamento é a diferença entre o preço esperado e o executado. Esperar 10 mas pagar 10,2 representa deslizamento desfavorável de 0,2 por unidade."
+    ],
+    "Market depth": [
+      "Profundidade de mercado",
+      "A profundidade é a quantidade oferecida em diferentes níveis de preço. Se apenas 5 unidades estão disponíveis a 10 e 20 a 11, uma compra de 10 pode atingir o segundo nível."
+    ],
+    "Spot market": [
+      "Mercado à vista",
+      "O mercado à vista negoceia ativos para entrega segundo as regras normais de liquidação da plataforma. Comprar uma moeda à vista difere de comprar um contrato que segue o seu preço."
+    ],
+    "Futures": [
+      "Contratos de futuros",
+      "Um contrato de futuros define exposição a um ativo para liquidação futura sob termos padronizados. Pode ganhar ou perder valor sem propriedade do ativo subjacente."
+    ],
+    "Perpetual contract": [
+      "Contrato perpétuo",
+      "Um derivado perpétuo geralmente não tem vencimento fixo. Os pagamentos de financiamento e as regras de margem afetam o seu custo; as posições podem ser liquidadas."
+    ],
+    "Leverage": [
+      "Alavancagem",
+      "A alavancagem amplia a exposição em relação ao capital. Com margem de 100 e alavancagem 5×, a exposição é 500; uma variação desfavorável de 10% corresponde a 50 antes de outros custos."
+    ],
+    "Margin": [
+      "Margem",
+      "A margem é a garantia exigida para sustentar uma exposição alavancada. A margem inicial e de manutenção são diferentes; cair abaixo desta última pode desencadear liquidação."
+    ],
+    "Liquidation": [
+      "Liquidação forçada",
+      "A liquidação é a redução ou o encerramento forçado segundo as regras de garantia. Uma posição alavancada pode ser encerrada antes de o titular decidir sair; comissões e saltos de preço podem agravar perdas."
+    ],
+    "Long position": [
+      "Posição longa",
+      "Uma posição longa geralmente beneficia da subida do ativo e perde na queda. Comprar a 10 e vender a 12 gera 2 por unidade antes de custos."
+    ],
+    "Short position": [
+      "Posição curta",
+      "Uma posição curta geralmente ganha quando o preço cai e perde quando sobe. Vender ativos emprestados a 10 e recomprá-los a 8 gera 2 antes de custos; as perdas podem ser substanciais."
+    ],
+    "Funding rate": [
+      "Taxa de financiamento",
+      "O financiamento é um pagamento periódico entre lados de muitos mercados perpétuos. O sinal e o cálculo determinam quem paga; pode mudar repetidamente."
+    ],
+    "OHLC": [
+      "OHLC",
+      "OHLC significa abertura, máximo, mínimo e fecho. Os valores 10, 13, 8 e 11 resumem um período, mas não revelam a sequência de preços dentro dele."
+    ],
+    "Timeframe": [
+      "Intervalo temporal",
+      "O intervalo temporal é o período representado por uma barra do gráfico. Quatro barras de 15 minutos cobrem uma hora, mas uma única vela horária oculta a variação interna."
+    ],
+    "Trend": [
+      "Tendência",
+      "Uma tendência é uma direção persistente dos preços durante um período observado. Máximos e mínimos crescentes podem descrever uma tendência de alta, mas não garantir a continuidade."
+    ],
+    "Support": [
+      "Suporte",
+      "Um suporte é uma zona onde compras anteriormente travaram quedas. Vários ressaltos perto de 90 podem identificar suporte, mas esse nível pode ser rompido."
+    ],
+    "Resistance": [
+      "Resistência",
+      "Uma resistência é uma zona onde vendas anteriormente travaram subidas. Rejeições perto de 110 podem indicar resistência sem prever preços futuros."
+    ],
+    "Moving average (MA)": [
+      "Média móvel (MA)",
+      "Uma média móvel simples suaviza um número fixo de observações recentes. Os preços 10, 12 e 14 têm média de três períodos de 12; a média fica atrasada em relação ao preço."
+    ],
+    "EMA": [
+      "Média móvel exponencial (EMA)",
+      "A EMA atribui maior peso aos preços recentes do que aos antigos. Reage mais rapidamente do que uma média simples de igual duração, mas ainda pode gerar sinais enganadores."
+    ],
+    "RSI": [
+      "Índice de força relativa (RSI)",
+      "O RSI é um oscilador de momentum que compara ganhos e perdas recentes numa escala de 0 a 100. Uma leitura acima de 70 pode indicar ganhos recentes fortes, não um sinal automático de venda."
+    ],
+    "MACD": [
+      "MACD",
+      "O MACD normalmente subtrai uma EMA lenta de uma EMA rápida e compara o resultado com uma linha de sinal. Descreve a dinâmica da tendência; cruzamentos não são previsões garantidas."
+    ],
+    "Bull market": [
+      "Mercado em alta",
+      "Um mercado em alta apresenta preços globalmente crescentes durante um período sustentado. Um único dia positivo não basta para o estabelecer."
+    ],
+    "Bear market": [
+      "Mercado em baixa",
+      "Um mercado em baixa é uma queda ampla e sustentada. Recuperações temporárias podem ocorrer sem terminar a queda de longo prazo."
+    ],
+    "Consolidation": [
+      "Consolidação",
+      "A consolidação descreve movimento de preço relativamente estreito depois de tendências ou entre elas. Preços oscilando entre 95 e 105 podem ilustrar um intervalo."
+    ],
+    "ATH / ATL": [
+      "Máximo e mínimo históricos (ATH / ATL)",
+      "ATH e ATL são os preços mais alto e mais baixo registados num histórico definido. Dependem da plataforma e da cobertura dos dados e podem ser ultrapassados."
+    ],
+    "Blockchain": [
+      "Blockchain (cadeia de blocos)",
+      "Uma blockchain armazena registos ordenados em blocos interligados, verificados segundo as regras da rede. Alterar um registo antigo normalmente exige superar as premissas de segurança da rede; não é magicamente imutável."
+    ],
+    "Cryptocurrency": [
+      "Criptomoeda",
+      "Uma criptomoeda é um ativo digital cujas transferências usam autorização criptográfica e um registo da rede. O seu valor de mercado pode oscilar e não equivale a um depósito bancário."
+    ],
+    "Bitcoin (BTC)": [
+      "Bitcoin (BTC)",
+      "Bitcoin é uma rede ponto a ponto com um ativo nativo, BTC, que usa prova de trabalho. As transações são registadas na blockchain; propriedade e preço são questões diferentes."
+    ],
+    "Ethereum (ETH)": [
+      "Ethereum (ETH)",
+      "Ethereum é uma blockchain programável que usa ETH para comissões de rede e segurança por prova de participação. As aplicações podem executar contratos inteligentes em vez de apenas transferir saldos."
+    ],
+    "Coin": [
+      "Moeda nativa (coin)",
+      "Uma coin é normalmente o ativo nativo de uma blockchain, como BTC no Bitcoin ou ETH no Ethereum. Moedas nativas podem pagar comissões de rede."
+    ],
+    "Token": [
+      "Token",
+      "Um token de blockchain geralmente representa direitos ou saldos geridos por um contrato ou protocolo numa rede existente. Não precisa de ter blockchain própria nem valor de mercado."
+    ],
+    "Altcoin": [
+      "Altcoin",
+      "Altcoin é um termo informal para criptomoedas que não sejam Bitcoin, com uso variável. A designação por si só não revela qualidade ou risco."
+    ],
+    "Stablecoin": [
+      "Stablecoin",
+      "Uma stablecoin procura acompanhar um valor de referência, frequentemente uma moeda fiduciária. Reservas, garantias ou algoritmos podem apoiar a paridade, mas o token pode perdê-la."
+    ],
+    "Depeg": [
+      "Perda de paridade (depeg)",
+      "O depeg ocorre quando um ativo se desvia do seu preço-alvo. Um token ligado ao dólar negociado a 0,85 dólares ilustra um desvio de 15% abaixo da meta."
+    ],
+    "Tokenomics": [
+      "Economia dos tokens (tokenomics)",
+      "A tokenomics descreve oferta, distribuição, calendários de libertação e incentivos económicos do sistema. Um grande desbloqueio futuro pode aumentar a oferta circulante sem garantir uma queda de preço."
+    ],
+    "Market capitalization": [
+      "Capitalização de mercado",
+      "A capitalização geralmente é a oferta circulante multiplicada pelo preço atual. Um milhão de unidades a 2 dá 2 milhões; não corresponde ao dinheiro investido ou disponível para levantamento."
+    ],
+    "Circulating supply": [
+      "Oferta circulante",
+      "A oferta circulante estima unidades disponíveis ao público conforme a metodologia do fornecedor de dados. Se existem 1.000 tokens mas 400 estão excluídos por bloqueio, a oferta circulante pode ser 600."
+    ],
+    "Maximum supply": [
+      "Oferta máxima",
+      "A oferta máxima é o limite superior de emissão segundo as regras do protocolo, quando existe. Um máximo de 1.000 não significa que todas as 1.000 unidades já foram emitidas."
+    ],
+    "FDV": [
+      "Avaliação totalmente diluída (FDV)",
+      "O FDV estima a avaliação com uma medida de oferta mais ampla, frequentemente a oferta máxima, multiplicada pelo preço atual. Um limite de 1.000 a 2 dá 2.000, consoante a definição do fornecedor de dados."
+    ],
+    "Minting": [
+      "Emissão de tokens (minting)",
+      "O minting cria novas unidades segundo as regras do token ou protocolo. Emitir 100 novos tokens aumenta a oferta total em 100 salvo alterações compensatórias."
+    ],
+    "Token burn": [
+      "Queima de tokens",
+      "Uma queima retira tokens da oferta utilizável segundo as regras do protocolo. Queimar 100 de 1.000 deixa 900 utilizáveis se nada mais mudar; o preço não tem necessariamente de subir."
+    ],
+    "Vesting": [
+      "Libertação gradual (vesting)",
+      "O vesting disponibiliza tokens atribuídos segundo condições ou um calendário. Uma atribuição de 120 libertada mensalmente durante 12 meses iguais resulta em 10 por mês."
+    ],
+    "Halving": [
+      "Halving (redução para metade)",
+      "O halving corta para metade a recompensa de emissão especificada pelo protocolo. Uma recompensa que passa de 6 para 3 reduz essa componente de emissão, não os saldos existentes."
+    ],
+    "Hash": [
+      "Hash",
+      "Um hash é um resumo de comprimento fixo calculado a partir de dados por uma função de hash. Uma pequena mudança de entrada normalmente altera muito o resumo; hashing não é cifragem."
+    ],
+    "Block": [
+      "Bloco",
+      "Um bloco agrupa registos e metadados segundo as regras de uma blockchain. Em geral refere um bloco anterior; as redes diferem na forma como os blocos são aceites."
+    ],
+    "Node": [
+      "Nó de rede",
+      "Um nó é um programa ou máquina participante numa rede. Alguns nós verificam registos independentemente; outros servem clientes leves ou retransmitem dados."
+    ],
+    "Consensus": [
+      "Consenso",
+      "O consenso reúne regras e mecanismos que permitem aos participantes concordar sobre o estado válido do registo. Protocolos diferentes usam métodos distintos para resolver históricos concorrentes."
+    ],
+    "Proof of Work (PoW)": [
+      "Prova de trabalho (PoW)",
+      "A PoW usa trabalho computacional para tornar dispendiosa a proposta de históricos de blocos concorrentes. Mineiros de Bitcoin procuram hashes válidos e os nós verificam os resultados."
+    ],
+    "Proof of Stake (PoS)": [
+      "Prova de participação (PoS)",
+      "A PoS usa ativos comprometidos e incentivos do protocolo para selecionar ou disciplinar validadores. As regras variam e comportamentos desonestos podem resultar em penalizações."
+    ],
+    "Mining": [
+      "Mineração",
+      "A mineração em PoW consiste em competir para produzir blocos válidos através de computação. Recompensas, custos de equipamento e energia determinam o resultado económico; o lucro não é assegurado."
+    ],
+    "Validator": [
+      "Validador",
+      "Um validador participa na verificação ou proposta de blocos conforme as regras do consenso. Em muitos sistemas PoS tem de comprometer ativos e cumprir requisitos de disponibilidade."
+    ],
+    "Transaction ID (TxID)": [
+      "Identificador de transação (TxID)",
+      "Um identificador distingue uma transação da rede e ajuda a localizar o seu estado num explorador. Um identificador por si só não prova que a execução teve êxito."
+    ],
+    "Confirmation": [
+      "Confirmação",
+      "Uma confirmação indica inclusão ou blocos adicionais segundo as regras da rede. Mais confirmações frequentemente reduzem o risco de reversão, mas as políticas de aceitação diferem."
+    ],
+    "Finality": [
+      "Finalidade",
+      "A finalidade descreve quão firmemente uma rede considera uma transação liquidada. Alguns protocolos oferecem finalidade probabilística e outros finalização explícita sob determinadas premissas."
+    ]
+  }
+}
