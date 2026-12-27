@@ -197,7 +197,7 @@ function course(card,{modLabel,modSelect,label,select,module,intro,count,meter,c
  modules.forEach((item,i)=>{
   const current=item.value===modSelect.value,group=el('div','spa-module-group'),b=el('button','spa-module-button');
   b.type='button';b.dataset.spaSelect='module';b.dataset.spaValue=item.value;b.setAttribute('aria-pressed',String(current));
-  b.append(...numbered(item.text,i+1),el('span','spa-module-indicator',current?'−':'+'));
+  const records=root.SunMarketCourse?.lessons(lang,item.value)||[],finished=records.filter(x=>completed?.has(x.id)).length,complete=records.length>0&&finished===records.length,amount=el('span','spa-module-count',finished+' / '+records.length);amount.setAttribute('aria-hidden','true');if(complete){b.classList.add('spa-module-done');amount.textContent='✓ '+amount.textContent;}b.setAttribute('aria-label',item.text+' · '+words[3]+': '+finished+' / '+records.length);b.append(...numbered(item.text,i+1),amount,el('span','spa-module-indicator',current?'−':'+'));
   b.onclick=()=>{if(!current)switchTo(modSelect,item.value);};group.append(b);
   if(current){
    const list=el('div','spa-lesson-list');list.setAttribute('role','group');list.setAttribute('aria-label',words[4]);
