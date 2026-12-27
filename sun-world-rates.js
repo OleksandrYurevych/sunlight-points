@@ -1,10 +1,11 @@
 /* SunPoint — indicative international exchange rates (not the SP/MV market). */
 (function () {
   'use strict';
-  const DEFAULT=['USD','EUR','GBP','CHF','UAH'];
-  const CHOSEN=['MDL','PLN','RON','JPY','CNY','CAD'];
-  const REPRESENTATIVE={USD:'US',EUR:'EU',GBP:'GB',CHF:'CH',UAH:'UA',XAF:'CF',XOF:'SN',XCD:'AG',XPF:'PF',ANG:'CW',XCG:'CW'};
-  const CORE=[['US','USD'],['EU','EUR'],['GB','GBP'],['CH','CHF'],['UA','UAH'],['MD','MDL'],['PL','PLN'],['RO','RON'],['JP','JPY'],['CN','CNY'],['CA','CAD']];
+  const BASE=['USD','EUR','GBP','CHF','UAH'];
+  const DEFAULT=[...BASE,'PLN','AMD','GEL','MDL','TRY','AED','SAR','QAR','KWD','BHD','OMR','EGP','JOD'];
+  const CHOSEN=['RON','JPY','CNY','CAD','MAD','TND','DZD','IQD'];
+  const REPRESENTATIVE={USD:'US',EUR:'EU',GBP:'GB',CHF:'CH',UAH:'UA',PLN:'PL',AMD:'AM',GEL:'GE',MDL:'MD',TRY:'TR',AED:'AE',SAR:'SA',QAR:'QA',KWD:'KW',BHD:'BH',OMR:'OM',EGP:'EG',JOD:'JO',MAD:'MA',TND:'TN',DZD:'DZ',IQD:'IQ',XAF:'CF',XOF:'SN',XCD:'AG',XPF:'PF',ANG:'CW',XCG:'CW'};
+  const CORE=[['US','USD'],['EU','EUR'],['GB','GBP'],['CH','CHF'],['UA','UAH'],['MD','MDL'],['PL','PLN'],['AM','AMD'],['GE','GEL'],['TR','TRY'],['AE','AED'],['SA','SAR'],['QA','QAR'],['KW','KWD'],['BH','BHD'],['OM','OMR'],['EG','EGP'],['JO','JOD'],['MA','MAD'],['TN','TND'],['DZ','DZD'],['IQ','IQD'],['RO','RON'],['JP','JPY'],['CN','CNY'],['CA','CAD']];
   const TERRITORIES=[['AX','EUR'],['AS','USD'],['AI','XCD'],['AW','AWG'],['BM','BMD'],['BQ','USD'],['IO','USD'],['VG','USD'],['KY','KYD'],['CW','XCG'],['FK','FKP'],['FO','DKK'],['GF','EUR'],['PF','XPF'],['GI','GIP'],['GL','DKK'],['GP','EUR'],['GU','USD'],['HK','HKD'],['IM','GBP'],['JE','GBP'],['GG','GBP'],['MO','MOP'],['MQ','EUR'],['YT','EUR'],['MS','XCD'],['NC','XPF'],['NU','NZD'],['MP','USD'],['PN','NZD'],['PR','USD'],['RE','EUR'],['BL','EUR'],['SH','SHP'],['MF','EUR'],['PM','EUR'],['SX','XCG'],['TK','NZD'],['TC','USD'],['VI','USD'],['WF','XPF'],['EH','MAD'],['XK','EUR'],['CK','NZD'],['TW','TWD']];
   // Labels correspond to the site's language selector. Country and currency names come from Intl.DisplayNames.
   const words={
@@ -62,7 +63,7 @@
   }
   const validRate=(v)=>typeof v==='number'&&Number.isFinite(v)&&v>0;
   const cross=(rates,from,to)=>validRate(rates?.[from])&&validRate(rates?.[to])?rates[to]/rates[from]:null;
-  const validData=d=>d?.result==='success'&&d.base_code==='USD'&&validRate(d.rates?.USD)&&DEFAULT.every(c=>validRate(d.rates[c]))&&Number.isFinite(d.time_last_update_unix)&&Number.isFinite(d.time_next_update_unix);
+  const validData=d=>d?.result==='success'&&d.base_code==='USD'&&validRate(d.rates?.USD)&&BASE.every(c=>validRate(d.rates[c]))&&Number.isFinite(d.time_last_update_unix)&&Number.isFinite(d.time_next_update_unix);
   function flag(region){
     if(!region)return node('span','🌐','swfx-flag');
     const wrap=node('span',undefined,'swfx-flag'),img=node('img');img.alt='';img.loading='lazy';img.src='https://flagcdn.com/w40/'+region.toLowerCase()+'.png';img.onerror=()=>{wrap.textContent=/^[A-Z]{2}$/.test(region)?[...region].map(c=>String.fromCodePoint(127397+c.charCodeAt(0))).join(''):'🌐';};wrap.append(img);return wrap;
@@ -88,12 +89,12 @@
     #sun-world-rates .swfx-results span:last-child{min-width:0;overflow-wrap:anywhere}
     #sun-world-rates .swfx-flag{display:inline-flex;width:22px;flex:0 0 22px;align-items:center;justify-content:center;font-size:15px}
     #sun-world-rates .swfx-flag img{width:21px;height:15px;object-fit:contain}
-    #sun-world-rates .swfx-tablewrap{overflow:auto;max-height:480px;background:#0c131d;border:1px solid #303b49;border-radius:8px;overscroll-behavior-inline:contain}
-    #sun-world-rates table{width:100%;border-collapse:separate;border-spacing:0;font-size:clamp(11px,1.6vw,13px);font-variant-numeric:tabular-nums;color:#e6e9ed;text-align:right;margin:0;min-width:440px;table-layout:auto}
-    #sun-world-rates th,#sun-world-rates td{padding:8px 7px;border-bottom:1px solid #303b49;border-inline-end:1px solid #24313d;white-space:nowrap}
+    #sun-world-rates .swfx-tablewrap{overflow:auto;max-width:100%;min-width:0;max-height:480px;background:#0c131d;border:1px solid #303b49;border-radius:8px;overscroll-behavior-inline:contain}
+    #sun-world-rates table{width:100%;border-collapse:separate;border-spacing:0;font-size:clamp(11px,1.6vw,13px);font-variant-numeric:tabular-nums;color:#e6e9ed;text-align:right;margin:0;min-width:100%;width:max-content;table-layout:auto}
+    #sun-world-rates th,#sun-world-rates td{padding:8px 9px;min-width:84px;border-bottom:1px solid #303b49;border-inline-end:1px solid #24313d;white-space:nowrap}
     #sun-world-rates thead th{color:#f2cf89;background:#17212d;position:sticky;top:0;z-index:2;text-align:center}
     #sun-world-rates tbody th{position:sticky;inset-inline-start:0;text-align:start;background:#17212d;z-index:1;color:#f2cf89;font-weight:600}
-    #sun-world-rates thead th:first-child{inset-inline-start:0;z-index:3;text-align:start;max-width:125px;white-space:normal;font-size:11px}
+    #sun-world-rates thead th:first-child{min-width:105px;inset-inline-start:0;z-index:3;text-align:start;max-width:125px;white-space:normal;font-size:11px}
     #sun-world-rates tr:last-child>*{border-bottom:0}
     #sun-world-rates .swfx-header,#sun-world-rates .swfx-rowlabel{display:flex;gap:4px;align-items:center;white-space:nowrap}
     #sun-world-rates .swfx-header{justify-content:center}
@@ -103,7 +104,7 @@
     #sun-world-rates .swfx-remove{padding:0 4px;min-height:20px;font-size:12px;line-height:20px}
     #sun-world-rates .swfx-status{font-size:11px;opacity:.9;line-height:1.4;flex:1;text-align:end}
     #sun-world-rates .swfx-status[data-stale=true]{color:#f2cf89;opacity:1}
-    @media(max-width:480px){#sun-world-rates{padding:8px}#sun-world-rates .swfx-tablewrap{max-height:420px}#sun-world-rates th,#sun-world-rates td{padding:7px 5px}}
+    @media(max-width:480px){#sun-world-rates{padding:8px}#sun-world-rates .swfx-tablewrap{max-height:420px}#sun-world-rates th,#sun-world-rates td{padding:7px 6px;min-width:75px}#sun-world-rates thead th:first-child{min-width:98px}#sun-world-rates .swfx-searchwrap{flex-basis:100%}#sun-world-rates button{min-height:34px}}
     `;
     document.head.append(style);
   }
