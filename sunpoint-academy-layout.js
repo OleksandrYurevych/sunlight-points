@@ -170,7 +170,7 @@ function hero(){
  if(!section||!title||!intro)return;
  let head=section.querySelector('.spa-hero');
  if(!head){
-  head=el('div','spa-hero');const text=el('div','spa-hero-copy'),brand=el('span','spa-hero-brand','☀ Light of the Sun'),h=el('h2','spa-hero-title','SunPoint Academy'),p=el('p','spa-hero-description');
+  head=el('div','spa-hero');const text=el('div','spa-hero-copy'),brand=el('span','spa-hero-brand','☀ Light of the Sun'),h=el('h2','spa-hero-title','Sun Finance Academy'),p=el('p','spa-hero-description');
   text.append(brand,h,p);
   const art=document.createElementNS('http://www.w3.org/2000/svg','svg');
   art.setAttribute('viewBox','0 0 340 220');art.setAttribute('class','spa-hero-art');art.setAttribute('aria-hidden','true');art.setAttribute('focusable','false');
