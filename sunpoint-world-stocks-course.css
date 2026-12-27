@@ -1,0 +1,15 @@
+/* World Stocks: fifth academy path. Shared lesson styles remain consistent. */
+#academySection .sl-academy-grid:has(>#sl-world-stocks-track){grid-template-columns:repeat(5,minmax(0,1fr));}
+#academySection #sl-world-stocks-track{--spa-card-accent:#8fe4cf;--spa-card-rgb:100,210,177;--spa-card-symbol:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' fill='none' stroke='%238FE4CF' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 27h24M6 23V12h6v11m4 0V7h5v16m4 0V3h4v20M5 7l7-3 5 2 11-4'/%3E%3C/svg%3E");border-color:#536d70}
+#academySection #sl-world-stocks-track .dt-practical-badge{align-self:flex-start;border-radius:999px;padding:5px 9px;background:#173a34;color:#acf5da;font-size:11px;font-weight:750;border:1px solid #527f75}
+#academySection #sl-world-stocks-track .sl-academy-actions{grid-template-columns:minmax(0,1fr);margin-top:auto}
+#academySection #sl-world-stocks-track .dt-card-risk{color:#dfc48e;font-size:12px}
+#academySection #sl-world-stocks-track .dt-meter{accent-color:#6fd3af}
+#academySection #sl-world-stocks-track .sl-academy-share-row button{flex:1}
+#academySection #sl-world-stocks-track .sl-academy-share-row button:last-of-type{flex:0 0 44px}
+#academySection #sl-world-stocks-course .dt-theory{border-inline-start-color:#b58cef}
+#academySection #sl-world-stocks-course .dt-practice{border-inline-start-color:#e8c775}
+#academySection #sl-world-stocks-course .dt-check{border-inline-start-color:#82d9b0}
+@media(max-width:1450px){#academySection .sl-academy-grid:has(>#sl-world-stocks-track){grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:1000px){#academySection .sl-academy-grid:has(>#sl-world-stocks-track){grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:540px){#academySection .sl-academy-grid:has(>#sl-world-stocks-track){grid-template-columns:minmax(0,1fr)}}
