@@ -801,6 +801,710 @@
     "Revenue": [
       "Hasılat",
       "Hasılat, ilgili giderler öncesinde olağan faaliyetlerden elde edilen gelirdir. On ürünü 20'şerden satmak 200 hasılat yaratır, 200 kâr değil."
+    ],
+    "Cost of goods sold (COGS)": [
+      "Satılan malın maliyeti (COGS)",
+      "COGS, gerçekten satılan malın muhasebeleştirilen maliyetidir. Maliyeti 12 olan ürün 20'ye satıldığında diğer işletme giderlerinden önce COGS 12'dir."
+    ],
+    "Gross margin": [
+      "Brüt kâr marjı",
+      "Brüt marj, brüt kârın hasılat içindeki payıdır. 100 hasılat ve 60 COGS, %40 brüt marj verir; diğer maliyetler de karşılanmalıdır."
+    ],
+    "Net margin": [
+      "Net kâr marjı",
+      "Net marj, net kârı hasılatla ilişkilendirir. 100 hasılatta 15 net kâr varsa net sonuca dahil giderlerden sonra marj %15'tir."
+    ],
+    "EBITDA": [
+      "FAVÖK (EBITDA)",
+      "FAVÖK, belirli hesaplama kapsamında faiz, vergi ve amortisman öncesi kazançları ölçer. Serbest nakit akışı değildir; önemli sermaye harcamalarını dışarıda bırakabilir."
+    ],
+    "CAPEX": [
+      "Sermaye harcaması (CAPEX)",
+      "CAPEX, uzun ömürlü varlıkların alınması veya iyileştirilmesi için harcamadır. 1.000'e ekipman almak nakdi şimdi tüketir, muhasebe gideri ise yıllara yayılabilir."
+    ],
+    "OPEX": [
+      "Faaliyet gideri (OPEX)",
+      "OPEX, kira veya maaş gibi devam eden faaliyet giderlerini kapsar. 200 aylık kira genellikle ekipman alımından farklı olarak faaliyet gideridir."
+    ],
+    "Depreciation expense": [
+      "Amortisman gideri",
+      "Amortisman, varlığın amortismana tabi maliyetini faydalı ömrüne yayar. Beş yıl ömürlü, kalıntı değeri sıfır olan 1.000'lik ekipmanın doğrusal yıllık gideri 200'dür."
+    ],
+    "Working capital": [
+      "Net işletme sermayesi",
+      "Net işletme sermayesi, dönen varlıklar eksi kısa vadeli yükümlülüklerdir. 500 dönen varlık ve 300 kısa vadeli yükümlülük 200 verir; nakitle aynı değildir."
+    ],
+    "Break-even point": [
+      "Başabaş noktası",
+      "Başabaş noktası, hasılatın maliyetleri karşıladığı satış düzeyidir. Basit modelde 100 sabit maliyet ve birim başına 5 katkı için 20 birim gerekir."
+    ],
+    "Accounts receivable": [
+      "Ticari alacaklar",
+      "Alacaklar, müşterilerin veya diğer tarafların işletmeye borçlu olduğu tutarlardır. Faturalanan ancak ödenmemiş 100 satış, alınan nakit değil alacak oluşturur."
+    ],
+    "Accounts payable": [
+      "Ticari borçlar",
+      "Borçlar, işletmenin tedarikçilere veya diğer taraflara borçlu olduğu tutarlardır. Ödenmemiş 80'lik tedarikçi faturası ödenene dek yükümlülüktür."
+    ],
+    "Free cash flow": [
+      "Serbest nakit akışı",
+      "Yaygın bir ölçü, faaliyet nakit akışından sermaye harcamalarını çıkarır. Faaliyet nakit akışı 200 eksi 70 CAPEX, bu tanıma göre 130 verir."
+    ],
+    "Correlation": [
+      "Korelasyon",
+      "Korelasyon, −1 ile +1 ölçeğinde doğrusal birlikte hareketi ölçer. +1'e yakın değer örneklemde benzer hareketi gösterir; nedensellik veya gelecekteki kesinlik değildir."
+    ],
+    "Sharpe ratio": [
+      "Sharpe oranı",
+      "Sharpe oranı, tutarlı dönemlerde ortalama fazla getiriyi standart sapmasına oranlar. Uyumlu yıllık değerlerle %6 fazla getiri ve %12 oynaklık 0,5 verir."
+    ],
+    "Beta": [
+      "Beta",
+      "Beta, varlık getirilerinin referans getirilere duyarlılığını tahmin eder. 1,2 beta, uyarlanmış modelde daha güçlü ortalama birlikte hareketi gösterir; garanti edilen fiyat tepkisi değildir."
+    ],
+    "Rebalancing": [
+      "Yeniden dengeleme",
+      "Yeniden dengeleme varlık ağırlıklarını seçilen dağılıma yaklaştırır. 50/50 portföy 60/40 olursa işlemler veya yeni katkılar, olası maliyet ve vergilerle ağırlıkları geri getirebilir."
+    ],
+    "Hedging": [
+      "Riskten korunma (hedging)",
+      "Hedging, belirli riski azaltmak için başka pozisyon veya sözleşme kullanır. Döviz borcu olan işletme gelecekteki kuru sabitleyebilir; korunmanın da maliyetleri ve sınırları vardır."
+    ],
+    "Counterparty risk": [
+      "Karşı taraf riski",
+      "Karşı taraf riski, diğer tarafın yükümlülüklerini yerine getirmeme olasılığıdır. Ödeme borçlusu ödeyemezse kârlı sözleşme bile zarar oluşturabilir."
+    ],
+    "Opportunity cost": [
+      "Fırsat maliyeti",
+      "Fırsat maliyeti, vazgeçilen en iyi alternatifin değeridir. Boş bir saati bir işe ayırmak, o saatin en iyi diğer kullanımının faydasından vazgeçmek demektir."
+    ],
+    "Dollar-cost averaging (DCA)": [
+      "Düzenli tutarla alım (DCA)",
+      "DCA, eşit parasal tutarlarla belirli aralıklarla almayı ifade eder. 10 ve 20 fiyatlarında 100'er harcamak toplam 15 birimi 13,33 ortalama maliyetle alır; zararları ortadan kaldırmaz."
+    ],
+    "Arbitrage": [
+      "Arbitraj",
+      "Arbitraj, eşdeğer maruziyetlerdeki tutarsız fiyatlardan kazanç arar. 2 fiyat farkı, ücretler, transfer gecikmeleri ve gerçekleşme riski nedeniyle kaybolabilir."
+    ],
+    "Settlement": [
+      "Takas ve ödeme (settlement)",
+      "Takas, işlem sonrasında varlık değişimi ve ödemenin tamamlanmasıdır. Piyasa kurallarına göre gerçekleşen işlem nihai teslimden önce olabilir."
+    ],
+    "Time in force": [
+      "Emir geçerlilik süresi",
+      "Emir geçerliliği emrin ne zaman sona ereceğini veya iptal edileceğini belirtir. Günlük emir, gerçekleşmezse tipik olarak platform seansının sonunda sona erer."
+    ],
+    "Open interest": [
+      "Açık pozisyon sayısı (open interest)",
+      "Open interest, gün içindeki tüm işlemleri değil henüz kapanmamış türev sözleşmelerini sayar. Yeni eşleşmiş sözleşme açmak bir artırır, kapatmak bir azaltır."
+    ],
+    "VWAP": [
+      "Hacim ağırlıklı ortalama fiyat (VWAP)",
+      "VWAP, bir dönemdeki gerçekleşen fiyatları hacimle ağırlıklandırır. 5'ten 10 birim ve 8'den 20 birim, basit ortalama 6,5 değil (50+160)/30 = 7 verir."
+    ],
+    "Bollinger Bands": [
+      "Bollinger Bantları",
+      "Bantlar, hareketli ortalamanın üst ve altına standart sapmaya göre sınırlar yerleştirir. Geniş bantlar yakın dağılımın arttığını gösterir; banda dokunmak garanti dönüş değildir."
+    ],
+    "Average true range (ATR)": [
+      "Ortalama gerçek aralık (ATR)",
+      "ATR, önceki kapanıştan olan boşlukları da içeren gerçek aralıkları düzleştirir. Yüksek ATR, gelecek hareket yönünü değil yakın fiyat aralığının büyüdüğünü gösterir."
+    ],
+    "Price gap": [
+      "Fiyat boşluğu (gap)",
+      "Gap, gözlenen veride ara fiyatlarda işlem olmadan ardışık işlem aralıkları arasındaki sıçramadır. Önceki zirve 100 ve sonraki dip 105, yukarı yönlü boşluğu gösterir."
+    ],
+    "Breakout": [
+      "Kırılma (breakout)",
+      "Kırılma, fiyatın önceden gözlenen aralık veya seviyenin dışına çıkmasıdır. 100 direnç üstüne çıkmak kırılma olarak adlandırılabilir, ancak fiyat yine altına dönebilir."
+    ],
+    "Airdrop": [
+      "Token dağıtımı (airdrop)",
+      "Airdrop, proje kuralları kapsamında uygun adres veya kullanıcılara token dağıtır. Talep koşullara bağlı olabilir; istenmeyen talep bağlantıları dolandırıcılık olabilir."
+    ],
+    "Token unlock": [
+      "Token kilidinin açılması",
+      "Kilit açma, önceden kısıtlı tokenleri kullanım veya transfer için serbest bırakır. 100 birimin kilidini açmak mutlaka yeni birim üretmek veya hepsinin satılması değildir."
+    ],
+    "Wrapped token": [
+      "Sarmalanmış token (wrapped token)",
+      "Sarmalanmış token, köprü, saklayıcı veya protokol düzenlemesi altında başka varlığın temsilidir. Değeri mekanizmaya ve geri alma veya dayanağı sürdürme becerisine bağlıdır."
+    ],
+    "Governance token": [
+      "Yönetişim tokeni",
+      "Yönetişim tokeni, protokolde oy veya teklif hakkı verebilir. Mutlaka özsermayeyi, gelir hakkını ya da oylar yoğunlaşmışsa anlamlı kontrolü temsil etmez."
+    ],
+    "CBDC": [
+      "Merkez bankası dijital parası (CBDC)",
+      "CBDC, merkez bankası yükümlülüğü olarak ihraç edilen dijital paradır. Halka açık blokzincir kullanması gerekmez; özel stablecoinlerden farklıdır."
+    ],
+    "Nonce": [
+      "Nonce",
+      "Ethereum'da hesap nonce'u giden işlemleri sırasıyla sayar ve yeniden oynatmayı engellemeye yardım eder. Madencilikte nonce, geçerli hash aranırken değiştirilen değer olarak farklı rol oynar."
+    ],
+    "UTXO": [
+      "Harcanmamış işlem çıktısı (UTXO)",
+      "UTXO, sonraki işlemde girdi olarak kullanılan harcanmamış çıktıdır. 10 değerindeki çıktıyı harcamak, ücret düşüldükten sonra alıcı çıktısı ve para üstü oluşturabilir."
+    ],
+    "Rollup": [
+      "Rollup",
+      "Rollup, işlemleri L1 dışında yürütür veya birleştirir ve tasarımına göre veri veya taahhütleri yayınlar. Doğrulama ve çekim kuralları rollup türüne bağlıdır."
+    ],
+    "Zero-knowledge proof": [
+      "Sıfır bilgi ispatı",
+      "Sıfır bilgi ispatı, ifadenin ima ettiği dışında özel kanıt bilgisini açıklamadan bir iddiayı ispatlayabilir. Örneğin bir sırrı açıklamadan o sırrı bildiğini kanıtlayabilir."
+    ],
+    "Slashing": [
+      "Hisse kesintisi cezası (slashing)",
+      "Slashing, belirli doğrulayıcı ihlallerini protokol kurallarına göre hisseyi azaltarak cezalandırır. Her kesinti slashing tetiklemez; kesin cezalar ağa göre değişir."
+    ],
+    "Block explorer": [
+      "Blok gezgini",
+      "Blok gezgini, indekslenmiş halka açık kayıt bilgilerini gösterir. İşlem kimliği durumunu incelemeye yarar ancak gezginin kendisi mutabakat otoritesi değildir."
+    ],
+    "Overcollateralization": [
+      "Aşırı teminatlandırma",
+      "Teminat değerinin borçtan fazla olmasıdır. 100 borcu karşılayan 150 teminat, %150 teminat oranı verir; düşen fiyatlar yine tasfiyeye yol açabilir."
+    ],
+    "Loan-to-value (LTV)": [
+      "Kredi/değer oranı (LTV)",
+      "LTV, ödenmemiş borcu teminat değerine böler. 100 teminata 60 borç %60 verir; teminat 80'e düşerse LTV %75'e yükselir."
+    ],
+    "Flash loan": [
+      "Anlık kredi (flash loan)",
+      "Flash loan, aynı atomik işlem içinde geri ödenmesi gereken protokol kredisidir; aksi halde işlem kurallara göre geri alınır. Geleneksel uzun vadeli kredi değildir."
+    ],
+    "Liquid staking": [
+      "Likit staking",
+      "Likit staking, genellikle staking yapılan varlıklarla ilişkili hakkı temsil eden aktarılabilir token sağlar. Ek sözleşme, geri alma ve fiyat riskleri getirir."
+    ],
+    "Multisig": [
+      "Çoklu imza (multisig)",
+      "Çoklu imza, işlemi yetkilendirmek için belirli sayıda onay gerektirir. 3'te 2 kuralı üç yetkili imzacıdan ikisini gerektirir; çok fazla anahtarın kaybı erişimi engelleyebilir."
+    ],
+    "Proof of reserves": [
+      "Rezerv kanıtı",
+      "Rezerv kanıtı, belirli tarihte bazı varlıkları doğrulayabilir. Güvenilir borç ve kontrol bilgisi olmadan tek başına ödeme gücünü kanıtlamaz."
+    ],
+    "Ponzi scheme": [
+      "Ponzi düzeni",
+      "Ponzi, gerçek sürdürülebilir kazanç yerine yeni katılımcıların parasıyla sözde getiri öder. Gelen para vaat edilen ödemeleri karşılayamazsa çöker."
+    ],
+    "Wash trading": [
+      "Sahte işlem (wash trading)",
+      "Wash trading, nihai faydalanıcının gerçekten değişmediği yanıltıcı işlem faaliyeti yaratır. Bu nedenle bildirilen yüksek hacim gerçek talebi abartabilir; piyasa kurallarını ihlal edebilir."
+    ],
+    "Earnings per share (EPS)": [
+      "Hisse başına kâr (EPS)",
+      "EPS, normal hissedarlara ait kazancı ağırlıklı ortalama hisse sayısıyla ilişkilendirir. 100 hisse üzerinden 200 kazanç, 2 temel EPS verir."
+    ],
+    "Price-to-earnings (P/E)": [
+      "Fiyat/kazanç oranı (F/K)",
+      "F/K, hisse fiyatını hisse başına kazanca böler. 60 fiyat ve 3 yıllık EPS, 20 anlamına gelir; garanti geri ödeme süresi değildir."
+    ],
+    "Price-to-book (P/B)": [
+      "Piyasa değeri/defter değeri (PD/DD)",
+      "Bu oran piyasa özsermaye değerini muhasebe özsermayesiyle karşılaştırır. 200 piyasa değeri ve 100 defter özsermayesi 2 verir; muhasebe ve ekonomik değerler farklı olabilir."
+    ],
+    "Price-to-sales (P/S)": [
+      "Fiyat/satış oranı (F/S)",
+      "F/S, piyasa değerini yıllık hasılata böler. 300 değer ve 150 hasılat 2 verir; satışlar tek başına kârlılığı göstermez."
+    ],
+    "Enterprise value (EV)": [
+      "Firma değeri (EV)",
+      "Basit EV, piyasa özsermayesi ve borcu toplar, nakdi çıkarır. 500 özsermaye, 100 borç ve 50 nakitle EV 550'dir; ayrıntılı tanımlar başka hakları içerir."
+    ],
+    "EV/EBITDA": [
+      "Firma değeri/FAVÖK (EV/EBITDA)",
+      "Bu çarpan firma değerini FAVÖK ile karşılaştırır. 600 EV ve 100 FAVÖK, 6 verir; sermaye harcamaları ve borç farkları önemlidir."
+    ],
+    "Return on equity (ROE)": [
+      "Özkaynak kârlılığı (ROE)",
+      "ROE, net kârı ortalama özkaynakla karşılaştırır. 100 ortalama özkaynakta 20 kâr %20 verir; borçlanma oranı etkileyebilir."
+    ],
+    "Return on assets (ROA)": [
+      "Aktif kârlılığı (ROA)",
+      "Yaygın ROA hesabı net kârı ortalama varlıklara böler. 200 varlıkta 10 kâr %5 verir; hesap kuralları değişebilir."
+    ],
+    "Current ratio": [
+      "Cari oran",
+      "Dönen varlıkların kısa vadeli yükümlülüklere bölünmesi bilançonun kısa vadeli karşılamasını ölçer. 150 varlık ve 100 borç, 1,5 verir; faturaların zamanında ödeneceğinin kanıtı değildir."
+    ],
+    "Quick ratio": [
+      "Asit-test oranı",
+      "Kolay paraya çevrilebilen dönen varlıkları kısa vadeli borçlarla karşılaştırır, genellikle stokları hariç tutar. 80 hızlı varlık ve 100 borç 0,8 verir."
+    ],
+    "Debt-to-equity": [
+      "Borç/özkaynak oranı",
+      "Belirlenmiş borcu özkaynağa böler. 75 borç ve 50 özkaynak 1,5 verir; borç tanımları değişir ve negatif özkaynak yorumu zorlaştırır."
+    ],
+    "Interest coverage": [
+      "Faiz karşılama oranı",
+      "Yaygın ölçü, faiz ve vergi öncesi faaliyet kârını faiz giderine böler. 80 FVÖK ve 20 faiz, 4 kat karşılama verir."
+    ],
+    "Discounted cash flow (DCF)": [
+      "İndirgenmiş nakit akışı (DCF)",
+      "DCF, gelecekteki nakit akışları ve iskonto oranlarından bugünkü değeri tahmin eder. %10 iskonto ile bir yıl sonra 110 almak bugün 100 değerindedir; tahminler belirsizdir."
+    ],
+    "Net present value (NPV)": [
+      "Net bugünkü değer (NBD)",
+      "NBD, girişlerin bugünkü değerinden çıkışların bugünkü değerini çıkarır. 100 maliyetli ve 120 indirgenmiş tahsilatlı yatırım, varsayımları altında 20 NBD verir."
+    ],
+    "Internal rate of return (IRR)": [
+      "İç kârlılık oranı (IRR)",
+      "IRR, NBD'yi sıfır yapan iskonto oranıdır. Şimdi 100 ödeyip bir yıl sonra 115 almak %15 IRR verir; karmaşık akışların birden çok çözümü olabilir."
+    ],
+    "Payback period": [
+      "Geri ödeme süresi",
+      "Basit geri ödeme süresi, kümülatif net tahsilatın başlangıç maliyetini ne zaman karşılayacağını tahmin eder. 120 harcayıp yılda 30 almak iskonto ve sonraki akışlar hariç dört yıl verir."
+    ],
+    "Book value": [
+      "Defter değeri",
+      "Defter değeri muhasebe kurallarına göre kayıtlı tutardır. 500'e alınan, birikmiş amortismanı 200 olan ekipmanın kayıtlı değeri diğer düzeltmelerden önce 300'dür."
+    ],
+    "Goodwill": [
+      "Şerefiye (goodwill)",
+      "Şerefiye, işletme satın alımında bedelin muhasebe kurallarına göre tanımlanabilir net varlıkları aşmasıyla oluşabilir. Daha sonra değer düşüklüğüne uğrayabilir; nakit değildir."
+    ],
+    "Tax base": [
+      "Vergi matrahı",
+      "Vergi matrahı, vergi hesabının uygulandığı tutar veya değerdir. Matrah 500 ve sabit oran %10 ise düzeltmelerden önce vergi 50'dir."
+    ],
+    "Marginal tax rate": [
+      "Marjinal vergi oranı",
+      "Marjinal oran, vergilendirilebilir gelirin ek kısmına uygulanır. %20 marjinal oran, tüm gelirin %20 ile vergilendiği anlamına gelmez."
+    ],
+    "Effective tax rate": [
+      "Efektif vergi oranı",
+      "Efektif oran, toplam vergiyi seçilen gelir matrahına oranlar. 1.000 gelir üzerinden 150 vergi, üst marjinal oran daha yüksek olsa bile %15'e karşılık gelir."
+    ],
+    "Progressive tax": [
+      "Artan oranlı vergi",
+      "Artan oranlı vergi, matrahın daha yüksek bölümlerine daha yüksek oran uygular. Varsayımsal sistemde ilk 100'e %10, ikinci 100'e %20 toplam 30 vergi doğurur."
+    ],
+    "Tax deduction": [
+      "Vergi indirimi",
+      "İndirim, izin verildiğinde genelde vergi matrahını düşürür. 500 matrahtan uygun 100 indirim çıkarılınca 400 kalır; uygunluk hukuk düzenine bağlıdır."
+    ],
+    "Tax credit": [
+      "Vergi kredisi",
+      "Bazı sistemlerde vergi kredisi hesaplanan vergiyi doğrudan düşürür. 80 vergiden uygun 20 kredi çıkarılması, yerel kurallar kapsamında 60 bırakır."
+    ],
+    "VAT": [
+      "Katma değer vergisi (KDV)",
+      "KDV, genellikle üretim ve dağıtım aşamalarında uygun girdi vergisi mahsuplarıyla tahsil edilen tüketim vergisidir. Varsayımsal %20 oranla 100 net fiyat 120 olur."
+    ],
+    "Capital gain": [
+      "Sermaye kazancı",
+      "Sermaye kazancı, bir varlığın maliyet temeline göre gerçekleşen veya ölçülen değer artışıdır. 100'e alıp 130'a satmak düzeltmeler öncesi 30 kazanç verir; vergi kuralları değişir."
+    ],
+    "Withholding tax": [
+      "Stopaj",
+      "Stopaj, ödeme yapanın vergi için tutar kesip gerektiği şekilde aktarmasıdır. 100 brüt ödemeden 10 kesilince 90 alınır; nihai vergi borcu farklı olabilir."
+    ],
+    "Tax residency": [
+      "Vergi mükellefiyetinde ikamet",
+      "Vergi ikameti, geçerli kanun ve anlaşmalara göre kişinin veya kuruluşun vergi statüsünü belirler. Vatandaşlık tek başına her zaman belirlemez; fiziksel bulunma ve diğer bağlar önemli olabilir."
+    ],
+    "Insurance premium": [
+      "Sigorta primi",
+      "Prim, sigorta koruması için ödenen bedeldir. Oran sabit kalırsa ayda 20 ödemek yılda 240 tutar; koruma poliçe koşullarına bağlıdır."
+    ],
+    "Insurance deductible": [
+      "Sigorta muafiyeti",
+      "Muafiyet, uygun tazminattan önce sigortalının üstlendiği tutardır. Kapsanan zarar 500 ve muafiyet 100 ise basit poliçe 400 ödeyebilir."
+    ],
+    "Coverage limit": [
+      "Teminat limiti",
+      "Teminat limiti, poliçe koşullarındaki belirli zararlar için ödemeyi sınırlar. 1.500 kapsam dahilindeki zarara 1.000 limit, en az 500'ü ödenmemiş bırakabilir."
+    ],
+    "Insurance exclusion": [
+      "Sigorta istisnası",
+      "İstisna, poliçenin karşılamadığı koşulları veya kayıpları belirtir. Sel istisnası, başka su hasarları kapsansa bile sel zararını karşılıksız bırakabilir."
+    ],
+    "Insurance claim": [
+      "Sigorta tazminat talebi",
+      "Talep, kapsanan olaydan sonra poliçe kapsamındaki menfaatin istenmesidir. Talepte bulunmak değerlendirmeyi başlatır; onayı garanti etmez."
+    ],
+    "Underwriting": [
+      "Risk değerlendirmesi (underwriting)",
+      "Underwriting, riski inceler ve sigorta veya finansmanın sunulup sunulmayacağını, hangi şartlarla sunulacağını belirler. İnceleme farklı prim, limit veya redde yol açabilir."
+    ],
+    "Reinsurance": [
+      "Reasürans",
+      "Reasürans, sigortacının riskinin bir bölümünü sözleşmeyle başka sigortacıya aktarır. Büyük kayıpları dağıtabilir ancak reasüröre maruziyet ekler."
+    ],
+    "Debit card": [
+      "Banka kartı",
+      "Banka kartı, genelde kredi kartı borcu yaratmak yerine bağlı hesaptaki fonları kullanır. Hesap kesin borçlandırılmadan önce ödeme onaylanabilir."
+    ],
+    "Credit card": [
+      "Kredi kartı",
+      "Kredi kartı, kararlaştırılan limit içinde ödemeler için borçlanmaya izin verir. 50'lik alışveriş borcu 50 artırabilir; faiz geri ödeme ve sözleşmeye bağlıdır."
+    ],
+    "Payment authorization": [
+      "Ödeme yetkilendirmesi",
+      "Yetkilendirme, ödemenin kabul edilip edilemeyeceğini kontrol eder ve geçici bloke koyabilir. Satıcıya paranın nihai aktarımı olmak zorunda değildir."
+    ],
+    "Clearing": [
+      "Takas (clearing)",
+      "Takas, nihai ödeme öncesinde yükümlülükleri hesaplayıp uzlaştırır. İki katılımcı birbirine 100 ve 70 borçluysa uygun netleştirme 30 ödeme yükümlülüğü bırakabilir."
+    ],
+    "Chargeback": [
+      "Ters ibraz (chargeback)",
+      "Ters ibraz, ağ kurallarına göre itiraz sürecinde kart ödemesini geri alır. Satıcının gönüllü iadesinden farklıdır ve her itirazda garanti değildir."
+    ],
+    "Refund": [
+      "Para iadesi",
+      "İade, önceki ödemenin tümünü veya bir kısmını geri verir. 50 alışverişten 20 iade edilirse diğer ücretler hariç net ödeme 30 kalır."
+    ],
+    "IBAN": [
+      "IBAN",
+      "IBAN, katılımcı bankacılık sistemlerinde standartlaştırılmış hesap tanımlayıcısıdır. Hesabı tanımlar, şifreyi değil; transferden önce alıcı bilgilerini doğrulayın."
+    ],
+    "SWIFT": [
+      "SWIFT",
+      "SWIFT, finans kuruluşları arasında standart güvenli mesajlaşma sağlar. Mesajlar ödeme talimatlarını taşır; gerçek transfer ilgili hesap veya sistemlerle tamamlanır."
+    ],
+    "SEPA": [
+      "SEPA",
+      "SEPA, katılımcı ülkeler ve kurumlar arasında bazı avro ödemelerini uyumlaştırır. Her uluslararası transfer SEPA değildir; uygunluk sisteme bağlıdır."
+    ],
+    "Remittance": [
+      "Para havalesi",
+      "Havale genellikle başka bir kişiye, sıklıkla yurt dışına para gönderilmesidir. 100 gönderirken 3 ücret, ücretin alınış biçimine göre gönderene 103'e mal olabilir."
+    ],
+    "Payment gateway": [
+      "Ödeme ağ geçidi",
+      "Ağ geçidi satıcı ve ödeme hizmetleri arasında ödeme bilgilerini yönlendirir. İşlem talebi gönderilmesine yardım eder ancak fonları tutan kurum olmak zorunda değildir."
+    ],
+    "Acquiring": [
+      "Üye işyeri edinimi (acquiring)",
+      "Acquiring, işyerinin kart ödemelerini kabul etmesi ve ilgili işlem süreci için sunulan hizmettir. Mağaza takas sonrası sözleşme ücretleri düşülmüş satış hasılatını alabilir."
+    ],
+    "Escrow": [
+      "Emanet hesabı (escrow)",
+      "Escrow, kararlaştırılan serbest bırakma şartları karşılanana dek para veya varlıkları tutar. Aracı belgeli teslim sonrası ödemeyi verebilir; koşullar ve riskler değişir."
+    ],
+    "Payment reconciliation": [
+      "Ödeme mutabakatı",
+      "Mutabakat, ödeme kayıtlarını ekstre ve faturalarla karşılaştırır. Kayıtlar 100 gösterirken banka 97 yatırırsa fark, ücret veya incelenmesi gereken hata olabilir."
+    ],
+    "Fixed expenses": [
+      "Sabit giderler",
+      "Sabit giderler belirli dönemde veya faaliyet aralığında görece değişmez. Gıda harcaması değişse de aylık 400 kira sabit olabilir."
+    ],
+    "Variable expenses": [
+      "Değişken giderler",
+      "Değişken giderler faaliyet veya tüketimle değişir. Yolculuk başına 2 ödemek, on yolculukta 20, yirmide 40 ulaşım gideri yaratır."
+    ],
+    "Disposable income": [
+      "Harcanabilir gelir",
+      "Harcanabilir gelir, kullanılan tanıma göre geçerli doğrudan vergi ve benzer kesintiler sonrası kalan gelirdir. 1.000 gelirden 150 çıkarılınca harcamak veya biriktirmek için 850 kalır."
+    ],
+    "Savings rate": [
+      "Tasarruf oranı",
+      "Tasarruf oranı birikimleri belirli gelir ölçüsüne oranlar. 500 harcanabilir gelirin 100'ünü biriktirmek %20 oran verir."
+    ],
+    "Sinking fund": [
+      "Gelecekteki gider fonu",
+      "Bilinen gelecekteki gider için para ayıran fondur. On iki ay sonra planlanan 240'lık fatura ayda 20 biriktirerek karşılanabilir."
+    ],
+    "Cash reserve": [
+      "Nakit rezervi",
+      "Nakit rezervi belirsiz ihtiyaçlara karşı elde tutulan, kolayca erişilebilir fonlardır. Maaş ödemesi aksaklıkları için 300 tutan işletme yatırım yapmak zorunda olmadan rezerv tutar."
+    ],
+    "Debt consolidation": [
+      "Borç birleştirme",
+      "Borç birleştirme, birkaç borcu tek finansman düzenlemesinde toplar. Daha az ödeme yönetimi kolaylaştırabilir ancak yeni toplam maliyet daha yüksek olabilir."
+    ],
+    "Loan term": [
+      "Kredi vadesi",
+      "Kredi vadesi geri ödeme için anlaşılan süredir. Diğer koşullar benzerken daha uzun vade her taksiti azaltabilir ancak toplam faizi artırabilir."
+    ],
+    "Installment": [
+      "Taksit",
+      "Taksit, yükümlülük için planlanan kısmi ödemedir. Ek ücret yoksa altı adet 50 taksit, 300'ü karşılar."
+    ],
+    "Arrears": [
+      "Gecikmiş borç",
+      "Gecikmiş borç, gerekli tarihten sonra vadesi geçmiş ancak ödenmemiş tutardır. 40 ödemenin kaçırılması 40 artı geçerli masraflar kadar gecikmiş borç yaratabilir."
+    ],
+    "Debt service": [
+      "Borç servisi",
+      "Borç servisi, dönemde ödenecek anapara ve faizdir. Ayda 80 anapara ve 20 faiz ödemek diğer ücretlerden önce 100 borç servisi yaratır."
+    ],
+    "Unemployment rate": [
+      "İşsizlik oranı",
+      "İşsizlik oranı, istatistiksel tanıma göre işsizlerin işgücündeki payıdır. 5 işsiz ve 95 çalışanla oran %5'tir, toplam nüfusun %5'i değil."
+    ],
+    "Productivity": [
+      "Verimlilik",
+      "Verimlilik, üretimi çalışma saati gibi girdiye oranlar. On saatte 60 birim üretmek satış fiyatından bağımsız olarak saatte altı birim verir."
+    ],
+    "Business cycle": [
+      "İş döngüsü",
+      "İş döngüsü, ekonomik faaliyetin genişleme ve daralma dönemleri arasındaki değişimi anlatır. Aşamalar sabit takvim veya öngörülebilir süre izlemez."
+    ],
+    "Money supply": [
+      "Para arzı",
+      "Para arzı, tanımlı parasal büyüklüklerle para benzeri bakiyeleri ölçer. Nakit ve uygun banka mevduatı dahil olabilir; farklı büyüklükler farklı araçları kapsar."
+    ],
+    "Quantitative tightening (QT)": [
+      "Niceliksel sıkılaşma (QT)",
+      "QT, örneğin vadesi dolan menkul kıymetleri tamamen yeniden yatırmayarak merkez bankasının varlıklarını azaltır. Likidite ve faiz etkileri koşullara bağlıdır."
+    ],
+    "Yield curve": [
+      "Getiri eğrisi",
+      "Getiri eğrisi, benzer borcun farklı vadelerdeki getirisini karşılaştırır. Bir yıllık %3 ve on yıllık %4 getiri bu noktalarda yukarı eğimi gösterir."
+    ],
+    "Primary market": [
+      "Birincil piyasa",
+      "Birincil piyasa yeni ihraç edilen menkul kıymetleri yatırımcılara satar. Yeni hisse ihraç eden şirket hasılat alabilir; sonraki satış ayrı işlemdir."
+    ],
+    "Secondary market": [
+      "İkincil piyasa",
+      "İkincil piyasa, önceden ihraç edilen menkul kıymetlerin sahipler arasında işlem görmesidir. Başka yatırımcıdan mevcut hisse almak genellikle ihraççıyı doğrudan finanse etmez."
+    ],
+    "Issuer": [
+      "İhraççı",
+      "İhraççı, geçerli kurallar uyarınca menkul kıymet veya araç oluşturur. Tahvil ihraç eden şirket tahvil sahiplerine karşı sözleşmesel yükümlülük üstlenir."
+    ],
+    "Broker": [
+      "Aracı kurum (broker)",
+      "Aracı, hizmet şartları kapsamında müşteri işlemlerine aracılık eder. Komisyon veya başka karşılıklar alabilir; işlem gerçekleştirme ve saklama düzenleri değişir."
+    ],
+    "Benchmark index": [
+      "Referans endeksi",
+      "Referans endeksi, tanımlı sepeti veya piyasa bölümünü izler. Uygun referans %8 getirirken %6 getiren portföy iki yüzde puan geride kalmıştır."
+    ],
+    "Treasury bill": [
+      "Hazine bonosu",
+      "Hazine bonosu, genellikle nominal değerin altında satılan kısa vadeli devlet borçlanma aracıdır. 98'den alıp vadede 100 almak maliyetler öncesinde 2 kazandırır."
+    ],
+    "Convertible bond": [
+      "Dönüştürülebilir tahvil",
+      "Dönüştürülebilir tahvil, koşulları kapsamında belirtilen hisselere dönüştürülebilir. Değeri, borcun geri ödenmesi ihtimaline ve dönüşüm haklarına bağlıdır."
+    ],
+    "Forward contract": [
+      "Vadeli alım-satım sözleşmesi (forward)",
+      "Forward, gelecekteki tarihte işlem veya takas için bugünden anlaşmadır. Borsadaki standart vadeli sözleşmelerden farklı olarak çoğunlukla bireysel görüşülür ve karşı taraf riski yaratır."
+    ],
+    "Swap contract": [
+      "Takas sözleşmesi (swap)",
+      "Swap, taraflar arasında kararlaştırılan nakit akışlarını veya maruziyetleri değiştirir. Faiz swapı sözleşme çerçevesinde sabit faiz ödemelerini değişken faiz ödemeleriyle değiştirebilir."
+    ],
+    "Option premium": [
+      "Opsiyon primi",
+      "Prim, opsiyon için ödenen fiyattır. Vadede 5 içsel değeri olan call için birim başına 3 ödemek ücretlerden önce birim başına 2 net getiri sağlar."
+    ],
+    "Gross profit": [
+      "Brüt kâr",
+      "Brüt kâr, hasılattan ilgili satış maliyetinin çıkarılmasıdır. 250 hasılat ve 150 satış maliyeti, diğer giderlerden önce 100 brüt kâr verir."
+    ],
+    "Operating profit": [
+      "Faaliyet kârı",
+      "Faaliyet kârı, geçerli muhasebe sunumuna göre faaliyet sonuçlarını ölçer. Basit örnekte 100 brüt kârdan 60 faaliyet gideri çıkarılınca 40 kalır."
+    ],
+    "Retained earnings": [
+      "Dağıtılmamış kârlar",
+      "Dağıtılmamış kârlar, muhasebeleştirilmiş kârlardan dağıtım ve ilgili düzeltmelerin çıkarılmasıyla birikir. 50 kâr ve 20 temettü, başka değişiklikler öncesinde dağıtılmamış kârı 30 artırır."
+    ],
+    "Inventory": [
+      "Stok",
+      "Stok, satış veya üretim için tutulan mal ve malzemeleri içerir. 5'ten on ürün almak, diğer uygun maliyetler veya değer düşüşleri öncesinde 50 stok maliyeti oluşturur."
+    ],
+    "Accrual accounting": [
+      "Tahakkuk esaslı muhasebe",
+      "Tahakkuk muhasebesi ekonomik olayları yalnızca nakit hareket ettiğinde değil muhasebeleştirme ölçütleri karşılandığında tanır. Sunulan hizmet müşteri ödemeden önce hasılat yaratabilir."
+    ],
+    "Cash accounting": [
+      "Nakit esaslı muhasebe",
+      "Nakit muhasebesi, kurallarına göre para el değiştirdiğinde genellikle tahsilat ve ödemeleri kaydeder. Gelecek ay ödeyen müşteri, kaydedilen tahsilatı o aya kaydırabilir."
+    ],
+    "Contribution margin": [
+      "Katkı payı",
+      "Katkı payı, satış hasılatı eksi değişken giderlerdir. 12 değişken maliyetli ürünü 20'ye satmak sabit giderleri ve kârı karşılamak için 8 bırakır."
+    ],
+    "Markup": [
+      "Maliyet üstü fiyat artışı (markup)",
+      "Markup, genellikle maliyetin yüzdesi olarak maliyete göre artışı ölçer. 80 maliyet, 100 satış fiyatı %25 markup ancak %20 brüt marj verir."
+    ],
+    "Burn rate": [
+      "Nakit tüketim hızı (burn rate)",
+      "Net burn rate, nakit rezervlerinin ne hızla azaldığını anlatır. Girişim ayda 50 harcar ve 20 alırsa basitleştirilmiş net tüketim ayda 30'dur."
+    ],
+    "Cash runway": [
+      "Nakit dayanma süresi (runway)",
+      "Runway, varsayılan tüketim hızında mevcut nakdin ne kadar yeteceğini tahmin eder. 300 nakit ve ayda 30 net tüketim, koşullar değişmezse on ay demektir."
+    ],
+    "Tick size": [
+      "Asgari fiyat adımı (tick size)",
+      "Tick size, platformdaki izin verilen en küçük fiyat artışıdır. 0,05 adımda 10,00 ve 10,05 geçerli olabilir ancak 10,03 geçersiz olabilir."
+    ],
+    "Lot size": [
+      "Lot büyüklüğü",
+      "Lot büyüklüğü, işlem miktarını veya izin verilen miktar adımını belirler. 10 birimlik lot, kurallara göre emirlerin 10'un katlarında verilmesi anlamına gelebilir."
+    ],
+    "Notional value": [
+      "Nominal pozisyon değeri",
+      "Nominal değer, pozisyonun dayanak maruziyetini ölçer. 50'den 20 birimlik sözleşmenin nominal değeri 1.000'dir, ödenen teminat olmak zorunda değildir."
+    ],
+    "Good-till-cancelled (GTC)": [
+      "İptale kadar geçerli (GTC)",
+      "GTC, emri gerçekleşme, iptal veya platformun belirlediği sona erme tarihine dek aktif tutar. Her platformda süresiz geçerliliği garanti etmez."
+    ],
+    "Immediate-or-cancel (IOC)": [
+      "Hemen gerçekleştir veya iptal et (IOC)",
+      "IOC, mümkün olan kısmı hemen gerçekleştirir ve karşılanmayan kalanı iptal eder. 50'den yalnızca 30 gerçekleşebiliyorsa tipik IOC kurallarında kalan 20 iptal edilir."
+    ],
+    "Fill-or-kill (FOK)": [
+      "Tamamını gerçekleştir veya iptal et (FOK)",
+      "FOK, emrin hemen tamamen gerçekleşmesini veya iptalini gerektirir. Yalnızca 30 mevcutken 50'lik emir tipik FOK kurallarında kısmen gerçekleşmez."
+    ],
+    "Mark price": [
+      "Referans fiyat (mark price)",
+      "Bazı türev platformları, gerçekleşmemiş sonuçlar veya tasfiye için hesaplanan referans fiyat kullanır. Yönteme göre son işlem fiyatından farklı olabilir."
+    ],
+    "Margin call": [
+      "Teminat tamamlama çağrısı",
+      "Teminat çağrısı, gereklilik ihlal edildiğinde ek teminat veya maruziyetin azaltılmasını ister. Bazı platformlar yanıt süresi tanımadan otomatik tasfiye yapar."
+    ],
+    "Doji": [
+      "Doji",
+      "Doji, açılış ve kapanış fiyatlarının eşit veya çok yakın olduğu mumdur. Aralıktaki kararsızlığı veya dengeyi anlatır, garanti dönüm noktası değildir."
+    ],
+    "Hammer candlestick": [
+      "Çekiç mumu",
+      "Çekiç, üst bölgeye yakın küçük gövde ve uzun alt fitile sahiptir; sıklıkla düşüş sonrası ele alınır. Dönem içi fiyat reddini anlatır, toparlanma kanıtı değildir."
+    ],
+    "Engulfing pattern": [
+      "Yutan mum modeli (engulfing)",
+      "Yutan model çoğunlukla ikinci gerçek gövdenin önceki gövdeyi ters yönde kaplamasıdır. Yorumu bağlama bağlıdır ve öngörü kesinliği değildir."
+    ],
+    "Momentum": [
+      "Momentum",
+      "Momentum yakın fiyat hareketinin hızını veya gücünü anlatır. Beş dönemde 100'den 110'a çıkış, bu ölçü altında 10 basit fiyat momentumu verir."
+    ],
+    "Stochastic oscillator": [
+      "Stokastik osilatör",
+      "Stokastik osilatör, kapanış fiyatını yakın en yüksek-en düşük aralığıyla karşılaştırır. 50–100 aralığında 90 kapanış, yaygın formülde ham %K=80 verir."
+    ],
+    "False breakout": [
+      "Sahte kırılma",
+      "Sahte kırılma, fiyat seviyeyi aştıktan sonra önceki aralığa döndüğünde oluşur. 100'ü aşıp 98'e gerilemek geçmişe bakıldığında örnektir."
+    ],
+    "Market risk": [
+      "Piyasa riski",
+      "Piyasa riski, piyasa fiyatları, faiz veya kurlardaki değişimlere maruz kalmaktır. 100 değerindeki varlığın 80'e düşmesi olası 20 piyasa zararını gösterir."
+    ],
+    "Credit risk": [
+      "Kredi riski",
+      "Kredi riski, borçlunun veya ihraççının anlaşılan ödemeleri yapamama ihtimalidir. İhraççının geri ödeme gücü bozulursa tahvil değer kaybedebilir."
+    ],
+    "Liquidity risk": [
+      "Likidite riski",
+      "Likidite riski, varlığı makul fiyatla satmak veya vadeli ödemeleri yapmakta güçlüğü içerir. Nakit gerektiğinde alıcı yoksa görünürdeki 100 değer yardımcı olmaz."
+    ],
+    "Operational risk": [
+      "Operasyonel risk",
+      "Operasyonel risk, süreç, insan, sistem hataları veya dış olaylardan kaynaklanır. Varlık fiyatları sabitken bile ödeme sistemi kesintisi zarar doğurabilir."
+    ],
+    "Concentration risk": [
+      "Yoğunlaşma riski",
+      "Yoğunlaşma riski, tek varlık, ihraççı veya ortak risk kaynağına aşırı maruziyettir. Bir sektörden beş varlık tutmak yine önemli ortak maruziyet bırakabilir."
+    ],
+    "Scenario analysis": [
+      "Senaryo analizi",
+      "Senaryo analizi, farklı varsayılan koşullardaki sonuçları inceler. %5, %15 ve %30 satış düşüşlerini karşılaştırmak, olasılıkları öngörmeden duyarlılıkları anlamaya yardım eder."
+    ],
+    "Stress testing": [
+      "Stres testi",
+      "Stres testi, ağır fakat mümkün varsayımlar altında dayanıklılığı inceler. Büyük fiyat düşüşü ve geciken ödemeleri test etmek açıkları gösterebilir; tüm gelecek olayları kapsamaz."
+    ],
+    "Total token supply": [
+      "Toplam token arzı",
+      "Toplam arz, genellikle ihraç edilen tokenlerden tanınmış yakımları çıkarır. 1.000 üretilip 100 yakıldıysa bu tanıma göre toplam 900'dür; bir kısmı kilitli kalabilir."
+    ],
+    "Initial coin offering (ICO)": [
+      "İlk coin arzı (ICO)",
+      "ICO, proje için kaynak toplamak amacıyla token dağıtır. Token hakları, açıklamalar, düzenleyici muamele ve projenin başarısızlık olasılığı büyük farklılık gösterir."
+    ],
+    "Utility token": [
+      "Kullanım tokeni (utility token)",
+      "Kullanım tokeni genellikle hizmete veya işleve erişim sağlamak amacıyla tasarlanır. Etiketi tek başına hukuki sınıflandırmayı, geri alma haklarını veya fiyat istikrarını belirlemez."
+    ],
+    "Tokenized asset": [
+      "Tokenleştirilmiş varlık",
+      "Tokenleştirme, varlığı veya ilgili hakkı dijital tokenlerle temsil eder. Mülke bağlı token otomatik yasal mülkiyet sağlamaz; belgeler ve uygulanabilir haklar önemlidir."
+    ],
+    "Real-world assets (RWA)": [
+      "Gerçek dünya varlıkları (RWA)",
+      "Kriptoda RWA, blokzincir sistemlerinde temsil edilen veya kullanılan zincir dışı varlık ve haklardır. Tahvile bağlı token, zincir dışındaki hukuk ve saklama düzenlerine bağlıdır."
+    ],
+    "Digital signature": [
+      "Dijital imza",
+      "Kriptografik imza, başkalarının açık anahtar kullanarak yetkilendirmeyi ve mesaj bütünlüğünü doğrulamasını sağlar. İmzalı işlemi değiştirmek genellikle imzayı geçersiz kılar; mesajı gizlemez."
+    ],
+    "Merkle tree": [
+      "Merkle ağacı",
+      "Merkle ağacı, hash'leri veri kümesini bağlayan kökte birleştirir. Dahil edilme ispatı, tüm kayıtları indirmek yerine az sayıda hash ile tek kaydı doğrulayabilir."
+    ],
+    "Chain reorganization": [
+      "Zincir yeniden düzenlenmesi",
+      "Yeniden düzenleme, mutabakat koşullarına göre yakın zamanda kabul edilen zincir geçmişini başka geçerli geçmişle değiştirir. Önceden dahil edilen işlemler tekrar beklemeye alınabilir veya başka yere dahil edilebilir."
+    ],
+    "Account abstraction": [
+      "Hesap soyutlama",
+      "Hesap soyutlama, tek anahtara dayanmak yerine programlanabilir işlem yetkilendirmesi sağlar. Akıllı hesap birden çok onay isteyebilir veya koduna göre kurtarmayı destekleyebilir."
+    ],
+    "Maximal extractable value (MEV)": [
+      "Azami çıkarılabilir değer (MEV)",
+      "MEV, işlemlerin bloklara dahil edilmesi ve sıralanmasıyla ilgili tercihlerden elde edilebilecek değerdir. Bu teşvikler kullanıcının işlem maliyetlerini ve ağ tasarımını etkileyebilir."
+    ],
+    "EVM": [
+      "Ethereum Sanal Makinesi (EVM)",
+      "EVM, Ethereum akıllı sözleşme bayt kodunun yürütme ortamıdır. Düğümler durum değişimleri üzerinde anlaşabilmek için işlemleri ortak kurallara göre işler."
+    ],
+    "Liquidity mining": [
+      "Likidite madenciliği",
+      "Likidite madenciliği, uygun likidite sağlamayı teşviklerle, genellikle tokenlerle ödüllendirir. Ödüller değer kaybedebilir ve dayanak pozisyonun kayıplarını karşılamayabilir."
+    ],
+    "Health factor": [
+      "Sağlık faktörü",
+      "Bazı kredi protokolleri düzeltilmiş teminat ve borçtan sağlık faktörü hesaplar. Tasfiye eşiğine yakın değer kırılganlığı gösterir; formüller farklıdır."
+    ],
+    "Price impact": [
+      "Fiyat etkisi",
+      "Fiyat etkisi, işlemin kendi büyüklüğü nedeniyle mevcut kotasyonun değişmesidir. Sığ havuzda daha büyük takas, dış işlemler olmasa bile daha kötü ortalama fiyat üretebilir."
+    ],
+    "Protocol treasury": [
+      "Protokol hazinesi",
+      "Protokol hazinesi, geliştirme veya teşvik gibi onaylanmış kullanımlar için kaynak tutar. Varlıklarının mutlaka token sahiplerine dağıtılabilmesi gerekmez."
+    ],
+    "Social engineering": [
+      "Sosyal mühendislik",
+      "Sosyal mühendislik, kişileri bilgi açıklamaya veya eylem onaylamaya yönlendirir. Sözde acil destek talebi, normal doğrulamayı atlatmak için tasarlanmış olabilir."
+    ],
+    "Address poisoning": [
+      "Adres zehirleme",
+      "Adres zehirleme, yanıltıcı adresi işlem geçmişinde göstermeye çalışır. Hedef adresin tamamını bağımsız doğrulanmış adresle karşılaştırmak yanlış transferleri önlemeye yardım eder."
+    ],
+    "Recovery scam": [
+      "Kurtarma dolandırıcılığı",
+      "Kurtarma dolandırıcılığı, ücret veya hassas bilgi karşılığında kayıp varlıkları kurtarma sözü verir. Garanti iddiası beceri kanıtı değildir; cüzdan sırlarını açıklamayın."
+    ],
+    "Loss aversion": [
+      "Kayıptan kaçınma",
+      "Kayıptan kaçınma, kayıpları eşdeğer kazançlardan daha güçlü hissetme eğilimidir. 10 kaybetmek, 10 kazanmanın verdiği tatminden daha acı gelebilir ve kararları etkileyebilir."
+    ],
+    "Confirmation bias": [
+      "Doğrulama yanlılığı",
+      "Doğrulama yanlılığı, mevcut inançları destekleyen bilgileri tercih eder. Kişi sahip olduğu varlık hakkındaki olumlu tahminlere dikkat edip güvenilir karşı kanıtı göz ardı edebilir."
+    ],
+    "Sunk cost fallacy": [
+      "Batık maliyet yanılgısı",
+      "Bu yanılgı, geri alınamaz geçmiş harcamaları devam etmek için gerekçe sayar. Harcanmış para sırf daha fazlası harcanarak geri alınamaz; gelecekteki maliyet ve faydalar ayrı konulardır."
     ]
   }
 }
