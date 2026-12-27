@@ -1,0 +1,1510 @@
+{
+  "version": 1,
+  "locale": "nb",
+  "entries": {
+    "Budget": [
+      "Budsjett",
+      "Et budsjett planlegger inntekter og utgifter over en periode. Med inntekt på 1 000 og utgifter på 800 har du 200 igjen å fordele."
+    ],
+    "Savings": [
+      "Sparing",
+      "Sparing er ressurser lagt til side for fremtidige behov. Ved å spare 50 per måned i 12 måneder samler du opp 600 før renter."
+    ],
+    "Inflation": [
+      "Inflasjon",
+      "Inflasjon er en vedvarende økning i det generelle prisnivået som reduserer kjøpekraften. Hvis en varekurv koster 100 og senere 110, har prisen økt med 10 %."
+    ],
+    "Liquidity": [
+      "Likviditet",
+      "Likviditet er evnen til å handle raskt uten at prisen endres mye. Et marked med mange kjøpere nær dagens pris er mer likvid enn et marked med ett enkelt bud langt unna."
+    ],
+    "Interest": [
+      "Rente",
+      "Rente er kostnaden ved å låne eller betalingen for å låne ut kapital. Med 5 % enkel årlig rente gir 1 000 en inntekt eller kostnad på 50 i ett år før gebyrer."
+    ],
+    "Diversification": [
+      "Diversifisering",
+      "Diversifisering sprer eksponeringen over ulike risikokilder. Å eie tre eiendeler som reagerer forskjellig på hendelser kan redusere konsentrasjon, men ikke eliminere tap."
+    ],
+    "Risk": [
+      "Risiko",
+      "Risiko er usikkerhet om utfall, inkludert tap, forsinket tilgang eller svikt. En eiendel med en mulig nedgang på 20 % har en tapsrisiko selv om den også kan stige."
+    ],
+    "Cash flow": [
+      "Kontantstrøm",
+      "Kontantstrøm måler penger som faktisk mottas og betales. En virksomhet som mottar 300 og betaler 400 denne uken, har netto kontantstrøm på −100 selv om den bokførte et overskudd."
+    ],
+    "Asset": [
+      "Eiendel",
+      "En eiendel er en ressurs man kontrollerer eller eier, og som kan gi økonomisk nytte. Kontanter, utstyr eller et økonomisk krav kan være eiendeler; verdien kan endres."
+    ],
+    "Liability": [
+      "Forpliktelse (gjeldspost)",
+      "En forpliktelse er en eksisterende plikt til å overføre ressurser. En lånesaldo på 500 er en forpliktelse selv om tilbakebetalingen forfaller neste år."
+    ],
+    "Order": [
+      "Ordre",
+      "En ordre gir et marked instruksjoner om å kjøpe eller selge på bestemte vilkår. Å tilby 100 enheter for 50 enheter av en annen eiendel oppretter en ordre, ikke nødvendigvis en gjennomført handel."
+    ],
+    "Limit order": [
+      "Limitordre",
+      "En kjøpslimit fastsetter høyeste pris, mens en salgslimit fastsetter laveste pris. En kjøpslimit på 10 tillater 10 eller mindre, men ordren kan bli stående uutført. SunPoint Centers automatiske matching bruker nøyaktig pris og mengde."
+    ],
+    "Order book": [
+      "Ordrebok",
+      "En ordrebok viser utestående kjøps- og salgstilbud til ulike priser og mengder. Et bud på 10 enheter til 5 er ikke bevis på at handel til 5 allerede har skjedd."
+    ],
+    "Trading pair": [
+      "Handelspar",
+      "Et par viser prisen på en eiendel uttrykt i en annen. Med A/B på 2 koster én A to B. SP og MV er eksempler på virtuelle eiendeler i prosjektet."
+    ],
+    "Trading volume": [
+      "Handelsvolum",
+      "Volum måler utførte transaksjoner i en periode, i enheter eller notert verdi. Handler på 10 og 15 enheter gir volum på 25 enheter; åpne ordrer teller ikke."
+    ],
+    "Candlestick": [
+      "Lysestake (candlestick)",
+      "En lysestake oppsummerer åpning, høyeste, laveste og sluttkurs i et intervall. Med O=10, H=14, L=9 og C=12 strekker kroppen seg fra 10 til 12 og skyggene til 9 og 14."
+    ],
+    "Spread": [
+      "Kjøps- og salgsspread",
+      "Spread er avstanden mellom beste salgspris og beste kjøpsbud. Hvis kjøpere byr 98 og selgere ber om 100, er spread 2; det er en indirekte handelskostnad, ikke et gebyr."
+    ],
+    "Reserved assets": [
+      "Reserverte eiendeler",
+      "Eiendeler reservert for en åpen ordre kan ikke brukes igjen. Hvis 30 av en saldo på 100 er reservert, er bare 70 tilgjengelig frem til utførelse eller frigivelse."
+    ],
+    "Volatility": [
+      "Volatilitet",
+      "Volatilitet beskriver størrelsen på prisendringer, ikke retningen. En pris som går fra 100 til 120 og så til 90, varierer mer enn en som holder seg nær 100."
+    ],
+    "Commission": [
+      "Provisjon",
+      "En provisjon er et uttrykkelig gebyr for en tjeneste eller handel. Ved 2 % gebyr på 100 er gebyret 2; faktiske gebyrer avhenger av gjeldende regler."
+    ],
+    "Income": [
+      "Inntekt",
+      "Inntekt er verdi opptjent i en periode. En lønn på 800 pluss 100 fra frilansarbeid gir inntekt på 900 før fradrag."
+    ],
+    "Expense": [
+      "Utgift",
+      "En utgift er en kostnad for å dekke et behov eller drive en virksomhet. Husleie på 300 og mat på 200 gir totale utgifter på 500."
+    ],
+    "Profit": [
+      "Overskudd",
+      "Overskudd er inntekter minus relevante utgifter i en periode. Inntekter på 500 minus kostnader på 350 gir overskudd på 150 før eventuell skatt som ikke er medregnet."
+    ],
+    "Loss": [
+      "Tap",
+      "Et tap oppstår når kostnadene overstiger inntektene, eller en eiendel selges under kostprisen. Kjøp til 100 og salg til 80 gir tap på 20 før gebyrer."
+    ],
+    "Net worth": [
+      "Nettoformue",
+      "Nettoformue er eiendeler minus forpliktelser. Eiendeler på 5 000 og gjeld på 2 000 gir nettoformue på 3 000."
+    ],
+    "Principal": [
+      "Hovedstol",
+      "Hovedstolen er det opprinnelige eller utestående beløpet før renter. For et lån på 1 000 med renter på 50 er den opprinnelige hovedstolen 1 000."
+    ],
+    "Compound interest": [
+      "Rentes rente",
+      "Rentes rente beregner avkastning på både hovedstol og opparbeidet avkastning. Med konstant 10 % årlig blir 100 til 110 og deretter 121 etter to år uten gebyrer."
+    ],
+    "Purchasing power": [
+      "Kjøpekraft",
+      "Kjøpekraft er hva et beløp kan kjøpe. Hvis brød øker fra 2 til 2,5, kjøper de samme 10 fire brød i stedet for fem."
+    ],
+    "Deflation": [
+      "Deflasjon",
+      "Deflasjon er en vedvarende nedgang i det generelle prisnivået. Et bredt prisfall på 2 % er noe annet enn salg på én vare; gjeldsbyrden kan øke i reelle termer."
+    ],
+    "Emergency fund": [
+      "Bufferfond",
+      "Et bufferfond er tilgjengelige sparepenger for uventede kostnader eller bortfall av inntekt. En plutselig reparasjon som koster 300 illustrerer hvorfor likviditet er viktig."
+    ],
+    "Debt": [
+      "Gjeld",
+      "Gjeld er lånt verdi som skyldes en annen part på avtalte vilkår. Et lån på 1 000 tilbakebetalt med fem betalinger à 220 koster 100 ut over hovedstolen."
+    ],
+    "Collateral": [
+      "Sikkerhet (pant)",
+      "Sikkerhet sikrer en forpliktelse og kan overtas eller selges etter avtalen dersom tilbakebetaling uteblir. Et lån sikret med en eiendel verdt 200 kan sette denne eiendelen i fare."
+    ],
+    "Exchange rate": [
+      "Valutakurs",
+      "En valutakurs uttrykker prisen på én valuta i en annen. Ved 2 B per A omregnes 10 A til 20 B før spread og gebyrer."
+    ],
+    "Real return": [
+      "Realavkastning",
+      "Realavkastning justerer nominell avkastning for inflasjon. En nominell gevinst på 10 % med 5 % inflasjon er omtrent 4,76 % reelt: 1,10/1,05−1."
+    ],
+    "ROI": [
+      "Avkastning på investering (ROI)",
+      "ROI sammenligner nettogevinst med opprinnelig kostnad. En kostnad på 100 og netto salgsinntekt på 120 gir ROI på 20 %; målet tar ikke alene hensyn til tid."
+    ],
+    "Portfolio": [
+      "Portefølje",
+      "En portefølje er en samling eiendeler man har. Hvis beholdninger på 60 og 40 til sammen er 100, er startvektene 60 % og 40 %."
+    ],
+    "Drawdown": [
+      "Fall fra topp (drawdown)",
+      "Drawdown måler nedgang fra en tidligere topp. En portefølje som faller fra 1 000 til 750 har et fall på 25 %; å komme tilbake til 1 000 krever da 33,3 % vekst."
+    ],
+    "Position size": [
+      "Posisjonsstørrelse",
+      "Posisjonsstørrelse er beløpet som er eksponert i en handel. Med 100 enheter kjøpt til 2 er den nominelle eksponeringen 200; dette er noe annet enn mulig tap."
+    ],
+    "Risk/reward ratio": [
+      "Risiko/avkastningsforhold",
+      "Forholdet sammenligner et planlagt tap med mulig gevinst. Å risikere 10 for en mulig gevinst på 20 gir 1:2; det sier ingenting om sannsynligheten for å lykkes."
+    ],
+    "Bid": [
+      "Kjøpsbud (bid)",
+      "Et bid er prisen en kjøper tilbyr. Bud på 9 og 10 gjør 10 til beste kjøpsbud, forutsatt at ordrene er aktive."
+    ],
+    "Ask": [
+      "Salgspris (ask)",
+      "Ask er prisen en selger ber om. Aktive salgstilbud på 11 og 12 gjør 11 til beste salgspris."
+    ],
+    "Market order": [
+      "Markedsordre",
+      "En markedsordre søker umiddelbar utførelse mot tilgjengelige ordrer, ikke en garantert pris. En stor ordre kan bli utført til flere priser."
+    ],
+    "Stop order": [
+      "Stoppordre",
+      "En stoppordre aktiveres når en utløserpris nås, etter markedsplassens regler. En stopp-markedsordre med utløser på 90 kan utføres under 90 ved et raskt fall."
+    ],
+    "Stop-limit order": [
+      "Stopp-limitordre",
+      "En utløser frigir en limitordre i stedet for en markedsordre. En salgsstopp på 90 med limit 88 kan bli stående uutført hvis prisen hopper til 85."
+    ],
+    "Fill": [
+      "Ordreutførelse (fill)",
+      "En utførelse er den delen av en ordre som er handlet. Dersom 30 av 100 enheter handles, er delutførelsen 30 og 70 gjenstår, der delutførelse støttes."
+    ],
+    "Maker": [
+      "Likviditetstilbyder (maker)",
+      "En maker legger en ventende ordre i ordreboken. En kjøpslimit under beste salgspris tilfører ofte likviditet i stedet for å handle umiddelbart."
+    ],
+    "Taker": [
+      "Likviditetstaker (taker)",
+      "En taker handler mot en eksisterende ordre og bruker tilgjengelig likviditet. Et markedskjøp som matches med en eksisterende salgsordre, er et typisk eksempel."
+    ],
+    "Slippage": [
+      "Prisskli (slippage)",
+      "Prisskli er forskjellen mellom forventet og faktisk utførelsespris. Å forvente 10 men betale 10,2 betyr ugunstig prisskli på 0,2 per enhet."
+    ],
+    "Market depth": [
+      "Markedsdybde",
+      "Dybde er mengden som tilbys ved ulike prisnivåer. Hvis bare 5 enheter er tilgjengelige til 10 og 20 til 11, kan et kjøp av 10 nå neste nivå."
+    ],
+    "Spot market": [
+      "Spotmarked",
+      "Et spotmarked handler eiendeler med levering etter markedsplassens ordinære oppgjørsregler. Å kjøpe en mynt i spotmarkedet er noe annet enn å kjøpe en kontrakt som følger prisen."
+    ],
+    "Futures": [
+      "Futureskontrakt",
+      "En futureskontrakt definerer eksponering mot en eiendel med fremtidig oppgjør på standardiserte vilkår. Kontrakten kan stige eller falle i verdi uten at man eier den underliggende eiendelen."
+    ],
+    "Perpetual contract": [
+      "Evigvarende derivatkontrakt (perpetual)",
+      "Et evigvarende derivat har normalt ingen fast utløpsdato. Finansieringsbetalinger og marginregler påvirker kostnaden, og posisjoner kan bli tvangsavviklet."
+    ],
+    "Leverage": [
+      "Giring (leverage)",
+      "Giring øker eksponeringen i forhold til kapitalen. Med margin på 100 og 5× giring er eksponeringen 500; en ugunstig bevegelse på 10 % tilsvarer 50 før andre kostnader."
+    ],
+    "Margin": [
+      "Margin",
+      "Margin er sikkerhet som kreves for å støtte giret eksponering. Start- og vedlikeholdskrav er ulike; å komme under vedlikeholdskravet kan utløse tvangsavvikling."
+    ],
+    "Liquidation": [
+      "Tvangsavvikling (likvidasjon)",
+      "Tvangsavvikling er påtvunget reduksjon eller lukking etter sikkerhetsregler. En giret posisjon kan bli lukket før eieren selv vil gå ut; gebyrer og prishopp kan øke tapet."
+    ],
+    "Long position": [
+      "Lang posisjon (long)",
+      "En lang posisjon tjener vanligvis på at eiendelens pris stiger og taper når den faller. Kjøp til 10 og salg til 12 gir 2 per enhet før kostnader."
+    ],
+    "Short position": [
+      "Kort posisjon (short)",
+      "En kort posisjon tjener vanligvis når prisen faller og taper når den stiger. Salg av lånte eiendeler til 10 og tilbakekjøp til 8 gir 2 før kostnader; tap kan bli store."
+    ],
+    "Funding rate": [
+      "Finansieringsrente (funding rate)",
+      "Finansiering er en periodisk betaling mellom sidene i mange markeder for evigvarende kontrakter. Fortegnet og beregningen avgjør hvem som betaler; dette kan endres gjentatte ganger."
+    ],
+    "OHLC": [
+      "OHLC (åpning, høyeste, laveste, sluttkurs)",
+      "OHLC står for åpning, høyeste, laveste og sluttkurs. Verdiene 10, 13, 8 og 11 oppsummerer en periode, men avslører ikke rekkefølgen av prisene i den."
+    ],
+    "Timeframe": [
+      "Tidsintervall (timeframe)",
+      "Et tidsintervall er perioden en stolpe i diagrammet representerer. Fire 15-minutters stolper dekker én time, men en enkelt timeslysestake skjuler den interne variasjonen."
+    ],
+    "Trend": [
+      "Trend",
+      "En trend er en vedvarende retning i prisene i en observert periode. Høyere topper og bunner kan beskrive en opptrend, ikke garantere at den fortsetter."
+    ],
+    "Support": [
+      "Støtte",
+      "Støtte er et område der kjøp tidligere bremset fall. Flere sprett nær 90 kan identifisere støtte, men nivået kan brytes."
+    ],
+    "Resistance": [
+      "Motstand",
+      "Motstand er et område der salg tidligere bremset oppgang. Avvisninger nær 110 kan indikere motstand uten å forutsi fremtidige priser."
+    ],
+    "Moving average (MA)": [
+      "Glidende gjennomsnitt (MA)",
+      "Et enkelt glidende gjennomsnitt jevner ut et fast antall nylige observasjoner. Prisene 10, 12 og 14 har et gjennomsnitt over tre perioder på 12; det henger etter prisen."
+    ],
+    "EMA": [
+      "Eksponentielt glidende gjennomsnitt (EMA)",
+      "EMA vekter nyere priser tyngre enn eldre. Det reagerer raskere enn et enkelt gjennomsnitt av samme lengde, men kan fortsatt gi misvisende signaler."
+    ],
+    "RSI": [
+      "Relativ styrkeindeks (RSI)",
+      "RSI er en momentumoscillator som sammenligner nylige opp- og nedganger på en skala fra 0 til 100. En verdi over 70 kan indikere sterk nylig oppgang, ikke et automatisk salgssignal."
+    ],
+    "MACD": [
+      "Konvergens og divergens av glidende gjennomsnitt (MACD)",
+      "MACD trekker vanligvis en langsommere EMA fra en raskere EMA og sammenligner med en signallinje. Den beskriver trendmomentum; kryssende linjer er ikke garanterte prognoser."
+    ],
+    "Bull market": [
+      "Oppgangsmarked (bull market)",
+      "Et oppgangsmarked er et bredt stigende marked over lengre tid. Én positiv dag er ikke nok til å etablere det."
+    ],
+    "Bear market": [
+      "Nedgangsmarked (bear market)",
+      "Et nedgangsmarked er et vedvarende bredt fall. Midlertidige oppganger kan forekomme uten å avslutte den lengre nedgangen."
+    ],
+    "Consolidation": [
+      "Konsolidering",
+      "Konsolidering beskriver en periode med relativt smale prisbevegelser etter eller mellom trender. Priser som svinger mellom 95 og 105 illustrerer et mulig intervall."
+    ],
+    "ATH / ATL": [
+      "Historisk topp og bunn (ATH/ATL)",
+      "ATH og ATL er høyeste og laveste registrerte pris i et definert historisk datasett. De avhenger av markedsplass og datadekning og kan overgås."
+    ],
+    "Blockchain": [
+      "Blokkjede",
+      "En blokkjede lagrer ordnede registreringer i lenkede blokker som verifiseres etter nettverksreglene. Å endre en gammel registrering krever vanligvis å overvinne nettverkets sikkerhetsforutsetninger; kjeden er ikke magisk uforanderlig."
+    ],
+    "Cryptocurrency": [
+      "Kryptovaluta",
+      "Kryptovaluta er en digital eiendel hvis overføringer bruker kryptografisk autorisasjon og et nettverks hovedbok. Markedsverdien kan svinge, og den er ikke det samme som et bankinnskudd."
+    ],
+    "Bitcoin (BTC)": [
+      "Bitcoin (BTC)",
+      "Bitcoin er et peer-to-peer-nettverk med en opprinnelig eiendel, BTC, som bruker arbeidsbevis. Transaksjoner registreres på blokkjeden; eierskap og pris er separate spørsmål."
+    ],
+    "Ethereum (ETH)": [
+      "Ethereum (ETH)",
+      "Ethereum er en programmerbar blokkjede som bruker ETH for nettverksgebyrer og sikkerhet gjennom innsatsbevis. Applikasjoner kan kjøre smarte kontrakter og ikke bare overføre saldoer."
+    ],
+    "Coin": [
+      "Opprinnelig kryptomynt (coin)",
+      "En coin er vanligvis den opprinnelige eiendelen til en blokkjede, som BTC på Bitcoin eller ETH på Ethereum. Opprinnelige mynter kan betale nettverksgebyrer."
+    ],
+    "Token": [
+      "Token",
+      "Et blokkjedetoken representerer vanligvis rettigheter eller saldoer administrert av en kontrakt eller protokoll på et eksisterende nettverk. Det trenger ikke ha egen blokkjede eller noen markedsverdi."
+    ],
+    "Altcoin": [
+      "Altcoin",
+      "Altcoin er et uformelt begrep om andre kryptovalutaer enn Bitcoin, med varierende bruk. Betegnelsen alene sier ingenting om kvalitet eller risiko."
+    ],
+    "Stablecoin": [
+      "Stabilmynt (stablecoin)",
+      "En stablecoin har som mål å følge en referanseverdi, ofte en fiatvaluta. Reserver, sikkerhet eller algoritmer kan støtte kursbindingen, men tokenet kan likevel miste den."
+    ],
+    "Depeg": [
+      "Brudd på kursbinding (depeg)",
+      "Et depeg oppstår når en eiendel avviker fra målprisen. Et dollarknyttet token som handles til 0,85 dollar illustrerer et avvik på 15 % under målet."
+    ],
+    "Tokenomics": [
+      "Tokenøkonomi (tokenomics)",
+      "Tokenøkonomi beskriver tilbud, fordeling, frislippsplaner og økonomiske insentiver i et tokensystem. En stor kommende opplåsing kan øke sirkulerende tilbud uten å garantere prisfall."
+    ],
+    "Market capitalization": [
+      "Markedsverdi",
+      "Markedsverdi er vanligvis sirkulerende tilbud multiplisert med dagens pris. Én million enheter til 2 gir 2 millioner; dette er ikke pengene investert eller tilgjengelige for uttak."
+    ],
+    "Circulating supply": [
+      "Sirkulerende tilbud",
+      "Sirkulerende tilbud anslår enhetene tilgjengelig for allmennheten etter dataleverandørens metode. Hvis 1 000 tokens finnes, men 400 er utelatt som låst, kan sirkulerende tilbud være 600."
+    ],
+    "Maximum supply": [
+      "Maksimalt tilbud",
+      "Maksimalt tilbud er den øvre utstedelsesgrensen etter protokollens regler, dersom en finnes. Et tak på 1 000 betyr ikke at alle 1 000 allerede er utstedt."
+    ],
+    "FDV": [
+      "Fullt utvannet verdsettelse (FDV)",
+      "FDV anslår verdsettelse med et bredere tilbudsmål, ofte maksimalt tilbud, multiplisert med dagens pris. Et tak på 1 000 til 2 gir 2 000, avhengig av dataleverandørens definisjon."
+    ],
+    "Minting": [
+      "Utstedelse (minting)",
+      "Minting oppretter nye enheter etter tokenets eller protokollens regler. Å utstede 100 nye tokens øker samlet tilbud med 100, med mindre andre endringer utligner dette."
+    ],
+    "Token burn": [
+      "Tokenbrenning",
+      "Brenning fjerner tokens fra disponibelt tilbud etter protokollens regler. Brenning av 100 av 1 000 etterlater 900 tilgjengelige om ingenting annet endres; prisen trenger ikke stige."
+    ],
+    "Vesting": [
+      "Gradvis frigivelse (vesting)",
+      "Vesting gjør tildelte tokens tilgjengelige etter vilkår eller en tidsplan. En tildeling på 120 fordelt likt over 12 måneder gir 10 per måned."
+    ],
+    "Halving": [
+      "Halvering (halving)",
+      "En halvering deler protokollens angitte utstedelsesbelønning i to. En belønning som går fra 6 til 3 reduserer denne utstedelseskomponenten, ikke eksisterende saldoer."
+    ],
+    "Hash": [
+      "Hash",
+      "En hash er et sammendrag med fast lengde beregnet fra data gjennom en hashfunksjon. En liten endring i inndata endrer normalt sammendraget mye; hashing er ikke kryptering."
+    ],
+    "Block": [
+      "Blokk",
+      "En blokk grupperer registreringer og metadata etter blokkjedereglene. Den viser normalt til en tidligere blokk; nettverk har ulike regler for når blokker godtas."
+    ],
+    "Node": [
+      "Node",
+      "En node er programvare eller en maskin som deltar i nettverket. Noen verifiserer registreringer uavhengig; andre betjener lettere klienter eller videresender data."
+    ],
+    "Consensus": [
+      "Konsensus",
+      "Konsensus omfatter regler og mekanismer som lar deltakere bli enige om hovedbokens gyldige tilstand. Ulike protokoller løser konkurrerende historikker på forskjellige måter."
+    ],
+    "Proof of Work (PoW)": [
+      "Arbeidsbevis (PoW)",
+      "PoW bruker beregningsarbeid for å gjøre det kostbart å foreslå konkurrerende blokkhistorikker. Bitcoin-utvinnere søker etter gyldige hasher, mens noder verifiserer resultatene."
+    ],
+    "Proof of Stake (PoS)": [
+      "Innsatsbevis (PoS)",
+      "PoS bruker bundet innsats og protokollinsentiver for å velge eller disiplinere validatorer. Reglene varierer, og uredelig oppførsel kan føre til straff."
+    ],
+    "Mining": [
+      "Utvinning (mining)",
+      "Utvinning i PoW innebærer konkurranse om å produsere gyldige blokker gjennom beregninger. Belønninger, maskinvare- og energikostnader avgjør økonomisk resultat; overskudd er ikke sikret."
+    ],
+    "Validator": [
+      "Validator",
+      "En validator deltar i kontroll eller forslag av blokker etter konsensusreglene. I mange PoS-systemer må den binde eiendeler og oppfylle tilgjengelighetskrav."
+    ],
+    "Transaction ID (TxID)": [
+      "Transaksjons-ID (TxID)",
+      "En transaksjons-ID identifiserer en nettverkstransaksjon og hjelper med å finne statusen i en blokkjedeutforsker. ID-en alene beviser ikke vellykket utførelse."
+    ],
+    "Confirmation": [
+      "Bekreftelse",
+      "En bekreftelse angir inkludering eller ytterligere blokker etter nettverksreglene. Flere bekreftelser reduserer ofte reverseringsrisiko, men akseptreglene varierer."
+    ],
+    "Finality": [
+      "Endelig oppgjør (finality)",
+      "Finality beskriver hvor sikkert et nettverk anser en transaksjon som oppgjort. Noen protokoller tilbyr sannsynlighetsbasert endelighet og andre uttrykkelig sluttføring under bestemte forutsetninger."
+    ],
+    "Mempool": [
+      "Mempool (transaksjonskø)",
+      "En mempool er en nodes samling av ventende transaksjoner som avventer inkludering. Noder kan ha ulike samlinger av ventende transaksjoner, og inkludering er ikke garantert."
+    ],
+    "Gas": [
+      "Gas",
+      "Gas måler bruk av beregningsressurser på nettverk som Ethereum. Brukt gas multiplisert med effektiv gaspris bestemmer en del av gebyret; komplekse operasjoner krever ofte mer gas."
+    ],
+    "Smart contract": [
+      "Smart kontrakt",
+      "En smart kontrakt er kode som kjøres i nettverket og endrer tilstand etter angitte regler. En deponeringskontrakt kan frigjøre midler når de programmerte vilkårene er oppfylt, men feil i kode eller inndata er fortsatt mulig."
+    ],
+    "Layer 1": [
+      "Lag 1 (L1)",
+      "Lag 1 er den grunnleggende blokkjeden der dens egen konsensus gjør opp transaksjoner. Bitcoin og Ethereum er eksempler; sikkerhet og kapasitet er ulike."
+    ],
+    "Layer 2": [
+      "Lag 2 (L2)",
+      "Lag 2-systemer behandler aktivitet utenfor det grunnleggende utførelseslaget og bruker L1 for deler av oppgjør eller sikkerhet. Løsningene har ulike forutsetninger for uttak og tillit."
+    ],
+    "Fork": [
+      "Forgrening (fork)",
+      "En fork er et avvik i blokkjedehistorikken eller protokollreglene. En hard fork kan skape ukompatible regler; den skaper ikke alltid en egen varig valuta."
+    ],
+    "Bridge": [
+      "Bro (bridge)",
+      "En bro overfører meldinger eller representasjoner av eiendeler mellom nettverk. Den kan låse eiendeler i ett nettverk og utstede representasjoner i et annet; feil kan medføre tap."
+    ],
+    "Oracle": [
+      "Orakel",
+      "Et orakel leverer data til en blokkjedeapplikasjon, for eksempel en ekstern pris. Hvis en utlånskontrakt får feil pris, kan også avgjørelsene bli feil."
+    ],
+    "DeFi": [
+      "Desentralisert finans (DeFi)",
+      "DeFi er finansapplikasjoner bygget på blokkjedebaserte protokoller, ofte med direkte tilgang gjennom lommebøker. Risiko knyttet til kode, styring, likviditet og orakler består."
+    ],
+    "CEX": [
+      "Sentralisert børs (CEX)",
+      "En CEX er en børs drevet av en sentral organisasjon som ofte oppbevarer kundenes eiendeler. Kontosaldoer kan være interne registreringer i stedet for direkte beholdninger på blokkjeden."
+    ],
+    "DEX": [
+      "Desentralisert børs (DEX)",
+      "En DEX utfører bytter gjennom blokkjedeprotokoller, vanligvis ved bruk av brukernes lommebøker. Noen bruker likviditetspooler, andre ordrebøker; risiko ved smarte kontrakter består."
+    ],
+    "AMM": [
+      "Automatisert markedspleier (AMM)",
+      "En AMM bruker en regel for å gi byttekurser fra samlede eiendeler. En vanlig modell bruker x×y=k; kjøp av én eiendel endrer forholdet og dermed kursen."
+    ],
+    "Liquidity pool": [
+      "Likviditetspool",
+      "En pool holder eiendeler tilgjengelige for protokollens bytter eller andre operasjoner. Størrelse og sammensetning påvirker kurser, gebyrer og tilbydernes eksponering."
+    ],
+    "Liquidity provider (LP)": [
+      "Likviditetstilbyder (LP)",
+      "En LP binder eiendeler i et marked eller en pool etter reglene. Gebyrinntekter kan oppstå, men endringer i eiendelspriser og kontraktsfeil kan føre til tap."
+    ],
+    "Impermanent loss": [
+      "Midlertidig tap (impermanent loss)",
+      "Midlertidig tap sammenligner en AMM-tilbyders posisjon med å bare beholde de innskutte eiendelene etter endring i relative priser. Gebyrinntekter kan motvirke tapet, men uttak kan realisere differansen."
+    ],
+    "Staking": [
+      "Innsats (staking)",
+      "Protokollstaking binder eiendeler for å støtte nettverkets konsensus og kan gi belønninger. Bindingstid, straff og pristap kan overstige belønningene; børsprodukter kan fungere annerledes."
+    ],
+    "Yield farming": [
+      "Avkastningsdyrking (yield farming)",
+      "Yield farming bruker DeFi-posisjoner for å søke gebyrinntekter, renter eller insentivtokens. Oppgitte avkastninger kan endre seg raskt og er ikke garanterte overskudd."
+    ],
+    "APR": [
+      "Årlig prosentsats (APR)",
+      "APR omregner en sats til årlig sats uten å forutsette reinvestering i det enkle eksemplet. Ved 12 % enkel årlig rente gir 100 en avkastning på 12 over ett år før gebyrer; låneopplysninger kan inkludere gebyrer."
+    ],
+    "APY": [
+      "Effektiv årlig avkastning (APY)",
+      "APY uttrykker årlig vekst med rentes rente under angitte forutsetninger. Konstant 1 % månedlig reinvestert gir omtrent 12,68 % årlig; faktiske resultater kan avvike."
+    ],
+    "TVL": [
+      "Samlet låst verdi (TVL)",
+      "TVL anslår nåverdien av eiendeler satt inn i en protokoll. TVL kan øke bare fordi tokenprisene stiger; tellemetoder varierer."
+    ],
+    "DAO": [
+      "Desentralisert autonom organisasjon (DAO)",
+      "En DAO koordinerer beslutninger gjennom avtalte styringsmekanismer, ofte kontrakter og avstemninger. Stemmemakten kan være konsentrert; graden av desentralisering varierer med utformingen."
+    ],
+    "NFT": [
+      "Ikke-fungibelt token (NFT)",
+      "Et NFT er et token som skiller seg ut med en identifikator fremfor utskiftbare enheter. Å eie et NFT knyttet til et kunstverk gir ikke automatisk opphavsrett."
+    ],
+    "Wallet": [
+      "Digital lommebok (wallet)",
+      "En lommebok administrerer legitimasjon eller grensesnitt for å autorisere transaksjoner. Eiendelene er registrert i hovedboken og lagres ikke fysisk i lommebokappen."
+    ],
+    "Public address": [
+      "Offentlig adresse",
+      "En adresse identifiserer en destinasjon eller konto i et nettverk. En adresse som er kompatibel med én kjede kan være utrygg på en annen; bekreft nettverk og mottaker."
+    ],
+    "Private key": [
+      "Privat nøkkel",
+      "En privat nøkkel autoriserer signaturer som styrer eiendeler eller kontoer. Den som får tak i den, kan få kontroll; den skal ikke deles med kundestøtte eller legges inn på ukjente nettsteder."
+    ],
+    "Seed phrase": [
+      "Gjenopprettingsfrase (seed phrase)",
+      "En gjenopprettingsfrase kan gjenskape nøklene til en lommebok etter dens avledningsregler. Alle som har den, kan gjenopprette lommeboken; del den aldri i meldinger, skjermbilder eller videokurs."
+    ],
+    "Custodial wallet": [
+      "Lommebok med tredjepartsforvaring",
+      "En forvalter kontrollerer nøkler eller tilgang til eiendeler på brukerens vegne. Kontogjenoppretting kan være enklere, men tilgang avhenger av leverandørens soliditet og retningslinjer."
+    ],
+    "Self-custody": [
+      "Egenforvaring",
+      "Egenforvaring betyr at brukeren kontrollerer signeringsopplysningene. Å miste gjenopprettingsinformasjon eller signere en skadelig transaksjon kan føre til permanent tap av tilgang."
+    ],
+    "Hot wallet": [
+      "Tilkoblet lommebok (hot wallet)",
+      "En hot wallet bruker signeringsopplysninger i et internettilkoblet miljø. Den er praktisk, men utsatt for skadevare og nettfiske."
+    ],
+    "Cold wallet": [
+      "Frakoblet lommebok (cold wallet)",
+      "Frakoblet lagring holder signeringsopplysninger utenfor nettet. Det reduserer enkelte nettrisikoer, men fysisk tap, dårlige sikkerhetskopier og skadelige godkjenninger er fortsatt mulig."
+    ],
+    "2FA": [
+      "Tofaktorautentisering (2FA)",
+      "2FA krever to ulike autentiseringsfaktorer, som passord og maskinvarenøkkel. Det bidrar til å beskytte kontoer, men kan ikke angre transaksjoner signert med en stjålet nøkkel."
+    ],
+    "Phishing": [
+      "Nettfiske (phishing)",
+      "Nettfiske etterligner betrodde tjenester for å stjele legitimasjon eller godkjenninger. En falsk støttemelding som ber om gjenopprettingsfrasen, er et faresignal uavhengig av merkevaren."
+    ],
+    "Rug pull": [
+      "Tømming av prosjektmidler (rug pull)",
+      "En rug pull er en villedende avvikling der prosjektoperatørene tømmer eller forlater den lovede verdien. Et pent nettsted eller en revisjon fjerner ikke risikoen."
+    ],
+    "Pump and dump": [
+      "Kursmanipulasjon (pump and dump)",
+      "Et pump-and-dump-opplegg promoterer en eiendel kunstig før innsidere selger til etterspørselen. Senere kjøpere kan tape når etterspørselen kollapser; koordinert manipulering kan være ulovlig."
+    ],
+    "FOMO": [
+      "Frykt for å gå glipp av noe (FOMO)",
+      "FOMO er press til å handle fordi andre ser ut til å tjene penger. En rask prisøkning kan fremkalle hastverk uten å gi bevis for fremtidig verdi."
+    ],
+    "FUD": [
+      "Frykt, usikkerhet og tvil (FUD)",
+      "FUD beskriver frykt, usikkerhet og tvil i markedsdiskusjoner. Negative nyheter kan være ekte eller villedende; betegnelsen avgjør ikke hva som stemmer."
+    ],
+    "Token approval": [
+      "Tokengodkjenning",
+      "En godkjenning kan gi en kontrakt tillatelse til å bruke tokens opp til en grense. En ubegrenset godkjenning kan utsette fremtidige saldoer for misbruk fra den godkjente parten."
+    ],
+    "Smart-contract audit": [
+      "Revisjon av smarte kontrakter",
+      "En revisjon gjennomgår kode for feil og sikkerhetsproblemer innenfor et bestemt omfang. Selv en fullført revisjon kan ikke garantere at kontrakten er trygg eller at tokenet beholder verdien."
+    ],
+    "SunPoints (SP)": [
+      "SunPoints (SP)",
+      "SunPoints er interne virtuelle opplæringsbelønninger, ikke lovlig betalingsmiddel eller kryptovaluta på blokkjeden. En øvingssaldo er ikke en banksaldo eller et løfte om innløsning i ekte penger."
+    ],
+    "ELcoin": [
+      "ELcoin",
+      "ELcoin er prosjektets interne virtuelle omregningsenhet. Den illustrerer omregning mellom opplæringseiendeler etter prosjektets regler, ikke en offentlig handlet kryptovaluta."
+    ],
+    "VIP minutes (MV)": [
+      "VIP-minutter (MV)",
+      "MV representerer virtuelle enheter av VIP-tid i prosjektet. For eksempel tilsvarer 60 minutter én time, ikke 60 pengeenheter."
+    ],
+    "Virtual market": [
+      "Virtuelt marked",
+      "Et internt marked illustrerer bytte, ordrer og prisdannelse med virtuelle eiendeler. Generelle leksjoner om reelle finansprodukter betyr ikke at disse produktene er tilgjengelige her."
+    ],
+    "Bank deposit": [
+      "Bankinnskudd",
+      "Et innskudd er penger plassert hos en bank på avtalte vilkår. Et tidsbundet innskudd kan begrense tidlig uttak; rente og beskyttelse avhenger av avtale og jurisdiksjon."
+    ],
+    "Current account": [
+      "Brukskonto",
+      "En brukskonto brukes til daglige betalinger og mottak. Lønn kan komme inn der og husleie betales fra den; saldoen trenger ikke gi rente."
+    ],
+    "Credit limit": [
+      "Kredittgrense",
+      "En kredittgrense er maksimalt tillatt låneopptak etter avtalen. Med grense på 500 og utestående lån på 200 er normalt 300 igjen, med forbehold om reservasjoner og gebyrer."
+    ],
+    "Grace period": [
+      "Rentefri periode",
+      "En rentefri periode kan tillate tilbakebetaling uten renter hvis vilkårene oppfylles. Manglende obligatorisk betaling kan utløse renter; kontantuttak kan være unntatt."
+    ],
+    "Overdraft": [
+      "Overtrekk",
+      "Et overtrekk gjør at en konto kan bruke mer enn egen saldo innenfor avtalte grenser. Å bruke 120 med 100 tilgjengelig betyr 20 i overtrekk før gebyrer."
+    ],
+    "Mortgage": [
+      "Boliglån med pant",
+      "Et boliglån er sikret i fast eiendom. Låntakeren kan miste eiendommen ved tvangsinndrivelse hvis tilbakebetalingspliktene ikke oppfylles; prosedyrene avhenger av lokal lov."
+    ],
+    "Amortization schedule": [
+      "Nedbetalingsplan",
+      "En nedbetalingsplan viser hvordan innbetalinger reduserer hovedstol og dekker renter. En betaling på 100 som inneholder 30 i renter reduserer hovedstolen med 70, eksklusive gebyrer."
+    ],
+    "Refinancing": [
+      "Refinansiering",
+      "Refinansiering erstatter eksisterende gjeld med ny finansiering. Lavere rente kan redusere rentekostnadene, men lengre løpetid eller etableringsgebyrer kan øke totalkostnaden."
+    ],
+    "Fixed interest rate": [
+      "Fast rente",
+      "En fast rente er uendret i perioden som avtalen angir. Et lån med fast 6 % i tre år følger ikke automatisk markedsrenteendringene i denne perioden."
+    ],
+    "Variable interest rate": [
+      "Flytende rente",
+      "En flytende rente justeres etter en referanse eller kontraktsregel. En referanse på 3 % pluss en margin på 2 % gir 5 %; stigende referanserente kan øke betalingene."
+    ],
+    "Credit history": [
+      "Kreditthistorikk",
+      "Kreditthistorikk registrerer informasjon om tidligere låneopptak og betaling. Rettidige betalinger og restanser kan påvirke långivers vurdering, etter långivers regler."
+    ],
+    "Default": [
+      "Mislighold",
+      "Mislighold betyr at en gjeldsforpliktelse ikke oppfylles etter vilkårene. Uteblitt obligatorisk obligasjonsbetaling kan utgjøre mislighold; rettslige konsekvenser varierer."
+    ],
+    "Deposit insurance": [
+      "Innskuddsgaranti",
+      "Innskuddsgarantiordninger kan erstatte kvalifiserte innskudd opptil en lovbestemt grense hvis en omfattet bank går over ende. De beskytter normalt ikke aksjer eller tap i kryptomarkedet."
+    ],
+    "KYC": [
+      "Kundekontroll (KYC)",
+      "Kjenn-din-kunde-prosedyrer verifiserer identitet og noen ganger formålet med en konto. En regulert leverandør kan be om legitimasjon; send aldri dokumenter til ubekreftede kontakter."
+    ],
+    "AML": [
+      "Tiltak mot hvitvasking (AML)",
+      "AML omfatter kontroller for å oppdage og hindre hvitvasking av ulovlige midler. En bank kan undersøke uvanlige overføringer eller be om dokumentasjon på opprinnelsen etter gjeldende regler."
+    ],
+    "GDP": [
+      "Bruttonasjonalprodukt (BNP)",
+      "BNP måler verdien av endelige varer og tjenester produsert i en økonomi i en periode. Det måler produksjon, ikke alle sider ved levestandard."
+    ],
+    "Nominal GDP": [
+      "Nominelt BNP",
+      "Nominelt BNP bruker løpende priser. Hvis produksjonen er uendret, men prisene øker 10 %, kan nominelt BNP øke 10 % uten større fysisk produksjon."
+    ],
+    "Real GDP": [
+      "Reelt BNP",
+      "Reelt BNP korrigerer produksjonsmål for prisendringer. Hvis produksjonen øker 3 % etter at priseffektene er fjernet, er realveksten i BNP omtrent 3 %."
+    ],
+    "Consumer price index (CPI)": [
+      "Konsumprisindeks (KPI)",
+      "KPI følger endringer i prisen på en representativ konsumkurv. En økning fra 100 til 105 betyr 5 % økning i denne indeksen, ikke nødvendigvis i alle husholdningers kostnader."
+    ],
+    "Producer price index (PPI)": [
+      "Produsentprisindeks (PPI)",
+      "PPI måler endringer i prisene produsentene mottar, etter en statistisk metode. Økende fabrikkpriser kan påvirke konsumprisene senere, men overføringen er ikke automatisk."
+    ],
+    "Recession": [
+      "Resesjon",
+      "En resesjon er en betydelig, bred nedgang i økonomisk aktivitet over en periode. To kvartaler med fall i reelt BNP er en vanlig tommelfingerregel, ikke en universell offisiell definisjon."
+    ],
+    "Stagflation": [
+      "Stagflasjon",
+      "Stagflasjon kombinerer svak økonomisk aktivitet med høy inflasjon. Prisene kan stige selv om produksjonen stagnerer og sysselsettingsforholdene forverres."
+    ],
+    "Disinflation": [
+      "Desinflasjon",
+      "Desinflasjon betyr at inflasjonstakten synker, selv om prisene fortsatt kan stige. Fall fra 8 % til 3 % inflasjon er langsommere prisvekst, ikke fallende priser."
+    ],
+    "Central bank": [
+      "Sentralbank",
+      "En sentralbank styrer pengepolitiske funksjoner som styringsrenter og oppgjørsinfrastruktur. Mandatet kan inkludere prisstabilitet; den er ikke en vanlig privatkundebank."
+    ],
+    "Policy rate": [
+      "Styringsrente",
+      "En styringsrente er sentralbankens rentevirkemiddel. Å øke den kan stramme inn finansieringsvilkårene, men utlånsrenter til privatkunder trenger ikke endre seg like mye."
+    ],
+    "Monetary policy": [
+      "Pengepolitikk",
+      "Pengepolitikk bruker sentralbankens virkemidler til å påvirke finansieringsvilkår og økonomien. Renteendringer kan påvirke låneopptak, etterspørsel og inflasjon med forsinkelse."
+    ],
+    "Fiscal policy": [
+      "Finanspolitikk",
+      "Finanspolitikk gjelder offentlige utgifter og skattlegging. Økte offentlige investeringer kan påvirke etterspørselen; finansiering og langsiktige effekter spiller også en rolle."
+    ],
+    "Budget deficit": [
+      "Budsjettunderskudd",
+      "Et offentlig budsjettunderskudd oppstår når utgifter overstiger inntekter i en periode. Utgifter på 120 og inntekter på 100 gir underskudd på 20, noe annet enn samlet gjeld."
+    ],
+    "Public debt": [
+      "Offentlig gjeld",
+      "Offentlig gjeld er offentlige enheters utestående låneopptak etter den angitte definisjonen. Det er en beholdning av forpliktelser, mens et budsjettunderskudd er en strøm over tid."
+    ],
+    "Quantitative easing (QE)": [
+      "Kvantitative lettelser (QE)",
+      "QE innebærer vanligvis sentralbankens kjøp av eiendeler for å lette finansielle vilkår. Kjøpene kan senke langsiktige renter, men den økonomiske virkningen varierer."
+    ],
+    "Currency depreciation": [
+      "Valutadepresiering",
+      "Depresiering er fall i en valutas vekslingsverdi mot en annen. Hvis én A kjøper 0,8 B i stedet for 1 B, har A svekket seg med 20 % mot B."
+    ],
+    "Trade balance": [
+      "Handelsbalanse",
+      "Handelsbalansen er eksport minus import etter et angitt mål. Eksport på 80 og import på 100 gir underskudd på 20."
+    ],
+    "Stock": [
+      "Aksje",
+      "En aksje representerer en eierandel i et selskap. Innehaveren kan få utbytte eller stemmerett etter aksjevilkårene, men pris og utbetalinger er usikre."
+    ],
+    "Bond": [
+      "Obligasjon",
+      "En obligasjon er et gjeldspapir med bestemte betalingsvilkår. En obligasjon med pålydende 1 000 og årlig rente 5 % lover 50 årlig etter vilkårene, med risiko for mislighold fra utsteder."
+    ],
+    "Coupon": [
+      "Kupong",
+      "En kupong er en rentebetaling fastsatt av obligasjonsvilkårene. En fast årlig kupong på 4 % av pålydende 1 000 er 40 per år, uavhengig av dagens markedspris."
+    ],
+    "Maturity": [
+      "Forfall",
+      "Forfall er den planlagte sluttdatoen for et gjeldsinstrument. En femårig obligasjon har normalt hovedstol til betaling denne datoen, med mindre vilkår eller mislighold endrer utfallet."
+    ],
+    "Face value": [
+      "Pålydende verdi",
+      "Pålydende er den oppgitte hovedstolen i et gjeldspapir. En obligasjon med pålydende 100 kan handles til 95 eller 105, mens kontraktsfestet hovedstol forblir 100."
+    ],
+    "Yield to maturity (YTM)": [
+      "Effektiv rente til forfall (YTM)",
+      "YTM er diskonteringsrenten som gjør obligasjonens pris lik nåverdien av lovede gjenværende kontantstrømmer. Det er et estimat under forutsetninger, ikke garantert realisert avkastning."
+    ],
+    "Modified duration": [
+      "Modifisert durasjon",
+      "Modifisert durasjon anslår obligasjonsprisens følsomhet for renteendringer. Durasjon på 4 innebærer et omtrentlig prisfall på 4 % ved en renteøkning på ett prosentpoeng, alt annet likt."
+    ],
+    "Dividend": [
+      "Utbytte",
+      "Utbytte fordeler verdi til aksjonærer når det vedtas etter selskapsreglene. Utbytte på 2 per aksje for 10 aksjer gir 20 før skatt; fremtidige betalinger kan endres."
+    ],
+    "Dividend yield": [
+      "Direkteavkastning (utbytteavkastning)",
+      "Direkteavkastning sammenligner årlig utbytte per aksje med dagens aksjepris. Utbytte på 3 ved pris på 60 innebærer 5 %; høy avkastning kan reflektere fallende priser."
+    ],
+    "ETF": [
+      "Børsnotert fond (ETF)",
+      "Et ETF samler eiendeler og har andeler som handles på en børs. Et fond kan følge en indeks eller bruke en aktiv strategi; gebyrer, markedspriser og underliggende risiko varierer."
+    ],
+    "Mutual fund": [
+      "Verdipapirfond",
+      "Et verdipapirfond samler investorenes penger i en portefølje forvaltet etter fondets regler. Investorene eier fondsandeler, ikke direkte hver enkelt underliggende eiendel."
+    ],
+    "Index fund": [
+      "Indeksfond",
+      "Et indeksfond tar sikte på å gjenskape en referanseindeks' utvikling før kostnader. Avvik fra indeksen og gebyrer kan gjøre at resultatet avviker fra referansen."
+    ],
+    "Expense ratio": [
+      "Kostnadsandel",
+      "Kostnadsandelen sammenligner årlige driftsutgifter i fondet med eiendelene. En andel på 0,5 % tilsvarer omtrent 5 årlig per 1 000 i gjennomsnittlige eiendeler, eksklusive andre kostnader."
+    ],
+    "NAV": [
+      "Netto andelsverdi (NAV)",
+      "Fondets NAV per andel er eiendeler minus forpliktelser, dividert med antall utestående andeler. Netto eiendeler på 1 000 delt på 100 andeler gir NAV på 10."
+    ],
+    "IPO": [
+      "Børsintroduksjon (IPO)",
+      "En IPO er et selskaps første offentlige tilbud av aksjer. Tilbudsprisen garanterer ikke markedsprisen etter at handelen starter."
+    ],
+    "Stock split": [
+      "Aksjesplitt",
+      "En splitt endrer antall aksjer og justerer referanseprisen forholdsmessig. Ved en splitt 2-for-1 blir 10 aksjer til 100 til 20 aksjer på omtrent 50 før markedsbevegelser."
+    ],
+    "Share buyback": [
+      "Tilbakekjøp av aksjer",
+      "Et tilbakekjøp skjer når et selskap kjøper tilbake sine egne aksjer. Utestående aksjer kan bli færre, men effekten på aksjonærverdien avhenger av pris og finansiering."
+    ],
+    "Commodity": [
+      "Råvare",
+      "En råvare er en bredt standardisert fysisk vare, som hvete eller kobber. Prisene avhenger av tilbud, etterspørsel, lagre og leveringsvilkår."
+    ],
+    "REIT": [
+      "Eiendomsinvesteringsselskap (REIT)",
+      "Et REIT investerer i fast eiendom eller relatert finansiering etter en jurisdiksjons regler. Aksjene kan svinge selv om selskapet eier fysisk eiendom."
+    ],
+    "Option": [
+      "Opsjon",
+      "En opsjon gir kjøperen en kontraktsfestet rett, ikke plikt, til å handle etter angitte vilkår. Kjøperen betaler en premie; selgere kan få betydelige tap."
+    ],
+    "Call option": [
+      "Kjøpsopsjon (call)",
+      "En call gir rett til å kjøpe en underliggende eiendel til en angitt innløsningspris etter kontraktsvilkårene. Innløsningspris 100 og underliggende pris 120 ved utløp gir indre verdi 20 før premien."
+    ],
+    "Put option": [
+      "Salgsopsjon (put)",
+      "En put gir rett til å selge en underliggende eiendel til en bestemt innløsningspris. Innløsningspris 100 og underliggende pris 80 ved utløp gir indre verdi 20 før premien."
+    ],
+    "Strike price": [
+      "Innløsningspris (strike)",
+      "Strike er kontraktsprisen brukt til å utøve en opsjon eller beregne oppgjør. Den er forskjellig fra premien betalt for selve opsjonen."
+    ],
+    "Balance sheet": [
+      "Balanseoppstilling",
+      "Balansen viser eiendeler, forpliktelser og egenkapital på et bestemt tidspunkt. Eiendeler på 100 og forpliktelser på 60 innebærer egenkapital på 40."
+    ],
+    "Income statement": [
+      "Resultatregnskap",
+      "Resultatregnskapet oppsummerer innregnede inntekter og utgifter for en periode. Inntekter på 300 minus innregnede utgifter på 250 gir overskudd på 50."
+    ],
+    "Revenue": [
+      "Salgsinntekt (omsetning)",
+      "Omsetning er inntekt fra ordinær virksomhet før relaterte utgifter. Salg av ti varer for 20 hver gir inntekt på 200, ikke overskudd på 200."
+    ],
+    "Cost of goods sold (COGS)": [
+      "Varekostnad (COGS)",
+      "COGS er den innregnede kostnaden for faktisk solgte varer. Hvis et produkt som koster 12 selges for 20, er varekostnaden 12 før andre virksomhetsutgifter."
+    ],
+    "Gross margin": [
+      "Bruttomargin",
+      "Bruttomargin er bruttofortjeneste som andel av omsetningen. Omsetning på 100 med varekostnad 60 gir bruttomargin på 40 %; andre kostnader må fortsatt dekkes."
+    ],
+    "Net margin": [
+      "Nettomargin",
+      "Nettomargin sammenligner nettoresultatet med omsetningen. Hvis nettoresultatet er 15 av omsetning på 100, er marginen 15 % etter utgiftene som er medregnet i nettoresultatet."
+    ],
+    "EBITDA": [
+      "Resultat før renter, skatt og avskrivninger (EBITDA)",
+      "EBITDA måler resultat før renter, skatt og avskrivning av materielle og immaterielle eiendeler etter en angitt beregning. Det er ikke fri kontantstrøm og kan utelate betydelige investeringer i anleggsmidler."
+    ],
+    "CAPEX": [
+      "Investeringer i anleggsmidler (CAPEX)",
+      "CAPEX er utgifter til å anskaffe eller forbedre langsiktige eiendeler. Kjøp av utstyr for 1 000 bruker kontanter nå, mens kostnaden i regnskapet kan fordeles over flere år."
+    ],
+    "OPEX": [
+      "Driftskostnader (OPEX)",
+      "OPEX dekker løpende driftskostnader som husleie eller lønn. En månedlig husleie på 200 er vanligvis en driftskostnad, til forskjell fra kjøp av utstyr."
+    ],
+    "Depreciation expense": [
+      "Avskrivningskostnad",
+      "Avskrivning fordeler en eiendels avskrivbare kostnad over levetiden. Utstyr til 1 000 med null restverdi over fem år har lineær årlig avskrivning på 200."
+    ],
+    "Working capital": [
+      "Arbeidskapital",
+      "Netto arbeidskapital er omløpsmidler minus kortsiktig gjeld. Omløpsmidler på 500 og kortsiktig gjeld på 300 gir 200; det er ikke det samme som kontanter."
+    ],
+    "Break-even point": [
+      "Nullpunkt (break-even)",
+      "Nullpunktet er salgsnivået der inntektene dekker kostnadene. Faste kostnader på 100 og dekningsbidrag på 5 per enhet krever 20 enheter for å nå nullpunktet i en enkel modell."
+    ],
+    "Accounts receivable": [
+      "Kundefordringer",
+      "Fordringer er beløp som kunder eller andre skylder en bedrift. Et salg fakturert med 100 men ikke betalt, skaper en fordring, ikke mottatte penger."
+    ],
+    "Accounts payable": [
+      "Leverandørgjeld",
+      "Leverandørgjeld er beløp en virksomhet skylder leverandører eller andre. En ubetalt leverandørfaktura på 80 er en forpliktelse frem til oppgjør."
+    ],
+    "Free cash flow": [
+      "Fri kontantstrøm",
+      "Et vanlig mål på fri kontantstrøm trekker investeringer i anleggsmidler fra kontantstrømmen fra drift. Kontantstrøm fra drift på 200 minus CAPEX på 70 gir 130 etter den definisjonen."
+    ],
+    "Correlation": [
+      "Korrelasjon",
+      "Korrelasjon måler lineær samvariasjon på en skala fra −1 til +1. En verdi nær +1 indikerer lignende bevegelser i utvalget, ikke årsakssammenheng eller sikkerhet om fremtidig atferd."
+    ],
+    "Sharpe ratio": [
+      "Sharpe-ratio",
+      "Sharpe-ratioen sammenligner gjennomsnittlig meravkastning med standardavviket over like perioder. Meravkastning på 6 % og volatilitet på 12 % gir 0,5 ved sammenlignbare årsverdier."
+    ],
+    "Beta": [
+      "Beta",
+      "Beta anslår følsomheten til en eiendels avkastning for referanseindeksens avkastning. Beta på 1,2 antyder sterkere gjennomsnittlig samvariasjon i en tilpasset modell, ikke garantert prisreaksjon."
+    ],
+    "Rebalancing": [
+      "Rebalansering",
+      "Rebalansering justerer vektene i porteføljen mot valgt fordeling. Hvis en 50/50-portefølje blir 60/40, kan handler eller nye innskudd gjenopprette vektene, med mulige kostnader og skatter."
+    ],
+    "Hedging": [
+      "Risikodekning (hedging)",
+      "Hedging bruker en annen posisjon eller avtale for å redusere en bestemt risiko. En virksomhet med forpliktelser i utenlandsk valuta kan låse en fremtidig kurs; risikodekning har også kostnader og begrensninger."
+    ],
+    "Counterparty risk": [
+      "Motpartsrisiko",
+      "Motpartsrisiko er muligheten for at en annen part ikke oppfyller sine forpliktelser. En lønnsom kontrakt kan likevel gi tap hvis parten som skylder betaling, ikke kan betale."
+    ],
+    "Opportunity cost": [
+      "Alternativkostnad",
+      "Alternativkostnad er verdien av det beste alternativet man gir avkall på. Å bruke en ledig time på én oppgave betyr å gi avkall på nytten av den best mulige alternative bruken av timen."
+    ],
+    "Dollar-cost averaging (DCA)": [
+      "Fast beløpssparing (DCA)",
+      "DCA betyr å kjøpe med like pengebeløp med jevne intervaller. Å bruke 100 hver ved prisene 10 og 20 kjøper totalt 15 enheter til gjennomsnittlig kostnad 13,33; det eliminerer ikke tap."
+    ],
+    "Arbitrage": [
+      "Arbitrasje",
+      "Arbitrasje søker gevinst fra usammenhengende priser på likeverdig eksponering. En prisforskjell på 2 kan forsvinne etter gebyrer, overføringsforsinkelser og utførelsesrisiko."
+    ],
+    "Settlement": [
+      "Oppgjør",
+      "Oppgjør er fullføringen av byttet av eiendeler og betaling etter en handel. En utført handel kan komme før endelig levering avhengig av markedsreglene."
+    ],
+    "Time in force": [
+      "Ordrens gyldighetstid",
+      "Gyldighetstid angir når en ordre utløper eller kanselleres. En dagsordre utløper vanligvis ved slutten av markedsplassens handelsøkt hvis den ikke utføres."
+    ],
+    "Open interest": [
+      "Åpen kontraktsmengde (open interest)",
+      "Open interest teller utestående derivatkontrakter, ikke alle handler i løpet av en dag. Å åpne en ny matchet kontrakt øker tallet med én; å lukke en reduserer det med én."
+    ],
+    "VWAP": [
+      "Volumvektet gjennomsnittspris (VWAP)",
+      "VWAP vekter utførte priser med volum i en periode. Ti enheter til 5 og tjue til 8 gir (50+160)/30 = 7, ikke det enkle gjennomsnittet 6,5."
+    ],
+    "Bollinger Bands": [
+      "Bollinger-bånd",
+      "Disse båndene plasserer øvre og nedre grenser rundt et glidende gjennomsnitt ved hjelp av standardavvik. Bredere bånd indikerer større nylig spredning; å berøre et bånd garanterer ikke en vending."
+    ],
+    "Average true range (ATR)": [
+      "Gjennomsnittlig reelt prisintervall (ATR)",
+      "ATR jevner ut reelle prisintervaller som omfatter sprang fra forrige sluttkurs. Høyere ATR indikerer større nylige prisintervaller, ikke retningen på fremtidige bevegelser."
+    ],
+    "Price gap": [
+      "Prisgap",
+      "Et gap er et sprang mellom påfølgende handlede prisintervaller uten handler til mellomliggende priser i observerte data. En tidligere topp på 100 og påfølgende bunn på 105 illustrerer et oppadgående gap."
+    ],
+    "Breakout": [
+      "Utbrudd (breakout)",
+      "Et utbrudd beskriver at prisen beveger seg utenfor et tidligere observert intervall eller nivå. Å gå over motstand ved 100 kan kalles et utbrudd, men prisen kan falle under igjen."
+    ],
+    "Airdrop": [
+      "Tokenutdeling (airdrop)",
+      "En airdrop deler ut tokens til kvalifiserte adresser eller brukere etter prosjektets regler. Et krav om å motta utdelingen kan ha vilkår; uoppfordrede innløsningslenker kan være svindel."
+    ],
+    "Token unlock": [
+      "Opplåsing av tokens",
+      "En opplåsing frigir tidligere begrensede tokens til bruk eller overføring. Å låse opp 100 enheter innebærer ikke nødvendigvis å utstede nye enheter eller at alle blir solgt."
+    ],
+    "Wrapped token": [
+      "Innpakket token (wrapped token)",
+      "Et innpakket token representerer en annen eiendel etter en ordning med en bro, depotforvalter eller protokoll. Verdien avhenger av mekanismen og muligheten til å innløse eller opprettholde dekningen."
+    ],
+    "Governance token": [
+      "Styringstoken",
+      "Et styringstoken kan gi stemme- eller forslagsrett i en protokoll. Tokenet trenger ikke representere egenkapital, inntektsrettigheter eller reell kontroll hvis stemmene er konsentrert."
+    ],
+    "CBDC": [
+      "Digitale sentralbankpenger (CBDC)",
+      "En CBDC er digitale penger utstedt som en forpliktelse for sentralbanken. Den trenger ikke bruke en offentlig blokkjede og er forskjellig fra privat utstedte stablecoins."
+    ],
+    "Nonce": [
+      "Nonce",
+      "I Ethereum teller en kontos nonce utgående transaksjoner i rekkefølge og bidrar til å hindre gjentakelse. Ved utvinning har nonce en annen rolle som en verdi som varieres når man søker en gyldig hash."
+    ],
+    "UTXO": [
+      "Ubrukt transaksjonsutgang (UTXO)",
+      "En UTXO er en ubrukt transaksjonsutgang som brukes som inngang i en senere transaksjon. Bruk av en utgang på 10 kan gi en mottakerutgang og vekslepenger, minus gebyret."
+    ],
+    "Rollup": [
+      "Rollup",
+      "En rollup utfører eller samler transaksjoner utenfor L1 og publiserer data eller forpliktelser etter sin utforming. Reglene for verifisering og uttak avhenger av typen rollup."
+    ],
+    "Zero-knowledge proof": [
+      "Nullkunnskapsbevis",
+      "Et nullkunnskapsbevis kan fastslå en påstand uten å avsløre det private vitnet utover det påstanden innebærer. Et bevis kan for eksempel vise kjennskap til en hemmelighet uten å røpe den."
+    ],
+    "Slashing": [
+      "Straffet innsats (slashing)",
+      "Slashing straffer bestemte validatorbrudd ved å redusere innsatsen etter protokollreglene. Ikke all nedetid utløser slashing; de nøyaktige straffene varierer mellom nettverk."
+    ],
+    "Block explorer": [
+      "Blokkjedeutforsker",
+      "En blokkjedeutforsker viser indeksert offentlig hovedbokinformasjon. En transaksjonsidentifikator kan brukes til å sjekke status, men utforskeren er ikke selv konsensusmyndigheten."
+    ],
+    "Overcollateralization": [
+      "Oversikkerhet (overcollateralization)",
+      "Oversikkerhet betyr at sikkerhetsverdien overstiger gjelden. Sikkerhet på 150 som sikrer gjeld på 100 gir et sikkerhetsforhold på 150 %; fallende priser kan likevel føre til tvangsavvikling."
+    ],
+    "Loan-to-value (LTV)": [
+      "Belåningsgrad (LTV)",
+      "LTV deler utestående gjeld på sikkerhetens verdi. Gjeld på 60 mot sikkerhet på 100 gir 60 %; hvis sikkerheten faller til 80, stiger LTV til 75 %."
+    ],
+    "Flash loan": [
+      "Øyeblikkslån (flash loan)",
+      "Et flash loan er et protokollån som må tilbakebetales i samme atomiske transaksjon, ellers reverseres transaksjonen etter reglene. Det er ikke et konvensjonelt langsiktig lån."
+    ],
+    "Liquid staking": [
+      "Likvid staking",
+      "Likvid staking gir typisk et overførbart token som representerer et krav knyttet til bundne eiendeler. Det medfører ytterligere kontrakts-, innløsnings- og prisrisiko."
+    ],
+    "Multisig": [
+      "Multisignatur (multisig)",
+      "En multisignaturordning krever et angitt antall godkjenninger for å autorisere transaksjoner. En 2-av-3-regel krever to av tre autoriserte underskrivere; tap av for mange nøkler kan sperre tilgangen."
+    ],
+    "Proof of reserves": [
+      "Reservebevis (proof of reserves)",
+      "Et reservebevis kan attestere bestemte eiendeler på et tidspunkt. Uten pålitelig informasjon om gjeld og kontroll fastslår det ikke alene soliditet."
+    ],
+    "Ponzi scheme": [
+      "Ponzi-svindel",
+      "En Ponzi-svindel betaler angitt avkastning med nye deltakeres penger i stedet for ekte bærekraftige inntekter. Den kollapser når innkommende penger ikke dekker lovede betalinger."
+    ],
+    "Wash trading": [
+      "Vaskehandel (wash trading)",
+      "Vaskehandel skaper misvisende handelsaktivitet uten reell endring i økonomisk eierskap. Stort rapportert volum kan dermed overdrive reell etterspørsel; slik atferd kan bryte markedsregler."
+    ],
+    "Earnings per share (EPS)": [
+      "Resultat per aksje (EPS)",
+      "EPS knytter resultatet som tilfaller ordinære aksjonærer til vektet gjennomsnittlig antall aksjer. Resultat på 200 over 100 aksjer gir grunnleggende EPS på 2."
+    ],
+    "Price-to-earnings (P/E)": [
+      "Pris/resultat (P/E)",
+      "P/E deler aksjeprisen på resultat per aksje. Pris på 60 og årlig EPS på 3 gir 20; det er ikke en garantert tilbakebetalingstid."
+    ],
+    "Price-to-book (P/B)": [
+      "Pris/bok (P/B)",
+      "P/B sammenligner markedsverdien av egenkapitalen med bokført egenkapital. Markedsverdi 200 og bokført egenkapital 100 gir 2; regnskapsverdier kan avvike fra økonomiske verdier."
+    ],
+    "Price-to-sales (P/S)": [
+      "Pris/omsetning (P/S)",
+      "P/S deler markedsverdien på årlig omsetning. Verdi på 300 og omsetning på 150 gir 2; omsetning alene viser ikke lønnsomhet."
+    ],
+    "Enterprise value (EV)": [
+      "Virksomhetsverdi (EV)",
+      "En forenklet EV legger sammen markedsverdi av egenkapital og gjeld og trekker fra kontanter. Med egenkapital 500, gjeld 100 og kontanter 50 er EV 550; mer utfyllende definisjoner inkluderer andre krav."
+    ],
+    "EV/EBITDA": [
+      "EV/EBITDA-multippel",
+      "Denne multippelen sammenligner virksomhetsverdi med EBITDA. EV på 600 og EBITDA på 100 gir 6; forskjeller i investeringer og gjeld betyr fortsatt noe."
+    ],
+    "Return on equity (ROE)": [
+      "Egenkapitalavkastning (ROE)",
+      "ROE sammenligner nettoresultat med gjennomsnittlig egenkapital. Overskudd på 20 ved gjennomsnittlig egenkapital på 100 gir 20 %; låneopptak kan påvirke forholdstallet."
+    ],
+    "Return on assets (ROA)": [
+      "Avkastning på eiendeler (ROA)",
+      "En vanlig ROA-beregning deler nettoresultatet på gjennomsnittlige eiendeler. Overskudd på 10 på eiendeler på 200 gir 5 %; beregningsmåter kan være ulike."
+    ],
+    "Current ratio": [
+      "Likviditetsgrad 1",
+      "Omløpsmidler dividert med kortsiktig gjeld måler kortsiktig balansedekning. Eiendeler på 150 og forpliktelser på 100 gir 1,5, ikke bevis på at regninger kan betales i tide."
+    ],
+    "Quick ratio": [
+      "Likviditetsgrad 2 (quick ratio)",
+      "Sammenligner lett realiserbare omløpsmidler med kortsiktig gjeld, vanligvis uten varelager. Likvide omløpsmidler på 80 mot gjeld på 100 gir 0,8."
+    ],
+    "Debt-to-equity": [
+      "Gjeldsgrad",
+      "Forholdet deler definert gjeld på egenkapital. Gjeld på 75 og egenkapital på 50 gir 1,5; gjeldsdefinisjoner varierer og negativ egenkapital kompliserer tolkningen."
+    ],
+    "Interest coverage": [
+      "Rentedekningsgrad",
+      "Et vanlig dekningsmål deler driftsresultat før renter og skatt på rentekostnader. EBIT på 80 og renter på 20 gir dekning på fire ganger."
+    ],
+    "Discounted cash flow (DCF)": [
+      "Diskontert kontantstrøm (DCF)",
+      "DCF anslår nåverdi fra fremtidige kontantstrømmer og diskonteringsrenter. Å motta 110 om ett år med 10 % diskonteringsrente har nåverdi 100; prognosene er usikre."
+    ],
+    "Net present value (NPV)": [
+      "Netto nåverdi (NPV)",
+      "NPV trekker nåverdien av utbetalingene fra nåverdien av innbetalingene. En investering som koster 100 med diskonterte innbetalinger på 120 har NPV 20 under sine forutsetninger."
+    ],
+    "Internal rate of return (IRR)": [
+      "Internrente (IRR)",
+      "IRR er en diskonteringsrente som gjør NPV lik null. Å betale 100 nå og motta 115 om ett år gir IRR på 15 %; komplekse kontantstrømmer kan ha flere løsninger."
+    ],
+    "Payback period": [
+      "Tilbakebetalingstid",
+      "Enkel tilbakebetalingstid anslår når samlede netto kontantinnbetalinger gjenvinner startkostnaden. Å bruke 120 og motta 30 hvert år gir fire år, uten hensyn til diskontering og senere strømmer."
+    ],
+    "Book value": [
+      "Bokført verdi",
+      "Bokført verdi er en balanseført verdi etter regnskapsreglene. Utstyr kjøpt for 500 med akkumulerte avskrivninger på 200 har bokført verdi 300 før andre justeringer."
+    ],
+    "Goodwill": [
+      "Goodwill (forretningsverdi)",
+      "Goodwill kan oppstå ved virksomhetskjøp når vederlaget overstiger identifiserbare nettoeiendeler etter regnskapsreglene. Den kan senere nedskrives; den er ikke kontanter."
+    ],
+    "Tax base": [
+      "Skattegrunnlag",
+      "Skattegrunnlaget er beløpet eller verdien som skatteberegningen gjelder. Hvis gjeldende grunnlag er 500 og flat sats 10 %, er skatten 50 før justeringer."
+    ],
+    "Marginal tax rate": [
+      "Marginalskattesats",
+      "Marginalsatsen gjelder en ekstra del av skattepliktig inntekt. En marginal skattesats på 20 % betyr ikke nødvendigvis at all inntekt skattlegges med 20 %."
+    ],
+    "Effective tax rate": [
+      "Effektiv skattesats",
+      "En effektiv skattesats sammenligner samlet skatt med valgt inntektsgrunnlag. Skatt på 150 av inntekt på 1 000 tilsvarer 15 %, selv om høyeste marginalskattesats er større."
+    ],
+    "Progressive tax": [
+      "Progressiv skatt",
+      "Progressiv skatt bruker høyere satser for høyere deler av skattegrunnlaget. I et hypotetisk system gir de første 100 med 10 % og de neste 100 med 20 % samlet skatt 30."
+    ],
+    "Tax deduction": [
+      "Inntektsfradrag",
+      "Et fradrag reduserer normalt skattegrunnlaget når det er tillatt. Et grunnlag på 500 minus et godkjent fradrag på 100 blir 400; faktisk adgang avhenger av jurisdiksjonen."
+    ],
+    "Tax credit": [
+      "Skattefradrag i beregnet skatt (tax credit)",
+      "I noen systemer reduserer et slikt skattefradrag beregnet skatt direkte. Skatt på 80 minus godkjent skattefradrag på 20 gir 60, med forbehold om lokale regler."
+    ],
+    "VAT": [
+      "Merverdiavgift (MVA)",
+      "MVA er en forbruksavgift som vanligvis innkreves gjennom produksjons- og distribusjonsledd med fradrag for kvalifisert inngående avgift. Ved en hypotetisk sats på 20 % blir en nettopris på 100 til 120."
+    ],
+    "Capital gain": [
+      "Kapitalgevinst",
+      "Kapitalgevinst er en realisert eller målt verdistigning i forhold til en eiendels kostpris. Salg til 130 etter kjøp til 100 gir gevinst på 30 før justeringer; skatteregler varierer."
+    ],
+    "Withholding tax": [
+      "Kildeskatt",
+      "Ved kildeskatt holder en utbetaler tilbake et skattebeløp og innbetaler det etter reglene. En bruttobetaling på 100 med 10 tilbakeholdt gir 90 mottatt; endelig skatteplikt kan avvike."
+    ],
+    "Tax residency": [
+      "Skattemessig bosted",
+      "Skattemessig bosted bestemmer en persons eller enhets skattemessige status etter gjeldende lover og avtaler. Statsborgerskap alene avgjør det ikke alltid; fysisk tilstedeværelse og andre tilknytninger kan spille en rolle."
+    ],
+    "Insurance premium": [
+      "Forsikringspremie",
+      "Premien er prisen som betales for forsikringsdekning. Å betale 20 per måned koster 240 over ett år dersom satsen er fast; dekningen avhenger av forsikringsvilkårene."
+    ],
+    "Insurance deductible": [
+      "Egenandel",
+      "En egenandel er et beløp forsikringstakeren selv bærer før relevant erstatning. Med dekket tap på 500 og egenandel på 100 kan en enkel forsikring betale 400."
+    ],
+    "Coverage limit": [
+      "Dekningsgrense",
+      "En dekningsgrense setter et tak på betaling for angitte tap etter forsikringsvilkårene. Et dekket tap på 1 500 med grense på 1 000 kan etterlate minst 500 udekket."
+    ],
+    "Insurance exclusion": [
+      "Forsikringsunntak",
+      "Et unntak angir omstendigheter eller tap som forsikringen ikke dekker. Et flomunntak kan for eksempel føre til at flomskader ikke erstattes selv om andre vannskader dekkes."
+    ],
+    "Insurance claim": [
+      "Forsikringskrav",
+      "Et krav er en anmodning om utbetaling etter forsikringen etter en dekket hendelse. Å sende inn krav starter vurderingen; det garanterer ikke godkjenning."
+    ],
+    "Underwriting": [
+      "Risikovurdering (underwriting)",
+      "Risikovurdering evaluerer risiko og avgjør om og på hvilke vilkår det skal tilbys dekning eller finansiering. Vurderingen kan føre til annen premie, grense eller avslag."
+    ],
+    "Reinsurance": [
+      "Gjenforsikring",
+      "Gjenforsikring overfører en del av en forsikringsgivers risiko til en annen forsikringsgiver etter kontrakt. Det kan spre store tap, men skaper også eksponering mot gjenforsikreren."
+    ],
+    "Debit card": [
+      "Debetkort",
+      "Et debetkort bruker normalt midler fra en tilknyttet konto i stedet for å opprette et kredittkortlån. En betaling kan godkjennes før kontoen endelig belastes."
+    ],
+    "Credit card": [
+      "Kredittkort",
+      "Et kredittkort tillater låneopptak innenfor en avtalt grense for betalinger. Et kjøp på 50 kan øke utestående gjeld med 50; renter avhenger av tilbakebetaling og kontraktsvilkår."
+    ],
+    "Payment authorization": [
+      "Betalingsautorisasjon",
+      "Autorisasjon kontrollerer om en betaling kan aksepteres og kan legge en midlertidig reservasjon. Det er ikke nødvendigvis den endelige overføringen av penger til brukerstedet."
+    ],
+    "Clearing": [
+      "Avregning (clearing)",
+      "Avregning beregner og avstemmer forpliktelser før oppgjør. Hvis to deltakere skylder hverandre henholdsvis 100 og 70, kan kvalifisert motregning etterlate en betalingsplikt på 30."
+    ],
+    "Chargeback": [
+      "Tilbakeføring ved innsigelse (chargeback)",
+      "En chargeback reverserer en kortbetaling gjennom en tvistesak etter kortnettverkets regler. Det er forskjellig fra frivillig refusjon fra brukerstedet og er ikke garantert i alle tvister."
+    ],
+    "Refund": [
+      "Refusjon",
+      "En refusjon returnerer hele eller deler av en tidligere betaling. Refusjon på 20 fra et kjøp på 50 gir nettobetaling på 30, uten hensyn til andre gebyrer."
+    ],
+    "IBAN": [
+      "Internasjonalt bankkontonummer (IBAN)",
+      "IBAN er en standardisert kontoidentifikator som brukes i deltakende banksystemer. Den identifiserer kontoen, ikke passordet; bekreft mottakeropplysningene før overføringer."
+    ],
+    "SWIFT": [
+      "SWIFT-nettverket",
+      "SWIFT gir standardisert sikker kommunikasjon mellom finansinstitusjoner. Meldinger formidler betalingsinstruksjoner; selve overføringen gjøres opp gjennom relevante kontoer eller systemer."
+    ],
+    "SEPA": [
+      "Felles eurobetalingsområde (SEPA)",
+      "SEPA harmoniserer bestemte eurobetalinger mellom deltakende land og institusjoner. Ikke enhver internasjonal overføring er en SEPA-overføring; adgang avhenger av ordningen."
+    ],
+    "Remittance": [
+      "Pengeoverføring (remittering)",
+      "Remittering betyr vanligvis penger sendt til en annen person, ofte til utlandet. Å sende 100 med gebyr på 3 kan koste avsenderen 103, avhengig av hvordan gebyrer belastes."
+    ],
+    "Payment gateway": [
+      "Betalingsgateway",
+      "En gateway ruter betalingsinformasjon mellom et brukersted og betalingstjenester. Den hjelper med å sende transaksjonsforespørsler, men er ikke nødvendigvis institusjonen som holder pengene."
+    ],
+    "Acquiring": [
+      "Kortinnløsning (acquiring)",
+      "Kortinnløsning er tjenesten på brukerstedets side for å godta kortbetalinger og relatert behandling. En butikk kan motta salgsinntekter minus kontraktsgebyrer etter oppgjøret."
+    ],
+    "Escrow": [
+      "Deponering (escrow)",
+      "Escrow holder penger eller eiendeler frem til avtalte frigivelsesvilkår er oppfylt. En mellommann kan for eksempel frigi betaling etter dokumentert levering; vilkår og risiko varierer."
+    ],
+    "Payment reconciliation": [
+      "Betalingsavstemming",
+      "Avstemming sammenligner betalingsregistreringer med kontoutskrifter og fakturaer. Hvis registreringene viser 100 men banken krediterer 97, kan forskjellen være et gebyr eller en feil som må undersøkes."
+    ],
+    "Fixed expenses": [
+      "Faste utgifter",
+      "Faste utgifter er relativt stabile i en valgt periode eller ved et bestemt aktivitetsnivå. Månedlig husleie på 400 kan være fast selv om matutgiftene endrer seg."
+    ],
+    "Variable expenses": [
+      "Variable utgifter",
+      "Variable utgifter endrer seg med aktivitet eller forbruk. Å betale 2 per tur gjør transportkostnaden 20 for ti turer og 40 for tjue."
+    ],
+    "Disposable income": [
+      "Disponibel inntekt",
+      "Disponibel inntekt er det som gjenstår etter relevante direkte skatter og lignende trekk etter definisjonen som brukes. Inntekt på 1 000 minus 150 gir 850 til forbruk eller sparing."
+    ],
+    "Savings rate": [
+      "Sparerate",
+      "Spareraten sammenligner sparing med et definert inntektsmål. Å spare 100 fra disponibel inntekt på 500 gir en rate på 20 %."
+    ],
+    "Sinking fund": [
+      "Avsetningsfond",
+      "Et avsetningsfond setter penger til side til en kjent fremtidig utgift. En planlagt regning på 240 om tolv måneder kan finansieres ved å spare 20 per måned."
+    ],
+    "Cash reserve": [
+      "Kontantreserve",
+      "En kontantreserve består av lett tilgjengelige midler holdt for usikre behov. En virksomhet som holder 300 til uforutsette lønnsutbetalinger, har en reserve fremfor nødvendigvis å gjøre en investering."
+    ],
+    "Debt consolidation": [
+      "Gjeldssamling",
+      "Gjeldssamling kombinerer flere gjeldsposter i én finansieringsordning. Færre betalinger kan forenkle administrasjon, men den nye totalkostnaden kan være høyere."
+    ],
+    "Loan term": [
+      "Lånets løpetid",
+      "Lånets løpetid er den avtalte varigheten for nedbetaling. Lengre løpetid kan redusere hvert terminbeløp, men øke totale renter under ellers like forhold."
+    ],
+    "Installment": [
+      "Avdrag (terminbetaling)",
+      "En terminbetaling er en planlagt delbetaling på en forpliktelse. Seks betalinger på 50 dekker 300 dersom det ikke kommer tilleggskostnader."
+    ],
+    "Arrears": [
+      "Restanser",
+      "Restanser er forfalte beløp som ikke er betalt innen datoen. En uteblitt betaling på 40 kan gi restanse på 40 pluss gjeldende gebyrer."
+    ],
+    "Debt service": [
+      "Gjeldsbetjening",
+      "Gjeldsbetjening er hovedstol og renter som skal betales i en periode. Å betale 80 i avdrag og 20 i renter på en måned gir gjeldsbetjening på 100 før andre gebyrer."
+    ],
+    "Unemployment rate": [
+      "Arbeidsledighetsrate",
+      "Arbeidsledighetsraten er andelen arbeidsledige i arbeidsstyrken etter en statistisk definisjon. Med 5 arbeidsledige og 95 sysselsatte er den 5 %, ikke 5 % av hele befolkningen."
+    ],
+    "Productivity": [
+      "Produktivitet",
+      "Produktivitet sammenligner produksjon med innsatsfaktorer som arbeidstimer. Å produsere 60 enheter på ti timer gir seks enheter per time, uavhengig av salgsprisen."
+    ],
+    "Business cycle": [
+      "Konjunktursyklus",
+      "En konjunktursyklus beskriver vekslende perioder med ekspanderende og avtakende økonomisk aktivitet. Fasene følger ikke en fast kalender eller forutsigbar varighet."
+    ],
+    "Money supply": [
+      "Pengemengde",
+      "Pengemengde måler pengelignende beholdninger ved hjelp av definerte aggregater. Kontanter og kvalifiserte bankinnskudd kan være inkludert; ulike aggregater dekker ulike instrumenter."
+    ],
+    "Quantitative tightening (QT)": [
+      "Kvantitativ innstramming (QT)",
+      "QT reduserer sentralbankens beholdning av eiendeler, for eksempel ved å la verdipapirer forfalle uten full reinvestering. Effekten på likviditet og renter avhenger av forholdene."
+    ],
+    "Yield curve": [
+      "Rentekurve",
+      "En rentekurve sammenligner avkastning på sammenlignbare gjeldspapirer med ulike løpetider. Ettårsrente på 3 % og tiårsrente på 4 % illustrerer en oppadgående kurve på disse punktene."
+    ],
+    "Primary market": [
+      "Primærmarked",
+      "Primærmarkedet selger nyutstedte verdipapirer til investorer. Et selskap som utsteder nye aksjer, kan motta salgsinntektene; senere videresalg er en egen transaksjon."
+    ],
+    "Secondary market": [
+      "Sekundærmarked",
+      "Sekundærmarkedet handler tidligere utstedte verdipapirer mellom innehavere. Å kjøpe en eksisterende aksje fra en annen investor finansierer vanligvis ikke utstederen direkte."
+    ],
+    "Issuer": [
+      "Utsteder",
+      "En utsteder oppretter verdipapirer eller instrumenter etter gjeldende regler. Et selskap som utsteder obligasjoner, påtar seg kontraktsmessige forpliktelser overfor obligasjonseiere."
+    ],
+    "Broker": [
+      "Megler",
+      "En megler formidler transaksjoner for kunder etter tjenestevilkårene. Den kan kreve provisjoner eller få annen godtgjørelse; utførelses- og depotordninger varierer."
+    ],
+    "Benchmark index": [
+      "Referanseindeks",
+      "En referanseindeks følger en definert kurv eller et markedssegment. En portefølje som gir 6 % avkastning når en passende referanseindeks gir 8 %, ligger etter med to prosentpoeng."
+    ],
+    "Treasury bill": [
+      "Statskasseveksel (sertifikat)",
+      "En statskasseveksel er et kortsiktig statlig gjeldsinstrument, ofte solgt under pålydende. Kjøp for 98 og mottak av 100 ved forfall gir 2 før kostnader."
+    ],
+    "Convertible bond": [
+      "Konvertibel obligasjon",
+      "En konvertibel obligasjon kan byttes mot bestemte aksjer etter vilkårene. Verdien avhenger av utsiktene til tilbakebetaling av gjeld og konverteringsrettighetene."
+    ],
+    "Forward contract": [
+      "Terminkontrakt (forward)",
+      "En forward avtaler i dag en handel eller et oppgjør på en fremtidig dato. I motsetning til standardiserte børsomsatte futures forhandles forwardkontrakter ofte individuelt og utsetter partene for motpartsrisiko."
+    ],
+    "Swap contract": [
+      "Bytteavtale (swap)",
+      "En swap bytter avtalte kontantstrømmer eller eksponeringer mellom partene. En rentebytteavtale kan bytte fastrentebetalinger mot flytende rentebetalinger etter kontrakten."
+    ],
+    "Option premium": [
+      "Opsjonspremie",
+      "Premien er prisen som betales for en opsjon. Å betale 3 per enhet for en kjøpsopsjon med indre verdi 5 ved utløp gir nettogevinst 2 per enhet før gebyrer."
+    ],
+    "Gross profit": [
+      "Bruttofortjeneste",
+      "Bruttofortjeneste er omsetning minus relevant varekostnad. Omsetning på 250 og varekostnad på 150 gir bruttofortjeneste 100 før andre utgifter."
+    ],
+    "Operating profit": [
+      "Driftsresultat",
+      "Driftsresultatet måler resultatene fra driften etter gjeldende regnskapsoppstilling. Bruttofortjeneste på 100 minus driftskostnader på 60 gir 40 i et forenklet eksempel."
+    ],
+    "Retained earnings": [
+      "Tilbakeholdt overskudd",
+      "Tilbakeholdt overskudd samler innregnede resultater minus utdelinger og relevante justeringer. Overskudd på 50 med utbytte på 20 øker tilbakeholdt overskudd med 30 før andre endringer."
+    ],
+    "Inventory": [
+      "Varelager",
+      "Varelager inkluderer varer eller materialer holdt for salg eller produksjon. Kjøp av ti artikler til 5 gir lagerkostnad på 50 før andre kvalifiserende kostnader eller nedskrivninger."
+    ],
+    "Accrual accounting": [
+      "Periodiseringsregnskap",
+      "Periodiseringsregnskap innregner økonomiske hendelser når innregningskriteriene er oppfylt, ikke bare når penger flyttes. En levert tjeneste kan gi inntekt før kunden betaler."
+    ],
+    "Cash accounting": [
+      "Kontantregnskap",
+      "Kontantregnskap registrerer normalt innbetalinger og utbetalinger når pengene skifter eier etter reglene. En kunde som betaler neste måned, kan flytte den bokførte innbetalingen til den måneden."
+    ],
+    "Contribution margin": [
+      "Dekningsbidrag",
+      "Dekningsbidrag er salgsinntekter minus variable kostnader. Salg til 20 med variabel kostnad 12 etterlater 8 til å dekke faste kostnader og overskudd."
+    ],
+    "Markup": [
+      "Påslag",
+      "Påslag måler økningen over kostnad, vanligvis som prosent av kostnaden. Kostnad på 80 og salgspris på 100 gir 25 % påslag, men 20 % bruttomargin."
+    ],
+    "Burn rate": [
+      "Kontantforbruksrate (burn rate)",
+      "Netto burn rate beskriver hvor raskt kontantreservene synker. Hvis et oppstartsselskap bruker 50 og mottar 20 månedlig, er forenklet netto forbruk 30 per måned."
+    ],
+    "Cash runway": [
+      "Kontantbeholdningens varighet (cash runway)",
+      "Runway anslår hvor lenge tilgjengelige kontanter varer ved en antatt forbruksrate. Kontanter på 300 og månedlig nettoforbruk på 30 tilsier ti måneder dersom forholdene er uendret."
+    ],
+    "Tick size": [
+      "Minste prissteg (tick size)",
+      "Tick size er det minste tillatte prissteget på en markedsplass. Med tick på 0,05 kan noteringer på 10,00 og 10,05 være gyldige, men ikke 10,03."
+    ],
+    "Lot size": [
+      "Poststørrelse (lot size)",
+      "En poststørrelse angir en handelsmengde eller tillatt mengdeintervall. En post på 10 enheter kan bety at ordrer legges i multipler av 10 etter markedsreglene."
+    ],
+    "Notional value": [
+      "Nominell kontraktsverdi",
+      "Nominell verdi måler en posisjons underliggende eksponering. En kontrakt på 20 enheter til pris 50 har nominell verdi 1 000, ikke nødvendigvis den betalte marginen."
+    ],
+    "Good-till-cancelled (GTC)": [
+      "Gyldig til kansellering (GTC)",
+      "GTC holder en ordre aktiv til utførelse, kansellering eller utløp definert av markedsplassen. Betegnelsen garanterer ikke ubegrenset gyldighet på alle plattformer."
+    ],
+    "Immediate-or-cancel (IOC)": [
+      "Umiddelbar utførelse eller kansellering (IOC)",
+      "IOC utføres umiddelbart så langt det er mulig og kansellerer eventuell uutført rest. Hvis bare 30 av 50 kan utføres, kanselleres de resterende 20 etter vanlige IOC-regler."
+    ],
+    "Fill-or-kill (FOK)": [
+      "Full utførelse eller kansellering (FOK)",
+      "FOK krever umiddelbar full utførelse eller kansellering. En ordre på 50 med bare 30 tilgjengelige vil ikke bli delvis utført etter vanlige FOK-regler."
+    ],
+    "Mark price": [
+      "Referansepris (mark price)",
+      "Noen derivatmarkedsplasser bruker en beregnet referansepris for urealiserte resultater eller tvangsavvikling. Den kan avvike fra sist omsatte pris, avhengig av markedsplassens metode."
+    ],
+    "Margin call": [
+      "Marginkrav (margin call)",
+      "Et marginkrav ber om ekstra sikkerhet eller reduksjon av eksponering etter at et krav er brutt. Noen plattformer avvikler automatisk uten tid til å svare."
+    ],
+    "Doji": [
+      "Doji",
+      "En doji har åpning- og sluttkurs som er like eller svært nær hverandre. Den beskriver ubesluttsomhet eller balanse i et intervall, ikke et garantert vendepunkt."
+    ],
+    "Hammer candlestick": [
+      "Hammerlysestake",
+      "En hammerform har en liten kropp nær toppen og en lang nedre skygge, ofte diskutert etter et fall. Den beskriver avvisning av en pris i perioden, ikke bevis på oppgang."
+    ],
+    "Engulfing pattern": [
+      "Omsluttende mønster (engulfing)",
+      "Et omsluttende mønster betyr vanligvis at den andre virkelige kroppen dekker den forrige i motsatt retning. Mønsterets tolkning avhenger av sammenhengen og gir ikke prediktiv sikkerhet."
+    ],
+    "Momentum": [
+      "Momentum",
+      "Momentum beskriver hastigheten eller styrken til nylige prisbevegelser. En økning fra 100 til 110 over fem perioder har enkelt prismomentum på 10 etter dette målet."
+    ],
+    "Stochastic oscillator": [
+      "Stokastisk oscillator",
+      "Den stokastiske oscillatoren sammenligner sluttkurs med et nylig høy-lav-intervall. En sluttkurs på 90 innenfor intervallet 50–100 gir rå %K på 80 etter den vanlige formelen."
+    ],
+    "False breakout": [
+      "Falskt utbrudd",
+      "Et falskt utbrudd oppstår når prisen passerer et nivå, men deretter vender tilbake til forrige intervall. Å gå over 100 og falle tilbake til 98 kan illustrere det i ettertid."
+    ],
+    "Market risk": [
+      "Markedsrisiko",
+      "Markedsrisiko er eksponering for endringer i markedspriser, renter eller valutakurser. En eiendel verdt 100 som faller til 80 illustrerer et mulig markedstap på 20."
+    ],
+    "Credit risk": [
+      "Kredittrisiko",
+      "Kredittrisiko er muligheten for at en låntaker eller utsteder ikke oppfyller avtalte betalingsforpliktelser. En obligasjon kan tape verdi hvis utsteders tilbakebetalingsevne svekkes."
+    ],
+    "Liquidity risk": [
+      "Likviditetsrisiko",
+      "Likviditetsrisiko omfatter vanskeligheter med å selge en eiendel til rimelige priser eller oppfylle betalinger ved forfall. En tilsynelatende verdi på 100 hjelper ikke hvis ingen kjøper er tilgjengelig når kontanter trengs."
+    ],
+    "Operational risk": [
+      "Operasjonell risiko",
+      "Operasjonell risiko oppstår fra svikt i prosesser, mennesker, systemer eller eksterne hendelser. Et avbrudd i betalingssystemet kan føre til tap selv om eiendelsprisene er stabile."
+    ],
+    "Concentration risk": [
+      "Konsentrasjonsrisiko",
+      "Konsentrasjonsrisiko er overdreven eksponering mot én eiendel, utsteder eller felles risikokilde. Å eie fem eiendeler fra én bransje kan fortsatt gi vesentlig felles eksponering."
+    ],
+    "Scenario analysis": [
+      "Scenarioanalyse",
+      "Scenarioanalyse undersøker mulige utfall under ulike antatte forhold. Sammenligning av salgsfall på 5 %, 15 % og 30 % bidrar til å utforske følsomhet uten å forutsi sannsynligheter."
+    ],
+    "Stress testing": [
+      "Stresstesting",
+      "Stresstesting undersøker motstandskraft under alvorlige, men plausible forutsetninger. Å teste et kraftig prisfall og forsinkede betalinger kan avdekke sårbarheter; det dekker ikke alle fremtidige hendelser."
+    ],
+    "Total token supply": [
+      "Totalt tokentilbud",
+      "Totalt tilbud teller vanligvis utstedte tokens minus anerkjente brenninger. Hvis 1 000 ble utstedt og 100 brent, er totalt tilbud 900 etter denne definisjonen; noen kan fortsatt være låst."
+    ],
+    "Initial coin offering (ICO)": [
+      "Første tokentilbud (ICO)",
+      "En ICO distribuerer tokens for å skaffe ressurser til et prosjekt. Tokenrettigheter, informasjon, regulatorisk behandling og risikoen for at prosjektet mislykkes varierer betydelig."
+    ],
+    "Utility token": [
+      "Nyttetoken (utility token)",
+      "Et nyttetoken er vanligvis laget for å gi tilgang til en tjeneste eller funksjon. Betegnelsen alene fastslår ikke juridisk klassifisering, innløsningsrettigheter eller prisstabilitet."
+    ],
+    "Tokenized asset": [
+      "Tokenisert eiendel",
+      "Tokenisering representerer en eiendel eller et tilknyttet krav med digitale tokens. Et token knyttet til en eiendom gir ikke automatisk juridisk eierskap; dokumentasjon og rettigheter som kan håndheves, er viktige."
+    ],
+    "Real-world assets (RWA)": [
+      "Virkelige eiendeler (RWA)",
+      "I kryptosammenheng er RWA eiendeler eller krav utenfor blokkjeden som representeres eller brukes i blokkjedesystemer. Et token knyttet til en obligasjon avhenger av juridiske og forvaltningsmessige ordninger utenfor kjeden."
+    ],
+    "Digital signature": [
+      "Digital signatur",
+      "En kryptografisk signatur lar andre verifisere autorisasjon og meldingsintegritet ved hjelp av en offentlig nøkkel. Endring av en signert transaksjon gjør normalt signaturen ugyldig; signaturen skjuler ikke meldingen."
+    ],
+    "Merkle tree": [
+      "Merkle-tre",
+      "Et Merkle-tre kombinerer hasher til en rot som forplikter seg til et datasett. Et inkluderingsbevis kan verifisere én registrering med et lite sett hasher i stedet for å laste ned alle registreringene."
+    ],
+    "Chain reorganization": [
+      "Omorganisering av blokkjeden",
+      "En omorganisering erstatter en nylig akseptert kjedehistorikk med en annen gyldig historikk etter konsensusreglene. Tidligere inkluderte transaksjoner kan bli ventende på nytt eller bli inkludert et annet sted."
+    ],
+    "Account abstraction": [
+      "Kontoabstraksjon",
+      "Kontoabstraksjon tillater programmerbar transaksjonsautorisasjon fremfor å basere seg utelukkende på én nøkkel. En smartkonto kan kreve flere godkjenninger eller støtte gjenoppretting i henhold til koden."
+    ],
+    "Maximal extractable value (MEV)": [
+      "Maksimal utvinnbar verdi (MEV)",
+      "MEV er verdi som kan hentes ut gjennom valg om inkludering og rekkefølge av transaksjoner i blokker. Slike insentiver kan påvirke brukernes utførelseskostnader og nettverkets utforming."
+    ],
+    "EVM": [
+      "Ethereum Virtual Machine (EVM)",
+      "EVM er utførelsesmiljøet for bytekode til smarte kontrakter i Ethereum. Nodene behandler operasjoner etter felles regler slik at de kan bli enige om tilstandsendringer."
+    ],
+    "Liquidity mining": [
+      "Likviditetsutvinning (liquidity mining)",
+      "Likviditetsutvinning belønner kvalifisert likviditetstilførsel med insentiver, ofte tokens. Belønningene kan tape verdi og trenger ikke dekke tap i underliggende posisjon."
+    ],
+    "Health factor": [
+      "Helsefaktor (health factor)",
+      "Noen låneprotokoller beregner en helsefaktor fra justert sikkerhet og gjeld. En verdi nær protokollens likvidasjonsgrense indikerer sårbarhet; formlene varierer."
+    ],
+    "Price impact": [
+      "Prispåvirkning (price impact)",
+      "Prispåvirkning er endringen i tilgjengelig kurs som skyldes handelens egen størrelse. Et større bytte mot en grunn pool kan gi en dårligere gjennomsnittspris selv uten eksterne handler."
+    ],
+    "Protocol treasury": [
+      "Protokollkasse (treasury)",
+      "En protokollkasse holder ressurser til godkjente formål som utvikling eller insentiver. Beholdningen er ikke nødvendigvis utdelbar til tokeneiere."
+    ],
+    "Social engineering": [
+      "Sosial manipulering",
+      "Sosial manipulering påvirker mennesker til å avsløre informasjon eller godkjenne handlinger. En angivelig hastende supportforespørsel kan være laget for å omgå normal verifisering."
+    ],
+    "Address poisoning": [
+      "Adresseforgiftning (address poisoning)",
+      "Adresseforgiftning forsøker å få en misvisende adresse til å vises i transaksjonshistorikken. Å sammenligne hele mottakeradressen med en uavhengig verifisert adresse hjelper med å unngå feiloverføringer."
+    ],
+    "Recovery scam": [
+      "Gjenopprettingssvindel",
+      "Slike svindler lover å gjenopprette tapte eiendeler i bytte mot gebyrer eller sensitiv informasjon. Et løfte om garantert gjenoppretting er ikke bevis på evne; ikke oppgi lommebokens hemmeligheter."
+    ],
+    "Loss aversion": [
+      "Tapsaversjon",
+      "Tapsaversjon beskriver tendensen til å oppleve tap sterkere enn tilsvarende gevinster. Å tape 10 kan føles mer smertefullt enn det føles godt å vinne 10, og påvirke beslutninger."
+    ],
+    "Confirmation bias": [
+      "Bekreftelsesskjevhet",
+      "Bekreftelsesskjevhet favoriserer informasjon som støtter eksisterende oppfatninger. En person kan legge merke til positive prognoser om en eiendel de eier og overse troverdig motstridende bevis."
+    ],
+    "Sunk cost fallacy": [
+      "Feilslutningen om irreversible kostnader",
+      "Feilslutningen behandler tidligere kostnader som ikke kan gjenvinnes, som en grunn til å fortsette. Penger som allerede er brukt, kommer ikke tilbake bare ved å bruke mer; fremtidige kostnader og nytte er separate."
+    ]
+  }
+}
