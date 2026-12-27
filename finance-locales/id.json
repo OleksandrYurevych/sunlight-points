@@ -1,0 +1,1510 @@
+{
+  "version": 1,
+  "locale": "id",
+  "entries": {
+    "Budget": [
+      "Anggaran",
+      "Anggaran merencanakan pendapatan dan pengeluaran selama suatu periode. Dengan pendapatan 1.000 dan pengeluaran 800, tersedia sisa 200 untuk dialokasikan."
+    ],
+    "Savings": [
+      "Tabungan",
+      "Tabungan adalah sumber daya yang disisihkan untuk kebutuhan mendatang. Menabung 50 per bulan selama 12 bulan menghasilkan 600 sebelum bunga."
+    ],
+    "Inflation": [
+      "Inflasi",
+      "Inflasi adalah kenaikan tingkat harga umum yang berkelanjutan, sehingga daya beli menurun. Jika harga sekeranjang barang awalnya 100 lalu 110, harganya naik 10%."
+    ],
+    "Liquidity": [
+      "Likuiditas",
+      "Likuiditas adalah kemampuan bertransaksi dengan cepat tanpa banyak mengubah harga. Pasar dengan banyak pembeli di sekitar harga saat ini lebih likuid daripada pasar dengan satu penawaran beli yang jauh."
+    ],
+    "Interest": [
+      "Bunga",
+      "Bunga adalah biaya meminjam atau imbalan atas modal yang dipinjamkan. Dengan bunga sederhana tahunan 5%, dana 1.000 menghasilkan atau memerlukan biaya 50 dalam setahun sebelum biaya lainnya."
+    ],
+    "Diversification": [
+      "Diversifikasi",
+      "Diversifikasi menyebarkan eksposur ke berbagai sumber risiko. Memiliki tiga aset yang merespons peristiwa secara berbeda dapat mengurangi konsentrasi, tetapi tidak menghilangkan kerugian."
+    ],
+    "Risk": [
+      "Risiko",
+      "Risiko adalah ketidakpastian hasil, termasuk kerugian, keterlambatan akses, atau kegagalan. Aset yang berpotensi turun 20% memiliki risiko penurunan meskipun juga mungkin naik."
+    ],
+    "Cash flow": [
+      "Arus kas",
+      "Arus kas mengukur uang yang benar-benar diterima dan dibayarkan. Usaha yang menerima 300 dan membayar 400 minggu ini memiliki arus kas bersih −100 meskipun membukukan laba."
+    ],
+    "Asset": [
+      "Aset",
+      "Aset adalah sumber daya yang dikendalikan atau dimiliki dan berpotensi memberikan manfaat ekonomi. Kas, peralatan, atau klaim keuangan dapat menjadi aset; nilainya dapat berubah."
+    ],
+    "Liability": [
+      "Liabilitas (kewajiban)",
+      "Liabilitas adalah kewajiban yang ada untuk menyerahkan sumber daya. Saldo pinjaman 500 merupakan liabilitas meskipun pembayaran baru jatuh tempo tahun depan."
+    ],
+    "Order": [
+      "Pesanan perdagangan (order)",
+      "Order memberi instruksi kepada pasar untuk membeli atau menjual dengan persyaratan tertentu. Menawarkan 100 unit untuk 50 unit aset lain membuat order, belum tentu transaksi yang selesai."
+    ],
+    "Limit order": [
+      "Pesanan berbatas harga (limit order)",
+      "Limit beli menentukan harga maksimum, sedangkan limit jual menentukan harga minimum. Limit beli 10 mengizinkan harga 10 atau lebih rendah, tetapi mungkin tidak terpenuhi. Pencocokan otomatis SunPoint Center menggunakan harga dan jumlah yang persis sama."
+    ],
+    "Order book": [
+      "Buku pesanan (order book)",
+      "Buku pesanan menampilkan penawaran beli dan jual yang masih aktif pada berbagai harga dan jumlah. Penawaran membeli 10 unit pada harga 5 bukan bukti bahwa perdagangan pada harga 5 telah terjadi."
+    ],
+    "Trading pair": [
+      "Pasangan perdagangan",
+      "Pasangan perdagangan menampilkan harga satu aset dalam aset lain. Pada A/B dengan harga 2, satu A berharga dua B. SP dan MV adalah contoh aset virtual dalam proyek."
+    ],
+    "Trading volume": [
+      "Volume perdagangan",
+      "Volume mengukur transaksi yang telah dieksekusi selama suatu periode, dalam unit atau nilai kuotasi. Perdagangan 10 dan 15 unit menghasilkan volume 25 unit; order terbuka tidak dihitung."
+    ],
+    "Candlestick": [
+      "Candlestick (lilin Jepang)",
+      "Candlestick merangkum harga pembukaan, tertinggi, terendah, dan penutupan dalam suatu interval. Dengan O=10, H=14, L=9, C=12, badan terbentang dari 10 hingga 12 dan sumbu mencapai 9 serta 14."
+    ],
+    "Spread": [
+      "Selisih harga beli-jual (spread)",
+      "Spread adalah selisih antara harga jual terbaik dan harga beli terbaik. Jika pembeli menawarkan 98 dan penjual meminta 100, spread adalah 2; ini biaya perdagangan tersirat, bukan komisi."
+    ],
+    "Reserved assets": [
+      "Aset yang dicadangkan",
+      "Aset yang dicadangkan untuk order terbuka tidak dapat dibelanjakan kembali. Jika dari saldo 100 dicadangkan 30, hanya 70 yang tersedia hingga eksekusi atau pelepasan."
+    ],
+    "Volatility": [
+      "Volatilitas",
+      "Volatilitas menggambarkan besarnya perubahan harga, bukan arahnya. Harga yang bergerak dari 100 ke 120 lalu 90 lebih berfluktuasi daripada harga yang bertahan di sekitar 100."
+    ],
+    "Commission": [
+      "Komisi",
+      "Komisi merupakan biaya eksplisit untuk layanan atau perdagangan. Dengan biaya 2% atas 100, biayanya adalah 2; biaya sesungguhnya bergantung pada aturan yang berlaku."
+    ],
+    "Income": [
+      "Pendapatan",
+      "Pendapatan adalah nilai yang diperoleh dalam suatu periode. Gaji 800 ditambah 100 dari pekerjaan lepas menghasilkan pendapatan 900 sebelum potongan."
+    ],
+    "Expense": [
+      "Pengeluaran",
+      "Pengeluaran adalah biaya untuk memenuhi kebutuhan atau menjalankan bisnis. Sewa 300 dan makanan 200 menghasilkan total pengeluaran 500."
+    ],
+    "Profit": [
+      "Laba",
+      "Laba adalah pendapatan dikurangi pengeluaran yang berlaku dalam suatu periode. Pendapatan 500 dikurangi biaya 350 menghasilkan laba 150 sebelum pajak yang belum diperhitungkan."
+    ],
+    "Loss": [
+      "Kerugian",
+      "Kerugian terjadi ketika biaya melebihi pendapatan atau aset dijual di bawah biaya perolehannya. Membeli pada 100 dan menjual pada 80 menimbulkan kerugian 20 sebelum biaya."
+    ],
+    "Net worth": [
+      "Kekayaan bersih",
+      "Kekayaan bersih sama dengan aset dikurangi liabilitas. Aset 5.000 dan utang 2.000 menyisakan kekayaan bersih 3.000."
+    ],
+    "Principal": [
+      "Pokok pinjaman",
+      "Pokok adalah jumlah awal atau yang masih terutang sebelum bunga. Untuk pinjaman 1.000 dengan bunga 50, pokok awalnya adalah 1.000."
+    ],
+    "Compound interest": [
+      "Bunga majemuk",
+      "Pemajemukan menerapkan imbal hasil pada pokok maupun imbal hasil yang terakumulasi. Pada tingkat konstan 10% per tahun, 100 menjadi 110 lalu 121 setelah dua tahun, tanpa biaya."
+    ],
+    "Purchasing power": [
+      "Daya beli",
+      "Daya beli menunjukkan apa yang dapat dibeli dengan sejumlah uang. Jika roti naik dari 2 menjadi 2,5, uang 10 yang sama hanya membeli empat roti, bukan lima."
+    ],
+    "Deflation": [
+      "Deflasi",
+      "Deflasi adalah penurunan tingkat harga umum yang berkelanjutan. Penurunan harga secara luas sebesar 2% berbeda dari diskon satu produk; beban utang riil dapat meningkat."
+    ],
+    "Emergency fund": [
+      "Dana darurat",
+      "Dana darurat adalah tabungan yang mudah diakses untuk pengeluaran tak terduga atau kehilangan pendapatan. Perbaikan mendadak seharga 300 menggambarkan pentingnya likuiditas."
+    ],
+    "Debt": [
+      "Utang",
+      "Utang adalah nilai pinjaman yang terutang kepada pihak lain berdasarkan syarat yang disepakati. Pinjaman 1.000 yang dikembalikan dengan lima pembayaran masing-masing 220 membutuhkan biaya 100 di atas pokok."
+    ],
+    "Collateral": [
+      "Agunan",
+      "Agunan menjamin kewajiban dan dapat diambil atau dijual sesuai perjanjian jika pembayaran gagal. Pinjaman yang dijamin aset senilai 200 dapat membuat aset itu berisiko hilang."
+    ],
+    "Exchange rate": [
+      "Kurs valuta",
+      "Kurs menyatakan harga satu mata uang dalam mata uang lain. Pada 2 B per A, 10 A dikonversi menjadi 20 B sebelum spread dan biaya."
+    ],
+    "Real return": [
+      "Imbal hasil riil",
+      "Imbal hasil riil menyesuaikan imbal hasil nominal terhadap inflasi. Keuntungan nominal 10% dengan inflasi 5% bernilai sekitar 4,76% secara riil: 1,10/1,05−1."
+    ],
+    "ROI": [
+      "Imbal hasil investasi (ROI)",
+      "ROI membandingkan keuntungan bersih dengan biaya awal. Biaya 100 dan hasil bersih 120 memberikan ROI 20%; ukuran ini sendiri tidak memperhitungkan waktu."
+    ],
+    "Portfolio": [
+      "Portofolio",
+      "Portofolio adalah kumpulan aset yang dimiliki. Jika kepemilikan 60 dan 40 berjumlah 100, bobot awalnya adalah 60% dan 40%."
+    ],
+    "Drawdown": [
+      "Penurunan dari puncak (drawdown)",
+      "Drawdown mengukur penurunan dari puncak sebelumnya. Portofolio yang turun dari 1.000 menjadi 750 mengalami drawdown 25%; untuk kembali ke 1.000 diperlukan pertumbuhan 33,3%."
+    ],
+    "Position size": [
+      "Ukuran posisi",
+      "Ukuran posisi adalah jumlah yang terekspos dalam perdagangan. Dengan 100 unit dibeli pada harga 2, eksposur nosionalnya adalah 200; ini berbeda dari potensi kerugian."
+    ],
+    "Risk/reward ratio": [
+      "Rasio risiko/imbalan",
+      "Rasio ini membandingkan kerugian yang direncanakan dengan potensi keuntungan. Mengambil risiko 10 untuk kemungkinan keuntungan 20 berarti 1:2; rasio ini tidak menjelaskan probabilitas keberhasilan."
+    ],
+    "Bid": [
+      "Penawaran beli (bid)",
+      "Bid adalah harga yang ditawarkan pembeli. Bid pada 9 dan 10 menjadikan 10 sebagai harga beli terbaik, dengan asumsi order tersebut aktif."
+    ],
+    "Ask": [
+      "Penawaran jual (ask)",
+      "Ask adalah harga yang diminta penjual. Penawaran aktif pada 11 dan 12 menjadikan 11 sebagai harga jual terbaik."
+    ],
+    "Market order": [
+      "Pesanan pasar (market order)",
+      "Order pasar mengupayakan eksekusi segera terhadap order yang tersedia, bukan harga yang dijamin. Order besar mungkin terpenuhi pada beberapa harga."
+    ],
+    "Stop order": [
+      "Pesanan stop",
+      "Order stop aktif ketika harga pemicu tercapai, menurut aturan tempat perdagangan. Stop-market dengan pemicu 90 dapat dieksekusi di bawah 90 saat penurunan cepat."
+    ],
+    "Stop-limit order": [
+      "Pesanan stop-limit",
+      "Pemicu melepaskan limit order, bukan order pasar. Stop jual pada 90 dengan limit 88 mungkin tidak terpenuhi jika harga melompat turun ke 85."
+    ],
+    "Fill": [
+      "Eksekusi order (fill)",
+      "Fill adalah bagian order yang sudah dieksekusi. Jika 30 dari 100 unit diperdagangkan, order terisi sebagian sebesar 30 dan tersisa 70, apabila platform mendukung eksekusi parsial."
+    ],
+    "Maker": [
+      "Penyedia likuiditas (maker)",
+      "Maker menambah order yang menunggu dalam buku pesanan. Limit beli di bawah ask terbaik kerap menambah likuiditas alih-alih langsung berdagang."
+    ],
+    "Taker": [
+      "Pengambil likuiditas (taker)",
+      "Taker bertransaksi terhadap order yang sudah ada sehingga mengonsumsi likuiditas yang tersedia. Pembelian pasar yang cocok dengan order jual adalah contohnya."
+    ],
+    "Slippage": [
+      "Selip harga (slippage)",
+      "Slippage adalah perbedaan harga eksekusi yang diharapkan dengan harga aktual. Mengharapkan 10 tetapi membayar 10,2 berarti selip harga merugikan sebesar 0,2 per unit."
+    ],
+    "Market depth": [
+      "Kedalaman pasar",
+      "Kedalaman adalah jumlah yang ditawarkan pada berbagai tingkat harga. Jika hanya tersedia 5 unit pada 10 dan 20 pada 11, pembelian 10 unit dapat mencapai tingkat kedua."
+    ],
+    "Spot market": [
+      "Pasar spot",
+      "Pasar spot memperdagangkan aset untuk penyerahan menurut aturan penyelesaian biasa dari tempat perdagangan. Membeli koin di pasar spot berbeda dari membeli kontrak yang mengikuti harganya."
+    ],
+    "Futures": [
+      "Kontrak berjangka (futures)",
+      "Kontrak futures menetapkan eksposur terhadap aset untuk penyelesaian di masa depan dengan syarat baku. Nilainya dapat naik atau turun tanpa kepemilikan aset dasar."
+    ],
+    "Perpetual contract": [
+      "Kontrak perpetual",
+      "Derivatif perpetual biasanya tidak memiliki tanggal kedaluwarsa tetap. Pembayaran pendanaan dan aturan margin memengaruhi biaya; posisi dapat dilikuidasi."
+    ],
+    "Leverage": [
+      "Leverage (daya ungkit)",
+      "Leverage memperbesar eksposur relatif terhadap modal. Dengan margin 100 dan leverage 5×, eksposur 500; pergerakan merugikan 10% setara dengan 50 sebelum biaya lain."
+    ],
+    "Margin": [
+      "Margin",
+      "Margin adalah agunan yang diperlukan untuk mendukung eksposur dengan leverage. Persyaratan awal dan pemeliharaan berbeda; jatuh di bawah persyaratan pemeliharaan dapat memicu likuidasi."
+    ],
+    "Liquidation": [
+      "Likuidasi paksa",
+      "Likuidasi adalah pengurangan atau penutupan paksa menurut aturan agunan. Posisi dengan leverage dapat ditutup sebelum pemilik memilih keluar; biaya dan lompatan harga dapat memperburuk kerugian."
+    ],
+    "Long position": [
+      "Posisi long",
+      "Posisi long umumnya memperoleh manfaat saat harga aset naik dan rugi saat turun. Membeli pada 10 dan menjual pada 12 menghasilkan 2 per unit sebelum biaya."
+    ],
+    "Short position": [
+      "Posisi short",
+      "Posisi short umumnya untung saat harga turun dan rugi saat naik. Menjual aset pinjaman pada 10 dan membelinya kembali pada 8 menghasilkan 2 sebelum biaya; kerugian bisa besar."
+    ],
+    "Funding rate": [
+      "Tingkat pendanaan (funding rate)",
+      "Pendanaan adalah pembayaran berkala antara pihak-pihak di banyak pasar perpetual. Tanda dan perhitungannya menentukan siapa yang membayar; tarifnya dapat terus berubah."
+    ],
+    "OHLC": [
+      "OHLC (pembukaan, tertinggi, terendah, penutupan)",
+      "OHLC berarti harga pembukaan, tertinggi, terendah, dan penutupan. Nilai 10, 13, 8, dan 11 merangkum periode tetapi tidak mengungkapkan urutan harga di dalamnya."
+    ],
+    "Timeframe": [
+      "Kerangka waktu (timeframe)",
+      "Timeframe adalah interval yang diwakili satu batang grafik. Empat batang 15 menit mencakup satu jam, tetapi satu candlestick per jam menyembunyikan variasi internal."
+    ],
+    "Trend": [
+      "Tren",
+      "Tren adalah arah harga yang bertahan selama periode pengamatan. Puncak dan dasar yang semakin tinggi dapat menggambarkan tren naik, tetapi tidak menjamin kelanjutannya."
+    ],
+    "Support": [
+      "Dukungan (support)",
+      "Support adalah area tempat pembelian sebelumnya memperlambat penurunan. Beberapa pantulan dekat 90 dapat mengidentifikasi dukungan, tetapi tingkat itu dapat ditembus."
+    ],
+    "Resistance": [
+      "Resistensi",
+      "Resistensi adalah area tempat penjualan sebelumnya memperlambat kenaikan. Penolakan mendekati 110 dapat menunjukkan resistensi tanpa meramalkan harga mendatang."
+    ],
+    "Moving average (MA)": [
+      "Rata-rata bergerak (MA)",
+      "Rata-rata bergerak sederhana menghaluskan sejumlah pengamatan terkini. Harga 10, 12, dan 14 memiliki rata-rata tiga periode 12; indikator ini tertinggal dari harga."
+    ],
+    "EMA": [
+      "Rata-rata bergerak eksponensial (EMA)",
+      "EMA memberikan bobot lebih besar pada harga terkini daripada harga lama. EMA bereaksi lebih cepat daripada rata-rata sederhana dengan panjang yang sama, tetapi masih dapat menghasilkan sinyal menyesatkan."
+    ],
+    "RSI": [
+      "Indeks kekuatan relatif (RSI)",
+      "RSI adalah osilator momentum yang membandingkan kenaikan dan penurunan terkini pada skala 0–100. Bacaan di atas 70 dapat menunjukkan kenaikan kuat baru-baru ini, bukan sinyal jual otomatis."
+    ],
+    "MACD": [
+      "Konvergensi-divergensi rata-rata bergerak (MACD)",
+      "MACD biasanya mengurangkan EMA lambat dari EMA cepat dan membandingkannya dengan garis sinyal. Ini menggambarkan momentum tren; persilangan garis bukan ramalan yang terjamin."
+    ],
+    "Bull market": [
+      "Pasar naik (bull market)",
+      "Bull market adalah pasar yang naik secara luas selama periode berkelanjutan. Satu hari positif tidak cukup untuk menetapkannya."
+    ],
+    "Bear market": [
+      "Pasar turun (bear market)",
+      "Bear market adalah penurunan pasar yang luas dan berkelanjutan. Pemulihan sementara dapat terjadi tanpa mengakhiri penurunan yang lebih panjang."
+    ],
+    "Consolidation": [
+      "Konsolidasi",
+      "Konsolidasi menggambarkan periode pergerakan harga yang relatif sempit sesudah atau di antara tren. Harga yang berosilasi antara 95 dan 105 dapat menggambarkan rentang."
+    ],
+    "ATH / ATL": [
+      "Harga tertinggi dan terendah sepanjang sejarah (ATH/ATL)",
+      "ATH dan ATL adalah harga tertinggi dan terendah yang tercatat dalam riwayat tertentu. Keduanya bergantung pada tempat perdagangan dan cakupan data serta dapat terlampaui."
+    ],
+    "Blockchain": [
+      "Rantai blok (blockchain)",
+      "Blockchain menyimpan catatan berurutan dalam blok-blok tertaut yang diverifikasi menurut aturan jaringan. Mengubah catatan lama umumnya memerlukan penaklukan asumsi keamanan jaringan; catatan itu bukan mustahil diubah secara ajaib."
+    ],
+    "Cryptocurrency": [
+      "Kriptokurensi",
+      "Kriptokurensi adalah aset digital yang transfernya menggunakan otorisasi kriptografis dan buku besar jaringan. Nilai pasarnya dapat berfluktuasi dan berbeda dari simpanan bank."
+    ],
+    "Bitcoin (BTC)": [
+      "Bitcoin (BTC)",
+      "Bitcoin merupakan jaringan antarpihak dengan aset asli BTC yang menggunakan bukti kerja. Transaksi dicatat pada blockchain; kepemilikan dan harga adalah dua hal berbeda."
+    ],
+    "Ethereum (ETH)": [
+      "Ethereum (ETH)",
+      "Ethereum adalah blockchain yang dapat diprogram dan menggunakan ETH untuk biaya jaringan serta keamanan melalui bukti kepemilikan aset (proof-of-stake). Aplikasi dapat menjalankan kontrak pintar, tidak hanya mengirim saldo."
+    ],
+    "Coin": [
+      "Koin asli (coin)",
+      "Koin umumnya adalah aset asli suatu blockchain, seperti BTC pada Bitcoin atau ETH pada Ethereum. Koin asli dapat digunakan untuk membayar biaya jaringan."
+    ],
+    "Token": [
+      "Token",
+      "Token blockchain biasanya mewakili hak atau saldo yang dikelola kontrak atau protokol di jaringan yang sudah ada. Token tidak harus mempunyai blockchain sendiri atau nilai pasar."
+    ],
+    "Altcoin": [
+      "Altcoin",
+      "Altcoin adalah istilah informal untuk kriptokurensi selain Bitcoin, dengan penggunaan yang beragam. Sebutan tersebut tidak menyatakan kualitas atau risiko."
+    ],
+    "Stablecoin": [
+      "Koin stabil (stablecoin)",
+      "Stablecoin bertujuan mengikuti nilai acuan, sering kali mata uang fiat. Cadangan, agunan, atau algoritme dapat menopang patokan, tetapi token masih bisa kehilangan keterkaitan itu."
+    ],
+    "Depeg": [
+      "Pelepasan patokan harga (depeg)",
+      "Depeg terjadi ketika aset menyimpang dari harga target. Token yang terkait dolar dan diperdagangkan pada 0,85 dolar menggambarkan penyimpangan 15% di bawah target."
+    ],
+    "Tokenomics": [
+      "Ekonomi token (tokenomics)",
+      "Tokenomics menggambarkan pasokan, alokasi, jadwal pelepasan, dan insentif ekonomi sistem token. Pelepasan besar yang akan datang dapat meningkatkan pasokan beredar tanpa menjamin penurunan harga."
+    ],
+    "Market capitalization": [
+      "Kapitalisasi pasar",
+      "Kapitalisasi pasar umumnya sama dengan pasokan beredar dikalikan harga saat ini. Satu juta unit pada harga 2 menghasilkan 2 juta; angka itu bukan kas yang diinvestasikan atau dapat ditarik."
+    ],
+    "Circulating supply": [
+      "Pasokan beredar",
+      "Pasokan beredar memperkirakan unit yang tersedia bagi publik menurut metode penyedia data. Jika ada 1.000 token, tetapi 400 dikecualikan karena terkunci, pasokan beredar mungkin 600."
+    ],
+    "Maximum supply": [
+      "Pasokan maksimum",
+      "Pasokan maksimum adalah batas atas penerbitan menurut aturan protokol, jika ada. Batas 1.000 tidak berarti seluruh 1.000 telah diterbitkan."
+    ],
+    "FDV": [
+      "Valuasi terdilusi penuh (FDV)",
+      "FDV memperkirakan valuasi menggunakan ukuran pasokan yang lebih luas, biasanya pasokan maksimum, dikalikan harga saat ini. Batas 1.000 pada harga 2 memberikan 2.000, sesuai definisi penyedia data."
+    ],
+    "Minting": [
+      "Pencetakan token (minting)",
+      "Minting menciptakan unit baru menurut aturan token atau protokol. Menerbitkan 100 token baru menaikkan total pasokan 100 kecuali diimbangi perubahan lain."
+    ],
+    "Token burn": [
+      "Pembakaran token",
+      "Pembakaran menghapus token dari pasokan yang dapat dibelanjakan sesuai aturan protokol. Membakar 100 dari 1.000 menyisakan 900 yang dapat digunakan bila tidak ada perubahan lain; harga belum tentu naik."
+    ],
+    "Vesting": [
+      "Pelepasan bertahap (vesting)",
+      "Vesting membuat token yang dialokasikan tersedia menurut kondisi atau jadwal. Alokasi 120 yang dilepas merata setiap bulan selama 12 bulan menghasilkan 10 per bulan."
+    ],
+    "Halving": [
+      "Pengurangan separuh (halving)",
+      "Halving memotong separuh imbalan penerbitan yang ditentukan protokol. Imbalan yang turun dari 6 menjadi 3 mengurangi komponen penerbitan itu, bukan saldo yang sudah ada."
+    ],
+    "Hash": [
+      "Hash",
+      "Hash adalah ringkasan berpanjang tetap yang dihitung dari data melalui fungsi hash. Perubahan kecil masukan biasanya mengubah ringkasan secara signifikan; hashing bukan enkripsi."
+    ],
+    "Block": [
+      "Blok",
+      "Blok mengelompokkan catatan dan metadata menurut aturan blockchain. Biasanya blok merujuk pada blok sebelumnya; jaringan berbeda dalam cara blok dinyatakan diterima."
+    ],
+    "Node": [
+      "Node (simpul)",
+      "Node adalah perangkat lunak atau mesin yang berpartisipasi dalam jaringan. Sebagian memverifikasi catatan secara mandiri; sebagian lain melayani klien ringan atau meneruskan data."
+    ],
+    "Consensus": [
+      "Konsensus",
+      "Konsensus mencakup aturan dan mekanisme yang memungkinkan peserta menyetujui keadaan buku besar yang sah. Protokol berbeda menggunakan cara berbeda untuk menyelesaikan riwayat yang bersaing."
+    ],
+    "Proof of Work (PoW)": [
+      "Bukti kerja (PoW)",
+      "PoW menggunakan kerja komputasi untuk membuat pengajuan riwayat blok yang bersaing menjadi mahal. Penambang Bitcoin mencari hash yang valid, sementara node memverifikasi hasilnya."
+    ],
+    "Proof of Stake (PoS)": [
+      "Bukti kepemilikan aset (PoS)",
+      "PoS menggunakan aset yang dikunci dan insentif protokol untuk memilih atau mendisiplinkan validator. Aturannya beragam, dan perilaku curang dapat dikenai penalti."
+    ],
+    "Mining": [
+      "Penambangan (mining)",
+      "Penambangan pada PoW melibatkan persaingan menghasilkan blok yang valid melalui komputasi. Imbalan, biaya perangkat keras dan biaya energi menentukan hasil ekonomi; keuntungan tidak terjamin."
+    ],
+    "Validator": [
+      "Validator",
+      "Validator berpartisipasi memeriksa atau mengusulkan blok menurut aturan konsensus. Dalam banyak sistem PoS, validator harus mempertaruhkan aset dan memenuhi persyaratan ketersediaan."
+    ],
+    "Transaction ID (TxID)": [
+      "ID transaksi (TxID)",
+      "TxID mengidentifikasi transaksi jaringan dan membantu menemukan statusnya di penjelajah blok. ID saja tidak membuktikan bahwa eksekusinya berhasil."
+    ],
+    "Confirmation": [
+      "Konfirmasi",
+      "Konfirmasi menunjukkan penyertaan atau blok lanjutan menurut aturan jaringan. Lebih banyak konfirmasi sering mengurangi risiko pembalikan, tetapi kebijakan penerimaan berbeda."
+    ],
+    "Finality": [
+      "Finalitas",
+      "Finalitas menggambarkan seberapa kuat jaringan menganggap transaksi telah selesai. Sebagian protokol menawarkan finalitas probabilistik, sementara yang lain melakukan finalisasi eksplisit berdasarkan asumsi tertentu."
+    ],
+    "Mempool": [
+      "Mempool (kumpulan transaksi tertunda)",
+      "Mempool merupakan kumpulan transaksi tertunda pada sebuah node yang menunggu penyertaan. Node dapat menyimpan himpunan transaksi tertunda yang berbeda-beda, dan penyertaan tidak dijamin."
+    ],
+    "Gas": [
+      "Gas",
+      "Gas mengukur penggunaan sumber daya komputasi di jaringan seperti Ethereum. Gas yang digunakan dikalikan harga gas efektif menentukan komponen biaya; operasi kompleks kerap membutuhkan lebih banyak gas."
+    ],
+    "Smart contract": [
+      "Kontrak pintar (smart contract)",
+      "Kontrak pintar adalah kode yang dijalankan jaringan dan mengubah keadaan menurut aturan tertentu. Kontrak escrow dapat melepas dana saat syarat yang diprogram terpenuhi, tetapi cacat kode atau masukan keliru tetap mungkin terjadi."
+    ],
+    "Layer 1": [
+      "Lapisan 1 (L1)",
+      "Lapisan 1 adalah blockchain dasar yang menyelesaikan transaksi melalui konsensus sendiri. Bitcoin dan Ethereum adalah contohnya; keamanan dan kapasitas keduanya berbeda."
+    ],
+    "Layer 2": [
+      "Lapisan 2 (L2)",
+      "Sistem lapisan 2 memproses aktivitas di luar lapisan eksekusi dasar dan menggunakan L1 untuk aspek penyelesaian atau keamanan. Desain yang berbeda memiliki asumsi penarikan dan kepercayaan yang berbeda."
+    ],
+    "Fork": [
+      "Percabangan (fork)",
+      "Fork adalah penyimpangan riwayat blockchain atau aturan protokol. Hard fork dapat menciptakan aturan yang tidak kompatibel; tidak selalu menciptakan mata uang terpisah yang bertahan lama."
+    ],
+    "Bridge": [
+      "Jembatan (bridge)",
+      "Bridge mengirim pesan atau representasi aset antarjaringan. Jembatan dapat mengunci aset di satu jaringan dan menerbitkan representasi di jaringan lain; kegagalan dapat menyebabkan kerugian."
+    ],
+    "Oracle": [
+      "Orakel",
+      "Orakel menyediakan data bagi aplikasi blockchain, misalnya harga eksternal. Jika kontrak pinjaman menerima harga yang salah, keputusannya juga dapat keliru."
+    ],
+    "DeFi": [
+      "Keuangan terdesentralisasi (DeFi)",
+      "DeFi mengacu pada aplikasi keuangan berbasis protokol blockchain, sering diakses langsung melalui dompet. Risiko kode, tata kelola, likuiditas, dan orakel tetap ada."
+    ],
+    "CEX": [
+      "Bursa terpusat (CEX)",
+      "CEX adalah bursa yang dioperasikan organisasi terpusat dan sering menyimpan aset pelanggan. Saldo rekening mungkin berupa pencatatan internal, bukan kepemilikan langsung di blockchain."
+    ],
+    "DEX": [
+      "Bursa terdesentralisasi (DEX)",
+      "DEX menjalankan pertukaran melalui protokol blockchain, lazimnya menggunakan dompet pengguna. Sebagian menggunakan kumpulan likuiditas, sebagian buku order; risiko kontrak pintar tetap ada."
+    ],
+    "AMM": [
+      "Pembentuk pasar otomatis (AMM)",
+      "AMM menggunakan aturan untuk menentukan kuotasi pertukaran dari aset yang dikumpulkan. Model umum menggunakan x×y=k; membeli satu aset mengubah rasionya dan, dengan demikian, harga kuotasi."
+    ],
+    "Liquidity pool": [
+      "Kumpulan likuiditas (liquidity pool)",
+      "Pool menampung aset yang tersedia untuk pertukaran protokol atau operasi lain. Ukuran dan komposisi asetnya memengaruhi kuotasi, biaya, dan eksposur penyedia."
+    ],
+    "Liquidity provider (LP)": [
+      "Penyedia likuiditas (LP)",
+      "LP mengalokasikan aset ke suatu pasar atau pool menurut aturannya. Biaya dapat terakumulasi sebagai pendapatan, tetapi perubahan harga aset dan kegagalan kontrak dapat menimbulkan kerugian."
+    ],
+    "Impermanent loss": [
+      "Kerugian tidak permanen (impermanent loss)",
+      "Impermanent loss membandingkan posisi penyedia AMM dengan sekadar menyimpan aset yang disetor setelah harga relatif berubah. Pendapatan biaya mungkin menutup selisih itu, tetapi penarikan dapat merealisasikan kerugian."
+    ],
+    "Staking": [
+      "Penguncian aset (staking)",
+      "Staking pada protokol mengunci aset untuk mendukung konsensus jaringan, dengan kemungkinan imbalan. Masa penguncian, penalti, dan penurunan harga dapat melebihi imbalan; produk bursa mungkin bekerja dengan cara berbeda."
+    ],
+    "Yield farming": [
+      "Pengupayaan imbal hasil (yield farming)",
+      "Yield farming menggunakan posisi DeFi untuk mengupayakan pendapatan biaya, bunga, atau token insentif. Imbal hasil yang dikutip dapat cepat berubah dan bukan keuntungan yang dijamin."
+    ],
+    "APR": [
+      "Tingkat persentase tahunan (APR)",
+      "APR menyatakan tingkat bunga secara tahunan tanpa mengasumsikan reinvestasi dalam contoh sederhana. Dengan bunga sederhana tahunan 12%, dana 100 menghasilkan 12 setahun sebelum biaya; informasi pinjaman mungkin mencakup biaya."
+    ],
+    "APY": [
+      "Persentase imbal hasil tahunan (APY)",
+      "APY menyatakan pertumbuhan tahunan dengan pemajemukan menurut asumsi yang disebutkan. Imbal hasil 1% per bulan yang terus direinvestasikan memberikan sekitar 12,68% setahun; hasil sesungguhnya dapat berbeda."
+    ],
+    "TVL": [
+      "Nilai total terkunci (TVL)",
+      "TVL memperkirakan nilai saat ini atas aset yang disetorkan ke protokol. TVL protokol dapat meningkat hanya karena harga token naik; metode penghitungan beragam."
+    ],
+    "DAO": [
+      "Organisasi otonom terdesentralisasi (DAO)",
+      "DAO mengoordinasikan keputusan melalui mekanisme tata kelola yang disepakati, sering menggunakan kontrak dan pemungutan suara. Hak suara dapat terkonsentrasi; tingkat desentralisasi bergantung pada desainnya."
+    ],
+    "NFT": [
+      "Token tidak dapat dipertukarkan (NFT)",
+      "NFT adalah token yang dibedakan melalui pengenal, bukan unit yang saling dapat dipertukarkan. Memiliki NFT yang terkait karya seni tidak otomatis memberikan hak cipta."
+    ],
+    "Wallet": [
+      "Dompet digital (wallet)",
+      "Dompet mengelola kredensial atau antarmuka untuk mengotorisasi transaksi. Aset dicatat dalam buku besar, bukan disimpan secara fisik di dalam aplikasi dompet."
+    ],
+    "Public address": [
+      "Alamat publik",
+      "Alamat mengidentifikasi tujuan atau akun di jaringan. Alamat yang kompatibel dengan satu jaringan belum tentu aman pada jaringan lain; pastikan jaringan dan penerima."
+    ],
+    "Private key": [
+      "Kunci privat",
+      "Kunci privat mengotorisasi tanda tangan yang mengendalikan aset atau akun. Siapa pun yang memperolehnya dapat mengambil kendali; jangan membagikannya kepada staf dukungan atau memasukkannya di situs yang tidak dikenal."
+    ],
+    "Seed phrase": [
+      "Frasa pemulihan (seed phrase)",
+      "Frasa pemulihan dapat membentuk ulang kunci dompet menurut aturan derivasi. Siapa pun yang memiliki frasa tersebut dapat memulihkan dompet; jangan mengungkapkannya dalam pesan, tangkapan layar, atau pelajaran video."
+    ],
+    "Custodial wallet": [
+      "Dompet kustodian",
+      "Kustodian mengendalikan kunci atau akses aset atas nama pengguna. Memulihkan akun mungkin lebih mudah, tetapi akses bergantung pada solvabilitas dan kebijakan penyedia."
+    ],
+    "Self-custody": [
+      "Kustodi mandiri (self-custody)",
+      "Kustodi mandiri berarti pengguna mengendalikan kredensial penandatanganan. Kehilangan informasi pemulihan atau menandatangani transaksi berbahaya dapat menghilangkan akses ke aset secara permanen."
+    ],
+    "Hot wallet": [
+      "Dompet panas (hot wallet)",
+      "Dompet panas menggunakan kredensial penandatanganan di lingkungan yang terhubung ke internet. Praktis, tetapi terpapar malware dan phishing."
+    ],
+    "Cold wallet": [
+      "Dompet dingin (cold wallet)",
+      "Penyimpanan dingin menjaga kredensial penandatanganan tetap offline. Ini mengurangi beberapa risiko daring, tetapi kehilangan fisik, cadangan yang rusak, dan persetujuan berbahaya masih mungkin terjadi."
+    ],
+    "2FA": [
+      "Autentikasi dua faktor (2FA)",
+      "2FA membutuhkan dua faktor autentikasi berbeda, seperti kata sandi dan kunci perangkat keras. Ini membantu melindungi akun, tetapi tidak dapat membatalkan transaksi yang ditandatangani dengan kunci curian."
+    ],
+    "Phishing": [
+      "Pengelabuan (phishing)",
+      "Phishing menyamar sebagai layanan tepercaya untuk mencuri kredensial atau persetujuan. Pesan dukungan palsu yang meminta frasa pemulihan adalah tanda bahaya, apa pun mereknya."
+    ],
+    "Rug pull": [
+      "Penipuan pengurasan proyek (rug pull)",
+      "Rug pull adalah penutupan proyek secara menipu ketika pengelola menguras atau meninggalkan nilai yang dijanjikan. Situs web yang bagus atau audit tidak menghilangkan risiko ini."
+    ],
+    "Pump and dump": [
+      "Manipulasi penggelembungan dan penjualan (pump and dump)",
+      "Skema ini mempromosikan aset secara artifisial sebelum orang dalam menjual memanfaatkan permintaan. Pembeli belakangan bisa rugi saat permintaan runtuh; manipulasi terkoordinasi dapat melanggar hukum."
+    ],
+    "FOMO": [
+      "Takut ketinggalan kesempatan (FOMO)",
+      "FOMO adalah dorongan bertindak karena orang lain terlihat memperoleh keuntungan. Kenaikan harga yang cepat dapat menciptakan rasa mendesak tanpa bukti nilai di masa depan."
+    ],
+    "FUD": [
+      "Ketakutan, ketidakpastian, dan keraguan (FUD)",
+      "FUD menggambarkan ketakutan, ketidakpastian, dan keraguan dalam diskusi pasar. Berita negatif bisa benar atau menyesatkan; label tersebut tidak menentukan yang mana."
+    ],
+    "Token approval": [
+      "Persetujuan token (approval)",
+      "Persetujuan dapat mengotorisasi kontrak untuk membelanjakan token hingga suatu batas. Persetujuan tanpa batas dapat mengekspos saldo mendatang pada penyalahgunaan oleh pihak yang diberi izin."
+    ],
+    "Smart-contract audit": [
+      "Audit kontrak pintar",
+      "Audit meninjau kode untuk mencari kecacatan dan masalah keamanan dalam lingkup tertentu. Bahkan audit yang telah selesai tidak dapat menjamin keamanan kontrak atau bahwa token mempertahankan nilainya."
+    ],
+    "SunPoints (SP)": [
+      "SunPoints (SP)",
+      "SunPoints adalah imbalan virtual edukatif internal, bukan alat pembayaran sah atau kriptokurensi blockchain. Saldo latihan bukan saldo bank atau janji penukaran menjadi uang sungguhan."
+    ],
+    "ELcoin": [
+      "ELcoin",
+      "ELcoin adalah unit konversi virtual internal proyek. Unit ini menggambarkan pertukaran antara aset pendidikan menurut aturan proyek, bukan kriptokurensi yang diperdagangkan secara publik."
+    ],
+    "VIP minutes (MV)": [
+      "Menit VIP (MV)",
+      "MV mewakili unit waktu VIP virtual di dalam proyek. Contohnya, 60 menit sama dengan satu jam waktu, bukan 60 unit uang."
+    ],
+    "Virtual market": [
+      "Pasar virtual",
+      "Pasar internal menggambarkan pertukaran, order, dan pembentukan harga dengan aset virtual. Pelajaran umum tentang produk keuangan nyata tidak berarti produk itu tersedia di sini."
+    ],
+    "Bank deposit": [
+      "Simpanan bank",
+      "Simpanan adalah uang yang ditempatkan pada bank menurut syarat yang disepakati. Deposito berjangka dapat membatasi penarikan awal; bunga dan perlindungan bergantung pada kontrak dan yurisdiksi."
+    ],
+    "Current account": [
+      "Rekening giro",
+      "Rekening giro digunakan untuk pembayaran dan penerimaan sehari-hari. Gaji dapat masuk dan uang sewa dapat dibayar dari rekening ini; saldonya tidak wajib menghasilkan bunga."
+    ],
+    "Credit limit": [
+      "Batas kredit",
+      "Batas kredit adalah jumlah pinjaman maksimum yang diizinkan berdasarkan perjanjian. Dengan batas 500 dan pinjaman terutang 200, biasanya tersisa 300, dengan memperhitungkan penahanan dan biaya."
+    ],
+    "Grace period": [
+      "Masa tenggang (grace period)",
+      "Masa tenggang dapat memungkinkan pembayaran tanpa bunga jika persyaratan terpenuhi. Melewatkan pembayaran wajib dapat memicu bunga; penarikan tunai mungkin dikecualikan."
+    ],
+    "Overdraft": [
+      "Cerukan (overdraft)",
+      "Cerukan memungkinkan rekening membelanjakan melebihi saldonya dalam batas yang disepakati. Membelanjakan 120 saat tersedia 100 berarti menggunakan cerukan 20 sebelum biaya."
+    ],
+    "Mortgage": [
+      "Pinjaman hipotek",
+      "Hipotek adalah pinjaman yang dijamin properti. Peminjam dapat kehilangan properti melalui eksekusi jika kewajiban pembayaran tidak terpenuhi; prosedur bergantung pada hukum setempat."
+    ],
+    "Amortization schedule": [
+      "Jadwal amortisasi",
+      "Jadwal pelunasan menunjukkan cara pembayaran mengurangi pokok dan menutup bunga. Pembayaran 100 yang mencakup bunga 30 mengurangi pokok sebesar 70, tidak termasuk biaya."
+    ],
+    "Refinancing": [
+      "Pembiayaan kembali (refinancing)",
+      "Refinancing mengganti utang lama dengan pembiayaan baru. Suku bunga lebih rendah dapat mengurangi bunga, tetapi tenor lebih panjang atau biaya pembukaan dapat menaikkan biaya total."
+    ],
+    "Fixed interest rate": [
+      "Suku bunga tetap",
+      "Suku bunga tetap tidak berubah selama periode yang tercantum dalam kontrak. Pinjaman dengan bunga tetap 6% selama tiga tahun tidak otomatis mengikuti perubahan bunga pasar selama periode itu."
+    ],
+    "Variable interest rate": [
+      "Suku bunga mengambang",
+      "Suku bunga mengambang disesuaikan menurut acuan atau aturan kontrak. Bunga acuan 3% ditambah margin 2% menghasilkan 5%; kenaikan acuan dapat meningkatkan cicilan."
+    ],
+    "Credit history": [
+      "Riwayat kredit",
+      "Riwayat kredit mencatat informasi pinjaman dan pembayaran sebelumnya. Pembayaran tepat waktu atau tunggakan dapat memengaruhi penilaian pemberi pinjaman menurut aturannya."
+    ],
+    "Default": [
+      "Gagal bayar (default)",
+      "Default berarti tidak memenuhi kewajiban utang sesuai persyaratan. Melewatkan pembayaran obligasi yang diwajibkan dapat menjadi gagal bayar; konsekuensi hukum bervariasi."
+    ],
+    "Deposit insurance": [
+      "Penjaminan simpanan",
+      "Skema perlindungan simpanan dapat mengganti simpanan yang memenuhi syarat hingga batas hukum jika bank yang tercakup bangkrut. Umumnya tidak melindungi saham atau kerugian pasar kripto."
+    ],
+    "KYC": [
+      "Kenali pelanggan Anda (KYC)",
+      "Prosedur KYC memverifikasi identitas dan terkadang tujuan suatu akun. Penyedia teregulasi dapat meminta identitas; jangan pernah mengirim dokumen kepada kontak tak terverifikasi."
+    ],
+    "AML": [
+      "Anti pencucian uang (AML)",
+      "AML meliputi pengendalian untuk mendeteksi dan mencegah pencucian dana terlarang. Bank dapat meninjau transfer yang tidak lazim atau meminta bukti asalnya menurut peraturan yang berlaku."
+    ],
+    "GDP": [
+      "Produk domestik bruto (PDB)",
+      "PDB mengukur nilai barang dan jasa akhir yang diproduksi dalam suatu perekonomian selama periode tertentu. PDB mengukur produksi, bukan seluruh aspek standar hidup."
+    ],
+    "Nominal GDP": [
+      "PDB nominal",
+      "PDB nominal menggunakan harga saat ini. Jika produksi tetap sama tetapi harga naik 10%, PDB nominal dapat naik 10% tanpa peningkatan output fisik."
+    ],
+    "Real GDP": [
+      "PDB riil",
+      "PDB riil menyesuaikan ukuran produksi terhadap perubahan harga. Jika output tumbuh 3% setelah pengaruh harga dihapus, pertumbuhan PDB riil sekitar 3%."
+    ],
+    "Consumer price index (CPI)": [
+      "Indeks harga konsumen (IHK/CPI)",
+      "IHK melacak perubahan harga sekeranjang barang konsumsi yang representatif. Kenaikan dari 100 ke 105 berarti kenaikan indeks 5%, belum tentu kenaikan biaya setiap rumah tangga."
+    ],
+    "Producer price index (PPI)": [
+      "Indeks harga produsen (IHP/PPI)",
+      "IHP mengukur perubahan harga yang diterima produsen menurut metodologi statistik. Kenaikan harga pabrik dapat memengaruhi harga konsumen kemudian, tetapi penerusannya tidak otomatis."
+    ],
+    "Recession": [
+      "Resesi",
+      "Resesi adalah penurunan signifikan aktivitas ekonomi secara luas dalam periode tertentu. Dua kuartal penurunan PDB riil adalah patokan singkat yang umum, bukan definisi resmi universal."
+    ],
+    "Stagflation": [
+      "Stagflasi",
+      "Stagflasi menggabungkan aktivitas ekonomi yang lemah dengan inflasi tinggi. Harga dapat naik meskipun produksi stagnan dan kondisi pekerjaan memburuk."
+    ],
+    "Disinflation": [
+      "Disinflasi",
+      "Disinflasi berarti laju inflasi turun sementara harga mungkin masih naik. Penurunan inflasi dari 8% menjadi 3% merupakan kenaikan harga yang lebih lambat, bukan penurunan harga."
+    ],
+    "Central bank": [
+      "Bank sentral",
+      "Bank sentral mengelola fungsi moneter seperti suku bunga kebijakan dan infrastruktur penyelesaian. Mandatnya mungkin mencakup stabilitas harga; bank sentral bukan bank ritel biasa."
+    ],
+    "Policy rate": [
+      "Suku bunga kebijakan",
+      "Suku bunga kebijakan adalah instrumen suku bunga bank sentral. Menaikkannya dapat memperketat kondisi pembiayaan, tetapi suku bunga kredit ritel tidak harus berubah dengan jumlah yang sama."
+    ],
+    "Monetary policy": [
+      "Kebijakan moneter",
+      "Kebijakan moneter menggunakan alat bank sentral untuk memengaruhi kondisi pembiayaan dan perekonomian. Perubahan bunga dapat memengaruhi pinjaman, permintaan, dan inflasi dengan jeda."
+    ],
+    "Fiscal policy": [
+      "Kebijakan fiskal",
+      "Kebijakan fiskal berkaitan dengan belanja dan pajak pemerintah. Kenaikan investasi publik dapat memengaruhi permintaan; pembiayaan dan dampak jangka panjang juga penting."
+    ],
+    "Budget deficit": [
+      "Defisit anggaran",
+      "Defisit anggaran pemerintah timbul ketika belanja melebihi pendapatan dalam suatu periode. Belanja 120 dan pendapatan 100 menghasilkan defisit 20, berbeda dari utang total."
+    ],
+    "Public debt": [
+      "Utang publik",
+      "Utang publik adalah pinjaman yang masih terutang dari entitas pemerintah menurut definisi yang digunakan. Ini merupakan stok kewajiban, sedangkan defisit anggaran adalah arus sepanjang waktu."
+    ],
+    "Quantitative easing (QE)": [
+      "Pelonggaran kuantitatif (QE)",
+      "QE umumnya melibatkan pembelian aset oleh bank sentral untuk melonggarkan kondisi keuangan. Pembelian dapat menurunkan imbal hasil jangka panjang, tetapi dampak ekonominya beragam."
+    ],
+    "Currency depreciation": [
+      "Depresiasi mata uang",
+      "Depresiasi adalah penurunan nilai tukar mata uang terhadap mata uang lain. Jika satu A membeli 0,8 B alih-alih 1 B, A telah melemah 20% terhadap B."
+    ],
+    "Trade balance": [
+      "Neraca perdagangan",
+      "Neraca perdagangan merupakan ekspor dikurangi impor menurut ukuran tertentu. Ekspor 80 dan impor 100 menghasilkan defisit 20."
+    ],
+    "Stock": [
+      "Saham",
+      "Saham mewakili kepentingan kepemilikan dalam suatu perusahaan. Pemegangnya dapat menerima dividen atau hak suara menurut ketentuan saham, tetapi harga dan pembayaran tidak pasti."
+    ],
+    "Bond": [
+      "Obligasi",
+      "Obligasi adalah surat utang dengan syarat pembayaran tertentu. Obligasi dengan nilai nominal 1.000 yang membayar 5% setahun menjanjikan 50 tiap tahun menurut ketentuannya, dengan risiko gagal bayar penerbit."
+    ],
+    "Coupon": [
+      "Kupon",
+      "Kupon adalah pembayaran bunga yang ditentukan syarat obligasi. Kupon tahunan tetap 4% atas nilai nominal 1.000 adalah 40 per tahun, terlepas dari harga pasar saat ini."
+    ],
+    "Maturity": [
+      "Jatuh tempo",
+      "Jatuh tempo merupakan tanggal akhir instrumen utang yang dijadwalkan. Obligasi lima tahun umumnya memiliki pokok yang harus dibayar pada tanggal itu, kecuali ketentuan atau gagal bayar mengubah hasil."
+    ],
+    "Face value": [
+      "Nilai nominal",
+      "Nilai nominal adalah pokok yang tertera pada surat utang. Obligasi dengan nilai nominal 100 dapat diperdagangkan pada 95 atau 105, sementara pokok kontraktual tetap 100."
+    ],
+    "Yield to maturity (YTM)": [
+      "Imbal hasil hingga jatuh tempo (YTM)",
+      "YTM adalah tingkat diskonto yang menyamakan harga obligasi dengan nilai kini arus kas tersisa yang dijanjikan. Ini estimasi berdasarkan asumsi, bukan imbal hasil terealisasi yang dijamin."
+    ],
+    "Modified duration": [
+      "Durasi termodifikasi",
+      "Durasi termodifikasi memperkirakan sensitivitas harga obligasi terhadap imbal hasil. Durasi 4 menyiratkan penurunan harga sekitar 4% untuk kenaikan imbal hasil satu poin persentase, dengan faktor lain tetap."
+    ],
+    "Dividend": [
+      "Dividen",
+      "Dividen mendistribusikan nilai kepada pemegang saham saat diumumkan menurut aturan perusahaan. Dividen 2 per saham untuk 10 saham memberikan 20 sebelum pajak; pembayaran mendatang dapat berubah."
+    ],
+    "Dividend yield": [
+      "Imbal hasil dividen",
+      "Imbal hasil dividen membandingkan dividen tahunan per saham dengan harga saham saat ini. Dividen 3 pada harga 60 menyiratkan 5%; imbal hasil tinggi dapat mencerminkan penurunan harga."
+    ],
+    "ETF": [
+      "Reksa dana yang diperdagangkan di bursa (ETF)",
+      "ETF mengumpulkan aset dan memiliki unit yang diperdagangkan di bursa. Dana dapat mengikuti indeks atau menggunakan strategi aktif; biaya, harga pasar, dan risiko dasar beragam."
+    ],
+    "Mutual fund": [
+      "Reksa dana",
+      "Reksa dana menghimpun uang investor dalam portofolio yang dikelola menurut aturan dana. Investor memiliki unit reksa dana, bukan kepemilikan langsung setiap surat berharga dasar."
+    ],
+    "Index fund": [
+      "Dana indeks",
+      "Dana indeks bertujuan meniru kinerja acuan sebelum biaya. Kesalahan pelacakan dan biaya berarti hasilnya dapat berbeda dari acuan."
+    ],
+    "Expense ratio": [
+      "Rasio biaya (expense ratio)",
+      "Rasio biaya membandingkan pengeluaran operasional dana tahunan dengan aset. Rasio 0,5% setara dengan sekitar 5 per tahun untuk setiap 1.000 aset rata-rata, tidak termasuk biaya lain."
+    ],
+    "NAV": [
+      "Nilai aktiva bersih (NAB/NAV)",
+      "NAB per unit sama dengan aset dikurangi liabilitas, dibagi unit yang beredar. Aset bersih 1.000 dibagi 100 unit menghasilkan NAB 10."
+    ],
+    "IPO": [
+      "Penawaran umum perdana (IPO)",
+      "IPO adalah penawaran saham suatu perusahaan kepada publik untuk pertama kali. Harga penawaran tidak menjamin harga pasar setelah perdagangan dimulai."
+    ],
+    "Stock split": [
+      "Pemecahan saham (stock split)",
+      "Pemecahan mengubah jumlah saham dan menyesuaikan harga acuan secara proporsional. Pada split 2 berbanding 1, 10 saham pada 100 menjadi 20 saham sekitar 50 sebelum pergerakan pasar."
+    ],
+    "Share buyback": [
+      "Pembelian kembali saham (buyback)",
+      "Buyback terjadi ketika perusahaan membeli kembali sahamnya sendiri. Saham beredar dapat berkurang, tetapi dampak pada nilai pemegang saham bergantung pada harga dan pembiayaan."
+    ],
+    "Commodity": [
+      "Komoditas",
+      "Komoditas merupakan barang fisik yang distandardisasi secara luas, seperti gandum atau tembaga. Harga bergantung pada pasokan, permintaan, persediaan, dan kondisi penyerahan."
+    ],
+    "REIT": [
+      "Dana investasi real estat (REIT)",
+      "REIT adalah entitas yang berinvestasi pada real estat atau pembiayaan terkait menurut aturan yurisdiksi. Sahamnya dapat berfluktuasi meskipun entitas memiliki properti fisik."
+    ],
+    "Option": [
+      "Opsi",
+      "Opsi memberikan pembeli hak kontraktual, bukan kewajiban, untuk bertransaksi menurut ketentuan yang ditetapkan. Pembeli membayar premi; penjual dapat menghadapi kerugian besar."
+    ],
+    "Call option": [
+      "Opsi beli (call)",
+      "Call memberikan hak untuk membeli aset dasar pada harga pelaksanaan tertentu menurut ketentuan kontrak. Harga pelaksanaan 100 dan harga aset dasar 120 saat kedaluwarsa menghasilkan nilai intrinsik 20 sebelum premi."
+    ],
+    "Put option": [
+      "Opsi jual (put)",
+      "Put memberikan hak menjual aset dasar pada harga pelaksanaan tertentu. Harga pelaksanaan 100 dan harga aset dasar 80 saat kedaluwarsa menghasilkan nilai intrinsik 20 sebelum premi."
+    ],
+    "Strike price": [
+      "Harga pelaksanaan (strike price)",
+      "Strike adalah harga kontraktual yang digunakan untuk melaksanakan opsi atau menghitung penyelesaian. Ini berbeda dari premi yang dibayar untuk opsi itu sendiri."
+    ],
+    "Balance sheet": [
+      "Neraca",
+      "Neraca menunjukkan aset, liabilitas, dan ekuitas pada suatu waktu. Aset 100 dan liabilitas 60 menyiratkan ekuitas 40."
+    ],
+    "Income statement": [
+      "Laporan laba rugi",
+      "Laporan laba rugi merangkum pendapatan dan beban yang diakui selama suatu periode. Pendapatan 300 dikurangi beban yang diakui 250 menghasilkan laba 50."
+    ],
+    "Revenue": [
+      "Pendapatan usaha",
+      "Pendapatan usaha adalah penghasilan dari kegiatan biasa sebelum pengeluaran terkait. Menjual sepuluh barang masing-masing seharga 20 menghasilkan pendapatan 200, bukan laba 200."
+    ],
+    "Cost of goods sold (COGS)": [
+      "Harga pokok penjualan (HPP/COGS)",
+      "HPP adalah biaya yang diakui untuk barang yang benar-benar terjual. Jika produk berbiaya 12 dijual pada 20, HPP-nya adalah 12 sebelum pengeluaran usaha lain."
+    ],
+    "Gross margin": [
+      "Margin laba kotor",
+      "Margin laba kotor adalah laba kotor sebagai bagian dari pendapatan. Pendapatan 100 dengan HPP 60 menghasilkan margin laba kotor 40%; biaya lain masih harus ditutup."
+    ],
+    "Net margin": [
+      "Margin laba bersih",
+      "Margin laba bersih membandingkan laba bersih dengan pendapatan. Jika laba bersih 15 dari pendapatan 100, marginnya 15%, setelah beban yang diperhitungkan dalam hasil bersih."
+    ],
+    "EBITDA": [
+      "Laba sebelum bunga, pajak, depresiasi, dan amortisasi (EBITDA)",
+      "EBITDA mengukur laba sebelum bunga, pajak, depresiasi, dan amortisasi menurut perhitungan tertentu. Ini bukan arus kas bebas dan dapat mengabaikan pengeluaran modal besar."
+    ],
+    "CAPEX": [
+      "Belanja modal (CAPEX)",
+      "CAPEX adalah pengeluaran untuk memperoleh atau meningkatkan aset berumur panjang. Membeli peralatan seharga 1.000 menggunakan uang tunai sekarang, sedangkan beban akuntansinya dapat dialokasikan selama beberapa tahun."
+    ],
+    "OPEX": [
+      "Biaya operasional (OPEX)",
+      "OPEX meliputi biaya operasional berulang, seperti sewa atau gaji. Sewa bulanan 200 umumnya merupakan biaya operasional, tidak seperti pembelian peralatan."
+    ],
+    "Depreciation expense": [
+      "Beban penyusutan",
+      "Penyusutan mengalokasikan biaya aset yang dapat disusutkan sepanjang masa manfaatnya. Peralatan seharga 1.000 dengan nilai sisa nol selama lima tahun memiliki beban garis lurus 200 per tahun."
+    ],
+    "Working capital": [
+      "Modal kerja",
+      "Modal kerja bersih adalah aset lancar dikurangi liabilitas lancar. Aset lancar 500 dan liabilitas lancar 300 menghasilkan 200; ini bukan hal yang sama dengan kas."
+    ],
+    "Break-even point": [
+      "Titik impas (break-even point)",
+      "Titik impas adalah tingkat penjualan saat pendapatan menutup biaya. Biaya tetap 100 dan kontribusi 5 per unit memerlukan 20 unit untuk mencapai impas dalam model sederhana."
+    ],
+    "Accounts receivable": [
+      "Piutang usaha",
+      "Piutang adalah jumlah yang terutang kepada perusahaan oleh pelanggan atau pihak lain. Penjualan yang ditagih sebesar 100 tetapi belum dibayar menciptakan piutang, bukan kas yang diterima."
+    ],
+    "Accounts payable": [
+      "Utang usaha",
+      "Utang usaha adalah jumlah yang harus dibayarkan oleh perusahaan kepada pemasok atau pihak lain. Tagihan pemasok 80 yang belum dibayar merupakan kewajiban hingga diselesaikan."
+    ],
+    "Free cash flow": [
+      "Arus kas bebas",
+      "Ukuran arus kas bebas yang umum mengurangkan belanja modal dari arus kas operasi. Arus kas operasi 200 dikurangi CAPEX 70 menghasilkan 130 menurut definisi tersebut."
+    ],
+    "Correlation": [
+      "Korelasi",
+      "Korelasi mengukur pergerakan bersama secara linear pada skala −1 hingga +1. Nilai mendekati +1 menunjukkan pergerakan serupa dalam sampel, bukan hubungan sebab-akibat atau kepastian perilaku mendatang."
+    ],
+    "Sharpe ratio": [
+      "Rasio Sharpe",
+      "Rasio Sharpe membandingkan imbal hasil berlebih rata-rata dengan simpangan bakunya selama periode yang konsisten. Imbal hasil berlebih 6% dan volatilitas 12% menghasilkan 0,5 dengan menggunakan angka tahunan yang sepadan."
+    ],
+    "Beta": [
+      "Beta",
+      "Beta memperkirakan sensitivitas imbal hasil aset terhadap imbal hasil acuan. Beta 1,2 menunjukkan pergerakan bersama rata-rata yang lebih kuat dalam model yang disesuaikan, bukan respons harga yang terjamin."
+    ],
+    "Rebalancing": [
+      "Penyeimbangan ulang (rebalancing)",
+      "Rebalancing menyesuaikan bobot aset menuju alokasi yang dipilih. Jika portofolio 50/50 menjadi 60/40, transaksi atau setoran baru dapat mengembalikan bobot, dengan potensi biaya dan pajak."
+    ],
+    "Hedging": [
+      "Lindung nilai (hedging)",
+      "Lindung nilai menggunakan posisi atau perjanjian lain untuk mengurangi suatu risiko. Usaha dengan kewajiban valuta asing dapat mengunci nilai tukar di masa depan; lindung nilai juga memiliki biaya dan keterbatasan."
+    ],
+    "Counterparty risk": [
+      "Risiko pihak lawan (counterparty risk)",
+      "Risiko pihak lawan adalah kemungkinan pihak lain gagal memenuhi kewajibannya. Kontrak yang menguntungkan tetap dapat menyebabkan kerugian jika pihak yang wajib membayar tidak mampu melakukannya."
+    ],
+    "Opportunity cost": [
+      "Biaya peluang",
+      "Biaya peluang adalah nilai alternatif terbaik yang dikorbankan. Menghabiskan satu jam luang untuk satu tugas berarti melepaskan manfaat penggunaan alternatif terbaik dari satu jam itu."
+    ],
+    "Dollar-cost averaging (DCA)": [
+      "Investasi berkala dengan nominal tetap (DCA)",
+      "DCA berarti membeli secara berkala menggunakan jumlah uang yang sama. Membelanjakan masing-masing 100 pada harga 10 dan 20 membeli total 15 unit dengan biaya rata-rata 13,33; cara ini tidak menghilangkan kerugian."
+    ],
+    "Arbitrage": [
+      "Arbitrase",
+      "Arbitrase mencari keuntungan dari ketidaksesuaian harga untuk eksposur yang setara. Selisih harga 2 dapat hilang setelah memperhitungkan biaya, keterlambatan transfer, dan risiko eksekusi."
+    ],
+    "Settlement": [
+      "Penyelesaian transaksi (settlement)",
+      "Penyelesaian adalah penuntasan pertukaran aset dan pembayaran setelah perdagangan. Transaksi yang sudah dieksekusi dapat mendahului penyerahan akhir sesuai aturan pasar."
+    ],
+    "Time in force": [
+      "Masa berlaku order (time in force)",
+      "Menentukan kapan order kedaluwarsa atau dibatalkan. Order harian biasanya kedaluwarsa di akhir sesi perdagangan jika belum dieksekusi."
+    ],
+    "Open interest": [
+      "Minat terbuka (open interest)",
+      "Open interest menghitung kontrak derivatif yang masih beredar, bukan seluruh transaksi dalam sehari. Membuka satu kontrak baru yang cocok menambah jumlahnya satu; menutup satu kontrak mengurangi satu."
+    ],
+    "VWAP": [
+      "Harga rata-rata tertimbang volume (VWAP)",
+      "VWAP membobot harga transaksi berdasarkan volume dalam suatu periode. Sepuluh unit pada harga 5 dan dua puluh pada 8 menghasilkan (50+160)/30 = 7, bukan rata-rata sederhana 6,5."
+    ],
+    "Bollinger Bands": [
+      "Pita Bollinger",
+      "Pita ini menempatkan batas atas dan bawah di sekitar rata-rata bergerak dengan simpangan baku. Pita lebih lebar menunjukkan sebaran harga terkini yang lebih besar; menyentuh pita bukan jaminan pembalikan."
+    ],
+    "Average true range (ATR)": [
+      "Rentang nyata rata-rata (ATR)",
+      "ATR menghaluskan rentang nyata yang mencakup celah dari penutupan sebelumnya. ATR lebih tinggi menunjukkan rentang harga terkini yang lebih besar, bukan arah pergerakan mendatang."
+    ],
+    "Price gap": [
+      "Celah harga (gap)",
+      "Gap adalah lompatan antara rentang transaksi berurutan tanpa perdagangan pada harga perantara dalam data yang diamati. Harga tertinggi sebelumnya 100 dan terendah berikutnya 105 menggambarkan celah naik."
+    ],
+    "Breakout": [
+      "Penembusan (breakout)",
+      "Breakout menggambarkan harga bergerak melampaui rentang atau tingkat yang sebelumnya diamati. Bergerak di atas resistensi 100 dapat disebut breakout, tetapi harga dapat kembali di bawahnya."
+    ],
+    "Airdrop": [
+      "Pembagian token (airdrop)",
+      "Airdrop mendistribusikan token kepada alamat atau pengguna yang memenuhi syarat sesuai aturan proyek. Klaim mungkin memiliki persyaratan; tautan klaim yang tidak diminta dapat merupakan penipuan."
+    ],
+    "Token unlock": [
+      "Pembukaan kunci token (token unlock)",
+      "Unlock melepaskan token yang sebelumnya dibatasi sehingga dapat digunakan atau ditransfer. Membuka kunci 100 unit tidak selalu mencetak unit baru atau berarti semuanya akan dijual."
+    ],
+    "Wrapped token": [
+      "Token terbungkus (wrapped token)",
+      "Wrapped token mewakili aset lain melalui pengaturan jembatan, kustodian, atau protokol. Nilainya bergantung pada mekanisme dan kemampuan penukaran atau mempertahankan aset pendukung."
+    ],
+    "Governance token": [
+      "Token tata kelola",
+      "Token tata kelola dapat memberikan hak suara atau pengajuan usulan dalam protokol. Token tidak harus mewakili ekuitas, hak pendapatan, atau kendali bermakna jika suara terkonsentrasi."
+    ],
+    "CBDC": [
+      "Mata uang digital bank sentral (CBDC)",
+      "CBDC adalah uang digital yang diterbitkan sebagai liabilitas bank sentral. Tidak harus menggunakan blockchain publik dan berbeda dari stablecoin yang diterbitkan swasta."
+    ],
+    "Nonce": [
+      "Nonce",
+      "Di Ethereum, nonce akun menghitung urutan transaksi keluar dan membantu mencegah pemutaran ulang. Dalam pertambangan, nonce adalah nilai yang diubah saat mencari hash yang valid."
+    ],
+    "UTXO": [
+      "Keluaran transaksi belum dibelanjakan (UTXO)",
+      "UTXO adalah keluaran transaksi yang belum dibelanjakan dan digunakan sebagai masukan transaksi berikutnya. Membelanjakan keluaran 10 dapat menghasilkan keluaran untuk penerima dan uang kembalian, dikurangi biaya."
+    ],
+    "Rollup": [
+      "Rollup",
+      "Rollup menjalankan atau menggabungkan transaksi di luar L1 dan memublikasikan data atau komitmen menurut desainnya. Aturan verifikasi dan penarikan bergantung pada jenis rollup."
+    ],
+    "Zero-knowledge proof": [
+      "Bukti pengetahuan nol",
+      "Bukti pengetahuan nol dapat membuktikan pernyataan tanpa mengungkapkan informasi privat di luar hal yang tersirat dari pernyataan itu. Contohnya membuktikan pengetahuan atas suatu rahasia tanpa membocorkannya."
+    ],
+    "Slashing": [
+      "Pemotongan aset staking (slashing)",
+      "Slashing menghukum pelanggaran tertentu oleh validator dengan mengurangi aset staking menurut aturan protokol. Tidak semua waktu henti memicu slashing; rincian penalti berbeda antarjaringan."
+    ],
+    "Block explorer": [
+      "Penjelajah blok",
+      "Penjelajah blok menampilkan informasi buku besar publik yang telah diindeks. Pengenal transaksi dapat digunakan untuk memeriksa statusnya, tetapi penjelajah bukan otoritas konsensus."
+    ],
+    "Overcollateralization": [
+      "Agunan berlebih (overcollateralization)",
+      "Agunan berlebih berarti nilai agunan melampaui utang. Agunan 150 untuk utang 100 menghasilkan rasio agunan 150%; penurunan harga masih dapat menyebabkan likuidasi."
+    ],
+    "Loan-to-value (LTV)": [
+      "Rasio pinjaman terhadap nilai agunan (LTV)",
+      "LTV membagi utang terutang dengan nilai agunan. Utang 60 terhadap agunan 100 menghasilkan 60%; jika agunan turun menjadi 80, LTV naik menjadi 75%."
+    ],
+    "Flash loan": [
+      "Pinjaman kilat (flash loan)",
+      "Flash loan adalah pinjaman protokol yang harus dilunasi dalam transaksi atomik yang sama atau transaksi dibatalkan menurut aturannya. Ini bukan pinjaman konvensional jangka panjang."
+    ],
+    "Liquid staking": [
+      "Staking likuid",
+      "Staking likuid biasanya memberikan token yang dapat ditransfer, mewakili klaim terkait aset yang di-stake. Ini menimbulkan tambahan risiko kontrak, penukaran, dan harga."
+    ],
+    "Multisig": [
+      "Tanda tangan multisig",
+      "Skema multisignature memerlukan jumlah persetujuan tertentu untuk mengotorisasi transaksi. Kebijakan 2 dari 3 memerlukan dua dari tiga penanda tangan berizin; kehilangan terlalu banyak kunci dapat memblokir akses."
+    ],
+    "Proof of reserves": [
+      "Bukti cadangan (proof of reserves)",
+      "Bukti cadangan dapat mengesahkan aset tertentu pada suatu waktu. Tanpa informasi liabilitas dan kendali yang andal, bukti itu saja tidak menetapkan solvabilitas."
+    ],
+    "Ponzi scheme": [
+      "Skema Ponzi",
+      "Skema Ponzi membayar imbal hasil yang diklaim dari uang peserta baru, bukan laba nyata yang berkelanjutan. Skema ini runtuh jika uang masuk tidak dapat menutupi pembayaran yang dijanjikan."
+    ],
+    "Wash trading": [
+      "Perdagangan semu (wash trading)",
+      "Wash trading menciptakan aktivitas perdagangan menyesatkan tanpa perubahan nyata dalam kepemilikan manfaat. Volume terlapor yang besar dapat melebih-lebihkan permintaan nyata; perilaku ini dapat melanggar aturan pasar."
+    ],
+    "Earnings per share (EPS)": [
+      "Laba per saham (EPS)",
+      "EPS menghubungkan laba yang menjadi hak pemegang saham biasa dengan jumlah rata-rata tertimbang saham. Laba 200 untuk 100 saham menghasilkan EPS dasar 2."
+    ],
+    "Price-to-earnings (P/E)": [
+      "Rasio harga terhadap laba (P/E)",
+      "P/E membagi harga saham dengan laba per saham. Harga 60 dan EPS tahunan 3 menyiratkan 20; ini bukan masa pengembalian yang dijamin."
+    ],
+    "Price-to-book (P/B)": [
+      "Rasio harga terhadap nilai buku (P/B)",
+      "P/B membandingkan nilai pasar ekuitas dengan ekuitas buku. Nilai pasar 200 dan ekuitas buku 100 menyiratkan 2; nilai akuntansi dapat berbeda dari nilai ekonomi."
+    ],
+    "Price-to-sales (P/S)": [
+      "Rasio harga terhadap penjualan (P/S)",
+      "P/S membagi kapitalisasi pasar dengan pendapatan tahunan. Nilai 300 dan pendapatan 150 menghasilkan 2; penjualan saja tidak menunjukkan profitabilitas."
+    ],
+    "Enterprise value (EV)": [
+      "Nilai perusahaan (EV)",
+      "EV sederhana menjumlahkan ekuitas pasar dan utang, lalu mengurangi kas. Dengan ekuitas 500, utang 100, dan kas 50, EV adalah 550; definisi yang lebih lengkap menyertakan klaim lain."
+    ],
+    "EV/EBITDA": [
+      "Rasio EV/EBITDA",
+      "Rasio ini membandingkan nilai perusahaan dengan EBITDA. EV 600 dan EBITDA 100 menyiratkan kelipatan 6; perbedaan belanja modal dan utang tetap penting."
+    ],
+    "Return on equity (ROE)": [
+      "Imbal hasil ekuitas (ROE)",
+      "ROE membandingkan laba bersih dengan ekuitas rata-rata. Laba 20 atas ekuitas rata-rata 100 menghasilkan 20%; pinjaman dapat memengaruhi rasio ini."
+    ],
+    "Return on assets (ROA)": [
+      "Imbal hasil aset (ROA)",
+      "Salah satu perhitungan ROA yang umum membagi laba bersih dengan aset rata-rata. Laba 10 atas aset 200 menghasilkan 5%; konvensi perhitungan bisa berbeda."
+    ],
+    "Current ratio": [
+      "Rasio lancar (current ratio)",
+      "Aset lancar dibagi liabilitas lancar mengukur cakupan neraca jangka pendek. Aset 150 dan liabilitas 100 memberikan 1,5, bukan bukti tagihan dapat dibayar tepat waktu."
+    ],
+    "Quick ratio": [
+      "Rasio cepat (quick ratio)",
+      "Rasio cepat membandingkan aset lancar yang mudah dicairkan dengan liabilitas lancar, biasanya mengecualikan persediaan. Aset cepat 80 dibanding liabilitas 100 memberikan 0,8."
+    ],
+    "Debt-to-equity": [
+      "Rasio utang terhadap ekuitas",
+      "Rasio ini membagi utang yang didefinisikan dengan ekuitas. Utang 75 dan ekuitas 50 memberikan 1,5; definisi utang berbeda dan ekuitas negatif memperumit interpretasi."
+    ],
+    "Interest coverage": [
+      "Rasio cakupan bunga",
+      "Ukuran umum membagi laba operasi sebelum bunga dan pajak dengan beban bunga. EBIT 80 dan bunga 20 menghasilkan cakupan 4 kali."
+    ],
+    "Discounted cash flow (DCF)": [
+      "Arus kas terdiskonto (DCF)",
+      "DCF memperkirakan nilai kini dari arus kas masa depan dan tingkat diskonto. Menerima 110 dalam setahun pada diskonto 10% memiliki nilai kini 100; proyeksi bersifat tidak pasti."
+    ],
+    "Net present value (NPV)": [
+      "Nilai kini bersih (NPV)",
+      "NPV mengurangi nilai kini arus keluar dari nilai kini arus masuk. Investasi berbiaya 100 dengan penerimaan terdiskonto 120 memiliki NPV 20 menurut asumsinya."
+    ],
+    "Internal rate of return (IRR)": [
+      "Tingkat pengembalian internal (IRR)",
+      "IRR adalah tingkat diskonto ketika NPV sama dengan nol. Membayar 100 sekarang dan menerima 115 dalam setahun menghasilkan IRR 15%; arus kas kompleks dapat memiliki beberapa solusi."
+    ],
+    "Payback period": [
+      "Periode pengembalian modal",
+      "Periode pengembalian sederhana memperkirakan kapan penerimaan kas bersih kumulatif memulihkan biaya awal. Membelanjakan 120 dan menerima 30 tiap tahun menghasilkan empat tahun, mengabaikan diskonto dan arus berikutnya."
+    ],
+    "Book value": [
+      "Nilai buku",
+      "Nilai buku adalah nilai tercatat menurut aturan akuntansi. Peralatan yang dibeli seharga 500 dengan akumulasi penyusutan 200 memiliki nilai tercatat 300 sebelum penyesuaian lain."
+    ],
+    "Goodwill": [
+      "Goodwill",
+      "Goodwill dapat muncul ketika akuisisi bisnis melibatkan imbalan melebihi aset neto yang teridentifikasi menurut aturan akuntansi. Nilainya bisa mengalami penurunan kemudian; ini bukan kas."
+    ],
+    "Tax base": [
+      "Dasar pengenaan pajak",
+      "Dasar pajak adalah jumlah atau nilai yang dikenai perhitungan pajak. Jika dasar yang berlaku 500 dan tarif tetap 10%, pajaknya 50 sebelum penyesuaian."
+    ],
+    "Marginal tax rate": [
+      "Tarif pajak marginal",
+      "Tarif marginal dikenakan pada bagian tambahan penghasilan kena pajak. Tarif marginal 20% tidak selalu berarti semua penghasilan dikenai pajak 20%."
+    ],
+    "Effective tax rate": [
+      "Tarif pajak efektif",
+      "Tarif pajak efektif membandingkan pajak total dengan dasar penghasilan yang dipilih. Pajak 150 atas penghasilan 1.000 setara dengan 15%, meskipun tarif marginal tertinggi lebih besar."
+    ],
+    "Progressive tax": [
+      "Pajak progresif",
+      "Pajak progresif menggunakan tarif lebih tinggi untuk bagian dasar yang lebih tinggi. Dalam sistem hipotetis, 100 pertama pada 10% dan 100 berikutnya pada 20% menghasilkan pajak total 30."
+    ],
+    "Tax deduction": [
+      "Pengurang pajak (deduction)",
+      "Pengurang pada umumnya mengurangi dasar kena pajak jika diizinkan. Dasar 500 dikurangi pengurang yang memenuhi syarat 100 menjadi 400; kelayakan aktual bergantung pada yurisdiksi."
+    ],
+    "Tax credit": [
+      "Kredit pajak",
+      "Dalam beberapa sistem, kredit pajak langsung mengurangi pajak yang dihitung. Pajak 80 dikurangi kredit yang memenuhi syarat 20 menyisakan 60, sesuai aturan setempat."
+    ],
+    "VAT": [
+      "Pajak pertambahan nilai (PPN)",
+      "PPN adalah pajak konsumsi yang umum dipungut sepanjang tahapan produksi dan distribusi dengan kredit pajak masukan yang memenuhi syarat. Pada tarif hipotetis 20%, harga neto 100 menjadi 120."
+    ],
+    "Capital gain": [
+      "Keuntungan modal (capital gain)",
+      "Keuntungan modal adalah kenaikan yang terealisasi atau diukur pada aset relatif terhadap dasar biayanya. Menjual pada 130 setelah membeli pada 100 memberi keuntungan 30 sebelum penyesuaian; aturan pajak berbeda."
+    ],
+    "Withholding tax": [
+      "Pajak potong (withholding tax)",
+      "Pemotongan berarti pihak pembayar menahan sejumlah uang untuk pajak dan menyetorkannya sesuai ketentuan. Pembayaran bruto 100 dengan pemotongan 10 menghasilkan 90 diterima; kewajiban akhir bisa berbeda."
+    ],
+    "Tax residency": [
+      "Domisili pajak",
+      "Domisili pajak menentukan status perpajakan seseorang atau entitas menurut hukum dan perjanjian yang berlaku. Kewarganegaraan saja tidak selalu menentukan; keberadaan fisik dan hubungan lain dapat berperan."
+    ],
+    "Insurance premium": [
+      "Premi asuransi",
+      "Premi adalah harga yang dibayar untuk perlindungan asuransi. Membayar 20 per bulan berbiaya 240 setahun jika tarif tetap; cakupan bergantung pada syarat polis."
+    ],
+    "Insurance deductible": [
+      "Deduktibel asuransi (deductible)",
+      "Deduktibel adalah jumlah yang ditanggung sendiri oleh tertanggung sebelum penggantian yang berlaku. Dengan kerugian tercakup 500 dan deduktibel 100, polis sederhana mungkin membayar 400."
+    ],
+    "Coverage limit": [
+      "Batas pertanggungan",
+      "Batas pertanggungan membatasi pembayaran untuk kerugian tertentu menurut syarat polis. Kerugian tercakup 1.500 dengan batas 1.000 dapat menyisakan sedikitnya 500 tanpa penggantian."
+    ],
+    "Insurance exclusion": [
+      "Pengecualian asuransi",
+      "Pengecualian menentukan kondisi atau kerugian yang tidak ditanggung polis. Pengecualian banjir misalnya dapat membuat kerusakan akibat banjir tidak diganti meskipun kerusakan air lain ditanggung."
+    ],
+    "Insurance claim": [
+      "Klaim asuransi",
+      "Klaim adalah permintaan manfaat berdasarkan polis setelah peristiwa yang tercakup. Pengajuan klaim memulai evaluasi; tidak menjamin persetujuan."
+    ],
+    "Underwriting": [
+      "Penilaian risiko (underwriting)",
+      "Underwriting mengevaluasi risiko dan menentukan apakah serta dengan syarat apa perlindungan atau pembiayaan ditawarkan. Peninjauan dapat menyebabkan premi, batas, atau keputusan penolakan yang berbeda."
+    ],
+    "Reinsurance": [
+      "Reasuransi",
+      "Reasuransi mengalihkan sebagian risiko perusahaan asuransi ke perusahaan asuransi lain melalui kontrak. Ini dapat membantu menyebar kerugian besar, tetapi menambah eksposur kepada perusahaan reasuransi."
+    ],
+    "Debit card": [
+      "Kartu debit",
+      "Kartu debit biasanya menggunakan dana dari rekening terkait alih-alih membuat pinjaman kartu kredit. Pembayaran dapat diotorisasi sebelum rekening benar-benar didebit."
+    ],
+    "Credit card": [
+      "Kartu kredit",
+      "Kartu kredit memungkinkan peminjaman dalam batas yang disepakati untuk pembayaran. Pembelian 50 dapat menambah utang terutang sebesar 50; bunga bergantung pada pembayaran dan syarat kontrak."
+    ],
+    "Payment authorization": [
+      "Otorisasi pembayaran",
+      "Otorisasi memeriksa apakah pembayaran bisa diterima dan dapat menahan dana sementara. Ini belum tentu merupakan transfer akhir uang kepada pedagang."
+    ],
+    "Clearing": [
+      "Kliring (clearing)",
+      "Kliring menghitung dan merekonsiliasi kewajiban sebelum penyelesaian. Jika dua peserta saling berutang 100 dan 70, pengimbangan neto yang memenuhi syarat dapat menyisakan kewajiban pembayaran 30."
+    ],
+    "Chargeback": [
+      "Penarikan balik pembayaran (chargeback)",
+      "Chargeback membalik pembayaran kartu melalui proses sengketa menurut aturan jaringan. Ini berbeda dari pengembalian dana sukarela oleh pedagang dan tidak dijamin untuk setiap sengketa."
+    ],
+    "Refund": [
+      "Pengembalian dana (refund)",
+      "Refund mengembalikan seluruh atau sebagian pembayaran sebelumnya. Refund 20 dari pembelian 50 menyisakan pembayaran bersih 30, dengan mengabaikan biaya lain."
+    ],
+    "IBAN": [
+      "Nomor rekening bank internasional (IBAN)",
+      "IBAN merupakan pengenal rekening terstandar pada sistem perbankan yang berpartisipasi. Ini mengidentifikasi rekening, bukan kata sandinya; verifikasi rincian penerima sebelum transfer."
+    ],
+    "SWIFT": [
+      "Jaringan SWIFT",
+      "SWIFT menyediakan perpesanan aman terstandar antar lembaga keuangan. Pesan menyampaikan instruksi pembayaran; transfer sebenarnya diselesaikan melalui rekening atau sistem yang relevan."
+    ],
+    "SEPA": [
+      "Wilayah pembayaran euro tunggal (SEPA)",
+      "SEPA menyelaraskan pembayaran euro tertentu di negara dan institusi yang berpartisipasi. Tidak setiap transfer internasional merupakan transfer SEPA; kelayakan bergantung pada skema."
+    ],
+    "Remittance": [
+      "Remitansi",
+      "Remitansi biasanya berarti uang yang dikirim kepada orang lain, sering ke luar negeri. Mengirim 100 dengan biaya 3 dapat membuat pengirim membayar 103, tergantung cara biaya dibebankan."
+    ],
+    "Payment gateway": [
+      "Gerbang pembayaran (payment gateway)",
+      "Gateway merutekan informasi pembayaran antara pedagang dan layanan pembayaran. Gateway membantu mengajukan permintaan transaksi, tetapi belum tentu merupakan lembaga yang menyimpan dana."
+    ],
+    "Acquiring": [
+      "Akuisisi pembayaran (acquiring)",
+      "Acquiring adalah layanan sisi pedagang untuk menerima pembayaran kartu dan pemrosesan terkait. Toko dapat menerima hasil penjualan dikurangi biaya kontrak setelah penyelesaian."
+    ],
+    "Escrow": [
+      "Rekening penampungan bersyarat (escrow)",
+      "Escrow menahan uang atau aset hingga persyaratan pelepasan yang disepakati terpenuhi. Misalnya perantara dapat melepaskan pembayaran setelah penyerahan terdokumentasi; syarat dan risiko beragam."
+    ],
+    "Payment reconciliation": [
+      "Rekonsiliasi pembayaran",
+      "Rekonsiliasi membandingkan catatan pembayaran dengan laporan rekening dan faktur. Jika catatan menunjukkan 100 tetapi bank mengkredit 97, selisihnya mungkin merupakan biaya atau kesalahan yang perlu diselidiki."
+    ],
+    "Fixed expenses": [
+      "Pengeluaran tetap",
+      "Pengeluaran tetap relatif stabil selama periode atau rentang aktivitas tertentu. Sewa bulanan 400 bisa tetap meskipun pengeluaran makanan berubah."
+    ],
+    "Variable expenses": [
+      "Pengeluaran variabel",
+      "Pengeluaran variabel berubah mengikuti aktivitas atau konsumsi. Membayar 2 per perjalanan membuat biaya transportasi 20 untuk sepuluh perjalanan dan 40 untuk dua puluh."
+    ],
+    "Disposable income": [
+      "Pendapatan disposabel",
+      "Pendapatan disposabel adalah pendapatan yang tersisa setelah pajak langsung yang berlaku dan potongan serupa menurut definisi yang digunakan. Pendapatan 1.000 dikurangi 150 menyisakan 850 untuk dibelanjakan atau ditabung."
+    ],
+    "Savings rate": [
+      "Tingkat tabungan",
+      "Tingkat tabungan membandingkan tabungan dengan ukuran pendapatan yang ditetapkan. Menabung 100 dari pendapatan disposabel 500 menghasilkan tingkat 20%."
+    ],
+    "Sinking fund": [
+      "Dana untuk pengeluaran terencana (sinking fund)",
+      "Dana ini menyisihkan uang untuk pengeluaran masa depan yang diketahui. Tagihan terencana 240 dalam dua belas bulan dapat didanai dengan menabung 20 per bulan."
+    ],
+    "Cash reserve": [
+      "Cadangan kas",
+      "Cadangan kas merupakan dana yang tersedia dengan mudah untuk menghadapi kebutuhan tak pasti. Usaha yang menyimpan 300 untuk gangguan pembayaran gaji memiliki cadangan, bukan selalu melakukan investasi."
+    ],
+    "Debt consolidation": [
+      "Konsolidasi utang",
+      "Konsolidasi menggabungkan beberapa utang menjadi satu pengaturan pembiayaan. Pembayaran yang lebih sedikit dapat menyederhanakan administrasi, tetapi biaya total yang baru mungkin lebih tinggi."
+    ],
+    "Loan term": [
+      "Tenor pinjaman",
+      "Tenor pinjaman adalah jangka waktu pembayaran yang disepakati. Tenor lebih panjang dapat menurunkan setiap cicilan sekaligus menaikkan total bunga jika kondisi lainnya serupa."
+    ],
+    "Installment": [
+      "Cicilan",
+      "Cicilan adalah pembayaran sebagian yang dijadwalkan terhadap kewajiban. Enam cicilan sebesar 50 menutupi 300 jika tidak ada biaya tambahan."
+    ],
+    "Arrears": [
+      "Tunggakan",
+      "Tunggakan adalah jumlah yang jatuh tempo tetapi belum dibayar setelah tanggal yang diwajibkan. Pembayaran yang terlewat sebesar 40 dapat menciptakan tunggakan 40 ditambah biaya yang berlaku."
+    ],
+    "Debt service": [
+      "Pembayaran utang (debt service)",
+      "Debt service adalah pokok dan bunga yang harus dibayar selama periode tertentu. Membayar 80 pokok dan 20 bunga dalam sebulan menghasilkan pembayaran utang 100 sebelum biaya lain."
+    ],
+    "Unemployment rate": [
+      "Tingkat pengangguran",
+      "Tingkat pengangguran adalah bagian angkatan kerja yang menganggur menurut definisi statistik. Dengan 5 penganggur dan 95 orang bekerja, tingkatnya 5%, bukan 5% dari seluruh penduduk."
+    ],
+    "Productivity": [
+      "Produktivitas",
+      "Produktivitas menghubungkan output dengan masukan, seperti jam kerja. Memproduksi 60 unit dalam sepuluh jam menghasilkan enam unit per jam, terlepas dari harga jual."
+    ],
+    "Business cycle": [
+      "Siklus bisnis",
+      "Siklus bisnis menggambarkan periode ekspansi dan kontraksi kegiatan ekonomi yang bergantian. Fase-fasenya tidak mengikuti kalender tetap atau durasi yang dapat diprediksi."
+    ],
+    "Money supply": [
+      "Jumlah uang beredar",
+      "Jumlah uang beredar mengukur saldo yang menyerupai uang dengan agregat yang didefinisikan. Uang tunai dan simpanan bank yang memenuhi syarat mungkin disertakan; agregat berbeda mencakup instrumen berbeda."
+    ],
+    "Quantitative tightening (QT)": [
+      "Pengetatan kuantitatif (QT)",
+      "QT mengurangi kepemilikan aset bank sentral, misalnya dengan membiarkan surat berharga jatuh tempo tanpa reinvestasi penuh. Dampaknya pada likuiditas dan suku bunga bergantung pada kondisi."
+    ],
+    "Yield curve": [
+      "Kurva imbal hasil",
+      "Kurva imbal hasil membandingkan imbal hasil utang sebanding pada berbagai jatuh tempo. Imbal hasil satu tahun 3% dan sepuluh tahun 4% menggambarkan kemiringan ke atas pada titik-titik itu."
+    ],
+    "Primary market": [
+      "Pasar primer",
+      "Pasar primer menjual surat berharga yang baru diterbitkan kepada investor. Perusahaan yang menerbitkan saham baru dapat menerima hasilnya; penjualan kembali nanti adalah transaksi terpisah."
+    ],
+    "Secondary market": [
+      "Pasar sekunder",
+      "Pasar sekunder memperdagangkan surat berharga yang telah diterbitkan di antara pemegangnya. Membeli saham yang sudah ada dari investor lain biasanya tidak membiayai penerbit secara langsung."
+    ],
+    "Issuer": [
+      "Penerbit (emiten)",
+      "Penerbit menciptakan surat berharga atau instrumen menurut aturan yang berlaku. Perusahaan yang menerbitkan obligasi mengambil kewajiban kontraktual kepada pemegang obligasi."
+    ],
+    "Broker": [
+      "Pialang (broker)",
+      "Pialang menjadi perantara transaksi bagi klien menurut ketentuan layanan. Pialang dapat menarik komisi atau menerima kompensasi lain; pengaturan eksekusi dan kustodi beragam."
+    ],
+    "Benchmark index": [
+      "Indeks acuan",
+      "Indeks acuan melacak sekeranjang aset atau segmen pasar yang ditetapkan. Portofolio yang menghasilkan 6% ketika acuan yang sesuai menghasilkan 8% tertinggal dua poin persentase."
+    ],
+    "Treasury bill": [
+      "Surat perbendaharaan jangka pendek (treasury bill)",
+      "Ini adalah instrumen utang pemerintah jangka pendek, sering dijual di bawah nilai nominal. Membeli untuk 98 dan menerima 100 saat jatuh tempo memberikan hasil 2 sebelum biaya."
+    ],
+    "Convertible bond": [
+      "Obligasi konversi",
+      "Obligasi konversi dapat ditukar dengan saham tertentu menurut ketentuannya. Nilainya bergantung pada prospek pembayaran utang dan hak konversi."
+    ],
+    "Forward contract": [
+      "Kontrak serah (forward)",
+      "Forward menyepakati hari ini suatu transaksi atau penyelesaian pada tanggal mendatang. Berbeda dari futures terstandar yang diperdagangkan di bursa, forward sering dinegosiasikan secara individual dan mengekspos para pihak ke risiko pihak lawan."
+    ],
+    "Swap contract": [
+      "Kontrak swap",
+      "Swap menukar arus kas atau eksposur yang disepakati antarpihak. Swap suku bunga dapat menukar pembayaran bunga tetap dengan pembayaran bunga mengambang berdasarkan kontrak."
+    ],
+    "Option premium": [
+      "Premi opsi",
+      "Premi adalah harga yang dibayar untuk opsi. Membayar 3 per unit untuk call bernilai intrinsik 5 saat kedaluwarsa menghasilkan hasil bersih 2 per unit sebelum biaya."
+    ],
+    "Gross profit": [
+      "Laba kotor",
+      "Laba kotor adalah pendapatan dikurangi harga pokok penjualan terkait. Pendapatan 250 dan harga pokok penjualan 150 menghasilkan laba kotor 100 sebelum beban lain."
+    ],
+    "Operating profit": [
+      "Laba operasional",
+      "Laba operasional mengukur hasil dari kegiatan operasi menurut penyajian akuntansi yang berlaku. Laba kotor 100 dikurangi biaya operasi 60 menghasilkan 40 dalam contoh sederhana."
+    ],
+    "Retained earnings": [
+      "Laba ditahan",
+      "Laba ditahan menghimpun laba yang diakui dikurangi distribusi dan penyesuaian terkait. Laba 50 dengan dividen 20 meningkatkan laba ditahan 30 sebelum perubahan lain."
+    ],
+    "Inventory": [
+      "Persediaan",
+      "Persediaan mencakup barang atau bahan yang disimpan untuk dijual atau diproduksi. Membeli sepuluh barang pada 5 menghasilkan biaya persediaan 50 sebelum biaya lain yang memenuhi syarat atau penurunan nilai."
+    ],
+    "Accrual accounting": [
+      "Akuntansi akrual",
+      "Akuntansi akrual mengakui peristiwa ekonomi ketika kriteria pengakuan terpenuhi, bukan hanya saat kas bergerak. Jasa yang telah diserahkan dapat menghasilkan pendapatan sebelum pelanggan membayar."
+    ],
+    "Cash accounting": [
+      "Akuntansi berbasis kas",
+      "Akuntansi kas umumnya mencatat penerimaan dan pembayaran ketika kas berpindah menurut aturannya. Pelanggan yang membayar bulan depan dapat menggeser pencatatan penerimaan ke bulan itu."
+    ],
+    "Contribution margin": [
+      "Margin kontribusi",
+      "Margin kontribusi adalah pendapatan penjualan dikurangi biaya variabel. Menjual seharga 20 dengan biaya variabel 12 menyisakan 8 untuk menutup biaya tetap dan laba."
+    ],
+    "Markup": [
+      "Markup (kenaikan atas biaya)",
+      "Markup mengukur kenaikan di atas biaya, biasanya dalam persentase biaya. Biaya 80 dan harga jual 100 menghasilkan markup 25%, tetapi margin laba kotor 20%."
+    ],
+    "Burn rate": [
+      "Laju konsumsi kas (burn rate)",
+      "Burn rate bersih menggambarkan seberapa cepat cadangan kas berkurang. Jika perusahaan rintisan membelanjakan 50 dan menerima 20 per bulan, konsumsi bersih sederhananya 30 tiap bulan."
+    ],
+    "Cash runway": [
+      "Daya tahan kas (cash runway)",
+      "Runway memperkirakan berapa lama kas tersedia bertahan pada burn rate yang diasumsikan. Kas 300 dan konsumsi bersih bulanan 30 menyiratkan sepuluh bulan jika kondisi tetap."
+    ],
+    "Tick size": [
+      "Ukuran perubahan harga minimum (tick size)",
+      "Tick size adalah kenaikan harga minimum yang diizinkan di suatu tempat perdagangan. Dengan tick 0,05, harga 10,00 dan 10,05 mungkin sah, tetapi 10,03 mungkin tidak."
+    ],
+    "Lot size": [
+      "Ukuran lot",
+      "Ukuran lot menentukan jumlah perdagangan atau kelipatan jumlah yang diizinkan. Lot 10 unit dapat berarti order dibuat dalam kelipatan 10 menurut aturan pasar."
+    ],
+    "Notional value": [
+      "Nilai nosional",
+      "Nilai nosional mengukur eksposur dasar suatu posisi. Kontrak untuk 20 unit seharga 50 memiliki nilai nosional 1.000, bukan selalu margin yang dibayarkan."
+    ],
+    "Good-till-cancelled (GTC)": [
+      "Berlaku hingga dibatalkan (GTC)",
+      "GTC mempertahankan order aktif hingga eksekusi, pembatalan, atau kedaluwarsa yang ditetapkan platform. Label ini tidak menjamin masa berlaku tanpa batas di semua platform."
+    ],
+    "Immediate-or-cancel (IOC)": [
+      "Segera eksekusi atau batalkan sisa (IOC)",
+      "IOC mengeksekusi segera sejauh dimungkinkan dan membatalkan sisa yang belum terpenuhi. Jika hanya 30 dari 50 dapat diisi, 20 sisanya dibatalkan menurut aturan IOC yang lazim."
+    ],
+    "Fill-or-kill (FOK)": [
+      "Eksekusi penuh atau batalkan (FOK)",
+      "FOK mengharuskan eksekusi segera dan penuh atau pembatalan. Order 50 dengan hanya 30 tersedia tidak akan dieksekusi sebagian menurut aturan FOK yang lazim."
+    ],
+    "Mark price": [
+      "Harga acuan (mark price)",
+      "Sebagian tempat perdagangan derivatif menggunakan harga acuan hasil perhitungan untuk hasil yang belum direalisasi atau likuidasi. Harga ini dapat berbeda dari harga terakhir yang diperdagangkan, sesuai metodologi platform."
+    ],
+    "Margin call": [
+      "Permintaan tambahan margin (margin call)",
+      "Margin call meminta agunan tambahan atau pengurangan eksposur ketika persyaratan dilanggar. Sebagian platform melakukan likuidasi otomatis tanpa memberi waktu untuk merespons."
+    ],
+    "Doji": [
+      "Doji",
+      "Doji memiliki harga pembukaan dan penutupan yang sama atau sangat dekat. Ini menggambarkan keraguan atau keseimbangan dalam suatu interval, bukan titik balik yang terjamin."
+    ],
+    "Hammer candlestick": [
+      "Candlestick palu (hammer)",
+      "Bentuk palu memiliki badan kecil di dekat puncak dan bayangan bawah panjang, sering dibahas setelah penurunan. Ini menggambarkan penolakan harga dalam suatu periode, bukan bukti pemulihan."
+    ],
+    "Engulfing pattern": [
+      "Pola engulfing",
+      "Pola engulfing biasanya berarti badan nyata candlestick kedua menutupi badan sebelumnya dengan arah berlawanan. Interpretasinya bergantung pada konteks dan bukan kepastian prediktif."
+    ],
+    "Momentum": [
+      "Momentum",
+      "Momentum menggambarkan kecepatan atau kekuatan pergerakan harga terakhir. Kenaikan dari 100 ke 110 dalam lima periode memiliki momentum harga sederhana sebesar 10 menurut ukuran itu."
+    ],
+    "Stochastic oscillator": [
+      "Osilator stokastik",
+      "Osilator stokastik membandingkan harga penutupan dengan rentang tertinggi-terendah terkini. Penutupan 90 dalam rentang 50–100 menghasilkan %K mentah 80 menurut rumus yang lazim."
+    ],
+    "False breakout": [
+      "Penembusan palsu",
+      "Penembusan palsu terjadi ketika harga melampaui suatu tingkat tetapi kemudian kembali ke rentang sebelumnya. Naik di atas 100 dan turun kembali ke 98 dapat menggambarkannya setelah kejadian."
+    ],
+    "Market risk": [
+      "Risiko pasar",
+      "Risiko pasar adalah eksposur terhadap perubahan harga pasar, suku bunga, atau kurs. Aset senilai 100 yang turun menjadi 80 menggambarkan potensi kerugian pasar 20."
+    ],
+    "Credit risk": [
+      "Risiko kredit",
+      "Risiko kredit adalah kemungkinan peminjam atau penerbit gagal membayar kewajiban yang disepakati. Obligasi bisa kehilangan nilai jika kemampuan penerbit untuk membayar kembali memburuk."
+    ],
+    "Liquidity risk": [
+      "Risiko likuiditas",
+      "Risiko likuiditas mencakup kesulitan menjual aset pada harga yang wajar atau memenuhi pembayaran saat jatuh tempo. Nilai yang tampak sebesar 100 tidak membantu jika tidak ada pembeli saat uang tunai dibutuhkan."
+    ],
+    "Operational risk": [
+      "Risiko operasional",
+      "Risiko operasional timbul dari kegagalan proses, manusia, sistem, atau kejadian eksternal. Gangguan sistem pembayaran dapat menimbulkan kerugian meskipun harga aset stabil."
+    ],
+    "Concentration risk": [
+      "Risiko konsentrasi",
+      "Risiko konsentrasi adalah eksposur berlebihan pada satu aset, penerbit, atau sumber risiko bersama. Memiliki lima aset dari satu industri masih dapat menyisakan eksposur bersama yang besar."
+    ],
+    "Scenario analysis": [
+      "Analisis skenario",
+      "Analisis skenario menelaah hasil dalam kondisi asumsi yang berbeda. Membandingkan penurunan penjualan sebesar 5%, 15%, dan 30% membantu mengeksplorasi sensitivitas tanpa memperkirakan probabilitas."
+    ],
+    "Stress testing": [
+      "Uji ketahanan (stress test)",
+      "Uji ketahanan menelaah resiliensi dalam asumsi berat tetapi masuk akal. Menguji penurunan harga besar dan keterlambatan pembayaran dapat mengungkapkan kerentanan; uji ini tidak mencakup semua peristiwa mendatang."
+    ],
+    "Total token supply": [
+      "Pasokan token total",
+      "Pasokan total biasanya menghitung token yang telah diterbitkan dikurangi pembakaran yang diakui. Jika 1.000 dicetak dan 100 dibakar, total pasokan 900 menurut definisi itu; sebagian mungkin masih terkunci."
+    ],
+    "Initial coin offering (ICO)": [
+      "Penawaran koin perdana (ICO)",
+      "ICO mendistribusikan token untuk menghimpun sumber daya bagi sebuah proyek. Hak atas token, pengungkapan, perlakuan regulasi, dan kemungkinan kegagalan proyek sangat beragam."
+    ],
+    "Utility token": [
+      "Token utilitas",
+      "Token utilitas biasanya dirancang untuk memberikan akses ke layanan atau fungsi. Labelnya saja tidak menetapkan klasifikasi hukum, hak penukaran, atau stabilitas harga."
+    ],
+    "Tokenized asset": [
+      "Aset tertokenisasi",
+      "Tokenisasi mewakili suatu aset atau klaim terkait melalui token digital. Token yang terkait properti tidak otomatis memberikan kepemilikan hukum; dokumentasi dan hak yang dapat ditegakkan penting."
+    ],
+    "Real-world assets (RWA)": [
+      "Aset dunia nyata (RWA)",
+      "Dalam kripto, RWA adalah aset atau klaim di luar blockchain yang direpresentasikan atau digunakan di sistem blockchain. Token yang terkait obligasi bergantung pada pengaturan hukum dan kustodi di luar rantai."
+    ],
+    "Digital signature": [
+      "Tanda tangan digital",
+      "Tanda tangan kriptografis memungkinkan pihak lain memverifikasi otorisasi dan integritas pesan melalui kunci publik. Mengubah transaksi yang sudah ditandatangani umumnya membatalkan keabsahan tanda tangan; tanda tangan tidak menyembunyikan pesan."
+    ],
+    "Merkle tree": [
+      "Pohon Merkle (Merkle tree)",
+      "Pohon Merkle menggabungkan hash menjadi akar yang mengikat himpunan data. Bukti penyertaan dapat memverifikasi satu catatan dengan sedikit hash alih-alih mengunduh seluruh catatan."
+    ],
+    "Chain reorganization": [
+      "Reorganisasi rantai",
+      "Reorganisasi mengganti riwayat rantai yang baru diterima dengan riwayat sah lain menurut aturan konsensus. Transaksi yang sebelumnya disertakan dapat kembali tertunda atau disertakan di tempat lain."
+    ],
+    "Account abstraction": [
+      "Abstraksi akun",
+      "Abstraksi akun memungkinkan otorisasi transaksi yang dapat diprogram, bukan hanya bergantung pada satu kunci. Akun pintar dapat meminta beberapa persetujuan atau mendukung pemulihan menurut kode."
+    ],
+    "Maximal extractable value (MEV)": [
+      "Nilai maksimal yang dapat diekstrak (MEV)",
+      "MEV mengacu pada nilai yang dapat diperoleh melalui pilihan penyertaan dan pengurutan transaksi dalam blok. Insentif ini dapat memengaruhi biaya eksekusi pengguna dan desain jaringan."
+    ],
+    "EVM": [
+      "Mesin Virtual Ethereum (EVM)",
+      "EVM merupakan lingkungan eksekusi bytecode kontrak pintar Ethereum. Node memproses operasi sesuai aturan bersama agar dapat menyetujui perubahan keadaan."
+    ],
+    "Liquidity mining": [
+      "Penambangan likuiditas",
+      "Penambangan likuiditas memberi imbalan kepada penyedia likuiditas yang memenuhi syarat melalui insentif, sering berupa token. Imbalan dapat turun nilainya dan mungkin tidak menutupi kerugian posisi dasar."
+    ],
+    "Health factor": [
+      "Faktor kesehatan posisi (health factor)",
+      "Sebagian protokol pinjaman menghitung faktor kesehatan dari agunan yang disesuaikan dan utang. Nilai mendekati ambang likuidasi protokol menunjukkan kerentanan; rumusnya beragam."
+    ],
+    "Price impact": [
+      "Dampak harga (price impact)",
+      "Dampak harga adalah perubahan kuotasi yang tersedia akibat ukuran transaksi itu sendiri. Pertukaran lebih besar terhadap pool yang dangkal dapat menghasilkan harga rata-rata lebih buruk bahkan tanpa transaksi eksternal."
+    ],
+    "Protocol treasury": [
+      "Kas protokol (treasury)",
+      "Kas protokol menampung sumber daya untuk penggunaan yang disetujui seperti pengembangan atau insentif. Kepemilikannya belum tentu dapat dibagikan kepada pemilik token."
+    ],
+    "Social engineering": [
+      "Rekayasa sosial",
+      "Rekayasa sosial memanipulasi orang agar mengungkapkan informasi atau menyetujui tindakan. Permintaan bantuan yang tampak mendesak mungkin dirancang untuk menghindari verifikasi normal."
+    ],
+    "Address poisoning": [
+      "Peracunan alamat (address poisoning)",
+      "Serangan ini berupaya menampilkan alamat menyesatkan dalam riwayat transaksi. Membandingkan seluruh alamat tujuan dengan alamat yang diverifikasi secara independen membantu menghindari kesalahan transfer."
+    ],
+    "Recovery scam": [
+      "Penipuan pemulihan aset",
+      "Penipuan pemulihan menjanjikan pengembalian aset yang hilang dengan imbalan biaya atau informasi sensitif. Klaim pemulihan yang dijamin bukan bukti kemampuan; jangan mengungkapkan rahasia dompet."
+    ],
+    "Loss aversion": [
+      "Keengganan terhadap kerugian (loss aversion)",
+      "Loss aversion menggambarkan kecenderungan merasakan kerugian lebih kuat daripada keuntungan yang setara. Kehilangan 10 dapat terasa lebih menyakitkan daripada kepuasan memperoleh 10, sehingga memengaruhi keputusan."
+    ],
+    "Confirmation bias": [
+      "Bias konfirmasi",
+      "Bias konfirmasi mengutamakan informasi yang mendukung keyakinan yang sudah ada. Seseorang mungkin memperhatikan proyeksi positif tentang aset yang dimiliki dan mengabaikan bukti tepercaya yang berlawanan."
+    ],
+    "Sunk cost fallacy": [
+      "Kekeliruan biaya hangus (sunk cost fallacy)",
+      "Kekeliruan ini menganggap pengeluaran masa lalu yang tidak dapat dipulihkan sebagai alasan melanjutkan. Uang yang telah dibelanjakan tidak kembali hanya dengan membelanjakan lebih banyak; biaya dan manfaat mendatang dinilai secara terpisah."
+    ]
+  }
+}
