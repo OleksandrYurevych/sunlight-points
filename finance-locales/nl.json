@@ -1201,6 +1201,310 @@
     "Disposable income": [
       "Beschikbaar inkomen",
       "Beschikbaar inkomen resteert na toepasselijke directe belastingen en vergelijkbare inhoudingen volgens de gebruikte definitie. Inkomen van 1.000 min 150 geeft 850 om uit te geven of te sparen."
+    ],
+    "Savings rate": [
+      "Spaarquote",
+      "Een spaarquote relateert besparingen aan een gedefinieerde inkomensmaatstaf. 100 sparen van 500 beschikbaar inkomen geeft 20%."
+    ],
+    "Sinking fund": [
+      "Doelreserve",
+      "Een doelreserve zet geld opzij voor een bekende toekomstige uitgave. Een geplande rekening van 240 over twaalf maanden kan worden gefinancierd door elke maand 20 te sparen."
+    ],
+    "Cash reserve": [
+      "Kasreserve",
+      "Een kasreserve bestaat uit direct beschikbare middelen voor onzekere behoeften. Een bedrijf dat 300 aanhoudt voor mogelijke loonbetalingsproblemen, houdt een reserve aan en doet niet noodzakelijk een belegging."
+    ],
+    "Debt consolidation": [
+      "Schuldconsolidatie",
+      "Consolidatie voegt meerdere schulden samen in één financieringsregeling. Minder betalingen kunnen administratie vereenvoudigen, maar de nieuwe totale kosten kunnen hoger zijn."
+    ],
+    "Loan term": [
+      "Looptijd van een lening",
+      "De looptijd is de overeengekomen aflossingsduur. Een langere looptijd kan elke termijn verkleinen terwijl de totale rente onder overigens vergelijkbare omstandigheden stijgt."
+    ],
+    "Installment": [
+      "Termijnbetaling",
+      "Een termijnbetaling is een geplande gedeeltelijke betaling op een verplichting. Zes termijnen van 50 dekken 300 als er geen extra kosten zijn."
+    ],
+    "Arrears": [
+      "Betalingsachterstand",
+      "Betalingsachterstanden zijn opeisbare bedragen die na de vereiste datum onbetaald blijven. Een gemiste betaling van 40 kan een achterstand van 40 plus toepasselijke kosten veroorzaken."
+    ],
+    "Debt service": [
+      "Schuldendienst",
+      "Schuldendienst is de hoofdsom en rente die gedurende een periode betaald moeten worden. Aflossing van 80 en 20 rente in één maand geven 100 schuldendienst vóór overige kosten."
+    ],
+    "Unemployment rate": [
+      "Werkloosheidspercentage",
+      "Het werkloosheidspercentage is het werkloze aandeel van de beroepsbevolking volgens een statistische definitie. Bij 5 werklozen en 95 werkenden is dit 5%, niet 5% van de totale bevolking."
+    ],
+    "Productivity": [
+      "Productiviteit",
+      "Productiviteit relateert productie aan inzet, bijvoorbeeld gewerkte uren. Productie van 60 eenheden in tien uur geeft zes eenheden per uur, onafhankelijk van verkoopprijs."
+    ],
+    "Business cycle": [
+      "Conjunctuurcyclus",
+      "Een conjunctuurcyclus beschrijft afwisselende perioden van groeiende en krimpende economische activiteit. De fasen volgen geen vaste kalender of voorspelbare duur."
+    ],
+    "Money supply": [
+      "Geldhoeveelheid",
+      "De geldhoeveelheid meet geldachtige saldi via gedefinieerde aggregaten. Contanten en in aanmerking komende bankdeposito's kunnen meetellen; verschillende aggregaten omvatten verschillende instrumenten."
+    ],
+    "Quantitative tightening (QT)": [
+      "Kwantitatieve verkrapping (QT)",
+      "QT verlaagt de activabezittingen van een centrale bank, bijvoorbeeld door effecten te laten vervallen zonder volledige herbelegging. De invloed op liquiditeit en rente hangt af van omstandigheden."
+    ],
+    "Yield curve": [
+      "Rentecurve",
+      "Een rentecurve vergelijkt rendementen van vergelijkbare schuld over verschillende looptijden. Een eenjaarsrendement van 3% en tienjaarsrendement van 4% illustreren op die punten een opwaartse helling."
+    ],
+    "Primary market": [
+      "Primaire markt",
+      "De primaire markt verkoopt nieuw uitgegeven effecten aan beleggers. Een bedrijf dat nieuwe aandelen uitgeeft kan opbrengsten ontvangen; latere doorverkoop is een afzonderlijke transactie."
+    ],
+    "Secondary market": [
+      "Secundaire markt",
+      "De secundaire markt verhandelt eerder uitgegeven effecten tussen houders. Aankoop van een bestaand aandeel van een andere belegger financiert de emittent doorgaans niet rechtstreeks."
+    ],
+    "Issuer": [
+      "Emittent",
+      "Een emittent creëert effecten of instrumenten volgens toepasselijke regels. Een bedrijf dat obligaties uitgeeft, neemt contractuele verplichtingen tegenover obligatiehouders op zich."
+    ],
+    "Broker": [
+      "Broker",
+      "Een broker bemiddelt bij transacties voor klanten volgens zijn dienstverleningsvoorwaarden. Hij kan provisie of andere vergoeding ontvangen; uitvoerings- en bewaarregelingen variëren."
+    ],
+    "Benchmark index": [
+      "Referentie-index",
+      "Een referentie-index volgt een gedefinieerd mandje of marktsegment. Een portefeuille met 6% rendement tegenover 8% van de passende index bleef twee procentpunten achter."
+    ],
+    "Treasury bill": [
+      "Schatkistpapier",
+      "Schatkistpapier is een kortlopend overheidsschuldinstrument dat vaak onder nominale waarde wordt verkocht. Aankoop voor 98 en ontvangst van 100 op vervaldatum levert vóór kosten 2 op."
+    ],
+    "Convertible bond": [
+      "Converteerbare obligatie",
+      "Een converteerbare obligatie kan volgens haar voorwaarden in bepaalde aandelen worden omgezet. Haar waarde hangt af van aflossingsvooruitzichten en conversierechten."
+    ],
+    "Forward contract": [
+      "Termijncontract (forward)",
+      "Een forward legt vandaag een transactie of afwikkeling op een toekomstige datum vast. Anders dan gestandaardiseerde beursfutures worden forwards vaak individueel onderhandeld en kennen ze tegenpartijrisico."
+    ],
+    "Swap contract": [
+      "Swapcontract",
+      "Een swap wisselt overeengekomen kasstromen of blootstellingen tussen partijen uit. Een renteswap kan volgens een contract betalingen tegen vaste rente uitwisselen voor betalingen tegen variabele rente."
+    ],
+    "Option premium": [
+      "Optiepremie",
+      "Premie is de betaalde prijs voor een optie. 3 per eenheid betalen voor een call met intrinsieke waarde 5 op expiratie geeft 2 netto-uitbetaling per eenheid vóór kosten."
+    ],
+    "Gross profit": [
+      "Brutowinst",
+      "Brutowinst is omzet min de relevante kostprijs van de omzet. Omzet van 250 en kostprijs van 150 geven brutowinst van 100 vóór overige kosten."
+    ],
+    "Operating profit": [
+      "Bedrijfswinst",
+      "Bedrijfswinst meet operationele resultaten volgens de toepasselijke boekhoudkundige presentatie. Brutowinst van 100 min operationele kosten van 60 geeft 40 in een vereenvoudigd voorbeeld."
+    ],
+    "Retained earnings": [
+      "Ingehouden winst",
+      "Ingehouden winst accumuleert opgenomen winsten min uitkeringen en relevante aanpassingen. Winst van 50 met 20 dividend verhoogt de ingehouden winst met 30 vóór overige veranderingen."
+    ],
+    "Inventory": [
+      "Voorraad",
+      "Voorraad omvat goederen of materialen bestemd voor verkoop of productie. Aankoop van tien artikelen voor 5 creëert voorraadkosten van 50 vóór andere kwalificerende kosten of afwaarderingen."
+    ],
+    "Accrual accounting": [
+      "Boekhouding op transactiebasis",
+      "Boekhouding op transactiebasis neemt economische gebeurtenissen op zodra aan erkenningscriteria is voldaan, niet alleen wanneer geld beweegt. Een geleverde dienst kan omzet genereren voordat de klant betaalt."
+    ],
+    "Cash accounting": [
+      "Kasboekhouding",
+      "Kasboekhouding registreert doorgaans ontvangsten en betalingen wanneer geld daadwerkelijk wordt overgedragen volgens de regels. Een klant die volgende maand betaalt, kan de geboekte ontvangst naar die maand verschuiven."
+    ],
+    "Contribution margin": [
+      "Dekkingsbijdrage",
+      "Dekkingsbijdrage is verkoopopbrengst min variabele kosten. Verkoop voor 20 bij variabele kosten van 12 laat 8 over voor vaste kosten en winst."
+    ],
+    "Markup": [
+      "Opslagpercentage",
+      "Markup meet de verhoging boven kostprijs, doorgaans als percentage van de kostprijs. Kostprijs van 80 en verkoopprijs van 100 geven 25% opslag, maar 20% brutomarge."
+    ],
+    "Burn rate": [
+      "Netto kasverbruik (burn rate)",
+      "Netto burn rate beschrijft hoe snel kasreserves dalen. Geeft een start-up maandelijks 50 uit en ontvangt zij 20, dan bedraagt het vereenvoudigde netto kasverbruik 30 per maand."
+    ],
+    "Cash runway": [
+      "Kaslooptijd (runway)",
+      "Runway schat hoe lang beschikbare liquide middelen meegaan bij een aangenomen burn rate. Geld van 300 en monetair nettoverbruik van 30 per maand impliceren tien maanden bij gelijkblijvende omstandigheden."
+    ],
+    "Tick size": [
+      "Minimale prijsstap (tick size)",
+      "Tick size is de minimaal toegestane prijsstap op een handelsplatform. Bij een stap van 0,05 kunnen 10,00 en 10,05 geldig zijn, maar 10,03 niet."
+    ],
+    "Lot size": [
+      "Partijgrootte (lot size)",
+      "Een partijgrootte bepaalt een handelshoeveelheid of toegestane stapgrootte. Een partij van 10 eenheden kan betekenen dat orders volgens marktregels in veelvouden van 10 worden geplaatst."
+    ],
+    "Notional value": [
+      "Nominale positiewaarde",
+      "Nominale positiewaarde meet de onderliggende blootstelling van een positie. Een contract voor 20 eenheden met prijs 50 heeft nominale waarde 1.000, niet noodzakelijk de betaalde margin."
+    ],
+    "Good-till-cancelled (GTC)": [
+      "Geldig tot annulering (GTC)",
+      "GTC houdt een order actief tot uitvoering, annulering of een door het platform bepaalde vervaldatum. De aanduiding garandeert niet op elk platform onbeperkte geldigheid."
+    ],
+    "Immediate-or-cancel (IOC)": [
+      "Onmiddellijk of annuleren (IOC)",
+      "IOC voert een order onmiddellijk uit voor zover mogelijk en annuleert het niet-uitgevoerde restant. Kunnen slechts 30 van 50 worden uitgevoerd, dan worden de resterende 20 volgens typische IOC-regels geannuleerd."
+    ],
+    "Fill-or-kill (FOK)": [
+      "Alles of niets (FOK)",
+      "FOK vereist onmiddellijke volledige uitvoering of annulering. Een order voor 50 met slechts 30 beschikbaar wordt volgens typische FOK-regels niet gedeeltelijk uitgevoerd."
+    ],
+    "Mark price": [
+      "Markeerprijs (mark price)",
+      "Sommige derivatenplatforms gebruiken een berekende referentieprijs voor ongerealiseerde resultaten of liquidatie. Deze kan afwijken van de laatst verhandelde prijs, afhankelijk van de methode van het platform."
+    ],
+    "Margin call": [
+      "Margin call",
+      "Een margin call vraagt om extra onderpand of verkleining van de blootstelling bij overschrijding van een vereiste. Sommige platforms liquideren automatisch zonder tijd om te reageren."
+    ],
+    "Doji": [
+      "Doji",
+      "Een doji heeft openings- en slotkoersen die gelijk of vrijwel gelijk zijn. Hij beschrijft besluiteloosheid of evenwicht in een interval, geen gegarandeerd keerpunt."
+    ],
+    "Hammer candlestick": [
+      "Hamerkaars",
+      "Een hamer heeft een klein lichaam nabij de bovenzijde en een lange onderste schaduw en wordt vaak na een daling besproken. Hij beschrijft koersafwijzing binnen een periode, geen bewijs van herstel."
+    ],
+    "Engulfing pattern": [
+      "Engulfingpatroon",
+      "Bij een engulfingpatroon bedekt doorgaans het tweede kaarslichaam het vorige lichaam in tegengestelde richting. De interpretatie hangt af van de context en biedt geen voorspellende zekerheid."
+    ],
+    "Momentum": [
+      "Momentum",
+      "Momentum beschrijft snelheid of kracht van recente koersbewegingen. Een stijging van 100 naar 110 over vijf perioden heeft volgens een eenvoudige koersmaatstaf momentum van 10."
+    ],
+    "Stochastic oscillator": [
+      "Stochastische oscillator",
+      "De stochastische oscillator vergelijkt een slotkoers met een recent hoog-laagbereik. Een slotkoers van 90 binnen het bereik 50–100 geeft volgens de gebruikelijke formule een ruwe %K van 80."
+    ],
+    "False breakout": [
+      "Valse uitbraak",
+      "Een valse uitbraak ontstaat wanneer de koers voorbij een niveau beweegt en vervolgens in het eerdere bereik terugkeert. Stijging boven 100 en terugval naar 98 kunnen dit achteraf illustreren."
+    ],
+    "Market risk": [
+      "Marktrisico",
+      "Marktrisico is blootstelling aan veranderingen in marktprijzen, rente of wisselkoersen. Een actief van 100 dat naar 80 daalt, toont een mogelijk marktverlies van 20."
+    ],
+    "Credit risk": [
+      "Kredietrisico",
+      "Kredietrisico is de mogelijkheid dat een lener of emittent overeengekomen verplichtingen niet betaalt. Een obligatie kan waarde verliezen als het terugbetalingsvermogen van de emittent verslechtert."
+    ],
+    "Liquidity risk": [
+      "Liquiditeitsrisico",
+      "Liquiditeitsrisico omvat moeilijkheden bij verkoop van activa tegen redelijke prijzen of het tijdig nakomen van betalingen. Een schijnbare waarde van 100 helpt niet als er geen koper is wanneer geld nodig is."
+    ],
+    "Operational risk": [
+      "Operationeel risico",
+      "Operationeel risico ontstaat door falende processen, mensen, systemen of externe gebeurtenissen. Een storing in een betalingssysteem kan verlies veroorzaken, ook wanneer activaprijzen stabiel zijn."
+    ],
+    "Concentration risk": [
+      "Concentratierisico",
+      "Concentratierisico is overmatige blootstelling aan één actief, emittent of gedeelde risicobron. Vijf activa uit één bedrijfstak aanhouden kan nog steeds een aanzienlijke gemeenschappelijke blootstelling geven."
+    ],
+    "Scenario analysis": [
+      "Scenarioanalyse",
+      "Scenarioanalyse onderzoekt uitkomsten onder verschillende aangenomen omstandigheden. Vergelijking van omzetdalingen van 5%, 15% en 30% helpt gevoeligheden onderzoeken zonder kansen te voorspellen."
+    ],
+    "Stress testing": [
+      "Stresstest",
+      "Een stresstest onderzoekt weerbaarheid onder ernstige maar plausibele aannames. Het testen van een grote koersdaling en vertraagde betalingen kan kwetsbaarheden onthullen; niet elke toekomstige gebeurtenis wordt afgedekt."
+    ],
+    "Total token supply": [
+      "Totaal tokenaanbod",
+      "Totaal aanbod telt doorgaans uitgegeven tokens min erkende vernietigingen. Zijn 1.000 uitgegeven en 100 vernietigd, dan is het totale aanbod volgens die definitie 900; een deel kan vergrendeld blijven."
+    ],
+    "Initial coin offering (ICO)": [
+      "Eerste tokenaanbod (ICO)",
+      "Een ICO verdeelt tokens om middelen voor een project te werven. Tokenrechten, informatieverstrekking, regelgeving en de kans op projectfalen verschillen sterk."
+    ],
+    "Utility token": [
+      "Gebruikstoken",
+      "Een gebruikstoken is doorgaans ontworpen om toegang tot een dienst of functie te geven. Die aanduiding bepaalt op zichzelf niet de juridische classificatie, inwisselrechten of prijsstabiliteit."
+    ],
+    "Tokenized asset": [
+      "Getokeniseerd actief",
+      "Tokenisering vertegenwoordigt een actief of daarmee samenhangende aanspraak via digitale tokens. Een aan vastgoed gekoppeld token geeft niet automatisch juridisch eigendom; documentatie en afdwingbare rechten zijn belangrijk."
+    ],
+    "Real-world assets (RWA)": [
+      "Activa uit de reële wereld (RWA)",
+      "In crypto verwijst RWA naar activa of aanspraken buiten de blockchain die in blockchain-systemen worden vertegenwoordigd of gebruikt. Een aan een obligatie gekoppeld token is afhankelijk van juridische en bewaarregelingen buiten de blockchain."
+    ],
+    "Digital signature": [
+      "Digitale handtekening",
+      "Met een cryptografische handtekening kunnen anderen via een openbare sleutel autorisatie en berichtintegriteit controleren. Wijzigen van een getekende transactie maakt de handtekening doorgaans ongeldig; het bericht wordt niet verborgen."
+    ],
+    "Merkle tree": [
+      "Merkleboom",
+      "Een Merkleboom combineert hashes tot een wortel die een gegevensverzameling bindend vastlegt. Een opnamebewijs kan één record met een kleine verzameling hashes controleren in plaats van alle gegevens te downloaden."
+    ],
+    "Chain reorganization": [
+      "Blockchainreorganisatie",
+      "Een reorganisatie vervangt een recent geaccepteerde geschiedenis door een andere geldige geschiedenis volgens consensusregels. Eerder opgenomen transacties kunnen weer wachtend worden of elders opgenomen worden."
+    ],
+    "Account abstraction": [
+      "Accountabstractie",
+      "Accountabstractie staat programmeerbare transactieautorisatie toe in plaats van uitsluitend één sleutel te gebruiken. Een slim account kan meerdere goedkeuringen vereisen of herstel volgens de code ondersteunen."
+    ],
+    "Maximal extractable value (MEV)": [
+      "Maximaal extraheerbare waarde (MEV)",
+      "MEV verwijst naar de waarde die door keuzes over opname en volgorde van transacties in blokken kan worden verkregen. Dergelijke prikkels kunnen uitvoeringskosten voor gebruikers en netwerkontwerp beïnvloeden."
+    ],
+    "EVM": [
+      "Ethereum Virtual Machine (EVM)",
+      "De EVM is de uitvoeringsomgeving voor bytecode van slimme Ethereum-contracten. Nodes verwerken bewerkingen volgens gedeelde regels zodat zij overeenstemming kunnen bereiken over toestandswijzigingen."
+    ],
+    "Liquidity mining": [
+      "Liquiditeitsmining",
+      "Liquiditeitsmining beloont in aanmerking komende liquiditeitsverschaffing met prikkels, vaak tokens. Beloningen kunnen in waarde dalen en hoeven verliezen van de onderliggende positie niet te dekken."
+    ],
+    "Health factor": [
+      "Gezondheidsfactor",
+      "Sommige leenprotocollen berekenen een gezondheidsfactor uit aangepast onderpand en schuld. Een waarde nabij de liquidatiedrempel van een protocol duidt op kwetsbaarheid; formules verschillen."
+    ],
+    "Price impact": [
+      "Prijsimpact",
+      "Prijsimpact is de verandering van de beschikbare prijsopgave door de eigen omvang van een transactie. Een grotere ruil tegen een ondiepe pool kan een slechtere gemiddelde prijs opleveren, ook zonder externe transacties."
+    ],
+    "Protocol treasury": [
+      "Protocolkas",
+      "Een protocolkas houdt middelen aan voor goedgekeurde doelen zoals ontwikkeling of prikkels. De bezittingen hoeven niet beschikbaar te zijn voor uitkering aan tokeneigenaren."
+    ],
+    "Social engineering": [
+      "Social engineering",
+      "Social engineering manipuleert mensen om informatie prijs te geven of handelingen goed te keuren. Een zogenaamd dringend supportverzoek kan bedoeld zijn om normale verificatie te omzeilen."
+    ],
+    "Address poisoning": [
+      "Adresvergiftiging",
+      "Adresvergiftiging probeert een misleidend adres in een transactiegeschiedenis te laten verschijnen. Vergelijk de volledige bestemming met een onafhankelijk geverifieerd adres om verkeerde overboekingen te voorkomen."
+    ],
+    "Recovery scam": [
+      "Hersteloplichting",
+      "Hersteloplichting belooft verloren activa terug te krijgen in ruil voor kosten of gevoelige gegevens. Een gegarandeerde herstelbelofte bewijst geen vermogen daartoe; deel geen walletgeheimen."
+    ],
+    "Loss aversion": [
+      "Verliesaversie",
+      "Verliesaversie beschrijft de neiging verliezen sterker te voelen dan gelijkwaardige winsten. Verlies van 10 kan pijnlijker voelen dan winst van 10 bevredigend is, wat beslissingen beïnvloedt."
+    ],
+    "Confirmation bias": [
+      "Bevestigingsvooroordeel",
+      "Bevestigingsvooroordeel bevoordeelt informatie die bestaande overtuigingen ondersteunt. Iemand kan positieve voorspellingen over een eigen actief opmerken en betrouwbaar tegengesteld bewijs negeren."
+    ],
+    "Sunk cost fallacy": [
+      "Verzonkenkostenvalkuil",
+      "De verzonkenkostenvalkuil beschouwt niet-terugvorderbare eerdere uitgaven als reden om door te gaan. Reeds uitgegeven geld wordt niet teruggewonnen door simpelweg meer te besteden; toekomstige kosten en baten staan daarvan los."
     ]
   }
 }
