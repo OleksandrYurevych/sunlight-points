@@ -1,0 +1,47 @@
+/* Optional glossary practice. Scoped away from the official exam and course menu. */
+#sl-finance-material #sf-finance-practice{margin:14px 0 18px;padding:0!important;min-width:0;box-sizing:border-box;border:1px solid #aa80f16b!important;border-radius:14px!important;background:radial-gradient(ellipse at 95% 0,#4c2c7373,transparent 70%),linear-gradient(125deg,#242036,#181622)!important;overflow:hidden;color:#eee7fb;box-shadow:0 6px 20px #0d091c32}
+#sl-finance-material #sf-finance-practice .sf-practice-summary{display:flex!important;align-items:center;gap:10px;list-style:none;min-height:52px;padding:12px 16px!important;font:inherit;border:0!important;color:#e4d2ff!important;background:none!important;cursor:pointer;min-width:0}
+#sl-finance-material #sf-finance-practice .sf-practice-summary::-webkit-details-marker{display:none}
+#sl-finance-material #sf-finance-practice .sf-practice-summary::marker{content:""}
+#sl-finance-material #sf-finance-practice .sf-practice-summary::after{content:"▾";font-size:16px;color:#c5a2ff;line-height:1;flex:0 0 auto}
+#sl-finance-material #sf-finance-practice[open] .sf-practice-summary::after{transform:rotate(180deg)}
+#sl-finance-material #sf-finance-practice .sf-practice-heading{display:flex;align-items:center;gap:9px;min-width:0;flex:1}
+#sl-finance-material #sf-finance-practice .sf-practice-title{font-size:15px;font-weight:750;overflow-wrap:anywhere;text-shadow:0 0 12px #a37cdd55}
+#sl-finance-material #sf-finance-practice .sf-practice-icon{display:inline-flex;align-items:center;justify-content:center;height:29px;width:29px;border:1px solid #c29bff5e;background:#9a6deb23;border-radius:9px;flex:0 0 auto;color:#e3caff;font-size:18px}
+#sl-finance-material #sf-finance-practice .sf-practice-badge{font-size:12px;font-variant-numeric:tabular-nums;font-weight:700;line-height:1;color:#edddff;min-width:26px;text-align:center;padding:6px;border-radius:999px;background:#8857cf55;border:1px solid #c29bff33;flex:0 0 auto}
+#sl-finance-material #sf-finance-practice .sf-practice-body{padding:0 16px 16px;min-width:0}
+#sl-finance-material #sf-finance-practice .sf-practice-note,#sl-finance-material #sf-finance-practice .sf-practice-message{font-size:13px;line-height:1.55;color:#c1b2d6;margin:0 0 12px;overflow-wrap:anywhere}
+#sl-finance-material #sf-finance-practice .sf-practice-message:empty{display:none}
+#sl-finance-material #sf-finance-practice .sf-practice-controls{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:10px;margin:0 0 14px}
+#sl-finance-material #sf-finance-practice .sf-practice-field{display:grid;gap:6px;min-width:0;margin:0}
+#sl-finance-material #sf-finance-practice .sf-practice-label{font-size:12px;color:#c7b9d9;font-weight:650}
+#sl-finance-material #sf-finance-practice .sf-practice-select{width:100%;min-width:0;box-sizing:border-box;border:1px solid #8d72b365!important;border-radius:9px!important;padding:10px 12px!important;min-height:44px;margin:0!important;color:#e7dcf7!important;background:#1c192b!important;font:inherit;text-overflow:ellipsis}
+#sl-finance-material #sf-finance-practice .sf-practice-start,#sl-finance-material #sf-finance-practice .sf-practice-next{font:inherit;font-size:13px;font-weight:750;white-space:normal;overflow-wrap:anywhere;padding:10px 15px!important;min-height:44px;width:auto;border:1px solid #c29cff8c!important;border-radius:9px!important;color:#fff!important;background:linear-gradient(120deg,#9f75f0,#7650d8)!important;box-shadow:0 5px 14px #8459d733;cursor:pointer}
+#sl-finance-material #sf-finance-practice .sf-practice-start:disabled{opacity:.55;cursor:wait}
+#sl-finance-material #sf-finance-practice [hidden]{display:none!important}
+#sl-finance-material #sf-finance-practice .sf-practice-stage{display:grid;min-width:0;gap:10px}
+#sl-finance-material #sf-finance-practice .sf-practice-meta{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:12px}
+#sl-finance-material #sf-finance-practice .sf-practice-count{font-size:13px;line-height:1.4;color:#d8bcff;font-variant-numeric:tabular-nums}
+#sl-finance-material #sf-finance-practice .sf-practice-progress{display:block;width:100%;height:7px;border:0;border-radius:999px;background:#110e19;appearance:none;-webkit-appearance:none;accent-color:#b891ff;overflow:hidden}
+#sl-finance-material #sf-finance-practice .sf-practice-progress::-webkit-progress-bar{background:#110e19;border-radius:999px}
+#sl-finance-material #sf-finance-practice .sf-practice-progress::-webkit-progress-value{background:linear-gradient(90deg,#7f55da,#c59eff);border-radius:999px}
+#sl-finance-material #sf-finance-practice .sf-practice-progress::-moz-progress-bar{background:linear-gradient(90deg,#7f55da,#c59eff);border-radius:999px}
+#sl-finance-material #sf-finance-practice .sf-practice-prompt{color:#d5b6ff;font-size:13px;font-weight:700;line-height:1.5;margin:0}
+#sl-finance-material #sf-finance-practice .sf-practice-definition{background:#151221b8;border:1px solid #9c7bc441;border-radius:11px;padding:15px!important;margin:0;font-size:15px;line-height:1.7;color:#f0eafb;overflow-wrap:anywhere}
+#sl-finance-material #sf-finance-practice .sf-practice-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+#sl-finance-material #sf-finance-practice .sf-practice-option{box-sizing:border-box;min-width:0;width:100%;min-height:48px;padding:10px 13px!important;border:1px solid #9376bf68!important;border-radius:10px!important;background:#282038!important;color:#ebddff!important;font:inherit;font-size:13px;text-align:start;line-height:1.45;white-space:normal;overflow-wrap:anywhere;cursor:pointer;box-shadow:none;transition:border-color .15s,background .15s}
+#sl-finance-material #sf-finance-practice .sf-practice-option:not(:disabled):hover{border-color:#cea9ff!important;background:#39294c!important}
+#sl-finance-material #sf-finance-practice .sf-practice-option:disabled{cursor:default;opacity:.78}
+#sl-finance-material #sf-finance-practice .sf-practice-option[data-correct="true"]{border-color:#77c9a5!important;background:#153c2d!important;color:#bcf2d6!important;opacity:1}
+#sl-finance-material #sf-finance-practice .sf-practice-option[data-correct="true"]::before{content:"✓ ";font-weight:800}
+#sl-finance-material #sf-finance-practice .sf-practice-option[data-wrong="true"]{border-color:#e58a9b!important;background:#482632!important;color:#ffd0dc!important;opacity:1}
+#sl-finance-material #sf-finance-practice .sf-practice-option[data-wrong="true"]::before{content:"✕ ";font-weight:800}
+#sl-finance-material #sf-finance-practice .sf-practice-feedback{margin:0;padding:10px 12px;border-radius:9px;background:#392229;border:1px solid #d8879b66;color:#ffd0dc;font-size:13px;font-weight:650;line-height:1.55;overflow-wrap:anywhere}
+#sl-finance-material #sf-finance-practice .sf-practice-feedback[data-correct="true"]{background:#1b3329;border-color:#77c9a566;color:#b9efd3}
+#sl-finance-material #sf-finance-practice .sf-practice-next{justify-self:end}
+#sl-finance-material #sf-finance-practice .sf-practice-result{display:grid;justify-items:center;gap:11px;padding:20px;background:#1b1729;border:1px solid #a37bd75c;border-radius:13px}
+#sl-finance-material #sf-finance-practice .sf-practice-result-title{margin:0;font-size:17px;color:#ead7ff}
+#sl-finance-material #sf-finance-practice .sf-practice-result-value{font-size:clamp(24px,5vw,36px);font-weight:800;color:#cca7ff;text-shadow:0 0 15px #a46cf755;font-variant-numeric:tabular-nums}
+#sl-finance-material #sf-finance-practice :is(summary,button,select):focus-visible{outline:2px solid #e0beff;outline-offset:3px}
+@media(max-width:620px){#sl-finance-material #sf-finance-practice .sf-practice-summary{padding:10px 12px!important}#sl-finance-material #sf-finance-practice .sf-practice-body{padding:0 12px 12px}#sl-finance-material #sf-finance-practice .sf-practice-controls{grid-template-columns:1fr}#sl-finance-material #sf-finance-practice .sf-practice-options{grid-template-columns:1fr}#sl-finance-material #sf-finance-practice .sf-practice-start,#sl-finance-material #sf-finance-practice .sf-practice-next{width:100%;justify-self:stretch}#sl-finance-material #sf-finance-practice .sf-practice-definition{padding:12px!important;font-size:14px}#sl-finance-material #sf-finance-practice .sf-practice-meta{grid-template-columns:1fr;gap:6px}}
+@media(prefers-reduced-motion:reduce){#sl-finance-material #sf-finance-practice *{transition:none!important}}
