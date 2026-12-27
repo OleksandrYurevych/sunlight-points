@@ -1,4 +1,4 @@
-/* Localized knowledge ticker facts; original facts, Academy and Driving, conversions, jewelry. */
+/* Localized knowledge ticker facts; stable sequence; additional alloys, metal markets, and gemstones. */
 window.SLKnowledgeExtraFacts={
   "en": [
     {
@@ -432,6 +432,58 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "jewelry",
       "text": "Silver can tarnish through reactions with sulfur-containing substances in the environment."
+    },
+    {
+      "category": "jewelry",
+      "text": "Yellow gold commonly includes silver and copper; higher copper content can produce a rose color."
+    },
+    {
+      "category": "jewelry",
+      "text": "White gold may contain palladium or nickel and is sometimes rhodium-plated."
+    },
+    {
+      "category": "jewelry",
+      "text": "Emerald ranges from green to bluish green; important sources include Colombia, Zambia, Brazil and Zimbabwe."
+    },
+    {
+      "category": "jewelry",
+      "text": "Emerald value varies with color, clarity, treatment, weight and origin; there is no universal price per carat."
+    },
+    {
+      "category": "jewelry",
+      "text": "Silver of fineness 999 contains 99.9% silver by mass; platinum of fineness 950 contains 95% platinum."
+    },
+    {
+      "category": "jewelry",
+      "text": "Palladium is a platinum-group metal; titanium is a light, corrosion-resistant metal also used in jewelry."
+    },
+    {
+      "category": "finance",
+      "text": "XAU, XAG, XPT and XPD denote gold, silver, platinum and palladium in financial quotations, often per troy ounce in USD."
+    },
+    {
+      "category": "finance",
+      "text": "A troy ounce used for precious metals is approximately 31.1034768 g, not an ordinary ounce of about 28.35 g."
+    },
+    {
+      "category": "jewelry",
+      "text": "An illustrative 585 gold alloy could contain 58.5% gold, 25% copper and 16.5% silver by mass; compositions vary."
+    },
+    {
+      "category": "crypto",
+      "text": "PAXG/USDT is a Binance spot-pair example. The issuer states PAXG represents one fine troy ounce of gold per token; listings may change."
+    },
+    {
+      "category": "crypto",
+      "text": "XAUT/USDT is a Bybit spot-pair example. Tether Gold represents one fine troy ounce per token under issuer terms; listings may change."
+    },
+    {
+      "category": "crypto",
+      "text": "Bybit XAUUSDT and XAGUSDT perpetuals are gold- and silver-linked derivatives, not ownership of metal; funding and liquidation risks apply."
+    },
+    {
+      "category": "crypto",
+      "text": "XPTUSD and XPDUSD are examples of platinum and palladium traditional-market products on Bybit TradFi, not necessarily crypto tokens."
     }
   ],
   "uk": [
@@ -866,6 +918,58 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "jewelry",
       "text": "Срібло може темніти через реакції із сірковмісними речовинами в довкіллі."
+    },
+    {
+      "category": "jewelry",
+      "text": "Жовте золото часто містить срібло й мідь; більше міді може надати рожевого кольору."
+    },
+    {
+      "category": "jewelry",
+      "text": "Біле золото може містити паладій або нікель, іноді його покривають родієм."
+    },
+    {
+      "category": "jewelry",
+      "text": "Смарагд буває від зеленого до синювато-зеленого; важливі джерела — Колумбія, Замбія, Бразилія та Зімбабве."
+    },
+    {
+      "category": "jewelry",
+      "text": "Вартість смарагда залежить від кольору, чистоти, обробки, маси й походження; універсальної ціни за карат немає."
+    },
+    {
+      "category": "jewelry",
+      "text": "Срібло 999 проби містить 99,9% срібла за масою; платина 950 проби — 95% платини."
+    },
+    {
+      "category": "jewelry",
+      "text": "Паладій — метал платинової групи; титан — легкий корозійностійкий метал, який також використовують у прикрасах."
+    },
+    {
+      "category": "finance",
+      "text": "XAU, XAG, XPT і XPD позначають золото, срібло, платину й паладій у фінансових котируваннях, часто в USD за тройську унцію."
+    },
+    {
+      "category": "finance",
+      "text": "Тройська унція для дорогоцінних металів — приблизно 31,1034768 г, а звичайна унція — близько 28,35 г."
+    },
+    {
+      "category": "jewelry",
+      "text": "Приклад сплаву 585 проби: 58,5% золота, 25% міді та 16,5% срібла за масою; склад може відрізнятися."
+    },
+    {
+      "category": "crypto",
+      "text": "PAXG/USDT — приклад спотової пари Binance. За даними емітента, один PAXG представляє одну тройську унцію чистого золота; лістинги можуть змінюватися."
+    },
+    {
+      "category": "crypto",
+      "text": "XAUT/USDT — приклад спотової пари Bybit. За умовами емітента один Tether Gold представляє одну тройську унцію чистого золота; лістинги можуть змінюватися."
+    },
+    {
+      "category": "crypto",
+      "text": "Безстрокові контракти Bybit XAUUSDT та XAGUSDT пов’язані із золотом і сріблом, але не дають права власності на метал; є ризики фінансування й ліквідації."
+    },
+    {
+      "category": "crypto",
+      "text": "XPTUSD і XPDUSD — приклади продуктів традиційного ринку платини й паладію на Bybit TradFi, не обов’язково криптотокени."
     }
   ],
   "ru": [
@@ -1300,6 +1404,58 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "jewelry",
       "text": "Серебро может темнеть из-за реакций с серосодержащими веществами в окружающей среде."
+    },
+    {
+      "category": "jewelry",
+      "text": "Жёлтое золото часто содержит серебро и медь; больше меди может придать розовый цвет."
+    },
+    {
+      "category": "jewelry",
+      "text": "Белое золото может содержать палладий или никель, иногда его покрывают родием."
+    },
+    {
+      "category": "jewelry",
+      "text": "Изумруд бывает от зелёного до синевато-зелёного; важные источники — Колумбия, Замбия, Бразилия и Зимбабве."
+    },
+    {
+      "category": "jewelry",
+      "text": "Стоимость изумруда зависит от цвета, чистоты, обработки, массы и происхождения; универсальной цены за карат нет."
+    },
+    {
+      "category": "jewelry",
+      "text": "Серебро 999 пробы содержит 99,9% серебра по массе; платина 950 пробы — 95% платины."
+    },
+    {
+      "category": "jewelry",
+      "text": "Палладий — металл платиновой группы; титан — лёгкий коррозионностойкий металл, используемый и в ювелирных изделиях."
+    },
+    {
+      "category": "finance",
+      "text": "XAU, XAG, XPT и XPD обозначают золото, серебро, платину и палладий в финансовых котировках, часто в USD за тройскую унцию."
+    },
+    {
+      "category": "finance",
+      "text": "Тройская унция для драгоценных металлов — примерно 31,1034768 г, а обычная унция — около 28,35 г."
+    },
+    {
+      "category": "jewelry",
+      "text": "Пример сплава 585 пробы: 58,5% золота, 25% меди и 16,5% серебра по массе; состав может отличаться."
+    },
+    {
+      "category": "crypto",
+      "text": "PAXG/USDT — пример спотовой пары Binance. По данным эмитента, один PAXG представляет одну тройскую унцию чистого золота; листинги могут меняться."
+    },
+    {
+      "category": "crypto",
+      "text": "XAUT/USDT — пример спотовой пары Bybit. По условиям эмитента один Tether Gold представляет одну тройскую унцию чистого золота; листинги могут меняться."
+    },
+    {
+      "category": "crypto",
+      "text": "Бессрочные контракты Bybit XAUUSDT и XAGUSDT связаны с золотом и серебром, но не дают права собственности на металл; есть риски финансирования и ликвидации."
+    },
+    {
+      "category": "crypto",
+      "text": "XPTUSD и XPDUSD — примеры продуктов традиционного рынка платины и палладия на Bybit TradFi, не обязательно криптотокены."
     }
   ],
   "ka": [
@@ -1734,6 +1890,58 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "jewelry",
       "text": "ვერცხლი შეიძლება გამუქდეს გარემოში გოგირდის შემცველ ნივთიერებებთან რეაქციის შედეგად."
+    },
+    {
+      "category": "jewelry",
+      "text": "ყვითელი ოქრო ხშირად ვერცხლსა და სპილენძს შეიცავს; მეტმა სპილენძმა შეიძლება ვარდისფერი მისცეს."
+    },
+    {
+      "category": "jewelry",
+      "text": "თეთრი ოქრო შეიძლება შეიცავდეს პალადიუმს ან ნიკელს და ზოგჯერ როდიუმით იფარება."
+    },
+    {
+      "category": "jewelry",
+      "text": "ზურმუხტი მწვანედან მოლურჯო მწვანემდე მერყეობს; მნიშვნელოვანი წყაროებია კოლუმბია, ზამბია, ბრაზილია და ზიმბაბვე."
+    },
+    {
+      "category": "jewelry",
+      "text": "ზურმუხტის ღირებულება ფერზე, სიწმინდეზე, დამუშავებაზე, მასასა და წარმოშობაზეა დამოკიდებული; კარატზე უნივერსალური ფასი არ არსებობს."
+    },
+    {
+      "category": "jewelry",
+      "text": "999 სინჯის ვერცხლი მასის მიხედვით 99,9% ვერცხლს შეიცავს; 950 სინჯის პლატინა — 95% პლატინას."
+    },
+    {
+      "category": "jewelry",
+      "text": "პალადიუმი პლატინის ჯგუფის ლითონია; ტიტანი მსუბუქი, კოროზიაგამძლე ლითონია, რომელიც სამკაულებშიც გამოიყენება."
+    },
+    {
+      "category": "finance",
+      "text": "XAU, XAG, XPT და XPD ფინანსურ კოტირებებში ოქროს, ვერცხლს, პლატინასა და პალადიუმს აღნიშნავს, ხშირად USD-ში ტროას უნციაზე."
+    },
+    {
+      "category": "finance",
+      "text": "ძვირფასი ლითონების ტროას უნცია დაახლოებით 31,1034768 გრამია, ჩვეულებრივი უნცია კი დაახლოებით 28,35 გრამი."
+    },
+    {
+      "category": "jewelry",
+      "text": "585 შენადნობის მაგალითი: მასის მიხედვით 58,5% ოქრო, 25% სპილენძი და 16,5% ვერცხლი; შემადგენლობა შეიძლება იცვლებოდეს."
+    },
+    {
+      "category": "crypto",
+      "text": "PAXG/USDT Binance-ის სპოტ წყვილის მაგალითია. ემიტენტის მიხედვით თითო PAXG ერთ ტროას უნცია სუფთა ოქროს წარმოადგენს; ლისტინგი შეიძლება შეიცვალოს."
+    },
+    {
+      "category": "crypto",
+      "text": "XAUT/USDT Bybit-ის სპოტ წყვილის მაგალითია. ემიტენტის პირობებით თითო Tether Gold ერთ ტროას უნცია სუფთა ოქროს წარმოადგენს; ლისტინგი შეიძლება შეიცვალოს."
+    },
+    {
+      "category": "crypto",
+      "text": "Bybit-ის XAUUSDT და XAGUSDT უვადო კონტრაქტები ოქროსა და ვერცხლზე მიბმული წარმოებული ინსტრუმენტებია, არა ლითონის საკუთრება; დაფინანსებისა და ლიკვიდაციის რისკი არსებობს."
+    },
+    {
+      "category": "crypto",
+      "text": "XPTUSD და XPDUSD Bybit TradFi-ზე პლატინისა და პალადიუმის ტრადიციული საბაზრო პროდუქტების მაგალითებია და არა აუცილებლად კრიპტოტოკენები."
     }
   ],
   "ar": [
@@ -2168,6 +2376,58 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "jewelry",
       "text": "يمكن أن يتغير لون الفضة إثر تفاعلها مع مواد تحتوي على الكبريت في البيئة."
+    },
+    {
+      "category": "jewelry",
+      "text": "يحتوي الذهب الأصفر غالبًا على الفضة والنحاس؛ وقد تمنحه زيادة النحاس لونًا ورديًا."
+    },
+    {
+      "category": "jewelry",
+      "text": "قد يحتوي الذهب الأبيض على البلاديوم أو النيكل، وأحيانًا يُطلى بالروديوم."
+    },
+    {
+      "category": "jewelry",
+      "text": "يتدرج الزمرد من الأخضر إلى الأخضر المزرق؛ ومن مصادره المهمة كولومبيا وزامبيا والبرازيل وزيمبابوي."
+    },
+    {
+      "category": "jewelry",
+      "text": "تتأثر قيمة الزمرد باللون والنقاء والمعالجة والكتلة والمنشأ؛ ولا يوجد سعر موحد للقيراط."
+    },
+    {
+      "category": "jewelry",
+      "text": "الفضة 999 تحتوي على 99.9% فضة بالكتلة؛ والبلاتين 950 يحتوي على 95% بلاتين."
+    },
+    {
+      "category": "jewelry",
+      "text": "البلاديوم معدن من مجموعة البلاتين؛ والتيتانيوم معدن خفيف مقاوم للتآكل ويستخدم أيضًا في المجوهرات."
+    },
+    {
+      "category": "finance",
+      "text": "تدل XAU وXAG وXPT وXPD على الذهب والفضة والبلاتين والبلاديوم في الأسعار المالية، غالبًا بالدولار الأمريكي للأونصة الترويسية."
+    },
+    {
+      "category": "finance",
+      "text": "الأونصة الترويسية للمعادن الثمينة تساوي نحو 31.1034768 غرامًا، والأونصة العادية نحو 28.35 غرامًا."
+    },
+    {
+      "category": "jewelry",
+      "text": "مثال لسبيكة 585: 58.5% ذهب و25% نحاس و16.5% فضة بالكتلة؛ وقد تختلف التركيبات."
+    },
+    {
+      "category": "crypto",
+      "text": "PAXG/USDT مثال لزوج تداول فوري في Binance. وفقًا للمصدر، يمثل كل PAXG أونصة ترويسية واحدة من الذهب الخالص؛ وقد تتغير قوائم التداول."
+    },
+    {
+      "category": "crypto",
+      "text": "XAUT/USDT مثال لزوج تداول فوري في Bybit. وفق شروط المصدر، يمثل كل Tether Gold أونصة ترويسية واحدة من الذهب الخالص؛ وقد تتغير قوائم التداول."
+    },
+    {
+      "category": "crypto",
+      "text": "عقود Bybit الدائمة XAUUSDT وXAGUSDT مشتقات مرتبطة بالذهب والفضة ولا تمنح ملكية المعدن؛ وتنطوي على مخاطر التمويل والتصفية."
+    },
+    {
+      "category": "crypto",
+      "text": "XPTUSD وXPDUSD مثالان لمنتجات السوق التقليدية للبلاتين والبلاديوم على Bybit TradFi، وليسا بالضرورة رموزًا مشفرة."
     }
   ],
   "hy": [
@@ -2602,6 +2862,58 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "jewelry",
       "text": "Արծաթը կարող է մգանալ միջավայրում ծծումբ պարունակող նյութերի հետ փոխազդեցությունից։"
+    },
+    {
+      "category": "jewelry",
+      "text": "Դեղին ոսկին հաճախ պարունակում է արծաթ և պղինձ․ ավելի շատ պղինձը կարող է վարդագույն երանգ հաղորդել։"
+    },
+    {
+      "category": "jewelry",
+      "text": "Սպիտակ ոսկին կարող է պարունակել պալադիում կամ նիկել և երբեմն պատվում է ռոդիումով։"
+    },
+    {
+      "category": "jewelry",
+      "text": "Զմրուխտը կանաչից մինչև կապտականաչ է լինում․ կարևոր աղբյուրներ են Կոլումբիան, Զամբիան, Բրազիլիան և Զիմբաբվեն։"
+    },
+    {
+      "category": "jewelry",
+      "text": "Զմրուխտի արժեքը կախված է գույնից, մաքրությունից, մշակումից, զանգվածից և ծագումից․ մեկ կարատի համընդհանուր գին չկա։"
+    },
+    {
+      "category": "jewelry",
+      "text": "999 հարգի արծաթը զանգվածով պարունակում է 99,9% արծաթ, 950 հարգի պլատինը՝ 95% պլատին։"
+    },
+    {
+      "category": "jewelry",
+      "text": "Պալադիումը պլատինի խմբի մետաղ է․ տիտանը թեթև, կոռոզիադիմացկուն մետաղ է, որն օգտագործվում է նաև զարդերում։"
+    },
+    {
+      "category": "finance",
+      "text": "XAU, XAG, XPT և XPD նշում են ոսկին, արծաթը, պլատինն ու պալադիումը ֆինանսական գնանշումներում, հաճախ USD-ով մեկ տրոյական ունցիայի դիմաց։"
+    },
+    {
+      "category": "finance",
+      "text": "Թանկարժեք մետաղների մեկ տրոյական ունցիան մոտ 31,1034768 գ է, իսկ սովորական ունցիան՝ մոտ 28,35 գ։"
+    },
+    {
+      "category": "jewelry",
+      "text": "585 համաձուլվածքի օրինակ՝ զանգվածով 58,5% ոսկի, 25% պղինձ և 16,5% արծաթ․ բաղադրությունը կարող է տարբեր լինել։"
+    },
+    {
+      "category": "crypto",
+      "text": "PAXG/USDT-ը Binance-ի սփոթ զույգի օրինակ է։ Ըստ թողարկողի՝ յուրաքանչյուր PAXG ներկայացնում է մեկ տրոյական ունցիա մաքուր ոսկի․ ցուցակները կարող են փոխվել։"
+    },
+    {
+      "category": "crypto",
+      "text": "XAUT/USDT-ը Bybit-ի սփոթ զույգի օրինակ է։ Թողարկողի պայմաններով յուրաքանչյուր Tether Gold ներկայացնում է մեկ տրոյական ունցիա մաքուր ոսկի․ ցուցակները կարող են փոխվել։"
+    },
+    {
+      "category": "crypto",
+      "text": "Bybit-ի XAUUSDT և XAGUSDT անժամկետ պայմանագրերը ոսկու ու արծաթի հետ կապված ածանցյալներ են, ոչ մետաղի սեփականություն․ կան ֆինանսավորման ու լուծարման ռիսկեր։"
+    },
+    {
+      "category": "crypto",
+      "text": "XPTUSD-ն և XPDUSD-ն Bybit TradFi-ում պլատինի ու պալադիումի ավանդական շուկայի գործիքների օրինակներ են, ոչ պարտադիր կրիպտոթոքեններ։"
     }
   ],
   "pl": [
@@ -3036,6 +3348,58 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "jewelry",
       "text": "Srebro może ciemnieć wskutek reakcji ze związkami siarki w otoczeniu."
+    },
+    {
+      "category": "jewelry",
+      "text": "Żółte złoto często zawiera srebro i miedź; większa zawartość miedzi może nadać różową barwę."
+    },
+    {
+      "category": "jewelry",
+      "text": "Białe złoto może zawierać pallad lub nikiel i bywa pokrywane rodem."
+    },
+    {
+      "category": "jewelry",
+      "text": "Szmaragd ma kolor od zielonego do niebieskawozielonego; ważne źródła to Kolumbia, Zambia, Brazylia i Zimbabwe."
+    },
+    {
+      "category": "jewelry",
+      "text": "Wartość szmaragdu zależy od barwy, czystości, obróbki, masy i pochodzenia; nie ma jednej ceny za karat."
+    },
+    {
+      "category": "jewelry",
+      "text": "Srebro próby 999 zawiera 99,9% srebra według masy; platyna próby 950 zawiera 95% platyny."
+    },
+    {
+      "category": "jewelry",
+      "text": "Pallad należy do platynowców; tytan jest lekkim, odpornym na korozję metalem stosowanym również w biżuterii."
+    },
+    {
+      "category": "finance",
+      "text": "XAU, XAG, XPT i XPD oznaczają złoto, srebro, platynę i pallad w notowaniach finansowych, często w USD za uncję trojańską."
+    },
+    {
+      "category": "finance",
+      "text": "Uncja trojańska metali szlachetnych waży około 31,1034768 g, a zwykła uncja około 28,35 g."
+    },
+    {
+      "category": "jewelry",
+      "text": "Przykładowy stop 585: 58,5% złota, 25% miedzi i 16,5% srebra według masy; skład może się różnić."
+    },
+    {
+      "category": "crypto",
+      "text": "PAXG/USDT to przykład pary spot Binance. Według emitenta PAXG reprezentuje jedną uncję trojańską czystego złota na token; notowania mogą się zmienić."
+    },
+    {
+      "category": "crypto",
+      "text": "XAUT/USDT to przykład pary spot Bybit. Według warunków emitenta Tether Gold reprezentuje jedną uncję trojańską czystego złota na token; notowania mogą się zmienić."
+    },
+    {
+      "category": "crypto",
+      "text": "Kontrakty bezterminowe Bybit XAUUSDT i XAGUSDT to instrumenty pochodne powiązane ze złotem i srebrem, bez prawa własności metalu; występuje ryzyko finansowania i likwidacji."
+    },
+    {
+      "category": "crypto",
+      "text": "XPTUSD i XPDUSD to przykłady tradycyjnych produktów rynku platyny i palladu w Bybit TradFi, niekoniecznie tokeny kryptowalutowe."
     }
   ],
   "ro": [
@@ -3470,6 +3834,58 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "jewelry",
       "text": "Argintul se poate înnegri prin reacții cu substanțe ce conțin sulf din mediu."
+    },
+    {
+      "category": "jewelry",
+      "text": "Aurul galben conține deseori argint și cupru; mai mult cupru poate da o nuanță roz."
+    },
+    {
+      "category": "jewelry",
+      "text": "Aurul alb poate conține paladiu sau nichel și uneori este rodiat."
+    },
+    {
+      "category": "jewelry",
+      "text": "Smaraldul variază de la verde la verde-albăstrui; surse importante sunt Columbia, Zambia, Brazilia și Zimbabwe."
+    },
+    {
+      "category": "jewelry",
+      "text": "Valoarea smaraldului depinde de culoare, claritate, tratament, masă și origine; nu există un preț universal pe carat."
+    },
+    {
+      "category": "jewelry",
+      "text": "Argintul 999 conține 99,9% argint în masă; platina 950 conține 95% platină."
+    },
+    {
+      "category": "jewelry",
+      "text": "Paladiul este un metal din grupa platinei; titanul este ușor și rezistent la coroziune, folosit și în bijuterii."
+    },
+    {
+      "category": "finance",
+      "text": "XAU, XAG, XPT și XPD indică aur, argint, platină și paladiu în cotațiile financiare, deseori în USD per uncie troy."
+    },
+    {
+      "category": "finance",
+      "text": "O uncie troy pentru metale prețioase echivalează cu aproximativ 31,1034768 g; o uncie obișnuită circa 28,35 g."
+    },
+    {
+      "category": "jewelry",
+      "text": "Exemplu de aliaj 585: 58,5% aur, 25% cupru și 16,5% argint în masă; compozițiile pot varia."
+    },
+    {
+      "category": "crypto",
+      "text": "PAXG/USDT este un exemplu de pereche spot Binance. Conform emitentului, fiecare PAXG reprezintă o uncie troy de aur fin; listările se pot schimba."
+    },
+    {
+      "category": "crypto",
+      "text": "XAUT/USDT este un exemplu de pereche spot Bybit. Conform condițiilor emitentului, fiecare Tether Gold reprezintă o uncie troy de aur fin; listările se pot schimba."
+    },
+    {
+      "category": "crypto",
+      "text": "Contractele perpetue Bybit XAUUSDT și XAGUSDT sunt derivate legate de aur și argint, nu proprietate asupra metalului; implică riscuri de finanțare și lichidare."
+    },
+    {
+      "category": "crypto",
+      "text": "XPTUSD și XPDUSD sunt exemple de produse tradiționale pentru platină și paladiu în Bybit TradFi, nu neapărat criptotokenuri."
     }
   ],
   "de": [
@@ -3904,6 +4320,58 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "jewelry",
       "text": "Silber kann durch Reaktionen mit schwefelhaltigen Stoffen in der Umgebung anlaufen."
+    },
+    {
+      "category": "jewelry",
+      "text": "Gelbgold enthält oft Silber und Kupfer; ein höherer Kupferanteil kann eine Rosafarbe erzeugen."
+    },
+    {
+      "category": "jewelry",
+      "text": "Weißgold kann Palladium oder Nickel enthalten und ist manchmal rhodiniert."
+    },
+    {
+      "category": "jewelry",
+      "text": "Smaragde reichen von Grün bis Blaugrün; bedeutende Herkunftsländer sind Kolumbien, Sambia, Brasilien und Simbabwe."
+    },
+    {
+      "category": "jewelry",
+      "text": "Der Wert eines Smaragds hängt von Farbe, Reinheit, Behandlung, Masse und Herkunft ab; es gibt keinen einheitlichen Karatpreis."
+    },
+    {
+      "category": "jewelry",
+      "text": "999er Silber enthält 99,9% Silber nach Masse; 950er Platin enthält 95% Platin."
+    },
+    {
+      "category": "jewelry",
+      "text": "Palladium ist ein Platingruppenmetall; Titan ist ein leichtes, korrosionsbeständiges Metall, das auch für Schmuck verwendet wird."
+    },
+    {
+      "category": "finance",
+      "text": "XAU, XAG, XPT und XPD bezeichnen Gold, Silber, Platin und Palladium in Finanzkursen, häufig in USD pro Feinunze."
+    },
+    {
+      "category": "finance",
+      "text": "Eine Feinunze für Edelmetalle entspricht etwa 31,1034768 g, eine gewöhnliche Unze etwa 28,35 g."
+    },
+    {
+      "category": "jewelry",
+      "text": "Beispiel einer 585er Legierung: 58,5% Gold, 25% Kupfer und 16,5% Silber nach Masse; die Zusammensetzung kann variieren."
+    },
+    {
+      "category": "crypto",
+      "text": "PAXG/USDT ist ein Beispiel für ein Binance-Spotpaar. Laut Emittent steht ein PAXG für eine Feinunze reines Gold; Listungen können sich ändern."
+    },
+    {
+      "category": "crypto",
+      "text": "XAUT/USDT ist ein Beispiel für ein Bybit-Spotpaar. Nach Emittentenbedingungen steht ein Tether Gold für eine Feinunze reines Gold; Listungen können sich ändern."
+    },
+    {
+      "category": "crypto",
+      "text": "Bybit XAUUSDT und XAGUSDT sind unbefristete Derivate auf Gold und Silber, kein Metalleigentum; Funding- und Liquidationsrisiken bestehen."
+    },
+    {
+      "category": "crypto",
+      "text": "XPTUSD und XPDUSD sind Beispiele traditioneller Platin- und Palladiummarkt-Produkte bei Bybit TradFi, nicht unbedingt Kryptotoken."
     }
   ],
   "fr": [
@@ -4338,6 +4806,58 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "jewelry",
       "text": "L’argent peut ternir en réagissant avec des substances soufrées de l’environnement."
+    },
+    {
+      "category": "jewelry",
+      "text": "L’or jaune contient souvent de l’argent et du cuivre; davantage de cuivre peut lui donner une couleur rose."
+    },
+    {
+      "category": "jewelry",
+      "text": "L’or blanc peut contenir du palladium ou du nickel et être parfois rhodié."
+    },
+    {
+      "category": "jewelry",
+      "text": "L’émeraude varie du vert au vert bleuté; la Colombie, la Zambie, le Brésil et le Zimbabwe sont des sources importantes."
+    },
+    {
+      "category": "jewelry",
+      "text": "La valeur d’une émeraude dépend de la couleur, de la pureté, du traitement, de la masse et de l’origine; il n’existe pas de prix universel au carat."
+    },
+    {
+      "category": "jewelry",
+      "text": "L’argent 999 contient 99,9% d’argent en masse; le platine 950 contient 95% de platine."
+    },
+    {
+      "category": "jewelry",
+      "text": "Le palladium appartient au groupe du platine; le titane est un métal léger et résistant à la corrosion, également utilisé en bijouterie."
+    },
+    {
+      "category": "finance",
+      "text": "XAU, XAG, XPT et XPD désignent or, argent, platine et palladium dans les cotations financières, souvent en USD par once troy."
+    },
+    {
+      "category": "finance",
+      "text": "L’once troy des métaux précieux vaut environ 31,1034768 g, contre environ 28,35 g pour une once ordinaire."
+    },
+    {
+      "category": "jewelry",
+      "text": "Exemple d’alliage 585 : 58,5% d’or, 25% de cuivre et 16,5% d’argent en masse; les compositions varient."
+    },
+    {
+      "category": "crypto",
+      "text": "PAXG/USDT est un exemple de paire au comptant sur Binance. Selon l’émetteur, chaque PAXG représente une once troy d’or fin; les cotations peuvent changer."
+    },
+    {
+      "category": "crypto",
+      "text": "XAUT/USDT est un exemple de paire au comptant sur Bybit. Selon l’émetteur, un Tether Gold représente une once troy d’or fin; les cotations peuvent changer."
+    },
+    {
+      "category": "crypto",
+      "text": "Les perpétuels Bybit XAUUSDT et XAGUSDT sont des dérivés liés à l’or et à l’argent, sans propriété du métal; risques de financement et de liquidation."
+    },
+    {
+      "category": "crypto",
+      "text": "XPTUSD et XPDUSD sont des exemples de produits traditionnels sur le platine et le palladium chez Bybit TradFi, pas nécessairement des jetons crypto."
     }
   ],
   "es": [
@@ -4772,6 +5292,58 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "jewelry",
       "text": "La plata puede oscurecerse al reaccionar con sustancias que contienen azufre del entorno."
+    },
+    {
+      "category": "jewelry",
+      "text": "El oro amarillo suele contener plata y cobre; más cobre puede darle un color rosado."
+    },
+    {
+      "category": "jewelry",
+      "text": "El oro blanco puede contener paladio o níquel y a veces lleva un baño de rodio."
+    },
+    {
+      "category": "jewelry",
+      "text": "La esmeralda va del verde al verde azulado; Colombia, Zambia, Brasil y Zimbabue son fuentes importantes."
+    },
+    {
+      "category": "jewelry",
+      "text": "El valor de una esmeralda depende del color, pureza, tratamiento, peso y origen; no hay un precio universal por quilate."
+    },
+    {
+      "category": "jewelry",
+      "text": "La plata de ley 999 contiene 99,9% de plata en masa; el platino de ley 950 contiene 95% de platino."
+    },
+    {
+      "category": "jewelry",
+      "text": "El paladio es un metal del grupo del platino; el titanio es un metal ligero y resistente a la corrosión, usado también en joyería."
+    },
+    {
+      "category": "finance",
+      "text": "XAU, XAG, XPT y XPD designan oro, plata, platino y paladio en cotizaciones financieras, a menudo en USD por onza troy."
+    },
+    {
+      "category": "finance",
+      "text": "Una onza troy de metales preciosos equivale a unos 31,1034768 g; una onza ordinaria, a unos 28,35 g."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ejemplo de aleación 585: 58,5% de oro, 25% de cobre y 16,5% de plata en masa; la composición puede variar."
+    },
+    {
+      "category": "crypto",
+      "text": "PAXG/USDT es un ejemplo de par spot de Binance. Según su emisor, cada PAXG representa una onza troy de oro fino; el listado puede cambiar."
+    },
+    {
+      "category": "crypto",
+      "text": "XAUT/USDT es un ejemplo de par spot de Bybit. Según las condiciones del emisor, cada Tether Gold representa una onza troy de oro fino; el listado puede cambiar."
+    },
+    {
+      "category": "crypto",
+      "text": "Los perpetuos XAUUSDT y XAGUSDT de Bybit son derivados vinculados al oro y la plata, no propiedad del metal; tienen riesgos de financiación y liquidación."
+    },
+    {
+      "category": "crypto",
+      "text": "XPTUSD y XPDUSD son ejemplos de productos tradicionales de platino y paladio en Bybit TradFi, no necesariamente tokens cripto."
     }
   ],
   "it": [
@@ -5206,6 +5778,58 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "jewelry",
       "text": "L’argento può annerirsi reagendo con sostanze contenenti zolfo nell’ambiente."
+    },
+    {
+      "category": "jewelry",
+      "text": "L’oro giallo contiene spesso argento e rame; più rame può conferirgli una colorazione rosa."
+    },
+    {
+      "category": "jewelry",
+      "text": "L’oro bianco può contenere palladio o nichel e a volte è rodiato."
+    },
+    {
+      "category": "jewelry",
+      "text": "Lo smeraldo va dal verde al verde bluastro; Colombia, Zambia, Brasile e Zimbabwe sono fonti importanti."
+    },
+    {
+      "category": "jewelry",
+      "text": "Il valore dello smeraldo dipende da colore, purezza, trattamento, massa e origine; non esiste un prezzo universale per carato."
+    },
+    {
+      "category": "jewelry",
+      "text": "L’argento 999 contiene il 99,9% di argento in massa; il platino 950 contiene il 95% di platino."
+    },
+    {
+      "category": "jewelry",
+      "text": "Il palladio è un metallo del gruppo del platino; il titanio è leggero e resistente alla corrosione, utilizzato anche in gioielleria."
+    },
+    {
+      "category": "finance",
+      "text": "XAU, XAG, XPT e XPD indicano oro, argento, platino e palladio nelle quotazioni finanziarie, spesso in USD per oncia troy."
+    },
+    {
+      "category": "finance",
+      "text": "Un’oncia troy per metalli preziosi vale circa 31,1034768 g; un’oncia ordinaria circa 28,35 g."
+    },
+    {
+      "category": "jewelry",
+      "text": "Esempio di lega 585: 58,5% di oro, 25% di rame e 16,5% di argento in massa; la composizione può variare."
+    },
+    {
+      "category": "crypto",
+      "text": "PAXG/USDT è un esempio di coppia spot Binance. Secondo l’emittente, ogni PAXG rappresenta un’oncia troy di oro fino; le quotazioni possono cambiare."
+    },
+    {
+      "category": "crypto",
+      "text": "XAUT/USDT è un esempio di coppia spot Bybit. Secondo le condizioni dell’emittente, ogni Tether Gold rappresenta un’oncia troy di oro fino; le quotazioni possono cambiare."
+    },
+    {
+      "category": "crypto",
+      "text": "I perpetui Bybit XAUUSDT e XAGUSDT sono derivati legati a oro e argento, non proprietà del metallo; comportano rischi di finanziamento e liquidazione."
+    },
+    {
+      "category": "crypto",
+      "text": "XPTUSD e XPDUSD sono esempi di prodotti tradizionali su platino e palladio in Bybit TradFi, non necessariamente token cripto."
     }
   ],
   "pt": [
@@ -5640,6 +6264,58 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "jewelry",
       "text": "A prata pode escurecer ao reagir com substâncias contendo enxofre no ambiente."
+    },
+    {
+      "category": "jewelry",
+      "text": "O ouro amarelo contém frequentemente prata e cobre; mais cobre pode produzir uma cor rosada."
+    },
+    {
+      "category": "jewelry",
+      "text": "O ouro branco pode conter paládio ou níquel e por vezes recebe um banho de ródio."
+    },
+    {
+      "category": "jewelry",
+      "text": "A esmeralda vai do verde ao verde azulado; Colômbia, Zâmbia, Brasil e Zimbabwe são fontes importantes."
+    },
+    {
+      "category": "jewelry",
+      "text": "O valor da esmeralda depende da cor, pureza, tratamento, massa e origem; não há preço universal por quilate."
+    },
+    {
+      "category": "jewelry",
+      "text": "A prata 999 contém 99,9% de prata em massa; a platina 950 contém 95% de platina."
+    },
+    {
+      "category": "jewelry",
+      "text": "O paládio pertence ao grupo da platina; o titânio é um metal leve e resistente à corrosão, também usado em joalharia."
+    },
+    {
+      "category": "finance",
+      "text": "XAU, XAG, XPT e XPD designam ouro, prata, platina e paládio nas cotações financeiras, frequentemente em USD por onça troy."
+    },
+    {
+      "category": "finance",
+      "text": "Uma onça troy de metais preciosos equivale a cerca de 31,1034768 g; a onça comum, a cerca de 28,35 g."
+    },
+    {
+      "category": "jewelry",
+      "text": "Exemplo de liga 585: 58,5% de ouro, 25% de cobre e 16,5% de prata em massa; a composição pode variar."
+    },
+    {
+      "category": "crypto",
+      "text": "PAXG/USDT é um exemplo de par spot da Binance. Segundo o emissor, cada PAXG representa uma onça troy de ouro fino; as listagens podem mudar."
+    },
+    {
+      "category": "crypto",
+      "text": "XAUT/USDT é um exemplo de par spot da Bybit. Segundo as condições do emissor, cada Tether Gold representa uma onça troy de ouro fino; as listagens podem mudar."
+    },
+    {
+      "category": "crypto",
+      "text": "Os perpétuos XAUUSDT e XAGUSDT da Bybit são derivados ligados ao ouro e à prata, sem propriedade do metal; existem riscos de financiamento e liquidação."
+    },
+    {
+      "category": "crypto",
+      "text": "XPTUSD e XPDUSD são exemplos de produtos tradicionais de platina e paládio na Bybit TradFi, não necessariamente tokens cripto."
     }
   ],
   "nl": [
@@ -6074,6 +6750,58 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "jewelry",
       "text": "Zilver kan verkleuren door reacties met zwavelhoudende stoffen in de omgeving."
+    },
+    {
+      "category": "jewelry",
+      "text": "Geelgoud bevat vaak zilver en koper; meer koper kan een roze kleur geven."
+    },
+    {
+      "category": "jewelry",
+      "text": "Witgoud kan palladium of nikkel bevatten en is soms gerhodineerd."
+    },
+    {
+      "category": "jewelry",
+      "text": "Smaragd varieert van groen tot blauwgroen; belangrijke bronnen zijn Colombia, Zambia, Brazilië en Zimbabwe."
+    },
+    {
+      "category": "jewelry",
+      "text": "De waarde van smaragd hangt af van kleur, zuiverheid, behandeling, massa en herkomst; er is geen vaste prijs per karaat."
+    },
+    {
+      "category": "jewelry",
+      "text": "999-zilver bevat 99,9% zilver naar massa; 950-platina bevat 95% platina."
+    },
+    {
+      "category": "jewelry",
+      "text": "Palladium behoort tot de platinagroep; titanium is een licht, corrosiebestendig metaal dat ook in sieraden wordt gebruikt."
+    },
+    {
+      "category": "finance",
+      "text": "XAU, XAG, XPT en XPD staan voor goud, zilver, platina en palladium in financiële koersen, vaak in USD per troy ounce."
+    },
+    {
+      "category": "finance",
+      "text": "Een troy ounce voor edelmetalen is circa 31,1034768 g; een gewone ounce circa 28,35 g."
+    },
+    {
+      "category": "jewelry",
+      "text": "Voorbeeld van een 585-legering: 58,5% goud, 25% koper en 16,5% zilver naar massa; samenstellingen variëren."
+    },
+    {
+      "category": "crypto",
+      "text": "PAXG/USDT is een voorbeeld van een Binance-spotpaar. Volgens de uitgever vertegenwoordigt elke PAXG één troy ounce fijn goud; noteringen kunnen wijzigen."
+    },
+    {
+      "category": "crypto",
+      "text": "XAUT/USDT is een voorbeeld van een Bybit-spotpaar. Volgens de uitgiftevoorwaarden vertegenwoordigt elke Tether Gold één troy ounce fijn goud; noteringen kunnen wijzigen."
+    },
+    {
+      "category": "crypto",
+      "text": "Bybit XAUUSDT en XAGUSDT perpetuals zijn goud- en zilverderivaten, geen metaalbezit; er zijn financierings- en liquidatierisico’s."
+    },
+    {
+      "category": "crypto",
+      "text": "XPTUSD en XPDUSD zijn voorbeelden van traditionele platina- en palladiumproducten bij Bybit TradFi, niet noodzakelijk cryptotokens."
     }
   ],
   "sv": [
@@ -6508,6 +7236,58 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "jewelry",
       "text": "Silver kan mörkna genom reaktioner med svavelhaltiga ämnen i omgivningen."
+    },
+    {
+      "category": "jewelry",
+      "text": "Gult guld innehåller ofta silver och koppar; mer koppar kan ge en rosa färg."
+    },
+    {
+      "category": "jewelry",
+      "text": "Vitguld kan innehålla palladium eller nickel och är ibland rodierat."
+    },
+    {
+      "category": "jewelry",
+      "text": "Smaragd varierar från grön till blågrön; viktiga källor är Colombia, Zambia, Brasilien och Zimbabwe."
+    },
+    {
+      "category": "jewelry",
+      "text": "Smaragdens värde beror på färg, klarhet, behandling, massa och ursprung; det finns inget enhetligt pris per carat."
+    },
+    {
+      "category": "jewelry",
+      "text": "999-silver innehåller 99,9% silver efter massa; 950-platina innehåller 95% platina."
+    },
+    {
+      "category": "jewelry",
+      "text": "Palladium är en platinagruppmetall; titan är en lätt, korrosionsbeständig metall som också används i smycken."
+    },
+    {
+      "category": "finance",
+      "text": "XAU, XAG, XPT och XPD betecknar guld, silver, platina och palladium i finanskurser, ofta i USD per troy ounce."
+    },
+    {
+      "category": "finance",
+      "text": "Ett troy ounce för ädelmetaller motsvarar cirka 31,1034768 g; ett vanligt ounce cirka 28,35 g."
+    },
+    {
+      "category": "jewelry",
+      "text": "Exempel på 585-legering: 58,5% guld, 25% koppar och 16,5% silver efter massa; sammansättningen kan variera."
+    },
+    {
+      "category": "crypto",
+      "text": "PAXG/USDT är ett exempel på spotpar hos Binance. Enligt utgivaren representerar varje PAXG ett troy ounce finguld; listningar kan ändras."
+    },
+    {
+      "category": "crypto",
+      "text": "XAUT/USDT är ett exempel på spotpar hos Bybit. Enligt utgivarens villkor representerar varje Tether Gold ett troy ounce finguld; listningar kan ändras."
+    },
+    {
+      "category": "crypto",
+      "text": "Bybit XAUUSDT och XAGUSDT är eviga derivat knutna till guld och silver, inte ägande av metall; finansierings- och likvidationsrisker finns."
+    },
+    {
+      "category": "crypto",
+      "text": "XPTUSD och XPDUSD är exempel på traditionella produkter för platina och palladium hos Bybit TradFi, inte nödvändigtvis kryptotokens."
     }
   ],
   "no": [
@@ -6942,6 +7722,58 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "jewelry",
       "text": "Sølv kan mørkne gjennom reaksjoner med svovelholdige stoffer i omgivelsene."
+    },
+    {
+      "category": "jewelry",
+      "text": "Gult gull inneholder ofte sølv og kobber; mer kobber kan gi en rosa farge."
+    },
+    {
+      "category": "jewelry",
+      "text": "Hvitt gull kan inneholde palladium eller nikkel og er noen ganger rhodinert."
+    },
+    {
+      "category": "jewelry",
+      "text": "Smaragd varierer fra grønn til blågrønn; viktige kilder er Colombia, Zambia, Brasil og Zimbabwe."
+    },
+    {
+      "category": "jewelry",
+      "text": "Smaragdens verdi avhenger av farge, klarhet, behandling, masse og opprinnelse; det finnes ingen universell karatpris."
+    },
+    {
+      "category": "jewelry",
+      "text": "999-sølv inneholder 99,9% sølv etter masse; 950-platina inneholder 95% platina."
+    },
+    {
+      "category": "jewelry",
+      "text": "Palladium er et platinagruppemetall; titan er et lett, korrosjonsbestandig metall som også brukes i smykker."
+    },
+    {
+      "category": "finance",
+      "text": "XAU, XAG, XPT og XPD står for gull, sølv, platina og palladium i finanskurser, ofte i USD per troy ounce."
+    },
+    {
+      "category": "finance",
+      "text": "Én troy ounce for edelmetaller er omtrent 31,1034768 g; en vanlig ounce er omtrent 28,35 g."
+    },
+    {
+      "category": "jewelry",
+      "text": "Eksempel på 585-legering: 58,5% gull, 25% kobber og 16,5% sølv etter masse; sammensetninger varierer."
+    },
+    {
+      "category": "crypto",
+      "text": "PAXG/USDT er et eksempel på et spotpar på Binance. Ifølge utstederen representerer hver PAXG én troy ounce fingull; noteringer kan endres."
+    },
+    {
+      "category": "crypto",
+      "text": "XAUT/USDT er et eksempel på spotpar på Bybit. Ifølge utstedervilkårene representerer hver Tether Gold én troy ounce fingull; noteringer kan endres."
+    },
+    {
+      "category": "crypto",
+      "text": "Bybit XAUUSDT og XAGUSDT er evigvarende derivater knyttet til gull og sølv, ikke eierskap til metall; finansierings- og likvidasjonsrisiko gjelder."
+    },
+    {
+      "category": "crypto",
+      "text": "XPTUSD og XPDUSD er eksempler på tradisjonelle platina- og palladiumprodukter hos Bybit TradFi, ikke nødvendigvis kryptotokens."
     }
   ],
   "da": [
@@ -7376,6 +8208,58 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "jewelry",
       "text": "Sølv kan mørkne ved reaktion med svovlholdige stoffer i omgivelserne."
+    },
+    {
+      "category": "jewelry",
+      "text": "Gult guld indeholder ofte sølv og kobber; mere kobber kan give en rosa farve."
+    },
+    {
+      "category": "jewelry",
+      "text": "Hvidguld kan indeholde palladium eller nikkel og er undertiden rhodineret."
+    },
+    {
+      "category": "jewelry",
+      "text": "Smaragd varierer fra grøn til blågrøn; vigtige kilder er Colombia, Zambia, Brasilien og Zimbabwe."
+    },
+    {
+      "category": "jewelry",
+      "text": "Smaragdens værdi afhænger af farve, klarhed, behandling, masse og oprindelse; der er ingen universel karatpris."
+    },
+    {
+      "category": "jewelry",
+      "text": "999-sølv indeholder 99,9% sølv efter masse; 950-platin indeholder 95% platin."
+    },
+    {
+      "category": "jewelry",
+      "text": "Palladium er et platinmetallisk grundstof; titanium er et let, korrosionsbestandigt metal, der også bruges i smykker."
+    },
+    {
+      "category": "finance",
+      "text": "XAU, XAG, XPT og XPD betegner guld, sølv, platin og palladium i finanskurser, ofte i USD pr. troy ounce."
+    },
+    {
+      "category": "finance",
+      "text": "En troy ounce til ædelmetaller er cirka 31,1034768 g; en almindelig ounce cirka 28,35 g."
+    },
+    {
+      "category": "jewelry",
+      "text": "Eksempel på 585-legering: 58,5% guld, 25% kobber og 16,5% sølv efter masse; sammensætninger kan variere."
+    },
+    {
+      "category": "crypto",
+      "text": "PAXG/USDT er et eksempel på et spotpar hos Binance. Ifølge udstederen repræsenterer hver PAXG en troy ounce finguld; noteringer kan ændre sig."
+    },
+    {
+      "category": "crypto",
+      "text": "XAUT/USDT er et eksempel på et spotpar hos Bybit. Ifølge udstederens vilkår repræsenterer hver Tether Gold en troy ounce finguld; noteringer kan ændre sig."
+    },
+    {
+      "category": "crypto",
+      "text": "Bybit XAUUSDT og XAGUSDT er tidsubegrænsede derivater knyttet til guld og sølv, ikke ejerskab af metal; finansierings- og likvidationsrisici gælder."
+    },
+    {
+      "category": "crypto",
+      "text": "XPTUSD og XPDUSD er eksempler på traditionelle platin- og palladiumprodukter hos Bybit TradFi, ikke nødvendigvis kryptotokens."
     }
   ],
   "fi": [
@@ -7810,6 +8694,58 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "jewelry",
       "text": "Hopea voi tummua reagoidessaan ympäristön rikkiyhdisteiden kanssa."
+    },
+    {
+      "category": "jewelry",
+      "text": "Keltakulta sisältää usein hopeaa ja kuparia; kuparin lisääminen voi tuottaa ruusunvärin."
+    },
+    {
+      "category": "jewelry",
+      "text": "Valkokulta voi sisältää palladiumia tai nikkeliä ja se voidaan rodinoida."
+    },
+    {
+      "category": "jewelry",
+      "text": "Smaragdin väri vaihtelee vihreästä sinivihreään; merkittäviä lähteitä ovat Kolumbia, Sambia, Brasilia ja Zimbabwe."
+    },
+    {
+      "category": "jewelry",
+      "text": "Smaragdin arvo riippuu väristä, puhtaudesta, käsittelystä, massasta ja alkuperästä; yleistä karaattihintaa ei ole."
+    },
+    {
+      "category": "jewelry",
+      "text": "999-hopeassa on 99,9% hopeaa massasta; 950-platinassa on 95% platinaa."
+    },
+    {
+      "category": "jewelry",
+      "text": "Palladium on platinaryhmän metalli; titaani on kevyt ja korroosionkestävä metalli, jota käytetään myös koruissa."
+    },
+    {
+      "category": "finance",
+      "text": "XAU, XAG, XPT ja XPD tarkoittavat kultaa, hopeaa, platinaa ja palladiumia rahoitusnoteerauksissa, usein USD per troy-unssi."
+    },
+    {
+      "category": "finance",
+      "text": "Jalometallien troy-unssi on noin 31,1034768 g; tavallinen unssi noin 28,35 g."
+    },
+    {
+      "category": "jewelry",
+      "text": "Esimerkki 585-seoksesta: 58,5% kultaa, 25% kuparia ja 16,5% hopeaa massasta; koostumus voi vaihdella."
+    },
+    {
+      "category": "crypto",
+      "text": "PAXG/USDT on esimerkki Binancen spot-parista. Liikkeeseenlaskijan mukaan kukin PAXG vastaa yhtä troy-unssia hienokultaa; listaukset voivat muuttua."
+    },
+    {
+      "category": "crypto",
+      "text": "XAUT/USDT on esimerkki Bybitin spot-parista. Liikkeeseenlaskijan ehtojen mukaan yksi Tether Gold vastaa yhtä troy-unssia hienokultaa; listaukset voivat muuttua."
+    },
+    {
+      "category": "crypto",
+      "text": "Bybitin XAUUSDT ja XAGUSDT ovat ikuisia kultaan ja hopeaan sidottuja johdannaisia, eivät metallin omistusta; rahoitus- ja likvidointiriskit ovat olemassa."
+    },
+    {
+      "category": "crypto",
+      "text": "XPTUSD ja XPDUSD ovat esimerkkejä perinteisistä platina- ja palladiumtuotteista Bybit TradFi -palvelussa, eivät välttämättä kryptotokeneita."
     }
   ],
   "cs": [
@@ -8244,6 +9180,58 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "jewelry",
       "text": "Stříbro může tmavnout reakcí se sirnými látkami z okolí."
+    },
+    {
+      "category": "jewelry",
+      "text": "Žluté zlato často obsahuje stříbro a měď; více mědi může dodat růžový odstín."
+    },
+    {
+      "category": "jewelry",
+      "text": "Bílé zlato může obsahovat palladium či nikl a někdy bývá rhodiované."
+    },
+    {
+      "category": "jewelry",
+      "text": "Smaragd má zelenou až modrozelenou barvu; významnými zdroji jsou Kolumbie, Zambie, Brazílie a Zimbabwe."
+    },
+    {
+      "category": "jewelry",
+      "text": "Hodnota smaragdu závisí na barvě, čistotě, úpravě, hmotnosti a původu; jednotná cena za karát neexistuje."
+    },
+    {
+      "category": "jewelry",
+      "text": "Stříbro ryzosti 999 obsahuje 99,9% stříbra podle hmotnosti; platina 950 obsahuje 95% platiny."
+    },
+    {
+      "category": "jewelry",
+      "text": "Palladium je kov platinové skupiny; titan je lehký, korozivzdorný kov používaný i ve šperkařství."
+    },
+    {
+      "category": "finance",
+      "text": "XAU, XAG, XPT a XPD označují zlato, stříbro, platinu a palladium ve finančních kotacích, často v USD za trojskou unci."
+    },
+    {
+      "category": "finance",
+      "text": "Trojská unce drahých kovů je asi 31,1034768 g; obyčejná unce asi 28,35 g."
+    },
+    {
+      "category": "jewelry",
+      "text": "Příklad slitiny 585: 58,5% zlata, 25% mědi a 16,5% stříbra podle hmotnosti; složení se může lišit."
+    },
+    {
+      "category": "crypto",
+      "text": "PAXG/USDT je příklad spotového páru Binance. Podle emitenta představuje každý PAXG jednu trojskou unci ryzího zlata; nabídka se může měnit."
+    },
+    {
+      "category": "crypto",
+      "text": "XAUT/USDT je příklad spotového páru Bybit. Podle podmínek emitenta představuje každý Tether Gold jednu trojskou unci ryzího zlata; nabídka se může měnit."
+    },
+    {
+      "category": "crypto",
+      "text": "Perpetuální kontrakty Bybit XAUUSDT a XAGUSDT jsou deriváty navázané na zlato a stříbro, nikoli vlastnictví kovu; zahrnují riziko financování a likvidace."
+    },
+    {
+      "category": "crypto",
+      "text": "XPTUSD a XPDUSD jsou příklady tradičních platinových a palladiových produktů v Bybit TradFi, nikoli nutně kryptotokeny."
     }
   ],
   "sk": [
@@ -8678,6 +9666,58 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "jewelry",
       "text": "Striebro môže tmavnúť reakciou s látkami obsahujúcimi síru v okolí."
+    },
+    {
+      "category": "jewelry",
+      "text": "Žlté zlato často obsahuje striebro a meď; viac medi môže vytvoriť ružový odtieň."
+    },
+    {
+      "category": "jewelry",
+      "text": "Biele zlato môže obsahovať paládium alebo nikel a niekedy je ródiované."
+    },
+    {
+      "category": "jewelry",
+      "text": "Smaragd je zelený až modrozelený; významné zdroje sú Kolumbia, Zambia, Brazília a Zimbabwe."
+    },
+    {
+      "category": "jewelry",
+      "text": "Hodnota smaragdu závisí od farby, čistoty, úpravy, hmotnosti a pôvodu; jednotná cena za karát neexistuje."
+    },
+    {
+      "category": "jewelry",
+      "text": "Striebro 999 obsahuje 99,9% striebra podľa hmotnosti; platina 950 obsahuje 95% platiny."
+    },
+    {
+      "category": "jewelry",
+      "text": "Paládium je kov platinovej skupiny; titán je ľahký, korózii odolný kov používaný aj v šperkárstve."
+    },
+    {
+      "category": "finance",
+      "text": "XAU, XAG, XPT a XPD označujú zlato, striebro, platinu a paládium vo finančných kotáciách, často v USD za trojskú uncu."
+    },
+    {
+      "category": "finance",
+      "text": "Trojská unca drahých kovov je približne 31,1034768 g; bežná unca asi 28,35 g."
+    },
+    {
+      "category": "jewelry",
+      "text": "Príklad zliatiny 585: 58,5% zlata, 25% medi a 16,5% striebra podľa hmotnosti; zloženie sa môže líšiť."
+    },
+    {
+      "category": "crypto",
+      "text": "PAXG/USDT je príklad spotového páru Binance. Podľa emitenta každý PAXG predstavuje jednu trojskú uncu čistého zlata; ponuka sa môže meniť."
+    },
+    {
+      "category": "crypto",
+      "text": "XAUT/USDT je príklad spotového páru Bybit. Podľa podmienok emitenta každý Tether Gold predstavuje jednu trojskú uncu čistého zlata; ponuka sa môže meniť."
+    },
+    {
+      "category": "crypto",
+      "text": "Perpetuálne kontrakty Bybit XAUUSDT a XAGUSDT sú deriváty naviazané na zlato a striebro, nie vlastníctvo kovu; zahŕňajú riziko financovania a likvidácie."
+    },
+    {
+      "category": "crypto",
+      "text": "XPTUSD a XPDUSD sú príklady tradičných platinových a paládiových produktov v Bybit TradFi, nie nevyhnutne kryptotokeny."
     }
   ],
   "hu": [
@@ -9112,6 +10152,58 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "jewelry",
       "text": "Az ezüst a környezet kéntartalmú anyagaival reagálva elsötétedhet."
+    },
+    {
+      "category": "jewelry",
+      "text": "A sárga arany gyakran ezüstöt és rezet tartalmaz; a több réz rózsaszínt adhat."
+    },
+    {
+      "category": "jewelry",
+      "text": "A fehérarany palládiumot vagy nikkelt tartalmazhat, és néha ródiumbevonatot kap."
+    },
+    {
+      "category": "jewelry",
+      "text": "A smaragd zöldtől kékeszöldig terjed; fontos lelőhelyei Kolumbia, Zambia, Brazília és Zimbabwe."
+    },
+    {
+      "category": "jewelry",
+      "text": "A smaragd értéke a színtől, tisztaságtól, kezeléstől, tömegtől és származástól függ; nincs általános karátonkénti ár."
+    },
+    {
+      "category": "jewelry",
+      "text": "A 999-es ezüst tömegének 99,9%-a ezüst; a 950-es platina tömegének 95%-a platina."
+    },
+    {
+      "category": "jewelry",
+      "text": "A palládium platinacsoportbeli fém; a titán könnyű, korrózióálló, ékszerekhez is használt fém."
+    },
+    {
+      "category": "finance",
+      "text": "Az XAU, XAG, XPT és XPD az arany, ezüst, platina és palládium pénzügyi jegyzéseit jelenti, gyakran USD/troy uncia egységben."
+    },
+    {
+      "category": "finance",
+      "text": "A nemesfémek troy unciája körülbelül 31,1034768 g; a közönséges uncia körülbelül 28,35 g."
+    },
+    {
+      "category": "jewelry",
+      "text": "Példa 585-ös ötvözetre: 58,5% arany, 25% réz és 16,5% ezüst tömeg szerint; az összetétel változhat."
+    },
+    {
+      "category": "crypto",
+      "text": "A PAXG/USDT a Binance spotpár egyik példája. A kibocsátó szerint minden PAXG egy troy uncia színaranyat képvisel; a listázás változhat."
+    },
+    {
+      "category": "crypto",
+      "text": "Az XAUT/USDT Bybit-spotpár példa. A kibocsátó feltételei szerint minden Tether Gold egy troy uncia színaranyat képvisel; a listázás változhat."
+    },
+    {
+      "category": "crypto",
+      "text": "A Bybit XAUUSDT és XAGUSDT határozatlan futamidejű arany- és ezüstderivatívák, nem fémtulajdon; finanszírozási és likvidálási kockázattal járnak."
+    },
+    {
+      "category": "crypto",
+      "text": "Az XPTUSD és XPDUSD a Bybit TradFi hagyományos platina- és palládiumtermékeinek példái, nem szükségképpen kriptotokenek."
     }
   ],
   "bg": [
@@ -9546,6 +10638,58 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "jewelry",
       "text": "Среброто може да потъмнее при реакция със съдържащи сяра вещества от околната среда."
+    },
+    {
+      "category": "jewelry",
+      "text": "Жълтото злато често съдържа сребро и мед; повече мед може да придаде розов цвят."
+    },
+    {
+      "category": "jewelry",
+      "text": "Бялото злато може да съдържа паладий или никел и понякога се покрива с родий."
+    },
+    {
+      "category": "jewelry",
+      "text": "Изумрудът е зелен до синкавозелен; важни източници са Колумбия, Замбия, Бразилия и Зимбабве."
+    },
+    {
+      "category": "jewelry",
+      "text": "Стойността на изумруда зависи от цвят, чистота, обработка, маса и произход; няма универсална цена на карат."
+    },
+    {
+      "category": "jewelry",
+      "text": "Среброто 999 съдържа 99,9% сребро по маса; платината 950 съдържа 95% платина."
+    },
+    {
+      "category": "jewelry",
+      "text": "Паладият е метал от платиновата група; титанът е лек, устойчив на корозия метал, използван и за бижута."
+    },
+    {
+      "category": "finance",
+      "text": "XAU, XAG, XPT и XPD обозначават злато, сребро, платина и паладий във финансовите котировки, често в USD за тройунция."
+    },
+    {
+      "category": "finance",
+      "text": "Тройунцията за благородни метали е приблизително 31,1034768 г; обикновената унция е около 28,35 г."
+    },
+    {
+      "category": "jewelry",
+      "text": "Пример за сплав 585: 58,5% злато, 25% мед и 16,5% сребро по маса; съставът може да варира."
+    },
+    {
+      "category": "crypto",
+      "text": "PAXG/USDT е пример за спот двойка Binance. Според емитента всеки PAXG представлява една тройунция чисто злато; листингите може да се променят."
+    },
+    {
+      "category": "crypto",
+      "text": "XAUT/USDT е пример за спот двойка Bybit. Според условията на емитента всеки Tether Gold представлява една тройунция чисто злато; листингите може да се променят."
+    },
+    {
+      "category": "crypto",
+      "text": "Безсрочните Bybit XAUUSDT и XAGUSDT са деривати, свързани със злато и сребро, не собственост на метала; има рискове от финансиране и ликвидация."
+    },
+    {
+      "category": "crypto",
+      "text": "XPTUSD и XPDUSD са примери за традиционни продукти за платина и паладий в Bybit TradFi, не непременно криптотокени."
     }
   ],
   "el": [
@@ -9980,6 +11124,58 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "jewelry",
       "text": "Ο άργυρος μπορεί να μαυρίσει αντιδρώντας με ουσίες που περιέχουν θείο στο περιβάλλον."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ο κίτρινος χρυσός περιέχει συχνά άργυρο και χαλκό· περισσότερος χαλκός μπορεί να δώσει ροζ χρώμα."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ο λευκός χρυσός μπορεί να περιέχει παλλάδιο ή νικέλιο και μερικές φορές επιροδιώνεται."
+    },
+    {
+      "category": "jewelry",
+      "text": "Το σμαράγδι κυμαίνεται από πράσινο έως γαλαζοπράσινο· σημαντικές πηγές είναι η Κολομβία, η Ζάμπια, η Βραζιλία και η Ζιμπάμπουε."
+    },
+    {
+      "category": "jewelry",
+      "text": "Η αξία του σμαραγδιού εξαρτάται από χρώμα, διαύγεια, επεξεργασία, μάζα και προέλευση· δεν υπάρχει καθολική τιμή ανά καράτι."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ο άργυρος 999 περιέχει 99,9% άργυρο κατά μάζα· η πλατίνα 950 περιέχει 95% πλατίνα."
+    },
+    {
+      "category": "jewelry",
+      "text": "Το παλλάδιο είναι μέταλλο της ομάδας πλατίνας· το τιτάνιο είναι ελαφρύ, ανθεκτικό στη διάβρωση μέταλλο που χρησιμοποιείται και στα κοσμήματα."
+    },
+    {
+      "category": "finance",
+      "text": "Τα XAU, XAG, XPT και XPD δηλώνουν χρυσό, άργυρο, πλατίνα και παλλάδιο στις χρηματοοικονομικές τιμές, συχνά σε USD ανά ουγγιά troy."
+    },
+    {
+      "category": "finance",
+      "text": "Μία ουγγιά troy πολύτιμων μετάλλων είναι περίπου 31,1034768 g· η κοινή ουγγιά περίπου 28,35 g."
+    },
+    {
+      "category": "jewelry",
+      "text": "Παράδειγμα κράματος 585: 58,5% χρυσός, 25% χαλκός και 16,5% άργυρος κατά μάζα· η σύνθεση ποικίλλει."
+    },
+    {
+      "category": "crypto",
+      "text": "Το PAXG/USDT είναι παράδειγμα ζεύγους spot Binance. Σύμφωνα με τον εκδότη, κάθε PAXG αντιπροσωπεύει μία ουγγιά troy καθαρού χρυσού· οι καταχωρίσεις μπορεί να αλλάξουν."
+    },
+    {
+      "category": "crypto",
+      "text": "Το XAUT/USDT είναι παράδειγμα ζεύγους spot Bybit. Σύμφωνα με τους όρους του εκδότη, κάθε Tether Gold αντιπροσωπεύει μία ουγγιά troy καθαρού χρυσού· οι καταχωρίσεις μπορεί να αλλάξουν."
+    },
+    {
+      "category": "crypto",
+      "text": "Τα perpetuals Bybit XAUUSDT και XAGUSDT είναι παράγωγα συνδεδεμένα με χρυσό και άργυρο, όχι κυριότητα μετάλλου· υπάρχουν κίνδυνοι χρηματοδότησης και εκκαθάρισης."
+    },
+    {
+      "category": "crypto",
+      "text": "Τα XPTUSD και XPDUSD είναι παραδείγματα παραδοσιακών προϊόντων πλατίνας και παλλαδίου στο Bybit TradFi, όχι απαραίτητα κρυπτομάρκες."
     }
   ],
   "tr": [
@@ -10414,6 +11610,58 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "jewelry",
       "text": "Gümüş, çevredeki kükürt içeren maddelerle tepkime sonucunda kararabilir."
+    },
+    {
+      "category": "jewelry",
+      "text": "Sarı altın genellikle gümüş ve bakır içerir; daha fazla bakır pembe renk verebilir."
+    },
+    {
+      "category": "jewelry",
+      "text": "Beyaz altın paladyum veya nikel içerebilir ve bazen rodyumla kaplanır."
+    },
+    {
+      "category": "jewelry",
+      "text": "Zümrüt yeşilden mavimsi yeşile değişir; Kolombiya, Zambiya, Brezilya ve Zimbabve önemli kaynaklardır."
+    },
+    {
+      "category": "jewelry",
+      "text": "Zümrüdün değeri renk, berraklık, işlem, ağırlık ve kökene bağlıdır; karat başına evrensel fiyat yoktur."
+    },
+    {
+      "category": "jewelry",
+      "text": "999 gümüş kütlece %99,9 gümüş, 950 platin kütlece %95 platin içerir."
+    },
+    {
+      "category": "jewelry",
+      "text": "Paladyum platin grubu metalidir; titanyum mücevherde de kullanılan hafif, korozyona dayanıklı bir metaldir."
+    },
+    {
+      "category": "finance",
+      "text": "XAU, XAG, XPT ve XPD finansal kotasyonlarda altın, gümüş, platin ve paladyumu, genellikle troy ons başına USD olarak gösterir."
+    },
+    {
+      "category": "finance",
+      "text": "Değerli metaller için bir troy ons yaklaşık 31,1034768 g, sıradan ons yaklaşık 28,35 g'dır."
+    },
+    {
+      "category": "jewelry",
+      "text": "585 alaşım örneği kütlece %58,5 altın, %25 bakır ve %16,5 gümüş içerebilir; bileşimler değişir."
+    },
+    {
+      "category": "crypto",
+      "text": "PAXG/USDT Binance spot çiftine bir örnektir. İhraççıya göre her PAXG bir troy ons saf altını temsil eder; listelemeler değişebilir."
+    },
+    {
+      "category": "crypto",
+      "text": "XAUT/USDT Bybit spot çiftine bir örnektir. İhraççı koşullarına göre her Tether Gold bir troy ons saf altını temsil eder; listelemeler değişebilir."
+    },
+    {
+      "category": "crypto",
+      "text": "Bybit XAUUSDT ve XAGUSDT sürekli vadeli sözleşmeleri altın ve gümüşe bağlı türevlerdir, metal sahipliği değildir; fonlama ve likidasyon riski vardır."
+    },
+    {
+      "category": "crypto",
+      "text": "XPTUSD ve XPDUSD Bybit TradFi'de geleneksel platin ve paladyum piyasası ürünlerine örnektir, mutlaka kripto token değildir."
     }
   ],
   "he": [
@@ -10848,6 +12096,58 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "jewelry",
       "text": "כסף עשוי להשחיר בתגובה לחומרים המכילים גופרית בסביבה."
+    },
+    {
+      "category": "jewelry",
+      "text": "זהב צהוב מכיל לעיתים קרובות כסף ונחושת; יותר נחושת עשויה להעניק לו צבע ורוד."
+    },
+    {
+      "category": "jewelry",
+      "text": "זהב לבן עשוי להכיל פלדיום או ניקל ולעיתים מצופה ברודיום."
+    },
+    {
+      "category": "jewelry",
+      "text": "ברקת נעה מירוק לירוק כחלחל; מקורות חשובים הם קולומביה, זמביה, ברזיל וזימבבואה."
+    },
+    {
+      "category": "jewelry",
+      "text": "ערך ברקת תלוי בצבע, ניקיון, טיפול, מסה ומקור; אין מחיר אחיד לקראט."
+    },
+    {
+      "category": "jewelry",
+      "text": "כסף 999 מכיל 99.9% כסף לפי מסה; פלטינה 950 מכילה 95% פלטינה."
+    },
+    {
+      "category": "jewelry",
+      "text": "פלדיום הוא מתכת מקבוצת הפלטינה; טיטניום הוא מתכת קלה ועמידה בפני קורוזיה המשמשת גם בתכשיטים."
+    },
+    {
+      "category": "finance",
+      "text": "XAU, XAG, XPT ו־XPD מציינים זהב, כסף, פלטינה ופלדיום בציטוטי מחירים פיננסיים, לעיתים קרובות ב־USD לאונקיית טרוי."
+    },
+    {
+      "category": "finance",
+      "text": "אונקיית טרוי למתכות יקרות היא כ־31.1034768 גרם; אונקייה רגילה כ־28.35 גרם."
+    },
+    {
+      "category": "jewelry",
+      "text": "דוגמה לסגסוגת 585: 58.5% זהב, 25% נחושת ו־16.5% כסף לפי מסה; ההרכב עשוי להשתנות."
+    },
+    {
+      "category": "crypto",
+      "text": "PAXG/USDT הוא דוגמה לצמד ספוט ב־Binance. לפי המנפיק, כל PAXG מייצג אונקיית טרוי אחת של זהב טהור; רישומים עשויים להשתנות."
+    },
+    {
+      "category": "crypto",
+      "text": "XAUT/USDT הוא דוגמה לצמד ספוט ב־Bybit. לפי תנאי המנפיק, כל Tether Gold מייצג אונקיית טרוי אחת של זהב טהור; רישומים עשויים להשתנות."
+    },
+    {
+      "category": "crypto",
+      "text": "חוזים תמידיים XAUUSDT ו־XAGUSDT ב־Bybit הם נגזרים הצמודים לזהב וכסף, לא בעלות על המתכת; קיימים סיכוני מימון וחיסול."
+    },
+    {
+      "category": "crypto",
+      "text": "XPTUSD ו־XPDUSD הם דוגמאות למוצרים בשוק המסורתי של פלטינה ופלדיום ב־Bybit TradFi, ולא בהכרח טוקני קריפטו."
     }
   ],
   "fa": [
@@ -11282,6 +12582,58 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "jewelry",
       "text": "نقره ممکن است بر اثر واکنش با مواد گوگرددار محیط تیره شود."
+    },
+    {
+      "category": "jewelry",
+      "text": "طلای زرد اغلب نقره و مس دارد؛ مس بیشتر می‌تواند رنگی صورتی ایجاد کند."
+    },
+    {
+      "category": "jewelry",
+      "text": "طلای سفید ممکن است پالادیم یا نیکل داشته باشد و گاهی با رودیوم آبکاری می‌شود."
+    },
+    {
+      "category": "jewelry",
+      "text": "زمرد از سبز تا سبز مایل به آبی است؛ کلمبیا، زامبیا، برزیل و زیمبابوه از منابع مهم آن هستند."
+    },
+    {
+      "category": "jewelry",
+      "text": "ارزش زمرد به رنگ، پاکی، بهسازی، جرم و منشأ بستگی دارد؛ قیمت واحد جهانی برای هر قیراط وجود ندارد."
+    },
+    {
+      "category": "jewelry",
+      "text": "نقرهٔ 999 دارای ۹۹٫۹٪ نقره برحسب جرم است؛ پلاتین 950 حاوی ۹۵٪ پلاتین است."
+    },
+    {
+      "category": "jewelry",
+      "text": "پالادیم از فلزات گروه پلاتین است؛ تیتانیوم فلزی سبک و مقاوم به خوردگی است که در زیورآلات نیز کاربرد دارد."
+    },
+    {
+      "category": "finance",
+      "text": "XAU، XAG، XPT و XPD در قیمت‌های مالی به‌ترتیب نشان‌دهندهٔ طلا، نقره، پلاتین و پالادیم هستند؛ اغلب برحسب USD برای هر اونس تروا."
+    },
+    {
+      "category": "finance",
+      "text": "یک اونس تروا برای فلزات گران‌بها حدود ۳۱٫۱۰۳۴۷۶۸ گرم است؛ اونس معمولی حدود ۲۸٫۳۵ گرم."
+    },
+    {
+      "category": "jewelry",
+      "text": "نمونهٔ آلیاژ 585: ۵۸٫۵٪ طلا، ۲۵٪ مس و ۱۶٫۵٪ نقره برحسب جرم؛ ترکیب‌ها می‌توانند متفاوت باشند."
+    },
+    {
+      "category": "crypto",
+      "text": "PAXG/USDT نمونه‌ای از جفت معاملاتی نقدی Binance است. طبق اعلام ناشر، هر PAXG نمایندهٔ یک اونس تروا طلای خالص است؛ فهرست‌ها ممکن است تغییر کنند."
+    },
+    {
+      "category": "crypto",
+      "text": "XAUT/USDT نمونه‌ای از جفت معاملاتی نقدی Bybit است. طبق شرایط ناشر، هر Tether Gold نمایندهٔ یک اونس تروا طلای خالص است؛ فهرست‌ها ممکن است تغییر کنند."
+    },
+    {
+      "category": "crypto",
+      "text": "قراردادهای دائمی Bybit XAUUSDT و XAGUSDT مشتقات وابسته به طلا و نقره هستند، نه مالکیت فلز؛ خطر تأمین مالی و لیکویید شدن دارند."
+    },
+    {
+      "category": "crypto",
+      "text": "XPTUSD و XPDUSD نمونه‌هایی از محصولات بازار سنتی پلاتین و پالادیم در Bybit TradFi هستند، نه لزوماً توکن رمزارز."
     }
   ],
   "az": [
@@ -11716,6 +13068,58 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "jewelry",
       "text": "Gümüş ətrafdakı kükürdlü maddələrlə reaksiyaya girərək qarala bilər."
+    },
+    {
+      "category": "jewelry",
+      "text": "Sarı qızılda çox vaxt gümüş və mis var; daha çox mis çəhrayı rəng verə bilər."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ağ qızılda palladium və ya nikel ola bilər; bəzən rodiumla örtülür."
+    },
+    {
+      "category": "jewelry",
+      "text": "Zümrüd yaşıldan göyümtül yaşıla qədər dəyişir; Kolumbiya, Zambiya, Braziliya və Zimbabve mühüm mənbələrdir."
+    },
+    {
+      "category": "jewelry",
+      "text": "Zümrüdün dəyəri rəng, təmizlik, emal, kütlə və mənşədən asılıdır; karat üçün universal qiymət yoxdur."
+    },
+    {
+      "category": "jewelry",
+      "text": "999 əyarlı gümüş kütlə üzrə 99,9% gümüş, 950 platin isə 95% platin ehtiva edir."
+    },
+    {
+      "category": "jewelry",
+      "text": "Palladium platin qrupu metalıdır; titan zərgərlikdə də istifadə edilən yüngül, korroziyaya davamlı metaldır."
+    },
+    {
+      "category": "finance",
+      "text": "XAU, XAG, XPT və XPD maliyyə kotirovkalarında qızıl, gümüş, platin və palladiumu göstərir, çox vaxt troya unsiyasına görə USD ilə."
+    },
+    {
+      "category": "finance",
+      "text": "Qiymətli metallar üçün troya unsiyası təxminən 31,1034768 qram, adi unsiya təxminən 28,35 qramdır."
+    },
+    {
+      "category": "jewelry",
+      "text": "585 əyarlı ərintiyə nümunə: kütlə üzrə 58,5% qızıl, 25% mis və 16,5% gümüş; tərkib dəyişə bilər."
+    },
+    {
+      "category": "crypto",
+      "text": "PAXG/USDT Binance spot cütünə nümunədir. Emitentə görə hər PAXG bir troya unsiyası saf qızılı təmsil edir; listinqlər dəyişə bilər."
+    },
+    {
+      "category": "crypto",
+      "text": "XAUT/USDT Bybit spot cütünə nümunədir. Emitentin şərtlərinə görə hər Tether Gold bir troya unsiyası saf qızılı təmsil edir; listinqlər dəyişə bilər."
+    },
+    {
+      "category": "crypto",
+      "text": "Bybit XAUUSDT və XAGUSDT müddətsiz müqavilələri qızıl və gümüşə bağlı törəmə alətlərdir, metal mülkiyyəti deyil; maliyyələşdirmə və likvidasiya riski var."
+    },
+    {
+      "category": "crypto",
+      "text": "XPTUSD və XPDUSD Bybit TradFi-də ənənəvi platin və palladium bazarı məhsullarına nümunədir, mütləq kripto token deyil."
     }
   ],
   "kk": [
@@ -12150,6 +13554,58 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "jewelry",
       "text": "Күміс қоршаған ортадағы күкіртті заттармен әрекеттесіп қарайуы мүмкін."
+    },
+    {
+      "category": "jewelry",
+      "text": "Сары алтында жиі күміс пен мыс болады; мыс көбірек болса қызғылт түс пайда болуы мүмкін."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ақ алтынның құрамында палладий немесе никель болуы мүмкін; кейде родиймен қапталады."
+    },
+    {
+      "category": "jewelry",
+      "text": "Зүбәржат жасылдан көкшіл жасылға дейін болады; Колумбия, Замбия, Бразилия және Зимбабве — маңызды көздер."
+    },
+    {
+      "category": "jewelry",
+      "text": "Зүбәржат құны түсіне, тазалығына, өңделуіне, массасына және шыққан жеріне байланысты; караттың бірыңғай бағасы жоқ."
+    },
+    {
+      "category": "jewelry",
+      "text": "999 сынамалы күмістің массасының 99,9%-ы күміс; 950 платинаның 95%-ы платина."
+    },
+    {
+      "category": "jewelry",
+      "text": "Палладий — платина тобының металы; титан — зергерлікте де қолданылатын жеңіл, коррозияға төзімді металл."
+    },
+    {
+      "category": "finance",
+      "text": "XAU, XAG, XPT және XPD қаржы баға белгілеулерінде алтынды, күмісті, платина мен палладийді білдіреді, жиі трой унциясына USD түрінде."
+    },
+    {
+      "category": "finance",
+      "text": "Асыл металдардың трой унциясы шамамен 31,1034768 г, кәдімгі унция шамамен 28,35 г."
+    },
+    {
+      "category": "jewelry",
+      "text": "585 қорытпасының мысалы: массасы бойынша 58,5% алтын, 25% мыс және 16,5% күміс; құрамы әртүрлі болуы мүмкін."
+    },
+    {
+      "category": "crypto",
+      "text": "PAXG/USDT — Binance спот жұбының мысалы. Эмитенттің айтуынша, әр PAXG бір трой унция таза алтынды білдіреді; листингтер өзгеруі мүмкін."
+    },
+    {
+      "category": "crypto",
+      "text": "XAUT/USDT — Bybit спот жұбының мысалы. Эмитент шарттары бойынша әр Tether Gold бір трой унция таза алтынды білдіреді; листингтер өзгеруі мүмкін."
+    },
+    {
+      "category": "crypto",
+      "text": "Bybit XAUUSDT және XAGUSDT мерзімсіз келісімшарттары алтын мен күміске байланысты туынды құралдар, металл меншігі емес; қаржыландыру және жою тәуекелі бар."
+    },
+    {
+      "category": "crypto",
+      "text": "XPTUSD және XPDUSD — Bybit TradFi дәстүрлі платина және палладий нарық өнімдерінің мысалы, міндетті түрде криптотокен емес."
     }
   ],
   "zh": [
@@ -12584,6 +14040,58 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "jewelry",
       "text": "银可能因与环境中的含硫物质反应而失去光泽、变暗。"
+    },
+    {
+      "category": "jewelry",
+      "text": "黄色K金通常含银和铜；增加铜含量可产生玫瑰色。"
+    },
+    {
+      "category": "jewelry",
+      "text": "白色K金可能含钯或镍，有时会镀铑。"
+    },
+    {
+      "category": "jewelry",
+      "text": "祖母绿颜色从绿色到蓝绿色，重要产地包括哥伦比亚、赞比亚、巴西和津巴布韦。"
+    },
+    {
+      "category": "jewelry",
+      "text": "祖母绿的价值取决于颜色、净度、处理、重量和产地，没有统一的每克拉价格。"
+    },
+    {
+      "category": "jewelry",
+      "text": "999银按质量含银99.9%；950铂按质量含铂95%。"
+    },
+    {
+      "category": "jewelry",
+      "text": "钯是铂族金属；钛是一种轻质耐腐蚀金属，也用于珠宝。"
+    },
+    {
+      "category": "finance",
+      "text": "金融报价中的XAU、XAG、XPT和XPD分别表示金、银、铂和钯，通常按每金衡盎司美元报价。"
+    },
+    {
+      "category": "finance",
+      "text": "贵金属所用的1金衡盎司约为31.1034768克，普通盎司约为28.35克。"
+    },
+    {
+      "category": "jewelry",
+      "text": "585合金示例：按质量含58.5%金、25%铜和16.5%银；实际配方可能不同。"
+    },
+    {
+      "category": "crypto",
+      "text": "PAXG/USDT是Binance现货交易对的例子。据发行方称，每个PAXG代表1金衡盎司纯金；上架情况可能变化。"
+    },
+    {
+      "category": "crypto",
+      "text": "XAUT/USDT是Bybit现货交易对的例子。根据发行方条款，每个Tether Gold代表1金衡盎司纯金；上架情况可能变化。"
+    },
+    {
+      "category": "crypto",
+      "text": "Bybit的XAUUSDT和XAGUSDT永续合约是与黄金和白银挂钩的衍生品，不代表金属所有权；存在资金费和强制平仓风险。"
+    },
+    {
+      "category": "crypto",
+      "text": "XPTUSD和XPDUSD是Bybit TradFi上铂和钯的传统市场产品示例，不一定是加密代币。"
     }
   ],
   "ja": [
@@ -13018,6 +14526,58 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "jewelry",
       "text": "銀は環境中の硫黄を含む物質と反応して変色することがあります。"
+    },
+    {
+      "category": "jewelry",
+      "text": "イエローゴールドには銀と銅が含まれることが多く、銅が多いとピンク色になることがあります。"
+    },
+    {
+      "category": "jewelry",
+      "text": "ホワイトゴールドはパラジウムやニッケルを含む場合があり、ロジウムメッキされることもあります。"
+    },
+    {
+      "category": "jewelry",
+      "text": "エメラルドの色は緑から青緑までで、主な産地にはコロンビア、ザンビア、ブラジル、ジンバブエがあります。"
+    },
+    {
+      "category": "jewelry",
+      "text": "エメラルドの価値は色、透明度、処理、重量、産地によって異なり、カラットあたりの一律価格はありません。"
+    },
+    {
+      "category": "jewelry",
+      "text": "999銀は質量の99.9%が銀、950プラチナは95%がプラチナです。"
+    },
+    {
+      "category": "jewelry",
+      "text": "パラジウムは白金族元素の金属です。チタンは軽量で耐食性があり、ジュエリーにも使われます。"
+    },
+    {
+      "category": "finance",
+      "text": "金融相場のXAU、XAG、XPT、XPDは金、銀、プラチナ、パラジウムを表し、多くは1トロイオンスあたりのUSD価格です。"
+    },
+    {
+      "category": "finance",
+      "text": "貴金属の1トロイオンスは約31.1034768 g、通常のオンスは約28.35 gです。"
+    },
+    {
+      "category": "jewelry",
+      "text": "585金合金の一例は質量比で金58.5%、銅25%、銀16.5%です。組成は異なる場合があります。"
+    },
+    {
+      "category": "crypto",
+      "text": "PAXG/USDTはBinance現物取引ペアの例です。発行者によれば1 PAXGは純金1トロイオンスを表し、上場状況は変わり得ます。"
+    },
+    {
+      "category": "crypto",
+      "text": "XAUT/USDTはBybit現物取引ペアの例です。発行条件上1 Tether Goldは純金1トロイオンスを表し、上場状況は変わり得ます。"
+    },
+    {
+      "category": "crypto",
+      "text": "BybitのXAUUSDTとXAGUSDT無期限契約は金・銀に連動するデリバティブで、金属の所有権ではありません。資金調達料や強制清算リスクがあります。"
+    },
+    {
+      "category": "crypto",
+      "text": "XPTUSDとXPDUSDはBybit TradFiのプラチナ・パラジウム伝統市場商品の例で、必ずしも暗号資産トークンではありません。"
     }
   ],
   "ko": [
@@ -13452,6 +15012,58 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "jewelry",
       "text": "은은 주변의 황 함유 물질과 반응하여 변색될 수 있습니다."
+    },
+    {
+      "category": "jewelry",
+      "text": "옐로 골드에는 은과 구리가 흔히 들어가며 구리 비율을 늘리면 분홍색을 띨 수 있습니다."
+    },
+    {
+      "category": "jewelry",
+      "text": "화이트 골드는 팔라듐이나 니켈을 함유할 수 있고 때로 로듐으로 도금합니다."
+    },
+    {
+      "category": "jewelry",
+      "text": "에메랄드는 녹색부터 청록색까지이며 주요 산지로 콜롬비아, 잠비아, 브라질, 짐바브웨가 있습니다."
+    },
+    {
+      "category": "jewelry",
+      "text": "에메랄드 가치는 색상, 투명도, 처리, 중량, 산지에 따라 달라지며 캐럿당 보편적인 가격은 없습니다."
+    },
+    {
+      "category": "jewelry",
+      "text": "999 은은 질량의 99.9%가 은이며 950 백금은 질량의 95%가 백금입니다."
+    },
+    {
+      "category": "jewelry",
+      "text": "팔라듐은 백금족 금속이며 티타늄은 가볍고 내식성이 있어 장신구에도 사용됩니다."
+    },
+    {
+      "category": "finance",
+      "text": "XAU, XAG, XPT, XPD는 금융 시세에서 금, 은, 백금, 팔라듐을 의미하며 흔히 트로이온스당 USD로 표시합니다."
+    },
+    {
+      "category": "finance",
+      "text": "귀금속용 트로이온스는 약 31.1034768 g이고 일반 온스는 약 28.35 g입니다."
+    },
+    {
+      "category": "jewelry",
+      "text": "585 금 합금의 예는 질량 기준 금 58.5%, 구리 25%, 은 16.5%이며 실제 구성은 다를 수 있습니다."
+    },
+    {
+      "category": "crypto",
+      "text": "PAXG/USDT는 Binance 현물 거래쌍의 예입니다. 발행사에 따르면 PAXG 하나는 순금 1트로이온스를 나타내며 상장 여부는 변할 수 있습니다."
+    },
+    {
+      "category": "crypto",
+      "text": "XAUT/USDT는 Bybit 현물 거래쌍의 예입니다. 발행사 조건에 따르면 Tether Gold 하나는 순금 1트로이온스를 나타내며 상장 여부는 변할 수 있습니다."
+    },
+    {
+      "category": "crypto",
+      "text": "Bybit XAUUSDT 및 XAGUSDT 무기한 계약은 금과 은에 연동되는 파생상품으로 금속 소유권이 아니며 펀딩비와 강제 청산 위험이 있습니다."
+    },
+    {
+      "category": "crypto",
+      "text": "XPTUSD와 XPDUSD는 Bybit TradFi의 전통적 백금·팔라듐 시장 상품 예이며 반드시 가상자산 토큰인 것은 아닙니다."
     }
   ],
   "hi": [
@@ -13886,6 +15498,58 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "jewelry",
       "text": "चाँदी वातावरण में गंधक वाले पदार्थों से प्रतिक्रिया करके काली पड़ सकती है।"
+    },
+    {
+      "category": "jewelry",
+      "text": "पीले सोने में अक्सर चाँदी और ताँबा होते हैं; अधिक ताँबा गुलाबी रंग दे सकता है।"
+    },
+    {
+      "category": "jewelry",
+      "text": "सफेद सोने में पैलेडियम या निकल हो सकते हैं और कभी रोडियम की परत चढ़ाई जाती है।"
+    },
+    {
+      "category": "jewelry",
+      "text": "पन्ना हरे से नीले-हरे रंग का होता है; कोलंबिया, ज़ाम्बिया, ब्राज़ील और ज़िम्बाब्वे महत्वपूर्ण स्रोत हैं।"
+    },
+    {
+      "category": "jewelry",
+      "text": "पन्ने की कीमत रंग, स्वच्छता, उपचार, द्रव्यमान और उद्गम पर निर्भर है; प्रति कैरेट कोई सार्वभौमिक कीमत नहीं है।"
+    },
+    {
+      "category": "jewelry",
+      "text": "999 चाँदी में द्रव्यमान के हिसाब से 99.9% चाँदी और 950 प्लैटिनम में 95% प्लैटिनम होता है।"
+    },
+    {
+      "category": "jewelry",
+      "text": "पैलेडियम प्लैटिनम समूह की धातु है; टाइटेनियम हल्की और संक्षारण-रोधी धातु है जिसका उपयोग आभूषणों में भी होता है।"
+    },
+    {
+      "category": "finance",
+      "text": "XAU, XAG, XPT और XPD वित्तीय भाव में सोना, चाँदी, प्लैटिनम और पैलेडियम दर्शाते हैं, प्रायः प्रति ट्रॉय औंस USD में।"
+    },
+    {
+      "category": "finance",
+      "text": "कीमती धातुओं के लिए ट्रॉय औंस लगभग 31.1034768 ग्राम है, जबकि साधारण औंस लगभग 28.35 ग्राम।"
+    },
+    {
+      "category": "jewelry",
+      "text": "585 मिश्रधातु का उदाहरण: द्रव्यमान से 58.5% सोना, 25% ताँबा और 16.5% चाँदी; संरचना अलग हो सकती है।"
+    },
+    {
+      "category": "crypto",
+      "text": "PAXG/USDT Binance स्पॉट जोड़ी का उदाहरण है। जारीकर्ता के अनुसार प्रत्येक PAXG एक ट्रॉय औंस शुद्ध सोना दर्शाता है; सूचीकरण बदल सकते हैं।"
+    },
+    {
+      "category": "crypto",
+      "text": "XAUT/USDT Bybit स्पॉट जोड़ी का उदाहरण है। जारीकर्ता की शर्तों के अनुसार प्रत्येक Tether Gold एक ट्रॉय औंस शुद्ध सोना दर्शाता है; सूचीकरण बदल सकते हैं।"
+    },
+    {
+      "category": "crypto",
+      "text": "Bybit XAUUSDT और XAGUSDT परपेचुअल सोने और चाँदी से जुड़े डेरिवेटिव हैं, धातु का स्वामित्व नहीं; फंडिंग और परिसमापन का जोखिम है।"
+    },
+    {
+      "category": "crypto",
+      "text": "XPTUSD और XPDUSD Bybit TradFi के प्लैटिनम और पैलेडियम के पारंपरिक बाज़ार उत्पादों के उदाहरण हैं, ज़रूरी नहीं कि क्रिप्टो टोकन हों।"
     }
   ],
   "bn": [
@@ -14320,6 +15984,58 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "jewelry",
       "text": "পরিবেশে সালফারযুক্ত পদার্থের সঙ্গে বিক্রিয়ায় রুপা কালো হতে পারে।"
+    },
+    {
+      "category": "jewelry",
+      "text": "হলুদ সোনায় প্রায়ই রুপা ও তামা থাকে; তামা বেশি হলে গোলাপি রং হতে পারে।"
+    },
+    {
+      "category": "jewelry",
+      "text": "সাদা সোনায় প্যালাডিয়াম বা নিকেল থাকতে পারে এবং কখনও রোডিয়ামের প্রলেপ দেওয়া হয়।"
+    },
+    {
+      "category": "jewelry",
+      "text": "পান্নার রং সবুজ থেকে নীলচে সবুজ; কলম্বিয়া, জাম্বিয়া, ব্রাজিল ও জিম্বাবুয়ে গুরুত্বপূর্ণ উৎস।"
+    },
+    {
+      "category": "jewelry",
+      "text": "পান্নার মূল্য রং, স্বচ্ছতা, প্রক্রিয়াকরণ, ভর ও উৎসের ওপর নির্ভর করে; ক্যারেট প্রতি কোনো সর্বজনীন দাম নেই।"
+    },
+    {
+      "category": "jewelry",
+      "text": "999 রুপায় ভর অনুযায়ী 99.9% রুপা এবং 950 প্ল্যাটিনামে 95% প্ল্যাটিনাম থাকে।"
+    },
+    {
+      "category": "jewelry",
+      "text": "প্যালাডিয়াম প্ল্যাটিনাম গোষ্ঠীর ধাতু; টাইটানিয়াম হালকা ও ক্ষয়রোধী ধাতু যা গয়নাতেও ব্যবহৃত হয়।"
+    },
+    {
+      "category": "finance",
+      "text": "XAU, XAG, XPT ও XPD আর্থিক মূল্যউদ্ধৃতিতে সোনা, রুপা, প্ল্যাটিনাম ও প্যালাডিয়াম বোঝায়, প্রায়ই ট্রয় আউন্স প্রতি USD-তে।"
+    },
+    {
+      "category": "finance",
+      "text": "মূল্যবান ধাতুর এক ট্রয় আউন্স প্রায় 31.1034768 গ্রাম, সাধারণ আউন্স প্রায় 28.35 গ্রাম।"
+    },
+    {
+      "category": "jewelry",
+      "text": "585 সংকর ধাতুর উদাহরণ: ভর অনুযায়ী 58.5% সোনা, 25% তামা ও 16.5% রুপা; গঠন ভিন্ন হতে পারে।"
+    },
+    {
+      "category": "crypto",
+      "text": "PAXG/USDT Binance স্পট জোড়ার উদাহরণ। ইস্যুকারীর মতে প্রতিটি PAXG এক ট্রয় আউন্স বিশুদ্ধ সোনাকে প্রতিনিধিত্ব করে; তালিকাভুক্তি বদলাতে পারে।"
+    },
+    {
+      "category": "crypto",
+      "text": "XAUT/USDT Bybit স্পট জোড়ার উদাহরণ। ইস্যুকারীর শর্তে প্রতিটি Tether Gold এক ট্রয় আউন্স বিশুদ্ধ সোনাকে প্রতিনিধিত্ব করে; তালিকাভুক্তি বদলাতে পারে।"
+    },
+    {
+      "category": "crypto",
+      "text": "Bybit XAUUSDT ও XAGUSDT পারপেচুয়াল সোনা ও রুপা-সংযুক্ত ডেরিভেটিভ, ধাতুর মালিকানা নয়; ফান্ডিং ও লিকুইডেশন ঝুঁকি আছে।"
+    },
+    {
+      "category": "crypto",
+      "text": "XPTUSD ও XPDUSD Bybit TradFi-তে প্ল্যাটিনাম ও প্যালাডিয়ামের প্রচলিত বাজার পণ্যের উদাহরণ, অগত্যা ক্রিপ্টো টোকেন নয়।"
     }
   ],
   "ur": [
@@ -14754,6 +16470,58 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "jewelry",
       "text": "ماحول میں گندھک والے مادوں سے ردعمل کر کے چاندی سیاہ پڑ سکتی ہے۔"
+    },
+    {
+      "category": "jewelry",
+      "text": "زرد سونے میں اکثر چاندی اور تانبا ہوتے ہیں؛ زیادہ تانبا گلابی رنگ دے سکتا ہے۔"
+    },
+    {
+      "category": "jewelry",
+      "text": "سفید سونے میں پیلاڈیم یا نکل ہو سکتے ہیں اور کبھی روڈیم کی تہہ چڑھائی جاتی ہے۔"
+    },
+    {
+      "category": "jewelry",
+      "text": "زمرد سبز سے نیلا مائل سبز ہوتا ہے؛ کولمبیا، زیمبیا، برازیل اور زمبابوے اہم ذرائع ہیں۔"
+    },
+    {
+      "category": "jewelry",
+      "text": "زمرد کی قدر رنگ، شفافیت، ٹریٹمنٹ، کمیت اور اصل پر منحصر ہے؛ فی قیراط کوئی ایک عالمی قیمت نہیں ہے۔"
+    },
+    {
+      "category": "jewelry",
+      "text": "999 چاندی میں کمیت کے لحاظ سے 99.9% چاندی اور 950 پلاٹینم میں 95% پلاٹینم ہوتا ہے۔"
+    },
+    {
+      "category": "jewelry",
+      "text": "پیلاڈیم پلاٹینم گروپ کی دھات ہے؛ ٹائٹینیم ہلکی، زنگ کے خلاف مزاحم دھات ہے جو زیورات میں بھی استعمال ہوتی ہے۔"
+    },
+    {
+      "category": "finance",
+      "text": "XAU، XAG، XPT اور XPD مالی نرخوں میں سونا، چاندی، پلاٹینم اور پیلاڈیم بتاتے ہیں، اکثر فی ٹرائے اونس USD میں۔"
+    },
+    {
+      "category": "finance",
+      "text": "قیمتی دھاتوں کا ایک ٹرائے اونس تقریباً 31.1034768 گرام ہے؛ عام اونس تقریباً 28.35 گرام۔"
+    },
+    {
+      "category": "jewelry",
+      "text": "585 الائے کی مثال: کمیت کے لحاظ سے 58.5% سونا، 25% تانبا اور 16.5% چاندی؛ ترکیب مختلف ہو سکتی ہے۔"
+    },
+    {
+      "category": "crypto",
+      "text": "PAXG/USDT Binance کی اسپاٹ جوڑی کی مثال ہے۔ جاری کنندہ کے مطابق ہر PAXG ایک ٹرائے اونس خالص سونا ظاہر کرتا ہے؛ لسٹنگ بدل سکتی ہے۔"
+    },
+    {
+      "category": "crypto",
+      "text": "XAUT/USDT Bybit اسپاٹ جوڑی کی مثال ہے۔ جاری کنندہ کی شرائط کے مطابق ہر Tether Gold ایک ٹرائے اونس خالص سونا ظاہر کرتا ہے؛ لسٹنگ بدل سکتی ہے۔"
+    },
+    {
+      "category": "crypto",
+      "text": "Bybit XAUUSDT اور XAGUSDT دائمی معاہدے سونے اور چاندی سے منسلک ڈیریویٹوز ہیں، دھات کی ملکیت نہیں؛ فنڈنگ اور لیکویڈیشن کے خطرات ہیں۔"
+    },
+    {
+      "category": "crypto",
+      "text": "XPTUSD اور XPDUSD Bybit TradFi میں پلاٹینم اور پیلاڈیم کے روایتی مارکیٹ پروڈکٹس کی مثالیں ہیں، لازماً کرپٹو ٹوکن نہیں۔"
     }
   ],
   "id": [
@@ -15188,6 +16956,58 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "jewelry",
       "text": "Perak dapat menghitam karena reaksi dengan zat yang mengandung sulfur di lingkungan."
+    },
+    {
+      "category": "jewelry",
+      "text": "Emas kuning sering mengandung perak dan tembaga; lebih banyak tembaga dapat memberi warna merah muda."
+    },
+    {
+      "category": "jewelry",
+      "text": "Emas putih dapat mengandung paladium atau nikel dan kadang dilapisi rodium."
+    },
+    {
+      "category": "jewelry",
+      "text": "Zamrud berwarna hijau hingga hijau kebiruan; sumber penting meliputi Kolombia, Zambia, Brasil dan Zimbabwe."
+    },
+    {
+      "category": "jewelry",
+      "text": "Nilai zamrud bergantung pada warna, kejernihan, perlakuan, massa dan asal; tidak ada harga universal per karat."
+    },
+    {
+      "category": "jewelry",
+      "text": "Perak 999 mengandung 99,9% perak berdasarkan massa; platina 950 mengandung 95% platina."
+    },
+    {
+      "category": "jewelry",
+      "text": "Paladium adalah logam kelompok platina; titanium adalah logam ringan dan tahan korosi yang juga digunakan untuk perhiasan."
+    },
+    {
+      "category": "finance",
+      "text": "XAU, XAG, XPT dan XPD menunjukkan emas, perak, platina dan paladium dalam kuotasi keuangan, sering dalam USD per troy ounce."
+    },
+    {
+      "category": "finance",
+      "text": "Troy ounce untuk logam mulia sekitar 31,1034768 g; ounce biasa sekitar 28,35 g."
+    },
+    {
+      "category": "jewelry",
+      "text": "Contoh paduan 585: 58,5% emas, 25% tembaga dan 16,5% perak berdasarkan massa; komposisi dapat berbeda."
+    },
+    {
+      "category": "crypto",
+      "text": "PAXG/USDT adalah contoh pasangan spot Binance. Menurut penerbit, setiap PAXG mewakili satu troy ounce emas murni; daftar perdagangan dapat berubah."
+    },
+    {
+      "category": "crypto",
+      "text": "XAUT/USDT adalah contoh pasangan spot Bybit. Menurut ketentuan penerbit, setiap Tether Gold mewakili satu troy ounce emas murni; daftar perdagangan dapat berubah."
+    },
+    {
+      "category": "crypto",
+      "text": "Kontrak perpetual Bybit XAUUSDT dan XAGUSDT merupakan derivatif terkait emas dan perak, bukan kepemilikan logam; ada risiko pendanaan dan likuidasi."
+    },
+    {
+      "category": "crypto",
+      "text": "XPTUSD dan XPDUSD adalah contoh produk pasar tradisional platina dan paladium di Bybit TradFi, tidak selalu token kripto."
     }
   ],
   "vi": [
@@ -15622,6 +17442,58 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "jewelry",
       "text": "Bạc có thể xỉn màu do phản ứng với các chất chứa lưu huỳnh trong môi trường."
+    },
+    {
+      "category": "jewelry",
+      "text": "Vàng vàng thường chứa bạc và đồng; hàm lượng đồng cao hơn có thể tạo màu hồng."
+    },
+    {
+      "category": "jewelry",
+      "text": "Vàng trắng có thể chứa paladi hoặc niken và đôi khi được mạ rhodi."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ngọc lục bảo có màu từ xanh lục đến xanh lục ánh lam; nguồn quan trọng gồm Colombia, Zambia, Brazil và Zimbabwe."
+    },
+    {
+      "category": "jewelry",
+      "text": "Giá trị ngọc lục bảo phụ thuộc màu sắc, độ tinh khiết, xử lý, khối lượng và xuất xứ; không có giá chung cho mỗi carat."
+    },
+    {
+      "category": "jewelry",
+      "text": "Bạc 999 chứa 99,9% bạc theo khối lượng; platin 950 chứa 95% platin."
+    },
+    {
+      "category": "jewelry",
+      "text": "Paladi là kim loại nhóm platin; titan nhẹ, chống ăn mòn, cũng được sử dụng trong trang sức."
+    },
+    {
+      "category": "finance",
+      "text": "XAU, XAG, XPT và XPD lần lượt chỉ vàng, bạc, platin và paladi trong báo giá tài chính, thường bằng USD trên mỗi ounce troy."
+    },
+    {
+      "category": "finance",
+      "text": "Một ounce troy dùng cho kim loại quý khoảng 31,1034768 g; ounce thông thường khoảng 28,35 g."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ví dụ hợp kim vàng 585: 58,5% vàng, 25% đồng và 16,5% bạc theo khối lượng; thành phần có thể khác nhau."
+    },
+    {
+      "category": "crypto",
+      "text": "PAXG/USDT là ví dụ cặp giao dịch giao ngay trên Binance. Theo nhà phát hành, mỗi PAXG đại diện một ounce troy vàng tinh khiết; niêm yết có thể thay đổi."
+    },
+    {
+      "category": "crypto",
+      "text": "XAUT/USDT là ví dụ cặp giao ngay trên Bybit. Theo điều khoản nhà phát hành, mỗi Tether Gold đại diện một ounce troy vàng tinh khiết; niêm yết có thể thay đổi."
+    },
+    {
+      "category": "crypto",
+      "text": "Hợp đồng vĩnh cửu Bybit XAUUSDT và XAGUSDT là phái sinh liên kết vàng và bạc, không phải sở hữu kim loại; có rủi ro phí tài trợ và thanh lý."
+    },
+    {
+      "category": "crypto",
+      "text": "XPTUSD và XPDUSD là ví dụ sản phẩm thị trường truyền thống platin và paladi trên Bybit TradFi, không nhất thiết là token tiền mã hóa."
     }
   ],
   "th": [
@@ -16056,6 +17928,58 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "jewelry",
       "text": "เงินอาจหมองคล้ำเมื่อทำปฏิกิริยากับสารที่มีกำมะถันในสิ่งแวดล้อม"
+    },
+    {
+      "category": "jewelry",
+      "text": "ทองสีเหลืองมักมีเงินและทองแดง ทองแดงมากขึ้นอาจทำให้มีสีชมพู"
+    },
+    {
+      "category": "jewelry",
+      "text": "ทองขาวอาจมีแพลเลเดียมหรือนิกเกิลและบางครั้งชุบโรเดียม"
+    },
+    {
+      "category": "jewelry",
+      "text": "มรกตมีสีเขียวถึงเขียวอมฟ้า แหล่งสำคัญได้แก่โคลอมเบีย แซมเบีย บราซิล และซิมบับเว"
+    },
+    {
+      "category": "jewelry",
+      "text": "มูลค่ามรกตขึ้นอยู่กับสี ความสะอาด การปรับปรุงคุณภาพ มวล และแหล่งกำเนิด ไม่มีราคาต่อกะรัตที่ใช้ได้กับทุกเม็ด"
+    },
+    {
+      "category": "jewelry",
+      "text": "เงิน 999 มีเงิน 99.9% โดยมวล ส่วนแพลทินัม 950 มีแพลทินัม 95%"
+    },
+    {
+      "category": "jewelry",
+      "text": "แพลเลเดียมเป็นโลหะกลุ่มแพลทินัม ส่วนไทเทเนียมเป็นโลหะเบาและทนการกัดกร่อนที่ใช้ทำเครื่องประดับด้วย"
+    },
+    {
+      "category": "finance",
+      "text": "XAU, XAG, XPT และ XPD หมายถึงทอง เงิน แพลทินัม และแพลเลเดียมในราคาทางการเงิน มักแสดงเป็น USD ต่อทรอยออนซ์"
+    },
+    {
+      "category": "finance",
+      "text": "ทรอยออนซ์สำหรับโลหะมีค่าประมาณ 31.1034768 กรัม ส่วนออนซ์ทั่วไปประมาณ 28.35 กรัม"
+    },
+    {
+      "category": "jewelry",
+      "text": "ตัวอย่างโลหะผสม 585: ทอง 58.5% ทองแดง 25% และเงิน 16.5% โดยมวล องค์ประกอบอาจแตกต่างกัน"
+    },
+    {
+      "category": "crypto",
+      "text": "PAXG/USDT เป็นตัวอย่างคู่สปอตบน Binance ตามข้อมูลผู้ออก แต่ละ PAXG แทนทองคำบริสุทธิ์หนึ่งทรอยออนซ์ รายการซื้อขายอาจเปลี่ยนแปลง"
+    },
+    {
+      "category": "crypto",
+      "text": "XAUT/USDT เป็นตัวอย่างคู่สปอตบน Bybit ตามเงื่อนไขผู้ออก แต่ละ Tether Gold แทนทองคำบริสุทธิ์หนึ่งทรอยออนซ์ รายการซื้อขายอาจเปลี่ยนแปลง"
+    },
+    {
+      "category": "crypto",
+      "text": "สัญญาเพอร์เพทชวล Bybit XAUUSDT และ XAGUSDT เป็นอนุพันธ์อ้างอิงทองและเงิน ไม่ใช่กรรมสิทธิ์ในโลหะ มีความเสี่ยงด้านค่าฟันดิ้งและการบังคับปิดสถานะ"
+    },
+    {
+      "category": "crypto",
+      "text": "XPTUSD และ XPDUSD เป็นตัวอย่างผลิตภัณฑ์ตลาดดั้งเดิมของแพลทินัมและแพลเลเดียมใน Bybit TradFi ไม่จำเป็นต้องเป็นโทเคนคริปโต"
     }
   ],
   "fil": [
@@ -16490,6 +18414,58 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "jewelry",
       "text": "Maaaring mangitim ang pilak dahil sa reaksyon sa mga sangkap na may sulfur sa kapaligiran."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ang dilaw na ginto ay madalas may pilak at tanso; mas maraming tanso ay maaaring magbigay ng rosas na kulay."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ang white gold ay maaaring may palladium o nickel at kung minsan ay nilalagyan ng rhodium coating."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ang esmeralda ay mula berde hanggang bughawing berde; mahalagang pinagmumulan ang Colombia, Zambia, Brazil at Zimbabwe."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ang halaga ng esmeralda ay depende sa kulay, kalinawan, paggamot, masa at pinagmulan; walang pangkalahatang presyo bawat carat."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ang pilak na 999 ay may 99.9% pilak batay sa masa; ang platinum 950 ay may 95% platinum."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ang palladium ay kabilang sa platinum group; ang titanium ay magaan at corrosion-resistant na metal na ginagamit din sa alahas."
+    },
+    {
+      "category": "finance",
+      "text": "Ang XAU, XAG, XPT at XPD ay tumutukoy sa ginto, pilak, platinum at palladium sa mga presyong pinansyal, madalas sa USD bawat troy ounce."
+    },
+    {
+      "category": "finance",
+      "text": "Ang troy ounce para sa mahahalagang metal ay halos 31.1034768 g; ang karaniwang ounce ay halos 28.35 g."
+    },
+    {
+      "category": "jewelry",
+      "text": "Halimbawa ng 585 alloy: 58.5% ginto, 25% tanso at 16.5% pilak batay sa masa; maaaring mag-iba ang komposisyon."
+    },
+    {
+      "category": "crypto",
+      "text": "Ang PAXG/USDT ay halimbawa ng spot pair sa Binance. Ayon sa issuer, bawat PAXG ay kumakatawan sa isang troy ounce ng purong ginto; maaaring magbago ang listing."
+    },
+    {
+      "category": "crypto",
+      "text": "Ang XAUT/USDT ay halimbawa ng spot pair sa Bybit. Ayon sa tuntunin ng issuer, bawat Tether Gold ay kumakatawan sa isang troy ounce ng purong ginto; maaaring magbago ang listing."
+    },
+    {
+      "category": "crypto",
+      "text": "Ang Bybit XAUUSDT at XAGUSDT perpetual contracts ay derivatives na kaugnay ng ginto at pilak, hindi pagmamay-ari ng metal; may funding at liquidation risks."
+    },
+    {
+      "category": "crypto",
+      "text": "Ang XPTUSD at XPDUSD ay halimbawa ng tradisyunal na platinum at palladium market products sa Bybit TradFi, hindi kinakailangang crypto token."
     }
   ],
   "sw": [
@@ -16924,6 +18900,58 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "jewelry",
       "text": "Fedha inaweza kubadilika rangi kwa kugusana na dutu zenye salfa katika mazingira."
+    },
+    {
+      "category": "jewelry",
+      "text": "Dhahabu ya njano mara nyingi huwa na fedha na shaba; shaba nyingi zaidi inaweza kutoa rangi ya waridi."
+    },
+    {
+      "category": "jewelry",
+      "text": "Dhahabu nyeupe inaweza kuwa na paladiamu au nikeli na wakati mwingine hupakwa rodiamu."
+    },
+    {
+      "category": "jewelry",
+      "text": "Zumaridi huwa na rangi ya kijani hadi kijani cha buluu; vyanzo muhimu ni Kolombia, Zambia, Brazili na Zimbabwe."
+    },
+    {
+      "category": "jewelry",
+      "text": "Thamani ya zumaridi hutegemea rangi, uwazi, matibabu, masi na asili; hakuna bei moja ya kila karati."
+    },
+    {
+      "category": "jewelry",
+      "text": "Fedha 999 ina 99.9% fedha kwa masi; platinamu 950 ina 95% platinamu."
+    },
+    {
+      "category": "jewelry",
+      "text": "Paladiamu ni metali ya kundi la platinamu; titaniamu ni metali nyepesi inayostahimili kutu na hutumiwa pia katika mapambo."
+    },
+    {
+      "category": "finance",
+      "text": "XAU, XAG, XPT na XPD huwakilisha dhahabu, fedha, platinamu na paladiamu katika bei za kifedha, mara nyingi kwa USD kwa kila aunsi ya troy."
+    },
+    {
+      "category": "finance",
+      "text": "Aunsi moja ya troy ya metali za thamani ni takriban 31.1034768 g; aunsi ya kawaida ni takriban 28.35 g."
+    },
+    {
+      "category": "jewelry",
+      "text": "Mfano wa aloi 585: 58.5% dhahabu, 25% shaba na 16.5% fedha kwa masi; muundo unaweza kutofautiana."
+    },
+    {
+      "category": "crypto",
+      "text": "PAXG/USDT ni mfano wa jozi ya biashara ya papo hapo Binance. Kulingana na mtoaji, kila PAXG huwakilisha aunsi moja ya troy ya dhahabu safi; orodha zinaweza kubadilika."
+    },
+    {
+      "category": "crypto",
+      "text": "XAUT/USDT ni mfano wa jozi ya biashara ya papo hapo Bybit. Kwa masharti ya mtoaji, kila Tether Gold huwakilisha aunsi moja ya troy ya dhahabu safi; orodha zinaweza kubadilika."
+    },
+    {
+      "category": "crypto",
+      "text": "Mikataba ya kudumu ya Bybit XAUUSDT na XAGUSDT ni bidhaa zinazotokana na dhahabu na fedha, si umiliki wa metali; zina hatari za ufadhili na kufungwa kwa lazima."
+    },
+    {
+      "category": "crypto",
+      "text": "XPTUSD na XPDUSD ni mifano ya bidhaa za soko la kawaida la platinamu na paladiamu kwenye Bybit TradFi, si lazima tokeni za kripto."
     }
   ],
   "sr": [
@@ -17358,6 +19386,58 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "jewelry",
       "text": "Srebro može potamneti reakcijom sa supstancama koje sadrže sumpor u okolini."
+    },
+    {
+      "category": "jewelry",
+      "text": "Žuto zlato često sadrži srebro i bakar; veći udeo bakra može dati ružičastu boju."
+    },
+    {
+      "category": "jewelry",
+      "text": "Belo zlato može sadržati paladijum ili nikl, a ponekad se prevlači rodijumom."
+    },
+    {
+      "category": "jewelry",
+      "text": "Smaragd varira od zelene do plavičastozelene boje; važni izvori su Kolumbija, Zambija, Brazil i Zimbabve."
+    },
+    {
+      "category": "jewelry",
+      "text": "Vrednost smaragda zavisi od boje, čistoće, obrade, mase i porekla; nema univerzalne cene po karatu."
+    },
+    {
+      "category": "jewelry",
+      "text": "Srebro 999 sadrži 99,9% srebra po masi; platina 950 sadrži 95% platine."
+    },
+    {
+      "category": "jewelry",
+      "text": "Paladijum je metal platinske grupe; titanijum je lagan, otporan na koroziju i koristi se i za nakit."
+    },
+    {
+      "category": "finance",
+      "text": "XAU, XAG, XPT i XPD označavaju zlato, srebro, platinu i paladijum u finansijskim kotacijama, često u USD po trojskoj unci."
+    },
+    {
+      "category": "finance",
+      "text": "Trojska unca plemenitih metala ima oko 31,1034768 g, a obična unca oko 28,35 g."
+    },
+    {
+      "category": "jewelry",
+      "text": "Primer legure 585: 58,5% zlata, 25% bakra i 16,5% srebra po masi; sastavi se mogu razlikovati."
+    },
+    {
+      "category": "crypto",
+      "text": "PAXG/USDT je primer spot para na Binance. Prema emitentu, svaki PAXG predstavlja jednu trojsku uncu čistog zlata; listinzi se mogu menjati."
+    },
+    {
+      "category": "crypto",
+      "text": "XAUT/USDT je primer spot para na Bybit. Prema uslovima emitenta, svaki Tether Gold predstavlja jednu trojsku uncu čistog zlata; listinzi se mogu menjati."
+    },
+    {
+      "category": "crypto",
+      "text": "Bybit XAUUSDT i XAGUSDT perpetual ugovori su derivati vezani za zlato i srebro, ne vlasništvo nad metalom; postoje rizici finansiranja i likvidacije."
+    },
+    {
+      "category": "crypto",
+      "text": "XPTUSD i XPDUSD su primeri tradicionalnih proizvoda platine i paladijuma na Bybit TradFi, ne nužno kripto-tokeni."
     }
   ]
 };
