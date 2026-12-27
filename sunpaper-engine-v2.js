@@ -289,7 +289,7 @@ function create(saved,config={}){
   }return {closed,failures};
  }
 
- return {snapshot:()=>copy(s),preview,submit,close,closeAll,cancel,protect,tick,reverse,stats,pnl,liq,reset:()=>{s=initial(c);books=new Map();}};
+ return {snapshot:()=>copy(s),depth:quote=>{try{const m=normalize(quote),b=bookFor(m);return b?{bids:copy(b.bids),asks:copy(b.asks)}:null;}catch{return null;}},preview,submit,close,closeAll,cancel,protect,tick,reverse,stats,pnl,liq,reset:()=>{s=initial(c);books=new Map();}};
 }
 global.SunPaperEngineV2=Object.freeze({create,START,FEE,MAX,MAINT,FUNDING_INTERVAL,valid});
 })(typeof window==='undefined'?globalThis:window);
