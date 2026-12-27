@@ -1,0 +1,1510 @@
+{
+  "version": 1,
+  "locale": "az",
+  "entries": {
+    "Budget": [
+      "Büdcə",
+      "Büdcə müəyyən dövr üzrə gəlirləri və xərcləri planlaşdırır. Gəlir 1000, xərclər 800 olarsa bölüşdürmək üçün 200 qalır."
+    ],
+    "Savings": [
+      "Yığım",
+      "Yığım gələcək ehtiyaclar üçün ayrılan vəsaitdir. 12 ay ərzində hər ay 50 yığmaqla faiz nəzərə alınmadan 600 toplanır."
+    ],
+    "Inflation": [
+      "İnflyasiya",
+      "İnflyasiya ümumi qiymət səviyyəsinin davamlı artmasıdır və alıcılıq qabiliyyətini azaldır. Məhsul səbətinin qiyməti 100-dən 110-a qalxırsa, onun qiyməti 10% artıb."
+    ],
+    "Liquidity": [
+      "Likvidlik",
+      "Likvidlik qiyməti çox dəyişdirmədən sürətlə ticarət etmək imkanını ifadə edir. Cari qiymətə yaxın çoxlu alıcısı olan bazar, xeyli fərqli qiymətdə tək alış sifarişi olan bazardan daha likviddir."
+    ],
+    "Interest": [
+      "Faiz",
+      "Faiz borc almağın xərci və ya kapitalı borca verməyin müqabilində alınan ödənişdir. İllik 5% sadə faizlə 1000 bir il ərzində komissiyalardan əvvəl 50 gəlir və ya xərc yaradır."
+    ],
+    "Diversification": [
+      "Diversifikasiya",
+      "Diversifikasiya riskə məruz qalmanı müxtəlif risk mənbələri arasında bölüşdürür. Hadisələrə fərqli reaksiya verən üç aktivə sahib olmaq konsentrasiyanı azalda bilər, lakin itkiləri aradan qaldıra bilməz."
+    ],
+    "Risk": [
+      "Risk",
+      "Risk nəticələrə dair qeyri-müəyyənlikdir; bura itki, girişin gecikməsi və ya uğursuzluq daxildir. Qiyməti 20% düşə bilən aktiv, bahalaşma imkanı olsa da, zərər riski daşıyır."
+    ],
+    "Cash flow": [
+      "Pul axını",
+      "Pul axını faktiki daxil olan və ödənilən pulları ölçür. Bu həftə 300 alan və 400 ödəyən şirkətin uçotda mənfəəti qeydə alınsa belə, xalis pul axını −100-dür."
+    ],
+    "Asset": [
+      "Aktiv",
+      "Aktiv iqtisadi fayda verə bilən, mülkiyyətdə və ya nəzarətdə olan resursdur. Nağd pul, avadanlıq və ya maliyyə tələbi aktiv ola bilər; onların dəyəri dəyişə bilər."
+    ],
+    "Liability": [
+      "Öhdəlik",
+      "Öhdəlik resursları ötürmək üçün mövcud vəzifədir. Kredit qalığı 500-dürsə, ödəniş gələn il tələb olunsa da, bu, öhdəlikdir."
+    ],
+    "Order": [
+      "Ticarət sifarişi",
+      "Sifariş bazara müəyyən şərtlərlə almaq və ya satmaq üçün göstəriş verir. Bir aktivin 100 vahidini digərinin 50 vahidi müqabilində təklif etmək sifariş yaradır, mütləq tamamlanmış əməliyyat deyil."
+    ],
+    "Limit order": [
+      "Limit sifarişi",
+      "Alış limiti maksimum qiyməti, satış limiti minimum qiyməti müəyyən edir. Alış limiti 10-dursa, 10 və ya daha aşağı qiymətə icra mümkündür, lakin sifariş icra edilməyə bilər. SunPoint Center-in avtomatik uyğunlaşdırması qiymətin və miqdarın dəqiq uyğunluğunu tələb edir."
+    ],
+    "Order book": [
+      "Sifarişlər kitabı",
+      "Sifarişlər kitabı müxtəlif qiymət və miqdarlarla icra edilməmiş alış və satış sifarişlərini göstərir. 10 vahid üçün 5 qiymətində alış təklifi həmin qiymətdə artıq ticarət aparıldığının sübutu deyil."
+    ],
+    "Trading pair": [
+      "Ticarət cütlüyü",
+      "Cütlük bir aktivin başqa aktivlə ifadə olunan qiymətini göstərir. A/B=2 olduqda bir A iki B-yə başa gəlir. SP və MV layihədəki virtual aktivlərə nümunədir."
+    ],
+    "Trading volume": [
+      "Ticarət həcmi",
+      "Həcm müəyyən dövr ərzində icra olunmuş əməliyyatları vahid və ya kotirovka dəyəri ilə ölçür. 10 və 15 vahidlik əməliyyatlar 25 vahidlik həcm yaradır; açıq sifarişlər hesablanmır."
+    ],
+    "Candlestick": [
+      "Yapon şamı",
+      "Şam interval ərzində açılış, maksimum, minimum və bağlanış qiymətlərini ümumiləşdirir. O=10, H=14, L=9, C=12 olduqda gövdə 10–12 aralığını əhatə edir, kölgələr 9 və 14-ə çatır."
+    ],
+    "Spread": [
+      "Spred (alış-satış fərqi)",
+      "Spred ən yaxşı satış təklifi ilə ən yaxşı alış təklifi arasındakı fərqdir. Alıcılar 98 təklif edib satıcılar 100 istəyirlərsə, spred 2-dir; bu, dolayı ticarət xərcidir, ayrıca komissiya deyil."
+    ],
+    "Reserved assets": [
+      "Rezerv edilmiş aktivlər",
+      "Açıq sifariş üçün rezerv edilmiş aktivlər təkrar xərclənə bilməz. Balansın 100 vahidindən 30-u rezervdədirsə, icra və ya rezervdən azad edilməyə qədər yalnız 70 vahid əlçatandır."
+    ],
+    "Volatility": [
+      "Volatillik",
+      "Volatillik qiymət dəyişikliklərinin istiqamətini deyil, miqyasını təsvir edir. 100-dən 120-yə, sonra 90-a dəyişən qiymət 100-ə yaxın qalan qiymətdən daha dəyişkəndir."
+    ],
+    "Commission": [
+      "Komissiya",
+      "Komissiya xidmət və ya əməliyyat üçün açıq şəkildə müəyyən edilmiş ödənişdir. 100 məbləğində 2% komissiya 2 edir; faktiki komissiyalar tətbiq olunan qaydalardan asılıdır."
+    ],
+    "Income": [
+      "Gəlir",
+      "Gəlir müəyyən dövr ərzində qazanılmış dəyərdir. 800 maaş və sərbəst işdən 100 qazanc tutulmalardan əvvəl 900 gəlir verir."
+    ],
+    "Expense": [
+      "Xərc",
+      "Xərc ehtiyacı qarşılamaq və ya biznesi idarə etmək üçün çəkilən məsrəfdir. 300 kirayə və 200 qida xərci birlikdə 500 edir."
+    ],
+    "Profit": [
+      "Mənfəət",
+      "Mənfəət müəyyən dövr üzrə gəlirdən müvafiq xərclərin çıxılmasıdır. 500 gəlirdən 350 xərc çıxıldıqda nəzərə alınmamış vergilərdən əvvəl 150 mənfəət qalır."
+    ],
+    "Loss": [
+      "Zərər",
+      "Xərclər gəlirdən çox olduqda və ya aktiv maya dəyərindən aşağı qiymətə satıldıqda zərər yaranır. 100-ə alıb 80-ə satmaq komissiyalardan əvvəl 20 zərər yaradır."
+    ],
+    "Net worth": [
+      "Xalis sərvət",
+      "Xalis sərvət aktivlərdən öhdəliklərin çıxılmasına bərabərdir. 5000 aktiv və 2000 borc olduqda xalis sərvət 3000-dir."
+    ],
+    "Principal": [
+      "Əsas borc məbləği",
+      "Əsas məbləğ faizsiz ilkin və ya ödənilməmiş məbləğdir. 50 faizli 1000 kreditin ilkin əsas məbləği 1000-dir."
+    ],
+    "Compound interest": [
+      "Mürəkkəb faiz",
+      "Kapitalizasiya gəlirliliyi həm əsas məbləğə, həm də yığılmış gəlirə tətbiq edir. İllik sabit 10%-lə 100 əvvəlcə 110, iki ildən sonra isə 121 olur, komissiyalar olmadan."
+    ],
+    "Purchasing power": [
+      "Alıcılıq qabiliyyəti",
+      "Alıcılıq qabiliyyəti müəyyən məbləğlə nəyin alına bildiyini göstərir. Çörək 2-dən 2,5-ə bahalaşırsa, eyni 10 məbləğinə beş əvəzinə dörd çörək almaq olar."
+    ],
+    "Deflation": [
+      "Deflyasiya",
+      "Deflyasiya ümumi qiymət səviyyəsinin davamlı azalmasıdır. Qiymətlərin geniş miqyasda 2% enməsi bir məhsulun endirimindən fərqlidir; borc yükü real ifadədə arta bilər."
+    ],
+    "Emergency fund": [
+      "Fövqəladə hallar fondu",
+      "Fövqəladə hallar fondu gözlənilməz xərclər və ya gəlir itkisi üçün əlçatan yığımdır. 300 xərc tələb edən qəfil təmir likvidliyin əhəmiyyətini göstərir."
+    ],
+    "Debt": [
+      "Borc",
+      "Borc razılaşdırılmış şərtlərlə başqa tərəfə qaytarılmalı alınmış dəyərdir. 1000 krediti hər biri 220 olan beş ödənişlə qaytarmaq əsas məbləğdən əlavə 100 xərc deməkdir."
+    ],
+    "Collateral": [
+      "Girov (təminat)",
+      "Girov öhdəliyi təmin edir və ödəniş baş tutmadıqda müqaviləyə uyğun götürülə və ya satıla bilər. 200 dəyərində aktivlə təmin olunmuş kredit həmin aktivi riskə ata bilər."
+    ],
+    "Exchange rate": [
+      "Valyuta məzənnəsi",
+      "Valyuta məzənnəsi bir valyutanın qiymətini digəri ilə ifadə edir. Bir A üçün 2 B məzənnəsi olduqda 10 A, spred və komissiyalardan əvvəl 20 B-yə çevrilir."
+    ],
+    "Real return": [
+      "Real gəlirlilik",
+      "Real gəlirlilik nominal gəlirliliyi inflyasiyaya görə düzəldir. 10% nominal artım və 5% inflyasiya təxminən 4,76% real gəlirlilik verir: 1,10/1,05−1."
+    ],
+    "ROI": [
+      "İnvestisiyanın gəlirliliyi (ROI)",
+      "ROI xalis qazancı ilkin xərclə müqayisə edir. 100 xərc və 120 xalis daxilolma 20% ROI verir; göstərici özü zaman amilini nəzərə almır."
+    ],
+    "Portfolio": [
+      "Portfel",
+      "Portfel sahib olunan aktivlər toplusudur. 60 və 40 dəyərli aktivlər birlikdə 100 edirsə, ilkin çəkiləri 60% və 40%-dir."
+    ],
+    "Drawdown": [
+      "Pikdən enmə (drawdown)",
+      "Drawdown əvvəlki zirvədən enməni ölçür. 1000-dən 750-yə düşən portfelin enməsi 25%-dir; yenidən 1000-ə qayıtmaq üçün 33,3% artım lazımdır."
+    ],
+    "Position size": [
+      "Mövqenin ölçüsü",
+      "Mövqenin ölçüsü əməliyyatda riskə məruz qalan məbləğdir. 100 vahid 2 qiymətinə alınırsa, nominal ekspozisiya 200-dür; bu, mümkün zərərdən fərqlidir."
+    ],
+    "Risk/reward ratio": [
+      "Risk və gəlir nisbəti",
+      "Bu nisbət planlaşdırılan zərəri mümkün gəlirlə müqayisə edir. 20 mümkün qazanc üçün 10 risk etmək 1:2 nisbətidir; bu, uğurun ehtimalı barədə məlumat vermir."
+    ],
+    "Bid": [
+      "Alış təklifi (bid)",
+      "Bid alıcının təklif etdiyi qiymətdir. Sifarişlər aktivdirsə, 9 və 10 qiymətlərində təkliflərdən ən yaxşı alış təklifi 10-dur."
+    ],
+    "Ask": [
+      "Satış təklifi (ask)",
+      "Ask satıcının tələb etdiyi qiymətdir. 11 və 12 qiymətlərində aktiv təkliflərdən ən yaxşı satış təklifi 11-dir."
+    ],
+    "Market order": [
+      "Bazar sifarişi",
+      "Bazar sifarişi zəmanətli qiymət deyil, mövcud sifarişlərə qarşı dərhal icra edilməyi hədəfləyir. Böyük sifariş bir neçə qiymət səviyyəsində icra oluna bilər."
+    ],
+    "Stop order": [
+      "Stop sifarişi",
+      "Stop sifarişi platformanın qaydalarına uyğun olaraq işə salma qiymətinə çatdıqda aktivləşir. Sürətli eniş zamanı stop-bazar sifarişi 90 həddində aktivləşib 90-dan aşağı qiymətə icra oluna bilər."
+    ],
+    "Stop-limit order": [
+      "Stop-limit sifarişi",
+      "İşə salma həddinə çatanda bazar sifarişi əvəzinə limit sifarişi buraxılır. 90 stop qiyməti və 88 limitli satış sifarişi qiymət 85-ə düşərsə, icra olunmaya bilər."
+    ],
+    "Fill": [
+      "Sifarişin icrası (fill)",
+      "Fill sifarişin icra olunmuş hissəsidir. Əgər 100 vahiddən 30-u ticarət olunubsa, qismən icra dəstəkləndiyi halda sifarişin 30-u icra edilir və 70-i qalır."
+    ],
+    "Maker": [
+      "Likvidlik yaradan iştirakçı (maker)",
+      "Maker sifarişlər kitabına gözləyən sifariş əlavə edir. Ən yaxşı satış qiymətindən aşağı alış limiti çox vaxt dərhal əməliyyat əvəzinə likvidlik əlavə edir."
+    ],
+    "Taker": [
+      "Likvidliyi istifadə edən iştirakçı (taker)",
+      "Taker mövcud sifarişə qarşı ticarət edərək əlçatan likvidlikdən istifadə edir. Mövcud satış sifarişinə uyğun bazar alışı tipik nümunədir."
+    ],
+    "Slippage": [
+      "Qiymət sürüşməsi (slippage)",
+      "Slippage gözlənilən və faktiki icra qiyməti arasındakı fərqdir. 10 gözləyib 10,2 ödəmək hər vahid üçün 0,2 mənfi qiymət sürüşməsi deməkdir."
+    ],
+    "Market depth": [
+      "Bazarın dərinliyi",
+      "Dərinlik müxtəlif qiymət səviyyələrində təklif olunan miqdardır. 10 qiymətində yalnız 5 vahid, 11-də 20 vahid varsa, 10 vahidlik alış ikinci səviyyəyə çata bilər."
+    ],
+    "Spot market": [
+      "Spot bazarı",
+      "Spot bazarında aktivlər platformanın adi hesablaşma qaydalarına uyğun olaraq təhvil üçün alınıb-satılır. Spotda bir kriptovalyuta almaq onun qiymətini izləyən müqaviləni almaqdan fərqlidir."
+    ],
+    "Futures": [
+      "Fyuçers müqavilələri",
+      "Fyuçers müqaviləsi standartlaşdırılmış şərtlərlə gələcək hesablaşma üçün aktivə məruz qalmanı müəyyən edir. Əsas aktivə sahib olmadan dəyər qazana və ya itirə bilər."
+    ],
+    "Perpetual contract": [
+      "Müddətsiz müqavilə (perpetual)",
+      "Müddətsiz törəmə alətin adətən sabit bitmə tarixi olmur. Maliyyələşdirmə ödənişləri və marja qaydaları onun xərcinə təsir edir, mövqelər isə ləğv oluna bilər."
+    ],
+    "Leverage": [
+      "Maliyyə çiyni (leverage)",
+      "Maliyyə çiyni kapitala nisbətən ekspozisiyanı böyüdür. 100 marja və 5× çiyinlə ekspozisiya 500-dür; 10% mənfi hərəkət digər xərclərdən əvvəl 50-yə uyğundur."
+    ],
+    "Margin": [
+      "Marja",
+      "Marja çiyinli ekspozisiyanı dəstəkləmək üçün tələb olunan təminatdır. İlkin və saxlanma tələbləri fərqlənir; saxlanma tələbindən aşağı düşmək mövqenin məcburi bağlanmasına səbəb ola bilər."
+    ],
+    "Liquidation": [
+      "Mövqenin məcburi bağlanması (likvidasiya)",
+      "Likvidasiya təminat qaydaları əsasında məcburi azaldılma və ya bağlanmadır. Çiyinli mövqe sahibinin çıxmaq qərarından əvvəl bağlana bilər; komissiyalar və qiymət boşluqları itkiləri böyüdə bilər."
+    ],
+    "Long position": [
+      "Uzun mövqe (long)",
+      "Uzun mövqe adətən aktivin qiyməti qalxdıqda qazandırır, düşdükdə zərər yaradır. 10-a alıb 12-yə satmaq xərclərdən əvvəl hər vahid üçün 2 qazanc verir."
+    ],
+    "Short position": [
+      "Qısa mövqe (short)",
+      "Qısa mövqe adətən qiymət düşəndə qazandırır, qalxanda zərər yaradır. Borca alınan aktivləri 10-a satıb 8-ə geri almaq xərclərdən əvvəl 2 qazanc verir; itkilər böyük ola bilər."
+    ],
+    "Funding rate": [
+      "Maliyyələşdirmə dərəcəsi (funding rate)",
+      "Maliyyələşdirmə bir çox müddətsiz müqavilə bazarında tərəflər arasında dövri ödənişdir. Dərəcənin işarəsi və hesablanması kimin ödədiyini müəyyən edir; dərəcə dəfələrlə dəyişə bilər."
+    ],
+    "OHLC": [
+      "OHLC",
+      "OHLC açılış, maksimum, minimum və bağlanış qiymətlərini bildirir. 10, 13, 8, 11 dəyərləri dövrü ümumiləşdirir, lakin onun daxilində qiymətlərin ardıcıllığını göstərmir."
+    ],
+    "Timeframe": [
+      "Zaman aralığı (timeframe)",
+      "Zaman aralığı qrafikin bir şamının əhatə etdiyi intervaldır. Dörd 15 dəqiqəlik şam bir saatı əhatə edir, lakin bir saatlıq şam onların daxili dəyişkənliyini gizlədir."
+    ],
+    "Trend": [
+      "Trend (meyl)",
+      "Trend müşahidə olunan dövr ərzində qiymətlərin davamlı istiqamətidir. Daha yüksək zirvələr və daha yüksək diblər yüksəliş trendini təsvir edə bilər, onun davamına zəmanət vermir."
+    ],
+    "Support": [
+      "Dəstək səviyyəsi",
+      "Dəstək alışların əvvəllər enişi yavaşlatdığı sahədir. 90 yaxınlığında bir neçə geri sıçrayış dəstək göstərə bilər, lakin səviyyə qırıla bilər."
+    ],
+    "Resistance": [
+      "Müqavimət səviyyəsi",
+      "Müqavimət satışların əvvəllər yüksəlişi yavaşlatdığı sahədir. 110 yaxınlığından aşağı dönüşlər müqavimət göstərə bilər, gələcək qiymətləri proqnozlaşdırmadan."
+    ],
+    "Moving average (MA)": [
+      "Hərəkətli orta (MA)",
+      "Sadə hərəkətli orta son müşahidələrin sabit sayını hamarlayır. 10, 12, 14 qiymətlərinin üç dövrlük ortası 12-dir; qiymətdən geri qalır."
+    ],
+    "EMA": [
+      "Eksponensial hərəkətli orta (EMA)",
+      "EMA yeni qiymətlərə köhnələrdən daha çox çəki verir. Eyni uzunluqlu sadə ortadan daha sürətli reaksiya verir, lakin yenə də yanıldıcı siqnallar verə bilər."
+    ],
+    "RSI": [
+      "Nisbi güc indeksi (RSI)",
+      "RSI 0–100 şkalasında son artımları və itkiləri müqayisə edən impuls osillyatorudur. 70-dən yuxarı göstərici güclü son artıma işarə edə bilər, avtomatik satış siqnalı deyil."
+    ],
+    "MACD": [
+      "Hərəkətli ortaların yaxınlaşması və uzaqlaşması (MACD)",
+      "MACD adətən daha sürətli EMA-dan daha yavaş EMA-nı çıxarır və nəticəni siqnal xətti ilə müqayisə edir. Trendin impulsunu təsvir edir; xətlərin kəsişməsi zəmanətli proqnoz deyil."
+    ],
+    "Bull market": [
+      "Yüksələn (buğa) bazarı",
+      "Buğa bazarı davamlı bir dövr ərzində geniş miqyasda yüksələn bazardır. Tək bir müsbət gün bunu müəyyənləşdirmək üçün kifayət deyil."
+    ],
+    "Bear market": [
+      "Enən (ayı) bazarı",
+      "Ayı bazarı geniş və davamlı enişdir. Uzunmüddətli enişi dayandırmadan onun daxilində müvəqqəti yüksəlişlər baş verə bilər."
+    ],
+    "Consolidation": [
+      "Konsolidasiya",
+      "Konsolidasiya trendlərdən sonra və ya arasında nisbətən dar qiymət hərəkəti dövrünü təsvir edir. 95-dən 105-ə qədər dəyişən qiymətlər belə intervala nümunə ola bilər."
+    ],
+    "ATH / ATL": [
+      "Tarixi maksimum və minimum (ATH/ATL)",
+      "ATH və ATL müəyyən tarixçə ərzində qeydə alınmış ən yüksək və ən aşağı qiymətlərdir. Onlar platforma və məlumat əhatəsindən asılıdır və aşıla bilər."
+    ],
+    "Blockchain": [
+      "Blokçeyn",
+      "Blokçeyn şəbəkə qaydalarına uyğun yoxlanılan, bir-birinə bağlı bloklarda sıralanmış qeydləri saxlayır. Köhnə qeydi dəyişdirmək adətən şəbəkənin təhlükəsizlik fərziyyələrini aşmağı tələb edir; dəyişməzlik mütləq deyil."
+    ],
+    "Cryptocurrency": [
+      "Kriptovalyuta",
+      "Kriptovalyuta köçürmələrində kriptoqrafik avtorizasiya və şəbəkə reyestrindən istifadə edilən rəqəmsal aktivdir. Bazar dəyəri dəyişə bilər və bank əmanəti ilə eyni deyil."
+    ],
+    "Bitcoin (BTC)": [
+      "Bitcoin (BTC)",
+      "Bitcoin iş sübutundan istifadə edən, öz BTC aktivinə malik bərabərhüquqlu şəbəkədir. Əməliyyatlar onun blokçeynində qeydə alınır; mülkiyyət və qiymət ayrı məsələlərdir."
+    ],
+    "Ethereum (ETH)": [
+      "Ethereum (ETH)",
+      "Ethereum şəbəkə komissiyaları və pay sübutu ilə təhlükəsizlik üçün ETH-dən istifadə edən proqramlaşdırıla bilən blokçeyndir. Tətbiqlər yalnız balansları köçürmək əvəzinə ağıllı müqavilələr icra edə bilər."
+    ],
+    "Coin": [
+      "Şəbəkənin əsas koini (coin)",
+      "Coin adətən blokçeynin öz yerli aktividir, məsələn, Bitcoin-də BTC və ya Ethereum-da ETH. Əsas koinlər şəbəkə komissiyalarını ödəmək üçün işlədilə bilər."
+    ],
+    "Token": [
+      "Token",
+      "Blokçeyn tokeni adətən mövcud şəbəkədə müqavilə və ya protokolla idarə olunan hüquqları və ya balansları təmsil edir. Onun ayrıca blokçeynə və ya bazar dəyərinə malik olması məcburi deyil."
+    ],
+    "Altcoin": [
+      "Altkoin",
+      "Altkoin Bitcoin-dən başqa kriptovalyutalar üçün qeyri-rəsmi termindir və istifadəsi dəyişə bilər. Bu ad təkbaşına keyfiyyət və ya risk barədə heç nə demir."
+    ],
+    "Stablecoin": [
+      "Stabilkoin",
+      "Stabilkoin bir istinad dəyərini, çox vaxt fiat valyutasını izləməyi hədəfləyir. Ehtiyatlar, təminat və ya alqoritmlər qiymət bağlılığını dəstəkləyə bilər, amma token yenə onu itirə bilər."
+    ],
+    "Depeg": [
+      "Qiymət bağlılığının itməsi (depeg)",
+      "Depeg aktivin hədəf qiymətindən uzaqlaşdığı zaman baş verir. Dollara bağlı tokenin 0,85 dollara satılması hədəfdən 15% aşağı kənarlaşmaya nümunədir."
+    ],
+    "Tokenomics": [
+      "Token iqtisadiyyatı (tokenomics)",
+      "Tokenomics token sisteminin təklifini, bölgüsünü, buraxılış qrafiklərini və iqtisadi stimullarını təsvir edir. Böyük həcmdə gözlənilən token açılışı dövriyyədəki təklifi artıra bilər, lakin qiymətin düşməsinə zəmanət vermir."
+    ],
+    "Market capitalization": [
+      "Bazar kapitallaşması",
+      "Bazar kapitallaşması adətən dövriyyədəki təklifin cari qiymətə vurulmasına bərabərdir. Bir milyon vahid 2 qiymətinə 2 milyon edir; bu, yatırılmış və ya çıxarıla bilən nağd pul deyil."
+    ],
+    "Circulating supply": [
+      "Dövriyyədəki təklif",
+      "Dövriyyədəki təklif məlumat təminatçısının üsulu ilə ictimaiyyətə açıq olan vahidləri qiymətləndirir. 1000 token mövcuddursa və 400-ü kilidli kimi çıxılırsa, dövriyyədəki təklif 600 ola bilər."
+    ],
+    "Maximum supply": [
+      "Maksimum təklif",
+      "Maksimum təklif protokol qaydalarına əsaslanan buraxılışın yuxarı həddidir, əgər bu hədd mövcuddursa. 1000-lik hədd bütün 1000 vahidin artıq buraxılması demək deyil."
+    ],
+    "FDV": [
+      "Tam potensial təklif üzrə qiymətləndirmə (FDV)",
+      "FDV daha geniş təklif göstəricisini, çox vaxt maksimum təklifi cari qiymətə vurmaqla dəyəri qiymətləndirir. 1000-lik hədd və 2 qiyməti məlumat təminatçısının tərifindən asılı olaraq 2000 verir."
+    ],
+    "Minting": [
+      "Token buraxılması (minting)",
+      "Minting tokenin və ya protokolun qaydalarına əsasən yeni vahidlər yaradır. 100 yeni token buraxılması, digər dəyişikliklər onu kompensasiya etmədikdə, ümumi təklifi 100 vahid artırır."
+    ],
+    "Token burn": [
+      "Tokenlərin yandırılması",
+      "Yandırma protokol qaydalarına əsasən tokenləri xərclənə bilən təklifdən çıxarır. Başqa heç nə dəyişmədikdə 1000 tokenin 100-nü yandırmaq 900 xərclənə bilən token saxlayır; qiymət mütləq qalxmır."
+    ],
+    "Vesting": [
+      "Mərhələli token açılışı (vesting)",
+      "Vesting bölüşdürülmüş tokenləri şərtlərə və ya qrafikə uyğun əlçatan edir. 120 tokenin 12 bərabər aylıq hissə ilə açılması ayda 10 token verir."
+    ],
+    "Halving": [
+      "Mükafatın yarıya endirilməsi (halving)",
+      "Halving protokolun müəyyən etdiyi buraxılış mükafatını yarıya endirir. Mükafatın 6-dan 3-ə enməsi mövcud balansları deyil, buraxılışın həmin hissəsini azaldır."
+    ],
+    "Hash": [
+      "Heş (hash)",
+      "Heş məlumatdan heş funksiyası ilə hesablanmış sabit uzunluqlu xülasədir. Giriş məlumatında cüzi dəyişiklik adətən xülasəni xeyli dəyişir; heşləmə şifrələmə deyil."
+    ],
+    "Block": [
+      "Blok",
+      "Blok blokçeyn qaydalarına əsasən qeydləri və metaməlumatları qruplaşdırır. Adətən əvvəlki bloka istinad edir; şəbəkələr blokların necə qəbul olunması baxımından fərqlənir."
+    ],
+    "Node": [
+      "Şəbəkə qovşağı (node)",
+      "Qovşaq şəbəkədə iştirak edən proqram və ya cihazdır. Bəzi qovşaqlar qeydləri müstəqil yoxlayır, digərləri yüngül müştərilərə xidmət edir və ya məlumat ötürür."
+    ],
+    "Consensus": [
+      "Konsensus",
+      "Konsensus iştirakçılara reyestrin etibarlı vəziyyəti haqqında razılaşmağa imkan verən qayda və mexanizmləri əhatə edir. Müxtəlif protokollar rəqabət aparan tarixçələri fərqli üsullarla həll edir."
+    ],
+    "Proof of Work (PoW)": [
+      "İş sübutu (PoW)",
+      "PoW rəqabət aparan blok tarixçələrinin təklif edilməsini bahalı etmək üçün hesablama işindən istifadə edir. Bitcoin maynerləri etibarlı heşlər axtarır, qovşaqlar isə nəticələri yoxlayır."
+    ],
+    "Proof of Stake (PoS)": [
+      "Pay sübutu (PoS)",
+      "PoS validatorları seçmək və ya intizamlı saxlamaq üçün bağlanmış pay və protokol stimullarından istifadə edir. Qaydalar dəyişir, vicdansız davranış cərimələrə səbəb ola bilər."
+    ],
+    "Mining": [
+      "Mayninq",
+      "PoW-da mayninq hesablamalarla etibarlı bloklar yaratmaq uğrunda rəqabətdir. Mükafatlar, avadanlıq və enerji xərcləri iqtisadi nəticələri müəyyən edir; mənfəət təmin edilmir."
+    ],
+    "Validator": [
+      "Validator",
+      "Validator konsensus qaydalarına uyğun blokların yoxlanmasında və ya təklif edilməsində iştirak edir. Bir çox PoS sistemlərində aktivləri pay kimi bağlamalı və əlçatanlıq tələblərinə əməl etməlidir."
+    ],
+    "Transaction ID (TxID)": [
+      "Əməliyyat identifikatoru (TxID)",
+      "Əməliyyat identifikatoru şəbəkə əməliyyatını tanıdır və onun vəziyyətini blokçeyn izləyicisində tapmağa kömək edir. Təkcə identifikator icranın uğurlu olduğunu sübut etmir."
+    ],
+    "Confirmation": [
+      "Təsdiqləmə",
+      "Təsdiqləmə şəbəkə qaydalarına uyğun əməliyyatın bloka daxil edilməsini və ya sonrakı blokları göstərir. Daha çox təsdiqləmə çox vaxt geri çevrilmə riskini azaldır, lakin qəbul qaydaları fərqlənir."
+    ],
+    "Finality": [
+      "Yekunlaşma (finality)",
+      "Yekunlaşma şəbəkənin əməliyyatı nə dərəcədə qəti hesablaşmış saydığını təsvir edir. Bəzi protokollar ehtimala əsaslanan yekunlaşma, digərləri isə müəyyən fərziyyələr əsasında açıq yekunlaşdırma təklif edir."
+    ],
+    "Mempool": [
+      "Gözləyən əməliyyatlar hovuzu (mempool)",
+      "Mempool qovşağın bloka daxil edilməyi gözləyən əməliyyatlar toplusudur. Qovşaqların gözləyən əməliyyatlar dəsti fərqli ola bilər və daxil edilmə zəmanətli deyil."
+    ],
+    "Gas": [
+      "Qaz (gas)",
+      "Qaz Ethereum kimi şəbəkələrdə hesablama resurslarının istifadəsini ölçür. İstifadə edilmiş qazı onun effektiv qiymətinə vurmaq komissiyanın bir hissəsini müəyyən edir; mürəkkəb əməliyyatlar çox vaxt daha çox qaz tələb edir."
+    ],
+    "Smart contract": [
+      "Ağıllı müqavilə",
+      "Ağıllı müqavilə müəyyən edilmiş qaydalara əsasən vəziyyəti dəyişdirən, şəbəkənin icra etdiyi koddur. Eskrou müqaviləsi kodlaşdırılmış şərtlər yerinə yetirildikdə vəsaiti azad edə bilər, lakin kod xətaları və səhv giriş məlumatları mümkündür."
+    ],
+    "Layer 1": [
+      "Birinci səviyyə (Layer 1)",
+      "Birinci səviyyə öz konsensusunun əməliyyatların hesablaşmasını təmin etdiyi əsas blokçeyndir. Bitcoin və Ethereum buna nümunədir; onların təhlükəsizliyi və tutumu fərqlənir."
+    ],
+    "Layer 2": [
+      "İkinci səviyyə (Layer 2)",
+      "İkinci səviyyə sistemləri fəaliyyəti əsas icra səviyyəsindən kənarda emal edir və hesablaşma və ya təhlükəsizliyin müəyyən hissələri üçün L1-dən istifadə edir. Quruluşlar vəsait çıxarışı və etibar fərziyyələrinə görə fərqlənir."
+    ],
+    "Fork": [
+      "Şaxələnmə (fork)",
+      "Fork blokçeyn tarixçəsində və ya protokol qaydalarında ayrılmadır. Hard fork uyğunsuz qaydalar yarada bilər; həmişə ayrıca davamlı valyuta yaratmır."
+    ],
+    "Bridge": [
+      "Şəbəkələrarası körpü (bridge)",
+      "Körpü şəbəkələr arasında mesajları və ya aktiv təmsillərini ötürür. Aktivləri bir şəbəkədə kilidləyib digərində onların təmsillərini buraxa bilər; nasazlıqlar itkilərə səbəb ola bilər."
+    ],
+    "Oracle": [
+      "Orakul",
+      "Orakul blokçeyn tətbiqinə xarici qiymət kimi məlumat təqdim edir. Kredit müqaviləsi yanlış qiymət alarsa, qərarları da yanlış ola bilər."
+    ],
+    "DeFi": [
+      "Mərkəzləşdirilməmiş maliyyə (DeFi)",
+      "DeFi blokçeyn protokolları üzərində qurulmuş, çox vaxt birbaşa pulqabılar vasitəsilə daxil olunan maliyyə tətbiqlərinə aiddir. Kod, idarəetmə, likvidlik və orakul riskləri qalır."
+    ],
+    "CEX": [
+      "Mərkəzləşdirilmiş birja (CEX)",
+      "CEX mərkəzi təşkilatın idarə etdiyi və çox vaxt müştəri aktivlərini saxladığı birjadır. Hesab balansları birbaşa blokçeyn aktivləri deyil, daxili qeydlər ola bilər."
+    ],
+    "DEX": [
+      "Mərkəzləşdirilməmiş birja (DEX)",
+      "DEX adətən istifadəçilərin pulqabılarından istifadə etməklə blokçeyn protokolları vasitəsilə mübadilələr icra edir. Bəziləri likvidlik hovuzlarından, digərləri sifarişlər kitabından istifadə edir; ağıllı müqavilə riskləri qalır."
+    ],
+    "AMM": [
+      "Avtomatlaşdırılmış bazar yaradıcısı (AMM)",
+      "AMM birləşdirilmiş aktivlərin mübadilə qiymətlərini müəyyən etmək üçün qaydadan istifadə edir. Geniş yayılmış modeldə x×y=k; bir aktivin alınması nisbəti və bununla da kotirovka qiymətini dəyişir."
+    ],
+    "Liquidity pool": [
+      "Likvidlik hovuzu",
+      "Hovuz protokol mübadilələri və ya digər əməliyyatlar üçün əlçatan aktivləri saxlayır. Onun ölçüsü və aktiv tərkibi kotirovkalara, komissiyalara və təminatçıların riskə məruz qalmasına təsir edir."
+    ],
+    "Liquidity provider (LP)": [
+      "Likvidlik təminatçısı (LP)",
+      "LP bazara və ya hovuza onun qaydalarına əsasən aktiv ayırır. Komissiya gəlirləri toplana bilər, lakin aktiv qiymətlərinin dəyişməsi və müqavilə nasazlıqları itkilərə səbəb ola bilər."
+    ],
+    "Impermanent loss": [
+      "Müvəqqəti itki (impermanent loss)",
+      "Müvəqqəti itki nisbi qiymətlər dəyişdikdən sonra AMM təminatçısının mövqeyini depozit edilmiş aktivləri sadəcə saxlamaqla müqayisə edir. Komissiya gəlirləri onu kompensasiya edə bilər, lakin vəsaitin çıxarılması itki fərqini reallaşdıra bilər."
+    ],
+    "Staking": [
+      "Steykinq (staking)",
+      "Protokol steykinqi şəbəkə konsensusunu dəstəkləmək üçün aktivləri bağlayır və potensial mükafat qazandırır. Kilidləmə müddətləri, cərimələr və qiymət itkiləri mükafatları aşa bilər; birja məhsulları fərqli işləyə bilər."
+    ],
+    "Yield farming": [
+      "Gəlirlilik ferması (yield farming)",
+      "Yield farming komissiya, faiz və ya stimul tokenləri əldə etməyə çalışmaq üçün DeFi mövqelərindən istifadə edir. Göstərilən gəlirlilik tez dəyişə bilər və zəmanətli mənfəət deyil."
+    ],
+    "APR": [
+      "İllik faiz dərəcəsi (APR)",
+      "Sadə nümunədə APR yenidən investisiya fərz etmədən faiz dərəcəsini illik ifadəyə çevirir. İllik 12% sadə faizlə 100 bir ildə komissiyalardan əvvəl 12 qazandırır; kredit məlumatlarında komissiyalar da daxil ola bilər."
+    ],
+    "APY": [
+      "Effektiv illik gəlirlilik (APY)",
+      "APY verilmiş fərziyyələr əsasında kapitalizasiya ilə illik artımı ifadə edir. Yenidən investisiya edilmiş sabit aylıq 1% ildə təxminən 12,68% verir; faktiki nəticələr fərqlənə bilər."
+    ],
+    "TVL": [
+      "Kilidlənmiş ümumi dəyər (TVL)",
+      "TVL protokola yatırılmış aktivlərin cari dəyərini qiymətləndirir. Protokolun TVL-i yalnız token qiymətlərinin artması ilə yüksələ bilər; hesablama üsulları fərqlənir."
+    ],
+    "DAO": [
+      "Mərkəzləşdirilməmiş muxtar təşkilat (DAO)",
+      "DAO qərarları razılaşdırılmış idarəetmə mexanizmləri, çox vaxt müqavilələr və səsvermə vasitəsilə əlaqələndirir. Səsvermə gücü cəmləşmiş ola bilər; mərkəzsizləşmə quruluşdan asılı olaraq fərqlənir."
+    ],
+    "NFT": [
+      "Əvəzolunmaz token (NFT)",
+      "NFT qarşılıqlı əvəz edilə bilən vahidlər deyil, öz identifikatoru ilə fərqlənən tokendir. Sənət əsəri ilə əlaqəli NFT-yə sahib olmaq avtomatik müəlliflik hüququ vermir."
+    ],
+    "Wallet": [
+      "Rəqəmsal pulqabı",
+      "Pulqabı əməliyyatların avtorizasiyası üçün giriş məlumatlarını və ya interfeysləri idarə edir. Aktivlər pulqabı tətbiqinin daxilində fiziki olaraq saxlanmır, reyestrdə qeydə alınır."
+    ],
+    "Public address": [
+      "Açıq ünvan",
+      "Ünvan şəbəkədə təyinatı və ya hesabı müəyyənləşdirir. Bir zəncirlə uyğun ünvan başqa zəncirdə təhlükəsiz olmaya bilər; şəbəkəni və alıcını yoxlayın."
+    ],
+    "Private key": [
+      "Məxfi açar",
+      "Məxfi açar aktivləri və ya hesabları idarə edən imzaları avtorizasiya edir. Onu əldə edən hər kəs nəzarəti ələ keçirə bilər; məxfi açarı dəstək heyəti ilə paylaşmaq və ya naməlum saytlara daxil etmək olmaz."
+    ],
+    "Seed phrase": [
+      "Bərpa ifadəsi (seed phrase)",
+      "Bərpa ifadəsi pulqabının törəmə qaydalarına uyğun onun açarlarını bərpa edə bilər. Ona sahib hər kəs pulqabını bərpa edə bilər; onu heç vaxt mesajlarda, ekran görüntülərində və ya videodərslərdə açıqlamayın."
+    ],
+    "Custodial wallet": [
+      "Saxlayıcının idarə etdiyi pulqabı",
+      "Saxlayıcı istifadəçi adından açarları və ya aktivlərə girişi idarə edir. Hesabın bərpası daha asan ola bilər, lakin giriş təminatçının ödəmə qabiliyyətindən və siyasətindən asılıdır."
+    ],
+    "Self-custody": [
+      "Aktivlərin müstəqil saxlanması (self-custody)",
+      "Müstəqil saxlama istifadəçinin imzalama məlumatlarına özünün nəzarət etməsidir. Bərpa məlumatının itirilməsi və ya zərərli əməliyyatı imzalamaq aktivlərə girişi həmişəlik aradan qaldıra bilər."
+    ],
+    "Hot wallet": [
+      "İsti pulqabı (hot wallet)",
+      "İsti pulqabı imzalama məlumatlarını internetə qoşulmuş mühitdə istifadə edir. Rahat ola bilər, lakin zərərli proqram və fişinq risklərinə məruz qalır."
+    ],
+    "Cold wallet": [
+      "Soyuq pulqabı (cold wallet)",
+      "Soyuq saxlama imzalama məlumatlarını oflayn saxlayır. Bəzi onlayn riskləri azaldır, lakin fiziki itki, pis ehtiyat nüsxələri və zərərli təsdiqlər mümkün olaraq qalır."
+    ],
+    "2FA": [
+      "İki faktorlu autentifikasiya (2FA)",
+      "2FA parol və aparat açarı kimi iki ayrı autentifikasiya faktoru tələb edir. Hesabların qorunmasına kömək edir, lakin oğurlanmış açarla imzalanan əməliyyatı geri qaytara bilməz."
+    ],
+    "Phishing": [
+      "Fişinq",
+      "Fişinq giriş məlumatlarını və ya icazələri oğurlamaq üçün etibarlı xidmət kimi görünür. Bərpa ifadəsini istəyən saxta dəstək mesajı, onun görünüşündən asılı olmayaraq, xəbərdarlıq əlamətidir."
+    ],
+    "Rug pull": [
+      "Layihədən saxta çıxış (rug pull)",
+      "Rug pull operatorların vəd edilmiş dəyəri çıxarması və ya tərk etməsi ilə saxta layihə çıxışıdır. Yaxşı hazırlanmış vebsayt və ya audit bu riski aradan qaldırmır."
+    ],
+    "Pump and dump": [
+      "Süni bahalaşdırma və kütləvi satış (pump and dump)",
+      "Pump-and-dump sxemində insayderlər tələbatdan istifadə edərək satmazdan əvvəl aktivi süni şəkildə təşviq edirlər. Tələbat çökdükdə sonrakı alıcılar zərər çəkə bilərlər; koordinasiyalı manipulyasiya qanunsuz ola bilər."
+    ],
+    "FOMO": [
+      "Fürsəti qaçırmaq qorxusu (FOMO)",
+      "FOMO başqaları qazanc əldə edirmiş kimi göründükdə hərəkət etmək təzyiqidir. Sürətli qiymət artımı gələcək dəyər barədə sübut təqdim etmədən təcili hərəkət hissi yarada bilər."
+    ],
+    "FUD": [
+      "Qorxu, qeyri-müəyyənlik və şübhə (FUD)",
+      "FUD bazar müzakirələrində qorxu, qeyri-müəyyənlik və şübhəni təsvir edir. Mənfi xəbərlər həqiqi və ya yanıltıcı ola bilər; təkcə bu ad onların hansının olduğunu müəyyən etmir."
+    ],
+    "Token approval": [
+      "Token xərcləmək icazəsi (approval)",
+      "İcazə müqaviləyə müəyyən limitə qədər token xərcləmək səlahiyyəti verə bilər. Limitsiz icazə gələcək balansları səlahiyyət almış tərəfin sui-istifadəsinə məruz qoya bilər."
+    ],
+    "Smart-contract audit": [
+      "Ağıllı müqavilə auditi",
+      "Audit müəyyən edilmiş həcmdə kodu qüsurlar və təhlükəsizlik problemləri baxımından yoxlayır. Hətta tamamlanmış audit müqavilənin təhlükəsizliyinə və ya tokenin dəyərinin qorunmasına zəmanət verə bilməz."
+    ],
+    "SunPoints (SP)": [
+      "SunPoints (SP)",
+      "SunPoints daxili virtual təhsil mükafatlarıdır, qanuni ödəniş vasitəsi və ya blokçeyn kriptovalyutası deyil. Təcrübə balansı bank balansı və ya real pula çevrilmə vədi deyil."
+    ],
+    "ELcoin": [
+      "ELcoin",
+      "ELcoin layihənin daxili virtual çevirmə vahididir. Layihə qaydalarına uyğun təhsil aktivləri arasındakı çevirməni göstərir, ictimai ticarət olunan kriptovalyuta deyil."
+    ],
+    "VIP minutes (MV)": [
+      "VIP dəqiqələri (MV)",
+      "MV layihədə virtual VIP vaxt vahidlərini təmsil edir. Məsələn, 60 dəqiqə bir saat vaxtdır, 60 pul vahidi deyil."
+    ],
+    "Virtual market": [
+      "Virtual bazar",
+      "Daxili bazar virtual aktivlər vasitəsilə mübadilə, sifarişlər və qiymətin formalaşmasını göstərir. Real maliyyə məhsulları barədə ümumi dərslər həmin məhsulların burada əlçatan olması demək deyil."
+    ],
+    "Bank deposit": [
+      "Bank əmanəti",
+      "Əmanət razılaşdırılmış şərtlərlə banka yerləşdirilmiş puldur. Müddətli əmanət erkən çıxarışı məhdudlaşdıra bilər; faiz və qorunma müqavilədən və yurisdiksiyadan asılıdır."
+    ],
+    "Current account": [
+      "Cari hesab",
+      "Cari hesab gündəlik ödəniş və daxilolmalar üçün istifadə edilir. Maaş hesaba daxil ola və kirayə ondan ödənə bilər; balansın faiz qazandırması vacib deyil."
+    ],
+    "Credit limit": [
+      "Kredit limiti",
+      "Kredit limiti müqavilədə icazə verilən maksimum borc məbləğidir. Limit 500 və ödənilməmiş kredit 200 olduqda qalan limit, bloklanmış məbləğlər və komissiyalar nəzərə alınmaqla, adətən 300-dür."
+    ],
+    "Grace period": [
+      "Güzəşt müddəti",
+      "Güzəşt müddəti şərtlər yerinə yetirildikdə faizsiz geri ödəməyə imkan verə bilər. Məcburi ödənişin buraxılması faiz yarada bilər; nağd pul çıxarışı istisna edilə bilər."
+    ],
+    "Overdraft": [
+      "Overdraft",
+      "Overdraft razılaşdırılmış limit daxilində hesabın öz balansından artıq xərcləməyə imkan verir. 100 əlçatan olduqda 120 xərcləmək komissiyalardan əvvəl 20 overdraft istifadəsi deməkdir."
+    ],
+    "Mortgage": [
+      "İpoteka krediti",
+      "İpoteka krediti daşınmaz əmlakla təmin olunur. Borcalan ödəniş öhdəliklərini yerinə yetirmədikdə məcburi icra vasitəsilə əmlakı itirə bilər; prosedurlar yerli qanundan asılıdır."
+    ],
+    "Amortization schedule": [
+      "Ödəniş qrafiki",
+      "Ödəniş qrafiki ödənişlərin əsas məbləği və faizi necə ödədiyini göstərir. 30 faiz daxil olan 100 ödəniş komissiyaları nəzərə almadan əsas borcu 70 azaldır."
+    ],
+    "Refinancing": [
+      "Yenidən maliyyələşdirmə",
+      "Yenidən maliyyələşdirmə mövcud borcu yeni maliyyələşdirmə ilə əvəz edir. Aşağı faiz dərəcəsi faizi azalda bilər, lakin daha uzun müddət və ya rəsmiləşdirmə komissiyaları ümumi xərci artıra bilər."
+    ],
+    "Fixed interest rate": [
+      "Sabit faiz dərəcəsi",
+      "Sabit faiz müqavilədə müəyyən edilmiş müddət ərzində dəyişməz qalır. Üç il üçün 6% sabit faizli kredit həmin müddətdə bazar faizlərindəki dəyişiklikləri avtomatik izləmir."
+    ],
+    "Variable interest rate": [
+      "Dəyişkən faiz dərəcəsi",
+      "Dəyişkən faiz istinad göstəricisinə və ya müqavilə qaydasına uyğun düzəldilir. 3% istinad dərəcəsi və 2% marja 5% verir; istinad dərəcəsinin artması ödənişləri artıra bilər."
+    ],
+    "Credit history": [
+      "Kredit tarixçəsi",
+      "Kredit tarixçəsi əvvəlki borc alma və ödəniş məlumatlarını qeydə alır. Vaxtında ödənişlər və gecikmələr kreditorun qaydalarından asılı olaraq onun qiymətləndirməsinə təsir edə bilər."
+    ],
+    "Default": [
+      "Öhdəliyin yerinə yetirilməməsi (defolt)",
+      "Defolt borc öhdəliyini onun şərtlərinə uyğun yerinə yetirməməkdir. İstiqraz üzrə məcburi ödənişin buraxılması defolt sayıla bilər; hüquqi nəticələr fərqlənir."
+    ],
+    "Deposit insurance": [
+      "Əmanətlərin sığortalanması",
+      "Əmanətlərin qorunması sxemləri əhatə olunan bank uğursuz olduqda qanuni həddə qədər uyğun əmanətləri kompensasiya edə bilər. Adətən səhm və ya kriptovalyuta bazarı itkilərini qorumur."
+    ],
+    "KYC": [
+      "Müştərini tanı (KYC)",
+      "KYC prosedurları şəxsiyyəti və bəzən hesabın məqsədini yoxlayır. Tənzimlənən xidmət təminatçısı şəxsiyyət sənədi tələb edə bilər; sənədləri heç vaxt yoxlanılmamış şəxslərə göndərməyin."
+    ],
+    "AML": [
+      "Çirkli pulların yuyulmasına qarşı mübarizə (AML)",
+      "AML qanunsuz vəsaitlərin yuyulmasını aşkar etmək və qarşısını almaq üçün nəzərdə tutulan nəzarət tədbirlərini əhatə edir. Bank tətbiq olunan qaydalara əsasən qeyri-adi köçürmələri yoxlaya və ya mənşəyinin sübutunu tələb edə bilər."
+    ],
+    "GDP": [
+      "Ümumi daxili məhsul (ÜDM)",
+      "ÜDM müəyyən dövrdə iqtisadiyyat daxilində istehsal edilmiş son məhsul və xidmətlərin dəyərini ölçür. O, yaşayış səviyyəsinin hər bir tərəfini deyil, istehsalı ölçür."
+    ],
+    "Nominal GDP": [
+      "Nominal ÜDM",
+      "Nominal ÜDM cari qiymətlərdən istifadə edir. İstehsal dəyişməz qalıb qiymətlər 10% artarsa, nominal ÜDM fiziki istehsal artmadan 10% arta bilər."
+    ],
+    "Real GDP": [
+      "Real ÜDM",
+      "Real ÜDM istehsal göstəricilərini qiymət dəyişikliklərinə uyğun düzəldir. Qiymət təsirləri çıxarıldıqdan sonra istehsal 3% artırsa, real ÜDM artımı təxminən 3%-dir."
+    ],
+    "Consumer price index (CPI)": [
+      "İstehlak qiymətləri indeksi (İQİ/CPI)",
+      "CPI təmsilçi istehlak səbətinin qiymət dəyişikliklərini izləyir. 100-dən 105-ə artım həmin indeksdə 5% artım deməkdir, hər ailənin xərclərində mütləq artım deyil."
+    ],
+    "Producer price index (PPI)": [
+      "İstehsalçı qiymətləri indeksi (PPI)",
+      "PPI statistik metodologiyaya əsasən istehsalçıların aldığı qiymətlərin dəyişməsini ölçür. Artan zavod qiymətləri sonradan istehlak qiymətlərinə təsir edə bilər, lakin ötürülmə avtomatik deyil."
+    ],
+    "Recession": [
+      "Resessiya",
+      "Resessiya müəyyən dövrdə iqtisadi aktivliyin əhəmiyyətli və geniş şəkildə azalmasıdır. İki rüb real ÜDM-in azalması ümumi qısa meyardır, universal rəsmi tərif deyil."
+    ],
+    "Stagflation": [
+      "Staqflyasiya",
+      "Staqflyasiya zəif iqtisadi aktivliyi yüksək inflyasiya ilə birləşdirir. İstehsal durğunlaşdıqda və məşğulluq şərtləri pisləşdikdə belə, qiymətlər yüksələ bilər."
+    ],
+    "Disinflation": [
+      "Dezinflyasiya",
+      "Dezinflyasiya qiymətlər hələ də qalxa bilsə də, inflyasiya dərəcəsinin enməsi deməkdir. İnflyasiyanın 8%-dən 3%-ə düşməsi qiymətlərin enməsi deyil, daha yavaş artmasıdır."
+    ],
+    "Central bank": [
+      "Mərkəzi bank",
+      "Mərkəzi bank siyasət faizləri və hesablaşma infrastrukturu kimi pul funksiyalarını idarə edir. Mandatına qiymət sabitliyi daxil ola bilər; o, adi pərakəndə bank deyil."
+    ],
+    "Policy rate": [
+      "Pul siyasəti faiz dərəcəsi",
+      "Siyasət dərəcəsi mərkəzi bankın faiz alətidir. Onun artırılması maliyyələşdirmə şərtlərini sərtləşdirə bilər, lakin pərakəndə kredit faizlərinin eyni ölçüdə dəyişməsi vacib deyil."
+    ],
+    "Monetary policy": [
+      "Pul siyasəti",
+      "Pul siyasəti maliyyələşdirmə şərtlərinə və iqtisadiyyata təsir etmək üçün mərkəzi bankın alətlərindən istifadə edir. Faiz dəyişiklikləri borcalmaya, tələbat və inflyasiyaya gecikmə ilə təsir edə bilər."
+    ],
+    "Fiscal policy": [
+      "Fiskal siyasət",
+      "Fiskal siyasət dövlət xərcləri və vergitutma ilə bağlıdır. Dövlət investisiyalarının artırılması tələbatı dəyişdirə bilər; maliyyələşdirmə və uzunmüddətli təsirlər də vacibdir."
+    ],
+    "Budget deficit": [
+      "Büdcə kəsiri",
+      "Dövlət büdcəsinin kəsiri müəyyən dövrdə xərclər gəlirlərdən çox olduqda yaranır. 120 xərclə 100 gəlir 20 kəsir yaradır; bu, ümumi borcdan fərqlidir."
+    ],
+    "Public debt": [
+      "Dövlət borcu",
+      "Dövlət borcu göstərilən tərifə əsasən hökumət qurumlarının ödənilməmiş borcudur. Bu, öhdəliklər ehtiyatıdır, büdcə kəsiri isə zaman ərzində axındır."
+    ],
+    "Quantitative easing (QE)": [
+      "Kəmiyyət yumşaldılması (QE)",
+      "QE ümumiyyətlə maliyyə şərtlərini yumşaltmaq üçün mərkəzi bankın aktiv alışlarını əhatə edir. Alışlar daha uzunmüddətli gəlirliliyi azalda bilər, lakin iqtisadi təsiri fərqlənir."
+    ],
+    "Currency depreciation": [
+      "Valyutanın dəyər itirməsi",
+      "Dəyər itirmə bir valyutanın digəri ilə müqayisədə mübadilə dəyərinin azalmasıdır. Bir A əvvəlki 1 B əvəzinə 0,8 B alırsa, A valyutası B qarşısında 20% dəyər itirib."
+    ],
+    "Trade balance": [
+      "Ticarət balansı",
+      "Ticarət balansı müəyyən edilmiş göstəriciyə əsasən ixracdan idxalın çıxılmasıdır. 80 ixrac və 100 idxal 20 kəsir yaradır."
+    ],
+    "Stock": [
+      "Səhm",
+      "Səhm şirkətdə mülkiyyət payını təmsil edir. Sahibinə səhmin şərtlərinə əsasən dividend və ya səsvermə hüququ verilə bilər, lakin qiymət və ödənişlər qeyri-müəyyəndir."
+    ],
+    "Bond": [
+      "İstiqraz",
+      "İstiqraz müəyyən ödəniş şərtləri olan borc qiymətli kağızıdır. Nominal dəyəri 1000, illik ödənişi 5% olan istiqraz şərtlərinə uyğun ildə 50 vəd edir, emitentin defolt riski şərti ilə."
+    ],
+    "Coupon": [
+      "Kupon",
+      "Kupon istiqrazın şərtlərində müəyyən edilmiş faiz ödənişidir. Nominal dəyəri 1000 olan istiqrazın 4% sabit illik kuponu cari bazar qiymətindən asılı olmayaraq ildə 40-dır."
+    ],
+    "Maturity": [
+      "Ödəniş müddəti (maturity)",
+      "Ödəniş müddəti borc alətinin planlaşdırılmış bitmə tarixidir. Beş illik istiqrazın əsas məbləği adətən həmin tarixdə ödənilməlidir, şərtlər və ya defolt nəticəni dəyişmədikdə."
+    ],
+    "Face value": [
+      "Nominal dəyər",
+      "Nominal dəyər borc qiymətli kağızının göstərilən əsas məbləğidir. Nominal dəyəri 100 olan istiqraz 95 və ya 105-ə satıla bilər, müqavilə üzrə əsas məbləğ 100 qalır."
+    ],
+    "Yield to maturity (YTM)": [
+      "Ödəniş müddətinədək gəlirlilik (YTM)",
+      "YTM istiqrazın qiymətini gələcək vəd edilmiş qalan pul axınlarına bərabərləşdirən diskont dərəcəsidir. Bu, fərziyyələrə əsaslanan qiymətləndirmədir, zəmanətli reallaşdırılmış gəlirlilik deyil."
+    ],
+    "Modified duration": [
+      "Modifikasiya edilmiş dürasiya",
+      "Modifikasiya edilmiş dürasiya istiqraz qiymətinin gəlirliliyə həssaslığını qiymətləndirir. Dürasiya 4 olduqda, digər şərtlər eyni qalarsa, gəlirliliyin bir faiz bəndi artması qiymətin təxminən 4% enməsi deməkdir."
+    ],
+    "Dividend": [
+      "Dividend",
+      "Dividend şirkətin qaydalarına uyğun elan edildikdə səhmdarlara dəyər bölüşdürür. 10 səhmə hər səhm üçün 2 dividend vergilərdən əvvəl 20 verir; gələcək ödənişlər dəyişə bilər."
+    ],
+    "Dividend yield": [
+      "Dividend gəlirliliyi",
+      "Dividend gəlirliliyi səhm üzrə illik dividendləri cari səhm qiyməti ilə müqayisə edir. 60 qiymətinə 3 dividend 5% deməkdir; yüksək gəlirlilik enən qiymətləri əks etdirə bilər."
+    ],
+    "ETF": [
+      "Birjada ticarət olunan fond (ETF)",
+      "ETF aktivləri birləşdirir və payları birjada ticarət olunur. Fond indeksi izləyə və ya fəal strategiyadan istifadə edə bilər; komissiyalar, bazar qiymətləri və əsas risklər fərqlidir."
+    ],
+    "Mutual fund": [
+      "Qarşılıqlı investisiya fondu",
+      "Qarşılıqlı fond investorların pulunu fond qaydalarına uyğun idarə olunan portfeldə birləşdirir. İnvestorlar hər bir əsas qiymətli kağıza birbaşa sahib deyil, fondun paylarına sahibdirlər."
+    ],
+    "Index fund": [
+      "İndeks fondu",
+      "İndeks fondu müqayisəli indeksin nəticələrini xərclərdən əvvəl təkrarlamağa çalışır. İzləmə xətaları və komissiyalar nəticənin müqayisəli göstəricidən fərqlənməsinə səbəb ola bilər."
+    ],
+    "Expense ratio": [
+      "Xərclər nisbəti",
+      "Xərclər nisbəti fondun illik əməliyyat xərclərini aktivlərlə əlaqələndirir. 0,5% nisbət digər xərclərdən əlavə hər 1000 orta aktiv üçün ildə təxminən 5-ə uyğundur."
+    ],
+    "NAV": [
+      "Xalis aktiv dəyəri (NAV)",
+      "Fondun hər paya düşən NAV-ı aktivlərdən öhdəliklərin çıxılıb dövriyyədəki payların sayına bölünməsi ilə hesablanır. 1000 xalis aktivin 100 paya bölünməsi 10 NAV verir."
+    ],
+    "IPO": [
+      "İlkin açıq səhm təklifi (IPO)",
+      "IPO şirkətin səhmlərinin ilk ictimai təklifidir. Təklif qiyməti ticarət başladıqdan sonra bazar qiymətini təmin etmir."
+    ],
+    "Stock split": [
+      "Səhmlərin bölünməsi (stock split)",
+      "Bölünmə səhmlərin sayını dəyişdirir və istinad qiymətini mütənasib tənzimləyir. 2:1 nisbətində bölünmədə 100 qiymətli 10 səhm bazar hərəkətlərindən əvvəl təxminən 50 qiymətli 20 səhmə çevrilir."
+    ],
+    "Share buyback": [
+      "Səhmlərin geri alınması",
+      "Şirkət öz səhmlərini geri aldıqda geri alış baş verir. Dövriyyədəki səhmlərin sayı azala bilər, lakin səhmdar dəyərinə təsir qiymət və maliyyələşdirmədən asılıdır."
+    ],
+    "Commodity": [
+      "Xammal (commodity)",
+      "Xammal buğda və ya mis kimi geniş standartlaşdırılmış fiziki məhsuldur. Qiymətlər təklif, tələb, ehtiyatlar və çatdırılma şərtlərindən asılıdır."
+    ],
+    "REIT": [
+      "Daşınmaz əmlak investisiya şirkəti (REIT)",
+      "REIT yurisdiksiyanın qaydalarına uyğun daşınmaz əmlaka və ya əlaqəli maliyyələşdirməyə investisiya edən qurumdur. Fiziki əmlaka sahib olsa belə, səhmlərinin qiymətləri dəyişə bilər."
+    ],
+    "Option": [
+      "Opsion",
+      "Opsion alıcısına müəyyən şərtlərlə əməliyyat aparmaq üçün müqavilə hüququ verir, öhdəlik deyil. Alıcı mükafat ödəyir; satıcılar böyük itkilərə məruz qala bilər."
+    ],
+    "Call option": [
+      "Alış opsionu (call)",
+      "Call müqavilə şərtləri daxilində əsas aktivi müəyyən edilmiş icra qiymətinə almaq hüququ verir. İcra qiyməti 100 və müddətin sonunda əsas qiymət 120-dirsə, mükafatdan əvvəl daxili dəyər 20-dir."
+    ],
+    "Put option": [
+      "Satış opsionu (put)",
+      "Put əsas aktivi müəyyən icra qiymətinə satmaq hüququ verir. İcra qiyməti 100 və müddətin sonunda əsas qiymət 80 olduqda mükafatdan əvvəl daxili dəyər 20-dir."
+    ],
+    "Strike price": [
+      "İcra qiyməti (strike)",
+      "Strike opsionun icrasında və ya hesablaşmanın hesablanmasında istifadə edilən müqavilə qiymətidir. Opsionun özü üçün ödənilmiş mükafatdan fərqlidir."
+    ],
+    "Balance sheet": [
+      "Mühasibat balansı",
+      "Balans müəyyən vaxtda aktivləri, öhdəlikləri və öz kapitalını göstərir. Aktivlər 100 və öhdəliklər 60 olduqda öz kapitalı 40 deməkdir."
+    ],
+    "Income statement": [
+      "Mənfəət və zərər hesabatı",
+      "Bu hesabat müəyyən dövr ərzində tanınmış gəlir və xərcləri ümumiləşdirir. 300 gəlirdən tanınmış 250 xərc çıxıldıqda mənfəət 50 olur."
+    ],
+    "Revenue": [
+      "Əsas fəaliyyətdən gəlir",
+      "Gəlir əlaqəli xərclərdən əvvəl adi fəaliyyətlərdən əldə edilən qazancdır. On malı hər biri 20-yə satmaq 200 gəlir yaradır, 200 mənfəət deyil."
+    ],
+    "Cost of goods sold (COGS)": [
+      "Satılmış malların maya dəyəri (COGS)",
+      "COGS faktiki satılmış malların tanınan maya dəyəridir. Maya dəyəri 12 olan məhsul 20-yə satılırsa, digər biznes xərclərindən əvvəl COGS 12-dir."
+    ],
+    "Gross margin": [
+      "Ümumi mənfəət marjası",
+      "Ümumi marja ümumi mənfəətin gəlirdəki payıdır. Gəlir 100, COGS 60 olduqda ümumi marja 40%-dir; digər xərclər hələ də ödənilməlidir."
+    ],
+    "Net margin": [
+      "Xalis mənfəət marjası",
+      "Xalis marja xalis mənfəəti gəlirlə müqayisə edir. Gəlir 100 və xalis mənfəət 15 olduqda xalis nəticəyə daxil edilən xərclərdən sonra marja 15%-dir."
+    ],
+    "EBITDA": [
+      "EBITDA",
+      "EBITDA müəyyən edilmiş hesablamaya əsasən faizlər, vergilər, köhnəlmə və amortizasiyadan əvvəl qazancı ölçür. Bu, sərbəst pul axını deyil və böyük kapital xərclərini nəzərə almaya bilər."
+    ],
+    "CAPEX": [
+      "Kapital xərcləri (CAPEX)",
+      "CAPEX uzunmüddətli aktivləri almaq və ya təkmilləşdirmək üçün çəkilən xərclərdir. 1000-ə avadanlıq almaq nağd pulu indi istifadə edir, mühasibat xərci isə illər ərzində bölüşdürülə bilər."
+    ],
+    "OPEX": [
+      "Əməliyyat xərcləri (OPEX)",
+      "OPEX kirayə və maaş kimi təkrarlanan əməliyyat xərclərini əhatə edir. Avadanlıq alışından fərqli olaraq, aylıq 200 kirayə ümumiyyətlə əməliyyat xərcidir."
+    ],
+    "Depreciation expense": [
+      "Amortizasiya xərci",
+      "Amortizasiya aktivin amortizasiya olunan dəyərini faydalı istifadə müddəti ərzində bölüşdürür. Qiyməti 1000, qalıq dəyəri sıfır və istifadə müddəti beş il olan avadanlığın düzxətli amortizasiya xərci ildə 200-dür."
+    ],
+    "Working capital": [
+      "Dövriyyə kapitalı",
+      "Xalis dövriyyə kapitalı dövriyyə aktivlərindən qısamüddətli öhdəliklərin çıxılmasıdır. 500 dövriyyə aktivi və 300 qısamüddətli öhdəlik 200 verir; bu, nağd pulla eyni deyil."
+    ],
+    "Break-even point": [
+      "Zərərsizlik nöqtəsi",
+      "Zərərsizlik satış gəlirlərinin xərcləri ödədiyi səviyyədir. Sabit xərclər 100 və hər vahidin töhfəsi 5 olduqda sadə modeldə zərərsizlik üçün 20 vahid satış lazımdır."
+    ],
+    "Accounts receivable": [
+      "Debitor borcları",
+      "Debitor borcu müştərilərin və ya digər tərəflərin biznesə borclu olduğu məbləğlərdir. 100 məbləğində hesab-fakturası verilmiş, lakin ödənilməmiş satış alacaq yaradır, alınmış nağd pul deyil."
+    ],
+    "Accounts payable": [
+      "Kreditor borcları",
+      "Kreditor borcu biznesin təchizatçılara və ya digər tərəflərə borclu olduğu məbləğlərdir. Təchizatçının 80 məbləğində ödənilməmiş hesab-fakturası hesablaşmayadək öhdəlikdir."
+    ],
+    "Free cash flow": [
+      "Sərbəst pul axını",
+      "Sərbəst pul axınının geniş yayılmış hesablaması əməliyyat pul axınından kapital xərclərini çıxır. 200 əməliyyat pul axını minus 70 CAPEX həmin tərif üzrə 130 verir."
+    ],
+    "Correlation": [
+      "Korrelyasiya",
+      "Korrelyasiya −1-dən +1-ə şkalada xətti birgə hərəkəti ölçür. +1-ə yaxın dəyər nümunədə oxşar hərəkətləri göstərir, səbəb əlaqəsini və ya gələcək davranışın qəti olmasını deyil."
+    ],
+    "Sharpe ratio": [
+      "Şarp əmsalı",
+      "Şarp əmsalı müqayisə edilə bilən dövrlər üzrə orta əlavə gəlirliliyi onun standart sapması ilə müqayisə edir. Uyğun illik rəqəmlərlə 6% əlavə gəlirlilik və 12% volatillik 0,5 verir."
+    ],
+    "Beta": [
+      "Beta əmsalı",
+      "Beta aktivin gəlirliliyinin müqayisəli göstəricinin gəlirliliyinə həssaslığını qiymətləndirir. 1,2 beta uyğunlaşdırılmış modeldə daha güclü orta birgə hərəkətə işarə edir, zəmanətli qiymət reaksiyasına deyil."
+    ],
+    "Rebalancing": [
+      "Portfelin yenidən balanslaşdırılması",
+      "Yenidən balanslaşdırma aktiv çəkilərini seçilmiş bölgüyə uyğun düzəldir. 50/50 portfel 60/40 olarsa, əməliyyatlar və ya yeni töhfələr çəkiləri bərpa edə bilər, mümkün xərclər və vergilərlə."
+    ],
+    "Hedging": [
+      "Riskin hedcinqi (hedging)",
+      "Hedcinq müəyyən edilmiş riski azaltmaq üçün başqa mövqe və ya müqavilədən istifadə edir. Xarici valyutada öhdəlikləri olan şirkət gələcək məzənnəni sabitləyə bilər; hedcinqin də xərcləri və məhdudiyyətləri var."
+    ],
+    "Counterparty risk": [
+      "Qarşı tərəf riski",
+      "Qarşı tərəf riski digər tərəfin öhdəliklərini yerinə yetirməməsi ehtimalıdır. Ödəməli tərəf ödəyə bilmirsə, mənfəətli müqavilə belə zərərə səbəb ola bilər."
+    ],
+    "Opportunity cost": [
+      "Alternativ imkanın dəyəri",
+      "Alternativ imkanın dəyəri imtina edilmiş ən yaxşı alternativin dəyəridir. Bir boş saatı bir işə sərf etmək həmin saatın başqa ən yaxşı istifadəsinin faydasından imtina etməkdir."
+    ],
+    "Dollar-cost averaging (DCA)": [
+      "Sabit məbləğlə dövri alış (DCA)",
+      "DCA müəyyən fasilələrlə bərabər pul məbləğlərinə alış deməkdir. 10 və 20 qiymətlərində hər dəfə 100 xərcləmək orta maya dəyəri 13,33 olan ümumilikdə 15 vahid alır; bu üsul itkiləri aradan qaldırmır."
+    ],
+    "Arbitrage": [
+      "Arbitraj",
+      "Arbitraj ekvivalent ekspozisiyaların uyğunsuz qiymətlərindən qazanc əldə etməyi hədəfləyir. 2 qiymət fərqi komissiyalar, köçürmə gecikmələri və icra riskindən sonra yox ola bilər."
+    ],
+    "Settlement": [
+      "Hesablaşma (settlement)",
+      "Hesablaşma əməliyyatdan sonra aktivlər və ödənişin mübadiləsinin başa çatmasıdır. İcra edilmiş əməliyyat bazar qaydalarından asılı olaraq yekun təhvildən əvvəl baş verə bilər."
+    ],
+    "Time in force": [
+      "Sifarişin qüvvədə qalma müddəti",
+      "Qüvvədə qalma müddəti sifarişin nə vaxt bitdiyini və ya ləğv edildiyini müəyyən edir. Günlük sifariş icra olunmazsa, adətən platformanın sessiyasının sonunda vaxtı bitir."
+    ],
+    "Open interest": [
+      "Açıq müqavilələrin sayı (open interest)",
+      "Open interest gün ərzində bütün əməliyyatları deyil, açıq törəmə müqavilələri sayır. Yeni uyğunlaşdırılmış müqavilənin açılması onu bir vahid artırır; bağlanması bir vahid azaldır."
+    ],
+    "VWAP": [
+      "Həcm üzrə çəkili orta qiymət (VWAP)",
+      "VWAP müəyyən dövrdə icra edilmiş qiymətləri həcm üzrə çəkiləndirir. 5 qiymətində on vahid və 8 qiymətində iyirmi vahid (50+160)/30 = 7 verir, 6,5 sadə ortasını deyil."
+    ],
+    "Bollinger Bands": [
+      "Bollinger zolaqları",
+      "Bu zolaqlar standart sapmadan istifadə etməklə hərəkətli orta ətrafında yuxarı və aşağı sərhədlər qoyur. Daha geniş zolaqlar daha böyük son səpələnməni göstərir; zolağa toxunmaq zəmanətli dönüş deyil."
+    ],
+    "Average true range (ATR)": [
+      "Orta həqiqi diapazon (ATR)",
+      "ATR əvvəlki bağlanışdan olan boşluqları da əhatə edən həqiqi diapazonları hamarlayır. Daha yüksək ATR daha geniş son qiymət diapazonlarını göstərir, gələcək hərəkətin istiqamətini deyil."
+    ],
+    "Price gap": [
+      "Qiymət boşluğu (gap)",
+      "Gap müşahidə olunan məlumatlarda aralıq qiymətlərdə əməliyyat olmadan ardıcıl ticarət diapazonları arasındakı sıçrayışdır. Əvvəlki maksimum 100 və sonrakı minimum 105 yuxarı istiqamətli boşluğu göstərir."
+    ],
+    "Breakout": [
+      "Səviyyənin qırılması (breakout)",
+      "Breakout qiymətin əvvəl müşahidə olunmuş diapazon və ya səviyyədən kənara çıxmasını təsvir edir. 100 müqavimətindən yuxarı hərəkət qırılma sayıla bilər, lakin qiymət yenidən onun altına düşə bilər."
+    ],
+    "Airdrop": [
+      "Pulsuz token bölgüsü (airdrop)",
+      "Airdrop tokenləri layihə qaydalarına uyğun uyğun ünvanlara və ya istifadəçilərə paylayır. Almaq üçün şərtlər ola bilər; istənilmədən göndərilən alma keçidləri fırıldaqçılıq ola bilər."
+    ],
+    "Token unlock": [
+      "Token kilidinin açılması",
+      "Kilidin açılması əvvəl məhdudlaşdırılmış tokenləri istifadə və ya köçürmə üçün azad edir. 100 vahidin kilidini açmaq mütləq yeni vahidlərin buraxılması və ya hamısının satılması demək deyil."
+    ],
+    "Wrapped token": [
+      "Bükülmüş token (wrapped token)",
+      "Wrapped token körpü, saxlayıcı və ya protokol razılaşması çərçivəsində başqa aktivi təmsil edir. Onun dəyəri mexanizmdən və geri alınma və ya təminatın qorunması imkanından asılıdır."
+    ],
+    "Governance token": [
+      "İdarəetmə tokeni",
+      "İdarəetmə tokeni protokolda səsvermə və ya təklif hüquqları verə bilər. Tokenin kapital, gəlir hüquqları və ya səslər cəmləşibsə, mühüm nəzarət hüququ verməsi vacib deyil."
+    ],
+    "CBDC": [
+      "Mərkəzi bankın rəqəmsal valyutası (CBDC)",
+      "CBDC mərkəzi bank öhdəliyi kimi buraxılan rəqəmsal puldur. İctimai blokçeyndən istifadə etməsi məcburi deyil və özəl qaydada buraxılmış stabilkoinlərdən fərqlənir."
+    ],
+    "Nonce": [
+      "Nonce",
+      "Ethereum-da hesabın nonce-i çıxan əməliyyatları ardıcıl sayır və onların təkrar icrasının qarşısını almağa kömək edir. Mayninqdə nonce-in fərqli rolu var: etibarlı heş axtararkən dəyişdirilən dəyərdir."
+    ],
+    "UTXO": [
+      "Xərclənməmiş əməliyyat çıxışı (UTXO)",
+      "UTXO sonrakı əməliyyatda giriş kimi istifadə edilən, xərclənməmiş əməliyyat çıxışıdır. 10 vahidlik çıxışı xərcləmək komissiyanı çıxmaqla alıcı üçün çıxış və qalıq yarada bilər."
+    ],
+    "Rollup": [
+      "Əməliyyatların birləşdirilməsi (rollup)",
+      "Rollup əməliyyatları L1-dən kənarda icra edir və ya birləşdirir, məlumatları və ya kriptoqrafik öhdəlikləri öz quruluşuna uyğun yayımlayır. Yoxlama və çıxarış qaydaları rollup növündən asılıdır."
+    ],
+    "Zero-knowledge proof": [
+      "Sıfır bilik sübutu (zero-knowledge proof)",
+      "Sıfır bilik sübutu ifadənin nəzərdə tutduğundan artıq gizli şahid məlumatını açıqlamadan ifadəni sübut edə bilər. Məsələn, sübut sirri açıqlamadan onu bilməyi təsdiqləyə bilər."
+    ],
+    "Slashing": [
+      "Steykdən cərimə tutulması (slashing)",
+      "Slashing protokol qaydalarına əsasən müəyyən validator pozuntularını bağlanmış payı azaltmaqla cəzalandırır. Hər fəaliyyətsizlik slashing yaratmır; dəqiq cərimələr şəbəkəyə görə fərqlənir."
+    ],
+    "Block explorer": [
+      "Blokçeyn izləyicisi (block explorer)",
+      "Blokçeyn izləyicisi ictimai reyestrin indeksləşdirilmiş məlumatını göstərir. Əməliyyat identifikatoru ilə statusu yoxlamaq olar, lakin izləyici özü konsensus orqanı deyil."
+    ],
+    "Overcollateralization": [
+      "Artıq təminatlandırma",
+      "Artıq təminatlandırma girov dəyərinin borcdan çox olmasıdır. 100 borcu təmin edən 150 girov 150% təminat nisbəti verir; qiymətlərin düşməsi yenə məcburi bağlanmaya səbəb ola bilər."
+    ],
+    "Loan-to-value (LTV)": [
+      "Kreditin təminat dəyərinə nisbəti (LTV)",
+      "LTV ödənilməmiş borcu təminatın dəyərinə bölür. 100 təminata qarşı 60 borc 60% verir; təminat 80-ə düşərsə, LTV 75%-ə yüksəlir."
+    ],
+    "Flash loan": [
+      "Fleş kredit (flash loan)",
+      "Fleş kredit eyni atomik əməliyyatda qaytarılmalı olan protokol kreditidir, əks halda əməliyyat qaydalarına uyğun geri çevrilir. Bu, adi uzunmüddətli kredit deyil."
+    ],
+    "Liquid staking": [
+      "Likvid steykinq",
+      "Likvid steykinq adətən steykdəki aktivlərə bağlı tələbi təmsil edən köçürülə bilən token təqdim edir. Bu, əlavə müqavilə, geri alınma və qiymət riskləri yaradır."
+    ],
+    "Multisig": [
+      "Çoximzalı sistem (multisig)",
+      "Çoximzalı sistem əməliyyatların avtorizasiyası üçün müəyyən sayda təsdiq tələb edir. 3-dən 2 siyasəti üç səlahiyyətli imzalayıcıdan ikisini tələb edir; həddən artıq çox açarın itirilməsi girişi bağlaya bilər."
+    ],
+    "Proof of reserves": [
+      "Ehtiyatların sübutu",
+      "Ehtiyatların sübutu müəyyən anda müəyyən aktivlərin mövcudluğunu təsdiq edə bilər. Öhdəliklər və nəzarət haqqında etibarlı məlumat olmadan o, təkbaşına ödəmə qabiliyyətini sübut etmir."
+    ],
+    "Ponzi scheme": [
+      "Ponzi sxemi",
+      "Ponzi sxemi güya gəlirliliyi real dayanıqlı qazancdan deyil, yeni iştirakçıların pulundan ödəyir. Daxil olan vəsait vəd olunmuş ödənişləri ödəyə bilməyəndə sxem dağılır."
+    ],
+    "Wash trading": [
+      "Saxta ticarət (wash trading)",
+      "Wash trading benefisiar mülkiyyətin həqiqi dəyişməsi olmadan yanıltıcı ticarət fəaliyyəti yaradır. Göstərilən böyük həcm real tələbi şişirdə bilər; bu davranış bazar qaydalarını poza bilər."
+    ],
+    "Earnings per share (EPS)": [
+      "Səhm üzrə mənfəət (EPS)",
+      "EPS adi səhmdarlara aid mənfəəti səhmlərin çəkili orta sayı ilə əlaqələndirir. 100 səhm üzrə 200 mənfəət əsas EPS 2 verir."
+    ],
+    "Price-to-earnings (P/E)": [
+      "Qiymət/mənfəət nisbəti (P/E)",
+      "P/E səhmin qiymətini səhm üzrə mənfəətə bölür. 60 qiyməti və 3 illik EPS 20 deməkdir; bu, zəmanətli geri alma müddəti deyil."
+    ],
+    "Price-to-book (P/B)": [
+      "Qiymət/balans dəyəri nisbəti (P/B)",
+      "P/B kapitalın bazar dəyərini balans üzrə öz kapitalı ilə müqayisə edir. 200 bazar dəyəri və 100 balans kapitalı 2 verir; mühasibat dəyərləri iqtisadi dəyərlərdən fərqlənə bilər."
+    ],
+    "Price-to-sales (P/S)": [
+      "Qiymət/satış gəlirləri nisbəti (P/S)",
+      "P/S bazar kapitallaşmasını illik gəlirə bölür. 300 dəyəri və 150 gəlir 2 verir; satışlar təkbaşına mənfəətliliyi göstərmir."
+    ],
+    "Enterprise value (EV)": [
+      "Müəssisənin dəyəri (EV)",
+      "Sadələşdirilmiş EV bazar üzrə öz kapitalı ilə borcu toplamaq və nağd pulu çıxmaqla hesablanır. Kapital 500, borc 100 və nağd pul 50 olduqda EV 550-dir; daha tam təriflər başqa tələbləri də əhatə edir."
+    ],
+    "EV/EBITDA": [
+      "EV/EBITDA",
+      "Bu multiplikator müəssisənin dəyərini EBITDA ilə müqayisə edir. EV 600 və EBITDA 100 olduqda nisbət 6-dır; kapital xərclərində və borcdakı fərqlər hələ də vacibdir."
+    ],
+    "Return on equity (ROE)": [
+      "Öz kapitalının gəlirliliyi (ROE)",
+      "ROE xalis mənfəəti orta öz kapitalı ilə müqayisə edir. 100 orta kapital üzrə 20 mənfəət 20% verir; borcalma bu nisbətə təsir edə bilər."
+    ],
+    "Return on assets (ROA)": [
+      "Aktivlərin gəlirliliyi (ROA)",
+      "ROA-nın geniş yayılmış hesablanması xalis mənfəəti orta aktivlərə bölür. 200 aktiv üzrə 10 mənfəət 5% verir; hesablama prinsipləri müxtəlif ola bilər."
+    ],
+    "Current ratio": [
+      "Cari likvidlik əmsalı",
+      "Dövriyyə aktivlərinin qısamüddətli öhdəliklərə bölünməsi balansın qısamüddətli təminatını ölçür. 150 aktiv və 100 öhdəlik 1,5 verir, lakin hesabların vaxtında ödənilə biləcəyini sübut etmir."
+    ],
+    "Quick ratio": [
+      "Sürətli likvidlik əmsalı",
+      "Sürətli likvidlik əmsalı asanlıqla pula çevrilə bilən cari aktivləri qısamüddətli öhdəliklərlə müqayisə edir və adətən mal ehtiyatlarını istisna edir. 80 sürətli aktiv və 100 öhdəlik 0,8 verir."
+    ],
+    "Debt-to-equity": [
+      "Borcun öz kapitalına nisbəti",
+      "Bu nisbət müəyyən edilmiş borcu öz kapitalına bölür. 75 borc və 50 öz kapitalı 1,5 verir; borcun tərifləri fərqlənir və mənfi kapital şərhi çətinləşdirir."
+    ],
+    "Interest coverage": [
+      "Faiz xərclərinin örtülmə əmsalı",
+      "Geniş yayılmış təminat göstəricisi faiz və vergidən əvvəl əməliyyat mənfəətini faiz xərcinə bölür. EBIT 80 və faiz xərci 20 olduqda 4 dəfə təminat verir."
+    ],
+    "Discounted cash flow (DCF)": [
+      "Diskontlaşdırılmış pul axını (DCF)",
+      "DCF gələcək pul axınları və diskont dərəcələri əsasında cari dəyəri qiymətləndirir. Bir ildən sonra 10% diskont dərəcəsi ilə 110 almağın cari dəyəri 100-dür; proqnozlar qeyri-müəyyəndir."
+    ],
+    "Net present value (NPV)": [
+      "Xalis cari dəyər (NPV)",
+      "NPV daxilolmaların cari dəyərindən çıxışların cari dəyərini çıxır. 100 dəyərli investisiya 120 diskontlaşdırılmış daxilolma verirsə, onun fərziyyələri üzrə NPV 20-dir."
+    ],
+    "Internal rate of return (IRR)": [
+      "Daxili gəlirlilik dərəcəsi (IRR)",
+      "IRR NPV-nin sıfır olduğu diskont dərəcəsidir. İndi 100 ödəyib bir il sonra 115 almaq 15% IRR verir; mürəkkəb pul axınlarının çoxsaylı həlləri ola bilər."
+    ],
+    "Payback period": [
+      "İnvestisiyanın geri qaytarılma müddəti",
+      "Sadə geri qaytarılma müddəti məcmu xalis pul daxilolmalarının ilkin xərci nə vaxt bərpa etdiyini qiymətləndirir. 120 xərcləyib hər il 30 almaq, diskontlaşdırma və sonrakı axınları nəzərə almadan, dörd il verir."
+    ],
+    "Book value": [
+      "Balans dəyəri",
+      "Balans dəyəri mühasibat qaydalarına uyğun uçot dəyəridir. 500-ə alınmış və 200 məcmu amortizasiya olan avadanlığın digər düzəlişlərdən əvvəl balans dəyəri 300-dür."
+    ],
+    "Goodwill": [
+      "Qudvil (işgüzar nüfuz)",
+      "Qudvil müəssisənin alınması zamanı ödənilən dəyər mühasibat qaydalarına əsasən müəyyən edilə bilən xalis aktivlərdən yüksək olduqda yarana bilər. Sonradan dəyərsizləşə bilər; nağd pul deyil."
+    ],
+    "Tax base": [
+      "Vergitutma bazası",
+      "Vergitutma bazası vergi hesablamasının tətbiq edildiyi məbləğ və ya dəyərdir. Tətbiq olunan baza 500 və vahid dərəcə 10% olduqda düzəlişlərdən əvvəl vergi 50-dir."
+    ],
+    "Marginal tax rate": [
+      "Marjinal vergi dərəcəsi",
+      "Marjinal dərəcə vergi tutulan gəlirin əlavə hissəsinə tətbiq edilir. 20% marjinal dərəcə bütün gəlirin 20% ilə vergiyə cəlb edildiyini mütləq bildirmir."
+    ],
+    "Effective tax rate": [
+      "Effektiv vergi dərəcəsi",
+      "Effektiv dərəcə ümumi vergini seçilmiş gəlir bazası ilə əlaqələndirir. 1000 gəlir üzrə 150 vergi, ən yüksək marjinal dərəcə daha böyük olsa belə, 15%-ə uyğun gəlir."
+    ],
+    "Progressive tax": [
+      "Proqressiv vergi",
+      "Proqressiv vergi bazanın daha yüksək hissələri üçün daha yüksək dərəcələr istifadə edir. Hipotetik sistemdə ilk 100-ə 10%, növbəti 100-ə 20% tətbiq etmək ümumi 30 vergi yaradır."
+    ],
+    "Tax deduction": [
+      "Vergi çıxılması",
+      "Çıxılma icazə verildikdə adətən vergi tutulan bazanı azaldır. 500 baza minus 100 uyğun çıxılma 400 edir; faktiki uyğunluq yurisdiksiyadan asılıdır."
+    ],
+    "Tax credit": [
+      "Vergi krediti",
+      "Bəzi sistemlərdə vergi krediti hesablanmış vergini birbaşa azaldır. 80 vergi minus 20 uyğun kredit yerli qaydalara uyğun 60 saxlayır."
+    ],
+    "VAT": [
+      "Əlavə dəyər vergisi (ƏDV)",
+      "ƏDV adətən istehsal və bölüşdürmə mərhələlərində uyğun ödənilmiş ƏDV-nin əvəzləşdirilməsi ilə yığılan istehlak vergisidir. Hipotetik 20% dərəcədə 100 xalis qiymət 120 olur."
+    ],
+    "Capital gain": [
+      "Kapital artımından qazanc",
+      "Kapital qazancı aktivin alış bazasına nisbətən reallaşmış və ya ölçülmüş artımdır. 100-ə aldıqdan sonra 130-a satmaq düzəlişlərdən əvvəl 30 qazanc verir; vergi qaydaları fərqlənir."
+    ],
+    "Withholding tax": [
+      "Ödəmə mənbəyində tutulan vergi",
+      "Mənbədən tutma ödəyicinin vergi üçün məbləği saxlayıb tələb olunduğu kimi köçürməsi deməkdir. 100 ümumi ödənişdən 10 tutulursa, alınan məbləğ 90-dır; yekun öhdəlik fərqli ola bilər."
+    ],
+    "Tax residency": [
+      "Vergi rezidentliyi",
+      "Vergi rezidentliyi tətbiq olunan qanun və müqavilələrə əsasən şəxsin və ya qurumun vergi statusunu müəyyən edir. Təkcə vətəndaşlıq onu həmişə müəyyən etmir; fiziki mövcudluq və başqa əlaqələr vacib ola bilər."
+    ],
+    "Insurance premium": [
+      "Sığorta haqqı",
+      "Sığorta haqqı sığorta təminatı üçün ödənən qiymətdir. Ayda 20 ödəmək dərəcə sabit qalarsa, ildə 240-a başa gəlir; təminat polisin şərtlərindən asılıdır."
+    ],
+    "Insurance deductible": [
+      "Sığorta üzrə azadolma məbləği (franşiza)",
+      "Franşiza sığortalının müvafiq kompensasiyadan əvvəl özü ödədiyi məbləğdir. 500 əhatə edilən zərər və 100 franşiza ilə sadə polis 400 ödəyə bilər."
+    ],
+    "Coverage limit": [
+      "Sığorta təminatının həddi",
+      "Təminat həddi polis şərtlərinə əsasən müəyyən edilmiş zərərlər üzrə ödənişi məhdudlaşdırır. 1500 əhatə olunmuş zərər və 1000 həddi ən azı 500-ü ödənilməmiş saxlaya bilər."
+    ],
+    "Insurance exclusion": [
+      "Sığorta istisnası",
+      "İstisna sığorta polisinin əhatə etmədiyi halları və zərərləri müəyyən edir. Məsələn, daşqın istisnası digər su zərərləri əhatə olunsa belə, daşqın zərərlərini ödənilməmiş saxlaya bilər."
+    ],
+    "Insurance claim": [
+      "Sığorta ödənişi tələbi",
+      "Tələb əhatə olunmuş hadisədən sonra sığorta polisi üzrə müavinət almaq üçün müraciətdir. Tələb təqdim etmək qiymətləndirməni başlayır; təsdiqə zəmanət vermir."
+    ],
+    "Underwriting": [
+      "Riskin qiymətləndirilməsi (underwriting)",
+      "Underwriting riski qiymətləndirir və təminatın və ya maliyyələşdirmənin təklif edilib-edilməyəcəyini, hansı şərtlərlə veriləcəyini müəyyən edir. Baxış fərqli sığorta haqqına, limitə və ya rədd cavabına səbəb ola bilər."
+    ],
+    "Reinsurance": [
+      "Təkrarsığorta",
+      "Təkrarsığorta müqavilə əsasında sığortaçının riskinin bir hissəsini digər sığortaçıya ötürür. Böyük itkiləri bölüşdürməyə kömək edə bilər, lakin təkrarsığortaçı riskini əlavə edir."
+    ],
+    "Debit card": [
+      "Debet kartı",
+      "Debet kartı adətən kredit kartı borcu yaratmaq əvəzinə əlaqəli hesabın vəsaitlərindən istifadə edir. Ödəniş hesabdan yekun çıxılmadan əvvəl təsdiqlənə bilər."
+    ],
+    "Credit card": [
+      "Kredit kartı",
+      "Kredit kartı ödənişlər üçün razılaşdırılmış limit daxilində borc almağa imkan verir. 50-lik alış ödənilməmiş borcu 50 artıra bilər; faiz geri ödəniş və müqavilə şərtlərindən asılıdır."
+    ],
+    "Payment authorization": [
+      "Ödənişin avtorizasiyası",
+      "Avtorizasiya ödənişin qəbul edilə biləcəyini yoxlayır və məbləği müvəqqəti bloklaya bilər. Bu, mütləq pulun satıcıya yekun köçürülməsi deyil."
+    ],
+    "Clearing": [
+      "Klirinq",
+      "Klirinq hesablaşmadan əvvəl öhdəlikləri hesablayır və üzləşdirir. İki iştirakçı bir-birinə 100 və 70 borcludursa, icazə verilən qarşılıqlı hesablaşma 30 ödəniş öhdəliyi saxlaya bilər."
+    ],
+    "Chargeback": [
+      "Kart ödənişinin mübahisələndirilməsi (chargeback)",
+      "Chargeback şəbəkə qaydalarına əsasən mübahisə proseduru vasitəsilə kart ödənişini geri qaytarır. Bu, satıcının könüllü geri ödənişindən fərqlənir və hər mübahisədə zəmanətli deyil."
+    ],
+    "Refund": [
+      "Geri ödəniş (refund)",
+      "Geri ödəniş əvvəlki ödənişin hamısını və ya bir hissəsini qaytarır. 50-lik alışdan 20 geri ödəniş digər xərcləri nəzərə almadan 30 xalis ödəniş saxlayır."
+    ],
+    "IBAN": [
+      "IBAN",
+      "IBAN iştirakçı bank sistemlərində istifadə olunan standart hesab identifikatorudur. Hesabı müəyyən edir, onun parolunu deyil; köçürmədən əvvəl alıcının məlumatlarını yoxlayın."
+    ],
+    "SWIFT": [
+      "SWIFT",
+      "SWIFT maliyyə institutları arasında standartlaşdırılmış təhlükəsiz mesajlaşma təmin edir. Mesajlar ödəniş göstərişlərini çatdırır; faktiki köçürmə müvafiq hesablar və ya sistemlər vasitəsilə hesablaşır."
+    ],
+    "SEPA": [
+      "SEPA",
+      "SEPA iştirakçı ölkələr və institutlar arasında müəyyən avro ödənişlərini uyğunlaşdırır. Hər beynəlxalq köçürmə SEPA köçürməsi deyil; uyğunluq sxemdən asılıdır."
+    ],
+    "Remittance": [
+      "Pul köçürməsi",
+      "Pul köçürməsi adətən başqa şəxsə, çox vaxt xaricə göndərilən pul deməkdir. 3 komissiya ilə 100 göndərmək, komissiyanın necə tutulmasından asılı olaraq, göndərənə 103-ə başa gələ bilər."
+    ],
+    "Payment gateway": [
+      "Ödəniş keçidi (payment gateway)",
+      "Ödəniş keçidi satıcı ilə ödəniş xidmətləri arasında ödəniş məlumatlarını yönləndirir. Əməliyyat sorğularını təqdim etməyə kömək edir, lakin mütləq vəsaiti saxlayan qurum deyil."
+    ],
+    "Acquiring": [
+      "Kart ödənişlərinin qəbulu (acquiring)",
+      "Acquiring satıcının kart ödənişlərini qəbul etməsi və əlaqəli emal xidmətidir. Mağaza hesablaşmadan sonra müqavilə komissiyaları çıxılmış satış gəlirlərini ala bilər."
+    ],
+    "Escrow": [
+      "Şərtli depozit hesabı (escrow)",
+      "Escrow razılaşdırılmış azadetmə şərtləri yerinə yetirilənədək pulu və ya aktivləri saxlayır. Məsələn, vasitəçi sənədlə təsdiqlənmiş çatdırılmadan sonra ödənişi azad edə bilər; şərtlər və risklər fərqlənir."
+    ],
+    "Payment reconciliation": [
+      "Ödənişlərin üzləşdirilməsi",
+      "Üzləşdirmə ödəniş qeydlərini çıxarışlar və hesab-fakturalarla müqayisə edir. Qeydlərdə 100 göstərilir, bank isə 97 hesaba keçirirsə, fərq komissiya və ya araşdırma tələb edən səhv ola bilər."
+    ],
+    "Fixed expenses": [
+      "Sabit xərclər",
+      "Sabit xərclər seçilmiş dövr və ya fəaliyyət intervalında nisbətən sabit qalır. Aylıq 400 kirayə qida xərcləri dəyişsə belə sabit ola bilər."
+    ],
+    "Variable expenses": [
+      "Dəyişkən xərclər",
+      "Dəyişkən xərclər fəaliyyət və ya istehlakla dəyişir. Hər səfər üçün 2 ödəmək on səfər üçün 20, iyirmi səfər üçün 40 nəqliyyat xərci yaradır."
+    ],
+    "Disposable income": [
+      "Sərəncamda qalan gəlir",
+      "Sərəncamda qalan gəlir istifadə olunan tərifə əsasən birbaşa vergilər və bənzər tutulmalardan sonra qalan gəlirdir. 1000 gəlirdən 150 çıxmaq xərcləmək və ya yığmaq üçün 850 saxlayır."
+    ],
+    "Savings rate": [
+      "Yığım dərəcəsi",
+      "Yığım dərəcəsi yığımı müəyyən edilmiş gəlir göstəricisi ilə əlaqələndirir. Sərəncamda qalan 500 gəlirdən 100 yığmaq 20% dərəcə verir."
+    ],
+    "Sinking fund": [
+      "Məqsədli yığım fondu",
+      "Bu fond məlum gələcək xərc üçün pul ayırır. On iki aydan sonra gözlənilən 240 məbləğində hesab hər ay 20 yığmaqla maliyyələşdirilə bilər."
+    ],
+    "Cash reserve": [
+      "Nağd pul ehtiyatı",
+      "Nağd ehtiyat qeyri-müəyyən ehtiyaclar üçün saxlanılan asanlıqla əlçatan vəsaitdən ibarətdir. Maaş ödənişlərində mümkün fasilələr üçün 300 saxlayan biznes mütləq investisiya deyil, ehtiyat yaradır."
+    ],
+    "Debt consolidation": [
+      "Borcların birləşdirilməsi",
+      "Konsolidasiya bir neçə borcu bir maliyyələşdirmə razılaşmasında birləşdirir. Daha az ödəniş idarəetməni sadələşdirə bilər, lakin yeni ümumi xərc daha yüksək ola bilər."
+    ],
+    "Loan term": [
+      "Kredit müddəti",
+      "Kredit müddəti geri ödəmə üçün razılaşdırılmış vaxtdır. Daha uzun müddət hər ödənişi azalda, digər şərtlər oxşar qaldıqda ümumi faiz xərcini artıra bilər."
+    ],
+    "Installment": [
+      "Taksit (hissəvi ödəniş)",
+      "Taksit öhdəliyin planlaşdırılmış qismən ödənişidir. Əlavə ödənişlər yoxdursa, hər biri 50 olan altı taksit 300-ü ödəyir."
+    ],
+    "Arrears": [
+      "Gecikmiş borclar",
+      "Gecikmiş borclar müəyyən edilmiş tarixdən sonra ödənilməmiş məbləğlərdir. 40 məbləğində buraxılmış ödəniş 40 və tətbiq olunan əlavə ödənişlər qədər gecikmə yarada bilər."
+    ],
+    "Debt service": [
+      "Borca xidmət",
+      "Borca xidmət müəyyən dövrdə ödənilməli əsas məbləğ və faizdən ibarətdir. Bir ayda əsas məbləğdən 80, faiz üzrə 20 ödəmək digər komissiyalardan əvvəl 100 borca xidmət yaradır."
+    ],
+    "Unemployment rate": [
+      "İşsizlik səviyyəsi",
+      "İşsizlik səviyyəsi statistik tərif üzrə işçi qüvvəsində işsizlərin payıdır. 5 işsiz və 95 məşğul olduqda bu, 5%-dir, bütün əhalinin 5%-i deyil."
+    ],
+    "Productivity": [
+      "Məhsuldarlıq",
+      "Məhsuldarlıq istehsal həcmini işlənmiş saatlar kimi resurs sərfinə nisbətləndirir. On saatda 60 vahid istehsal saatda altı vahid verir, satış qiymətindən asılı olmayaraq."
+    ],
+    "Business cycle": [
+      "İqtisadi tsikl",
+      "İqtisadi tsikl iqtisadi aktivliyin genişlənməsi və daralmasının növbələşdiyi dövrləri təsvir edir. Mərhələləri sabit təqvim və ya proqnozlaşdırılan müddətə tabe deyil."
+    ],
+    "Money supply": [
+      "Pul kütləsi",
+      "Pul kütləsi müəyyən edilmiş aqreqatlardan istifadə edərək pula bənzər balansları ölçür. Nağd pul və uyğun bank əmanətləri daxil edilə bilər; müxtəlif aqreqatlar müxtəlif alətləri əhatə edir."
+    ],
+    "Quantitative tightening (QT)": [
+      "Kəmiyyət sərtləşdirilməsi (QT)",
+      "QT mərkəzi bankın aktiv ehtiyatlarını, məsələn, qiymətli kağızların tam yenidən investisiya edilmədən ödəmə müddətinə çatmasına imkan verməklə azaldır. Likvidlik və faiz dərəcələrinə təsiri şərtlərdən asılıdır."
+    ],
+    "Yield curve": [
+      "Gəlirlilik əyrisi",
+      "Gəlirlilik əyrisi müxtəlif ödəniş müddətlərində müqayisə edilə bilən borc alətlərinin gəlirliliyini müqayisə edir. Birillik 3% və onillik 4% gəlirlilik həmin nöqtələrdə yuxarı meyli göstərir."
+    ],
+    "Primary market": [
+      "İlkin bazar",
+      "İlkin bazarda yeni buraxılmış qiymətli kağızlar investorlara satılır. Yeni səhmlər buraxan şirkət satış gəlirini əldə edə bilər; sonrakı satış ayrı əməliyyatdır."
+    ],
+    "Secondary market": [
+      "Təkrar bazar",
+      "Təkrar bazarda əvvəl buraxılmış qiymətli kağızlar sahibləri arasında alınıb-satılır. Başqa investordan mövcud səhm almaq adətən emitenti birbaşa maliyyələşdirmir."
+    ],
+    "Issuer": [
+      "Emitent",
+      "Emitent tətbiq olunan qaydalara uyğun qiymətli kağızlar və ya alətlər yaradır. İstiqraz buraxan şirkət istiqraz sahibləri qarşısında müqavilə öhdəlikləri götürür."
+    ],
+    "Broker": [
+      "Broker",
+      "Broker xidmət şərtlərinə uyğun müştərilər üçün əməliyyatlarda vasitəçilik edir. Komissiya tuta və ya digər ödəniş ala bilər; icra və saxlama qaydaları fərqlənir."
+    ],
+    "Benchmark index": [
+      "Müqayisəli indeks (benchmark)",
+      "Müqayisəli indeks müəyyən səbəti və ya bazar seqmentini izləyir. Uyğun müqayisəli göstərici 8% gəlirlilik verdikdə 6% qazanan portfel iki faiz bəndi geri qalıb."
+    ],
+    "Treasury bill": [
+      "Xəzinə vekseli",
+      "Xəzinə vekseli çox vaxt nominal dəyərindən aşağı qiymətə satılan qısamüddətli dövlət borc alətidir. 98-ə alıb ödəmə müddətində 100 almaq xərclərdən əvvəl 2 qazanc verir."
+    ],
+    "Convertible bond": [
+      "Konvertasiya olunan istiqraz",
+      "Konvertasiya olunan istiqraz öz şərtlərinə uyğun müəyyən səhmlərlə dəyişdirilə bilər. Onun dəyəri borcun geri ödənilmə imkanlarından və çevirmə hüquqlarından asılıdır."
+    ],
+    "Forward contract": [
+      "Forvard müqaviləsi",
+      "Forvard gələcək tarixdə əməliyyat və ya hesablaşma haqqında bu gün razılaşır. Standartlaşdırılmış birjada ticarət olunan fyuçerslərdən fərqli olaraq, forvardlar çox vaxt fərdi qaydada razılaşdırılır və tərəfləri qarşı tərəf riskinə məruz qoyur."
+    ],
+    "Swap contract": [
+      "Svop müqaviləsi",
+      "Svop tərəflər arasında razılaşdırılmış pul axınları və ya ekspozisiyaları dəyişdirir. Faiz svopu müqavilə üzrə sabit faiz ödənişlərini dəyişkən faiz ödənişləri ilə dəyişə bilər."
+    ],
+    "Option premium": [
+      "Opsion mükafatı (premium)",
+      "Mükafat opsion üçün ödənilən qiymətdir. Müddətin sonunda daxili dəyəri 5 olan call üçün hər vahidə 3 ödəniş komissiyalardan əvvəl hər vahidə 2 xalis nəticə verir."
+    ],
+    "Gross profit": [
+      "Ümumi mənfəət",
+      "Ümumi mənfəət gəlirlərdən müvafiq satış maya dəyərinin çıxılmasıdır. 250 gəlir və 150 satış maya dəyəri digər xərclərdən əvvəl 100 ümumi mənfəət verir."
+    ],
+    "Operating profit": [
+      "Əməliyyat mənfəəti",
+      "Əməliyyat mənfəəti tətbiq olunan mühasibat təqdimatında əməliyyatlardan əldə edilən nəticələri ölçür. Sadələşdirilmiş nümunədə 100 ümumi mənfəət minus 60 əməliyyat xərci 40 verir."
+    ],
+    "Retained earnings": [
+      "Bölüşdürülməmiş mənfəət",
+      "Bölüşdürülməmiş mənfəət tanınan mənfəəti bölgülər və müvafiq düzəlişlər çıxılmaqla yığır. 50 mənfəət və 20 dividend başqa dəyişikliklərdən əvvəl bölüşdürülməmiş mənfəəti 30 artırır."
+    ],
+    "Inventory": [
+      "Mal-material ehtiyatları",
+      "Ehtiyatlara satış və ya istehsal üçün saxlanılan mallar və materiallar daxildir. On malı hər biri 5-ə almaq, digər uyğun xərclər və dəyərin azaldılması nəzərə alınmadan, 50 ehtiyat maya dəyəri yaradır."
+    ],
+    "Accrual accounting": [
+      "Hesablama metoduna əsaslanan uçot",
+      "Hesablama metoduna əsaslanan uçot iqtisadi hadisələri yalnız pul hərəkət etdikdə deyil, tanınma meyarları yerinə yetirildikdə tanıyır. Göstərilmiş xidmət müştəri ödəməmişdən əvvəl gəlir yarada bilər."
+    ],
+    "Cash accounting": [
+      "Kassa metoduna əsaslanan uçot",
+      "Kassa uçotu qaydalarına əsasən daxilolmaları və ödənişləri adətən pul əldən-ələ keçəndə qeydə alır. Gələn ay ödəyən müştəri uçotda daxilolmanı həmin aya keçirə bilər."
+    ],
+    "Contribution margin": [
+      "Örtük marjası (contribution margin)",
+      "Örtük marjası satış gəlirlərindən dəyişkən xərclərin çıxılmasıdır. 20-yə satılan və dəyişkən xərci 12 olan məhsul sabit xərclər və mənfəət üçün 8 saxlayır."
+    ],
+    "Markup": [
+      "Qiymət əlavəsi (markup)",
+      "Markup maya dəyərindən artımı, adətən maya dəyərinin faizi kimi ölçür. 80 maya dəyəri və 100 satış qiyməti 25% qiymət əlavəsi, lakin 20% ümumi marja verir."
+    ],
+    "Burn rate": [
+      "Nağd vəsaitin tükənmə sürəti (burn rate)",
+      "Xalis tükənmə sürəti nağd ehtiyatların nə qədər tez azaldığını göstərir. Startap ayda 50 xərcləyib 20 alırsa, sadələşdirilmiş xalis tükənmə ayda 30-dur."
+    ],
+    "Cash runway": [
+      "Nağd vəsaitin yetərlilik müddəti (runway)",
+      "Runway fərz edilən tükənmə sürəti ilə əlçatan pulun nə qədər davam edəcəyini qiymətləndirir. 300 nağd pul və aylıq 30 xalis tükənmə şərtlər dəyişməz qalarsa, on ay deməkdir."
+    ],
+    "Tick size": [
+      "Minimum qiymət addımı (tick size)",
+      "Tick size platformada icazə verilən ən kiçik qiymət artımıdır. 0,05 addımla 10,00 və 10,05 kotirovkaları etibarlı ola bilər, amma 10,03 olmaya bilər."
+    ],
+    "Lot size": [
+      "Lotun ölçüsü",
+      "Lotun ölçüsü ticarət miqdarını və ya icazə verilən miqdar artımını müəyyən edir. 10 vahidlik lot bazar qaydalarına uyğun sifarişlərin 10-un qatları ilə yerləşdirilməsi demək ola bilər."
+    ],
+    "Notional value": [
+      "Nominal ekspozisiya dəyəri",
+      "Nominal dəyər mövqenin əsas ekspozisiyasını ölçür. 50 qiymətində 20 vahidlik müqavilənin nominal dəyəri 1000-dir, mütləq ödənilmiş marja deyil."
+    ],
+    "Good-till-cancelled (GTC)": [
+      "Ləğv edilənədək qüvvədə olan sifariş (GTC)",
+      "GTC sifarişi icraya, ləğvə və ya platformanın müəyyən etdiyi müddət bitənədək aktiv saxlayır. Ad bütün platformalarda müddətsiz qüvvəyə zəmanət vermir."
+    ],
+    "Immediate-or-cancel (IOC)": [
+      "Dərhal icra və ya ləğv (IOC)",
+      "IOC icazə verilən həcmdə dərhal icra edilir və icra olunmayan qalığı ləğv edir. 50 vahiddən yalnız 30-u icra oluna bilirsə, tipik IOC qaydalarına görə qalan 20 ləğv edilir."
+    ],
+    "Fill-or-kill (FOK)": [
+      "Tam dərhal icra və ya ləğv (FOK)",
+      "FOK dərhal tam icra və ya ləğv tələb edir. Yalnız 30 vahid əlçatan olduqda 50 sifariş tipik FOK qaydalarına əsasən qismən icra edilməyəcək."
+    ],
+    "Mark price": [
+      "Hesablanan istinad qiyməti (mark price)",
+      "Bəzi törəmə platformaları reallaşmamış nəticələr və ya likvidasiya üçün hesablanmış istinad qiymətindən istifadə edir. Bu, platformanın metodologiyasından asılı olaraq son əməliyyat qiymətindən fərqlənə bilər."
+    ],
+    "Margin call": [
+      "Əlavə marja tələbi (margin call)",
+      "Margin call tələb pozulduqdan sonra əlavə təminat və ya ekspozisiyanın azaldılmasını tələb edir. Bəzi platformalar cavab üçün vaxt vermədən mövqeni avtomatik likvidasiya edir."
+    ],
+    "Doji": [
+      "Doji şamı",
+      "Doji-nin açılış və bağlanış qiymətləri bərabər və ya bir-birinə çox yaxındır. Bu, intervalda tərəddüd və ya tarazlığı təsvir edir, zəmanətli dönüş nöqtəsini deyil."
+    ],
+    "Hammer candlestick": [
+      "Çəkic şamı (hammer)",
+      "Çəkic forması yuxarıda kiçik gövdə və uzun aşağı kölgəyə malikdir və çox vaxt enişdən sonra müzakirə olunur. Dövr daxilində qiymətin geri qaytarılmasını təsvir edir, bərpanın sübutunu deyil."
+    ],
+    "Engulfing pattern": [
+      "Əhatəedici şam nümunəsi (engulfing)",
+      "Engulfing nümunəsi adətən ikinci real gövdənin əks istiqamətdə əvvəlki gövdəni əhatə etməsi deməkdir. Nümunənin şərhi kontekstdən asılıdır və qəti proqnoz deyil."
+    ],
+    "Momentum": [
+      "İmpuls (momentum)",
+      "İmpuls son qiymət hərəkətinin sürətini və ya gücünü təsvir edir. Beş dövr ərzində 100-dən 110-a artım həmin ölçüyə görə 10 sadə qiymət impulsu verir."
+    ],
+    "Stochastic oscillator": [
+      "Stoxastik osillyator",
+      "Stoxastik osillyator bağlanış qiymətini son maksimum-minimum diapazonu ilə müqayisə edir. 50–100 diapazonunda 90 bağlanış qiyməti adi düsturla hamarlanmamış %K 80 verir."
+    ],
+    "False breakout": [
+      "Saxta qırılma",
+      "Saxta qırılma qiymətin səviyyədən kənara çıxıb sonra əvvəlki diapazona qayıtmasıdır. 100-ün üzərinə qalxıb 98-ə düşmək bunu geriyə baxışla göstərə bilər."
+    ],
+    "Market risk": [
+      "Bazar riski",
+      "Bazar riski bazar qiymətlərinin, faiz dərəcələrinin və ya valyuta məzənnələrinin dəyişməsinə məruz qalmadır. 100 dəyərli aktivin 80-ə düşməsi 20 mümkün bazar itkisini göstərir."
+    ],
+    "Credit risk": [
+      "Kredit riski",
+      "Kredit riski borcalanın və ya emitentin razılaşdırılmış öhdəlikləri ödəməməsi ehtimalıdır. Emitentin geri ödəmə qabiliyyəti pisləşərsə, istiqraz dəyərini itirə bilər."
+    ],
+    "Liquidity risk": [
+      "Likvidlik riski",
+      "Likvidlik riski aktivi məqbul qiymətə satmaq və ya öhdəlikləri vaxtında ödəməkdə çətinlikləri əhatə edir. Nağd lazım olanda alıcı yoxdursa, 100 görünən dəyər kömək etmir."
+    ],
+    "Operational risk": [
+      "Əməliyyat riski",
+      "Əməliyyat riski proseslərin, insanların, sistemlərin uğursuzluğu və ya xarici hadisələrdən yaranır. Ödəniş sisteminin dayanması aktiv qiymətləri sabit olduqda belə itkilərə səbəb ola bilər."
+    ],
+    "Concentration risk": [
+      "Konsentrasiya riski",
+      "Konsentrasiya riski tək aktivə, emitentə və ya ortaq risk mənbəyinə həddən artıq məruz qalmaqdır. Bir sənaye sahəsindən beş aktiv saxlamaq hələ də əhəmiyyətli ortaq ekspozisiya yarada bilər."
+    ],
+    "Scenario analysis": [
+      "Ssenari təhlili",
+      "Ssenari təhlili müxtəlif fərz edilən şərtlərdə nəticələri araşdırır. Satışlarda 5%, 15% və 30% azalmaları müqayisə etmək ehtimalları proqnozlaşdırmadan həssaslığı öyrənməyə kömək edir."
+    ],
+    "Stress testing": [
+      "Stress testi",
+      "Stress testi ağır, lakin real görünən fərziyyələr altında dayanıqlılığı araşdırır. Böyük qiymət enişini və gecikmiş ödənişləri sınaqdan keçirmək zəiflikləri üzə çıxara bilər; bu, gələcək bütün hadisələri əhatə etmir."
+    ],
+    "Total token supply": [
+      "Tokenlərin ümumi təklifi",
+      "Ümumi təklif adətən buraxılmış tokenlərdən tanınan yandırmaları çıxmaqla hesablanır. 1000 token buraxılıb və 100-ü yandırılıbsa, həmin tərifə görə ümumi təklif 900-dür; bəziləri kilidli qala bilər."
+    ],
+    "Initial coin offering (ICO)": [
+      "İlkin koin təklifi (ICO)",
+      "ICO layihə üçün vəsait toplamaq məqsədilə tokenlər bölüşdürür. Token hüquqları, məlumatların açıqlanması, tənzimləyici yanaşma və layihənin uğursuzluq ehtimalı geniş şəkildə fərqlənir."
+    ],
+    "Utility token": [
+      "İstifadə tokeni (utility token)",
+      "İstifadə tokeni adətən bir xidmətə və ya funksiyaya giriş təmin etmək üçün nəzərdə tutulur. Təkcə adı hüquqi təsnifatı, geri alınma hüquqlarını və ya qiymət sabitliyini müəyyən etmir."
+    ],
+    "Tokenized asset": [
+      "Tokenləşdirilmiş aktiv",
+      "Tokenləşdirmə aktivi və ya əlaqəli tələbi rəqəmsal tokenlərlə təmsil edir. Əmlakla əlaqəli token avtomatik hüquqi mülkiyyət vermir; sənədlər və icra edilə bilən hüquqlar vacibdir."
+    ],
+    "Real-world assets (RWA)": [
+      "Real dünya aktivləri (RWA)",
+      "Kripto sahəsində RWA blokçeyn sistemlərində təmsil edilən və ya istifadə olunan zəncirdənkənar aktiv və ya tələblərə aiddir. İstiqrazla əlaqəli token zəncirdən kənardakı hüquqi və saxlama razılaşmalarından asılıdır."
+    ],
+    "Digital signature": [
+      "Rəqəmsal imza",
+      "Kriptoqrafik imza başqalarına açıq açarla avtorizasiya və mesajın bütövlüyünü yoxlamağa imkan verir. İmzalanmış əməliyyatın dəyişdirilməsi adətən imzanı etibarsız edir; imza mesajı gizlətmir."
+    ],
+    "Merkle tree": [
+      "Merkle ağacı",
+      "Merkle ağacı heşləri məlumat dəstinə bağlı kriptoqrafik kökdə birləşdirir. Daxil edilmə sübutu bütün qeydləri yükləmək əvəzinə kiçik heş dəsti ilə bir qeydi yoxlaya bilər."
+    ],
+    "Chain reorganization": [
+      "Zəncirin yenidən təşkili",
+      "Yenidən təşkil konsensus qaydalarına əsasən yenicə qəbul edilmiş zəncir tarixçəsini başqa etibarlı tarixçə ilə əvəz edir. Əvvəl daxil edilmiş əməliyyatlar gözləmə vəziyyətinə qayıda və ya başqa yerdə daxil edilə bilər."
+    ],
+    "Account abstraction": [
+      "Hesab abstraksiyası",
+      "Hesab abstraksiyası yalnız bir açara güvənmək əvəzinə əməliyyatların proqramlaşdırıla bilən avtorizasiyasını təmin edir. Ağıllı hesab koda uyğun çoxsaylı təsdiqlər tələb edə və ya bərpanı dəstəkləyə bilər."
+    ],
+    "Maximal extractable value (MEV)": [
+      "Maksimum çıxarıla bilən dəyər (MEV)",
+      "MEV bloklara əməliyyatların daxil edilməsi və sıralanması ilə bağlı seçimlərdən əldə edilə bilən dəyərə aiddir. Belə stimullar istifadəçilərin icra xərclərinə və şəbəkənin quruluşuna təsir edə bilər."
+    ],
+    "EVM": [
+      "Ethereum virtual maşını (EVM)",
+      "EVM Ethereum ağıllı müqavilələrinin bayt-kodu üçün icra mühitidir. Qovşaqlar vəziyyət dəyişiklikləri haqqında razılaşmaq üçün ümumi qaydalara uyğun əməliyyatları emal edir."
+    ],
+    "Liquidity mining": [
+      "Likvidlik mayninqi",
+      "Likvidlik mayninqi uyğun likvidlik təqdimatını stimullarla, çox vaxt tokenlərlə mükafatlandırır. Mükafatlar dəyərini itirə və əsas mövqedəki zərərləri ödəməyə bilər."
+    ],
+    "Health factor": [
+      "Mövqenin sağlamlıq əmsalı (health factor)",
+      "Bəzi kredit protokolları sağlamlıq əmsalını düzəldilmiş təminat və borcdan hesablayır. Protokolun likvidasiya həddinə yaxın dəyər həssaslığı göstərir; düsturlar fərqlidir."
+    ],
+    "Price impact": [
+      "Qiymətə təsir",
+      "Qiymətə təsir əməliyyatın öz ölçüsündən yaranan əlçatan kotirovkanın dəyişməsidir. Dərinliyi az olan likvidlik hovuzunda böyük mübadilə hətta xarici əməliyyatlar olmadan daha pis orta qiymət yarada bilər."
+    ],
+    "Protocol treasury": [
+      "Protokol xəzinəsi",
+      "Protokol xəzinəsi inkişaf və ya stimullar kimi təsdiqlənmiş məqsədlər üçün resursları saxlayır. Bu vəsaitlərin mütləq token sahiblərinə bölüşdürülməsi nəzərdə tutulmur."
+    ],
+    "Social engineering": [
+      "Sosial mühəndislik",
+      "Sosial mühəndislik insanları məlumatları açıqlamağa və ya əməliyyatları təsdiqləməyə yönəltmək üçün manipulyasiya edir. Güya təcili dəstək sorğusu standart yoxlamadan yayınmaq üçün hazırlana bilər."
+    ],
+    "Address poisoning": [
+      "Ünvan zəhərlənməsi (address poisoning)",
+      "Ünvan zəhərlənməsi əməliyyat tarixçəsində yanıltıcı ünvanın görünməsini təmin etməyə çalışır. Tam təyinat ünvanını müstəqil yoxlanılmış ünvanla müqayisə etmək səhv köçürmələrin qarşısını almağa kömək edir."
+    ],
+    "Recovery scam": [
+      "Bərpa fırıldaqçılığı",
+      "Bərpa fırıldaqçılığı komissiya və ya həssas məlumat müqabilində itirilmiş aktivləri bərpa etməyi vəd edir. Zəmanətli bərpa iddiası qabiliyyətin sübutu deyil; pulqabının məxfi məlumatlarını açıqlamayın."
+    ],
+    "Loss aversion": [
+      "İtkidən çəkinmə",
+      "İtkidən çəkinmə itkiləri bərabər qazancdan daha güclü hiss etmək meylidir. 10 itirmək 10 qazanmağın sevincindən daha ağrılı hiss oluna bilər və qərarlara təsir edir."
+    ],
+    "Confirmation bias": [
+      "Təsdiqləmə qərəzi",
+      "Təsdiqləmə qərəzi mövcud inancları dəstəkləyən məlumatlara üstünlük verir. İnsan sahib olduğu aktiv barədə müsbət proqnozları görüb etibarlı əks sübutlara məhəl qoymaya bilər."
+    ],
+    "Sunk cost fallacy": [
+      "Geri qaytarılmayan xərc yanılğısı",
+      "Bu yanılğı geri qaytarılması mümkün olmayan keçmiş xərcləri davam etmək üçün səbəb kimi qəbul edir. Artıq xərclənən pul yalnız daha çox pul xərcləməklə geri qaytarıla bilməz; gələcək xərclər və faydalar ayrıdır."
+    ]
+  }
+}
