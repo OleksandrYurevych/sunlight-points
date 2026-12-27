@@ -1,4 +1,4 @@
-/* Localized original knowledge ticker facts; stable order and categories across 40 locales. */
+/* Localized knowledge ticker facts; stable 40 original facts plus Academy and Driving source definitions. */
 window.SLKnowledgeExtraFacts={
   "en": [
     {
@@ -160,6 +160,126 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "wisdom",
       "text": "Small consistent steps can turn an idea into a habit."
+    },
+    {
+      "category": "finance",
+      "text": "Inflation is a sustained rise in the general price level, reducing purchasing power. If a basket costs 100 and later 110, its price rose 10%."
+    },
+    {
+      "category": "finance",
+      "text": "Liquidity is the ability to trade quickly without moving the price much. A market with many buyers near the current price is more liquid than one with a single distant bid."
+    },
+    {
+      "category": "finance",
+      "text": "Interest is the cost of borrowing or payment for lending capital. At 5% simple annual interest, 1,000 earns or costs 50 over one year before fees."
+    },
+    {
+      "category": "finance",
+      "text": "Cash flow measures actual money received and paid. A business receiving 300 and paying 400 this week has net cash flow of −100 even if it booked a profit."
+    },
+    {
+      "category": "finance",
+      "text": "An order book shows outstanding bids and offers at different prices and quantities. A bid for 10 units at 5 is not evidence that a trade at 5 already occurred."
+    },
+    {
+      "category": "finance",
+      "text": "Volume measures executed transactions in a period, in units or quoted value. Trades of 10 and 15 units produce volume of 25 units; open orders do not count."
+    },
+    {
+      "category": "finance",
+      "text": "A candle summarizes open, high, low and close during an interval. With O=10, H=14, L=9, C=12, the body spans 10–12 and wicks reach 9 and 14."
+    },
+    {
+      "category": "finance",
+      "text": "Spread is the gap between best ask and best bid. If buyers offer 98 and sellers ask 100, the spread is 2; it is an implicit trading cost, not a fee."
+    },
+    {
+      "category": "finance",
+      "text": "Volatility describes the size of price changes, not their direction. A price moving from 100 to 120 and then 90 is more variable than one staying near 100."
+    },
+    {
+      "category": "finance",
+      "text": "Compounding applies returns to both principal and accumulated returns. At a constant 10% per year, 100 becomes 110 then 121 after two years, without fees."
+    },
+    {
+      "category": "finance",
+      "text": "An exchange rate expresses the price of one currency in another. At 2 B per A, 10 A converts to 20 B before spread and fees."
+    },
+    {
+      "category": "crypto",
+      "text": "A cryptocurrency is a digital asset whose transfers use cryptographic authorization and a network's ledger. Its market value can fluctuate and it is not the same as a bank deposit."
+    },
+    {
+      "category": "crypto",
+      "text": "Bitcoin is a peer-to-peer network with a native asset, BTC, using proof of work. Transactions are recorded on its blockchain; ownership and price are separate questions."
+    },
+    {
+      "category": "crypto",
+      "text": "Ethereum is a programmable blockchain that uses ETH for network fees and proof-of-stake security. Applications can run smart contracts rather than only transfer balances."
+    },
+    {
+      "category": "crypto",
+      "text": "A blockchain token usually represents rights or balances managed by a contract or protocol on an existing network. It need not have a separate blockchain or any market value."
+    },
+    {
+      "category": "crypto",
+      "text": "A stablecoin aims to track a reference value, often a fiat currency. Reserves, collateral or algorithms may support the peg, but a token can still lose it."
+    },
+    {
+      "category": "crypto",
+      "text": "Market cap commonly equals circulating supply times current price. One million units at 2 gives 2 million; it is not the cash invested or available for withdrawal."
+    },
+    {
+      "category": "crypto",
+      "text": "A hash is a fixed-length digest computed from data by a hash function. A tiny input change normally changes the digest greatly; hashing is not encryption."
+    },
+    {
+      "category": "crypto",
+      "text": "Gas measures computational resource use on networks such as Ethereum. Gas used multiplied by effective gas price determines a fee component; complex operations often require more gas."
+    },
+    {
+      "category": "crypto",
+      "text": "A wallet manages credentials or interfaces for authorizing transactions. Assets are recorded on the ledger, not physically stored inside the wallet application."
+    },
+    {
+      "category": "automobile",
+      "text": "Crankshaft — Converts the reciprocating motion of the pistons into rotation."
+    },
+    {
+      "category": "automobile",
+      "text": "Air filter — Cleans air before it enters the engine."
+    },
+    {
+      "category": "automobile",
+      "text": "Radiator — Transfers heat from coolant to the surrounding air."
+    },
+    {
+      "category": "automobile",
+      "text": "Differential — Allows driven wheels to rotate at different speeds when cornering."
+    },
+    {
+      "category": "automobile",
+      "text": "Shock absorber — Dampens suspension oscillations."
+    },
+    {
+      "category": "automobile",
+      "text": "Anti-roll bar — Reduces body roll during cornering."
+    },
+    {
+      "category": "automobile",
+      "text": "Brake pads and shoes — Generate friction against a disc or drum, converting kinetic energy into heat."
+    },
+    {
+      "category": "automobile",
+      "text": "Alternator — Converts mechanical energy from the engine into electrical energy."
+    },
+    {
+      "category": "automobile",
+      "text": "Cabin air filter — Cleans air entering through the ventilation system."
+    },
+    {
+      "category": "automobile",
+      "text": "Traction motor — Converts electrical energy into mechanical energy and can act as a generator during regeneration."
     }
   ],
   "uk": [
@@ -322,6 +442,126 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "wisdom",
       "text": "Малі послідовні кроки перетворюють ідею на звичку."
+    },
+    {
+      "category": "finance",
+      "text": "Інфляція — стійке зростання загального рівня цін, що знижує купівельну спроможність. Якщо кошик коштував 100, а тепер 110, його ціна зросла на 10%."
+    },
+    {
+      "category": "finance",
+      "text": "Ліквідність — можливість швидко укласти угоду без значної зміни ціни. Якщо покупців багато й ціни близькі до поточної, продати актив легше, ніж за однієї далекої заявки."
+    },
+    {
+      "category": "finance",
+      "text": "Відсоток — плата за користування позиковими коштами або дохід кредитора. За простої річної ставки 5% сума 1000 дає 50 відсотків за рік до комісій."
+    },
+    {
+      "category": "finance",
+      "text": "Грошовий потік показує фактичні надходження та платежі. Якщо за тиждень отримано 300, а сплачено 400, чистий потік дорівнює −100, навіть за бухгалтерського прибутку."
+    },
+    {
+      "category": "finance",
+      "text": "Книга заявок — список активних заявок покупців і продавців із цінами та обсягами. Заявка на 10 одиниць по 5 ще не доводить, що угода за 5 відбулася."
+    },
+    {
+      "category": "finance",
+      "text": "Обсяг торгів вимірює виконані угоди за період в одиницях активу чи валюті котирування. Угоди на 10 і 15 дають обсяг 25 одиниць; відкриті заявки не враховуються."
+    },
+    {
+      "category": "finance",
+      "text": "Свічка показує відкриття, максимум, мінімум і закриття за інтервал. За O=10, H=14, L=9, C=12 тіло від 10 до 12, а тіні сягають 9 і 14."
+    },
+    {
+      "category": "finance",
+      "text": "Спред — різниця між найкращою ціною продажу й купівлі. Якщо найкраща заявка купівлі 98, а продажу 100, спред дорівнює 2; це непряма вартість торгівлі, а не комісія."
+    },
+    {
+      "category": "finance",
+      "text": "Волатильність характеризує величину коливань, а не напрямок. Ціна, що змінилася зі 100 до 120 і потім до 90, коливається сильніше, ніж ціна близько 100."
+    },
+    {
+      "category": "finance",
+      "text": "Складний відсоток нараховується на початкову суму й накопичені відсотки. За незмінних 10% річних 100 стають 110, а потім 121 за два роки без комісій."
+    },
+    {
+      "category": "finance",
+      "text": "Обмінний курс виражає вартість однієї валюти в іншій. За курсу 2 B за 1 A сума 10 A відповідає 20 B до спреду й комісій."
+    },
+    {
+      "category": "crypto",
+      "text": "Криптовалюта — цифровий актив, перекази якого використовують криптографічне підтвердження та реєстр мережі. Ринкова ціна може змінюватися; це не банківський вклад."
+    },
+    {
+      "category": "crypto",
+      "text": "Біткоїн — однорангова мережа з власним активом BTC і доказом роботи. Транзакції записуються в блокчейн; володіння та ціна — різні питання."
+    },
+    {
+      "category": "crypto",
+      "text": "Ethereum — програмований блокчейн, що використовує ETH для комісій і захисту proof of stake. Застосунки можуть виконувати смартконтракти, а не лише переказувати баланси."
+    },
+    {
+      "category": "crypto",
+      "text": "Блокчейн-токен зазвичай представляє права чи баланси, керовані контрактом або протоколом наявної мережі. Окремий блокчейн і ринкова вартість не обов’язкові."
+    },
+    {
+      "category": "crypto",
+      "text": "Стейблкоїн прагне слідувати еталонній вартості, часто звичайній валюті. Прив’язка може спиратися на резерви, заставу чи алгоритми, але здатна порушитися."
+    },
+    {
+      "category": "crypto",
+      "text": "Капіталізація зазвичай дорівнює кількості одиниць в обігу, помноженій на поточну ціну. Мільйон одиниць по 2 дає 2 мільйони; це не обсяг вкладених або доступних грошей."
+    },
+    {
+      "category": "crypto",
+      "text": "Хеш — результат фіксованої довжини, обчислений із даних хеш-функцією. Мала зміна входу зазвичай сильно змінює результат; хешування не є шифруванням."
+    },
+    {
+      "category": "crypto",
+      "text": "Газ вимірює витрати обчислювальних ресурсів у мережах на кшталт Ethereum. Витрачений газ, помножений на ефективну ціну газу, визначає компонент комісії; складні операції часто потребують більше газу."
+    },
+    {
+      "category": "crypto",
+      "text": "Гаманець керує засобами доступу чи інтерфейсом підписання транзакцій. Активи записані в реєстрі, а не фізично всередині застосунку."
+    },
+    {
+      "category": "automobile",
+      "text": "Колінчастий вал — Перетворює зворотно-поступальний рух поршнів на обертання."
+    },
+    {
+      "category": "automobile",
+      "text": "Повітряний фільтр — Очищує повітря перед надходженням у двигун."
+    },
+    {
+      "category": "automobile",
+      "text": "Радіатор — Віддає тепло охолоджувальної рідини навколишньому повітрю."
+    },
+    {
+      "category": "automobile",
+      "text": "Диференціал — Дає ведучим колесам змогу обертатися з різними швидкостями в повороті."
+    },
+    {
+      "category": "automobile",
+      "text": "Амортизатор — Гасить коливання підвіски."
+    },
+    {
+      "category": "automobile",
+      "text": "Стабілізатор поперечної стійкості — Зменшує крен кузова в поворотах."
+    },
+    {
+      "category": "automobile",
+      "text": "Гальмівні колодки — Створюють тертя об диск або барабан, перетворюючи енергію руху на тепло."
+    },
+    {
+      "category": "automobile",
+      "text": "Генератор — Перетворює механічну енергію двигуна на електричну."
+    },
+    {
+      "category": "automobile",
+      "text": "Салонний фільтр — Очищує повітря, що надходить через вентиляційну систему."
+    },
+    {
+      "category": "automobile",
+      "text": "Тяговий електродвигун — Перетворює електричну енергію на механічну, а під час рекуперації може працювати генератором."
     }
   ],
   "ru": [
@@ -484,6 +724,126 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "wisdom",
       "text": "Малые последовательные шаги превращают идею в привычку."
+    },
+    {
+      "category": "finance",
+      "text": "Инфляция — устойчивый рост общего уровня цен, из-за которого деньги теряют покупательную способность. Если корзина товаров стоила 100, а стала 110, её цена выросла на 10%."
+    },
+    {
+      "category": "finance",
+      "text": "Ликвидность — возможность быстро совершить сделку без значительного изменения цены. Если покупателей много и их цены близки к текущей, продать актив проще, чем при одной далёкой заявке."
+    },
+    {
+      "category": "finance",
+      "text": "Процент — плата за пользование заёмными средствами или доход кредитора. При простой годовой ставке 5% сумма 1000 даёт 50 процентов за год до комиссий."
+    },
+    {
+      "category": "finance",
+      "text": "Денежный поток показывает реальные поступления и платежи. Если за неделю получено 300, а выплачено 400, чистый поток равен −100, даже при бухгалтерской прибыли."
+    },
+    {
+      "category": "finance",
+      "text": "Стакан — список активных заявок покупателей и продавцов с ценами и объёмами. Заявка на 10 единиц по 5 ещё не доказывает, что сделка по 5 состоялась."
+    },
+    {
+      "category": "finance",
+      "text": "Объём торгов измеряет исполненные сделки за период в единицах актива или валюте котировки. Сделки на 10 и 15 дают объём 25 единиц; открытые заявки не учитываются."
+    },
+    {
+      "category": "finance",
+      "text": "Свеча показывает открытие, максимум, минимум и закрытие за интервал. При O=10, H=14, L=9, C=12 тело от 10 до 12, а тени достигают 9 и 14."
+    },
+    {
+      "category": "finance",
+      "text": "Спред — разница между лучшей ценой продажи и покупки. Если лучшая заявка покупки 98, а продажи 100, спред равен 2; это косвенная стоимость торговли, а не комиссия."
+    },
+    {
+      "category": "finance",
+      "text": "Волатильность характеризует величину колебаний, а не направление. Цена, изменившаяся со 100 до 120 и затем до 90, колеблется сильнее, чем цена около 100."
+    },
+    {
+      "category": "finance",
+      "text": "Сложный процент начисляется на исходную сумму и накопленные проценты. При неизменных 10% в год 100 превращаются в 110, затем в 121 через два года без комиссий."
+    },
+    {
+      "category": "finance",
+      "text": "Обменный курс выражает стоимость одной валюты в другой. При курсе 2 B за 1 A сумма 10 A соответствует 20 B до спреда и комиссий."
+    },
+    {
+      "category": "crypto",
+      "text": "Криптовалюта — цифровой актив, переводы которого используют криптографическое подтверждение и реестр сети. Рыночная цена может меняться; это не банковский вклад."
+    },
+    {
+      "category": "crypto",
+      "text": "Биткоин — одноранговая сеть с собственным активом BTC и доказательством работы. Транзакции записываются в блокчейн; владение и цена — разные вопросы."
+    },
+    {
+      "category": "crypto",
+      "text": "Ethereum — программируемый блокчейн, использующий ETH для комиссий и защиты proof of stake. Приложения могут выполнять смарт-контракты, а не только переводить балансы."
+    },
+    {
+      "category": "crypto",
+      "text": "Блокчейн-токен обычно представляет права или балансы, управляемые контрактом либо протоколом существующей сети. Отдельный блокчейн и рыночная стоимость не обязательны."
+    },
+    {
+      "category": "crypto",
+      "text": "Стейблкоин стремится следовать эталонной стоимости, часто обычной валюте. Привязка может опираться на резервы, залог или алгоритмы, но способна нарушиться."
+    },
+    {
+      "category": "crypto",
+      "text": "Капитализация обычно равна количеству единиц в обращении, умноженному на текущую цену. Миллион единиц по 2 дают 2 миллиона; это не объём вложенных или доступных денег."
+    },
+    {
+      "category": "crypto",
+      "text": "Хеш — результат фиксированной длины, вычисленный из данных хеш-функцией. Малое изменение входа обычно сильно меняет результат; хеширование не является шифрованием."
+    },
+    {
+      "category": "crypto",
+      "text": "Газ измеряет расход вычислительных ресурсов в сетях вроде Ethereum. Израсходованный газ, умноженный на эффективную цену газа, определяет компонент комиссии; сложные операции часто требуют больше газа."
+    },
+    {
+      "category": "crypto",
+      "text": "Кошелёк управляет средствами доступа или интерфейсом подписания транзакций. Активы записаны в реестре, а не физически внутри приложения кошелька."
+    },
+    {
+      "category": "automobile",
+      "text": "Коленчатый вал — Преобразует возвратно-поступательное движение поршней во вращение."
+    },
+    {
+      "category": "automobile",
+      "text": "Воздушный фильтр — Очищает воздух перед поступлением в двигатель."
+    },
+    {
+      "category": "automobile",
+      "text": "Радиатор — Отдаёт тепло охлаждающей жидкости окружающему воздуху."
+    },
+    {
+      "category": "automobile",
+      "text": "Дифференциал — Позволяет ведущим колёсам вращаться с разными скоростями в повороте."
+    },
+    {
+      "category": "automobile",
+      "text": "Амортизатор — Гасит колебания подвески."
+    },
+    {
+      "category": "automobile",
+      "text": "Стабилизатор поперечной устойчивости — Уменьшает крен кузова при поворотах."
+    },
+    {
+      "category": "automobile",
+      "text": "Тормозные колодки — Создают трение о диск или барабан, преобразуя энергию движения в тепло."
+    },
+    {
+      "category": "automobile",
+      "text": "Генератор — Преобразует механическую энергию двигателя в электрическую."
+    },
+    {
+      "category": "automobile",
+      "text": "Салонный фильтр — Очищает воздух, поступающий через вентиляционную систему."
+    },
+    {
+      "category": "automobile",
+      "text": "Тяговый электродвигатель — Преобразует электрическую энергию в механическую, а при рекуперации может работать генератором."
     }
   ],
   "ka": [
@@ -646,6 +1006,126 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "wisdom",
       "text": "პატარა თანმიმდევრული ნაბიჯები იდეას ჩვევად აქცევს."
+    },
+    {
+      "category": "finance",
+      "text": "ინფლაცია ფასების საერთო დონის ხანგრძლივი ზრდაა, რაც ამცირებს მსყიდველობით უნარს. თუ კალათა 100 ღირდა და მოგვიანებით 110 ღირს, მისი ფასი 10%-ით გაიზარდა."
+    },
+    {
+      "category": "finance",
+      "text": "ლიკვიდობა არის სწრაფად ვაჭრობის შესაძლებლობა ფასის მნიშვნელოვანი ცვლილების გარეშე. მიმდინარე ფასთან ახლოს ბევრი მყიდველის მქონე ბაზარი უფრო ლიკვიდურია, ვიდრე ერთი შორეული შეთავაზების მქონე ბაზარი."
+    },
+    {
+      "category": "finance",
+      "text": "პროცენტი სესხით სარგებლობის საფასური ან კაპიტალის გასესხების ანაზღაურებაა. მარტივი წლიური 5%-ით 1000 ერთ წელს 50-ს იძლევა ან ჯდება საკომისიომდე."
+    },
+    {
+      "category": "finance",
+      "text": "ფულადი ნაკადი რეალურად მიღებულ და გადახდილ თანხას ზომავს. საწარმოს, რომელმაც კვირაში 300 მიიღო და 400 გადაიხადა, წმინდა ნაკადი −100 აქვს, მაშინაც კი, თუ სააღრიცხვო მოგება მიიღო."
+    },
+    {
+      "category": "finance",
+      "text": "ორდერების წიგნში ჩანს სხვადასხვა ფასისა და რაოდენობის აქტიური ყიდვისა და გაყიდვის განაცხადები. 10 ერთეულის 5-ად ყიდვის განაცხადი არ ადასტურებს, რომ გარიგება 5-ად უკვე მოხდა."
+    },
+    {
+      "category": "finance",
+      "text": "მოცულობა პერიოდში შესრულებულ გარიგებებს ზომავს ერთეულებით ან ციტირებული ღირებულებით. 10 და 15 ერთეულის გარიგებები 25 ერთეულის მოცულობას ქმნის; ღია ორდერები არ ითვლება."
+    },
+    {
+      "category": "finance",
+      "text": "სანთელი აჩვენებს ინტერვალის გახსნის, მაქსიმუმის, მინიმუმისა და დახურვის ფასებს. O=10, H=14, L=9, C=12 შემთხვევაში სხეული 10–12-ს მოიცავს, ჩრდილები კი 9-სა და 14-ს აღწევს."
+    },
+    {
+      "category": "finance",
+      "text": "სპრედი საუკეთესო გაყიდვისა და საუკეთესო ყიდვის ფასებს შორის სხვაობაა. თუ მყიდველი 98-ს სთავაზობს და გამყიდველი 100-ს ითხოვს, სპრედი 2-ია; ეს ვაჭრობის არაპირდაპირი ხარჯია და არა საკომისიო."
+    },
+    {
+      "category": "finance",
+      "text": "ვოლატილობა ფასის ცვლილებების ზომას აღწერს და არა მათ მიმართულებას. ფასი, რომელიც 100-დან 120-მდე და შემდეგ 90-მდე იცვლება, უფრო მერყევია, ვიდრე 100-ის ახლოს დარჩენილი."
+    },
+    {
+      "category": "finance",
+      "text": "კაპიტალიზაციისას სარგებელი ერიცხება როგორც ძირითად თანხას, ისე დაგროვილ სარგებელს. მუდმივი წლიური 10%-ით 100 ხდება 110, შემდეგ კი ორ წელიწადში 121 საკომისიოს გარეშე."
+    },
+    {
+      "category": "finance",
+      "text": "გაცვლითი კურსი ერთი ვალუტის ფასს მეორეში გამოსახავს. ერთ A-ზე 2 B კურსით 10 A იცვლება 20 B-ად სპრედისა და საკომისიოს გამოკლებამდე."
+    },
+    {
+      "category": "crypto",
+      "text": "კრიპტოვალუტა ციფრული აქტივია, რომლის გადარიცხვები კრიპტოგრაფიულ ავტორიზაციასა და ქსელის რეესტრს იყენებს. მისი საბაზრო ღირებულება შეიძლება მერყეობდეს და ის საბანკო დეპოზიტს არ უდრის."
+    },
+    {
+      "category": "crypto",
+      "text": "ბიტკოინი თანასწორუფლებიან მონაწილეთა ქსელია საკუთარი BTC აქტივით და შესრულებული სამუშაოს მტკიცებულებით. ტრანზაქციები მის ბლოკჩეინში იწერება; ფლობა და ფასი ცალკე საკითხებია."
+    },
+    {
+      "category": "crypto",
+      "text": "ეთერიუმი პროგრამირებადი ბლოკჩეინია, რომელიც ETH-ს ქსელის საკომისიოსა და წილის მტკიცებულებით უსაფრთხოებისთვის იყენებს. აპლიკაციებს მხოლოდ ბალანსის გადარიცხვის ნაცვლად სმარტკონტრაქტების შესრულებაც შეუძლიათ."
+    },
+    {
+      "category": "crypto",
+      "text": "ბლოკჩეინის ტოკენი ჩვეულებრივ არსებული ქსელის კონტრაქტით ან პროტოკოლით მართულ უფლებებს ან ბალანსს წარმოადგენს. მას შეიძლება არ ჰქონდეს ცალკე ბლოკჩეინი ან საბაზრო ღირებულება."
+    },
+    {
+      "category": "crypto",
+      "text": "სტეიბლკოინი საორიენტაციო ღირებულების, ხშირად ფიატური ვალუტის, მიყოლას ისახავს მიზნად. რეზერვებმა, უზრუნველყოფამ ან ალგორითმებმა შეიძლება კავშირი გაამყაროს, მაგრამ ტოკენმა შეიძლება ის დაკარგოს."
+    },
+    {
+      "category": "crypto",
+      "text": "საბაზრო კაპიტალიზაცია ჩვეულებრივ ბრუნვაში მიწოდებას გამრავლებული მიმდინარე ფასზე უდრის. მილიონი ერთეული 2-ად 2 მილიონს იძლევა; ეს არაა ჩადებული ან გასატანად ხელმისაწვდომი ფული."
+    },
+    {
+      "category": "crypto",
+      "text": "ჰეში ფიქსირებული სიგრძის მონაცემთა ანაბეჭდია, რომელსაც ჰეშფუნქცია ითვლის. საწყისი მონაცემის მცირე ცვლილება ჩვეულებრივ მნიშვნელოვნად ცვლის ჰეშს; ჰეშირება დაშიფვრა არ არის."
+    },
+    {
+      "category": "crypto",
+      "text": "გაზი ეთერიუმის მსგავს ქსელებში გამოთვლითი რესურსის გამოყენებას ზომავს. გამოყენებული გაზი გამრავლებული გაზის ეფექტურ ფასზე საკომისიოს კომპონენტს განსაზღვრავს; რთულ ოპერაციებს ხშირად მეტი გაზი სჭირდება."
+    },
+    {
+      "category": "crypto",
+      "text": "საფულე ტრანზაქციის ავტორიზაციისთვის საჭირო მონაცემებს ან ინტერფეისებს მართავს. აქტივები რეესტრშია დაფიქსირებული და ფიზიკურად საფულის აპლიკაციაში არ ინახება."
+    },
+    {
+      "category": "automobile",
+      "text": "მუხლა ლილვი — დგუშების წინ და უკან მოძრაობას ბრუნვით მოძრაობად გარდაქმნის."
+    },
+    {
+      "category": "automobile",
+      "text": "ჰაერის ფილტრი — ასუფთავებს ჰაერს ძრავაში შესვლამდე."
+    },
+    {
+      "category": "automobile",
+      "text": "რადიატორი — გამაგრილებელი სითხის სითბოს გარემომცველ ჰაერს გადასცემს."
+    },
+    {
+      "category": "automobile",
+      "text": "დიფერენციალი — წამყვან ბორბლებს მოსახვევში სხვადასხვა სიჩქარით ბრუნვის საშუალებას აძლევს."
+    },
+    {
+      "category": "automobile",
+      "text": "ამორტიზატორი — აქრობს საკიდარის რხევებს."
+    },
+    {
+      "category": "automobile",
+      "text": "განივი მდგრადობის სტაბილიზატორი — ამცირებს ძარის გვერდით გადახრას მოსახვევებში."
+    },
+    {
+      "category": "automobile",
+      "text": "სამუხრუჭე ხუნდები — დისკთან ან დოლთან ხახუნით მოძრაობის ენერგიას სითბოდ გარდაქმნის."
+    },
+    {
+      "category": "automobile",
+      "text": "გენერატორი — ძრავის მექანიკურ ენერგიას ელექტრულ ენერგიად გარდაქმნის."
+    },
+    {
+      "category": "automobile",
+      "text": "სალონის ჰაერის ფილტრი — ასუფთავებს ვენტილაციის სისტემიდან შემოსულ ჰაერს."
+    },
+    {
+      "category": "automobile",
+      "text": "წევის ელექტროძრავა — ელექტრულ ენერგიას მექანიკურად გარდაქმნის; რეგენერაციული დამუხრუჭებისას შეუძლია გენერატორად მუშაობა."
     }
   ],
   "ar": [
@@ -808,6 +1288,126 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "wisdom",
       "text": "تحول الخطوات الصغيرة المنتظمة الفكرة إلى عادة."
+    },
+    {
+      "category": "finance",
+      "text": "التضخم ارتفاع مستمر في المستوى العام للأسعار يقلل القوة الشرائية. إذا ارتفع سعر سلة سلع من 100 إلى 110 فقد ارتفع بنسبة 10%."
+    },
+    {
+      "category": "finance",
+      "text": "السيولة هي إمكانية إجراء صفقة بسرعة دون تغيير كبير في السعر. السوق الذي يضم مشترين كثيرين بأسعار قريبة من السعر الحالي أكثر سيولة من سوق فيه عرض شراء واحد بسعر بعيد."
+    },
+    {
+      "category": "finance",
+      "text": "الفائدة تكلفة الاقتراض أو مقابل إقراض رأس المال. عند فائدة بسيطة سنوية قدرها 5%، يحقق مبلغ 1000 عائداً أو تكلفة قدرها 50 خلال سنة قبل الرسوم."
+    },
+    {
+      "category": "finance",
+      "text": "يقيس التدفق النقدي الأموال المقبوضة والمدفوعة فعلياً. إذا قبضت شركة 300 ودفعت 400 خلال أسبوع، كان صافي تدفقها −100 حتى لو سجلت ربحاً محاسبياً."
+    },
+    {
+      "category": "finance",
+      "text": "يعرض دفتر الأوامر عروض الشراء والبيع القائمة بأسعار وكميات مختلفة. وجود عرض لشراء 10 وحدات بسعر 5 لا يثبت أن صفقة بهذا السعر قد تمت بالفعل."
+    },
+    {
+      "category": "finance",
+      "text": "يقيس حجم التداول الصفقات المنفذة خلال فترة، بالوحدات أو بالقيمة المقومة. صفقتان بحجم 10 و15 وحدة تعطيان حجماً قدره 25 وحدة؛ ولا تُحتسب الأوامر المفتوحة."
+    },
+    {
+      "category": "finance",
+      "text": "تلخص الشمعة سعر الافتتاح والأعلى والأدنى والإغلاق خلال فترة. إذا كانت O=10 وH=14 وL=9 وC=12، يمتد جسم الشمعة من 10 إلى 12 وتصل الظلال إلى 9 و14."
+    },
+    {
+      "category": "finance",
+      "text": "الفرق السعري هو المسافة بين أفضل سعر بيع وأفضل سعر شراء. إذا عرض المشترون 98 وطلب البائعون 100، فالفرق 2؛ وهو تكلفة تداول ضمنية وليس رسماً مباشراً."
+    },
+    {
+      "category": "finance",
+      "text": "يصف التقلب مقدار تغير الأسعار وليس اتجاهها. السعر الذي ينتقل من 100 إلى 120 ثم إلى 90 أكثر تقلباً من سعر يبقى قريباً من 100."
+    },
+    {
+      "category": "finance",
+      "text": "تُحسب العوائد المركبة على أصل المبلغ والعوائد المتراكمة معاً. عند معدل ثابت 10% سنوياً، يصبح 100 مبلغ 110 ثم 121 بعد سنتين دون رسوم."
+    },
+    {
+      "category": "finance",
+      "text": "يعبر سعر الصرف عن سعر عملة بوحدات عملة أخرى. عند سعر وحدتين من B لكل وحدة من A، تتحول 10 وحدات من A إلى 20 من B قبل الفرق السعري والرسوم."
+    },
+    {
+      "category": "crypto",
+      "text": "العملة المشفرة أصل رقمي تستخدم تحويلاته التفويض بالتشفير وسجل الشبكة. قد تتقلب قيمتها السوقية، وهي ليست وديعة مصرفية."
+    },
+    {
+      "category": "crypto",
+      "text": "بيتكوين شبكة ند لند ذات أصل أصلي هو BTC، تستخدم إثبات العمل. تُسجل المعاملات على سلسلة الكتل الخاصة بها؛ والملكية والسعر مسألتان منفصلتان."
+    },
+    {
+      "category": "crypto",
+      "text": "إيثريوم سلسلة كتل قابلة للبرمجة تستخدم ETH لدفع رسوم الشبكة وتأمينها بإثبات الحصة. يمكن للتطبيقات تنفيذ العقود الذكية بدلاً من نقل الأرصدة فقط."
+    },
+    {
+      "category": "crypto",
+      "text": "يمثل الرمز على سلسلة الكتل عادةً حقوقاً أو أرصدة يديرها عقد أو بروتوكول على شبكة قائمة. ولا يلزم أن تكون له سلسلة مستقلة أو قيمة سوقية."
+    },
+    {
+      "category": "crypto",
+      "text": "تهدف العملة المستقرة إلى تتبع قيمة مرجعية، غالباً عملة تقليدية. قد تدعم الاحتياطيات أو الضمانات أو الخوارزميات هذا الارتباط، لكنه قد ينقطع."
+    },
+    {
+      "category": "crypto",
+      "text": "تساوي القيمة السوقية عادةً المعروض المتداول مضروباً في السعر الحالي. مليون وحدة بسعر 2 تعطي قيمة سوقية قدرها مليونان؛ وهذا ليس مبلغ النقد المستثمر أو المتاح للسحب."
+    },
+    {
+      "category": "crypto",
+      "text": "قيمة التجزئة ناتج ثابت الطول تحسبه دالة تجزئة من البيانات. تغيير بسيط في المدخلات يغير الناتج عادةً بدرجة كبيرة؛ والتجزئة ليست تشفيراً."
+    },
+    {
+      "category": "crypto",
+      "text": "يقيس الغاز استهلاك الموارد الحاسوبية في شبكات مثل إيثريوم. حاصل ضرب الغاز المستهلك في سعره الفعلي يحدد أحد مكونات الرسوم؛ وتتطلب العمليات المعقدة عادةً غازاً أكثر."
+    },
+    {
+      "category": "crypto",
+      "text": "تدير المحفظة بيانات الاعتماد أو واجهات تفويض المعاملات. الأصول مسجلة في السجل ولا تُخزن مادياً داخل تطبيق المحفظة."
+    },
+    {
+      "category": "automobile",
+      "text": "عمود المرفق — يحول الحركة الترددية للمكابس إلى حركة دورانية."
+    },
+    {
+      "category": "automobile",
+      "text": "مرشح الهواء — ينقي الهواء قبل دخوله إلى المحرك."
+    },
+    {
+      "category": "automobile",
+      "text": "المشع (الرادياتير) — ينقل حرارة سائل التبريد إلى الهواء المحيط."
+    },
+    {
+      "category": "automobile",
+      "text": "الترس التفاضلي — يسمح للعجلات الدافعة بالدوران بسرعات مختلفة عند المنعطفات."
+    },
+    {
+      "category": "automobile",
+      "text": "ممتص الصدمات — يخمد اهتزازات نظام التعليق."
+    },
+    {
+      "category": "automobile",
+      "text": "قضيب مقاومة الانقلاب — يقلل ميل الهيكل جانبيًا في المنعطفات."
+    },
+    {
+      "category": "automobile",
+      "text": "بطانات المكابح — تحتك بالقرص أو الأسطوانة لتحويل طاقة الحركة إلى حرارة."
+    },
+    {
+      "category": "automobile",
+      "text": "المولد الكهربائي — يحول الطاقة الميكانيكية للمحرك إلى طاقة كهربائية."
+    },
+    {
+      "category": "automobile",
+      "text": "مرشح هواء المقصورة — ينقي الهواء الداخل عبر نظام التهوية."
+    },
+    {
+      "category": "automobile",
+      "text": "محرك الجر الكهربائي — يحول الطاقة الكهربائية إلى ميكانيكية ويمكن أن يعمل مولدًا عند استعادة الطاقة بالكبح."
     }
   ],
   "hy": [
@@ -970,6 +1570,126 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "wisdom",
       "text": "Փոքր հետևողական քայլերը գաղափարը դարձնում են սովորություն։"
+    },
+    {
+      "category": "finance",
+      "text": "Գնաճը գների ընդհանուր մակարդակի տևական աճն է, որը նվազեցնում է գնողունակությունը։ Եթե ապրանքների զամբյուղն արժեր 100, իսկ հետո՝ 110, դրա գինն աճել է 10%-ով։"
+    },
+    {
+      "category": "finance",
+      "text": "Իրացվելիությունը արագ առևտուր իրականացնելու հնարավորությունն է՝ առանց գինը զգալիորեն փոխելու։ Ընթացիկ գնին մոտ բազմաթիվ գնորդներ ունեցող շուկան ավելի իրացվելի է, քան այն շուկան, որտեղ կա հեռու գնով միայն մեկ գնման առաջարկ։"
+    },
+    {
+      "category": "finance",
+      "text": "Տոկոսը փոխառության արժեքն է կամ վարկ տրամադրելու դիմաց վճարը։ Տարեկան 5% պարզ տոկոսադրույքի դեպքում 1 000-ը մեկ տարում բերում է 50 եկամուտ կամ ծախս՝ առանց միջնորդավճարների։"
+    },
+    {
+      "category": "finance",
+      "text": "Դրամական հոսքը չափում է փաստացի ստացված և վճարված գումարները։ Եթե բիզնեսը այս շաբաթ ստացել է 300 և վճարել 400, զուտ դրամական հոսքը −100 է, նույնիսկ եթե հաշվապահական շահույթ է գրանցվել։"
+    },
+    {
+      "category": "finance",
+      "text": "Պատվերների մատյանը ցույց է տալիս տարբեր գներով և քանակներով գործող գնման ու վաճառքի առաջարկները։ 10 միավորի գնման առաջարկը 5 գնով չի նշանակում, որ այդ գնով արդեն գործարք է կատարվել։"
+    },
+    {
+      "category": "finance",
+      "text": "Ծավալը չափում է ժամանակահատվածում կատարված գործարքները՝ միավորներով կամ գնանշման արժեքով։ 10 և 15 միավորների գործարքները կազմում են 25 միավոր ծավալ. բաց պատվերները չեն հաշվվում։"
+    },
+    {
+      "category": "finance",
+      "text": "Մոմն ամփոփում է որոշակի միջակայքի բացման, առավելագույն, նվազագույն և փակման գները։ O=10, H=14, L=9, C=12 դեպքում մարմինը ընդգրկում է 10–12-ը, իսկ ստվերները հասնում են 9-ի և 14-ի։"
+    },
+    {
+      "category": "finance",
+      "text": "Սփրեդը վաճառքի լավագույն և գնման լավագույն գների տարբերությունն է։ Եթե գնորդներն առաջարկում են 98, իսկ վաճառողները պահանջում են 100, սփրեդը 2 է. այն առևտրի անուղղակի ծախս է, ոչ թե միջնորդավճար։"
+    },
+    {
+      "category": "finance",
+      "text": "Տատանողականությունը նկարագրում է գնի փոփոխությունների չափը, ոչ թե ուղղությունը։ 100-ից 120, ապա 90 փոխվող գինն ավելի անկայուն է, քան 100-ի մոտ մնացողը։"
+    },
+    {
+      "category": "finance",
+      "text": "Կապիտալացման դեպքում եկամտաբերությունը կիրառվում է թե՛ հիմնական գումարի, թե՛ կուտակված եկամուտների նկատմամբ։ Տարեկան հաստատուն 10%-ով 100-ը դառնում է 110, իսկ երկու տարում՝ 121՝ առանց վճարների։"
+    },
+    {
+      "category": "finance",
+      "text": "Փոխարժեքը մեկ արժույթի գինն է մյուսով արտահայտված։ Եթե մեկ A-ն արժե երկու B, ապա 10 A-ն փոխարկվում է 20 B-ի՝ առանց սփրեդի ու միջնորդավճարների։"
+    },
+    {
+      "category": "crypto",
+      "text": "Կրիպտոարժույթը թվային ակտիվ է, որի փոխանցումները կատարվում են գաղտնագրային թույլտվությամբ և ցանցի գրանցամատյանով։ Դրա շուկայական արժեքը կարող է տատանվել, և այն նույնը չէ, ինչ բանկային ավանդը։"
+    },
+    {
+      "category": "crypto",
+      "text": "Բիթքոյնը հավասարազոր մասնակիցների ցանց է՝ սեփական BTC ակտիվով և աշխատանքի ապացույցի մեխանիզմով։ Գործարքները գրանցվում են դրա բլոկչեյնում. սեփականության և գնի հարցերը տարբեր են։"
+    },
+    {
+      "category": "crypto",
+      "text": "Էթերիումը ծրագրավորվող բլոկչեյն է, որն օգտագործում է ETH-ը ցանցային վճարների և բաժնեմասի ապացույցով անվտանգության համար։ Հավելվածները կարող են իրականացնել խելացի պայմանագրեր, ոչ միայն փոխանցել մնացորդներ։"
+    },
+    {
+      "category": "crypto",
+      "text": "Բլոկչեյն թոքենը սովորաբար ներկայացնում է առկա ցանցում պայմանագրով կամ արձանագրությամբ կառավարվող իրավունքներ կամ մնացորդներ։ Այն պարտադիր չէ առանձին բլոկչեյն կամ շուկայական արժեք ունենա։"
+    },
+    {
+      "category": "crypto",
+      "text": "Սթեյբլքոյնը նպատակ ունի հետևելու որոշակի հենանիշային արժեքի, հաճախ՝ պետական արժույթի։ Պահուստները, գրավը կամ ալգորիթմները կարող են ապահովել կապակցումը, սակայն թոքենը կարող է կորցնել այն։"
+    },
+    {
+      "category": "crypto",
+      "text": "Շուկայական կապիտալացումը սովորաբար շրջանառվող առաջարկի և ընթացիկ գնի արտադրյալն է։ Մեկ միլիոն միավորը 2 գնով տալիս է 2 միլիոն. դա ներդրված կամ դուրսբերման համար հասանելի կանխիկ գումարը չէ։"
+    },
+    {
+      "category": "crypto",
+      "text": "Հեշը տվյալներից հեշավորման ֆունկցիայով հաշվարկված հաստատուն երկարության ամփոփ արժեք է։ Մուտքային տվյալների չնչին փոփոխությունը սովորաբար զգալիորեն փոխում է հեշը. հեշավորումը գաղտնագրում չէ։"
+    },
+    {
+      "category": "crypto",
+      "text": "Գազը չափում է հաշվարկային ռեսուրսների օգտագործումը, օրինակ՝ Էթերիումի ցանցում։ Օգտագործված գազը բազմապատկած գազի փաստացի գնով որոշում է վճարի բաղադրիչը. բարդ գործողությունները սովորաբար ավելի շատ գազ են պահանջում։"
+    },
+    {
+      "category": "crypto",
+      "text": "Դրամապանակը կառավարում է գործարքները լիազորելու համար անհրաժեշտ տվյալները կամ միջերեսները։ Ակտիվները գրանցված են գրանցամատյանում, այլ ոչ թե ֆիզիկապես պահված դրամապանակի հավելվածում։"
+    },
+    {
+      "category": "automobile",
+      "text": "Ծնկաձև լիսեռ — Մխոցների հետադարձ-համընթաց շարժումը վերածում է պտտական շարժման։"
+    },
+    {
+      "category": "automobile",
+      "text": "Օդի զտիչ — Մաքրում է օդը մինչև շարժիչ մուտք գործելը։"
+    },
+    {
+      "category": "automobile",
+      "text": "Ռադիատոր — Հովացնող հեղուկի ջերմությունը փոխանցում է շրջակա օդին։"
+    },
+    {
+      "category": "automobile",
+      "text": "Դիֆերենցիալ — Թույլ է տալիս տանող անիվներին շրջադարձերում պտտվել տարբեր արագություններով։"
+    },
+    {
+      "category": "automobile",
+      "text": "Ամորտիզատոր — Մարում է կախոցի տատանումները։"
+    },
+    {
+      "category": "automobile",
+      "text": "Լայնակի կայունության կայունարար — Նվազեցնում է թափքի կողային թեքումը շրջադարձերում։"
+    },
+    {
+      "category": "automobile",
+      "text": "Արգելակային կոճղակներ — Շփվելով սկավառակի կամ թմբուկի հետ՝ շարժման էներգիան վերածում են ջերմության։"
+    },
+    {
+      "category": "automobile",
+      "text": "Գեներատոր — Շարժիչի մեխանիկական էներգիան վերածում է էլեկտրական էներգիայի։"
+    },
+    {
+      "category": "automobile",
+      "text": "Սրահի օդի զտիչ — Մաքրում է օդափոխման համակարգով ներթափանցող օդը։"
+    },
+    {
+      "category": "automobile",
+      "text": "Քարշային էլեկտրաշարժիչ — Էլեկտրական էներգիան վերածում է մեխանիկականի և վերականգնողական արգելակման ժամանակ կարող է գործել որպես գեներատոր։"
     }
   ],
   "pl": [
@@ -1132,6 +1852,126 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "wisdom",
       "text": "Małe regularne kroki zmieniają pomysł w nawyk."
+    },
+    {
+      "category": "finance",
+      "text": "Inflacja to trwały wzrost ogólnego poziomu cen, zmniejszający siłę nabywczą. Jeżeli koszyk kosztował 100, a później 110, jego cena wzrosła o 10%."
+    },
+    {
+      "category": "finance",
+      "text": "Płynność oznacza możliwość szybkiego zawarcia transakcji bez znacznej zmiany ceny. Rynek z wieloma kupującymi oferującymi ceny bliskie bieżącej jest bardziej płynny niż rynek z jedną odległą ofertą."
+    },
+    {
+      "category": "finance",
+      "text": "Odsetki są kosztem pożyczania lub wynagrodzeniem za udostępnienie kapitału. Przy prostym oprocentowaniu 5% rocznie kwota 1000 przynosi lub kosztuje 50 w ciągu roku przed opłatami."
+    },
+    {
+      "category": "finance",
+      "text": "Przepływy pieniężne obejmują rzeczywiste wpływy i wypłaty. Firma otrzymująca 300 i płacąca 400 w tygodniu ma przepływ netto −100, nawet jeśli wykazała zysk."
+    },
+    {
+      "category": "finance",
+      "text": "Księga zleceń pokazuje aktywne oferty kupna i sprzedaży z cenami i ilościami. Oferta kupna 10 jednostek po 5 nie oznacza, że transakcja po tej cenie już nastąpiła."
+    },
+    {
+      "category": "finance",
+      "text": "Wolumen mierzy wykonane transakcje w danym okresie w jednostkach lub wartości kwotowanej. Transakcje obejmujące 10 i 15 jednostek dają wolumen 25; otwarte zlecenia nie są wliczane."
+    },
+    {
+      "category": "finance",
+      "text": "Świeca przedstawia cenę otwarcia, maksimum, minimum i zamknięcia w danym przedziale. Przy O=10, H=14, L=9, C=12 korpus obejmuje 10–12, a cienie sięgają 9 i 14."
+    },
+    {
+      "category": "finance",
+      "text": "Spread to różnica między najlepszą ceną sprzedaży i kupna. Jeżeli kupujący oferują 98, a sprzedający żądają 100, spread wynosi 2. Jest to pośredni koszt handlu, nie prowizja."
+    },
+    {
+      "category": "finance",
+      "text": "Zmienność opisuje wielkość wahań ceny, a nie ich kierunek. Cena rosnąca ze 100 do 120, a następnie spadająca do 90, jest bardziej zmienna niż cena utrzymująca się blisko 100."
+    },
+    {
+      "category": "finance",
+      "text": "Procent składany nalicza zwrot od kapitału i wcześniej zgromadzonych odsetek. Przy stałej stopie 10% rocznie kwota 100 rośnie do 110, a po dwóch latach do 121 bez opłat."
+    },
+    {
+      "category": "finance",
+      "text": "Kurs wyraża cenę jednej waluty w drugiej. Przy 2 B za 1 A kwota 10 A odpowiada 20 B przed spreadem i opłatami."
+    },
+    {
+      "category": "crypto",
+      "text": "Kryptowaluta to cyfrowe aktywo, którego transfery wykorzystują autoryzację kryptograficzną i rejestr sieci. Jego wartość rynkowa może się wahać; nie jest odpowiednikiem lokaty bankowej."
+    },
+    {
+      "category": "crypto",
+      "text": "Bitcoin to sieć peer-to-peer z własnym aktywem BTC, wykorzystująca dowód pracy. Transakcje zapisuje się w jej blockchainie; własność i cena to odrębne kwestie."
+    },
+    {
+      "category": "crypto",
+      "text": "Ethereum jest programowalnym blockchainem wykorzystującym ETH do opłat sieciowych i zabezpieczenia konsensusu proof of stake. Aplikacje mogą wykonywać inteligentne kontrakty, a nie tylko przesyłać środki."
+    },
+    {
+      "category": "crypto",
+      "text": "Token blockchainowy zwykle reprezentuje prawa lub salda zarządzane przez kontrakt albo protokół w istniejącej sieci. Nie musi posiadać własnego blockchaina ani wartości rynkowej."
+    },
+    {
+      "category": "crypto",
+      "text": "Stablecoin ma na celu utrzymanie wartości zbliżonej do punktu odniesienia, często waluty tradycyjnej. Rezerwy, zabezpieczenie lub algorytmy mogą wspierać powiązanie, lecz token może je utracić."
+    },
+    {
+      "category": "crypto",
+      "text": "Kapitalizacja to zwykle iloczyn podaży w obiegu i bieżącej ceny. Milion jednostek po 2 daje 2 miliony; nie jest to kwota wpłaconych ani dostępnych do wypłaty pieniędzy."
+    },
+    {
+      "category": "crypto",
+      "text": "Hash jest skrótem o stałej długości obliczanym z danych przez funkcję skrótu. Niewielka zmiana danych wejściowych zwykle znacząco zmienia wynik; hashowanie nie jest szyfrowaniem."
+    },
+    {
+      "category": "crypto",
+      "text": "Gas mierzy zużycie zasobów obliczeniowych w sieciach takich jak Ethereum. Zużyty gas pomnożony przez jego efektywną cenę określa składnik opłaty; złożone operacje często wymagają większej ilości gasu."
+    },
+    {
+      "category": "crypto",
+      "text": "Portfel zarządza danymi uwierzytelniającymi lub interfejsem autoryzacji transakcji. Aktywa są zapisane w rejestrze, a nie fizycznie przechowywane w aplikacji portfela."
+    },
+    {
+      "category": "automobile",
+      "text": "Wał korbowy — Przekształca ruch posuwisto-zwrotny tłoków w ruch obrotowy."
+    },
+    {
+      "category": "automobile",
+      "text": "Filtr powietrza — Oczyszcza powietrze przed doprowadzeniem do silnika."
+    },
+    {
+      "category": "automobile",
+      "text": "Chłodnica — Oddaje ciepło płynu chłodzącego do otaczającego powietrza."
+    },
+    {
+      "category": "automobile",
+      "text": "Mechanizm różnicowy — Umożliwia kołom napędzanym obracanie się z różnymi prędkościami na zakręcie."
+    },
+    {
+      "category": "automobile",
+      "text": "Amortyzator — Tłumi drgania zawieszenia."
+    },
+    {
+      "category": "automobile",
+      "text": "Stabilizator poprzeczny — Ogranicza przechył nadwozia na zakrętach."
+    },
+    {
+      "category": "automobile",
+      "text": "Klocki i szczęki hamulcowe — Wytwarzają tarcie o tarczę lub bęben, zamieniając energię ruchu w ciepło."
+    },
+    {
+      "category": "automobile",
+      "text": "Alternator — Przekształca energię mechaniczną silnika w energię elektryczną."
+    },
+    {
+      "category": "automobile",
+      "text": "Filtr kabinowy — Oczyszcza powietrze doprowadzane przez układ wentylacji."
+    },
+    {
+      "category": "automobile",
+      "text": "Silnik trakcyjny — Przekształca energię elektryczną w mechaniczną, a podczas rekuperacji może pracować jako generator."
     }
   ],
   "ro": [
@@ -1294,6 +2134,126 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "wisdom",
       "text": "Pașii mici și consecvenți transformă o idee în obicei."
+    },
+    {
+      "category": "finance",
+      "text": "Inflația este o creștere susținută a nivelului general al prețurilor, care reduce puterea de cumpărare. Dacă un coș de bunuri costă 100, apoi 110, prețul său a crescut cu 10%."
+    },
+    {
+      "category": "finance",
+      "text": "Lichiditatea este posibilitatea de a tranzacționa rapid fără a modifica mult prețul. O piață cu numeroși cumpărători aproape de prețul curent este mai lichidă decât una cu o singură ofertă de cumpărare la un preț îndepărtat."
+    },
+    {
+      "category": "finance",
+      "text": "Dobânda este costul împrumutului sau remunerația pentru capitalul împrumutat. La o dobândă anuală simplă de 5%, suma de 1.000 generează un câștig sau un cost de 50 într-un an, înainte de comisioane."
+    },
+    {
+      "category": "finance",
+      "text": "Fluxul de numerar măsoară banii efectiv încasați și plătiți. O firmă care încasează 300 și plătește 400 în această săptămână are un flux net de −100, chiar dacă a înregistrat profit contabil."
+    },
+    {
+      "category": "finance",
+      "text": "Registrul ordinelor afișează ordinele active de cumpărare și vânzare la diverse prețuri și cantități. O ofertă de cumpărare de 10 unități la 5 nu dovedește că a avut deja loc o tranzacție la 5."
+    },
+    {
+      "category": "finance",
+      "text": "Volumul măsoară tranzacțiile efectuate într-o perioadă, în unități sau în valoarea cotată. Tranzacții de 10 și 15 unități produc un volum de 25 de unități; ordinele deschise nu se includ."
+    },
+    {
+      "category": "finance",
+      "text": "O lumânare rezumă prețurile de deschidere, maxim, minim și închidere ale unui interval. Pentru O=10, H=14, L=9, C=12, corpul acoperă 10–12, iar umbrele ajung la 9 și 14."
+    },
+    {
+      "category": "finance",
+      "text": "Spreadul este diferența dintre cel mai bun preț de vânzare și cel mai bun preț de cumpărare. Dacă cumpărătorii oferă 98, iar vânzătorii cer 100, spreadul este 2; este un cost implicit de tranzacționare, nu un comision."
+    },
+    {
+      "category": "finance",
+      "text": "Volatilitatea descrie amplitudinea variațiilor prețurilor, nu direcția lor. Un preț care trece de la 100 la 120 și apoi la 90 variază mai mult decât unul care rămâne aproape de 100."
+    },
+    {
+      "category": "finance",
+      "text": "Capitalizarea aplică randamentul atât principalului, cât și randamentelor acumulate. La o rată constantă de 10% anual, 100 devine 110 și apoi 121 după doi ani, fără comisioane."
+    },
+    {
+      "category": "finance",
+      "text": "Cursul de schimb exprimă prețul unei monede în altă monedă. La 2 B pentru 1 A, suma de 10 A se convertește în 20 B înainte de spread și comisioane."
+    },
+    {
+      "category": "crypto",
+      "text": "O criptomonedă este un activ digital ale cărui transferuri utilizează autorizare criptografică și registrul unei rețele. Valoarea sa de piață poate fluctua și nu este echivalentă cu un depozit bancar."
+    },
+    {
+      "category": "crypto",
+      "text": "Bitcoin este o rețea de tip peer-to-peer cu activ nativ BTC, care utilizează dovada muncii. Tranzacțiile sunt înregistrate în blockchainul său; proprietatea și prețul sunt aspecte distincte."
+    },
+    {
+      "category": "crypto",
+      "text": "Ethereum este un blockchain programabil care utilizează ETH pentru comisioanele rețelei și securitatea bazată pe dovada mizei. Aplicațiile pot executa contracte inteligente, nu doar transfera solduri."
+    },
+    {
+      "category": "crypto",
+      "text": "Un token blockchain reprezintă, de obicei, drepturi sau solduri administrate de un contract sau protocol pe o rețea existentă. Nu are nevoie de blockchain separat și nu are neapărat valoare de piață."
+    },
+    {
+      "category": "crypto",
+      "text": "Un stablecoin urmărește o valoare de referință, adesea o monedă fiduciară. Rezervele, garanțiile sau algoritmii pot susține paritatea, dar tokenul o poate pierde."
+    },
+    {
+      "category": "crypto",
+      "text": "Capitalizarea de piață este în general produsul dintre oferta în circulație și prețul curent. Un milion de unități la 2 înseamnă 2 milioane; nu reprezintă numerarul investit sau disponibil pentru retragere."
+    },
+    {
+      "category": "crypto",
+      "text": "Un hash este un rezumat de lungime fixă calculat din date cu ajutorul unei funcții hash. O modificare minusculă la intrare schimbă de obicei semnificativ rezultatul; hashingul nu este criptare."
+    },
+    {
+      "category": "crypto",
+      "text": "Gazul măsoară consumul resurselor de calcul în rețele precum Ethereum. Gazul consumat înmulțit cu prețul efectiv al gazului determină o componentă a comisionului; operațiunile complexe necesită adesea mai mult gaz."
+    },
+    {
+      "category": "crypto",
+      "text": "Un portofel gestionează datele de autentificare sau interfețele de autorizare a tranzacțiilor. Activele sunt înregistrate în registru, nu stocate fizic în aplicație."
+    },
+    {
+      "category": "automobile",
+      "text": "Arbore cotit — Transformă mișcarea rectilinie alternativă a pistoanelor în rotație."
+    },
+    {
+      "category": "automobile",
+      "text": "Filtru de aer — Purifică aerul înainte de intrarea în motor."
+    },
+    {
+      "category": "automobile",
+      "text": "Radiator — Transferă căldura lichidului de răcire către aerul ambiant."
+    },
+    {
+      "category": "automobile",
+      "text": "Diferențial — Permite roților motoare să se rotească la viteze diferite în viraje."
+    },
+    {
+      "category": "automobile",
+      "text": "Amortizor — Amortizează oscilațiile suspensiei."
+    },
+    {
+      "category": "automobile",
+      "text": "Bară stabilizatoare — Reduce ruliul caroseriei în viraje."
+    },
+    {
+      "category": "automobile",
+      "text": "Plăcuțe și saboți de frână — Produc frecare cu discul sau tamburul, transformând energia mișcării în căldură."
+    },
+    {
+      "category": "automobile",
+      "text": "Alternator — Transformă energia mecanică a motorului în energie electrică."
+    },
+    {
+      "category": "automobile",
+      "text": "Filtru de habitaclu — Purifică aerul care intră prin sistemul de ventilație."
+    },
+    {
+      "category": "automobile",
+      "text": "Motor electric de tracțiune — Transformă energia electrică în energie mecanică și poate funcționa ca generator în timpul recuperării energiei."
     }
   ],
   "de": [
@@ -1456,6 +2416,126 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "wisdom",
       "text": "Kleine regelmäßige Schritte machen eine Idee zur Gewohnheit."
+    },
+    {
+      "category": "finance",
+      "text": "Inflation ist ein anhaltender Anstieg des allgemeinen Preisniveaus, der die Kaufkraft verringert. Kostet ein Warenkorb zunächst 100 und später 110, ist sein Preis um 10 % gestiegen."
+    },
+    {
+      "category": "finance",
+      "text": "Liquidität ist die Möglichkeit, schnell zu handeln, ohne den Preis stark zu beeinflussen. Ein Markt mit vielen Käufern nahe dem aktuellen Preis ist liquider als einer mit nur einem weit entfernten Kaufangebot."
+    },
+    {
+      "category": "finance",
+      "text": "Zinsen sind die Kosten einer Kreditaufnahme oder die Vergütung für verliehenes Kapital. Bei einem einfachen Jahreszins von 5 % ergeben 1.000 innerhalb eines Jahres 50 an Ertrag oder Kosten, vor Gebühren."
+    },
+    {
+      "category": "finance",
+      "text": "Der Cashflow erfasst tatsächlich erhaltene und gezahlte Geldbeträge. Ein Unternehmen, das diese Woche 300 einnimmt und 400 ausgibt, hat einen Netto-Cashflow von −100, selbst wenn es einen Buchgewinn erzielt."
+    },
+    {
+      "category": "finance",
+      "text": "Ein Orderbuch zeigt offene Kauf- und Verkaufsangebote mit unterschiedlichen Preisen und Mengen. Ein Gebot für 10 Einheiten zu 5 belegt nicht, dass bereits ein Handel zum Preis von 5 stattgefunden hat."
+    },
+    {
+      "category": "finance",
+      "text": "Das Volumen erfasst ausgeführte Transaktionen in einem Zeitraum, gemessen in Einheiten oder Gegenwert. Zwei Geschäfte über 10 und 15 Einheiten ergeben ein Volumen von 25 Einheiten; offene Orders zählen nicht."
+    },
+    {
+      "category": "finance",
+      "text": "Eine Kerze fasst Eröffnungs-, Höchst-, Tiefst- und Schlusskurs eines Intervalls zusammen. Bei O=10, H=14, L=9, C=12 reicht der Kerzenkörper von 10 bis 12, die Dochte bis 9 und 14."
+    },
+    {
+      "category": "finance",
+      "text": "Die Spanne ist der Abstand zwischen dem besten Verkaufs- und Kaufpreis. Bieten Käufer 98 und verlangen Verkäufer 100, beträgt der Spread 2; er ist ein indirekter Handelsaufwand, keine Gebühr."
+    },
+    {
+      "category": "finance",
+      "text": "Volatilität bezeichnet die Stärke der Preisschwankungen, nicht deren Richtung. Ein Preis, der von 100 auf 120 und dann auf 90 wechselt, schwankt stärker als einer, der nahe bei 100 bleibt."
+    },
+    {
+      "category": "finance",
+      "text": "Beim Zinseszins werden Erträge sowohl auf das Anfangskapital als auch auf bereits angesammelte Erträge berechnet. Bei konstant 10 % jährlich werden aus 100 zunächst 110 und nach zwei Jahren 121, ohne Gebühren."
+    },
+    {
+      "category": "finance",
+      "text": "Ein Wechselkurs gibt den Preis einer Währung in einer anderen an. Bei 2 B je A lassen sich 10 A vor Spanne und Gebühren in 20 B umtauschen."
+    },
+    {
+      "category": "crypto",
+      "text": "Eine Kryptowährung ist ein digitaler Vermögenswert, dessen Überweisungen kryptografisch autorisiert und in einem Netzwerkregister erfasst werden. Ihr Marktwert kann schwanken; sie ist nicht dasselbe wie eine Bankeinlage."
+    },
+    {
+      "category": "crypto",
+      "text": "Bitcoin ist ein Peer-to-Peer-Netzwerk mit dem nativen Vermögenswert BTC, das Proof of Work verwendet. Transaktionen werden in seiner Blockchain erfasst; Eigentum und Preis sind davon getrennte Fragen."
+    },
+    {
+      "category": "crypto",
+      "text": "Ethereum ist eine programmierbare Blockchain, die ETH für Netzwerkgebühren und ihre Proof-of-Stake-Sicherheit verwendet. Anwendungen können Smart Contracts ausführen, statt lediglich Guthaben zu übertragen."
+    },
+    {
+      "category": "crypto",
+      "text": "Ein Blockchain-Token stellt gewöhnlich Rechte oder Guthaben dar, die ein Vertrag oder Protokoll in einem bestehenden Netzwerk verwaltet. Er benötigt weder eine eigene Blockchain noch einen Marktwert."
+    },
+    {
+      "category": "crypto",
+      "text": "Ein Stablecoin soll einen Referenzwert abbilden, häufig eine Fiatwährung. Reserven, Sicherheiten oder Algorithmen können die Bindung stützen, doch der Token kann sie trotzdem verlieren."
+    },
+    {
+      "category": "crypto",
+      "text": "Die Marktkapitalisierung entspricht üblicherweise der Umlaufmenge multipliziert mit dem aktuellen Preis. Eine Million Einheiten zu 2 ergeben 2 Millionen; das ist weder das investierte noch das auszahlbare Geld."
+    },
+    {
+      "category": "crypto",
+      "text": "Ein Hash ist ein durch eine Hashfunktion aus Daten berechneter Wert mit fester Länge. Schon eine kleine Änderung der Eingabe verändert ihn normalerweise stark; Hashing ist keine Verschlüsselung."
+    },
+    {
+      "category": "crypto",
+      "text": "Gas misst die Nutzung von Rechenressourcen in Netzwerken wie Ethereum. Der Gasverbrauch mal effektivem Gaspreis bestimmt eine Gebührenkomponente; komplexe Operationen benötigen häufig mehr Gas."
+    },
+    {
+      "category": "crypto",
+      "text": "Eine Wallet verwaltet Zugangsdaten oder Schnittstellen zur Autorisierung von Transaktionen. Vermögenswerte werden im Register erfasst und nicht physisch in der Wallet-Anwendung gespeichert."
+    },
+    {
+      "category": "automobile",
+      "text": "Kurbelwelle — Wandelt die Hin- und Herbewegung der Kolben in Drehbewegung um."
+    },
+    {
+      "category": "automobile",
+      "text": "Luftfilter — Reinigt die Luft vor dem Eintritt in den Motor."
+    },
+    {
+      "category": "automobile",
+      "text": "Kühler — Gibt die Wärme des Kühlmittels an die Umgebungsluft ab."
+    },
+    {
+      "category": "automobile",
+      "text": "Differenzial — Ermöglicht unterschiedliche Drehzahlen der Antriebsräder in Kurven."
+    },
+    {
+      "category": "automobile",
+      "text": "Stoßdämpfer — Dämpft Schwingungen der Radaufhängung."
+    },
+    {
+      "category": "automobile",
+      "text": "Stabilisator — Vermindert die Seitenneigung der Karosserie in Kurven."
+    },
+    {
+      "category": "automobile",
+      "text": "Bremsbeläge und Bremsbacken — Erzeugen Reibung an Scheibe oder Trommel und wandeln Bewegungsenergie in Wärme um."
+    },
+    {
+      "category": "automobile",
+      "text": "Lichtmaschine — Wandelt mechanische Motorenergie in elektrische Energie um."
+    },
+    {
+      "category": "automobile",
+      "text": "Innenraumfilter — Reinigt die durch die Lüftung einströmende Luft."
+    },
+    {
+      "category": "automobile",
+      "text": "Traktionselektromotor — Wandelt elektrische in mechanische Energie um und kann bei der Rekuperation als Generator arbeiten."
     }
   ],
   "fr": [
@@ -1618,6 +2698,126 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "wisdom",
       "text": "De petits pas réguliers transforment une idée en habitude."
+    },
+    {
+      "category": "finance",
+      "text": "L'inflation est une hausse durable du niveau général des prix qui réduit le pouvoir d'achat. Si un panier coûte 100 puis 110, son prix a augmenté de 10 %."
+    },
+    {
+      "category": "finance",
+      "text": "La liquidité est la possibilité de négocier rapidement sans modifier fortement le prix. Un marché comptant beaucoup d'acheteurs proches du cours actuel est plus liquide qu'un marché ne comportant qu'une seule offre d'achat éloignée."
+    },
+    {
+      "category": "finance",
+      "text": "L'intérêt est le coût de l'emprunt ou la rémunération du capital prêté. À 5 % d'intérêt annuel simple, 1 000 rapportent ou coûtent 50 en un an, hors frais."
+    },
+    {
+      "category": "finance",
+      "text": "Les flux de trésorerie mesurent les encaissements et décaissements réels. Une entreprise encaissant 300 et payant 400 cette semaine affiche un flux net de −100 même si elle a comptabilisé un bénéfice."
+    },
+    {
+      "category": "finance",
+      "text": "Le carnet d'ordres présente les offres d'achat et de vente en attente à différents prix et quantités. Une offre de 10 unités à 5 ne prouve pas qu'une transaction à 5 a déjà eu lieu."
+    },
+    {
+      "category": "finance",
+      "text": "Le volume mesure les transactions exécutées pendant une période, en unités ou en valeur cotée. Deux transactions de 10 et 15 unités produisent un volume de 25 unités ; les ordres ouverts ne comptent pas."
+    },
+    {
+      "category": "finance",
+      "text": "Un chandelier résume les prix d'ouverture, maximal, minimal et de clôture sur un intervalle. Avec O=10, H=14, L=9, C=12, le corps s'étend de 10 à 12 et les mèches atteignent 9 et 14."
+    },
+    {
+      "category": "finance",
+      "text": "Le spread est l'écart entre la meilleure offre de vente et la meilleure offre d'achat. Si les acheteurs proposent 98 et les vendeurs demandent 100, l'écart est de 2 ; c'est un coût implicite, non une commission."
+    },
+    {
+      "category": "finance",
+      "text": "La volatilité décrit l'ampleur des variations de prix, non leur direction. Un cours passant de 100 à 120 puis à 90 varie davantage qu'un cours restant proche de 100."
+    },
+    {
+      "category": "finance",
+      "text": "La capitalisation applique les rendements au capital et aux gains accumulés. À 10 % constants par an, 100 deviennent 110 puis 121 après deux ans, sans frais."
+    },
+    {
+      "category": "finance",
+      "text": "Le taux de change exprime le prix d'une monnaie dans une autre. Au taux de 2 B pour 1 A, 10 A se convertissent en 20 B avant écart et frais."
+    },
+    {
+      "category": "crypto",
+      "text": "Une cryptomonnaie est un actif numérique dont les transferts utilisent une autorisation cryptographique et un registre réseau. Sa valeur marchande peut fluctuer et elle diffère d'un dépôt bancaire."
+    },
+    {
+      "category": "crypto",
+      "text": "Bitcoin est un réseau pair à pair doté d'un actif natif, BTC, reposant sur la preuve de travail. Les transactions sont inscrites sur sa chaîne de blocs ; la détention et le prix sont deux questions distinctes."
+    },
+    {
+      "category": "crypto",
+      "text": "Ethereum est une chaîne de blocs programmable qui utilise ETH pour les frais de réseau et la sécurité par preuve d'enjeu. Les applications peuvent exécuter des contrats intelligents, pas uniquement transférer des soldes."
+    },
+    {
+      "category": "crypto",
+      "text": "Un jeton de chaîne de blocs représente généralement des droits ou des soldes gérés par un contrat ou un protocole sur un réseau existant. Il ne possède pas nécessairement sa propre chaîne ni une valeur marchande."
+    },
+    {
+      "category": "crypto",
+      "text": "Un stablecoin cherche à suivre une valeur de référence, souvent une monnaie fiduciaire. Des réserves, garanties ou algorithmes peuvent soutenir l'ancrage, mais le jeton peut s'en écarter."
+    },
+    {
+      "category": "crypto",
+      "text": "La capitalisation correspond généralement à l'offre en circulation multipliée par le prix actuel. Un million d'unités à 2 donnent 2 millions ; cela ne représente pas les liquidités investies ou disponibles au retrait."
+    },
+    {
+      "category": "crypto",
+      "text": "Un hash est une empreinte de longueur fixe calculée à partir de données par une fonction de hachage. Une modification minime de l'entrée change normalement fortement l'empreinte ; le hachage n'est pas du chiffrement."
+    },
+    {
+      "category": "crypto",
+      "text": "Le gaz mesure l'utilisation des ressources de calcul sur des réseaux tels qu'Ethereum. Le gaz consommé multiplié par son prix effectif détermine une composante des frais ; les opérations complexes nécessitent souvent davantage de gaz."
+    },
+    {
+      "category": "crypto",
+      "text": "Un portefeuille gère les identifiants ou interfaces d'autorisation de transactions. Les actifs sont inscrits au registre et ne sont pas physiquement stockés dans l'application."
+    },
+    {
+      "category": "automobile",
+      "text": "Vilebrequin — Transforme le mouvement alternatif des pistons en rotation."
+    },
+    {
+      "category": "automobile",
+      "text": "Filtre à air — Purifie l'air avant son entrée dans le moteur."
+    },
+    {
+      "category": "automobile",
+      "text": "Radiateur — Transfère la chaleur du liquide de refroidissement à l'air ambiant."
+    },
+    {
+      "category": "automobile",
+      "text": "Différentiel — Permet aux roues motrices de tourner à des vitesses différentes en virage."
+    },
+    {
+      "category": "automobile",
+      "text": "Amortisseur — Amortit les oscillations de la suspension."
+    },
+    {
+      "category": "automobile",
+      "text": "Barre antiroulis — Réduit le roulis de la carrosserie en virage."
+    },
+    {
+      "category": "automobile",
+      "text": "Plaquettes et mâchoires de frein — Créent un frottement sur le disque ou le tambour et transforment l'énergie cinétique en chaleur."
+    },
+    {
+      "category": "automobile",
+      "text": "Alternateur — Transforme l'énergie mécanique du moteur en énergie électrique."
+    },
+    {
+      "category": "automobile",
+      "text": "Filtre d'habitacle — Purifie l'air entrant par le système de ventilation."
+    },
+    {
+      "category": "automobile",
+      "text": "Moteur électrique de traction — Transforme l'énergie électrique en énergie mécanique et peut fonctionner en générateur lors de la récupération d'énergie."
     }
   ],
   "es": [
@@ -1780,6 +2980,126 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "wisdom",
       "text": "Los pasos pequeños y constantes convierten una idea en hábito."
+    },
+    {
+      "category": "finance",
+      "text": "La inflación es un aumento sostenido del nivel general de precios que reduce el poder adquisitivo. Si una cesta cuesta 100 y luego 110, su precio subió un 10%."
+    },
+    {
+      "category": "finance",
+      "text": "La liquidez es la capacidad de negociar rápidamente sin alterar mucho el precio. Un mercado con muchos compradores cerca del precio actual es más líquido que otro con una sola oferta de compra lejana."
+    },
+    {
+      "category": "finance",
+      "text": "El interés es el coste de pedir prestado o la remuneración por prestar capital. Con un interés anual simple del 5%, 1.000 generan un ingreso o coste de 50 en un año, antes de comisiones."
+    },
+    {
+      "category": "finance",
+      "text": "El flujo de caja mide el dinero efectivamente recibido y pagado. Una empresa que cobra 300 y paga 400 esta semana tiene un flujo neto de −100, aunque haya registrado beneficios."
+    },
+    {
+      "category": "finance",
+      "text": "El libro de órdenes muestra las ofertas de compra y venta pendientes a distintos precios y cantidades. Una oferta de compra de 10 unidades a 5 no demuestra que ya se haya negociado a 5."
+    },
+    {
+      "category": "finance",
+      "text": "El volumen mide las operaciones ejecutadas durante un período, en unidades o valor cotizado. Operaciones de 10 y 15 unidades producen un volumen de 25; las órdenes abiertas no cuentan."
+    },
+    {
+      "category": "finance",
+      "text": "Una vela resume la apertura, máximo, mínimo y cierre de un intervalo. Con O=10, H=14, L=9 y C=12, el cuerpo abarca de 10 a 12 y las mechas llegan a 9 y 14."
+    },
+    {
+      "category": "finance",
+      "text": "El diferencial es la distancia entre la mejor oferta de venta y la mejor oferta de compra. Si los compradores ofrecen 98 y los vendedores piden 100, el diferencial es 2; es un coste implícito, no una comisión."
+    },
+    {
+      "category": "finance",
+      "text": "La volatilidad describe la magnitud de los cambios de precio, no su dirección. Un precio que pasa de 100 a 120 y luego a 90 es más variable que otro que se mantiene cerca de 100."
+    },
+    {
+      "category": "finance",
+      "text": "La capitalización aplica los rendimientos tanto al principal como a los rendimientos acumulados. A un 10% anual constante, 100 se convierten en 110 y luego en 121 después de dos años, sin comisiones."
+    },
+    {
+      "category": "finance",
+      "text": "El tipo de cambio expresa el precio de una moneda en otra. A 2 B por A, 10 A se convierten en 20 B antes del diferencial y las comisiones."
+    },
+    {
+      "category": "crypto",
+      "text": "Una criptomoneda es un activo digital cuyas transferencias utilizan autorización criptográfica y el registro de una red. Su valor de mercado puede fluctuar y no equivale a un depósito bancario."
+    },
+    {
+      "category": "crypto",
+      "text": "Bitcoin es una red entre pares con un activo nativo, BTC, que utiliza prueba de trabajo. Las transacciones se registran en su cadena de bloques; la propiedad y el precio son cuestiones distintas."
+    },
+    {
+      "category": "crypto",
+      "text": "Ethereum es una cadena de bloques programable que utiliza ETH para las comisiones de red y la seguridad mediante prueba de participación. Las aplicaciones pueden ejecutar contratos inteligentes en lugar de limitarse a transferir saldos."
+    },
+    {
+      "category": "crypto",
+      "text": "Un token de cadena de bloques suele representar derechos o saldos gestionados por un contrato o protocolo en una red existente. No necesita una cadena independiente ni tener valor de mercado."
+    },
+    {
+      "category": "crypto",
+      "text": "Una moneda estable busca seguir un valor de referencia, normalmente una moneda fiduciaria. Reservas, garantías o algoritmos pueden respaldar la paridad, pero el token puede perderla."
+    },
+    {
+      "category": "crypto",
+      "text": "La capitalización de mercado suele ser la oferta en circulación multiplicada por el precio actual. Un millón de unidades a 2 da 2 millones; no representa el efectivo invertido ni el disponible para retirar."
+    },
+    {
+      "category": "crypto",
+      "text": "Un hash es un resumen de longitud fija calculado a partir de datos mediante una función hash. Un cambio mínimo en los datos normalmente modifica mucho el resumen; calcular un hash no equivale a cifrar."
+    },
+    {
+      "category": "crypto",
+      "text": "El gas mide el uso de recursos computacionales en redes como Ethereum. El gas consumido multiplicado por su precio efectivo determina un componente de la comisión; las operaciones complejas suelen requerir más gas."
+    },
+    {
+      "category": "crypto",
+      "text": "Una cartera gestiona credenciales o interfaces para autorizar transacciones. Los activos se registran en el libro mayor y no se almacenan físicamente en la aplicación de cartera."
+    },
+    {
+      "category": "automobile",
+      "text": "Cigüeñal — Convierte el movimiento alternativo de los pistones en rotación."
+    },
+    {
+      "category": "automobile",
+      "text": "Filtro de aire — Purifica el aire antes de entrar en el motor."
+    },
+    {
+      "category": "automobile",
+      "text": "Radiador — Transfiere el calor del refrigerante al aire ambiente."
+    },
+    {
+      "category": "automobile",
+      "text": "Diferencial — Permite que las ruedas motrices giren a velocidades distintas en las curvas."
+    },
+    {
+      "category": "automobile",
+      "text": "Amortiguador — Amortigua las oscilaciones de la suspensión."
+    },
+    {
+      "category": "automobile",
+      "text": "Barra estabilizadora — Reduce la inclinación lateral de la carrocería en las curvas."
+    },
+    {
+      "category": "automobile",
+      "text": "Pastillas y zapatas de freno — Generan fricción contra el disco o tambor y convierten la energía del movimiento en calor."
+    },
+    {
+      "category": "automobile",
+      "text": "Alternador — Convierte la energía mecánica del motor en energía eléctrica."
+    },
+    {
+      "category": "automobile",
+      "text": "Filtro del habitáculo — Purifica el aire que entra a través de la ventilación."
+    },
+    {
+      "category": "automobile",
+      "text": "Motor eléctrico de tracción — Convierte la energía eléctrica en mecánica y puede actuar como generador durante la recuperación de energía."
     }
   ],
   "it": [
@@ -1942,6 +3262,126 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "wisdom",
       "text": "Piccoli passi costanti trasformano un'idea in abitudine."
+    },
+    {
+      "category": "finance",
+      "text": "L'inflazione è un aumento persistente del livello generale dei prezzi che riduce il potere d'acquisto. Se un paniere costa 100 e poi 110, il suo prezzo è aumentato del 10%."
+    },
+    {
+      "category": "finance",
+      "text": "La liquidità è la capacità di negoziare rapidamente senza alterare molto il prezzo. Un mercato con molti compratori vicini al prezzo corrente è più liquido di uno con una sola offerta di acquisto lontana."
+    },
+    {
+      "category": "finance",
+      "text": "L'interesse è il costo del denaro preso in prestito o il compenso per il capitale prestato. Con interesse annuo semplice del 5%, 1.000 rendono o costano 50 in un anno prima delle commissioni."
+    },
+    {
+      "category": "finance",
+      "text": "Il flusso di cassa misura il denaro effettivamente incassato e pagato. Un'impresa che incassa 300 e paga 400 questa settimana ha un flusso netto di −100 anche se contabilizza un utile."
+    },
+    {
+      "category": "finance",
+      "text": "Il libro ordini mostra le proposte di acquisto e vendita in sospeso a prezzi e quantità diversi. Una proposta per 10 unità a 5 non dimostra che sia già avvenuto uno scambio a 5."
+    },
+    {
+      "category": "finance",
+      "text": "Il volume misura gli scambi eseguiti in un periodo, in unità o valore quotato. Scambi di 10 e 15 unità producono un volume di 25; gli ordini aperti non contano."
+    },
+    {
+      "category": "finance",
+      "text": "Una candela riassume apertura, massimo, minimo e chiusura di un intervallo. Con O=10, H=14, L=9 e C=12, il corpo va da 10 a 12 e le ombre raggiungono 9 e 14."
+    },
+    {
+      "category": "finance",
+      "text": "Lo spread è la distanza tra il miglior prezzo di vendita e il miglior prezzo di acquisto. Con compratori a 98 e venditori a 100, lo spread è 2: un costo implicito di negoziazione, non una commissione."
+    },
+    {
+      "category": "finance",
+      "text": "La volatilità descrive l'ampiezza delle variazioni di prezzo, non la direzione. Un prezzo che va da 100 a 120 e poi a 90 varia più di uno che resta vicino a 100."
+    },
+    {
+      "category": "finance",
+      "text": "La capitalizzazione genera rendimenti sia sul capitale sia sui rendimenti accumulati. Al tasso annuo costante del 10%, 100 diventano 110 e poi 121 dopo due anni, senza commissioni."
+    },
+    {
+      "category": "finance",
+      "text": "Il tasso di cambio esprime il prezzo di una valuta in un'altra. Con 2 B per A, 10 A si convertono in 20 B prima dello spread e delle commissioni."
+    },
+    {
+      "category": "crypto",
+      "text": "Una criptovaluta è un'attività digitale i cui trasferimenti si basano su autorizzazione crittografica e registro di rete. Il suo valore di mercato può oscillare e non è equivalente a un deposito bancario."
+    },
+    {
+      "category": "crypto",
+      "text": "Bitcoin è una rete peer-to-peer con un'attività nativa, BTC, che usa la prova di lavoro. Le transazioni vengono registrate nella blockchain; proprietà e prezzo sono questioni distinte."
+    },
+    {
+      "category": "crypto",
+      "text": "Ethereum è una blockchain programmabile che usa ETH per le commissioni e la sicurezza tramite prova di partecipazione. Le applicazioni possono eseguire contratti intelligenti oltre a trasferire saldi."
+    },
+    {
+      "category": "crypto",
+      "text": "Un token sulla blockchain rappresenta solitamente diritti o saldi gestiti da un contratto o protocollo su una rete esistente. Non deve necessariamente avere una blockchain propria o un valore di mercato."
+    },
+    {
+      "category": "crypto",
+      "text": "Una stablecoin mira a seguire un valore di riferimento, spesso una valuta legale. Riserve, garanzie o algoritmi possono sostenere la parità, ma il token può comunque perderla."
+    },
+    {
+      "category": "crypto",
+      "text": "La capitalizzazione in genere equivale all'offerta circolante per il prezzo corrente. Un milione di unità a 2 dà 2 milioni; non è il denaro investito o disponibile per il prelievo."
+    },
+    {
+      "category": "crypto",
+      "text": "Un hash è un'impronta di lunghezza fissa calcolata dai dati con una funzione hash. Un piccolo cambiamento nell'input normalmente altera molto l'impronta; l'hashing non è crittografia di cifratura."
+    },
+    {
+      "category": "crypto",
+      "text": "Il gas misura l'uso di risorse computazionali su reti come Ethereum. Il gas consumato moltiplicato per il prezzo effettivo del gas determina una componente della commissione; le operazioni complesse spesso richiedono più gas."
+    },
+    {
+      "category": "crypto",
+      "text": "Un wallet gestisce credenziali o interfacce per autorizzare transazioni. Le attività sono registrate nel libro mastro, non conservate fisicamente nell'applicazione."
+    },
+    {
+      "category": "automobile",
+      "text": "Albero motore — Trasforma il moto alternativo dei pistoni in rotazione."
+    },
+    {
+      "category": "automobile",
+      "text": "Filtro dell'aria — Purifica l'aria prima dell'ingresso nel motore."
+    },
+    {
+      "category": "automobile",
+      "text": "Radiatore — Trasferisce il calore del liquido refrigerante all'aria ambiente."
+    },
+    {
+      "category": "automobile",
+      "text": "Differenziale — Consente alle ruote motrici di girare a velocità diverse in curva."
+    },
+    {
+      "category": "automobile",
+      "text": "Ammortizzatore — Smorza le oscillazioni della sospensione."
+    },
+    {
+      "category": "automobile",
+      "text": "Barra stabilizzatrice — Riduce il rollio della carrozzeria in curva."
+    },
+    {
+      "category": "automobile",
+      "text": "Pastiglie e ganasce dei freni — Creano attrito contro il disco o il tamburo, trasformando l'energia del movimento in calore."
+    },
+    {
+      "category": "automobile",
+      "text": "Alternatore — Trasforma l'energia meccanica del motore in energia elettrica."
+    },
+    {
+      "category": "automobile",
+      "text": "Filtro abitacolo — Purifica l'aria che entra attraverso il sistema di ventilazione."
+    },
+    {
+      "category": "automobile",
+      "text": "Motore elettrico di trazione — Trasforma l'energia elettrica in meccanica e può funzionare da generatore durante il recupero di energia."
     }
   ],
   "pt": [
@@ -2104,6 +3544,126 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "wisdom",
       "text": "Pequenos passos consistentes transformam uma ideia em hábito."
+    },
+    {
+      "category": "finance",
+      "text": "A inflação é uma subida sustentada do nível geral de preços, reduzindo o poder de compra. Se um cabaz custa 100 e depois 110, o seu preço subiu 10%."
+    },
+    {
+      "category": "finance",
+      "text": "A liquidez é a capacidade de negociar rapidamente sem alterar muito o preço. Um mercado com muitos compradores perto do preço atual é mais líquido do que um com uma única oferta distante."
+    },
+    {
+      "category": "finance",
+      "text": "Os juros são o custo de tomar empréstimos ou a remuneração do capital emprestado. A 5% de juros simples anuais, 1.000 rendem ou custam 50 num ano antes de comissões."
+    },
+    {
+      "category": "finance",
+      "text": "O fluxo de caixa mede o dinheiro efetivamente recebido e pago. Uma empresa que recebe 300 e paga 400 esta semana tem um fluxo líquido de −100, mesmo que tenha registado lucro."
+    },
+    {
+      "category": "finance",
+      "text": "O livro de ordens apresenta ofertas de compra e venda pendentes a diferentes preços e quantidades. Uma oferta de compra de 10 unidades a 5 não prova que já ocorreu uma transação a 5."
+    },
+    {
+      "category": "finance",
+      "text": "O volume mede as transações executadas num período, em unidades ou valor cotado. Transações de 10 e 15 unidades geram volume de 25 unidades; ordens abertas não contam."
+    },
+    {
+      "category": "finance",
+      "text": "Uma vela resume abertura, máximo, mínimo e fecho durante um intervalo. Com O=10, H=14, L=9 e C=12, o corpo vai de 10 a 12 e as sombras atingem 9 e 14."
+    },
+    {
+      "category": "finance",
+      "text": "O spread é a diferença entre a melhor oferta de venda e a melhor oferta de compra. Se compradores oferecem 98 e vendedores pedem 100, o spread é 2: um custo implícito, não uma comissão."
+    },
+    {
+      "category": "finance",
+      "text": "A volatilidade descreve a dimensão das variações de preço, não a direção. Um preço que passa de 100 para 120 e depois 90 é mais variável do que um que permanece junto de 100."
+    },
+    {
+      "category": "finance",
+      "text": "A capitalização aplica rendimentos ao capital e aos ganhos já acumulados. A uma taxa constante de 10% por ano, 100 tornam-se 110 e depois 121 ao fim de dois anos, sem comissões."
+    },
+    {
+      "category": "finance",
+      "text": "Uma taxa de câmbio expressa o preço de uma moeda em outra. A 2 B por A, 10 A convertem-se em 20 B antes do spread e comissões."
+    },
+    {
+      "category": "crypto",
+      "text": "Uma criptomoeda é um ativo digital cujas transferências usam autorização criptográfica e um registo da rede. O seu valor de mercado pode oscilar e não equivale a um depósito bancário."
+    },
+    {
+      "category": "crypto",
+      "text": "Bitcoin é uma rede ponto a ponto com um ativo nativo, BTC, que usa prova de trabalho. As transações são registadas na blockchain; propriedade e preço são questões diferentes."
+    },
+    {
+      "category": "crypto",
+      "text": "Ethereum é uma blockchain programável que usa ETH para comissões de rede e segurança por prova de participação. As aplicações podem executar contratos inteligentes em vez de apenas transferir saldos."
+    },
+    {
+      "category": "crypto",
+      "text": "Um token de blockchain geralmente representa direitos ou saldos geridos por um contrato ou protocolo numa rede existente. Não precisa de ter blockchain própria nem valor de mercado."
+    },
+    {
+      "category": "crypto",
+      "text": "Uma stablecoin procura acompanhar um valor de referência, frequentemente uma moeda fiduciária. Reservas, garantias ou algoritmos podem apoiar a paridade, mas o token pode perdê-la."
+    },
+    {
+      "category": "crypto",
+      "text": "A capitalização geralmente é a oferta circulante multiplicada pelo preço atual. Um milhão de unidades a 2 dá 2 milhões; não corresponde ao dinheiro investido ou disponível para levantamento."
+    },
+    {
+      "category": "crypto",
+      "text": "Um hash é um resumo de comprimento fixo calculado a partir de dados por uma função de hash. Uma pequena mudança de entrada normalmente altera muito o resumo; hashing não é cifragem."
+    },
+    {
+      "category": "crypto",
+      "text": "Gas mede o uso de recursos computacionais em redes como Ethereum. O gas utilizado multiplicado pelo preço efetivo do gas determina uma componente da taxa; operações complexas frequentemente exigem mais gas."
+    },
+    {
+      "category": "crypto",
+      "text": "Uma carteira gere credenciais ou interfaces para autorizar transações. Os ativos estão registados no registo da rede, não armazenados fisicamente dentro da aplicação da carteira."
+    },
+    {
+      "category": "automobile",
+      "text": "Cambota — Converte o movimento alternativo dos pistões em rotação."
+    },
+    {
+      "category": "automobile",
+      "text": "Filtro de ar — Purifica o ar antes de entrar no motor."
+    },
+    {
+      "category": "automobile",
+      "text": "Radiador — Transfere o calor do líquido de refrigeração para o ar ambiente."
+    },
+    {
+      "category": "automobile",
+      "text": "Diferencial — Permite que as rodas motrizes rodem a velocidades diferentes nas curvas."
+    },
+    {
+      "category": "automobile",
+      "text": "Amortecedor — Amortece as oscilações da suspensão."
+    },
+    {
+      "category": "automobile",
+      "text": "Barra estabilizadora — Reduz a inclinação lateral da carroçaria nas curvas."
+    },
+    {
+      "category": "automobile",
+      "text": "Pastilhas e maxilas de travão — Criam atrito contra o disco ou tambor, convertendo a energia do movimento em calor."
+    },
+    {
+      "category": "automobile",
+      "text": "Alternador — Converte a energia mecânica do motor em energia elétrica."
+    },
+    {
+      "category": "automobile",
+      "text": "Filtro do habitáculo — Purifica o ar que entra pelo sistema de ventilação."
+    },
+    {
+      "category": "automobile",
+      "text": "Motor elétrico de tração — Converte energia elétrica em mecânica e pode funcionar como gerador durante a recuperação de energia."
     }
   ],
   "nl": [
@@ -2266,6 +3826,126 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "wisdom",
       "text": "Kleine regelmatige stappen veranderen een idee in een gewoonte."
+    },
+    {
+      "category": "finance",
+      "text": "Inflatie is een aanhoudende stijging van het algemene prijspeil, waardoor de koopkracht daalt. Kost een boodschappenmand eerst 100 en later 110, dan is de prijs met 10% gestegen."
+    },
+    {
+      "category": "finance",
+      "text": "Liquiditeit is de mogelijkheid snel te handelen zonder de prijs sterk te beïnvloeden. Een markt met veel kopers rond de huidige prijs is liquider dan een markt met één verafgelegen bieding."
+    },
+    {
+      "category": "finance",
+      "text": "Rente is de prijs van geleend kapitaal of de vergoeding voor uitgeleend kapitaal. Bij 5% enkelvoudige jaarrente levert of kost 1.000 gedurende één jaar 50 vóór kosten."
+    },
+    {
+      "category": "finance",
+      "text": "Kasstroom meet daadwerkelijk ontvangen en betaalde bedragen. Een onderneming die deze week 300 ontvangt en 400 betaalt, heeft een netto kasstroom van −100, ook als zij winst boekt."
+    },
+    {
+      "category": "finance",
+      "text": "Een orderboek toont openstaande biedingen en aanbiedingen op verschillende prijzen en hoeveelheden. Een bod op 10 eenheden tegen 5 bewijst niet dat er al tegen 5 gehandeld is."
+    },
+    {
+      "category": "finance",
+      "text": "Volume meet uitgevoerde transacties binnen een periode, in eenheden of waarde in de tweede munt. Transacties van 10 en 15 eenheden leveren een volume van 25 eenheden op; open orders tellen niet mee."
+    },
+    {
+      "category": "finance",
+      "text": "Een kaars toont openingsprijs, hoogste en laagste prijs en slotkoers binnen een interval. Bij O=10, H=14, L=9, C=12 loopt het lichaam van 10–12 en reiken de schaduwen tot 9 en 14."
+    },
+    {
+      "category": "finance",
+      "text": "De spread is het verschil tussen de beste laat- en biedprijs. Bieden kopers 98 en vragen verkopers 100, dan is de spread 2: een impliciete handelskost, geen provisie."
+    },
+    {
+      "category": "finance",
+      "text": "Volatiliteit beschrijft de omvang van koersbewegingen, niet de richting. Een koers die van 100 naar 120 en daarna naar 90 gaat, schommelt sterker dan een koers rond 100."
+    },
+    {
+      "category": "finance",
+      "text": "Samengestelde rente berekent rendement over zowel de hoofdsom als eerder opgebouwd rendement. Bij constant 10% per jaar groeit 100 eerst tot 110 en na twee jaar tot 121, zonder kosten."
+    },
+    {
+      "category": "finance",
+      "text": "Een wisselkoers drukt de prijs van een munt uit in een andere munt. Bij 2 B per A wordt 10 A omgewisseld in 20 B vóór spread en kosten."
+    },
+    {
+      "category": "crypto",
+      "text": "Een cryptovaluta is een digitaal actief waarvan overdrachten cryptografisch worden geautoriseerd en in een netwerkregister staan. De marktwaarde kan schommelen; het is niet hetzelfde als een bankdeposito."
+    },
+    {
+      "category": "crypto",
+      "text": "Bitcoin is een peer-to-peernetwerk met een eigen actief, BTC, dat proof of work gebruikt. Transacties staan op de blockchain; eigendom en prijs zijn afzonderlijke vragen."
+    },
+    {
+      "category": "crypto",
+      "text": "Ethereum is een programmeerbare blockchain die ETH gebruikt voor netwerkkosten en proof-of-stakebeveiliging. Applicaties kunnen slimme contracten uitvoeren in plaats van alleen saldi over te dragen."
+    },
+    {
+      "category": "crypto",
+      "text": "Een blockchaintoken vertegenwoordigt doorgaans rechten of saldi die door een contract of protocol op een bestaand netwerk worden beheerd. Het hoeft geen eigen blockchain of marktwaarde te hebben."
+    },
+    {
+      "category": "crypto",
+      "text": "Een stablecoin probeert een referentiewaarde te volgen, vaak een fiduciaire munt. Reserves, onderpand of algoritmen kunnen de koppeling ondersteunen, maar deze kan verloren gaan."
+    },
+    {
+      "category": "crypto",
+      "text": "Marktkapitalisatie is doorgaans circulerend aanbod maal de huidige prijs. Eén miljoen eenheden tegen 2 geeft 2 miljoen; dit is niet het geïnvesteerde of opneembare geld."
+    },
+    {
+      "category": "crypto",
+      "text": "Een hash is een samenvatting met vaste lengte, uit gegevens berekend door een hashfunctie. Een kleine wijziging van de invoer verandert de hash normaal sterk; hashing is geen versleuteling."
+    },
+    {
+      "category": "crypto",
+      "text": "Gas meet het gebruik van rekenmiddelen op netwerken zoals Ethereum. Verbruikt gas maal de effectieve gasprijs bepaalt een kostencomponent; complexe bewerkingen vragen vaak meer gas."
+    },
+    {
+      "category": "crypto",
+      "text": "Een wallet beheert authenticatiegegevens of interfaces om transacties te autoriseren. Activa worden op het register bijgehouden en liggen niet fysiek in de walletapplicatie."
+    },
+    {
+      "category": "automobile",
+      "text": "Krukas — Zet de heen-en-weergaande beweging van de zuigers om in rotatie."
+    },
+    {
+      "category": "automobile",
+      "text": "Luchtfilter — Zuivert de lucht voordat deze de motor binnenkomt."
+    },
+    {
+      "category": "automobile",
+      "text": "Radiateur — Draagt warmte van de koelvloeistof over aan de omgevingslucht."
+    },
+    {
+      "category": "automobile",
+      "text": "Differentieel — Laat de aangedreven wielen in bochten met verschillende snelheden draaien."
+    },
+    {
+      "category": "automobile",
+      "text": "Schokdemper — Dempt de bewegingen van de wielophanging."
+    },
+    {
+      "category": "automobile",
+      "text": "Stabilisatorstang — Vermindert het overhellen van de carrosserie in bochten."
+    },
+    {
+      "category": "automobile",
+      "text": "Remblokken en remschoenen — Veroorzaken wrijving tegen schijf of trommel en zetten bewegingsenergie om in warmte."
+    },
+    {
+      "category": "automobile",
+      "text": "Dynamo — Zet mechanische energie van de motor om in elektrische energie."
+    },
+    {
+      "category": "automobile",
+      "text": "Interieurfilter — Zuivert de lucht die via het ventilatiesysteem binnenkomt."
+    },
+    {
+      "category": "automobile",
+      "text": "Elektrische tractiemotor — Zet elektrische energie om in mechanische energie en kan bij energieterugwinning als generator werken."
     }
   ],
   "sv": [
@@ -2428,6 +4108,126 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "wisdom",
       "text": "Små regelbundna steg gör en idé till en vana."
+    },
+    {
+      "category": "finance",
+      "text": "Inflation är en varaktig ökning av den allmänna prisnivån som minskar köpkraften. Om en varukorg kostar 100 och senare 110 har priset ökat med 10 %."
+    },
+    {
+      "category": "finance",
+      "text": "Likviditet är förmågan att handla snabbt utan att påverka priset mycket. En marknad med många köpare nära det aktuella priset är mer likvid än en med ett enda avlägset bud."
+    },
+    {
+      "category": "finance",
+      "text": "Ränta är kostnaden för att låna eller ersättningen för utlånat kapital. Med 5 % enkel årsränta ger eller kostar 1 000 beloppet 50 under ett år före avgifter."
+    },
+    {
+      "category": "finance",
+      "text": "Kassaflöde mäter faktiska in- och utbetalningar. Ett företag som tar emot 300 och betalar 400 denna vecka har ett nettokassaflöde på −100 även om det bokfört vinst."
+    },
+    {
+      "category": "finance",
+      "text": "En orderbok visar utestående köp- och säljorder till olika priser och kvantiteter. Ett bud på 10 enheter till 5 bevisar inte att en affär till 5 redan har skett."
+    },
+    {
+      "category": "finance",
+      "text": "Volym mäter genomförda affärer under en period, i enheter eller noterat värde. Affärer på 10 och 15 enheter ger volym på 25 enheter; öppna order räknas inte."
+    },
+    {
+      "category": "finance",
+      "text": "Ett ljus sammanfattar öppning, högsta, lägsta och stängning under ett intervall. Vid O=10, H=14, L=9, C=12 sträcker sig kroppen mellan 10–12 och vekarna till 9 och 14."
+    },
+    {
+      "category": "finance",
+      "text": "Spread är skillnaden mellan bästa sälj- och köppris. Om köpare bjuder 98 och säljare begär 100 är spreaden 2; det är en implicit handelskostnad, inte en avgift."
+    },
+    {
+      "category": "finance",
+      "text": "Volatilitet beskriver prisförändringarnas storlek, inte deras riktning. Ett pris som går från 100 till 120 och sedan 90 varierar mer än ett som stannar nära 100."
+    },
+    {
+      "category": "finance",
+      "text": "Kapitalisering innebär att avkastning tillämpas både på kapitalet och ackumulerad avkastning. Med konstant 10 % per år blir 100 först 110 och sedan 121 efter två år, utan avgifter."
+    },
+    {
+      "category": "finance",
+      "text": "En växelkurs uttrycker priset på en valuta i en annan. Vid 2 B per A omvandlas 10 A till 20 B före spread och avgifter."
+    },
+    {
+      "category": "crypto",
+      "text": "En kryptovaluta är en digital tillgång vars överföringar använder kryptografisk auktorisering och ett nätverks register. Marknadsvärdet kan variera och den är inte samma sak som en bankinsättning."
+    },
+    {
+      "category": "crypto",
+      "text": "Bitcoin är ett distribuerat nätverk från nod till nod med inbyggd tillgång BTC och bevis på arbete. Transaktioner registreras i blockkedjan; ägande och pris är skilda frågor."
+    },
+    {
+      "category": "crypto",
+      "text": "Ethereum är en programmerbar blockkedja som använder ETH för nätverksavgifter och säkerhet genom bevis på insats. Program kan köra smarta kontrakt i stället för att bara överföra saldon."
+    },
+    {
+      "category": "crypto",
+      "text": "En blockkedjetoken representerar vanligen rättigheter eller saldon som hanteras av ett kontrakt eller protokoll i ett befintligt nätverk. Den behöver inte ha en egen blockkedja eller marknadsvärde."
+    },
+    {
+      "category": "crypto",
+      "text": "En stablecoin försöker följa ett referensvärde, ofta en fiatvaluta. Reserver, säkerheter eller algoritmer kan stödja kopplingen, men tokenen kan ändå förlora den."
+    },
+    {
+      "category": "crypto",
+      "text": "Marknadsvärde är vanligen cirkulerande utbud multiplicerat med aktuellt pris. En miljon enheter till 2 ger 2 miljoner; det är inte investerade eller uttagbara kontanter."
+    },
+    {
+      "category": "crypto",
+      "text": "En hash är ett sammandrag med fast längd, beräknat från data med en hashfunktion. En liten ändring i indata ändrar normalt sammandraget kraftigt; hashning är inte kryptering."
+    },
+    {
+      "category": "crypto",
+      "text": "Gas mäter användningen av beräkningsresurser i nätverk som Ethereum. Använd gas multiplicerad med effektivt gaspris bestämmer en avgiftskomponent; komplicerade åtgärder kräver ofta mer gas."
+    },
+    {
+      "category": "crypto",
+      "text": "En plånbok hanterar behörighetsuppgifter eller gränssnitt för att auktorisera transaktioner. Tillgångar registreras i registret och lagras inte fysiskt i plånboksprogrammet."
+    },
+    {
+      "category": "automobile",
+      "text": "Vevaxel — Omvandlar kolvarnas fram- och återgående rörelse till rotation."
+    },
+    {
+      "category": "automobile",
+      "text": "Luftfilter — Renar luften innan den når motorn."
+    },
+    {
+      "category": "automobile",
+      "text": "Kylare — Överför värme från kylvätskan till omgivningsluften."
+    },
+    {
+      "category": "automobile",
+      "text": "Differential — Gör att drivhjulen kan rotera med olika hastighet i kurvor."
+    },
+    {
+      "category": "automobile",
+      "text": "Stötdämpare — Dämpar hjulupphängningens svängningar."
+    },
+    {
+      "category": "automobile",
+      "text": "Krängningshämmare — Minskar karossens krängning i kurvor."
+    },
+    {
+      "category": "automobile",
+      "text": "Bromsbelägg och bromsbackar — Skapar friktion mot skivan eller trumman och omvandlar rörelseenergi till värme."
+    },
+    {
+      "category": "automobile",
+      "text": "Generator — Omvandlar mekanisk energi från motorn till elektrisk energi."
+    },
+    {
+      "category": "automobile",
+      "text": "Kupéfilter — Renar luften som kommer in via ventilationssystemet."
+    },
+    {
+      "category": "automobile",
+      "text": "Elektrisk drivmotor — Omvandlar elektrisk energi till mekanisk energi och kan fungera som generator vid energiåtervinning."
     }
   ],
   "no": [
@@ -2590,6 +4390,126 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "wisdom",
       "text": "Små regelmessige skritt gjør en idé til en vane."
+    },
+    {
+      "category": "finance",
+      "text": "Inflasjon er en vedvarende økning i det generelle prisnivået som reduserer kjøpekraften. Hvis en varekurv koster 100 og senere 110, har prisen økt med 10 %."
+    },
+    {
+      "category": "finance",
+      "text": "Likviditet er evnen til å handle raskt uten at prisen endres mye. Et marked med mange kjøpere nær dagens pris er mer likvid enn et marked med ett enkelt bud langt unna."
+    },
+    {
+      "category": "finance",
+      "text": "Rente er kostnaden ved å låne eller betalingen for å låne ut kapital. Med 5 % enkel årlig rente gir 1 000 en inntekt eller kostnad på 50 i ett år før gebyrer."
+    },
+    {
+      "category": "finance",
+      "text": "Kontantstrøm måler penger som faktisk mottas og betales. En virksomhet som mottar 300 og betaler 400 denne uken, har netto kontantstrøm på −100 selv om den bokførte et overskudd."
+    },
+    {
+      "category": "finance",
+      "text": "En ordrebok viser utestående kjøps- og salgstilbud til ulike priser og mengder. Et bud på 10 enheter til 5 er ikke bevis på at handel til 5 allerede har skjedd."
+    },
+    {
+      "category": "finance",
+      "text": "Volum måler utførte transaksjoner i en periode, i enheter eller notert verdi. Handler på 10 og 15 enheter gir volum på 25 enheter; åpne ordrer teller ikke."
+    },
+    {
+      "category": "finance",
+      "text": "En lysestake oppsummerer åpning, høyeste, laveste og sluttkurs i et intervall. Med O=10, H=14, L=9 og C=12 strekker kroppen seg fra 10 til 12 og skyggene til 9 og 14."
+    },
+    {
+      "category": "finance",
+      "text": "Spread er avstanden mellom beste salgspris og beste kjøpsbud. Hvis kjøpere byr 98 og selgere ber om 100, er spread 2; det er en indirekte handelskostnad, ikke et gebyr."
+    },
+    {
+      "category": "finance",
+      "text": "Volatilitet beskriver størrelsen på prisendringer, ikke retningen. En pris som går fra 100 til 120 og så til 90, varierer mer enn en som holder seg nær 100."
+    },
+    {
+      "category": "finance",
+      "text": "Rentes rente beregner avkastning på både hovedstol og opparbeidet avkastning. Med konstant 10 % årlig blir 100 til 110 og deretter 121 etter to år uten gebyrer."
+    },
+    {
+      "category": "finance",
+      "text": "En valutakurs uttrykker prisen på én valuta i en annen. Ved 2 B per A omregnes 10 A til 20 B før spread og gebyrer."
+    },
+    {
+      "category": "crypto",
+      "text": "Kryptovaluta er en digital eiendel hvis overføringer bruker kryptografisk autorisasjon og et nettverks hovedbok. Markedsverdien kan svinge, og den er ikke det samme som et bankinnskudd."
+    },
+    {
+      "category": "crypto",
+      "text": "Bitcoin er et peer-to-peer-nettverk med en opprinnelig eiendel, BTC, som bruker arbeidsbevis. Transaksjoner registreres på blokkjeden; eierskap og pris er separate spørsmål."
+    },
+    {
+      "category": "crypto",
+      "text": "Ethereum er en programmerbar blokkjede som bruker ETH for nettverksgebyrer og sikkerhet gjennom innsatsbevis. Applikasjoner kan kjøre smarte kontrakter og ikke bare overføre saldoer."
+    },
+    {
+      "category": "crypto",
+      "text": "Et blokkjedetoken representerer vanligvis rettigheter eller saldoer administrert av en kontrakt eller protokoll på et eksisterende nettverk. Det trenger ikke ha egen blokkjede eller noen markedsverdi."
+    },
+    {
+      "category": "crypto",
+      "text": "En stablecoin har som mål å følge en referanseverdi, ofte en fiatvaluta. Reserver, sikkerhet eller algoritmer kan støtte kursbindingen, men tokenet kan likevel miste den."
+    },
+    {
+      "category": "crypto",
+      "text": "Markedsverdi er vanligvis sirkulerende tilbud multiplisert med dagens pris. Én million enheter til 2 gir 2 millioner; dette er ikke pengene investert eller tilgjengelige for uttak."
+    },
+    {
+      "category": "crypto",
+      "text": "En hash er et sammendrag med fast lengde beregnet fra data gjennom en hashfunksjon. En liten endring i inndata endrer normalt sammendraget mye; hashing er ikke kryptering."
+    },
+    {
+      "category": "crypto",
+      "text": "Gas måler bruk av beregningsressurser på nettverk som Ethereum. Brukt gas multiplisert med effektiv gaspris bestemmer en del av gebyret; komplekse operasjoner krever ofte mer gas."
+    },
+    {
+      "category": "crypto",
+      "text": "En lommebok administrerer legitimasjon eller grensesnitt for å autorisere transaksjoner. Eiendelene er registrert i hovedboken og lagres ikke fysisk i lommebokappen."
+    },
+    {
+      "category": "automobile",
+      "text": "Veivaksel — Omdanner stemplenes frem- og tilbakegående bevegelse til rotasjon."
+    },
+    {
+      "category": "automobile",
+      "text": "Luftfilter — Renser luften før den kommer inn i motoren."
+    },
+    {
+      "category": "automobile",
+      "text": "Radiator — Overfører varme fra kjølevæsken til omgivelsesluften."
+    },
+    {
+      "category": "automobile",
+      "text": "Differensial — Lar drivhjulene rotere med ulik hastighet i svinger."
+    },
+    {
+      "category": "automobile",
+      "text": "Støtdemper — Demper svingninger i hjulopphenget."
+    },
+    {
+      "category": "automobile",
+      "text": "Stabilisatorstag — Reduserer krengning av karosseriet i svinger."
+    },
+    {
+      "category": "automobile",
+      "text": "Bremseklosser og bremsesko — Skaper friksjon mot skiven eller trommelen og omdanner bevegelsesenergi til varme."
+    },
+    {
+      "category": "automobile",
+      "text": "Dynamo — Omdanner mekanisk energi fra motoren til elektrisk energi."
+    },
+    {
+      "category": "automobile",
+      "text": "Kupéfilter — Renser luften som kommer inn gjennom ventilasjonssystemet."
+    },
+    {
+      "category": "automobile",
+      "text": "Elektrisk fremdriftsmotor — Omdanner elektrisk energi til mekanisk energi og kan fungere som generator ved energigjenvinning."
     }
   ],
   "da": [
@@ -2752,6 +4672,126 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "wisdom",
       "text": "Små regelmæssige skridt gør en idé til en vane."
+    },
+    {
+      "category": "finance",
+      "text": "Inflation er en vedvarende stigning i det generelle prisniveau, som reducerer købekraften. Hvis en varekurv koster 100 og senere 110, er prisen steget med 10 %."
+    },
+    {
+      "category": "finance",
+      "text": "Likviditet er muligheden for at handle hurtigt uden at påvirke prisen væsentligt. Et marked med mange købere tæt på den aktuelle pris er mere likvidt end et med et enkelt fjernt bud."
+    },
+    {
+      "category": "finance",
+      "text": "Renten er omkostningen ved at låne eller betalingen for at udlåne kapital. Ved 5 % simpel årlig rente giver 1.000 et afkast eller en omkostning på 50 over ét år før gebyrer."
+    },
+    {
+      "category": "finance",
+      "text": "Pengestrøm måler faktisk modtagne og udbetalte penge. En virksomhed, som modtager 300 og betaler 400 denne uge, har en nettopengestrøm på −100, selv om den har bogført et overskud."
+    },
+    {
+      "category": "finance",
+      "text": "En ordrebog viser udestående købs- og salgsordrer med forskellige priser og mængder. Et bud på 10 enheder til 5 er ikke bevis for, at en handel til 5 allerede er gennemført."
+    },
+    {
+      "category": "finance",
+      "text": "Volumen måler udførte handler i en periode, i enheder eller noteret værdi. Handler med 10 og 15 enheder giver en volumen på 25 enheder; åbne ordrer tæller ikke med."
+    },
+    {
+      "category": "finance",
+      "text": "En lysestage sammenfatter åbningskurs, højeste og laveste kurs samt lukkekurs i et interval. Ved O=10, H=14, L=9, C=12 går kroppen fra 10 til 12, mens skyggerne når 9 og 14."
+    },
+    {
+      "category": "finance",
+      "text": "Spreadet er forskellen mellem bedste salgspris og bedste købsbud. Hvis køberne byder 98, og sælgerne kræver 100, er spreadet 2; det er en indirekte handelsomkostning, ikke et gebyr."
+    },
+    {
+      "category": "finance",
+      "text": "Volatilitet beskriver størrelsen af prisændringerne, ikke deres retning. En pris, der går fra 100 til 120 og derefter til 90, varierer mere end en pris, der forbliver tæt på 100."
+    },
+    {
+      "category": "finance",
+      "text": "Ved forrentning med renters rente beregnes afkast af både hovedstolen og det opsamlede afkast. Ved konstant 10 % om året bliver 100 til 110 og derefter til 121 efter to år, uden gebyrer."
+    },
+    {
+      "category": "finance",
+      "text": "En valutakurs udtrykker prisen på én valuta i en anden. Ved 2 B pr. A kan 10 A veksles til 20 B før spread og gebyrer."
+    },
+    {
+      "category": "crypto",
+      "text": "En kryptovaluta er et digitalt aktiv, hvis overførsler bruger kryptografisk autorisation og et netværks register. Markedsværdien kan svinge, og den er ikke det samme som et bankindskud."
+    },
+    {
+      "category": "crypto",
+      "text": "Bitcoin er et peer-to-peer-netværk med sit eget aktiv BTC, der bruger proof of work. Transaktioner registreres på dets blockchain; ejerskab og pris er separate spørgsmål."
+    },
+    {
+      "category": "crypto",
+      "text": "Ethereum er en programmerbar blockchain, der bruger ETH til netværksgebyrer og proof of stake-sikkerhed. Applikationer kan køre smarte kontrakter frem for kun at overføre saldi."
+    },
+    {
+      "category": "crypto",
+      "text": "En blockchain-token repræsenterer normalt rettigheder eller saldi, der forvaltes af en kontrakt eller protokol på et eksisterende netværk. Den behøver ikke have sin egen blockchain eller nogen markedsværdi."
+    },
+    {
+      "category": "crypto",
+      "text": "En stablecoin har til formål at følge en referenceværdi, ofte en fiatvaluta. Reserver, sikkerhed eller algoritmer kan støtte kursbindingen, men tokenen kan stadig miste den."
+    },
+    {
+      "category": "crypto",
+      "text": "Markedsværdien er normalt det cirkulerende udbud ganget med den aktuelle pris. En million enheder til 2 giver 2 millioner; det er ikke de kontanter, der er investeret eller tilgængelige for udbetaling."
+    },
+    {
+      "category": "crypto",
+      "text": "En hash er et resumé med fast længde, beregnet fra data med en hashfunktion. En lille ændring i input ændrer normalt hashen væsentligt; hashing er ikke kryptering."
+    },
+    {
+      "category": "crypto",
+      "text": "Gas måler forbrug af beregningsressourcer på netværk som Ethereum. Forbrugt gas ganget med den effektive gaspris bestemmer en del af gebyret; komplekse operationer kræver ofte mere gas."
+    },
+    {
+      "category": "crypto",
+      "text": "En wallet administrerer oplysninger eller grænseflader til at godkende transaktioner. Aktiver registreres i registeret og opbevares ikke fysisk i walletens applikation."
+    },
+    {
+      "category": "automobile",
+      "text": "Krumtapaksel — Omdanner stemplernes frem- og tilbagegående bevægelse til rotation."
+    },
+    {
+      "category": "automobile",
+      "text": "Luftfilter — Renser luften, før den kommer ind i motoren."
+    },
+    {
+      "category": "automobile",
+      "text": "Køler — Afgiver varme fra kølevæsken til omgivelsernes luft."
+    },
+    {
+      "category": "automobile",
+      "text": "Differentiale — Lader drivhjulene rotere med forskellige hastigheder i sving."
+    },
+    {
+      "category": "automobile",
+      "text": "Støddæmper — Dæmper svingninger i hjulophænget."
+    },
+    {
+      "category": "automobile",
+      "text": "Krængningsstabilisator — Reducerer karrosseriets krængning i sving."
+    },
+    {
+      "category": "automobile",
+      "text": "Bremseklodser og bremsesko — Skaber friktion mod skiven eller tromlen og omdanner bevægelsesenergi til varme."
+    },
+    {
+      "category": "automobile",
+      "text": "Generator — Omdanner motorens mekaniske energi til elektrisk energi."
+    },
+    {
+      "category": "automobile",
+      "text": "Kabinefilter — Renser luften, som kommer ind gennem ventilationssystemet."
+    },
+    {
+      "category": "automobile",
+      "text": "Elektrisk drivmotor — Omdanner elektrisk energi til mekanisk energi og kan fungere som generator ved energigenvinding."
     }
   ],
   "fi": [
@@ -2914,6 +4954,126 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "wisdom",
       "text": "Pienet johdonmukaiset askeleet muuttavat idean tavaksi."
+    },
+    {
+      "category": "finance",
+      "text": "Inflaatio on yleisen hintatason jatkuva nousu, joka vähentää ostovoimaa. Jos ostoskori maksaa ensin 100 ja myöhemmin 110, sen hinta nousi 10 %."
+    },
+    {
+      "category": "finance",
+      "text": "Likviditeetti tarkoittaa kykyä käydä kauppaa nopeasti ilman suurta hintavaikutusta. Markkinat, joilla on useita ostajia lähellä nykyhintaa, ovat likvidimmät kuin markkinat, joilla on vain yksi kaukainen ostotarjous."
+    },
+    {
+      "category": "finance",
+      "text": "Korko on lainan kustannus tai korvaus pääoman lainaamisesta. Jos yksinkertainen vuosikorko on 5 %, 1 000 tuottaa tai maksaa 50 vuodessa ennen kuluja."
+    },
+    {
+      "category": "finance",
+      "text": "Kassavirta mittaa todellisia saatuja ja maksettuja rahamääriä. Yrityksen saadessa tällä viikolla 300 ja maksaessa 400 nettokassavirta on −100, vaikka se olisi kirjannut voittoa."
+    },
+    {
+      "category": "finance",
+      "text": "Toimeksiantokirja näyttää avoimet osto- ja myyntitarjoukset eri hinnoilla ja määrillä. 10 yksikön tarjous hintaan 5 ei todista, että kauppa hintaan 5 on jo tehty."
+    },
+    {
+      "category": "finance",
+      "text": "Volyymi mittaa ajanjakson toteutuneita kauppoja yksikköinä tai noteerattuna arvona. 10 ja 15 yksikön kaupat tuottavat 25 yksikön volyymin; avoimia toimeksiantoja ei lasketa mukaan."
+    },
+    {
+      "category": "finance",
+      "text": "Kynttilä tiivistää ajanjakson avaus-, ylin-, alin- ja päätöshinnan. Kun O=10, H=14, L=9 ja C=12, runko ulottuu 10–12:een ja sydänlangat 9:ään ja 14:ään."
+    },
+    {
+      "category": "finance",
+      "text": "Spread on parhaan myynti- ja ostotarjouksen välinen erotus. Jos ostajat tarjoavat 98 ja myyjät pyytävät 100, spread on 2; se on epäsuora kaupankäyntikustannus, ei palkkio."
+    },
+    {
+      "category": "finance",
+      "text": "Volatiliteetti kuvaa hintamuutosten suuruutta, ei suuntaa. Hinta, joka nousee 100:sta 120:een ja laskee sitten 90:een, vaihtelee enemmän kuin lähellä 100:aa pysyvä hinta."
+    },
+    {
+      "category": "finance",
+      "text": "Korkoa korolle -ilmiössä tuotot kohdistuvat sekä pääomaan että kertyneisiin tuottoihin. Vakiolla 10 %:n vuosituotolla 100 muuttuu 110:ksi ja sitten 121:ksi kahdessa vuodessa ilman kuluja."
+    },
+    {
+      "category": "finance",
+      "text": "Valuuttakurssi ilmaisee yhden valuutan hinnan toisessa. Kurssilla 2 B:tä yhtä A:ta kohti 10 A:ta muuttuu 20 B:ksi ennen spreadia ja maksuja."
+    },
+    {
+      "category": "crypto",
+      "text": "Kryptovaluutta on digitaalinen omaisuuserä, jonka siirrot käyttävät kryptografista valtuutusta ja verkon tilikirjaa. Markkina-arvo voi vaihdella eikä se ole sama kuin pankkitalletus."
+    },
+    {
+      "category": "crypto",
+      "text": "Bitcoin on vertaisverkko, johon kuuluu natiivi BTC-vara ja joka käyttää työntodistetta. Tapahtumat kirjataan lohkoketjuun; omistus ja hinta ovat erillisiä kysymyksiä."
+    },
+    {
+      "category": "crypto",
+      "text": "Ethereum on ohjelmoitava lohkoketju, joka käyttää ETH:ta verkkomaksuihin ja panostodisteen turvallisuuteen. Sovellukset voivat suorittaa älysopimuksia pelkkien saldosiirtojen sijaan."
+    },
+    {
+      "category": "crypto",
+      "text": "Lohkoketjutoken edustaa tavallisesti oikeuksia tai saldoja, joita sopimus tai protokolla hallinnoi olemassa olevassa verkossa. Sillä ei tarvitse olla omaa lohkoketjua tai markkina-arvoa."
+    },
+    {
+      "category": "crypto",
+      "text": "Stablecoin pyrkii seuraamaan viitearvoa, usein fiat-valuuttaa. Varannot, vakuudet tai algoritmit voivat tukea kiinnitystä, mutta token voi silti menettää sen."
+    },
+    {
+      "category": "crypto",
+      "text": "Markkina-arvo on yleensä kiertävä tarjonta kerrottuna nykyhinnalla. Miljoona yksikköä hintaan 2 antaa 2 miljoonaa; se ei ole sijoitettua tai nostettavissa olevaa käteistä."
+    },
+    {
+      "category": "crypto",
+      "text": "Hash on kiinteän pituinen tiiviste, joka lasketaan tiedosta tiivistefunktiolla. Pieni syötteen muutos muuttaa tavallisesti tiivistettä paljon; tiivistäminen ei ole salausta."
+    },
+    {
+      "category": "crypto",
+      "text": "Gas mittaa laskentaresurssien käyttöä esimerkiksi Ethereum-verkossa. Käytetty gas kerrottuna toteutuneella gas-hinnalla määrää maksun osan; monimutkaiset toiminnot vaativat usein enemmän gasia."
+    },
+    {
+      "category": "crypto",
+      "text": "Lompakko hallitsee tunnisteita tai käyttöliittymiä tapahtumien valtuuttamiseksi. Varat kirjataan tilikirjaan, eivätkä ne ole fyysisesti lompakkosovelluksessa."
+    },
+    {
+      "category": "automobile",
+      "text": "Kampiakseli — Muuntaa mäntien edestakaisen liikkeen pyörimisliikkeeksi."
+    },
+    {
+      "category": "automobile",
+      "text": "Ilmansuodatin — Puhdistaa ilman ennen sen pääsyä moottoriin."
+    },
+    {
+      "category": "automobile",
+      "text": "Jäähdytin — Luovuttaa jäähdytysnesteen lämpöä ympäröivään ilmaan."
+    },
+    {
+      "category": "automobile",
+      "text": "Tasauspyörästö — Mahdollistaa vetävien pyörien eri pyörimisnopeudet kaarteissa."
+    },
+    {
+      "category": "automobile",
+      "text": "Iskunvaimennin — Vaimentaa jousituksen heilahteluja."
+    },
+    {
+      "category": "automobile",
+      "text": "Kallistuksenvakain — Vähentää korin kallistumista kaarteissa."
+    },
+    {
+      "category": "automobile",
+      "text": "Jarrupalat ja jarrukengät — Synnyttävät kitkaa levyä tai rumpua vasten ja muuttavat liike-energian lämmöksi."
+    },
+    {
+      "category": "automobile",
+      "text": "Laturi — Muuntaa moottorin mekaanisen energian sähköenergiaksi."
+    },
+    {
+      "category": "automobile",
+      "text": "Raitisilmasuodatin — Puhdistaa ilmanvaihtojärjestelmän kautta tulevan ilman."
+    },
+    {
+      "category": "automobile",
+      "text": "Sähköinen ajomoottori — Muuntaa sähköenergian mekaaniseksi energiaksi ja voi toimia generaattorina energian talteenotossa."
     }
   ],
   "cs": [
@@ -3076,6 +5236,126 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "wisdom",
       "text": "Malé pravidelné kroky promění nápad ve zvyk."
+    },
+    {
+      "category": "finance",
+      "text": "Inflace je trvalý růst celkové cenové hladiny, který snižuje kupní sílu. Pokud koš zboží stojí 100 a později 110, jeho cena vzrostla o 10 %."
+    },
+    {
+      "category": "finance",
+      "text": "Likvidita je schopnost rychle obchodovat bez výrazného pohybu ceny. Trh s mnoha kupujícími poblíž aktuální ceny je likvidnější než trh s jedinou vzdálenou poptávkou."
+    },
+    {
+      "category": "finance",
+      "text": "Úrok je cena za vypůjčení kapitálu nebo odměna za jeho poskytnutí. Při jednoduchém ročním úroku 5 % přinese nebo stojí 1 000 za rok 50 před poplatky."
+    },
+    {
+      "category": "finance",
+      "text": "Peněžní tok měří skutečně přijaté a vydané peníze. Podnik, který tento týden přijme 300 a zaplatí 400, má čistý peněžní tok −100, i pokud účetně vykázal zisk."
+    },
+    {
+      "category": "finance",
+      "text": "Kniha objednávek zobrazuje nevyřízené poptávky a nabídky v různých cenách a množstvích. Poptávka po 10 jednotkách za 5 nedokazuje, že obchod za 5 už proběhl."
+    },
+    {
+      "category": "finance",
+      "text": "Objem měří uskutečněné obchody za období, v jednotkách nebo v kótované hodnotě. Obchody o 10 a 15 jednotkách tvoří objem 25 jednotek; otevřené příkazy se nepočítají."
+    },
+    {
+      "category": "finance",
+      "text": "Svíčka shrnuje otevírací, nejvyšší, nejnižší a zavírací cenu za interval. Při O=10, H=14, L=9, C=12 je tělo mezi 10–12 a knoty sahají k 9 a 14."
+    },
+    {
+      "category": "finance",
+      "text": "Spread je rozdíl mezi nejlepší prodejní a nejlepší nákupní cenou. Nabízejí-li kupující 98 a prodejci požadují 100, spread je 2; jde o nepřímý náklad obchodu, nikoli poplatek."
+    },
+    {
+      "category": "finance",
+      "text": "Volatilita popisuje velikost cenových změn, nikoli jejich směr. Cena pohybující se ze 100 na 120 a pak na 90 je proměnlivější než cena setrvávající poblíž 100."
+    },
+    {
+      "category": "finance",
+      "text": "Při složeném úročení se výnosy počítají z jistiny i nahromaděných výnosů. Při stálých 10 % ročně se 100 změní na 110 a za dva roky na 121, bez poplatků."
+    },
+    {
+      "category": "finance",
+      "text": "Směnný kurz vyjadřuje cenu jedné měny v jiné. Při kurzu 2 B za A se 10 A převede na 20 B před spreadem a poplatky."
+    },
+    {
+      "category": "crypto",
+      "text": "Kryptoměna je digitální aktivum, jehož převody využívají kryptografické ověření a účetní knihu sítě. Její tržní hodnota může kolísat a nejde o bankovní vklad."
+    },
+    {
+      "category": "crypto",
+      "text": "Bitcoin je síť peer-to-peer s nativním aktivem BTC, využívající proof of work. Transakce se zapisují do jeho blockchainu; vlastnictví a cena jsou oddělené otázky."
+    },
+    {
+      "category": "crypto",
+      "text": "Ethereum je programovatelný blockchain, který používá ETH pro síťové poplatky a zabezpečení pomocí proof of stake. Aplikace mohou spouštět chytré kontrakty, nejen převádět zůstatky."
+    },
+    {
+      "category": "crypto",
+      "text": "Blockchainový token zpravidla představuje práva nebo zůstatky spravované kontraktem či protokolem v existující síti. Nemusí mít vlastní blockchain ani tržní hodnotu."
+    },
+    {
+      "category": "crypto",
+      "text": "Stablecoin se snaží sledovat referenční hodnotu, často fiat měnu. Vazbu mohou podporovat rezervy, zajištění či algoritmy, token ji však může ztratit."
+    },
+    {
+      "category": "crypto",
+      "text": "Tržní kapitalizace se běžně rovná nabídce v oběhu krát aktuální cena. Milion jednotek za 2 dává 2 miliony; nejde o skutečně investované ani k výběru dostupné peníze."
+    },
+    {
+      "category": "crypto",
+      "text": "Hash je otisk pevné délky vypočítaný z dat hashovací funkcí. Malá změna vstupu obvykle otisk výrazně změní; hashování není šifrování."
+    },
+    {
+      "category": "crypto",
+      "text": "Gas měří využití výpočetních prostředků v sítích, jako je Ethereum. Spotřebovaný gas krát efektivní cena gasu určuje jednu část poplatku; složitější operace často vyžadují více gasu."
+    },
+    {
+      "category": "crypto",
+      "text": "Peněženka spravuje přihlašovací údaje nebo rozhraní k autorizaci transakcí. Aktiva jsou zaznamenána v účetní knize sítě, nejsou fyzicky uložena v aplikaci peněženky."
+    },
+    {
+      "category": "automobile",
+      "text": "Klikový hřídel — Převádí přímočarý vratný pohyb pístů na otáčení."
+    },
+    {
+      "category": "automobile",
+      "text": "Vzduchový filtr — Čistí vzduch před vstupem do motoru."
+    },
+    {
+      "category": "automobile",
+      "text": "Chladič — Předává teplo chladicí kapaliny okolnímu vzduchu."
+    },
+    {
+      "category": "automobile",
+      "text": "Diferenciál — Umožňuje hnacím kolům otáčet se v zatáčce různými rychlostmi."
+    },
+    {
+      "category": "automobile",
+      "text": "Tlumič pérování — Tlumí kmitání zavěšení."
+    },
+    {
+      "category": "automobile",
+      "text": "Příčný stabilizátor — Omezuje náklon karoserie v zatáčkách."
+    },
+    {
+      "category": "automobile",
+      "text": "Brzdové destičky a čelisti — Vytvářejí tření o kotouč nebo buben a mění pohybovou energii na teplo."
+    },
+    {
+      "category": "automobile",
+      "text": "Alternátor — Přeměňuje mechanickou energii motoru na elektrickou."
+    },
+    {
+      "category": "automobile",
+      "text": "Kabinový filtr — Čistí vzduch vstupující ventilační soustavou."
+    },
+    {
+      "category": "automobile",
+      "text": "Trakční elektromotor — Mění elektrickou energii na mechanickou a při rekuperaci může pracovat jako generátor."
     }
   ],
   "sk": [
@@ -3238,6 +5518,126 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "wisdom",
       "text": "Malé pravidelné kroky premenia nápad na zvyk."
+    },
+    {
+      "category": "finance",
+      "text": "Inflácia je trvalejší rast všeobecnej cenovej hladiny, ktorý znižuje kúpnu silu. Ak nákupný kôš stojí najprv 100 a neskôr 110, jeho cena vzrástla o 10 %."
+    },
+    {
+      "category": "finance",
+      "text": "Likvidita je schopnosť rýchlo obchodovať bez výrazného pohybu ceny. Trh s množstvom kupujúcich blízko aktuálnej ceny je likvidnejší než trh s jedinou vzdialenou ponukou."
+    },
+    {
+      "category": "finance",
+      "text": "Úrok je cena požičaného kapitálu alebo odmena za jeho poskytnutie. Pri jednoduchom ročnom úroku 5 % suma 1 000 vynesie alebo stojí 50 za rok pred poplatkami."
+    },
+    {
+      "category": "finance",
+      "text": "Peňažný tok meria skutočne prijaté a zaplatené peniaze. Podnik, ktorý tento týždeň prijme 300 a zaplatí 400, má čistý tok −100, aj keď vykázal zisk."
+    },
+    {
+      "category": "finance",
+      "text": "Kniha objednávok zobrazuje otvorené nákupné a predajné ponuky pri rôznych cenách a množstvách. Ponuka na 10 jednotiek za 5 nedokazuje, že obchod za 5 už nastal."
+    },
+    {
+      "category": "finance",
+      "text": "Objem meria realizované transakcie za obdobie v jednotkách alebo vyjadrenej hodnote. Obchody s 10 a 15 jednotkami vytvárajú objem 25 jednotiek; otvorené príkazy sa nezapočítavajú."
+    },
+    {
+      "category": "finance",
+      "text": "Sviečka sumarizuje otváraciu, najvyššiu, najnižšiu a záverečnú cenu za interval. Pri O=10, H=14, L=9, C=12 má telo rozsah 10–12 a tiene siahajú po 9 a 14."
+    },
+    {
+      "category": "finance",
+      "text": "Spread je rozdiel medzi najlepšou predajnou a nákupnou cenou. Ak kupujúci ponúkajú 98 a predávajúci žiadajú 100, spread je 2; predstavuje nepriamy obchodný náklad, nie poplatok."
+    },
+    {
+      "category": "finance",
+      "text": "Volatilita opisuje veľkosť cenových zmien, nie ich smer. Cena meniaca sa zo 100 na 120 a potom na 90 je premenlivejšia než cena zostávajúca blízko 100."
+    },
+    {
+      "category": "finance",
+      "text": "Zložené úročenie pripisuje výnos k istine aj nahromadeným výnosom. Pri nemennom ročnom výnose 10 % sa 100 zmení na 110 a po dvoch rokoch na 121 bez poplatkov."
+    },
+    {
+      "category": "finance",
+      "text": "Výmenný kurz vyjadruje cenu jednej meny v inej. Pri kurze 2 B za A sa 10 A zmení na 20 B pred spreadom a poplatkami."
+    },
+    {
+      "category": "crypto",
+      "text": "Kryptomena je digitálne aktívum, ktorého prevody využívajú kryptografickú autorizáciu a účtovnú knihu siete. Jej trhová hodnota môže kolísať a nie je totožná s bankovým vkladom."
+    },
+    {
+      "category": "crypto",
+      "text": "Bitcoin je sieť typu peer-to-peer s vlastným aktívom BTC, ktorá využíva proof of work. Transakcie sa zaznamenávajú do blockchainu; vlastníctvo a cena sú odlišné otázky."
+    },
+    {
+      "category": "crypto",
+      "text": "Ethereum je programovateľný blockchain využívajúci ETH na sieťové poplatky a zabezpečenie proof of stake. Aplikácie môžu vykonávať inteligentné kontrakty, nielen prevádzať zostatky."
+    },
+    {
+      "category": "crypto",
+      "text": "Blockchainový token spravidla predstavuje práva alebo zostatky spravované kontraktom alebo protokolom na existujúcej sieti. Nemusí mať vlastný blockchain ani trhovú hodnotu."
+    },
+    {
+      "category": "crypto",
+      "text": "Stablecoin sa snaží sledovať referenčnú hodnotu, často štátnu menu. Väzbu môžu podporovať rezervy, zábezpeka či algoritmy, ale token ju môže stratiť."
+    },
+    {
+      "category": "crypto",
+      "text": "Trhová kapitalizácia sa zvyčajne rovná množstvu v obehu krát aktuálna cena. Jeden milión jednotiek za 2 dáva 2 milióny; nejde o investované či dostupné peniaze."
+    },
+    {
+      "category": "crypto",
+      "text": "Hash je výstup pevnej dĺžky vypočítaný z údajov hashovacou funkciou. Drobná zmena vstupu zvyčajne výrazne zmení hash; hashovanie nie je šifrovanie."
+    },
+    {
+      "category": "crypto",
+      "text": "Gas meria využitie výpočtových zdrojov v sieťach ako Ethereum. Spotrebovaný gas krát efektívna cena určuje zložku poplatku; zložité operácie často vyžadujú viac gasu."
+    },
+    {
+      "category": "crypto",
+      "text": "Peňaženka spravuje prihlasovacie údaje alebo rozhrania určené na autorizáciu transakcií. Aktíva sú zaznamenané v účtovnej knihe, nie fyzicky uložené v aplikácii."
+    },
+    {
+      "category": "automobile",
+      "text": "Kľukový hriadeľ — Premieňa priamočiary vratný pohyb piestov na otáčanie."
+    },
+    {
+      "category": "automobile",
+      "text": "Vzduchový filter — Čistí vzduch pred vstupom do motora."
+    },
+    {
+      "category": "automobile",
+      "text": "Chladič — Odovzdáva teplo chladiacej kvapaliny okolitému vzduchu."
+    },
+    {
+      "category": "automobile",
+      "text": "Diferenciál — Umožňuje hnacím kolesám otáčať sa v zákrute rôznymi rýchlosťami."
+    },
+    {
+      "category": "automobile",
+      "text": "Tlmič pruženia — Tlmí kmitanie zavesenia."
+    },
+    {
+      "category": "automobile",
+      "text": "Priečny stabilizátor — Obmedzuje nakláňanie karosérie v zákrutách."
+    },
+    {
+      "category": "automobile",
+      "text": "Brzdové platničky a čeľuste — Vytvárajú trenie o kotúč alebo bubon a menia pohybovú energiu na teplo."
+    },
+    {
+      "category": "automobile",
+      "text": "Alternátor — Premieňa mechanickú energiu motora na elektrickú."
+    },
+    {
+      "category": "automobile",
+      "text": "Kabínový filter — Čistí vzduch vstupujúci ventilačnou sústavou."
+    },
+    {
+      "category": "automobile",
+      "text": "Trakčný elektromotor — Mení elektrickú energiu na mechanickú a pri rekuperácii môže pracovať ako generátor."
     }
   ],
   "hu": [
@@ -3400,6 +5800,126 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "wisdom",
       "text": "Apró, rendszeres lépések szokássá alakítanak egy ötletet."
+    },
+    {
+      "category": "finance",
+      "text": "Az infláció az általános árszínvonal tartós emelkedése, amely csökkenti a vásárlóerőt. Ha egy kosár ára 100-ról 110-re nő, 10%-kal drágult."
+    },
+    {
+      "category": "finance",
+      "text": "A likviditás azt jelzi, milyen gyorsan lehet kereskedni az ár jelentős elmozdítása nélkül. A sok, aktuális árhoz közeli vevővel rendelkező piac likvidebb, mint az egyetlen távoli vételi ajánlattal működő piac."
+    },
+    {
+      "category": "finance",
+      "text": "A kamat a kölcsönvétel költsége vagy a kölcsönadott tőke ellenértéke. Évi 5% egyszerű kamat mellett 1000 egy év alatt 50 kamatot hoz vagy jelent költségként a díjak előtt."
+    },
+    {
+      "category": "finance",
+      "text": "A pénzáramlás a tényleges pénzbevételeket és kifizetéseket méri. Ha egy vállalkozás egy héten 300-at kap és 400-at fizet, nettó pénzáramlása −100, még könyvelt nyereség esetén is."
+    },
+    {
+      "category": "finance",
+      "text": "Az ajánlati könyv különböző árú és mennyiségű, függőben lévő vételi és eladási ajánlatokat mutat. A 10 egységre szóló 5-ös vételi ajánlat nem bizonyítja, hogy már kötöttek ügyletet 5-ös áron."
+    },
+    {
+      "category": "finance",
+      "text": "A volumen egy időszak teljesült ügyleteit méri egységekben vagy jegyzett értékben. A 10 és 15 egységnyi ügyletek 25 egységnyi volument adnak; nyitott megbízások nem számítanak bele."
+    },
+    {
+      "category": "finance",
+      "text": "A gyertya egy időintervallum nyitó-, maximum-, minimum- és záróárát összegzi. O=10, H=14, L=9, C=12 esetén a test 10–12 között van, az árnyékok 9-ig és 14-ig érnek."
+    },
+    {
+      "category": "finance",
+      "text": "Az árrés a legjobb eladási és vételi ár különbsége. Ha a vevők 98-at ajánlanak, az eladók pedig 100-at kérnek, az árrés 2; ez implicit kereskedési költség, nem díj."
+    },
+    {
+      "category": "finance",
+      "text": "A volatilitás az ármozgások nagyságát, nem irányát írja le. A 100-ról 120-ra, majd 90-re változó ár ingadozóbb, mint a 100 közelében maradó ár."
+    },
+    {
+      "category": "finance",
+      "text": "A tőkésítés során a hozam az eredeti tőkére és a felhalmozott hozamra egyaránt vonatkozik. Állandó évi 10%-kal a 100 előbb 110, majd két év után 121 lesz díjak nélkül."
+    },
+    {
+      "category": "finance",
+      "text": "Az árfolyam egy pénznem másik pénznemben kifejezett ára. Ha egy A 2 B-t ér, 10 A árrés és díjak előtt 20 B-re váltható."
+    },
+    {
+      "category": "crypto",
+      "text": "A kriptovaluta digitális eszköz, amelynek átutalásai kriptográfiai engedélyezést és hálózati főkönyvet használnak. Piaci értéke ingadozhat, és nem azonos a bankbetéttel."
+    },
+    {
+      "category": "crypto",
+      "text": "A Bitcoin peer-to-peer hálózat saját BTC eszközzel, proof-of-work konszenzussal. Tranzakcióit a blokkláncán rögzítik; a tulajdon és az ár külön kérdés."
+    },
+    {
+      "category": "crypto",
+      "text": "Az Ethereum programozható blokklánc, amely ETH-t használ hálózati díjakra és proof-of-stake biztonságra. Az alkalmazások okosszerződéseket is futtathatnak, nem csak egyenlegeket utalhatnak."
+    },
+    {
+      "category": "crypto",
+      "text": "A blokkláncos token általában egy meglévő hálózat szerződése vagy protokollja által kezelt jogokat vagy egyenlegeket képvisel. Nem szükséges saját blokklánccal vagy akár piaci értékkel rendelkeznie."
+    },
+    {
+      "category": "crypto",
+      "text": "A stablecoin egy referenciaértéket, gyakran fiat pénznemet igyekszik követni. Tartalékok, fedezet vagy algoritmusok támogathatják a kötést, de a token elveszítheti azt."
+    },
+    {
+      "category": "crypto",
+      "text": "A piaci kapitalizáció rendszerint a forgalomban lévő kínálat és az aktuális ár szorzata. Egymillió egység 2-es áron 2 milliót ad; ez nem a befektetett vagy kivehető készpénz."
+    },
+    {
+      "category": "crypto",
+      "text": "A hash adatokból hashfüggvény által számított rögzített hosszúságú lenyomat. A bemenet apró változása rendszerint nagyon megváltoztatja a lenyomatot; a hashelés nem titkosítás."
+    },
+    {
+      "category": "crypto",
+      "text": "A gas a számítási erőforrás felhasználását méri olyan hálózatokon, mint az Ethereum. A felhasznált gas és effektív gasár szorzata meghatározza a díj egyik összetevőjét; összetett műveletek gyakran többet igényelnek."
+    },
+    {
+      "category": "crypto",
+      "text": "A tárca a tranzakciók engedélyezéséhez szükséges hitelesítési adatokat vagy felületeket kezeli. Az eszközöket a főkönyvben tartják nyilván, nem fizikailag a tárcaalkalmazásban."
+    },
+    {
+      "category": "automobile",
+      "text": "Főtengely — A dugattyúk alternáló mozgását forgómozgássá alakítja."
+    },
+    {
+      "category": "automobile",
+      "text": "Légszűrő — Megtisztítja a levegőt, mielőtt az a motorba jut."
+    },
+    {
+      "category": "automobile",
+      "text": "Hűtőradiátor — A hűtőfolyadék hőjét a környezeti levegőnek adja át."
+    },
+    {
+      "category": "automobile",
+      "text": "Differenciálmű — Lehetővé teszi a hajtott kerekek eltérő fordulatszámát kanyarban."
+    },
+    {
+      "category": "automobile",
+      "text": "Lengéscsillapító — Csillapítja a felfüggesztés lengéseit."
+    },
+    {
+      "category": "automobile",
+      "text": "Keresztstabilizátor — Csökkenti a karosszéria oldaldőlését kanyarodáskor."
+    },
+    {
+      "category": "automobile",
+      "text": "Fékbetétek és fékpofák — Súrlódást hoznak létre a tárcsán vagy a dobon, a mozgási energiát hővé alakítva."
+    },
+    {
+      "category": "automobile",
+      "text": "Generátor — A motor mechanikai energiáját elektromos energiává alakítja."
+    },
+    {
+      "category": "automobile",
+      "text": "Utastérszűrő — Megtisztítja a szellőzőrendszeren át bejutó levegőt."
+    },
+    {
+      "category": "automobile",
+      "text": "Hajtó villanymotor — Az elektromos energiát mechanikaivá alakítja, és rekuperációkor generátorként működhet."
     }
   ],
   "bg": [
@@ -3562,6 +6082,126 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "wisdom",
       "text": "Малки постоянни стъпки превръщат идеята в навик."
+    },
+    {
+      "category": "finance",
+      "text": "Инфлацията е продължително покачване на общото ценово равнище, което намалява покупателната способност. Ако една кошница струва 100, а впоследствие 110, цената ѝ се е повишила с 10%."
+    },
+    {
+      "category": "finance",
+      "text": "Ликвидността е възможността да се търгува бързо, без цената да се променя значително. Пазар с много купувачи близо до текущата цена е по-ликвиден от пазар с една-единствена оферта за покупка на отдалечена цена."
+    },
+    {
+      "category": "finance",
+      "text": "Лихвата е цената на заемането на средства или възнаграждението за предоставяне на капитал в заем. При 5% проста годишна лихва 1 000 носят доход или разход от 50 за една година преди таксите."
+    },
+    {
+      "category": "finance",
+      "text": "Паричният поток измерва действително получените и платени пари. Предприятие, което получава 300 и плаща 400 тази седмица, има нетен паричен поток −100, дори да е отчело печалба."
+    },
+    {
+      "category": "finance",
+      "text": "Книгата на поръчките показва действащи оферти за покупка и продажба на различни цени и количества. Оферта за покупка на 10 единици на цена 5 не доказва, че сделка на цена 5 вече се е състояла."
+    },
+    {
+      "category": "finance",
+      "text": "Обемът измерва изпълнените сделки за период, в единици или котирана стойност. Сделки за 10 и 15 единици образуват обем от 25 единици; отворените поръчки не се броят."
+    },
+    {
+      "category": "finance",
+      "text": "Свещта обобщава цените на отваряне, максимум, минимум и затваряне за интервал. При O=10, H=14, L=9, C=12 тялото обхваща 10–12, а сенките достигат 9 и 14."
+    },
+    {
+      "category": "finance",
+      "text": "Спредът е разликата между най-добрата оферта за продажба и най-добрата оферта за покупка. Ако купувачите предлагат 98, а продавачите искат 100, спредът е 2; това е косвен разход за търговия, а не такса."
+    },
+    {
+      "category": "finance",
+      "text": "Волатилността описва мащаба на измененията на цената, а не тяхната посока. Цена, която се движи от 100 към 120 и после към 90, се изменя повече от цена, която остава близо до 100."
+    },
+    {
+      "category": "finance",
+      "text": "Капитализирането на лихвата прилага доходността както върху главницата, така и върху натрупаната доходност. При постоянни 10% годишно 100 стават 110, а след две години — 121, без такси."
+    },
+    {
+      "category": "finance",
+      "text": "Валутният курс изразява цената на една валута в друга. При 2 B за A, 10 A се обменят за 20 B преди спреда и таксите."
+    },
+    {
+      "category": "crypto",
+      "text": "Криптовалутата е дигитален актив, чиито прехвърляния използват криптографско разрешаване и регистър на мрежата. Пазарната ѝ стойност може да се колебае и тя не е равнозначна на банков депозит."
+    },
+    {
+      "category": "crypto",
+      "text": "Биткойн е равноправна мрежа с нативен актив BTC, използваща доказателство за извършена работа. Сделките се записват в блокчейна ѝ; собствеността и цената са различни въпроси."
+    },
+    {
+      "category": "crypto",
+      "text": "Етериум е програмируем блокчейн, който използва ETH за мрежови такси и сигурност чрез доказателство за залог. Приложенията могат да изпълняват умни договори, а не само да прехвърлят салда."
+    },
+    {
+      "category": "crypto",
+      "text": "Блокчейн токенът обикновено представлява права или салда, управлявани от договор или протокол на съществуваща мрежа. Не е задължително да има отделен блокчейн или пазарна стойност."
+    },
+    {
+      "category": "crypto",
+      "text": "Стейбълкойнът цели да следва референтна стойност, често фиатна валута. Резерви, обезпечение или алгоритми могат да поддържат обвързването, но токенът все пак може да го загуби."
+    },
+    {
+      "category": "crypto",
+      "text": "Пазарната капитализация обикновено е равна на циркулиращото предлагане, умножено по текущата цена. Един милион единици на цена 2 дават 2 милиона; това не са вложените или достъпните за теглене пари."
+    },
+    {
+      "category": "crypto",
+      "text": "Хешът е обобщена стойност с фиксирана дължина, изчислена от данни с хеш функция. Незначителна промяна на входните данни обикновено променя силно хеша; хеширането не е криптиране."
+    },
+    {
+      "category": "crypto",
+      "text": "Газът измерва използването на изчислителни ресурси в мрежи като Етериум. Използваният газ, умножен по ефективната му цена, определя компонент на таксата; сложните операции често изискват повече газ."
+    },
+    {
+      "category": "crypto",
+      "text": "Портфейлът управлява идентификационните данни или интерфейсите за разрешаване на транзакции. Активите са записани в регистъра, а не физически съхранени в приложението на портфейла."
+    },
+    {
+      "category": "automobile",
+      "text": "Колянов вал — Преобразува възвратно-постъпателното движение на буталата във въртеливо движение."
+    },
+    {
+      "category": "automobile",
+      "text": "Въздушен филтър — Пречиства въздуха преди постъпването му в двигателя."
+    },
+    {
+      "category": "automobile",
+      "text": "Радиатор — Отдава топлината на охлаждащата течност към околния въздух."
+    },
+    {
+      "category": "automobile",
+      "text": "Диференциал — Позволява на задвижващите колела да се въртят с различни скорости в завой."
+    },
+    {
+      "category": "automobile",
+      "text": "Амортисьор — Гаси колебанията на окачването."
+    },
+    {
+      "category": "automobile",
+      "text": "Стабилизираща щанга — Намалява накланянето на каросерията в завои."
+    },
+    {
+      "category": "automobile",
+      "text": "Спирачни накладки и челюсти — Създават триене върху диска или барабана, като преобразуват енергията на движението в топлина."
+    },
+    {
+      "category": "automobile",
+      "text": "Алтернатор — Преобразува механичната енергия на двигателя в електрическа."
+    },
+    {
+      "category": "automobile",
+      "text": "Филтър на купето — Пречиства въздуха, постъпващ през вентилационната система."
+    },
+    {
+      "category": "automobile",
+      "text": "Тягов електродвигател — Преобразува електрическата енергия в механична, а при рекуперация може да работи като генератор."
     }
   ],
   "el": [
@@ -3724,6 +6364,126 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "wisdom",
       "text": "Μικρά συνεπή βήματα μετατρέπουν μια ιδέα σε συνήθεια."
+    },
+    {
+      "category": "finance",
+      "text": "Ο πληθωρισμός είναι η διαρκής άνοδος του γενικού επιπέδου τιμών, που μειώνει την αγοραστική δύναμη. Αν ένα καλάθι κοστίζει 100 και αργότερα 110, η τιμή του αυξήθηκε κατά 10%."
+    },
+    {
+      "category": "finance",
+      "text": "Ρευστότητα είναι η δυνατότητα γρήγορης συναλλαγής χωρίς σημαντική μεταβολή της τιμής. Μια αγορά με πολλούς αγοραστές κοντά στην τρέχουσα τιμή έχει περισσότερη ρευστότητα από μια αγορά με μία μακρινή προσφορά αγοράς."
+    },
+    {
+      "category": "finance",
+      "text": "Ο τόκος είναι το κόστος δανεισμού ή η αμοιβή για δανεισμό κεφαλαίου σε άλλον. Με ετήσιο απλό επιτόκιο 5%, τα 1.000 αποδίδουν ή κοστίζουν 50 σε ένα έτος πριν από προμήθειες."
+    },
+    {
+      "category": "finance",
+      "text": "Η ταμειακή ροή μετρά τα χρήματα που πράγματι εισπράττονται και πληρώνονται. Μια επιχείρηση που εισπράττει 300 και πληρώνει 400 αυτή την εβδομάδα έχει καθαρή ροή −100, ακόμη κι αν κατέγραψε κέρδος."
+    },
+    {
+      "category": "finance",
+      "text": "Το βιβλίο εμφανίζει εκκρεμείς προσφορές αγοράς και πώλησης σε διαφορετικές τιμές και ποσότητες. Προσφορά αγοράς 10 μονάδων στα 5 δεν αποδεικνύει ότι πραγματοποιήθηκε ήδη συναλλαγή στα 5."
+    },
+    {
+      "category": "finance",
+      "text": "Ο όγκος μετρά τις εκτελεσμένες συναλλαγές μιας περιόδου σε μονάδες ή χρηματική αξία. Συναλλαγές 10 και 15 μονάδων δίνουν όγκο 25 μονάδων· οι ανοικτές εντολές δεν μετρούν."
+    },
+    {
+      "category": "finance",
+      "text": "Ένα κερί συνοψίζει άνοιγμα, μέγιστο, ελάχιστο και κλείσιμο σε ένα διάστημα. Με O=10, H=14, L=9, C=12, το σώμα εκτείνεται από 10 έως 12 και οι σκιές φτάνουν στα 9 και 14."
+    },
+    {
+      "category": "finance",
+      "text": "Το spread είναι η διαφορά της καλύτερης τιμής πώλησης από την καλύτερη τιμή αγοράς. Αν οι αγοραστές προσφέρουν 98 και οι πωλητές ζητούν 100, το spread είναι 2· αποτελεί έμμεσο κόστος, όχι προμήθεια."
+    },
+    {
+      "category": "finance",
+      "text": "Η μεταβλητότητα περιγράφει το μέγεθος των μεταβολών της τιμής, όχι την κατεύθυνσή τους. Τιμή που μετακινείται από 100 σε 120 και μετά σε 90 μεταβάλλεται περισσότερο από μία που μένει κοντά στα 100."
+    },
+    {
+      "category": "finance",
+      "text": "Ο ανατοκισμός εφαρμόζει τις αποδόσεις στο αρχικό κεφάλαιο και στις συσσωρευμένες αποδόσεις. Με σταθερό 10% ετησίως, τα 100 γίνονται 110 και μετά 121 σε δύο έτη, χωρίς προμήθειες."
+    },
+    {
+      "category": "finance",
+      "text": "Η ισοτιμία εκφράζει την τιμή ενός νομίσματος σε ένα άλλο. Με ισοτιμία 2 B ανά A, τα 10 A μετατρέπονται σε 20 B πριν από spread και προμήθειες."
+    },
+    {
+      "category": "crypto",
+      "text": "Κρυπτονόμισμα είναι ψηφιακό περιουσιακό στοιχείο του οποίου οι μεταφορές χρησιμοποιούν κρυπτογραφική εξουσιοδότηση και λογιστικό καθολικό δικτύου. Η αξία αγοράς του μπορεί να μεταβάλλεται και δεν ισοδυναμεί με τραπεζική κατάθεση."
+    },
+    {
+      "category": "crypto",
+      "text": "Το Bitcoin είναι δίκτυο ομότιμων με εγγενές στοιχείο BTC, που χρησιμοποιεί απόδειξη εργασίας. Οι συναλλαγές καταγράφονται στην blockchain του· η κυριότητα και η τιμή είναι διαφορετικά θέματα."
+    },
+    {
+      "category": "crypto",
+      "text": "Το Ethereum είναι προγραμματιζόμενη blockchain που χρησιμοποιεί ETH για τέλη δικτύου και ασφάλεια μέσω απόδειξης συμμετοχής. Οι εφαρμογές μπορούν να εκτελούν έξυπνα συμβόλαια αντί απλώς να μεταφέρουν υπόλοιπα."
+    },
+    {
+      "category": "crypto",
+      "text": "Ένα blockchain token συνήθως αντιπροσωπεύει δικαιώματα ή υπόλοιπα που διαχειρίζεται συμβόλαιο ή πρωτόκολλο σε υπάρχον δίκτυο. Δεν χρειάζεται δική του blockchain ή αξία αγοράς."
+    },
+    {
+      "category": "crypto",
+      "text": "Ένα stablecoin στοχεύει να παρακολουθεί μια αξία αναφοράς, συχνά παραστατικό νόμισμα. Αποθέματα, εξασφαλίσεις ή αλγόριθμοι μπορεί να στηρίζουν την ισοτιμία, αλλά το token μπορεί να τη χάσει."
+    },
+    {
+      "category": "crypto",
+      "text": "Η κεφαλαιοποίηση συνήθως ισούται με την κυκλοφορούσα προσφορά επί την τρέχουσα τιμή. Ένα εκατομμύριο μονάδες στα 2 δίνουν 2 εκατομμύρια· δεν είναι τα χρήματα που επενδύθηκαν ή είναι διαθέσιμα για ανάληψη."
+    },
+    {
+      "category": "crypto",
+      "text": "Ένα hash είναι σύνοψη σταθερού μήκους που υπολογίζεται από δεδομένα με συνάρτηση κατακερματισμού. Μικρή αλλαγή εισόδου συνήθως αλλάζει πολύ τη σύνοψη· ο κατακερματισμός δεν είναι κρυπτογράφηση."
+    },
+    {
+      "category": "crypto",
+      "text": "Το gas μετρά τους υπολογιστικούς πόρους σε δίκτυα όπως Ethereum. Το gas που καταναλώθηκε επί την πραγματική τιμή του καθορίζει μέρος της χρέωσης· σύνθετες λειτουργίες συχνά απαιτούν περισσότερο gas."
+    },
+    {
+      "category": "crypto",
+      "text": "Ένα πορτοφόλι διαχειρίζεται διαπιστευτήρια ή διεπαφές για εξουσιοδότηση συναλλαγών. Τα στοιχεία καταγράφονται στο καθολικό, όχι αποθηκευμένα φυσικά μέσα στην εφαρμογή."
+    },
+    {
+      "category": "automobile",
+      "text": "Στροφαλοφόρος άξονας — Μετατρέπει την παλινδρομική κίνηση των εμβόλων σε περιστροφική."
+    },
+    {
+      "category": "automobile",
+      "text": "Φίλτρο αέρα — Καθαρίζει τον αέρα πριν εισέλθει στον κινητήρα."
+    },
+    {
+      "category": "automobile",
+      "text": "Ψυγείο — Μεταφέρει τη θερμότητα του ψυκτικού υγρού στον αέρα του περιβάλλοντος."
+    },
+    {
+      "category": "automobile",
+      "text": "Διαφορικό — Επιτρέπει στους κινητήριους τροχούς να περιστρέφονται με διαφορετικές ταχύτητες στις στροφές."
+    },
+    {
+      "category": "automobile",
+      "text": "Αμορτισέρ — Αποσβένει τις ταλαντώσεις της ανάρτησης."
+    },
+    {
+      "category": "automobile",
+      "text": "Αντιστρεπτική ράβδος — Μειώνει την πλευρική κλίση του αμαξώματος στις στροφές."
+    },
+    {
+      "category": "automobile",
+      "text": "Τακάκια φρένων — Δημιουργούν τριβή στον δίσκο ή στο ταμπούρο, μετατρέποντας την κινητική ενέργεια σε θερμότητα."
+    },
+    {
+      "category": "automobile",
+      "text": "Εναλλάκτης — Μετατρέπει τη μηχανική ενέργεια του κινητήρα σε ηλεκτρική."
+    },
+    {
+      "category": "automobile",
+      "text": "Φίλτρο καμπίνας — Καθαρίζει τον αέρα που εισέρχεται μέσω του συστήματος εξαερισμού."
+    },
+    {
+      "category": "automobile",
+      "text": "Ηλεκτροκινητήρας έλξης — Μετατρέπει την ηλεκτρική ενέργεια σε μηχανική και κατά την ανάκτηση ενέργειας μπορεί να λειτουργεί ως γεννήτρια."
     }
   ],
   "tr": [
@@ -3886,6 +6646,126 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "wisdom",
       "text": "Küçük, düzenli adımlar bir fikri alışkanlığa dönüştürür."
+    },
+    {
+      "category": "finance",
+      "text": "Enflasyon, genel fiyat seviyesinin sürekli yükselmesi ve alım gücünün azalmasıdır. Bir sepet önce 100, sonra 110 tutuyorsa fiyatı %10 artmıştır."
+    },
+    {
+      "category": "finance",
+      "text": "Likidite, fiyatı çok değiştirmeden hızlı işlem yapabilmektir. Güncel fiyata yakın çok sayıda alıcının bulunduğu piyasa, yalnızca uzakta bir alış teklifi olan piyasadan daha likittir."
+    },
+    {
+      "category": "finance",
+      "text": "Faiz, borç almanın maliyeti veya sermaye ödünç vermenin karşılığıdır. Yıllık %5 basit faizle 1.000 bir yılda ücretlerden önce 50 kazandırır veya maliyet oluşturur."
+    },
+    {
+      "category": "finance",
+      "text": "Nakit akışı, gerçekten alınan ve ödenen parayı ölçer. Bu hafta 300 alıp 400 ödeyen işletmenin kâr kaydetmiş olsa bile net nakit akışı −100'dür."
+    },
+    {
+      "category": "finance",
+      "text": "Emir defteri, farklı fiyat ve miktarlardaki bekleyen alış ve satış tekliflerini gösterir. 5 fiyattan 10 birimlik alış teklifi, 5'ten işlem yapıldığının kanıtı değildir."
+    },
+    {
+      "category": "finance",
+      "text": "Hacim, bir dönemde gerçekleşen işlemleri birim veya kotasyon değeriyle ölçer. 10 ve 15 birimlik işlem 25 birim hacim oluşturur; açık emirler sayılmaz."
+    },
+    {
+      "category": "finance",
+      "text": "Bir mum, zaman aralığındaki açılış, en yüksek, en düşük ve kapanış fiyatını özetler. O=10, H=14, L=9, C=12 olduğunda gövde 10–12 arasında, fitiller 9 ve 14'e uzanır."
+    },
+    {
+      "category": "finance",
+      "text": "Spread, en iyi satış ve alış teklifi arasındaki farktır. Alıcılar 98, satıcılar 100 istiyorsa fark 2'dir; komisyon değil örtük işlem maliyetidir."
+    },
+    {
+      "category": "finance",
+      "text": "Oynaklık, fiyat değişimlerinin yönünü değil büyüklüğünü anlatır. 100'den 120'ye, ardından 90'a düşen fiyat, 100 civarında kalandan daha oynaktır."
+    },
+    {
+      "category": "finance",
+      "text": "Bileşik faiz, hem anaparaya hem birikmiş getiriye uygulanır. Yıllık sabit %10 ile 100, masrafsız olarak iki yıl sonunda önce 110, sonra 121 olur."
+    },
+    {
+      "category": "finance",
+      "text": "Kur, bir paranın diğer para cinsinden fiyatını ifade eder. Bir A başına 2 B kurunda 10 A, fark ve ücretlerden önce 20 B eder."
+    },
+    {
+      "category": "crypto",
+      "text": "Kripto para, transferleri kriptografik yetkilendirme ve ağın kayıt defterini kullanan dijital varlıktır. Piyasa değeri dalgalanabilir; banka mevduatıyla aynı değildir."
+    },
+    {
+      "category": "crypto",
+      "text": "Bitcoin, iş ispatı kullanan BTC adlı yerel varlığa sahip eşler arası ağdır. İşlemler blokzincirine kaydedilir; sahiplik ve fiyat farklı konulardır."
+    },
+    {
+      "category": "crypto",
+      "text": "Ethereum, ağ ücretleri ve hisse ispatı güvenliği için ETH kullanan programlanabilir blokzincirdir. Uygulamalar sadece bakiye aktarmak yerine akıllı sözleşmeler çalıştırabilir."
+    },
+    {
+      "category": "crypto",
+      "text": "Blokzincir tokeni genellikle mevcut ağdaki sözleşme veya protokolün yönettiği hakları ya da bakiyeleri temsil eder. Ayrı blokzincire veya piyasa değerine sahip olması gerekmez."
+    },
+    {
+      "category": "crypto",
+      "text": "Stablecoin, çoğunlukla itibari para olan bir referans değeri izlemeyi hedefler. Rezervler, teminatlar veya algoritmalar sabiti destekleyebilir, ancak token sabit değerini kaybedebilir."
+    },
+    {
+      "category": "crypto",
+      "text": "Piyasa değeri genellikle dolaşımdaki arzın mevcut fiyatla çarpımıdır. 2 fiyattan bir milyon birim, 2 milyon eder; yatırılmış veya çekilebilir nakit değildir."
+    },
+    {
+      "category": "crypto",
+      "text": "Hash, bir özetleme işleviyle veriden hesaplanan sabit uzunluklu özettir. Girdide küçük değişiklik genellikle özeti büyük ölçüde değiştirir; özetleme şifreleme değildir."
+    },
+    {
+      "category": "crypto",
+      "text": "Gas, Ethereum gibi ağlarda hesaplama kaynağı kullanımını ölçer. Kullanılan gas ile etkili gas fiyatının çarpımı ücret bileşenini belirler; karmaşık işlemler daha fazla gas gerektirebilir."
+    },
+    {
+      "category": "crypto",
+      "text": "Cüzdan, işlemleri yetkilendirmek için kimlik bilgilerini veya arayüzleri yönetir. Varlıklar cüzdan uygulamasının içinde fiziksel olarak değil kayıt defterinde bulunur."
+    },
+    {
+      "category": "automobile",
+      "text": "Krank mili — Pistonların ileri geri hareketini dönme hareketine dönüştürür."
+    },
+    {
+      "category": "automobile",
+      "text": "Hava filtresi — Motora girmeden önce havayı temizler."
+    },
+    {
+      "category": "automobile",
+      "text": "Radyatör — Soğutma sıvısının ısısını çevredeki havaya aktarır."
+    },
+    {
+      "category": "automobile",
+      "text": "Diferansiyel — Virajlarda tahrik tekerleklerinin farklı hızlarda dönmesini sağlar."
+    },
+    {
+      "category": "automobile",
+      "text": "Amortisör — Süspansiyon salınımlarını sönümler."
+    },
+    {
+      "category": "automobile",
+      "text": "Viraj denge çubuğu — Virajlarda gövdenin yana yatmasını azaltır."
+    },
+    {
+      "category": "automobile",
+      "text": "Fren balataları — Disk veya kampanaya sürtünerek hareket enerjisini ısıya dönüştürür."
+    },
+    {
+      "category": "automobile",
+      "text": "Alternatör — Motorun mekanik enerjisini elektrik enerjisine dönüştürür."
+    },
+    {
+      "category": "automobile",
+      "text": "Polen filtresi — Havalandırma sisteminden giren havayı temizler."
+    },
+    {
+      "category": "automobile",
+      "text": "Çekiş elektrik motoru — Elektrik enerjisini mekanik enerjiye dönüştürür; rejeneratif frenlemede jeneratör olarak çalışabilir."
     }
   ],
   "he": [
@@ -4048,6 +6928,126 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "wisdom",
       "text": "צעדים קטנים ועקביים הופכים רעיון להרגל."
+    },
+    {
+      "category": "finance",
+      "text": "אינפלציה היא עלייה מתמשכת ברמת המחירים הכללית, המפחיתה את כוח הקנייה. סל שעלה 100 וכעת עולה 110 התייקר ב־10%."
+    },
+    {
+      "category": "finance",
+      "text": "נזילות היא היכולת לסחור במהירות בלי להשפיע משמעותית על המחיר. שוק עם קונים רבים ליד המחיר הנוכחי נזיל יותר משוק עם הצעה רחוקה אחת."
+    },
+    {
+      "category": "finance",
+      "text": "ריבית היא עלות ההלוואה או התמורה למלווה. בריבית שנתית פשוטה של 5%, סכום של 1,000 מניב או עולה 50 בשנה לפני עמלות."
+    },
+    {
+      "category": "finance",
+      "text": "תזרים מזומנים מודד כסף שהתקבל ושולם בפועל. תקבולים של 300 ותשלומים של 400 יוצרים תזרים נטו של ‎−100 גם אם נרשם רווח."
+    },
+    {
+      "category": "finance",
+      "text": "ספר פקודות מציג הצעות קנייה ומכירה פתוחות לפי מחירים וכמויות. הצעה ל־10 יחידות במחיר 5 אינה הוכחה לעסקה במחיר 5."
+    },
+    {
+      "category": "finance",
+      "text": "נפח מסחר מודד עסקאות שבוצעו בתקופה, ביחידות או בשווי נקוב. עסקאות של 10 ו־15 יחידות יוצרות נפח 25; פקודות פתוחות אינן נכללות."
+    },
+    {
+      "category": "finance",
+      "text": "נר מסכם מחיר פתיחה, גבוה, נמוך וסגירה בפרק זמן. אם O=10, H=14, L=9, C=12, הגוף נע בין 10 ל־12 והפתילים מגיעים ל־9 ול־14."
+    },
+    {
+      "category": "finance",
+      "text": "מרווח הוא ההפרש בין הצעת המכירה הטובה ביותר להצעת הקנייה הטובה ביותר. מכירה ב־100 וקנייה ב־98 יוצרות מרווח 2, עלות עקיפה ולא עמלה."
+    },
+    {
+      "category": "finance",
+      "text": "תנודתיות מתארת את גודל שינויי המחיר, לא את כיוונם. מחיר שעובר מ־100 ל־120 ואז ל־90 תנודתי יותר ממחיר שנשאר סביב 100."
+    },
+    {
+      "category": "finance",
+      "text": "ריבית דריבית מחילה תשואה על הקרן ועל התשואה שנצברה. בקצב קבוע של 10% לשנה, 100 הופכים ל־110 ואז ל־121 אחרי שנתיים, ללא עמלות."
+    },
+    {
+      "category": "finance",
+      "text": "שער חליפין מבטא מחיר מטבע אחד במטבע אחר. בשער של 2 B לכל A, סכום של 10 A שווה 20 B לפני מרווח ועמלות."
+    },
+    {
+      "category": "crypto",
+      "text": "מטבע קריפטוגרפי הוא נכס דיגיטלי שהעברתו משתמשת באימות קריפטוגרפי ובספר חשבונות של רשת. מחירו יכול להשתנות והוא אינו פיקדון בנקאי."
+    },
+    {
+      "category": "crypto",
+      "text": "ביטקוין הוא רשת עמית לעמית עם נכס מקורי BTC ומנגנון הוכחת עבודה. העסקאות נרשמות בבלוקצ'יין; בעלות ומחיר הן שאלות נפרדות."
+    },
+    {
+      "category": "crypto",
+      "text": "את'ריום הוא בלוקצ'יין ניתן לתכנות המשתמש ב־ETH לעמלות רשת ולאבטחת הוכחת החזקה. יישומים יכולים להריץ חוזים חכמים ולא רק להעביר יתרות."
+    },
+    {
+      "category": "crypto",
+      "text": "טוקן מייצג לרוב זכויות או יתרות המנוהלות בידי חוזה או פרוטוקול ברשת קיימת. אין הכרח שיהיו לו בלוקצ'יין עצמאי או ערך שוק."
+    },
+    {
+      "category": "crypto",
+      "text": "מטבע יציב שואף לעקוב אחרי ערך ייחוס, לרוב מטבע רגיל. עתודות, בטוחות או אלגוריתמים עשויים לתמוך בהצמדה, אך היא עלולה להישבר."
+    },
+    {
+      "category": "crypto",
+      "text": "שווי שוק מחושב בדרך כלל כהיצע במחזור כפול המחיר הנוכחי. מיליון יחידות במחיר 2 נותנות 2 מיליון; זה אינו סכום המזומן שהושקע או זמין למשיכה."
+    },
+    {
+      "category": "crypto",
+      "text": "גיבוב הוא תקציר באורך קבוע המחושב מנתונים באמצעות פונקציית גיבוב. שינוי זעיר בקלט לרוב משנה מאוד את התקציר; גיבוב אינו הצפנה."
+    },
+    {
+      "category": "crypto",
+      "text": "Gas מודד שימוש במשאבי חישוב ברשתות כאת'ריום. הכמות שנצרכה כפול המחיר האפקטיבי קובעת רכיב עמלה; פעולות מורכבות דורשות לעיתים יותר Gas."
+    },
+    {
+      "category": "crypto",
+      "text": "ארנק מנהל פרטי גישה או ממשקים לאישור עסקאות. הנכסים נרשמים בספר החשבונות ואינם נשמרים פיזית בתוך יישום הארנק."
+    },
+    {
+      "category": "automobile",
+      "text": "גל ארכובה — ממיר את תנועת הלוך ושוב של הבוכנות לתנועה סיבובית."
+    },
+    {
+      "category": "automobile",
+      "text": "מסנן אוויר — מנקה את האוויר לפני כניסתו למנוע."
+    },
+    {
+      "category": "automobile",
+      "text": "רדיאטור — מעביר את החום מנוזל הקירור לאוויר הסביבה."
+    },
+    {
+      "category": "automobile",
+      "text": "דיפרנציאל — מאפשר לגלגלים המניעים להסתובב במהירויות שונות בפניות."
+    },
+    {
+      "category": "automobile",
+      "text": "בולם זעזועים — מרסן את תנודות המתלים."
+    },
+    {
+      "category": "automobile",
+      "text": "מוט מייצב — מפחית את נטיית המרכב הצדה בפניות."
+    },
+    {
+      "category": "automobile",
+      "text": "רפידות בלם — יוצרות חיכוך עם הדיסק או התוף וממירות אנרגיית תנועה לחום."
+    },
+    {
+      "category": "automobile",
+      "text": "אלטרנטור — ממיר אנרגיה מכנית מהמנוע לאנרגיה חשמלית."
+    },
+    {
+      "category": "automobile",
+      "text": "מסנן אוויר לתא הנוסעים — מנקה את האוויר הנכנס דרך מערכת האוורור."
+    },
+    {
+      "category": "automobile",
+      "text": "מנוע חשמלי להנעה — ממיר אנרגיה חשמלית לאנרגיה מכנית ויכול לשמש גנרטור בעת בלימה רגנרטיבית."
     }
   ],
   "fa": [
@@ -4210,6 +7210,126 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "wisdom",
       "text": "گام‌های کوچک و پیوسته یک ایده را به عادت تبدیل می‌کنند."
+    },
+    {
+      "category": "finance",
+      "text": "تورم افزایش پایدار سطح عمومی قیمت‌هاست که قدرت خرید را کاهش می‌دهد. اگر قیمت سبدی از ۱۰۰ به ۱۱۰ برسد، ۱۰٪ افزایش یافته است."
+    },
+    {
+      "category": "finance",
+      "text": "نقدشوندگی توان معاملهٔ سریع بدون تغییر زیاد قیمت است. بازاری با خریداران متعدد نزدیک قیمت جاری، نقدشونده‌تر از بازاری با یک پیشنهاد دور است."
+    },
+    {
+      "category": "finance",
+      "text": "بهره هزینهٔ وام‌گیری یا درآمد وام‌دهنده است. با بهرهٔ سادهٔ سالانهٔ ۵٪، مبلغ ۱۰۰۰ در یک سال پیش از کارمزد ۵۰ هزینه یا درآمد دارد."
+    },
+    {
+      "category": "finance",
+      "text": "جریان نقدی پولی را که واقعاً دریافت و پرداخت شده می‌سنجد. دریافت ۳۰۰ و پرداخت ۴۰۰ در یک هفته، جریان خالص ۱۰۰− می‌دهد، حتی اگر سود حسابداری ثبت شده باشد."
+    },
+    {
+      "category": "finance",
+      "text": "دفتر سفارش پیشنهادهای خرید و فروش باز را با قیمت و مقدار نشان می‌دهد. سفارش خرید ۱۰ واحد به قیمت ۵، دلیل انجام معامله در قیمت ۵ نیست."
+    },
+    {
+      "category": "finance",
+      "text": "حجم معاملات، معاملات انجام‌شده در یک دوره را برحسب واحد یا ارزش می‌سنجد. معاملات ۱۰ و ۱۵ واحدی حجم ۲۵ ایجاد می‌کنند؛ سفارش‌های باز محاسبه نمی‌شوند."
+    },
+    {
+      "category": "finance",
+      "text": "کندل قیمت باز، بیشینه، کمینه و بسته را در یک بازه خلاصه می‌کند. اگر O=۱۰، H=۱۴، L=۹ و C=۱۲ باشد، بدنه ۱۰ تا ۱۲ و سایه‌ها تا ۹ و ۱۴ هستند."
+    },
+    {
+      "category": "finance",
+      "text": "اسپرد فاصلهٔ بهترین قیمت فروش و خرید است. اگر بهترین خرید ۹۸ و بهترین فروش ۱۰۰ باشد، اسپرد ۲ است؛ هزینه‌ای ضمنی است، نه کارمزد صریح."
+    },
+    {
+      "category": "finance",
+      "text": "نوسان‌پذیری اندازهٔ تغییر قیمت را نشان می‌دهد، نه جهت آن. حرکت از ۱۰۰ به ۱۲۰ و سپس ۹۰ متغیرتر از ماندن در حدود ۱۰۰ است."
+    },
+    {
+      "category": "finance",
+      "text": "بهرهٔ مرکب بازده را به اصل و بازده انباشته اعمال می‌کند. با نرخ ثابت سالانهٔ ۱۰٪، ۱۰۰ به ۱۱۰ و پس از دو سال به ۱۲۱ می‌رسد، بدون کارمزد."
+    },
+    {
+      "category": "finance",
+      "text": "نرخ ارز قیمت یک ارز برحسب ارز دیگر است. اگر هر A برابر ۲ B باشد، ۱۰ A پیش از اسپرد و کارمزد برابر ۲۰ B است."
+    },
+    {
+      "category": "crypto",
+      "text": "رمزارز دارایی دیجیتالی است که انتقال آن از مجوز رمزنگاری‌شده و دفتر کل شبکه استفاده می‌کند. ارزش آن می‌تواند نوسان کند و سپردهٔ بانکی نیست."
+    },
+    {
+      "category": "crypto",
+      "text": "بیت‌کوین شبکه‌ای همتابه‌همتا با دارایی بومی BTC و سازوکار اثبات کار است. تراکنش‌ها در بلاک‌چین ثبت می‌شوند؛ مالکیت و قیمت موضوعاتی جدا هستند."
+    },
+    {
+      "category": "crypto",
+      "text": "اتریوم بلاک‌چینی برنامه‌پذیر است که از ETH برای کارمزد و امنیت اثبات سهام استفاده می‌کند. برنامه‌ها افزون بر انتقال موجودی می‌توانند قرارداد هوشمند اجرا کنند."
+    },
+    {
+      "category": "crypto",
+      "text": "توکن معمولاً حقوق یا موجودی‌های مدیریت‌شده با قرارداد یا پروتکل در شبکه‌ای موجود را نشان می‌دهد. لازم نیست بلاک‌چین جداگانه یا ارزش بازار داشته باشد."
+    },
+    {
+      "category": "crypto",
+      "text": "استیبل‌کوین می‌کوشد ارزش مرجعی، اغلب یک ارز رسمی، را دنبال کند. ذخایر، وثیقه یا الگوریتم‌ها می‌توانند از برابری حمایت کنند، اما ممکن است از دست برود."
+    },
+    {
+      "category": "crypto",
+      "text": "ارزش بازار معمولاً حاصل ضرب عرضهٔ در گردش در قیمت جاری است. یک میلیون واحد به قیمت ۲، ارزش دو میلیون دارد؛ این رقم نقدینگی سرمایه‌گذاری یا برداشت نیست."
+    },
+    {
+      "category": "crypto",
+      "text": "هش خلاصه‌ای با طول ثابت است که با تابع هش از داده محاسبه می‌شود. تغییر کوچک ورودی معمولاً خلاصه را بسیار تغییر می‌دهد؛ هش کردن رمزگذاری نیست."
+    },
+    {
+      "category": "crypto",
+      "text": "گس میزان مصرف منابع محاسباتی در شبکه‌هایی مانند اتریوم را می‌سنجد. گس مصرفی ضربدر قیمت مؤثر آن بخشی از کارمزد را تعیین می‌کند؛ عملیات پیچیده معمولاً گس بیشتری لازم دارد."
+    },
+    {
+      "category": "crypto",
+      "text": "کیف پول اطلاعات دسترسی یا رابط‌های تأیید تراکنش را مدیریت می‌کند. دارایی‌ها در دفتر کل ثبت می‌شوند، نه اینکه درون برنامه به‌طور فیزیکی ذخیره شوند."
+    },
+    {
+      "category": "automobile",
+      "text": "میل‌لنگ — حرکت رفت‌وبرگشتی پیستون‌ها را به حرکت دورانی تبدیل می‌کند."
+    },
+    {
+      "category": "automobile",
+      "text": "فیلتر هوا — هوا را پیش از ورود به موتور تصفیه می‌کند."
+    },
+    {
+      "category": "automobile",
+      "text": "رادیاتور — گرمای مایع خنک‌کننده را به هوای محیط منتقل می‌کند."
+    },
+    {
+      "category": "automobile",
+      "text": "دیفرانسیل — به چرخ‌های محرک اجازه می‌دهد در پیچ‌ها با سرعت‌های متفاوت بچرخند."
+    },
+    {
+      "category": "automobile",
+      "text": "کمک‌فنر — نوسان‌های سامانه تعلیق را میرا می‌کند."
+    },
+    {
+      "category": "automobile",
+      "text": "میل تعادل — غلتش جانبی بدنه را در پیچ‌ها کاهش می‌دهد."
+    },
+    {
+      "category": "automobile",
+      "text": "لنت ترمز — با اصطکاک روی دیسک یا کاسه، انرژی حرکت را به گرما تبدیل می‌کند."
+    },
+    {
+      "category": "automobile",
+      "text": "آلترناتور — انرژی مکانیکی موتور را به انرژی الکتریکی تبدیل می‌کند."
+    },
+    {
+      "category": "automobile",
+      "text": "فیلتر کابین — هوای ورودی از سامانه تهویه را تصفیه می‌کند."
+    },
+    {
+      "category": "automobile",
+      "text": "موتور الکتریکی محرک — انرژی الکتریکی را به انرژی مکانیکی تبدیل می‌کند و در ترمز احیاکننده می‌تواند مانند ژنراتور عمل کند."
     }
   ],
   "az": [
@@ -4372,6 +7492,126 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "wisdom",
       "text": "Kiçik, ardıcıl addımlar bir fikri vərdişə çevirir."
+    },
+    {
+      "category": "finance",
+      "text": "İnflyasiya ümumi qiymət səviyyəsinin davamlı artmasıdır və alıcılıq qabiliyyətini azaldır. Məhsul səbətinin qiyməti 100-dən 110-a qalxırsa, onun qiyməti 10% artıb."
+    },
+    {
+      "category": "finance",
+      "text": "Likvidlik qiyməti çox dəyişdirmədən sürətlə ticarət etmək imkanını ifadə edir. Cari qiymətə yaxın çoxlu alıcısı olan bazar, xeyli fərqli qiymətdə tək alış sifarişi olan bazardan daha likviddir."
+    },
+    {
+      "category": "finance",
+      "text": "Faiz borc almağın xərci və ya kapitalı borca verməyin müqabilində alınan ödənişdir. İllik 5% sadə faizlə 1000 bir il ərzində komissiyalardan əvvəl 50 gəlir və ya xərc yaradır."
+    },
+    {
+      "category": "finance",
+      "text": "Pul axını faktiki daxil olan və ödənilən pulları ölçür. Bu həftə 300 alan və 400 ödəyən şirkətin uçotda mənfəəti qeydə alınsa belə, xalis pul axını −100-dür."
+    },
+    {
+      "category": "finance",
+      "text": "Sifarişlər kitabı müxtəlif qiymət və miqdarlarla icra edilməmiş alış və satış sifarişlərini göstərir. 10 vahid üçün 5 qiymətində alış təklifi həmin qiymətdə artıq ticarət aparıldığının sübutu deyil."
+    },
+    {
+      "category": "finance",
+      "text": "Həcm müəyyən dövr ərzində icra olunmuş əməliyyatları vahid və ya kotirovka dəyəri ilə ölçür. 10 və 15 vahidlik əməliyyatlar 25 vahidlik həcm yaradır; açıq sifarişlər hesablanmır."
+    },
+    {
+      "category": "finance",
+      "text": "Şam interval ərzində açılış, maksimum, minimum və bağlanış qiymətlərini ümumiləşdirir. O=10, H=14, L=9, C=12 olduqda gövdə 10–12 aralığını əhatə edir, kölgələr 9 və 14-ə çatır."
+    },
+    {
+      "category": "finance",
+      "text": "Spred ən yaxşı satış təklifi ilə ən yaxşı alış təklifi arasındakı fərqdir. Alıcılar 98 təklif edib satıcılar 100 istəyirlərsə, spred 2-dir; bu, dolayı ticarət xərcidir, ayrıca komissiya deyil."
+    },
+    {
+      "category": "finance",
+      "text": "Volatillik qiymət dəyişikliklərinin istiqamətini deyil, miqyasını təsvir edir. 100-dən 120-yə, sonra 90-a dəyişən qiymət 100-ə yaxın qalan qiymətdən daha dəyişkəndir."
+    },
+    {
+      "category": "finance",
+      "text": "Kapitalizasiya gəlirliliyi həm əsas məbləğə, həm də yığılmış gəlirə tətbiq edir. İllik sabit 10%-lə 100 əvvəlcə 110, iki ildən sonra isə 121 olur, komissiyalar olmadan."
+    },
+    {
+      "category": "finance",
+      "text": "Valyuta məzənnəsi bir valyutanın qiymətini digəri ilə ifadə edir. Bir A üçün 2 B məzənnəsi olduqda 10 A, spred və komissiyalardan əvvəl 20 B-yə çevrilir."
+    },
+    {
+      "category": "crypto",
+      "text": "Kriptovalyuta köçürmələrində kriptoqrafik avtorizasiya və şəbəkə reyestrindən istifadə edilən rəqəmsal aktivdir. Bazar dəyəri dəyişə bilər və bank əmanəti ilə eyni deyil."
+    },
+    {
+      "category": "crypto",
+      "text": "Bitcoin iş sübutundan istifadə edən, öz BTC aktivinə malik bərabərhüquqlu şəbəkədir. Əməliyyatlar onun blokçeynində qeydə alınır; mülkiyyət və qiymət ayrı məsələlərdir."
+    },
+    {
+      "category": "crypto",
+      "text": "Ethereum şəbəkə komissiyaları və pay sübutu ilə təhlükəsizlik üçün ETH-dən istifadə edən proqramlaşdırıla bilən blokçeyndir. Tətbiqlər yalnız balansları köçürmək əvəzinə ağıllı müqavilələr icra edə bilər."
+    },
+    {
+      "category": "crypto",
+      "text": "Blokçeyn tokeni adətən mövcud şəbəkədə müqavilə və ya protokolla idarə olunan hüquqları və ya balansları təmsil edir. Onun ayrıca blokçeynə və ya bazar dəyərinə malik olması məcburi deyil."
+    },
+    {
+      "category": "crypto",
+      "text": "Stabilkoin bir istinad dəyərini, çox vaxt fiat valyutasını izləməyi hədəfləyir. Ehtiyatlar, təminat və ya alqoritmlər qiymət bağlılığını dəstəkləyə bilər, amma token yenə onu itirə bilər."
+    },
+    {
+      "category": "crypto",
+      "text": "Bazar kapitallaşması adətən dövriyyədəki təklifin cari qiymətə vurulmasına bərabərdir. Bir milyon vahid 2 qiymətinə 2 milyon edir; bu, yatırılmış və ya çıxarıla bilən nağd pul deyil."
+    },
+    {
+      "category": "crypto",
+      "text": "Heş məlumatdan heş funksiyası ilə hesablanmış sabit uzunluqlu xülasədir. Giriş məlumatında cüzi dəyişiklik adətən xülasəni xeyli dəyişir; heşləmə şifrələmə deyil."
+    },
+    {
+      "category": "crypto",
+      "text": "Qaz Ethereum kimi şəbəkələrdə hesablama resurslarının istifadəsini ölçür. İstifadə edilmiş qazı onun effektiv qiymətinə vurmaq komissiyanın bir hissəsini müəyyən edir; mürəkkəb əməliyyatlar çox vaxt daha çox qaz tələb edir."
+    },
+    {
+      "category": "crypto",
+      "text": "Pulqabı əməliyyatların avtorizasiyası üçün giriş məlumatlarını və ya interfeysləri idarə edir. Aktivlər pulqabı tətbiqinin daxilində fiziki olaraq saxlanmır, reyestrdə qeydə alınır."
+    },
+    {
+      "category": "automobile",
+      "text": "Dirsəkli val — Porşenlərin irəli-geri hərəkətini fırlanma hərəkətinə çevirir."
+    },
+    {
+      "category": "automobile",
+      "text": "Hava filtri — Mühərrikə daxil olmamışdan əvvəl havanı təmizləyir."
+    },
+    {
+      "category": "automobile",
+      "text": "Radiator — Soyuducu mayenin istiliyini ətraf havaya ötürür."
+    },
+    {
+      "category": "automobile",
+      "text": "Diferensial — Döngələrdə aparıcı təkərlərin müxtəlif sürətlə fırlanmasına imkan verir."
+    },
+    {
+      "category": "automobile",
+      "text": "Amortizator — Asqının rəqslərini söndürür."
+    },
+    {
+      "category": "automobile",
+      "text": "Eninə dayanıqlıq stabilizatoru — Döngələrdə kuzovun yana əyilməsini azaldır."
+    },
+    {
+      "category": "automobile",
+      "text": "Əyləc bəndləri — Diskə və ya barabana sürtünərək hərəkət enerjisini istiliyə çevirir."
+    },
+    {
+      "category": "automobile",
+      "text": "Generator — Mühərrikin mexaniki enerjisini elektrik enerjisinə çevirir."
+    },
+    {
+      "category": "automobile",
+      "text": "Salon filtri — Havalandırma sistemindən daxil olan havanı təmizləyir."
+    },
+    {
+      "category": "automobile",
+      "text": "Dartı elektrik mühərriki — Elektrik enerjisini mexaniki enerjiyə çevirir və regenerativ əyləcləmə zamanı generator kimi işləyə bilər."
     }
   ],
   "kk": [
@@ -4534,6 +7774,126 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "wisdom",
       "text": "Шағын әрі тұрақты қадамдар ойды әдетке айналдырады."
+    },
+    {
+      "category": "finance",
+      "text": "Инфляция — сатып алу қабілетін төмендететін жалпы баға деңгейінің тұрақты өсуі. Тауар себеті 100-ден 110-ға қымбаттаса, оның бағасы 10% өскен."
+    },
+    {
+      "category": "finance",
+      "text": "Өтімділік — бағаны елеулі өзгертпей тез сауда жасау мүмкіндігі. Ағымдағы бағаға жақын сатып алушылары көп нарық бір ғана алшақ ұсынысы бар нарықтан өтімдірек."
+    },
+    {
+      "category": "finance",
+      "text": "Пайыз — қаражатты қарызға алу құны немесе қарызға берілген капитал үшін төлем. Жылдық қарапайым 5% мөлшерлемемен 1000 бір жылда комиссияға дейін 50 табыс немесе шығын береді."
+    },
+    {
+      "category": "finance",
+      "text": "Ақша ағыны нақты алынған және төленген ақшаны өлшейді. Кәсіпорын аптада 300 алып, 400 төлесе, бухгалтерлік пайда көрсетілсе де, таза ақша ағыны −100 болады."
+    },
+    {
+      "category": "finance",
+      "text": "Ордерлер кітабы әртүрлі баға мен мөлшердегі белсенді сатып алу және сату ұсыныстарын көрсетеді. 5 бағасымен 10 бірлікке берілген өтінім 5 бағасымен мәміле жасалғанын дәлелдемейді."
+    },
+    {
+      "category": "finance",
+      "text": "Көлем кезең ішінде орындалған мәмілелерді бірлікпен немесе бағаланған құнмен өлшейді. 10 және 15 бірліктік мәмілелер 25 бірлік көлем береді; ашық ордерлер есептелмейді."
+    },
+    {
+      "category": "finance",
+      "text": "Шам аралықтағы ашылу, ең жоғары, ең төмен және жабылу бағаларын жинақтайды. O=10, H=14, L=9, C=12 болса, денесі 10–12 аралығын, ал көлеңкелері 9 бен 14-ті қамтиды."
+    },
+    {
+      "category": "finance",
+      "text": "Спред — ең жақсы сату мен сатып алу бағалары арасындағы айырма. Сатып алушылар 98 ұсынса, сатушылар 100 сұраса, спред 2 болады; бұл комиссия емес, жасырын сауда шығыны."
+    },
+    {
+      "category": "finance",
+      "text": "Құбылмалылық баға өзгерістерінің бағытын емес, шамасын сипаттайды. 100-ден 120-ға, кейін 90-ға ауысатын баға 100 маңында қалатын бағадан құбылмалырақ."
+    },
+    {
+      "category": "finance",
+      "text": "Күрделі пайыз негізгі сомаға да, жинақталған табысқа да есептеледі. Тұрақты жылдық 10%-бен 100 алдымен 110, екі жылдан кейін комиссиясыз 121 болады."
+    },
+    {
+      "category": "finance",
+      "text": "Айырбас бағамы бір валютаның басқа валютадағы бағасын білдіреді. Бір A үшін 2 B бағамымен 10 A спред пен комиссияны есептемегенде 20 B-ге айырбасталады."
+    },
+    {
+      "category": "crypto",
+      "text": "Криптовалюта — аударымдарда криптографиялық рұқсат пен желі тізілімін қолданатын цифрлық актив. Оның нарықтық құны құбылуы мүмкін және ол банк депозитіне тең емес."
+    },
+    {
+      "category": "crypto",
+      "text": "Биткоин — жұмыстың дәлелін қолданатын, төл активі BTC бар тең құқылы желі. Мәмілелер оның блокчейнінде жазылады; иелік пен баға — бөлек мәселелер."
+    },
+    {
+      "category": "crypto",
+      "text": "Эфириум — желі комиссиясы мен үлес дәлелі қауіпсіздігіне ETH қолданатын бағдарламаланатын блокчейн. Қолданбалар тек баланс аударумен шектелмей, смарт-келісімшарттарды орындай алады."
+    },
+    {
+      "category": "crypto",
+      "text": "Блокчейн токені әдетте қолданыстағы желінің келісімшарты немесе протоколы басқаратын құқықтар мен баланстарды білдіреді. Жеке блокчейні немесе нарықтық құны болуы міндетті емес."
+    },
+    {
+      "category": "crypto",
+      "text": "Стейблкоин көбіне фиат валюта болып табылатын эталондық құнды қадағалауға ұмтылады. Резервтер, кепіл немесе алгоритмдер байланысын қолдауы мүмкін, бірақ токен оны жоғалта алады."
+    },
+    {
+      "category": "crypto",
+      "text": "Нарықтық капиталдандыру әдетте айналымдағы ұсыныс пен ағымдағы бағаның көбейтіндісіне тең. Миллион бірлік 2 бағасымен 2 миллион береді; бұл салынған немесе алуға болатын ақша емес."
+    },
+    {
+      "category": "crypto",
+      "text": "Хэш — хэш-функция деректерден есептейтін тұрақты ұзындықтағы таңба. Кірістегі шағын өзгеріс хэшті әдетте қатты өзгертеді; хэштеу шифрлау емес."
+    },
+    {
+      "category": "crypto",
+      "text": "Газ Эфириум сияқты желілердегі есептеу ресурсын пайдалануды өлшейді. Пайдаланылған газдың тиімді газ бағасына көбейтіндісі комиссияның құрамдасын анықтайды; күрделі операцияларға көбінесе көбірек газ қажет."
+    },
+    {
+      "category": "crypto",
+      "text": "Әмиян транзакцияларға рұқсат беру үшін деректерді немесе интерфейстерді басқарады. Активтер тізілімде жазылады, әмиян қолданбасының ішінде физикалық сақталмайды."
+    },
+    {
+      "category": "automobile",
+      "text": "Иінді білік — Поршеньдердің ілгері-кейінді қозғалысын айналмалы қозғалысқа айналдырады."
+    },
+    {
+      "category": "automobile",
+      "text": "Ауа сүзгісі — Қозғалтқышқа кірер алдында ауаны тазартады."
+    },
+    {
+      "category": "automobile",
+      "text": "Радиатор — Салқындатқыш сұйықтықтың жылуын қоршаған ауаға береді."
+    },
+    {
+      "category": "automobile",
+      "text": "Дифференциал — Бұрылыстарда жетекші дөңгелектердің әртүрлі жылдамдықпен айналуына мүмкіндік береді."
+    },
+    {
+      "category": "automobile",
+      "text": "Амортизатор — Аспаның тербелістерін бәсеңдетеді."
+    },
+    {
+      "category": "automobile",
+      "text": "Көлденең тұрақтылық тұрақтандырғышы — Бұрылыстарда шанақтың бүйірге қисаюын азайтады."
+    },
+    {
+      "category": "automobile",
+      "text": "Тежегіш қалыптары — Дискіге немесе барабанға үйкелу арқылы қозғалыс энергиясын жылуға айналдырады."
+    },
+    {
+      "category": "automobile",
+      "text": "Генератор — Қозғалтқыштың механикалық энергиясын электр энергиясына айналдырады."
+    },
+    {
+      "category": "automobile",
+      "text": "Салон сүзгісі — Желдету жүйесі арқылы кіретін ауаны тазартады."
+    },
+    {
+      "category": "automobile",
+      "text": "Тартқыш электр қозғалтқышы — Электр энергиясын механикалық энергияға айналдырады; рекуперативті тежеу кезінде генератор ретінде жұмыс істей алады."
     }
   ],
   "zh": [
@@ -4696,6 +8056,126 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "wisdom",
       "text": "坚持每个小步骤，可以让想法变成习惯。"
+    },
+    {
+      "category": "finance",
+      "text": "通货膨胀是总体价格水平持续上升，从而降低购买力。例如一篮子商品原价100，后来涨到110，其价格上涨了10%。"
+    },
+    {
+      "category": "finance",
+      "text": "流动性是指能否迅速完成交易而不显著影响价格。当前价格附近有大量买家的市场，比只有一个远离现价的买盘更具流动性。"
+    },
+    {
+      "category": "finance",
+      "text": "利息是借入资金的成本或借出资金的报酬。按5%的年单利计算，1000在一年内产生50的收益或成本，未计手续费。"
+    },
+    {
+      "category": "finance",
+      "text": "现金流衡量实际收到和支付的资金。本周收到300并支付400的企业，其净现金流为−100，即便账面记录了利润。"
+    },
+    {
+      "category": "finance",
+      "text": "订单簿显示不同价格和数量的未成交买卖报价。以5的价格买入10单位的报价，并不能证明5这一价格已经实际成交。"
+    },
+    {
+      "category": "finance",
+      "text": "交易量衡量一定时期内已成交的交易，以单位数量或计价金额表示。10单位和15单位的交易形成25单位交易量，未成交订单不计入。"
+    },
+    {
+      "category": "finance",
+      "text": "一根K线概括某一时段的开盘价、最高价、最低价和收盘价。若O=10、H=14、L=9、C=12，则实体范围为10至12，上下影线分别延伸到14和9。"
+    },
+    {
+      "category": "finance",
+      "text": "价差是最佳卖价与最佳买价之间的差额。如果买方出价98而卖方要价100，价差为2；这是隐含交易成本，而不是手续费。"
+    },
+    {
+      "category": "finance",
+      "text": "波动率描述价格变化的幅度，而不是方向。价格从100涨至120又跌至90，比一直保持在100附近更易波动。"
+    },
+    {
+      "category": "finance",
+      "text": "复利将收益同时计入本金和累积收益。按固定年收益率10%，100在两年内先变成110，再变成121，未计费用。"
+    },
+    {
+      "category": "finance",
+      "text": "汇率以另一种货币表示一种货币的价格。若1 A兑换2 B，则10 A可兑换20 B，未计价差和手续费。"
+    },
+    {
+      "category": "crypto",
+      "text": "加密货币是一种数字资产，其转移使用加密授权以及网络账本。市场价值可能波动，与银行存款不同。"
+    },
+    {
+      "category": "crypto",
+      "text": "比特币是使用工作量证明的点对点网络，拥有原生资产BTC。交易被记入其区块链；资产所有权与价格是两回事。"
+    },
+    {
+      "category": "crypto",
+      "text": "以太坊是一条可编程区块链，使用ETH支付网络费用并支持权益证明安全机制。应用可以运行智能合约，而不仅仅转移余额。"
+    },
+    {
+      "category": "crypto",
+      "text": "区块链代币一般代表在现有网络上由合约或协议管理的权益或余额。它不一定有独立区块链，也未必具有市场价值。"
+    },
+    {
+      "category": "crypto",
+      "text": "稳定币旨在追踪某个参考价值，通常是法定货币。储备、抵押品或算法可以支持锚定，但代币仍可能脱离锚定。"
+    },
+    {
+      "category": "crypto",
+      "text": "市值通常等于流通量乘以当前价格。100万单位、单价2，市值为200万；它并不代表已投入或可提取的现金。"
+    },
+    {
+      "category": "crypto",
+      "text": "哈希值是哈希函数根据数据计算出的固定长度摘要。输入发生微小改变，摘要通常会大幅改变；哈希不是加密。"
+    },
+    {
+      "category": "crypto",
+      "text": "Gas衡量以太坊等网络使用的计算资源。所用Gas数量乘以实际Gas价格决定费用的一部分；复杂操作往往需要更多Gas。"
+    },
+    {
+      "category": "crypto",
+      "text": "钱包管理用于授权交易的凭证或界面。资产记录在账本上，并不是物理储存在钱包应用中。"
+    },
+    {
+      "category": "automobile",
+      "text": "曲轴 — 将活塞的往复运动转换为旋转运动。"
+    },
+    {
+      "category": "automobile",
+      "text": "空气滤清器 — 在空气进入发动机前进行过滤。"
+    },
+    {
+      "category": "automobile",
+      "text": "散热器 — 将冷却液中的热量传递给周围空气。"
+    },
+    {
+      "category": "automobile",
+      "text": "差速器 — 允许驱动轮在转弯时以不同速度旋转。"
+    },
+    {
+      "category": "automobile",
+      "text": "减振器 — 衰减悬架振动。"
+    },
+    {
+      "category": "automobile",
+      "text": "横向稳定杆 — 减小车辆转弯时的车身侧倾。"
+    },
+    {
+      "category": "automobile",
+      "text": "制动摩擦片 — 通过与制动盘或制动鼓摩擦，将运动能量转化为热量。"
+    },
+    {
+      "category": "automobile",
+      "text": "交流发电机 — 将发动机的机械能转化为电能。"
+    },
+    {
+      "category": "automobile",
+      "text": "空调滤清器 — 过滤经通风系统进入车内的空气。"
+    },
+    {
+      "category": "automobile",
+      "text": "驱动电机 — 将电能转换为机械能，并可在再生制动时作为发电机运行。"
     }
   ],
   "ja": [
@@ -4858,6 +8338,126 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "wisdom",
       "text": "小さな一歩を続けると、考えが習慣に変わります。"
+    },
+    {
+      "category": "finance",
+      "text": "インフレとは物価全体の継続的な上昇であり、購買力を低下させます。商品バスケットの価格が100から110になれば、価格は10%上昇しています。"
+    },
+    {
+      "category": "finance",
+      "text": "流動性とは価格を大きく変えずに迅速に取引できる能力です。現在価格に近い買い手が多い市場は、遠い価格の買い注文が一つしかない市場より流動性が高くなります。"
+    },
+    {
+      "category": "finance",
+      "text": "利息は借り入れの費用、または資本を貸し出す対価です。年率5%の単利では、1,000に対し手数料前で一年間に50の収益または費用が生じます。"
+    },
+    {
+      "category": "finance",
+      "text": "キャッシュフローは実際に受け取った金額と支払った金額を測ります。今週300を受け取り400を支払った企業は、利益を計上していても純キャッシュフローが−100です。"
+    },
+    {
+      "category": "finance",
+      "text": "注文板はさまざまな価格と数量の未成立売買注文を示します。価格5で10単位の買い注文があるだけでは、5で取引が成立した証拠にはなりません。"
+    },
+    {
+      "category": "finance",
+      "text": "出来高は期間中に成立した取引を単位数や表示価値で測ります。10単位と15単位の取引は出来高25単位となり、未成立注文は含めません。"
+    },
+    {
+      "category": "finance",
+      "text": "ローソク足は一定期間の始値、高値、安値、終値をまとめたものです。O=10、H=14、L=9、C=12なら実体は10～12、ひげは9と14まで伸びます。"
+    },
+    {
+      "category": "finance",
+      "text": "スプレッドは最良売気配と最良買気配の差です。買い手が98、売り手が100を提示すると差は2であり、明示的な手数料ではなく暗黙の取引コストです。"
+    },
+    {
+      "category": "finance",
+      "text": "ボラティリティは価格変化の大きさを表し、方向を示すものではありません。価格が100から120、さらに90へ動く場合、100付近にとどまる場合より変動が大きくなります。"
+    },
+    {
+      "category": "finance",
+      "text": "複利では元本と蓄積した収益の両方に収益が付きます。毎年一定の10%で運用すると、手数料なしでは100が110となり、二年後は121になります。"
+    },
+    {
+      "category": "finance",
+      "text": "為替レートはある通貨の価格を別の通貨で表します。1 Aが2 Bのレートなら、10 Aはスプレッドと手数料を除いて20 Bに交換されます。"
+    },
+    {
+      "category": "crypto",
+      "text": "暗号資産は暗号技術による承認とネットワーク台帳を用いて移転するデジタル資産です。市場価値が変動する可能性があり、銀行預金とは異なります。"
+    },
+    {
+      "category": "crypto",
+      "text": "Bitcoinはプルーフ・オブ・ワークを用いるP2Pネットワークで、ネイティブ資産BTCを持ちます。取引はブロックチェーンに記録されます。所有と価格は別の問題です。"
+    },
+    {
+      "category": "crypto",
+      "text": "EthereumはETHをネットワーク手数料とプルーフ・オブ・ステークの安全性に使用するプログラム可能なブロックチェーンです。アプリは残高の移転だけでなくスマートコントラクトを実行できます。"
+    },
+    {
+      "category": "crypto",
+      "text": "ブロックチェーントークンは通常、既存ネットワーク上の契約やプロトコルで管理される権利または残高を表します。独自のブロックチェーンや市場価値を持つ必要はありません。"
+    },
+    {
+      "category": "crypto",
+      "text": "ステーブルコインは通常、法定通貨などの参照価値に追従することを目指します。準備資産、担保、アルゴリズムによって価格連動を支えることができますが、連動が失われる場合もあります。"
+    },
+    {
+      "category": "crypto",
+      "text": "時価総額は通常、流通供給量に現在価格を掛けた値です。100万単位が価格2なら200万となります。投入された現金や引き出し可能な現金ではありません。"
+    },
+    {
+      "category": "crypto",
+      "text": "ハッシュはハッシュ関数でデータから計算される固定長の要約です。入力をわずかに変えると通常は要約が大きく変わります。ハッシュ化は暗号化ではありません。"
+    },
+    {
+      "category": "crypto",
+      "text": "ガスはEthereumなどのネットワークで計算資源の使用量を測ります。使用したガス量に実効ガス価格を掛けると手数料の一部が決まります。複雑な操作は多くのガスを必要とすることがあります。"
+    },
+    {
+      "category": "crypto",
+      "text": "ウォレットは取引を承認するための認証情報やインターフェースを管理します。資産は台帳に記録され、物理的にウォレットアプリの中に入っているわけではありません。"
+    },
+    {
+      "category": "automobile",
+      "text": "クランクシャフト — ピストンの往復運動を回転運動に変換する。"
+    },
+    {
+      "category": "automobile",
+      "text": "エアフィルター — エンジンに入る前の空気をろ過する。"
+    },
+    {
+      "category": "automobile",
+      "text": "ラジエーター — 冷却液の熱を周囲の空気に放出する。"
+    },
+    {
+      "category": "automobile",
+      "text": "ディファレンシャル — 旋回時に駆動輪が異なる速度で回転できるようにする。"
+    },
+    {
+      "category": "automobile",
+      "text": "ショックアブソーバー — サスペンションの振動を減衰させる。"
+    },
+    {
+      "category": "automobile",
+      "text": "スタビライザー — 旋回時の車体の横傾きを抑える。"
+    },
+    {
+      "category": "automobile",
+      "text": "ブレーキ摩擦材 — ディスクまたはドラムとの摩擦で運動エネルギーを熱に変換する。"
+    },
+    {
+      "category": "automobile",
+      "text": "オルタネーター — エンジンの機械エネルギーを電気エネルギーに変換する。"
+    },
+    {
+      "category": "automobile",
+      "text": "キャビンエアフィルター — 換気システムから車内に入る空気をろ過する。"
+    },
+    {
+      "category": "automobile",
+      "text": "駆動モーター — 電気エネルギーを機械エネルギーに変換し、回生制動時には発電機としても働く。"
     }
   ],
   "ko": [
@@ -5020,6 +8620,126 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "wisdom",
       "text": "작지만 꾸준한 실천은 생각을 습관으로 바꿉니다."
+    },
+    {
+      "category": "finance",
+      "text": "인플레이션은 전반적인 물가 수준이 지속적으로 올라 구매력이 감소하는 현상입니다. 상품 묶음 가격이 100에서 110으로 오르면 가격은 10% 상승한 것입니다."
+    },
+    {
+      "category": "finance",
+      "text": "유동성은 가격을 크게 움직이지 않고 신속하게 거래할 수 있는 능력입니다. 현재 가격에 가까운 매수자가 많은 시장은 멀리 떨어진 가격의 매수 주문 하나만 있는 시장보다 유동성이 높습니다."
+    },
+    {
+      "category": "finance",
+      "text": "이자는 자금을 빌리는 비용 또는 자금을 빌려주는 대가입니다. 연 단리 5%로 1,000을 1년간 빌려주거나 빌리면 수수료 전 이자 50이 발생합니다."
+    },
+    {
+      "category": "finance",
+      "text": "현금흐름은 실제로 받은 돈과 지급한 돈을 측정합니다. 이번 주 300을 받고 400을 지급한 기업은 장부상 이익을 기록했더라도 순현금흐름이 −100입니다."
+    },
+    {
+      "category": "finance",
+      "text": "호가창은 다양한 가격과 수량의 미체결 매수 및 매도 호가를 보여줍니다. 10단위를 5에 매수하겠다는 호가가 있다고 해서 이미 5에 거래가 이루어졌다는 뜻은 아닙니다."
+    },
+    {
+      "category": "finance",
+      "text": "거래량은 일정 기간 체결된 거래의 단위 수량 또는 표시 통화 기준 가치를 측정합니다. 10단위와 15단위 거래가 이루어지면 거래량은 25단위이며 미체결 주문은 포함되지 않습니다."
+    },
+    {
+      "category": "finance",
+      "text": "캔들은 특정 구간의 시가, 고가, 저가, 종가를 요약합니다. O=10, H=14, L=9, C=12이면 몸통은 10~12에 걸치고 꼬리는 9와 14에 닿습니다."
+    },
+    {
+      "category": "finance",
+      "text": "스프레드는 최우선 매도호가와 최우선 매수호가의 차이입니다. 매수자가 98을 제시하고 매도자가 100을 요구하면 스프레드는 2입니다. 이는 명시적인 수수료가 아닌 암묵적인 거래비용입니다."
+    },
+    {
+      "category": "finance",
+      "text": "변동성은 가격 변화의 방향이 아닌 크기를 나타냅니다. 100에서 120으로 올랐다가 90으로 움직인 가격은 100 근처에 머무는 가격보다 변동성이 큽니다."
+    },
+    {
+      "category": "finance",
+      "text": "복리는 원금과 누적 수익에 모두 수익률을 적용합니다. 연 10%가 유지되면 100은 110, 2년 뒤 121이 됩니다(수수료 제외)."
+    },
+    {
+      "category": "finance",
+      "text": "환율은 한 통화의 가격을 다른 통화로 표시합니다. A당 B가 2이면 10 A를 20 B로 환전할 수 있습니다(스프레드와 수수료 전)."
+    },
+    {
+      "category": "crypto",
+      "text": "암호화폐는 전송에 암호화 승인을 사용하고 네트워크 장부에 기록하는 디지털 자산입니다. 시장 가치가 변동할 수 있으며 은행 예금과 동일하지 않습니다."
+    },
+    {
+      "category": "crypto",
+      "text": "비트코인은 작업증명 방식과 자체 자산 BTC를 사용하는 피어투피어 네트워크입니다. 거래는 블록체인에 기록되며 소유권과 가격은 별개의 문제입니다."
+    },
+    {
+      "category": "crypto",
+      "text": "이더리움은 네트워크 수수료와 지분증명 보안에 ETH를 사용하는 프로그래밍 가능한 블록체인입니다. 애플리케이션은 잔액 전송뿐 아니라 스마트 계약도 실행할 수 있습니다."
+    },
+    {
+      "category": "crypto",
+      "text": "블록체인 토큰은 일반적으로 기존 네트워크에서 계약 또는 프로토콜이 관리하는 권리 또는 잔액을 나타냅니다. 별도의 블록체인이나 시장 가치가 반드시 있는 것은 아닙니다."
+    },
+    {
+      "category": "crypto",
+      "text": "스테이블코인은 주로 법정화폐 등 기준 가치에 연동되는 것을 목표로 합니다. 준비금, 담보 또는 알고리즘이 연동을 뒷받침할 수 있지만 이를 잃을 수도 있습니다."
+    },
+    {
+      "category": "crypto",
+      "text": "시가총액은 보통 유통량에 현재 가격을 곱한 값입니다. 100만 단위가 2에 거래되면 200만이지만 이는 실제 투자되거나 인출할 수 있는 현금액이 아닙니다."
+    },
+    {
+      "category": "crypto",
+      "text": "해시는 해시 함수가 데이터로부터 생성하는 고정 길이 요약값입니다. 작은 입력 변경도 보통 요약값을 크게 바꿉니다. 해싱은 암호화와 다릅니다."
+    },
+    {
+      "category": "crypto",
+      "text": "가스는 이더리움 같은 네트워크에서 계산 자원 사용량을 측정합니다. 사용한 가스에 유효 가스 가격을 곱하면 수수료의 한 요소가 되며 복잡한 작업에는 가스가 더 많이 필요한 경우가 많습니다."
+    },
+    {
+      "category": "crypto",
+      "text": "지갑은 거래 승인에 필요한 자격 증명이나 인터페이스를 관리합니다. 자산은 장부에 기록되며 지갑 애플리케이션 자체에 물리적으로 저장되지 않습니다."
+    },
+    {
+      "category": "automobile",
+      "text": "크랭크축 — 피스톤의 왕복 운동을 회전 운동으로 바꾼다."
+    },
+    {
+      "category": "automobile",
+      "text": "에어 필터 — 엔진으로 유입되기 전에 공기를 여과한다."
+    },
+    {
+      "category": "automobile",
+      "text": "라디에이터 — 냉각수의 열을 주변 공기로 방출한다."
+    },
+    {
+      "category": "automobile",
+      "text": "차동 기어 — 선회할 때 구동 바퀴가 서로 다른 속도로 회전할 수 있게 한다."
+    },
+    {
+      "category": "automobile",
+      "text": "쇼크 업소버 — 현가 장치의 진동을 감쇠시킨다."
+    },
+    {
+      "category": "automobile",
+      "text": "스태빌라이저 바 — 선회 시 차체의 좌우 기울어짐을 줄인다."
+    },
+    {
+      "category": "automobile",
+      "text": "브레이크 마찰재 — 디스크 또는 드럼과의 마찰을 통해 운동 에너지를 열로 변환한다."
+    },
+    {
+      "category": "automobile",
+      "text": "교류 발전기 — 엔진의 기계 에너지를 전기 에너지로 변환한다."
+    },
+    {
+      "category": "automobile",
+      "text": "캐빈 에어 필터 — 환기 시스템을 통해 실내로 들어오는 공기를 여과한다."
+    },
+    {
+      "category": "automobile",
+      "text": "구동 모터 — 전기 에너지를 기계 에너지로 변환하고 회생 제동 시 발전기로 작동할 수 있다."
     }
   ],
   "hi": [
@@ -5182,6 +8902,126 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "wisdom",
       "text": "छोटे निरंतर कदम विचार को आदत में बदल देते हैं।"
+    },
+    {
+      "category": "finance",
+      "text": "मुद्रास्फीति सामान्य मूल्य स्तर में लगातार वृद्धि है, जिससे क्रय शक्ति घटती है। यदि वस्तुओं की एक टोकरी पहले 100 और बाद में 110 की हो गई, तो उसकी कीमत 10% बढ़ी है।"
+    },
+    {
+      "category": "finance",
+      "text": "तरलता कीमत को बहुत बदले बिना शीघ्र व्यापार करने की क्षमता है। मौजूदा कीमत के करीब अनेक खरीदारों वाला बाज़ार, एक दूर की कीमत पर केवल एक खरीद बोली वाले बाज़ार से अधिक तरल है।"
+    },
+    {
+      "category": "finance",
+      "text": "ब्याज उधार लेने की लागत या पूँजी उधार देने का प्रतिफल है। 5% साधारण वार्षिक ब्याज पर 1,000 से एक साल में शुल्क से पहले 50 की कमाई या लागत होती है।"
+    },
+    {
+      "category": "finance",
+      "text": "नकदी प्रवाह वास्तव में प्राप्त और भुगतान की गई रकम मापता है। इस सप्ताह 300 प्राप्त और 400 भुगतान करने वाले व्यवसाय का शुद्ध नकदी प्रवाह −100 है, भले ही उसने लेखांकन में लाभ दर्ज किया हो।"
+    },
+    {
+      "category": "finance",
+      "text": "ऑर्डर बुक विभिन्न कीमतों और मात्राओं पर मौजूद अपूर्ण खरीद और बिक्री प्रस्ताव दिखाती है। 5 की कीमत पर 10 इकाइयों की खरीद बोली इस बात का प्रमाण नहीं है कि 5 पर पहले ही व्यापार हुआ है।"
+    },
+    {
+      "category": "finance",
+      "text": "वॉल्यूम किसी अवधि में संपन्न लेनदेन को इकाइयों या उद्धृत मूल्य में मापता है। 10 और 15 इकाइयों के व्यापार से 25 इकाइयों का वॉल्यूम बनता है; खुले ऑर्डर इसमें नहीं गिने जाते।"
+    },
+    {
+      "category": "finance",
+      "text": "कैंडल किसी अंतराल का प्रारंभिक, अधिकतम, न्यूनतम और अंतिम मूल्य सारांशित करती है। यदि O=10, H=14, L=9, C=12 हैं, तो मुख्य भाग 10–12 तक और छायाएँ 9 तथा 14 तक पहुँचती हैं।"
+    },
+    {
+      "category": "finance",
+      "text": "स्प्रेड सर्वोत्तम बिक्री प्रस्ताव और सर्वोत्तम खरीद बोली का अंतर है। यदि खरीदार 98 देते हैं और विक्रेता 100 माँगते हैं, तो स्प्रेड 2 है; यह अप्रत्यक्ष व्यापार लागत है, अलग शुल्क नहीं।"
+    },
+    {
+      "category": "finance",
+      "text": "अस्थिरता मूल्य परिवर्तन का आकार बताती है, दिशा नहीं। 100 से 120 और फिर 90 पर जाने वाला मूल्य 100 के आसपास रहने वाले मूल्य से अधिक अस्थिर है।"
+    },
+    {
+      "category": "finance",
+      "text": "चक्रवृद्धि में प्रतिफल मूलधन और संचित प्रतिफल दोनों पर लागू होता है। प्रति वर्ष स्थिर 10% की दर पर 100 पहले 110 और दो वर्षों बाद 121 हो जाते हैं, बिना किसी शुल्क के।"
+    },
+    {
+      "category": "finance",
+      "text": "विनिमय दर एक मुद्रा की कीमत दूसरी मुद्रा में व्यक्त करती है। एक A के बदले 2 B मिलने पर 10 A को स्प्रेड और शुल्क से पहले 20 B में बदला जा सकता है।"
+    },
+    {
+      "category": "crypto",
+      "text": "क्रिप्टोकरेंसी एक डिजिटल परिसंपत्ति है, जिसके हस्तांतरण में क्रिप्टोग्राफ़िक प्राधिकरण और नेटवर्क के लेखे का उपयोग होता है। इसका बाज़ार मूल्य बदल सकता है और यह बैंक जमा के समान नहीं है।"
+    },
+    {
+      "category": "crypto",
+      "text": "बिटकॉइन प्रूफ़ ऑफ़ वर्क का उपयोग करने वाला पीयर-टू-पीयर नेटवर्क है, जिसकी मूल परिसंपत्ति BTC है। लेनदेन उसके ब्लॉकचेन पर दर्ज होते हैं; स्वामित्व और कीमत अलग प्रश्न हैं।"
+    },
+    {
+      "category": "crypto",
+      "text": "इथेरियम एक प्रोग्राम करने योग्य ब्लॉकचेन है, जो नेटवर्क शुल्क और प्रूफ़ ऑफ़ स्टेक सुरक्षा के लिए ETH का उपयोग करता है। अनुप्रयोग केवल बैलेंस ट्रांसफ़र करने के बजाय स्मार्ट कॉन्ट्रैक्ट चला सकते हैं।"
+    },
+    {
+      "category": "crypto",
+      "text": "ब्लॉकचेन टोकन सामान्यतः मौजूदा नेटवर्क पर कॉन्ट्रैक्ट या प्रोटोकॉल से प्रबंधित अधिकारों या बैलेंस को दर्शाता है। इसका अपना अलग ब्लॉकचेन या कोई बाज़ार मूल्य होना आवश्यक नहीं है।"
+    },
+    {
+      "category": "crypto",
+      "text": "स्टेबलकॉइन एक संदर्भ मूल्य, अक्सर सरकारी मुद्रा, का अनुसरण करने की कोशिश करता है। रिज़र्व, संपार्श्विक या एल्गोरिदम मूल्य-संबंध को बनाए रख सकते हैं, फिर भी टोकन उसे खो सकता है।"
+    },
+    {
+      "category": "crypto",
+      "text": "मार्केट कैप सामान्यतः परिसंचारी आपूर्ति गुणा मौजूदा कीमत है। दस लाख इकाइयाँ 2 की कीमत पर 20 लाख देती हैं; यह निवेशित या निकासी के लिए उपलब्ध नकद नहीं है।"
+    },
+    {
+      "category": "crypto",
+      "text": "हैश किसी हैश फ़ंक्शन की सहायता से डेटा से निकाला गया निश्चित लंबाई का सार है। इनपुट में छोटा सा परिवर्तन सामान्यतः हैश को बहुत बदल देता है; हैशिंग एन्क्रिप्शन नहीं है।"
+    },
+    {
+      "category": "crypto",
+      "text": "गैस इथेरियम जैसे नेटवर्क में गणनात्मक संसाधनों के प्रयोग को मापती है। उपयोग की गई गैस को प्रभावी गैस कीमत से गुणा करने पर शुल्क का एक घटक मिलता है; जटिल कार्यों में अक्सर अधिक गैस लगती है।"
+    },
+    {
+      "category": "crypto",
+      "text": "वॉलेट लेनदेन को अधिकृत करने के लिए क्रेडेंशियल या इंटरफ़ेस प्रबंधित करता है। परिसंपत्तियाँ लेखे में दर्ज होती हैं, वॉलेट अनुप्रयोग के भीतर भौतिक रूप से नहीं रखी जातीं।"
+    },
+    {
+      "category": "automobile",
+      "text": "क्रैंकशाफ्ट — पिस्टन की आगे-पीछे की गति को घूर्णन में बदलता है।"
+    },
+    {
+      "category": "automobile",
+      "text": "एयर फ़िल्टर — इंजन में प्रवेश करने से पहले हवा को छानता है।"
+    },
+    {
+      "category": "automobile",
+      "text": "रेडिएटर — शीतलक की ऊष्मा आसपास की हवा में छोड़ता है।"
+    },
+    {
+      "category": "automobile",
+      "text": "डिफरेंशियल — मोड़ पर संचालित पहियों को अलग-अलग गति से घूमने देता है।"
+    },
+    {
+      "category": "automobile",
+      "text": "शॉक एब्जॉर्बर — सस्पेंशन के कंपन को कम करता है।"
+    },
+    {
+      "category": "automobile",
+      "text": "एंटी-रोल बार — मोड़ पर वाहन की बॉडी का पार्श्व झुकाव कम करता है।"
+    },
+    {
+      "category": "automobile",
+      "text": "ब्रेक घर्षण पैड — डिस्क या ड्रम से घर्षण द्वारा गतिज ऊर्जा को ऊष्मा में बदलता है।"
+    },
+    {
+      "category": "automobile",
+      "text": "अल्टरनेटर — इंजन की यांत्रिक ऊर्जा को विद्युत ऊर्जा में बदलता है।"
+    },
+    {
+      "category": "automobile",
+      "text": "केबिन एयर फ़िल्टर — वेंटिलेशन से वाहन में प्रवेश करने वाली हवा को छानता है।"
+    },
+    {
+      "category": "automobile",
+      "text": "ड्राइव मोटर — विद्युत ऊर्जा को यांत्रिक ऊर्जा में बदलती है और पुनर्योजी ब्रेकिंग में जनरेटर की तरह काम कर सकती है।"
     }
   ],
   "bn": [
@@ -5344,6 +9184,126 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "wisdom",
       "text": "ছোট ধারাবাহিক পদক্ষেপ একটি ধারণাকে অভ্যাসে পরিণত করে।"
+    },
+    {
+      "category": "finance",
+      "text": "মুদ্রাস্ফীতি হলো সাধারণ মূল্যস্তরের দীর্ঘস্থায়ী বৃদ্ধি, যা ক্রয়ক্ষমতা কমায়। পণ্যঝুড়ির দাম 100 থেকে 110 হলে 10% বেড়েছে।"
+    },
+    {
+      "category": "finance",
+      "text": "তারল্য হলো দাম খুব বেশি না বদলে দ্রুত লেনদেনের সক্ষমতা। বর্তমান দামের কাছাকাছি বহু ক্রেতার বাজার একটি দূরের বিডের বাজারের চেয়ে বেশি তরল।"
+    },
+    {
+      "category": "finance",
+      "text": "সুদ ঋণ নেওয়ার খরচ বা ঋণদাতার আয়। 5% সরল বার্ষিক সুদে 1,000 এক বছরে ফি বাদে 50 আয় বা খরচ দেয়।"
+    },
+    {
+      "category": "finance",
+      "text": "নগদ প্রবাহ প্রকৃত প্রাপ্তি ও পরিশোধ মাপে। সপ্তাহে 300 পাওয়া ও 400 দেওয়া হলে নিট নগদ প্রবাহ −100, হিসাবের লাভ থাকলেও।"
+    },
+    {
+      "category": "finance",
+      "text": "অর্ডার বুক বিভিন্ন দাম ও পরিমাণের খোলা ক্রয়-বিক্রয় আদেশ দেখায়। 5 দামে 10 ইউনিটের বিড থেকে ওই দামে লেনদেন সম্পন্ন হয়েছে বলা যায় না।"
+    },
+    {
+      "category": "finance",
+      "text": "ভলিউম নির্দিষ্ট সময়ে সম্পন্ন লেনদেনের ইউনিট বা মূল্য মাপে। 10 ও 15 ইউনিটের লেনদেনে ভলিউম 25; খোলা অর্ডার গণনা হয় না।"
+    },
+    {
+      "category": "finance",
+      "text": "ক্যান্ডল নির্দিষ্ট সময়ের খোলার দাম, সর্বোচ্চ, সর্বনিম্ন ও বন্ধের দাম দেখায়। O=10, H=14, L=9, C=12 হলে বডি 10–12, উইক 9 ও 14 পর্যন্ত।"
+    },
+    {
+      "category": "finance",
+      "text": "স্প্রেড হলো সর্বোত্তম বিক্রয় ও ক্রয়মূল্যের ব্যবধান। ক্রয়প্রস্তাব 98 ও বিক্রয়প্রস্তাব 100 হলে স্প্রেড 2; এটি পরোক্ষ খরচ, ফি নয়।"
+    },
+    {
+      "category": "finance",
+      "text": "ভোলাটিলিটি দামের পরিবর্তনের মাত্রা বোঝায়, দিক নয়। 100 থেকে 120 পরে 90-এ যাওয়া দাম 100-এর কাছে থাকা দামের চেয়ে বেশি পরিবর্তনশীল।"
+    },
+    {
+      "category": "finance",
+      "text": "চক্রবৃদ্ধি সুদ মূলধন ও জমা হওয়া আয়ের ওপর প্রযোজ্য হয়। স্থির বার্ষিক 10% হারে 100 প্রথমে 110, পরে দুই বছরে 121 হয়, ফি বাদে।"
+    },
+    {
+      "category": "finance",
+      "text": "বিনিময় হার একটি মুদ্রার দাম অন্য মুদ্রায় প্রকাশ করে। প্রতি A-তে 2 B হলে স্প্রেড ও ফি বাদে 10 A থেকে 20 B হয়।"
+    },
+    {
+      "category": "crypto",
+      "text": "ক্রিপ্টোকারেন্সি হলো ডিজিটাল সম্পদ, যার স্থানান্তরে ক্রিপ্টোগ্রাফিক অনুমোদন ও নেটওয়ার্ক লেজার ব্যবহৃত হয়। মূল্য ওঠানামা করতে পারে; এটি ব্যাংকের আমানত নয়।"
+    },
+    {
+      "category": "crypto",
+      "text": "বিটকয়েন হলো পিয়ার-টু-পিয়ার নেটওয়ার্ক, যার নিজস্ব সম্পদ BTC এবং প্রুফ-অব-ওয়ার্ক ব্যবস্থা আছে। লেনদেন ব্লকচেইনে লেখা হয়; মালিকানা ও দাম আলাদা বিষয়।"
+    },
+    {
+      "category": "crypto",
+      "text": "ইথেরিয়াম হলো প্রোগ্রামযোগ্য ব্লকচেইন, যেখানে ETH নেটওয়ার্ক ফি এবং প্রুফ-অব-স্টেক নিরাপত্তায় ব্যবহৃত হয়। অ্যাপ শুধু ব্যালান্স স্থানান্তর নয়, স্মার্ট চুক্তিও চালাতে পারে।"
+    },
+    {
+      "category": "crypto",
+      "text": "টোকেন সাধারণত বিদ্যমান নেটওয়ার্কে চুক্তি বা প্রোটোকল পরিচালিত অধিকার বা ব্যালান্স বোঝায়। আলাদা ব্লকচেইন বা বাজারমূল্য থাকা জরুরি নয়।"
+    },
+    {
+      "category": "crypto",
+      "text": "স্টেবলকয়েন সাধারণত সরকারি মুদ্রার মতো একটি রেফারেন্স মূল্য অনুসরণ করতে চায়। রিজার্ভ, জামানত বা অ্যালগরিদম সহায়তা করলেও এটি সেই মূল্য হারাতে পারে।"
+    },
+    {
+      "category": "crypto",
+      "text": "বাজার মূলধন সাধারণত প্রচলিত সরবরাহ ও বর্তমান দামের গুণফল। 2 দামে দশ লক্ষ ইউনিটের মূল্য 20 লক্ষ; এটি বিনিয়োগ করা বা উত্তোলনযোগ্য নগদ নয়।"
+    },
+    {
+      "category": "crypto",
+      "text": "হ্যাশ হলো ডেটা থেকে হ্যাশ ফাংশনে তৈরি নির্দিষ্ট দৈর্ঘ্যের সারাংশ। সামান্য ইনপুট বদলেও সারাংশ অনেক বদলে যেতে পারে; হ্যাশিং এনক্রিপশন নয়।"
+    },
+    {
+      "category": "crypto",
+      "text": "গ্যাস ইথেরিয়ামের মতো নেটওয়ার্কে গণনাশক্তির ব্যবহার মাপে। ব্যবহৃত গ্যাস ও কার্যকর গ্যাস দামের গুণফল ফি-এর অংশ নির্ধারণ করে; জটিল কাজে বেশি গ্যাস লাগতে পারে।"
+    },
+    {
+      "category": "crypto",
+      "text": "ওয়ালেট লেনদেন অনুমোদনের পরিচয়পত্র বা ইন্টারফেস পরিচালনা করে। সম্পদ লেজারে লেখা থাকে, ওয়ালেট অ্যাপের মধ্যে শারীরিকভাবে নয়।"
+    },
+    {
+      "category": "automobile",
+      "text": "ক্র্যাঙ্কশ্যাফট — পিস্টনের সামনে-পেছনে চলাচলকে ঘূর্ণন গতিতে রূপান্তর করে।"
+    },
+    {
+      "category": "automobile",
+      "text": "এয়ার ফিল্টার — ইঞ্জিনে প্রবেশের আগে বাতাস পরিশোধন করে।"
+    },
+    {
+      "category": "automobile",
+      "text": "রেডিয়েটর — কুল্যান্টের তাপ আশপাশের বাতাসে ছেড়ে দেয়।"
+    },
+    {
+      "category": "automobile",
+      "text": "ডিফারেনশিয়াল — বাঁক নেওয়ার সময় চালিত চাকাগুলোকে ভিন্ন গতিতে ঘুরতে দেয়।"
+    },
+    {
+      "category": "automobile",
+      "text": "শক অ্যাবজর্বার — সাসপেনশনের দোলন কমায়।"
+    },
+    {
+      "category": "automobile",
+      "text": "অ্যান্টি-রোল বার — বাঁক নেওয়ার সময় গাড়ির বডির পাশের দিকে হেলে পড়া কমায়।"
+    },
+    {
+      "category": "automobile",
+      "text": "ব্রেক ঘর্ষণ প্যাড — ডিস্ক বা ড্রামের সঙ্গে ঘর্ষণের মাধ্যমে গতিশক্তিকে তাপে রূপান্তর করে।"
+    },
+    {
+      "category": "automobile",
+      "text": "অল্টারনেটর — ইঞ্জিনের যান্ত্রিক শক্তিকে বৈদ্যুতিক শক্তিতে রূপান্তর করে।"
+    },
+    {
+      "category": "automobile",
+      "text": "কেবিন এয়ার ফিল্টার — ভেন্টিলেশন ব্যবস্থার মাধ্যমে গাড়িতে প্রবেশকারী বাতাস পরিশোধন করে।"
+    },
+    {
+      "category": "automobile",
+      "text": "ড্রাইভ মোটর — বৈদ্যুতিক শক্তিকে যান্ত্রিক শক্তিতে রূপান্তর করে এবং রিজেনারেটিভ ব্রেকিংয়ে জেনারেটর হিসেবে কাজ করতে পারে।"
     }
   ],
   "ur": [
@@ -5506,6 +9466,126 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "wisdom",
       "text": "چھوٹے مسلسل قدم ایک خیال کو عادت بنا دیتے ہیں۔"
+    },
+    {
+      "category": "finance",
+      "text": "افراطِ زر عمومی قیمتوں کی سطح میں مسلسل اضافہ ہے جو قوت خرید گھٹاتا ہے۔ اگر کسی ٹوکری کی قیمت 100 سے 110 ہو جائے تو 10% بڑھی۔"
+    },
+    {
+      "category": "finance",
+      "text": "لیکویڈیٹی بڑی قیمت تبدیلی کے بغیر تیزی سے تجارت کی صلاحیت ہے۔ موجودہ قیمت کے قریب بہت سے خریداروں والی مارکیٹ ایک دور کی بولی سے زیادہ لیکویڈ ہے۔"
+    },
+    {
+      "category": "finance",
+      "text": "سود قرض لینے کی لاگت یا قرض دینے والے کی آمدنی ہے۔ 5% سادہ سالانہ سود پر 1,000 ایک سال میں فیس سے پہلے 50 دیتا یا خرچ کرتا ہے۔"
+    },
+    {
+      "category": "finance",
+      "text": "نقد بہاؤ حقیقی وصولیوں اور ادائیگیوں کو ماپتا ہے۔ ہفتے میں 300 وصول اور 400 ادا ہوں تو خالص بہاؤ −100 ہے، خواہ حسابی منافع درج ہو۔"
+    },
+    {
+      "category": "finance",
+      "text": "آرڈر بک مختلف قیمتوں اور مقداروں کی کھلی خرید و فروخت بولیاں دکھاتی ہے۔ 5 پر 10 یونٹ کی بولی یہ ثابت نہیں کرتی کہ اس قیمت پر سودا ہوا ہے۔"
+    },
+    {
+      "category": "finance",
+      "text": "حجم کسی مدت میں مکمل شدہ سودے یونٹس یا قیمت کی صورت میں ماپتا ہے۔ 10 اور 15 یونٹس کے سودوں کا حجم 25 ہے؛ کھلے آرڈر شامل نہیں۔"
+    },
+    {
+      "category": "finance",
+      "text": "کینڈل کسی وقفے کی آغاز، بلند، کم اور اختتامی قیمت دکھاتی ہے۔ O=10، H=14، L=9، C=12 میں باڈی 10–12 اور سائے 9 اور 14 تک ہیں۔"
+    },
+    {
+      "category": "finance",
+      "text": "اسپریڈ بہترین فروخت اور خرید قیمت کا فرق ہے۔ اگر خرید 98 اور فروخت 100 ہو تو اسپریڈ 2 ہے؛ یہ ضمنی لاگت ہے، فیس نہیں۔"
+    },
+    {
+      "category": "finance",
+      "text": "اتار چڑھاؤ قیمت میں تبدیلی کی مقدار بتاتا ہے، سمت نہیں۔ 100 سے 120 اور پھر 90 پر جانے والی قیمت، 100 کے قریب رہنے والی قیمت سے زیادہ متغیر ہے۔"
+    },
+    {
+      "category": "finance",
+      "text": "مرکب سود اصل رقم اور جمع شدہ منافع دونوں پر لگتا ہے۔ سالانہ مستقل 10% پر 100 پہلے 110، پھر دو سال بعد 121 ہوتا ہے، بغیر فیس۔"
+    },
+    {
+      "category": "finance",
+      "text": "شرح مبادلہ ایک کرنسی کی قیمت دوسری میں ظاہر کرتی ہے۔ اگر ہر A کے بدلے 2 B ہوں تو 10 A فیس اور اسپریڈ سے پہلے 20 B بنیں گے۔"
+    },
+    {
+      "category": "crypto",
+      "text": "کرپٹو کرنسی ڈیجیٹل اثاثہ ہے جس کی منتقلی کرپٹوگرافک اجازت اور نیٹ ورک کے لیجر سے ہوتی ہے۔ اس کی قیمت بدل سکتی ہے؛ یہ بینک ڈپازٹ نہیں۔"
+    },
+    {
+      "category": "crypto",
+      "text": "بٹ کوائن ہم مرتبہ نیٹ ورک ہے جس کا مقامی اثاثہ BTC اور ثبوتِ کار نظام ہے۔ لین دین بلاک چین میں درج ہوتے ہیں؛ ملکیت اور قیمت الگ سوال ہیں۔"
+    },
+    {
+      "category": "crypto",
+      "text": "ایتھیریم قابلِ پروگرام بلاک چین ہے، جو نیٹ ورک فیس اور ثبوتِ حصص کی سکیورٹی کے لیے ETH استعمال کرتا ہے۔ ایپلی کیشنز بیلنس منتقل کرنے کے علاوہ سمارٹ معاہدے چلا سکتی ہیں۔"
+    },
+    {
+      "category": "crypto",
+      "text": "ٹوکن عموماً موجودہ نیٹ ورک میں کسی معاہدے یا پروٹوکول کے زیر انتظام حقوق یا بیلنس کی نمائندگی کرتا ہے۔ الگ بلاک چین یا مارکیٹ ویلیو ضروری نہیں۔"
+    },
+    {
+      "category": "crypto",
+      "text": "اسٹیبل کوائن عموماً سرکاری کرنسی جیسی حوالہ قیمت کا پیچھا کرتا ہے۔ ذخائر، ضمانت یا الگورتھم اس کی برابری برقرار رکھ سکتے ہیں، مگر یہ برابری کھو بھی سکتا ہے۔"
+    },
+    {
+      "category": "crypto",
+      "text": "مارکیٹ کیپ عموماً گردشی رسد ضرب موجودہ قیمت ہے۔ 2 قیمت پر دس لاکھ یونٹس کی مالیت بیس لاکھ ہے؛ یہ سرمایہ کاری شدہ یا نکالنے کے لیے دستیاب نقدی نہیں۔"
+    },
+    {
+      "category": "crypto",
+      "text": "ہیش ڈیٹا سے ہیش فنکشن کے ذریعے حاصل ہونے والا مقررہ لمبائی کا خلاصہ ہے۔ معمولی ان پٹ تبدیلی عموماً خلاصہ بہت بدل دیتی ہے؛ ہیشنگ انکرپشن نہیں۔"
+    },
+    {
+      "category": "crypto",
+      "text": "گیس ایتھیریم جیسے نیٹ ورک میں حسابی وسائل کا استعمال ماپتی ہے۔ استعمال شدہ گیس ضرب مؤثر گیس قیمت فیس کا ایک جزو طے کرتا ہے؛ پیچیدہ کام میں زیادہ گیس لگ سکتی ہے۔"
+    },
+    {
+      "category": "crypto",
+      "text": "والیٹ لین دین کی اجازت کے لیے اسناد یا انٹرفیس سنبھالتا ہے۔ اثاثے لیجر میں درج ہوتے ہیں، والیٹ ایپ میں جسمانی طور پر ذخیرہ نہیں ہوتے۔"
+    },
+    {
+      "category": "automobile",
+      "text": "کرینک شافٹ — پسٹن کی آگے پیچھے حرکت کو گردشی حرکت میں بدلتا ہے۔"
+    },
+    {
+      "category": "automobile",
+      "text": "ایئر فلٹر — انجن میں داخل ہونے سے پہلے ہوا صاف کرتا ہے۔"
+    },
+    {
+      "category": "automobile",
+      "text": "ریڈی ایٹر — کولنٹ کی حرارت اردگرد کی ہوا میں منتقل کرتا ہے۔"
+    },
+    {
+      "category": "automobile",
+      "text": "ڈیفرینشل — موڑ پر چلانے والے پہیوں کو مختلف رفتار سے گھومنے دیتا ہے۔"
+    },
+    {
+      "category": "automobile",
+      "text": "شاک ابزاربر — سسپنشن کی لرزش کم کرتا ہے۔"
+    },
+    {
+      "category": "automobile",
+      "text": "اینٹی رول بار — موڑ پر گاڑی کی باڈی کا ایک طرف جھکاؤ کم کرتا ہے۔"
+    },
+    {
+      "category": "automobile",
+      "text": "بریک کی رگڑی تہہ — ڈسک یا ڈرم سے رگڑ کے ذریعے حرکی توانائی کو حرارت میں بدلتی ہے۔"
+    },
+    {
+      "category": "automobile",
+      "text": "آلٹرنیٹر — انجن کی میکانکی توانائی کو برقی توانائی میں بدلتا ہے۔"
+    },
+    {
+      "category": "automobile",
+      "text": "کیبن ایئر فلٹر — وینٹیلیشن نظام سے گاڑی میں داخل ہونے والی ہوا چھانتا ہے۔"
+    },
+    {
+      "category": "automobile",
+      "text": "ڈرائیو موٹر — برقی توانائی کو میکانکی توانائی میں بدلتی اور ری جنریٹو بریکنگ کے وقت جنریٹر بن سکتی ہے۔"
     }
   ],
   "id": [
@@ -5668,6 +9748,126 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "wisdom",
       "text": "Langkah kecil yang konsisten mengubah gagasan menjadi kebiasaan."
+    },
+    {
+      "category": "finance",
+      "text": "Inflasi adalah kenaikan tingkat harga umum yang berkelanjutan, sehingga daya beli menurun. Jika harga sekeranjang barang awalnya 100 lalu 110, harganya naik 10%."
+    },
+    {
+      "category": "finance",
+      "text": "Likuiditas adalah kemampuan bertransaksi dengan cepat tanpa banyak mengubah harga. Pasar dengan banyak pembeli di sekitar harga saat ini lebih likuid daripada pasar dengan satu penawaran beli yang jauh."
+    },
+    {
+      "category": "finance",
+      "text": "Bunga adalah biaya meminjam atau imbalan atas modal yang dipinjamkan. Dengan bunga sederhana tahunan 5%, dana 1.000 menghasilkan atau memerlukan biaya 50 dalam setahun sebelum biaya lainnya."
+    },
+    {
+      "category": "finance",
+      "text": "Arus kas mengukur uang yang benar-benar diterima dan dibayarkan. Usaha yang menerima 300 dan membayar 400 minggu ini memiliki arus kas bersih −100 meskipun membukukan laba."
+    },
+    {
+      "category": "finance",
+      "text": "Buku pesanan menampilkan penawaran beli dan jual yang masih aktif pada berbagai harga dan jumlah. Penawaran membeli 10 unit pada harga 5 bukan bukti bahwa perdagangan pada harga 5 telah terjadi."
+    },
+    {
+      "category": "finance",
+      "text": "Volume mengukur transaksi yang telah dieksekusi selama suatu periode, dalam unit atau nilai kuotasi. Perdagangan 10 dan 15 unit menghasilkan volume 25 unit; order terbuka tidak dihitung."
+    },
+    {
+      "category": "finance",
+      "text": "Candlestick merangkum harga pembukaan, tertinggi, terendah, dan penutupan dalam suatu interval. Dengan O=10, H=14, L=9, C=12, badan terbentang dari 10 hingga 12 dan sumbu mencapai 9 serta 14."
+    },
+    {
+      "category": "finance",
+      "text": "Spread adalah selisih antara harga jual terbaik dan harga beli terbaik. Jika pembeli menawarkan 98 dan penjual meminta 100, spread adalah 2; ini biaya perdagangan tersirat, bukan komisi."
+    },
+    {
+      "category": "finance",
+      "text": "Volatilitas menggambarkan besarnya perubahan harga, bukan arahnya. Harga yang bergerak dari 100 ke 120 lalu 90 lebih berfluktuasi daripada harga yang bertahan di sekitar 100."
+    },
+    {
+      "category": "finance",
+      "text": "Pemajemukan menerapkan imbal hasil pada pokok maupun imbal hasil yang terakumulasi. Pada tingkat konstan 10% per tahun, 100 menjadi 110 lalu 121 setelah dua tahun, tanpa biaya."
+    },
+    {
+      "category": "finance",
+      "text": "Kurs menyatakan harga satu mata uang dalam mata uang lain. Pada 2 B per A, 10 A dikonversi menjadi 20 B sebelum spread dan biaya."
+    },
+    {
+      "category": "crypto",
+      "text": "Kriptokurensi adalah aset digital yang transfernya menggunakan otorisasi kriptografis dan buku besar jaringan. Nilai pasarnya dapat berfluktuasi dan berbeda dari simpanan bank."
+    },
+    {
+      "category": "crypto",
+      "text": "Bitcoin merupakan jaringan antarpihak dengan aset asli BTC yang menggunakan bukti kerja. Transaksi dicatat pada blockchain; kepemilikan dan harga adalah dua hal berbeda."
+    },
+    {
+      "category": "crypto",
+      "text": "Ethereum adalah blockchain yang dapat diprogram dan menggunakan ETH untuk biaya jaringan serta keamanan melalui bukti kepemilikan aset (proof-of-stake). Aplikasi dapat menjalankan kontrak pintar, tidak hanya mengirim saldo."
+    },
+    {
+      "category": "crypto",
+      "text": "Token blockchain biasanya mewakili hak atau saldo yang dikelola kontrak atau protokol di jaringan yang sudah ada. Token tidak harus mempunyai blockchain sendiri atau nilai pasar."
+    },
+    {
+      "category": "crypto",
+      "text": "Stablecoin bertujuan mengikuti nilai acuan, sering kali mata uang fiat. Cadangan, agunan, atau algoritme dapat menopang patokan, tetapi token masih bisa kehilangan keterkaitan itu."
+    },
+    {
+      "category": "crypto",
+      "text": "Kapitalisasi pasar umumnya sama dengan pasokan beredar dikalikan harga saat ini. Satu juta unit pada harga 2 menghasilkan 2 juta; angka itu bukan kas yang diinvestasikan atau dapat ditarik."
+    },
+    {
+      "category": "crypto",
+      "text": "Hash adalah ringkasan berpanjang tetap yang dihitung dari data melalui fungsi hash. Perubahan kecil masukan biasanya mengubah ringkasan secara signifikan; hashing bukan enkripsi."
+    },
+    {
+      "category": "crypto",
+      "text": "Gas mengukur penggunaan sumber daya komputasi di jaringan seperti Ethereum. Gas yang digunakan dikalikan harga gas efektif menentukan komponen biaya; operasi kompleks kerap membutuhkan lebih banyak gas."
+    },
+    {
+      "category": "crypto",
+      "text": "Dompet mengelola kredensial atau antarmuka untuk mengotorisasi transaksi. Aset dicatat dalam buku besar, bukan disimpan secara fisik di dalam aplikasi dompet."
+    },
+    {
+      "category": "automobile",
+      "text": "Poros engkol — Mengubah gerak bolak-balik piston menjadi gerak putar."
+    },
+    {
+      "category": "automobile",
+      "text": "Filter udara — Menyaring udara sebelum masuk ke mesin."
+    },
+    {
+      "category": "automobile",
+      "text": "Radiator — Melepaskan panas cairan pendingin ke udara sekitar."
+    },
+    {
+      "category": "automobile",
+      "text": "Diferensial — Memungkinkan roda penggerak berputar pada kecepatan berbeda saat berbelok."
+    },
+    {
+      "category": "automobile",
+      "text": "Peredam kejut — Meredam osilasi suspensi."
+    },
+    {
+      "category": "automobile",
+      "text": "Batang stabilisator — Mengurangi kemiringan bodi saat kendaraan berbelok."
+    },
+    {
+      "category": "automobile",
+      "text": "Kampas rem — Mengubah energi gerak menjadi panas melalui gesekan dengan cakram atau tromol."
+    },
+    {
+      "category": "automobile",
+      "text": "Alternator — Mengubah energi mekanis mesin menjadi energi listrik."
+    },
+    {
+      "category": "automobile",
+      "text": "Filter udara kabin — Menyaring udara yang masuk ke kabin melalui sistem ventilasi."
+    },
+    {
+      "category": "automobile",
+      "text": "Motor penggerak — Mengubah energi listrik menjadi energi mekanis dan dapat berfungsi sebagai generator saat pengereman regeneratif."
     }
   ],
   "vi": [
@@ -5830,6 +10030,126 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "wisdom",
       "text": "Những bước nhỏ đều đặn biến ý tưởng thành thói quen."
+    },
+    {
+      "category": "finance",
+      "text": "Lạm phát là sự tăng kéo dài của mức giá chung, làm giảm sức mua. Giỏ hàng từ 100 tăng lên 110 nghĩa là tăng giá 10%."
+    },
+    {
+      "category": "finance",
+      "text": "Thanh khoản là khả năng giao dịch nhanh mà giá không thay đổi nhiều. Thị trường có nhiều người mua gần giá hiện tại thanh khoản hơn thị trường chỉ có một giá mua cách xa."
+    },
+    {
+      "category": "finance",
+      "text": "Lãi là chi phí vay hoặc thu nhập từ cho vay. Với lãi đơn 5%/năm, 1.000 tạo ra 50 tiền lãi hoặc chi phí trong một năm trước phí."
+    },
+    {
+      "category": "finance",
+      "text": "Dòng tiền đo số tiền thực nhận và thực chi. Nhận 300 và trả 400 trong tuần tạo dòng tiền ròng −100 dù có lợi nhuận kế toán."
+    },
+    {
+      "category": "finance",
+      "text": "Sổ lệnh hiển thị các lệnh mua bán đang chờ tại nhiều mức giá và khối lượng. Lệnh mua 10 đơn vị giá 5 không chứng minh đã có giao dịch ở giá 5."
+    },
+    {
+      "category": "finance",
+      "text": "Khối lượng đo các giao dịch đã thực hiện trong một kỳ theo đơn vị hoặc giá trị. Hai giao dịch 10 và 15 đơn vị tạo khối lượng 25; lệnh mở không tính."
+    },
+    {
+      "category": "finance",
+      "text": "Nến tóm tắt giá mở, cao, thấp, đóng trong một khoảng thời gian. Nếu O=10, H=14, L=9, C=12 thì thân nến từ 10–12, bóng nến đến 9 và 14."
+    },
+    {
+      "category": "finance",
+      "text": "Spread là chênh lệch giá bán tốt nhất và giá mua tốt nhất. Giá mua 98, giá bán 100 tạo spread 2; đó là chi phí ngầm, không phải phí trực tiếp."
+    },
+    {
+      "category": "finance",
+      "text": "Biến động mô tả mức độ thay đổi giá chứ không phải hướng. Giá từ 100 lên 120 rồi xuống 90 biến động hơn giá luôn gần 100."
+    },
+    {
+      "category": "finance",
+      "text": "Lãi kép áp dụng lợi suất trên cả vốn gốc và lợi suất tích lũy. Với 10%/năm cố định, 100 thành 110 rồi 121 sau hai năm, chưa tính phí."
+    },
+    {
+      "category": "finance",
+      "text": "Tỷ giá biểu thị giá một đồng tiền bằng đồng tiền khác. Nếu mỗi A đổi được 2 B thì 10 A đổi được 20 B trước spread và phí."
+    },
+    {
+      "category": "crypto",
+      "text": "Tiền mã hóa là tài sản số có giao dịch dùng xác thực mật mã và sổ cái mạng. Giá thị trường có thể biến động và không giống tiền gửi ngân hàng."
+    },
+    {
+      "category": "crypto",
+      "text": "Bitcoin là mạng ngang hàng với tài sản gốc BTC, dùng bằng chứng công việc. Giao dịch được ghi trên blockchain; quyền sở hữu và giá là hai vấn đề khác nhau."
+    },
+    {
+      "category": "crypto",
+      "text": "Ethereum là blockchain lập trình được, dùng ETH để trả phí mạng và bảo mật bằng bằng chứng cổ phần. Ứng dụng có thể chạy hợp đồng thông minh, không chỉ chuyển số dư."
+    },
+    {
+      "category": "crypto",
+      "text": "Token thường đại diện cho quyền hoặc số dư do hợp đồng hay giao thức quản lý trên mạng có sẵn. Nó không nhất thiết có blockchain riêng hay giá trị thị trường."
+    },
+    {
+      "category": "crypto",
+      "text": "Stablecoin cố gắng bám theo giá trị tham chiếu, thường là tiền pháp định. Dự trữ, thế chấp hoặc thuật toán có thể hỗ trợ neo giá, nhưng token vẫn có thể mất neo."
+    },
+    {
+      "category": "crypto",
+      "text": "Vốn hóa thị trường thường bằng cung lưu hành nhân với giá hiện tại. Một triệu đơn vị giá 2 cho hai triệu; đây không phải tiền mặt đã đầu tư hay có thể rút."
+    },
+    {
+      "category": "crypto",
+      "text": "Hash là bản tóm lược có độ dài cố định do hàm băm tính từ dữ liệu. Thay đổi đầu vào nhỏ thường làm mã băm thay đổi lớn; băm không phải mã hóa."
+    },
+    {
+      "category": "crypto",
+      "text": "Gas đo mức sử dụng tài nguyên tính toán trên các mạng như Ethereum. Gas dùng nhân giá gas hiệu dụng xác định một phần phí; thao tác phức tạp thường cần nhiều gas hơn."
+    },
+    {
+      "category": "crypto",
+      "text": "Ví quản lý thông tin xác thực hoặc giao diện để cho phép giao dịch. Tài sản được ghi trong sổ cái, không được lưu vật lý trong ứng dụng ví."
+    },
+    {
+      "category": "automobile",
+      "text": "Trục khuỷu — Chuyển chuyển động tịnh tiến qua lại của pít-tông thành chuyển động quay."
+    },
+    {
+      "category": "automobile",
+      "text": "Lọc gió động cơ — Lọc không khí trước khi đi vào động cơ."
+    },
+    {
+      "category": "automobile",
+      "text": "Két nước làm mát — Truyền nhiệt từ dung dịch làm mát ra không khí xung quanh."
+    },
+    {
+      "category": "automobile",
+      "text": "Bộ vi sai — Cho phép các bánh chủ động quay ở tốc độ khác nhau khi vào cua."
+    },
+    {
+      "category": "automobile",
+      "text": "Giảm xóc — Dập tắt dao động của hệ thống treo."
+    },
+    {
+      "category": "automobile",
+      "text": "Thanh cân bằng — Giảm độ nghiêng ngang của thân xe khi vào cua."
+    },
+    {
+      "category": "automobile",
+      "text": "Má phanh — Biến động năng thành nhiệt qua ma sát với đĩa hoặc tang trống."
+    },
+    {
+      "category": "automobile",
+      "text": "Máy phát điện xoay chiều — Chuyển cơ năng của động cơ thành điện năng."
+    },
+    {
+      "category": "automobile",
+      "text": "Lọc gió điều hòa — Lọc không khí đi vào xe qua hệ thống thông gió."
+    },
+    {
+      "category": "automobile",
+      "text": "Mô-tơ kéo — Chuyển điện năng thành cơ năng và có thể hoạt động như máy phát khi phanh tái sinh."
     }
   ],
   "th": [
@@ -5992,6 +10312,126 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "wisdom",
       "text": "ก้าวเล็ก ๆ อย่างสม่ำเสมอเปลี่ยนความคิดให้เป็นนิสัย"
+    },
+    {
+      "category": "finance",
+      "text": "เงินเฟ้อคือการเพิ่มขึ้นอย่างต่อเนื่องของระดับราคาทั่วไป ซึ่งลดกำลังซื้อ หากตะกร้าสินค้าจากราคา 100 เป็น 110 ราคาเพิ่มขึ้น 10%"
+    },
+    {
+      "category": "finance",
+      "text": "สภาพคล่องคือความสามารถในการซื้อขายอย่างรวดเร็วโดยราคาไม่เปลี่ยนมาก ตลาดที่มีผู้ซื้อหลายรายใกล้ราคาปัจจุบันมีสภาพคล่องมากกว่าตลาดที่มีคำเสนอซื้อไกลเพียงรายการเดียว"
+    },
+    {
+      "category": "finance",
+      "text": "ดอกเบี้ยเป็นต้นทุนการกู้ยืมหรือผลตอบแทนผู้ให้กู้ ดอกเบี้ยอย่างง่ายปีละ 5% ของ 1,000 เท่ากับ 50 ต่อปีก่อนค่าธรรมเนียม"
+    },
+    {
+      "category": "finance",
+      "text": "กระแสเงินสดวัดเงินที่ได้รับและจ่ายจริง หากสัปดาห์นี้รับ 300 จ่าย 400 กระแสเงินสดสุทธิคือ −100 แม้จะมีกำไรทางบัญชี"
+    },
+    {
+      "category": "finance",
+      "text": "สมุดคำสั่งแสดงคำเสนอซื้อขายคงค้างตามราคาและปริมาณ คำเสนอซื้อ 10 หน่วยที่ราคา 5 ไม่ได้พิสูจน์ว่าได้ซื้อขายที่ราคา 5 แล้ว"
+    },
+    {
+      "category": "finance",
+      "text": "ปริมาณซื้อขายวัดธุรกรรมที่ดำเนินการแล้วในช่วงเวลาหนึ่ง เป็นจำนวนหน่วยหรือมูลค่า การซื้อขาย 10 และ 15 หน่วยรวมเป็นปริมาณ 25 ไม่รวมคำสั่งที่ยังเปิดอยู่"
+    },
+    {
+      "category": "finance",
+      "text": "แท่งเทียนสรุปราคาเปิด สูงสุด ต่ำสุด และปิดในช่วงหนึ่ง ถ้า O=10, H=14, L=9, C=12 ตัวแท่งอยู่ระหว่าง 10–12 และไส้ถึง 9 กับ 14"
+    },
+    {
+      "category": "finance",
+      "text": "สเปรดคือส่วนต่างราคาเสนอขายที่ดีที่สุดกับราคาเสนอซื้อที่ดีที่สุด หากซื้อ 98 และขาย 100 สเปรดคือ 2 เป็นต้นทุนโดยนัย ไม่ใช่ค่าธรรมเนียมโดยตรง"
+    },
+    {
+      "category": "finance",
+      "text": "ความผันผวนบอกขนาดการเปลี่ยนแปลงราคา ไม่ใช่ทิศทาง ราคาจาก 100 ไป 120 แล้ว 90 ผันผวนกว่าราคาที่อยู่ใกล้ 100"
+    },
+    {
+      "category": "finance",
+      "text": "ดอกเบี้ยทบต้นคิดผลตอบแทนจากทั้งเงินต้นและผลตอบแทนสะสม ที่อัตราคงที่ 10% ต่อปี เงิน 100 เป็น 110 แล้ว 121 หลังสองปีโดยไม่รวมค่าธรรมเนียม"
+    },
+    {
+      "category": "finance",
+      "text": "อัตราแลกเปลี่ยนแสดงราคาสกุลเงินหนึ่งในอีกสกุล หาก 1 A เท่ากับ 2 B เงิน 10 A แลกได้ 20 B ก่อนสเปรดและค่าธรรมเนียม"
+    },
+    {
+      "category": "crypto",
+      "text": "คริปโทเคอร์เรนซีเป็นสินทรัพย์ดิจิทัลที่โอนด้วยการอนุญาตทางวิทยาการเข้ารหัสและบัญชีรายการของเครือข่าย ราคาตลาดอาจผันผวนและไม่ใช่เงินฝากธนาคาร"
+    },
+    {
+      "category": "crypto",
+      "text": "บิตคอยน์คือเครือข่ายเพียร์ทูเพียร์ที่มีสินทรัพย์ดั้งเดิม BTC ใช้หลักฐานการทำงาน ธุรกรรมบันทึกในบล็อกเชน การเป็นเจ้าของและราคาเป็นคนละเรื่อง"
+    },
+    {
+      "category": "crypto",
+      "text": "อีเธอเรียมคือบล็อกเชนที่เขียนโปรแกรมได้ ใช้ ETH สำหรับค่าธรรมเนียมและความปลอดภัยแบบหลักฐานการถือครอง แอปสามารถใช้สัญญาอัจฉริยะ ไม่ได้แค่โอนยอดคงเหลือ"
+    },
+    {
+      "category": "crypto",
+      "text": "โทเคนมักหมายถึงสิทธิหรือยอดคงเหลือที่จัดการโดยสัญญาหรือโปรโตคอลบนเครือข่ายที่มีอยู่ ไม่จำเป็นต้องมีบล็อกเชนแยกหรือมูลค่าตลาด"
+    },
+    {
+      "category": "crypto",
+      "text": "สเตเบิลคอยน์มุ่งติดตามมูลค่าอ้างอิง มักเป็นสกุลเงินทั่วไป เงินสำรอง หลักประกัน หรืออัลกอริทึมอาจช่วยตรึงราคา แต่ก็หลุดจากราคาตรึงได้"
+    },
+    {
+      "category": "crypto",
+      "text": "มูลค่าตลาดมักเท่ากับอุปทานหมุนเวียนคูณราคาปัจจุบัน หนึ่งล้านหน่วยที่ราคา 2 มีมูลค่า 2 ล้าน ไม่ใช่เงินลงทุนจริงหรือเงินสดที่ถอนได้"
+    },
+    {
+      "category": "crypto",
+      "text": "แฮชคือผลสรุปข้อมูลความยาวคงที่จากฟังก์ชันแฮช การเปลี่ยนอินพุตเล็กน้อยมักเปลี่ยนผลอย่างมาก การแฮชไม่ใช่การเข้ารหัสลับ"
+    },
+    {
+      "category": "crypto",
+      "text": "แก๊สวัดทรัพยากรการคำนวณที่ใช้ในเครือข่ายอย่างอีเธอเรียม แก๊สที่ใช้คูณราคาที่แท้จริงกำหนดส่วนหนึ่งของค่าธรรมเนียม งานซับซ้อนมักใช้แก๊สมากกว่า"
+    },
+    {
+      "category": "crypto",
+      "text": "กระเป๋าจัดการข้อมูลรับรองหรือส่วนติดต่อเพื่ออนุมัติธุรกรรม สินทรัพย์บันทึกในบัญชีรายการ ไม่ได้เก็บอยู่ในแอปกระเป๋าจริง ๆ"
+    },
+    {
+      "category": "automobile",
+      "text": "เพลาข้อเหวี่ยง — เปลี่ยนการเคลื่อนที่กลับไปกลับมาของลูกสูบเป็นการหมุน"
+    },
+    {
+      "category": "automobile",
+      "text": "ไส้กรองอากาศ — กรองอากาศก่อนเข้าสู่เครื่องยนต์"
+    },
+    {
+      "category": "automobile",
+      "text": "หม้อน้ำ — ถ่ายเทความร้อนจากน้ำหล่อเย็นสู่อากาศโดยรอบ"
+    },
+    {
+      "category": "automobile",
+      "text": "เฟืองท้าย — ช่วยให้ล้อขับเคลื่อนหมุนด้วยความเร็วต่างกันขณะเลี้ยว"
+    },
+    {
+      "category": "automobile",
+      "text": "โช้กอัพ — ลดการสั่นของระบบกันสะเทือน"
+    },
+    {
+      "category": "automobile",
+      "text": "เหล็กกันโคลง — ลดการเอียงของตัวถังขณะเลี้ยว"
+    },
+    {
+      "category": "automobile",
+      "text": "ผ้าเบรก — เปลี่ยนพลังงานจลน์เป็นความร้อนจากการเสียดสีกับจานหรือดรัมเบรก"
+    },
+    {
+      "category": "automobile",
+      "text": "ไดชาร์จ — เปลี่ยนพลังงานกลจากเครื่องยนต์เป็นพลังงานไฟฟ้า"
+    },
+    {
+      "category": "automobile",
+      "text": "ไส้กรองอากาศห้องโดยสาร — กรองอากาศที่เข้าสู่รถผ่านระบบระบายอากาศ"
+    },
+    {
+      "category": "automobile",
+      "text": "มอเตอร์ขับเคลื่อน — เปลี่ยนพลังงานไฟฟ้าเป็นพลังงานกลและทำหน้าที่เป็นเครื่องกำเนิดไฟฟ้าขณะเบรกแบบสร้างพลังงานกลับได้"
     }
   ],
   "fil": [
@@ -6154,6 +10594,126 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "wisdom",
       "text": "Ang maliliit at tuloy-tuloy na hakbang ay ginagawang gawi ang isang ideya."
+    },
+    {
+      "category": "finance",
+      "text": "Ang implasyon ay patuloy na pagtaas ng pangkalahatang presyo na nagpapababa sa kakayahang bumili. Kung 100 ang halaga ng basket at naging 110, tumaas ito ng 10%."
+    },
+    {
+      "category": "finance",
+      "text": "Ang liquidity ay kakayahang makipagkalakalan nang mabilis nang hindi gaanong nagbabago ang presyo. Mas liquid ang merkadong maraming mamimili malapit sa kasalukuyang presyo kaysa may isang malayong bid."
+    },
+    {
+      "category": "finance",
+      "text": "Ang interes ay gastos sa paghiram o kita sa pagpapautang. Sa 5% simpleng taunang interes, ang 1,000 ay kumikita o nagkakahalaga ng 50 sa isang taon bago ang bayarin."
+    },
+    {
+      "category": "finance",
+      "text": "Sinusukat ng cash flow ang aktuwal na natanggap at ibinayad na pera. Ang 300 na natanggap at 400 na ibinayad sa isang linggo ay netong −100 kahit may nakatalang kita."
+    },
+    {
+      "category": "finance",
+      "text": "Ipinapakita ng order book ang mga bukas na bid at alok sa iba't ibang presyo at dami. Ang bid sa 10 unit sa presyong 5 ay hindi patunay na may naganap nang trade sa 5."
+    },
+    {
+      "category": "finance",
+      "text": "Sinusukat ng volume ang mga natapos na transaksyon sa isang panahon ayon sa unit o halaga. Ang 10 at 15 unit ay bumubuo ng volume na 25; hindi kasama ang bukas na order."
+    },
+    {
+      "category": "finance",
+      "text": "Ipinapakita ng candlestick ang open, high, low at close sa isang panahon. Kung O=10, H=14, L=9, C=12, ang katawan ay 10–12 at ang mga wick ay umaabot sa 9 at 14."
+    },
+    {
+      "category": "finance",
+      "text": "Ang spread ay agwat ng pinakamahusay na ask at bid. Kung bid ay 98 at ask ay 100, ang spread ay 2; isa itong di-tuwirang gastos, hindi fee."
+    },
+    {
+      "category": "finance",
+      "text": "Inilalarawan ng volatility ang laki ng pagbabago ng presyo, hindi ang direksyon. Mas pabago-bago ang presyong mula 100 hanggang 120 at 90 kaysa nananatili sa paligid ng 100."
+    },
+    {
+      "category": "finance",
+      "text": "Ang compound interest ay naglalapat ng balik sa puhunan at naipong balik. Sa pare-parehong 10% bawat taon, ang 100 ay nagiging 110 at pagkatapos ng dalawang taon 121, walang bayarin."
+    },
+    {
+      "category": "finance",
+      "text": "Ang exchange rate ay presyo ng isang currency sa ibang currency. Kung 2 B ang halaga ng A, ang 10 A ay katumbas ng 20 B bago spread at bayarin."
+    },
+    {
+      "category": "crypto",
+      "text": "Ang cryptocurrency ay digital asset na gumagamit ng cryptographic authorization at network ledger sa mga paglipat. Maaaring magbago ang halaga nito at hindi ito deposito sa bangko."
+    },
+    {
+      "category": "crypto",
+      "text": "Ang Bitcoin ay peer-to-peer network na may native asset na BTC at gumagamit ng proof of work. Nakatala sa blockchain ang mga transaksyon; magkaibang usapin ang pagmamay-ari at presyo."
+    },
+    {
+      "category": "crypto",
+      "text": "Ang Ethereum ay programmable blockchain na gumagamit ng ETH para sa bayarin at proof-of-stake security. Maaaring magpatakbo ang mga app ng smart contract, hindi lang maglipat ng balanse."
+    },
+    {
+      "category": "crypto",
+      "text": "Ang token ay karaniwang kumakatawan sa mga karapatan o balanse na pinamamahalaan ng contract o protocol sa umiiral na network. Hindi kailangang may sarili itong blockchain o market value."
+    },
+    {
+      "category": "crypto",
+      "text": "Ang stablecoin ay naglalayong sundan ang reference value, kadalasang fiat currency. Maaaring suportahan ng reserba, collateral o algorithm ang peg, ngunit maaari pa rin itong mawala."
+    },
+    {
+      "category": "crypto",
+      "text": "Karaniwang market cap ang circulating supply na minultiplika sa kasalukuyang presyo. Ang isang milyong unit sa presyong 2 ay dalawang milyon; hindi ito aktuwal na namuhunan o makukuhang cash."
+    },
+    {
+      "category": "crypto",
+      "text": "Ang hash ay buod ng datos na may takdang haba at kinukuwenta ng hash function. Karaniwang malaki ang pagbabago ng digest kahit maliit ang pagbabago ng input; hindi encryption ang hashing."
+    },
+    {
+      "category": "crypto",
+      "text": "Sinusukat ng gas ang paggamit ng computational resources sa mga network gaya ng Ethereum. Gas na ginamit na minultiplika sa epektibong presyo nito ang nagtatakda ng bahagi ng bayarin; mas maraming gas ang maaaring kailanganin sa komplikadong operasyon."
+    },
+    {
+      "category": "crypto",
+      "text": "Pinamamahalaan ng wallet ang mga credential o interface para pahintulutan ang transaksyon. Nakatala ang mga asset sa ledger, hindi pisikal na nasa wallet app."
+    },
+    {
+      "category": "automobile",
+      "text": "Crankshaft — Ginagawang paikot na galaw ang pabalik-balik na galaw ng piston."
+    },
+    {
+      "category": "automobile",
+      "text": "Air filter — Sinasala ang hangin bago ito pumasok sa makina."
+    },
+    {
+      "category": "automobile",
+      "text": "Radiator — Inililipat ang init mula sa coolant patungo sa hangin sa paligid."
+    },
+    {
+      "category": "automobile",
+      "text": "Differential — Pinahihintulutang umikot sa magkaibang bilis ang mga drive wheel kapag lumiliko."
+    },
+    {
+      "category": "automobile",
+      "text": "Shock absorber — Pinapahupa ang pag-uga ng suspension."
+    },
+    {
+      "category": "automobile",
+      "text": "Stabilizer bar — Binabawasan ang pagtagilid ng katawan ng sasakyan kapag lumiliko."
+    },
+    {
+      "category": "automobile",
+      "text": "Brake pad — Ginagawang init ang enerhiya ng paggalaw sa pamamagitan ng pagkiskis sa disc o drum."
+    },
+    {
+      "category": "automobile",
+      "text": "Alternator — Ginagawang elektrikal na enerhiya ang mekanikal na enerhiya ng makina."
+    },
+    {
+      "category": "automobile",
+      "text": "Cabin air filter — Sinasala ang hangin na pumapasok sa kabina sa pamamagitan ng bentilasyon."
+    },
+    {
+      "category": "automobile",
+      "text": "Drive motor — Ginagawang mekanikal na enerhiya ang elektrikal na enerhiya at maaaring magsilbing generator sa regenerative braking."
     }
   ],
   "sw": [
@@ -6316,6 +10876,126 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "wisdom",
       "text": "Hatua ndogo za mara kwa mara hubadilisha wazo kuwa mazoea."
+    },
+    {
+      "category": "finance",
+      "text": "Mfumuko wa bei ni ongezeko endelevu la kiwango cha jumla cha bei, linalopunguza uwezo wa kununua. Kikapu kikitoka 100 hadi 110, bei imeongezeka 10%."
+    },
+    {
+      "category": "finance",
+      "text": "Ukwasi ni uwezo wa kufanya biashara haraka bila kubadilisha bei sana. Soko lenye wanunuzi wengi karibu na bei ya sasa lina ukwasi zaidi kuliko lenye ofa moja ya mbali."
+    },
+    {
+      "category": "finance",
+      "text": "Riba ni gharama ya kukopa au malipo ya kukopesha. Kwa riba rahisi ya 5% kwa mwaka, 1,000 hupata au kugharimu 50 kwa mwaka kabla ya ada."
+    },
+    {
+      "category": "finance",
+      "text": "Mtiririko wa fedha hupima fedha zilizopokelewa na kulipwa. Kupokea 300 na kulipa 400 kwa wiki huleta mtiririko halisi wa −100 hata kama faida imeandikwa."
+    },
+    {
+      "category": "finance",
+      "text": "Kitabu cha oda huonyesha oda za kununua na kuuza ambazo hazijatekelezwa kwa bei na kiasi tofauti. Ofa ya kununua unit 10 kwa bei 5 si ushahidi wa biashara iliyokamilika kwa 5."
+    },
+    {
+      "category": "finance",
+      "text": "Kiasi cha biashara hupima miamala iliyokamilika katika kipindi kwa unit au thamani. Miamala ya unit 10 na 15 hutoa kiasi cha 25; oda zilizo wazi hazihesabiwi."
+    },
+    {
+      "category": "finance",
+      "text": "Mshumaa wa bei huonyesha bei ya kufungua, ya juu, ya chini na ya kufunga kwa kipindi. Ikiwa O=10, H=14, L=9, C=12, mwili ni 10–12 na vivuli vinafika 9 na 14."
+    },
+    {
+      "category": "finance",
+      "text": "Spread ni tofauti kati ya bei bora ya kuuza na kununua. Ofa ya kununua ikiwa 98 na ya kuuza 100, spread ni 2; ni gharama isiyo ya moja kwa moja, si ada."
+    },
+    {
+      "category": "finance",
+      "text": "Tete ya bei inaelezea ukubwa wa mabadiliko ya bei, si mwelekeo. Bei kutoka 100 hadi 120 kisha 90 ina mabadiliko zaidi kuliko inayobaki karibu na 100."
+    },
+    {
+      "category": "finance",
+      "text": "Riba ambatani huhesabu faida kwa mtaji na faida iliyokusanywa. Kwa kiwango kisichobadilika cha 10% kwa mwaka, 100 huwa 110 kisha 121 baada ya miaka miwili bila ada."
+    },
+    {
+      "category": "finance",
+      "text": "Kiwango cha ubadilishaji huonyesha bei ya sarafu moja kwa nyingine. Ikiwa 1 A ni 2 B, 10 A hubadilishwa kuwa 20 B kabla ya spread na ada."
+    },
+    {
+      "category": "crypto",
+      "text": "Sarafu ya kripto ni mali ya kidijitali ambayo uhamisho wake hutumia idhini ya kriptografia na leja ya mtandao. Thamani yake inaweza kubadilika na si amana ya benki."
+    },
+    {
+      "category": "crypto",
+      "text": "Bitcoin ni mtandao wa moja kwa moja kati ya washiriki wenye mali asili BTC na mfumo wa uthibitisho wa kazi. Miamala hurekodiwa kwenye blockchain; umiliki na bei ni mambo tofauti."
+    },
+    {
+      "category": "crypto",
+      "text": "Ethereum ni blockchain inayoweza kupangwa kwa programu na hutumia ETH kwa ada na usalama wa uthibitisho wa hisa. Programu zinaweza kuendesha mikataba mahiri, si tu kuhamisha salio."
+    },
+    {
+      "category": "crypto",
+      "text": "Tokeni kwa kawaida huwakilisha haki au salio linalosimamiwa na mkataba au itifaki kwenye mtandao uliopo. Si lazima iwe na blockchain yake au thamani ya soko."
+    },
+    {
+      "category": "crypto",
+      "text": "Stablecoin hulenga kufuata thamani ya marejeo, mara nyingi sarafu rasmi. Akiba, dhamana au algoriti zinaweza kusaidia kudumisha thamani hiyo, lakini inaweza kupotea."
+    },
+    {
+      "category": "crypto",
+      "text": "Thamani ya soko kwa kawaida ni jumla inayozunguka ikizidishwa kwa bei ya sasa. Unit milioni moja kwa bei 2 hutoa milioni mbili; si fedha zilizowekezwa au zinazopatikana kwa kutoa."
+    },
+    {
+      "category": "crypto",
+      "text": "Hash ni muhtasari wenye urefu maalumu unaokokotolewa kutoka data kwa kutumia kazi ya hash. Badiliko dogo la ingizo kawaida hubadilisha muhtasari sana; hashing si usimbaji fiche."
+    },
+    {
+      "category": "crypto",
+      "text": "Gas hupima matumizi ya rasilimali za ukokotoaji kwenye mitandao kama Ethereum. Gas iliyotumiwa ikizidishwa kwa bei halisi ya gas huamua sehemu ya ada; shughuli tata mara nyingi huhitaji gas zaidi."
+    },
+    {
+      "category": "crypto",
+      "text": "Pochi husimamia taarifa za utambulisho au kiolesura cha kuidhinisha miamala. Mali hurekodiwa kwenye leja, si kuhifadhiwa kimwili ndani ya programu ya pochi."
+    },
+    {
+      "category": "automobile",
+      "text": "Crankshaft — Hubadilisha mwendo wa pistoni wa kurudiarudia kuwa mwendo wa mzunguko."
+    },
+    {
+      "category": "automobile",
+      "text": "Kichujio cha hewa — Huchuja hewa kabla ya kuingia kwenye injini."
+    },
+    {
+      "category": "automobile",
+      "text": "Radiata — Hupeleka joto la kipozezi kwenye hewa inayozunguka."
+    },
+    {
+      "category": "automobile",
+      "text": "Diferenshali — Hurusu magurudumu yanayoendeshwa kuzunguka kwa kasi tofauti wakati wa kugeuka."
+    },
+    {
+      "category": "automobile",
+      "text": "Kifyonza mshtuko — Hupunguza mitikisiko ya mfumo wa kusimamisha gari."
+    },
+    {
+      "category": "automobile",
+      "text": "Pau ya kuzuia kuyumba — Hupunguza kuegemea kwa bodi wakati gari linapogeuka."
+    },
+    {
+      "category": "automobile",
+      "text": "Pedi ya breki — Hubadilisha nishati ya mwendo kuwa joto kwa msuguano dhidi ya diski au ngoma."
+    },
+    {
+      "category": "automobile",
+      "text": "Alterneta — Hubadilisha nishati ya kimakanika ya injini kuwa nishati ya umeme."
+    },
+    {
+      "category": "automobile",
+      "text": "Kichujio cha hewa ya kabini — Huchuja hewa inayoingia kabini kupitia mfumo wa uingizaji hewa."
+    },
+    {
+      "category": "automobile",
+      "text": "Mota ya kuendesha — Hubadilisha nishati ya umeme kuwa nishati ya kimakanika na inaweza kufanya kazi kama jenereta wakati wa breki za kurejesha nishati."
     }
   ],
   "sr": [
@@ -6478,6 +11158,126 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "wisdom",
       "text": "Mali dosledni koraci pretvaraju ideju u naviku."
+    },
+    {
+      "category": "finance",
+      "text": "Инфлација је трајнији раст општег нивоа цена који умањује куповну моћ. Ако потрошачка корпа кошта 100, а касније 110, њена цена је порасла за 10%."
+    },
+    {
+      "category": "finance",
+      "text": "Ликвидност је могућност брзог трговања без великог утицаја на цену. Тржиште са много купаца близу тренутне цене ликвидније је од тржишта са једном удаљеном понудом."
+    },
+    {
+      "category": "finance",
+      "text": "Камата је цена позајмљивања или накнада за уступање капитала. Уз 5% просте годишње камате, износ 1.000 доноси или кошта 50 за годину дана пре накнада."
+    },
+    {
+      "category": "finance",
+      "text": "Новчани ток мери стварно примљен и исплаћен новац. Предузеће које ове недеље прими 300 и плати 400 има нето ток −100, чак и ако је књижило добит."
+    },
+    {
+      "category": "finance",
+      "text": "Књига налога приказује неизвршене понуде за куповину и продају по различитим ценама и количинама. Понуда за 10 јединица по 5 није доказ да је трговина по 5 већ извршена."
+    },
+    {
+      "category": "finance",
+      "text": "Обим мери извршене трансакције у периоду, у јединицама или исказаној вредности. Трансакције од 10 и 15 јединица дају обим 25 јединица; отворени налози се не рачунају."
+    },
+    {
+      "category": "finance",
+      "text": "Свећа приказује почетну, највишу, најнижу и завршну цену за интервал. Уз O=10, H=14, L=9, C=12, тело је у опсегу 10–12, а сенке досежу 9 и 14."
+    },
+    {
+      "category": "finance",
+      "text": "Распон (spread) је разлика између најбоље продајне и куповне цене. Ако купци нуде 98, а продавци траже 100, распон је 2; то је посредан трошак трговања, не накнада."
+    },
+    {
+      "category": "finance",
+      "text": "Волатилност описује величину промена цене, не њихов правац. Цена која се креће од 100 до 120, па до 90, променљивија је од оне која остаје близу 100."
+    },
+    {
+      "category": "finance",
+      "text": "Сложено укамаћивање обрачунава принос и на главницу и на акумулиране приносе. Уз сталних 10% годишње, 100 постаје 110, па после две године 121, без накнада."
+    },
+    {
+      "category": "finance",
+      "text": "Девизни курс изражава цену једне валуте у другој. При курсу 2 B за A, 10 A мења се за 20 B пре распона и накнада."
+    },
+    {
+      "category": "crypto",
+      "text": "Криптовалута је дигитално средство чији преноси користе криптографско овлашћење и мрежну евиденцију. Њена тржишна вредност може осцилирати и није исто што и банкарски депозит."
+    },
+    {
+      "category": "crypto",
+      "text": "Биткоин је равноправна мрежа са сопственим средством BTC која користи доказ рада. Трансакције се евидентирају на блокчејну; власништво и цена одвојена су питања."
+    },
+    {
+      "category": "crypto",
+      "text": "Етереум је програмабилан блокчејн који користи ETH за мрежне накнаде и безбедност засновану на доказу улога. Апликације могу извршавати паметне уговоре, а не само преносити салда."
+    },
+    {
+      "category": "crypto",
+      "text": "Блокчејн токен обично представља права или салда којима управља уговор или протокол на постојећој мрежи. Не мора имати засебан блокчејн нити тржишну вредност."
+    },
+    {
+      "category": "crypto",
+      "text": "Стејблкоин настоји да прати референтну вредност, често фијат валуту. Резерве, колатерал или алгоритми могу подржавати везу, али је токен ипак може изгубити."
+    },
+    {
+      "category": "crypto",
+      "text": "Тржишна капитализација је обично понуда у оптицају помножена тренутном ценом. Милион јединица по 2 даје 2 милиона; то није уложен новац нити новац доступан за повлачење."
+    },
+    {
+      "category": "crypto",
+      "text": "Хеш је сажетак фиксне дужине израчунат из података хеш-функцијом. Ситна промена улаза обично значајно мења хеш; хеширање није шифровање."
+    },
+    {
+      "category": "crypto",
+      "text": "Гас мери употребу рачунарских ресурса у мрежама попут Етереума. Потрошени гас помножен ефективном ценом гаса одређује компоненту накнаде; сложене операције често захтевају више гаса."
+    },
+    {
+      "category": "crypto",
+      "text": "Новчаник управља акредитивима или интерфејсима за овлашћивање трансакција. Средства се евидентирају у књизи записа, а нису физички ускладиштена у апликацији."
+    },
+    {
+      "category": "automobile",
+      "text": "Kolenasto vratilo — Pretvara pravolinijsko povratno kretanje klipa u obrtno kretanje."
+    },
+    {
+      "category": "automobile",
+      "text": "Filter vazduha — Prečišćava vazduh pre ulaska u motor."
+    },
+    {
+      "category": "automobile",
+      "text": "Hladnjak — Prenosi toplotu rashladne tečnosti na okolni vazduh."
+    },
+    {
+      "category": "automobile",
+      "text": "Diferencijal — Omogućava pogonskim točkovima različite brzine obrtanja u krivini."
+    },
+    {
+      "category": "automobile",
+      "text": "Amortizer — Prigušuje oscilacije sistema oslanjanja."
+    },
+    {
+      "category": "automobile",
+      "text": "Poprečni stabilizator — Smanjuje naginjanje karoserije pri skretanju."
+    },
+    {
+      "category": "automobile",
+      "text": "Kočione obloge — Pretvaraju kinetičku energiju u toplotu trenjem o disk ili doboš."
+    },
+    {
+      "category": "automobile",
+      "text": "Alternator — Pretvara mehaničku energiju motora u električnu."
+    },
+    {
+      "category": "automobile",
+      "text": "Filter kabine — Prečišćava vazduh koji ulazi u kabinu preko ventilacionog sistema."
+    },
+    {
+      "category": "automobile",
+      "text": "Pogonski elektromotor — Pretvara električnu energiju u mehaničku i može raditi kao generator pri regenerativnom kočenju."
     }
   ]
 };
