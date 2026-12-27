@@ -54,3 +54,10 @@
 #sl-finance-material .sf-course-understood:focus-visible{outline:2px solid #e4ccff;outline-offset:3px}
 #sl-finance-material .sf-course-understood:disabled{background:#20362d!important;color:#a9e6c8!important;box-shadow:none;border-color:#72bb9955!important;cursor:default}
 @media(max-width:620px){#sl-finance-material .sf-course-understood{display:flex!important;width:100%;margin-inline-end:0;margin-bottom:6px}}
+
+/* Modules unlock in curriculum order. Completed modules remain reviewable. */
+#sl-finance-material .sf-course-module[data-locked="true"]{background:#1b1922!important;border-color:#51485a70!important;box-shadow:none;cursor:not-allowed}
+#sl-finance-material .sf-course-module[data-locked="true"] .sf-course-module-number{background:#79708014;color:#aaa1b6;border-color:#73647f36}
+#sl-finance-material .sf-course-module[data-locked="true"] .sf-course-module-title{color:#c4bece}
+#sl-finance-material .sf-course-module[data-locked="true"] .sf-course-module-count{color:#a59ab4}
+#sl-finance-material .sf-course-module-check[data-locked="true"]{color:#b3a9c1}
