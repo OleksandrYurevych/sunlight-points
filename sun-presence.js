@@ -143,4 +143,7 @@ if(!selectors)return;const e=document.createElement('script');e.src=new URL('lan
 })();
 
 /* Refresh controls: audited route adapters and guarded active sessions. */
-(()=>{'use strict';const s=document.currentScript;if(!s||document.querySelector('script[src*="project-refresh-state.js"]'))return;const e=document.createElement('script');e.src=new URL('project-refresh-state.js?v=28a6d89',s.src).href;e.defer=true;document.head.append(e)})();
+(()=>{'use strict';const s=document.currentScript;if(!s||document.querySelector('script[src*="project-refresh-state.js"]'))return;const e=document.createElement('script');e.src=new URL('project-refresh-state.js?v=c6ab622',s.src).href;e.defer=true;document.head.append(e)})();
+
+/* Bottom-of-page learning ticker; no overlay and no eager weather lookup. */
+(()=>{'use strict';const base=document.currentScript;if(!base)return;function addTicker(){if(window.SLKnowledgeTicker||document.querySelector('script[src*="project-knowledge-ticker.js"]'))return;const e=document.createElement('script');e.src=new URL('project-knowledge-ticker.js?v=6c017fc',base.src).href;e.defer=true;document.head.append(e)}function ready(){if(!window.slWeatherTickerSnapshot){const e=document.createElement('script');e.src=new URL('weather-widget.js?v=866d92a',base.src).href;e.defer=true;e.dataset.tickerOnly='1';e.addEventListener('load',addTicker,{once:true});e.addEventListener('error',addTicker,{once:true});document.head.append(e)}else addTicker()}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',ready,{once:true});else ready()})();
