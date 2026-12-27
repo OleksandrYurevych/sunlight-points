@@ -801,6 +801,406 @@
     "Revenue": [
       "Receita",
       "A receita é o rendimento das atividades normais antes das despesas relacionadas. Vender dez bens por 20 cada gera 200 de receita, não 200 de lucro."
+    ],
+    "Cost of goods sold (COGS)": [
+      "Custo das mercadorias vendidas (CMV)",
+      "O CMV é o custo reconhecido dos bens efetivamente vendidos. Se um produto que custa 12 é vendido a 20, o CMV é 12 antes de outras despesas do negócio."
+    ],
+    "Gross margin": [
+      "Margem bruta",
+      "A margem bruta é a proporção do lucro bruto na receita. Receita de 100 com CMV de 60 produz margem bruta de 40%; ainda existem outros custos a cobrir."
+    ],
+    "Net margin": [
+      "Margem líquida",
+      "A margem líquida relaciona o lucro líquido com a receita. Se o lucro líquido é 15 sobre receita de 100, a margem é 15%, após as despesas incluídas no resultado líquido."
+    ],
+    "EBITDA": [
+      "EBITDA",
+      "O EBITDA mede os resultados antes de juros, impostos, depreciações e amortizações segundo um cálculo definido. Não é fluxo de caixa livre e pode omitir grandes despesas de capital."
+    ],
+    "CAPEX": [
+      "Despesas de capital (CAPEX)",
+      "CAPEX são gastos para adquirir ou melhorar ativos de longa duração. Comprar equipamento por 1.000 utiliza caixa agora, enquanto a despesa contabilística pode ser distribuída por vários anos."
+    ],
+    "OPEX": [
+      "Despesas operacionais (OPEX)",
+      "O OPEX cobre despesas recorrentes de operação, como rendas ou salários. Uma renda mensal de 200 é normalmente um custo operacional, ao contrário da compra de equipamento."
+    ],
+    "Depreciation expense": [
+      "Despesa de depreciação",
+      "A depreciação distribui o custo depreciável do ativo ao longo de sua vida útil. Equipamento de 1.000 com valor residual zero em cinco anos tem uma despesa linear de 200 por ano."
+    ],
+    "Working capital": [
+      "Fundo de maneio (capital de giro)",
+      "O fundo de maneio líquido corresponde aos ativos correntes menos os passivos correntes. Ativos correntes de 500 e passivos correntes de 300 dão 200; não equivale a caixa."
+    ],
+    "Break-even point": [
+      "Ponto de equilíbrio",
+      "O ponto de equilíbrio é o nível de vendas em que a receita cobre os custos. Custos fixos de 100 e contribuição de 5 por unidade exigem 20 unidades para atingir o equilíbrio num modelo simples."
+    ],
+    "Accounts receivable": [
+      "Contas a receber",
+      "São montantes devidos à empresa por clientes ou outras partes. Uma venda faturada em 100 mas não paga cria uma conta a receber, não dinheiro recebido."
+    ],
+    "Accounts payable": [
+      "Contas a pagar",
+      "São montantes que uma empresa deve a fornecedores ou outras partes. Uma fatura de fornecedor não paga de 80 é uma obrigação até à liquidação."
+    ],
+    "Free cash flow": [
+      "Fluxo de caixa livre",
+      "Uma medida comum de fluxo de caixa livre subtrai despesas de capital ao fluxo operacional. Fluxo operacional de 200 menos CAPEX de 70 dá 130 segundo essa definição."
+    ],
+    "Correlation": [
+      "Correlação",
+      "A correlação mede o movimento linear conjunto numa escala de −1 a +1. Um valor perto de +1 indica movimentos semelhantes na amostra, não causalidade nem certeza sobre comportamento futuro."
+    ],
+    "Sharpe ratio": [
+      "Índice de Sharpe",
+      "O índice de Sharpe compara o retorno excedente médio com o seu desvio-padrão em períodos coerentes. Retorno excedente de 6% e volatilidade de 12% dão 0,5 usando valores anuais comparáveis."
+    ],
+    "Beta": [
+      "Beta",
+      "O beta estima a sensibilidade dos retornos de um ativo aos retornos de um índice de referência. Beta de 1,2 sugere maior movimento conjunto médio num modelo ajustado, não uma reação de preço garantida."
+    ],
+    "Rebalancing": [
+      "Rebalanceamento",
+      "O rebalanceamento ajusta os pesos dos ativos à alocação escolhida. Se uma carteira 50/50 passa a 60/40, transações ou novos aportes podem restaurar os pesos, com possíveis custos e impostos."
+    ],
+    "Hedging": [
+      "Cobertura de risco (hedging)",
+      "A cobertura usa outra posição ou acordo para reduzir um risco específico. Uma empresa com obrigações em moeda estrangeira pode fixar uma taxa de câmbio futura; a cobertura também tem custos e limitações."
+    ],
+    "Counterparty risk": [
+      "Risco de contraparte",
+      "O risco de contraparte é a possibilidade de outra parte não cumprir as suas obrigações. Mesmo um contrato lucrativo pode causar perdas se a parte que deve pagar não puder fazê-lo."
+    ],
+    "Opportunity cost": [
+      "Custo de oportunidade",
+      "O custo de oportunidade é o valor da melhor alternativa abandonada. Gastar uma hora livre numa tarefa significa renunciar ao benefício da melhor outra utilização dessa hora."
+    ],
+    "Dollar-cost averaging (DCA)": [
+      "Investimento periódico (DCA)",
+      "DCA significa comprar em intervalos com montantes monetários iguais. Gastar 100 aos preços de 10 e 20 compra 15 unidades no total a um custo médio de 13,33; não elimina perdas."
+    ],
+    "Arbitrage": [
+      "Arbitragem",
+      "A arbitragem procura ganhos com preços inconsistentes de exposições equivalentes. Uma diferença de preço de 2 pode desaparecer após comissões, atrasos de transferência e risco de execução."
+    ],
+    "Settlement": [
+      "Liquidação de transação",
+      "A liquidação conclui a troca de ativos e pagamento após a negociação. Uma transação executada pode anteceder a entrega definitiva, consoante as regras de mercado."
+    ],
+    "Time in force": [
+      "Validade da ordem",
+      "A validade especifica quando uma ordem expira ou é cancelada. Uma ordem válida para o dia normalmente termina no final da sessão da plataforma se não for executada."
+    ],
+    "Open interest": [
+      "Contratos em aberto (open interest)",
+      "O open interest conta contratos derivados em aberto, não todas as transações do dia. Abrir um novo contrato correspondido aumenta-o em um; fechar um reduz em um."
+    ],
+    "VWAP": [
+      "Preço médio ponderado pelo volume (VWAP)",
+      "O VWAP pondera os preços executados pelo volume num período. Dez unidades a 5 e vinte a 8 dão (50+160)/30 = 7, não a média simples de 6,5."
+    ],
+    "Bollinger Bands": [
+      "Bandas de Bollinger",
+      "Estas bandas colocam limites superior e inferior em torno de uma média móvel usando o desvio-padrão. Bandas mais largas indicam maior dispersão recente; tocar numa banda não garante inversão."
+    ],
+    "Average true range (ATR)": [
+      "Amplitude média verdadeira (ATR)",
+      "O ATR suaviza amplitudes verdadeiras que incluem saltos relativamente ao fecho anterior. Um ATR maior indica amplitudes recentes mais elevadas, não a direção do movimento futuro."
+    ],
+    "Price gap": [
+      "Salto de preço (gap)",
+      "Um gap é um salto entre intervalos de negociação consecutivos sem transações aos preços intermédios nos dados observados. Um máximo anterior de 100 e mínimo seguinte de 105 ilustram um gap ascendente."
+    ],
+    "Breakout": [
+      "Rompimento (breakout)",
+      "Um rompimento descreve o preço a ultrapassar um intervalo ou nível previamente observado. Subir acima da resistência de 100 pode ser chamado rompimento, mas o preço pode voltar abaixo."
+    ],
+    "Airdrop": [
+      "Distribuição de tokens (airdrop)",
+      "Um airdrop distribui tokens a endereços ou utilizadores elegíveis conforme as regras do projeto. O pedido de resgate pode ter condições; ligações não solicitadas podem ser fraudes."
+    ],
+    "Token unlock": [
+      "Desbloqueio de tokens",
+      "O desbloqueio liberta tokens antes restritos para utilização ou transferência. Desbloquear 100 unidades não implica necessariamente emitir novos tokens ou vender todos."
+    ],
+    "Wrapped token": [
+      "Token representativo (wrapped token)",
+      "Um token wrapped representa outro ativo segundo um mecanismo de ponte, custodiante ou protocolo. O valor depende do mecanismo e da possibilidade de resgatar ou manter a cobertura."
+    ],
+    "Governance token": [
+      "Token de governação",
+      "Um token de governação pode conceder direitos de voto ou proposta num protocolo. Não representa necessariamente capital, direitos a rendimento ou controlo relevante se os votos estiverem concentrados."
+    ],
+    "CBDC": [
+      "Moeda digital de banco central (CBDC)",
+      "Uma CBDC é dinheiro digital emitido como passivo de um banco central. Não precisa de usar blockchain pública e difere de stablecoins emitidas privadamente."
+    ],
+    "Nonce": [
+      "Nonce",
+      "No Ethereum, o nonce de conta conta transações de saída em sequência e ajuda a impedir a repetição. No contexto da mineração assume outro papel, como valor alterado ao procurar um hash válido."
+    ],
+    "UTXO": [
+      "Saída de transação não gasta (UTXO)",
+      "Uma UTXO é uma saída não gasta usada como entrada numa transação posterior. Gastar uma saída de 10 pode produzir uma saída para o destinatário e troco, descontada a taxa."
+    ],
+    "Rollup": [
+      "Rollup",
+      "Um rollup executa ou agrega transações fora de L1 e publica dados ou compromissos conforme o seu modelo. As regras de verificação e levantamento dependem do tipo de rollup."
+    ],
+    "Zero-knowledge proof": [
+      "Prova de conhecimento zero",
+      "Uma prova de conhecimento zero pode estabelecer uma afirmação sem revelar o testemunho privado para além do que a própria afirmação implica. Por exemplo, pode provar conhecimento de um segredo sem o divulgar."
+    ],
+    "Slashing": [
+      "Penalização de participação (slashing)",
+      "O slashing penaliza certas violações de validadores reduzindo ativos comprometidos conforme as regras do protocolo. Nem toda indisponibilidade desencadeia slashing; as penalizações exatas variam entre redes."
+    ],
+    "Block explorer": [
+      "Explorador de blocos",
+      "Um explorador de blocos mostra informações indexadas do registo público. Um identificador de transação permite consultar o seu estado, mas o explorador não é a autoridade de consenso."
+    ],
+    "Overcollateralization": [
+      "Sobregarantia",
+      "A sobregarantia significa que o valor da garantia supera a dívida. Garantia de 150 para dívida de 100 dá um rácio de garantia de 150%; quedas de preço ainda podem causar liquidação."
+    ],
+    "Loan-to-value (LTV)": [
+      "Rácio empréstimo/garantia (LTV)",
+      "O LTV divide a dívida em aberto pelo valor da garantia. Dívida de 60 sobre garantia de 100 dá 60%; se a garantia cai para 80, o LTV sobe para 75%."
+    ],
+    "Flash loan": [
+      "Empréstimo instantâneo (flash loan)",
+      "Um flash loan é um empréstimo de protocolo que deve ser reembolsado na mesma transação atómica ou esta é revertida segundo as regras. Não é um empréstimo convencional de longo prazo."
+    ],
+    "Liquid staking": [
+      "Staking líquido",
+      "O staking líquido normalmente fornece um token transferível que representa um direito associado aos ativos em staking. Introduz riscos adicionais de contrato, resgate e preço."
+    ],
+    "Multisig": [
+      "Multissinatura (multisig)",
+      "Um sistema de multissinatura exige um número especificado de aprovações para autorizar transações. Uma política 2 de 3 exige dois dos três signatários autorizados; perder demasiadas chaves pode bloquear o acesso."
+    ],
+    "Proof of reserves": [
+      "Prova de reservas",
+      "A prova de reservas pode atestar determinados ativos numa data. Sem informações fiáveis sobre passivos e controlo, não estabelece por si só a solvência."
+    ],
+    "Ponzi scheme": [
+      "Esquema Ponzi",
+      "Um esquema Ponzi paga supostos retornos com dinheiro dos novos participantes, em vez de ganhos genuínos e sustentáveis. Colapsa quando as entradas não cobrem os pagamentos prometidos."
+    ],
+    "Wash trading": [
+      "Negociação fictícia (wash trading)",
+      "O wash trading cria atividade de negociação enganosa sem verdadeira mudança de proprietário beneficiário. O volume reportado pode sobrestimar a procura real; tal conduta pode violar regras de mercado."
+    ],
+    "Earnings per share (EPS)": [
+      "Lucro por ação (LPA / EPS)",
+      "O lucro por ação relaciona os resultados atribuíveis aos acionistas ordinários com a média ponderada de ações. Lucro de 200 em 100 ações dá LPA básico de 2."
+    ],
+    "Price-to-earnings (P/E)": [
+      "Rácio preço/lucro (P/L)",
+      "O P/L divide o preço da ação pelo lucro por ação. Um preço de 60 e LPA anual de 3 implicam 20; não é um prazo de retorno garantido."
+    ],
+    "Price-to-book (P/B)": [
+      "Rácio preço/valor contabilístico (P/B)",
+      "O P/B compara o valor de mercado do capital próprio com o seu valor contabilístico. Valor de mercado de 200 e capital contabilístico de 100 implicam 2; valores contabilísticos podem diferir dos económicos."
+    ],
+    "Price-to-sales (P/S)": [
+      "Rácio preço/vendas (P/S)",
+      "O P/S divide a capitalização de mercado pela receita anual. Um valor de 300 e receita de 150 dão 2; vendas isoladas não demonstram rentabilidade."
+    ],
+    "Enterprise value (EV)": [
+      "Valor da empresa (EV)",
+      "Um cálculo simplificado de EV adiciona valor de mercado do capital próprio e dívida, subtraindo caixa. Com capital de 500, dívida de 100 e caixa de 50, o EV é 550; definições completas incluem outros direitos."
+    ],
+    "EV/EBITDA": [
+      "EV/EBITDA",
+      "Este múltiplo compara o valor da empresa com o EBITDA. EV de 600 e EBITDA de 100 implicam 6; diferenças em despesas de capital e dívida continuam importantes."
+    ],
+    "Return on equity (ROE)": [
+      "Rentabilidade do capital próprio (ROE)",
+      "O ROE compara o lucro líquido com o capital próprio médio. Lucro de 20 sobre capital médio de 100 dá 20%; o endividamento pode influenciar o rácio."
+    ],
+    "Return on assets (ROA)": [
+      "Rentabilidade dos ativos (ROA)",
+      "Um cálculo comum de ROA divide o lucro líquido pelos ativos médios. Lucro de 10 sobre ativos de 200 dá 5%; as convenções de cálculo podem variar."
+    ],
+    "Current ratio": [
+      "Rácio de liquidez geral",
+      "Ativos correntes divididos por passivos correntes medem a cobertura de curto prazo do balanço. Ativos de 150 e passivos de 100 dão 1,5, sem provar que as contas serão pagas a tempo."
+    ],
+    "Quick ratio": [
+      "Rácio de liquidez reduzida",
+      "O rácio compara ativos correntes facilmente realizáveis com passivos correntes, geralmente excluindo existências. Ativos disponíveis de 80 sobre passivos de 100 dão 0,8."
+    ],
+    "Debt-to-equity": [
+      "Rácio dívida/capital próprio",
+      "Este rácio divide a dívida definida pelo capital próprio. Dívida de 75 e capital de 50 dão 1,5; a definição de dívida varia e capital próprio negativo complica a interpretação."
+    ],
+    "Interest coverage": [
+      "Cobertura de juros",
+      "Uma medida comum divide o resultado operacional antes de juros e impostos pelas despesas de juros. EBIT de 80 e juros de 20 dão cobertura de 4 vezes."
+    ],
+    "Discounted cash flow (DCF)": [
+      "Fluxo de caixa descontado (DCF)",
+      "O DCF estima o valor presente a partir de fluxos futuros e taxas de desconto. Receber 110 dentro de um ano à taxa de desconto de 10% tem valor presente de 100; as previsões são incertas."
+    ],
+    "Net present value (NPV)": [
+      "Valor atual líquido (VAL / VPL)",
+      "O VAL subtrai o valor presente das saídas ao valor presente das entradas. Um investimento de 100 com receitas descontadas de 120 tem VAL de 20 segundo as premissas."
+    ],
+    "Internal rate of return (IRR)": [
+      "Taxa interna de retorno (TIR)",
+      "A TIR é a taxa de desconto para a qual o valor atual líquido é zero. Pagar 100 agora e receber 115 num ano dá TIR de 15%; fluxos complexos podem ter várias soluções."
+    ],
+    "Payback period": [
+      "Prazo de recuperação (payback)",
+      "O payback simples estima quando as entradas líquidas acumuladas recuperam o custo inicial. Gastar 120 e receber 30 por ano dá quatro anos, ignorando desconto e fluxos posteriores."
+    ],
+    "Book value": [
+      "Valor contabilístico",
+      "O valor contabilístico é o montante registado segundo as normas contabilísticas. Equipamento comprado por 500 com depreciação acumulada de 200 tem valor contabilístico de 300 antes de outros ajustes."
+    ],
+    "Goodwill": [
+      "Goodwill (trespasse)",
+      "O goodwill pode surgir na aquisição de empresas quando a contraprestação supera os ativos líquidos identificáveis segundo as regras contabilísticas. Pode subsequentemente perder valor; não é caixa."
+    ],
+    "Tax base": [
+      "Base tributável",
+      "A base tributável é o montante ou valor a que se aplica o cálculo do imposto. Com base de 500 e taxa uniforme de 10%, o imposto é 50 antes de ajustes."
+    ],
+    "Marginal tax rate": [
+      "Taxa marginal de imposto",
+      "A taxa marginal aplica-se a uma parcela adicional de rendimento tributável. Uma taxa marginal de 20% não significa necessariamente que todo o rendimento seja tributado a 20%."
+    ],
+    "Effective tax rate": [
+      "Taxa efetiva de imposto",
+      "A taxa efetiva relaciona o imposto total com a base de rendimento escolhida. Imposto de 150 sobre rendimento de 1.000 equivale a 15%, mesmo que a taxa marginal superior seja maior."
+    ],
+    "Progressive tax": [
+      "Imposto progressivo",
+      "Um imposto progressivo aplica taxas mais elevadas às parcelas superiores da base. Num sistema hipotético, os primeiros 100 a 10% e os seguintes 100 a 20% produzem imposto total de 30."
+    ],
+    "Tax deduction": [
+      "Dedução fiscal",
+      "Uma dedução geralmente reduz a base tributável quando permitida. Uma base de 500 menos uma dedução elegível de 100 passa a 400; a elegibilidade depende da jurisdição."
+    ],
+    "Tax credit": [
+      "Crédito fiscal",
+      "Em alguns sistemas um crédito fiscal reduz diretamente o imposto calculado. Um imposto de 80 menos um crédito elegível de 20 deixa 60, sujeito a regras locais."
+    ],
+    "VAT": [
+      "Imposto sobre o valor acrescentado (IVA)",
+      "O IVA é um imposto sobre o consumo normalmente cobrado ao longo das fases de produção e distribuição, com créditos elegíveis do imposto a montante. À taxa hipotética de 20%, um preço líquido de 100 passa a 120."
+    ],
+    "Capital gain": [
+      "Mais-valia (ganho de capital)",
+      "Uma mais-valia é o aumento realizado ou medido de um ativo relativamente ao seu custo de aquisição. Vender a 130 após comprar a 100 gera ganho de 30 antes de ajustes; as regras fiscais variam."
+    ],
+    "Withholding tax": [
+      "Retenção na fonte",
+      "A retenção significa que o pagador conserva um montante para imposto e o entrega conforme exigido. Um pagamento bruto de 100 com retenção de 10 deixa 90 recebidos; a obrigação final pode diferir."
+    ],
+    "Tax residency": [
+      "Residência fiscal",
+      "A residência fiscal determina o estatuto tributário de uma pessoa ou entidade segundo as leis e convenções aplicáveis. A nacionalidade nem sempre a determina; a presença física e outros vínculos podem importar."
+    ],
+    "Insurance premium": [
+      "Prémio de seguro",
+      "O prémio é o preço pago pela cobertura de seguro. Pagar 20 por mês custa 240 num ano se a taxa ficar fixa; a cobertura depende dos termos da apólice."
+    ],
+    "Insurance deductible": [
+      "Franquia de seguro",
+      "A franquia é um montante suportado pelo segurado antes do reembolso aplicável. Com perda coberta de 500 e franquia de 100, uma apólice simples pode pagar 400."
+    ],
+    "Coverage limit": [
+      "Limite de cobertura",
+      "Um limite de cobertura restringe o pagamento de perdas especificadas pelas condições da apólice. Uma perda coberta de 1.500 com limite de 1.000 pode deixar pelo menos 500 não pagos."
+    ],
+    "Insurance exclusion": [
+      "Exclusão de seguro",
+      "Uma exclusão define circunstâncias ou perdas que uma apólice não cobre. Uma exclusão de inundações, por exemplo, pode deixar danos por inundação sem indemnização mesmo que outros danos de água sejam cobertos."
+    ],
+    "Insurance claim": [
+      "Pedido de indemnização",
+      "Um pedido de indemnização solicita uma prestação prevista numa apólice após um evento coberto. A apresentação inicia a avaliação, não garante aprovação."
+    ],
+    "Underwriting": [
+      "Subscrição e avaliação de risco",
+      "A subscrição avalia riscos e determina se e em que condições oferecer cobertura ou financiamento. A análise pode levar a prémio ou limite diferente, ou a rejeição."
+    ],
+    "Reinsurance": [
+      "Resseguro",
+      "O resseguro transfere parte do risco de um segurador para outro ao abrigo de contrato. Pode distribuir grandes perdas, mas acrescenta exposição ao ressegurador."
+    ],
+    "Debit card": [
+      "Cartão de débito",
+      "Um cartão de débito normalmente usa fundos de uma conta associada em vez de criar um empréstimo de cartão de crédito. Um pagamento pode ser autorizado antes do débito definitivo na conta."
+    ],
+    "Credit card": [
+      "Cartão de crédito",
+      "Um cartão de crédito permite recorrer a empréstimo para pagamentos dentro de um limite acordado. Uma compra de 50 pode aumentar a dívida em aberto em 50; os juros dependem do reembolso e contrato."
+    ],
+    "Payment authorization": [
+      "Autorização de pagamento",
+      "A autorização verifica se um pagamento pode ser aceite e pode criar uma retenção temporária. Não é necessariamente a transferência final de dinheiro ao comerciante."
+    ],
+    "Clearing": [
+      "Compensação (clearing)",
+      "A compensação calcula e reconcilia obrigações antes da liquidação. Se dois participantes devem entre si 100 e 70, compensação líquida elegível pode deixar uma obrigação de 30."
+    ],
+    "Chargeback": [
+      "Estorno por contestação (chargeback)",
+      "Um chargeback reverte um pagamento com cartão através de uma contestação conforme as regras da rede. Difere de um reembolso voluntário do comerciante e não é garantido em todas as disputas."
+    ],
+    "Refund": [
+      "Reembolso",
+      "Um reembolso devolve todo ou parte de um pagamento anterior. Reembolsar 20 numa compra de 50 deixa pagamento líquido de 30, ignorando outras taxas."
+    ],
+    "IBAN": [
+      "IBAN",
+      "O IBAN é um identificador de conta padronizado utilizado nos sistemas bancários participantes. Identifica uma conta, não a palavra-passe; verifique os detalhes do destinatário antes das transferências."
+    ],
+    "SWIFT": [
+      "SWIFT",
+      "A SWIFT fornece mensagens seguras e padronizadas entre instituições financeiras. As mensagens transmitem instruções de pagamento; a transferência efetiva liquida-se através das contas ou sistemas relevantes."
+    ],
+    "SEPA": [
+      "SEPA",
+      "A SEPA harmoniza determinados pagamentos em euros nos países e instituições participantes. Nem toda transferência internacional é SEPA; a elegibilidade depende do sistema."
+    ],
+    "Remittance": [
+      "Remessa de dinheiro",
+      "Uma remessa geralmente significa dinheiro enviado a outra pessoa, frequentemente para o estrangeiro. Enviar 100 com taxa de 3 pode custar 103 ao remetente, dependendo da cobrança das taxas."
+    ],
+    "Payment gateway": [
+      "Portal de pagamento (gateway)",
+      "Um gateway encaminha informação de pagamentos entre um comerciante e serviços de pagamento. Ajuda a apresentar pedidos de transação, mas não é necessariamente a instituição que detém os fundos."
+    ],
+    "Acquiring": [
+      "Adquirência",
+      "A adquirência é o serviço destinado ao comerciante para aceitar cartões e processar pagamentos relacionados. Uma loja pode receber os montantes das vendas menos as taxas contratuais após a liquidação."
+    ],
+    "Escrow": [
+      "Custódia condicional (escrow)",
+      "O escrow mantém dinheiro ou ativos até que condições de libertação acordadas sejam cumpridas. Um intermediário pode libertar o pagamento após entrega documentada; condições e riscos variam."
+    ],
+    "Payment reconciliation": [
+      "Conciliação de pagamentos",
+      "A conciliação compara registos de pagamento com extratos e faturas. Se os registos mostram 100 mas o banco credita 97, a diferença pode ser uma taxa ou erro a investigar."
+    ],
+    "Fixed expenses": [
+      "Despesas fixas",
+      "As despesas fixas mantêm-se relativamente estáveis durante um período ou nível de atividade escolhido. Uma renda mensal de 400 pode ser fixa mesmo que o gasto alimentar varie."
+    ],
+    "Variable expenses": [
+      "Despesas variáveis",
+      "As despesas variáveis mudam com a atividade ou consumo. Pagar 2 por viagem dá custo de transporte de 20 para dez viagens e 40 para vinte."
+    ],
+    "Disposable income": [
+      "Rendimento disponível",
+      "O rendimento disponível é o que resta após impostos diretos aplicáveis e deduções semelhantes segundo a definição adotada. Rendimento de 1.000 menos 150 deixa 850 para gastar ou poupar."
     ]
   }
 }
