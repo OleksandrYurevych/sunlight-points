@@ -145,3 +145,7 @@
 @media(min-width:1600px){#sun-paper-terminal .paper-market-strip{grid-template-columns:repeat(10,minmax(0,1fr))}#sun-paper-terminal .paper-market-strip>div:nth-child(5n):not(:last-child){border-inline-end:1px solid #303546}}
 @media(max-width:1150px){#sun-paper-terminal .paper-market-strip{grid-template-columns:repeat(3,minmax(0,1fr))}#sun-paper-terminal .paper-stats{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:740px){#sun-paper-terminal .paper-market-strip,#sun-paper-terminal .paper-stats{grid-template-columns:repeat(2,minmax(0,1fr))}#sun-paper-terminal .paper-pair-label{display:grid;width:100%}#sun-paper-terminal #paper-pair{width:100%}#sun-paper-terminal .paper-depth-qty{padding-block:4px}}
+
+#sun-paper-terminal .paper-market-details{min-width:0;border:0;border-radius:8px}
+#sun-paper-terminal .paper-market-details>summary{display:none}
+@media(max-width:740px){#sun-paper-terminal .paper-market-details{padding:4px 8px;background:#191a28;border:1px solid #45365d}#sun-paper-terminal .paper-market-details>summary{display:list-item;cursor:pointer;padding:8px 4px;min-height:42px;color:#d7c5ff;font-weight:700}#sun-paper-terminal .paper-market-details .paper-market-strip{margin:3px 0 6px;border:0;padding:5px}#sun-paper-terminal .paper-jump{grid-template-columns:repeat(3,minmax(0,1fr))}html.lp-signed-in #sun-paper-terminal .paper-jump{top:58px}#sun-paper-terminal .paper-jump button{font-size:11px;padding:6px 4px}}
