@@ -1,0 +1,406 @@
+{
+  "version": 1,
+  "locale": "tr",
+  "entries": {
+    "Budget": [
+      "Bütçe",
+      "Bütçe, belirli bir dönemde gelir ve harcamaları planlar. Gelir 1.000, gider 800 olduğunda dağıtılabilecek 200 kalır."
+    ],
+    "Savings": [
+      "Tasarruf",
+      "Tasarruf, gelecekteki ihtiyaçlar için ayrılan kaynaklardır. 12 ay boyunca ayda 50 biriktirmek faiz hariç 600 sağlar."
+    ],
+    "Inflation": [
+      "Enflasyon",
+      "Enflasyon, genel fiyat seviyesinin sürekli yükselmesi ve alım gücünün azalmasıdır. Bir sepet önce 100, sonra 110 tutuyorsa fiyatı %10 artmıştır."
+    ],
+    "Liquidity": [
+      "Likidite",
+      "Likidite, fiyatı çok değiştirmeden hızlı işlem yapabilmektir. Güncel fiyata yakın çok sayıda alıcının bulunduğu piyasa, yalnızca uzakta bir alış teklifi olan piyasadan daha likittir."
+    ],
+    "Interest": [
+      "Faiz",
+      "Faiz, borç almanın maliyeti veya sermaye ödünç vermenin karşılığıdır. Yıllık %5 basit faizle 1.000 bir yılda ücretlerden önce 50 kazandırır veya maliyet oluşturur."
+    ],
+    "Diversification": [
+      "Çeşitlendirme",
+      "Çeşitlendirme, riske maruz kalmayı farklı kaynaklar arasında dağıtır. Olaylara farklı tepki veren üç varlık yoğunlaşmayı azaltabilir, ancak kayıpları ortadan kaldırmaz."
+    ],
+    "Risk": [
+      "Risk",
+      "Risk, kayıp, erişim gecikmesi veya başarısızlık gibi sonuçların belirsizliğidir. %20 düşüş ihtimali olan bir varlık, yükselebilse bile kayıp riski taşır."
+    ],
+    "Cash flow": [
+      "Nakit akışı",
+      "Nakit akışı, gerçekten alınan ve ödenen parayı ölçer. Bu hafta 300 alıp 400 ödeyen işletmenin kâr kaydetmiş olsa bile net nakit akışı −100'dür."
+    ],
+    "Asset": [
+      "Varlık",
+      "Varlık, sahip olunan veya kontrol edilen ve ekonomik fayda sağlayabilen kaynaktır. Nakit, ekipman veya finansal alacak birer varlık olabilir; değerleri değişebilir."
+    ],
+    "Liability": [
+      "Yükümlülük",
+      "Yükümlülük, kaynak devretmeye yönelik mevcut bir zorunluluktur. Geri ödemesi gelecek yıl olsa bile 500 tutarında kredi borcu bir yükümlülüktür."
+    ],
+    "Order": [
+      "Emir",
+      "Emir, belirli koşullarda alım veya satım talimatı verir. Bir varlıktan 50 birim karşılığında 100 birim teklif etmek emir oluşturur; işlemin tamamlandığını göstermez."
+    ],
+    "Limit order": [
+      "Limit emir",
+      "Alış limiti azami, satış limiti asgari fiyatı belirler. 10'luk alış limiti 10 veya altına izin verir, ancak gerçekleşmeyebilir. SunPoint Center otomatik eşleştirmede fiyat ve miktarın tam eşitliğini kullanır."
+    ],
+    "Order book": [
+      "Emir defteri",
+      "Emir defteri, farklı fiyat ve miktarlardaki bekleyen alış ve satış tekliflerini gösterir. 5 fiyattan 10 birimlik alış teklifi, 5'ten işlem yapıldığının kanıtı değildir."
+    ],
+    "Trading pair": [
+      "İşlem çifti",
+      "Bir çift, bir varlığın diğerindeki fiyatını gösterir. A/B=2 iken bir A, iki B tutar. SP ve MV projedeki sanal varlıklara örnektir."
+    ],
+    "Trading volume": [
+      "İşlem hacmi",
+      "Hacim, bir dönemde gerçekleşen işlemleri birim veya kotasyon değeriyle ölçer. 10 ve 15 birimlik işlem 25 birim hacim oluşturur; açık emirler sayılmaz."
+    ],
+    "Candlestick": [
+      "Mum çubuğu",
+      "Bir mum, zaman aralığındaki açılış, en yüksek, en düşük ve kapanış fiyatını özetler. O=10, H=14, L=9, C=12 olduğunda gövde 10–12 arasında, fitiller 9 ve 14'e uzanır."
+    ],
+    "Spread": [
+      "Alış-satış farkı (spread)",
+      "Spread, en iyi satış ve alış teklifi arasındaki farktır. Alıcılar 98, satıcılar 100 istiyorsa fark 2'dir; komisyon değil örtük işlem maliyetidir."
+    ],
+    "Reserved assets": [
+      "Rezerve varlıklar",
+      "Açık emir için ayrılmış varlıklar yeniden harcanamaz. 100 bakiyenin 30'u ayrılmışsa, gerçekleşme veya serbest bırakmaya kadar yalnızca 70 kullanılabilir."
+    ],
+    "Volatility": [
+      "Oynaklık (volatilite)",
+      "Oynaklık, fiyat değişimlerinin yönünü değil büyüklüğünü anlatır. 100'den 120'ye, ardından 90'a düşen fiyat, 100 civarında kalandan daha oynaktır."
+    ],
+    "Commission": [
+      "Komisyon",
+      "Komisyon, hizmet veya işlem için açık bir ücrettir. 100 üzerinden %2 komisyon 2 eder; gerçek ücretler geçerli kurallara bağlıdır."
+    ],
+    "Income": [
+      "Gelir",
+      "Gelir, bir dönemde kazanılan değerdir. 800 maaş ve 100 serbest çalışma geliri, kesintiler öncesinde 900 gelir sağlar."
+    ],
+    "Expense": [
+      "Gider",
+      "Gider, bir ihtiyacı karşılamak veya işletmeyi yürütmek için katlanılan maliyettir. Kira 300 ve gıda 200 toplam 500 giderdir."
+    ],
+    "Profit": [
+      "Kâr",
+      "Kâr, bir dönemdeki gelirden geçerli giderlerin çıkarılmasıdır. 500 gelir eksi 350 maliyet, henüz hesaba katılmamış vergilerden önce 150 kâr verir."
+    ],
+    "Loss": [
+      "Zarar",
+      "Zarar, maliyetler geliri aştığında veya varlık maliyetinin altında satıldığında oluşur. 100'den alıp 80'den satmak ücretler öncesinde 20 zarar doğurur."
+    ],
+    "Net worth": [
+      "Net varlık",
+      "Net varlık, varlıklardan yükümlülüklerin çıkarılmasıdır. 5.000 varlık ve 2.000 borç, 3.000 net varlık bırakır."
+    ],
+    "Principal": [
+      "Anapara",
+      "Anapara, faizden önceki başlangıç veya ödenmemiş tutardır. 50 faizli 1.000'lik kredinin başlangıç anaparası 1.000'dir."
+    ],
+    "Compound interest": [
+      "Bileşik faiz",
+      "Bileşik faiz, hem anaparaya hem birikmiş getiriye uygulanır. Yıllık sabit %10 ile 100, masrafsız olarak iki yıl sonunda önce 110, sonra 121 olur."
+    ],
+    "Purchasing power": [
+      "Alım gücü",
+      "Alım gücü, bir tutarla ne satın alınabildiğidir. Ekmek 2'den 2,5'e çıkarsa aynı 10 ile beş yerine dört ekmek alınır."
+    ],
+    "Deflation": [
+      "Deflasyon",
+      "Deflasyon, genel fiyat seviyesinin sürekli düşmesidir. Fiyatların genel olarak %2 düşmesi, tek üründeki indirimden farklıdır; borcun reel yükü artabilir."
+    ],
+    "Emergency fund": [
+      "Acil durum fonu",
+      "Acil durum fonu, beklenmedik masraflar veya gelir kaybı için erişilebilir tasarruftur. Ani bir 300'lük tamir masrafı likiditenin önemini gösterir."
+    ],
+    "Debt": [
+      "Borç",
+      "Borç, anlaşılan koşullarla diğer tarafa geri ödenmesi gereken ödünç değerdir. 1.000'lik krediyi beş adet 220 ödemeyle kapatmak anaparaya ek 100 maliyet getirir."
+    ],
+    "Collateral": [
+      "Teminat",
+      "Teminat, bir yükümlülüğü güvenceye alır ve ödeme yapılmazsa sözleşme gereğince alınabilir veya satılabilir. 200 değerinde varlıkla güvence altına alınan kredi o varlığı riske atabilir."
+    ],
+    "Exchange rate": [
+      "Döviz kuru",
+      "Kur, bir paranın diğer para cinsinden fiyatını ifade eder. Bir A başına 2 B kurunda 10 A, fark ve ücretlerden önce 20 B eder."
+    ],
+    "Real return": [
+      "Reel getiri",
+      "Reel getiri nominal getiriyi enflasyona göre düzeltir. %10 nominal kazanç ve %5 enflasyon, yaklaşık %4,76 reel kazançtır: 1,10/1,05−1."
+    ],
+    "ROI": [
+      "Yatırım getirisi (ROI)",
+      "ROI, net kazancı başlangıç maliyetiyle karşılaştırır. 100 maliyet ve 120 net hasılat, %20 ROI verir; tek başına süreyi hesaba katmaz."
+    ],
+    "Portfolio": [
+      "Portföy",
+      "Portföy, elde tutulan varlıkların bütünüdür. 60 ve 40 tutarındaki varlıklar toplam 100 ise başlangıç ağırlıkları %60 ve %40'tır."
+    ],
+    "Drawdown": [
+      "Zirveden düşüş (drawdown)",
+      "Drawdown, önceki zirveden düşüşü ölçer. 1.000'den 750'ye düşen portföy %25 gerilemiştir; 1.000'e dönmek için %33,3 büyüme gerekir."
+    ],
+    "Position size": [
+      "Pozisyon büyüklüğü",
+      "Pozisyon büyüklüğü, bir işlemde riske maruz tutardır. 2 fiyattan alınan 100 birimde nominal maruziyet 200'dür; olası kayıptan farklıdır."
+    ],
+    "Risk/reward ratio": [
+      "Risk/getiri oranı",
+      "Oran, planlanan kaybı olası kazançla karşılaştırır. 20 kazanma ihtimali için 10 riske etmek 1:2 oranıdır; başarı olasılığını belirtmez."
+    ],
+    "Bid": [
+      "Alış teklifi (bid)",
+      "Alış teklifi, alıcının sunduğu fiyattır. Aktif teklifler 9 ve 10 ise en iyi alış 10'dur."
+    ],
+    "Ask": [
+      "Satış teklifi (ask)",
+      "Satış teklifi, satıcının talep ettiği fiyattır. Aktif 11 ve 12 teklifleri arasında en iyi satış 11'dir."
+    ],
+    "Market order": [
+      "Piyasa emri",
+      "Piyasa emri, garanti fiyat değil mevcut emirlere karşı hemen gerçekleşmeyi hedefler. Büyük emir birden fazla fiyattan gerçekleşebilir."
+    ],
+    "Stop order": [
+      "Stop emir",
+      "Stop emir, platform kurallarına göre tetikleme fiyatına ulaşıldığında etkinleşir. 90'da tetiklenen piyasa stop emri hızlı düşüşte 90'ın altından gerçekleşebilir."
+    ],
+    "Stop-limit order": [
+      "Stop-limit emir",
+      "Tetiklenme, piyasa emri yerine limit emir oluşturur. 90 stop fiyatı ve 88 limitli satış, fiyat 85'e atlarsa gerçekleşmeyebilir."
+    ],
+    "Fill": [
+      "Emir gerçekleşmesi (fill)",
+      "Fill, emrin gerçekten gerçekleşen kısmıdır. 100 birimden 30'u işlem görürse, kısmi gerçekleşme desteklenen yerde 30 gerçekleşir ve 70 bekler."
+    ],
+    "Maker": [
+      "Likidite sağlayan (maker)",
+      "Maker, emir defterine bekleyen emir ekler. En iyi satışın altındaki limit alış genellikle hemen işlem yapmak yerine likidite ekler."
+    ],
+    "Taker": [
+      "Likidite alan (taker)",
+      "Taker, mevcut emre karşı işlem yaparak likidite tüketir. Mevcut satış emriyle eşleşen piyasa alış emri tipik örnektir."
+    ],
+    "Slippage": [
+      "Fiyat kayması (slippage)",
+      "Kayma, beklenen ve gerçekleşen fiyat arasındaki farktır. 10 bekleyip 10,2 ödemek birim başına 0,2 olumsuz kayma demektir."
+    ],
+    "Market depth": [
+      "Piyasa derinliği",
+      "Derinlik, çeşitli fiyat seviyelerinde sunulan miktardır. 10'dan sadece 5 birim ve 11'den 20 birim varsa, 10 birim alış ikinci seviyeye erişebilir."
+    ],
+    "Spot market": [
+      "Spot piyasa",
+      "Spot piyasa, varlıkları platformun normal takas kurallarıyla teslim için işlem görür hale getirir. Spotta coin almak, fiyatını izleyen sözleşme almaktan farklıdır."
+    ],
+    "Futures": [
+      "Vadeli işlem sözleşmesi",
+      "Vadeli işlem, standart koşullar altında gelecekte takas edilecek varlığa maruziyet tanımlar. Dayanak varlığa sahip olmadan değer kazanabilir veya kaybedebilir."
+    ],
+    "Perpetual contract": [
+      "Sürekli vadeli sözleşme",
+      "Sürekli türevin genellikle sabit vadesi yoktur. Fonlama ödemeleri ve teminat kuralları maliyeti etkiler; pozisyonlar tasfiye edilebilir."
+    ],
+    "Leverage": [
+      "Kaldıraç",
+      "Kaldıraç, sermayeye göre maruziyeti büyütür. 100 teminat ve 5× kaldıraçla maruziyet 500'dür; %10 ters hareket diğer masraflardan önce 50'ye denk gelir."
+    ],
+    "Margin": [
+      "Marjin (teminat)",
+      "Marjin, kaldıraçlı maruziyeti destekleyen gerekli teminattır. Başlangıç ve sürdürme teminatı farklıdır; sürdürmenin altına düşmek tasfiye başlatabilir."
+    ],
+    "Liquidation": [
+      "Tasfiye",
+      "Tasfiye, teminat kuralları uyarınca zorunlu küçültme veya kapatmadır. Kaldıraçlı pozisyon sahibi çıkmaya karar vermeden kapanabilir; ücretler ve fiyat boşlukları kayıpları artırabilir."
+    ],
+    "Long position": [
+      "Uzun pozisyon",
+      "Uzun pozisyon genellikle varlık yükselince kazanır, düşünce kaybeder. 10'dan alıp 12'den satmak masraflar öncesinde birim başına 2 verir."
+    ],
+    "Short position": [
+      "Kısa pozisyon",
+      "Kısa pozisyon genellikle fiyat düşünce kazanır, yükselince kaybeder. Ödünç varlığı 10'dan satıp 8'den geri almak maliyet öncesi 2 verir; zararlar büyük olabilir."
+    ],
+    "Funding rate": [
+      "Fonlama oranı",
+      "Fonlama, birçok sürekli sözleşme piyasasının tarafları arasında düzenli ödemedir. İşareti ve hesabı kimin ödeyeceğini belirler; sıkça değişebilir."
+    ],
+    "OHLC": [
+      "OHLC",
+      "OHLC açılış, en yüksek, en düşük ve kapanıştır. 10, 13, 8, 11 değerleri dönemi özetler ancak içindeki fiyat sırasını göstermez."
+    ],
+    "Timeframe": [
+      "Zaman aralığı",
+      "Zaman aralığı, grafik çubuğunun temsil ettiği süredir. Dört adet 15 dakikalık çubuk bir saati kapsar, ancak tek saatlik mum iç değişimleri gizler."
+    ],
+    "Trend": [
+      "Trend (eğilim)",
+      "Trend, gözlenen dönemde fiyatların kalıcı yönüdür. Daha yüksek zirve ve dipler yükseliş trendini gösterebilir, devamını garanti etmez."
+    ],
+    "Support": [
+      "Destek",
+      "Destek, alışların daha önce düşüşleri yavaşlattığı bölgedir. 90 yakınındaki birkaç sıçrama desteği gösterebilir ancak seviye kırılabilir."
+    ],
+    "Resistance": [
+      "Direnç",
+      "Direnç, satışların daha önce yükselişleri yavaşlattığı bölgedir. 110 civarındaki geri dönüşler direnç gösterebilir, gelecek fiyatı öngörmez."
+    ],
+    "Moving average (MA)": [
+      "Hareketli ortalama (MA)",
+      "Basit hareketli ortalama, sabit sayıdaki son gözlemi düzleştirir. 10, 12, 14 fiyatlarının üç dönemlik ortalaması 12'dir; fiyatın gerisinden gelir."
+    ],
+    "EMA": [
+      "Üstel hareketli ortalama (EMA)",
+      "EMA, yakın fiyatlara eskilerden daha yüksek ağırlık verir. Eşit uzunluktaki basit ortalamadan hızlı tepki verir, ancak yanıltıcı sinyaller üretebilir."
+    ],
+    "RSI": [
+      "Göreceli güç endeksi (RSI)",
+      "RSI, yakın kazanç ve kayıpları 0–100 ölçeğinde karşılaştıran momentum osilatörüdür. 70'in üzeri güçlü son kazanımları gösterebilir, otomatik satış sinyali değildir."
+    ],
+    "MACD": [
+      "MACD",
+      "MACD genellikle hızlı EMA'dan yavaş EMA'yı çıkarır ve sinyal çizgisiyle karşılaştırır. Trend momentumunu anlatır; çizgi kesişimleri garanti öngörü değildir."
+    ],
+    "Bull market": [
+      "Boğa piyasası",
+      "Boğa piyasası, uzun süre genel olarak yükselen piyasadır. Tek olumlu gün bunun oluştuğunu göstermez."
+    ],
+    "Bear market": [
+      "Ayı piyasası",
+      "Ayı piyasası, geniş kapsamlı sürekli düşüştür. Geçici yükselişler yaşanabilir ancak uzun düşüş sona ermeyebilir."
+    ],
+    "Consolidation": [
+      "Konsolidasyon",
+      "Konsolidasyon, trendlerden sonra veya arasında fiyatın görece dar hareket ettiği dönemdir. 95 ile 105 arasında salınan fiyatlar buna örnek olabilir."
+    ],
+    "ATH / ATL": [
+      "Tüm zamanların zirvesi ve dibi (ATH / ATL)",
+      "ATH ve ATL, tanımlı geçmişte kaydedilen en yüksek ve en düşük fiyatlardır. Platforma ve veri kapsamasına bağlıdır; aşılabilir."
+    ],
+    "Blockchain": [
+      "Blokzincir",
+      "Blokzincir, ağ kurallarıyla doğrulanan bağlantılı bloklarda sıralı kayıtları saklar. Eski kaydı değiştirmek genellikle ağın güvenlik varsayımlarını aşmayı gerektirir; mutlak biçimde değişmez değildir."
+    ],
+    "Cryptocurrency": [
+      "Kripto para",
+      "Kripto para, transferleri kriptografik yetkilendirme ve ağın kayıt defterini kullanan dijital varlıktır. Piyasa değeri dalgalanabilir; banka mevduatıyla aynı değildir."
+    ],
+    "Bitcoin (BTC)": [
+      "Bitcoin (BTC)",
+      "Bitcoin, iş ispatı kullanan BTC adlı yerel varlığa sahip eşler arası ağdır. İşlemler blokzincirine kaydedilir; sahiplik ve fiyat farklı konulardır."
+    ],
+    "Ethereum (ETH)": [
+      "Ethereum (ETH)",
+      "Ethereum, ağ ücretleri ve hisse ispatı güvenliği için ETH kullanan programlanabilir blokzincirdir. Uygulamalar sadece bakiye aktarmak yerine akıllı sözleşmeler çalıştırabilir."
+    ],
+    "Coin": [
+      "Yerel kripto para (coin)",
+      "Coin genellikle blokzincirin yerel varlığıdır; Bitcoin'de BTC, Ethereum'da ETH gibi. Yerel coinler ağ ücretlerini ödeyebilir."
+    ],
+    "Token": [
+      "Token",
+      "Blokzincir tokeni genellikle mevcut ağdaki sözleşme veya protokolün yönettiği hakları ya da bakiyeleri temsil eder. Ayrı blokzincire veya piyasa değerine sahip olması gerekmez."
+    ],
+    "Altcoin": [
+      "Altcoin",
+      "Altcoin, kullanıma göre değişmekle birlikte Bitcoin dışındaki kripto paralar için gayriresmî terimdir. Bu etiket kalite veya risk hakkında tek başına bilgi vermez."
+    ],
+    "Stablecoin": [
+      "Sabit değerli kripto para (stablecoin)",
+      "Stablecoin, çoğunlukla itibari para olan bir referans değeri izlemeyi hedefler. Rezervler, teminatlar veya algoritmalar sabiti destekleyebilir, ancak token sabit değerini kaybedebilir."
+    ],
+    "Depeg": [
+      "Sabit fiyattan sapma (depeg)",
+      "Bir varlık hedef fiyatından uzaklaştığında depeg oluşur. Dolara bağlı tokenin 0,85 dolardan işlem görmesi hedefin %15 altında sapmaya örnektir."
+    ],
+    "Tokenomics": [
+      "Token ekonomisi (tokenomics)",
+      "Token ekonomisi, arz, dağılım, serbest bırakma takvimi ve ekonomik teşvikleri açıklar. Yaklaşan büyük kilit açılışı dolaşımdaki arzı artırabilir, ancak fiyat düşüşünü garanti etmez."
+    ],
+    "Market capitalization": [
+      "Piyasa değeri",
+      "Piyasa değeri genellikle dolaşımdaki arzın mevcut fiyatla çarpımıdır. 2 fiyattan bir milyon birim, 2 milyon eder; yatırılmış veya çekilebilir nakit değildir."
+    ],
+    "Circulating supply": [
+      "Dolaşımdaki arz",
+      "Dolaşımdaki arz, veri sağlayıcının yöntemine göre halka açık birimleri tahmin eder. 1.000 token varsa ve kilitli 400 hariç tutuluyorsa dolaşımdaki arz 600 olabilir."
+    ],
+    "Maximum supply": [
+      "Azami arz",
+      "Azami arz, varsa protokol kurallarındaki üst ihraç sınırıdır. 1.000 sınırı, 1.000 birimin tamamının ihraç edildiğini göstermez."
+    ],
+    "FDV": [
+      "Tam seyreltilmiş değerleme (FDV)",
+      "FDV, genellikle azami arz gibi daha geniş arzı mevcut fiyatla çarparak değer tahmin eder. 1.000 sınır ve 2 fiyat, veri sağlayıcı tanımına bağlı olarak 2.000 verir."
+    ],
+    "Minting": [
+      "Token üretimi (minting)",
+      "Minting, token veya protokol kurallarına göre yeni birimler yaratır. Başka değişiklikler dengelemezse 100 yeni token üretmek toplam arzı 100 artırır."
+    ],
+    "Token burn": [
+      "Token yakımı",
+      "Yakım, protokol kurallarına göre tokenleri harcanabilir arzdan çıkarır. 1.000'den 100 yakılır ve başka değişiklik olmazsa 900 harcanabilir kalır; fiyatın artması gerekmez."
+    ],
+    "Vesting": [
+      "Hak ediş (vesting)",
+      "Vesting, ayrılan tokenleri koşul veya takvime göre kullanılabilir yapar. 120 birimlik tahsisin 12 eşit ayda serbest bırakılması ayda 10 verir."
+    ],
+    "Halving": [
+      "Yarılanma (halving)",
+      "Yarılanma, protokolün belirlediği ihraç ödülünü yarıya indirir. Ödülün 6'dan 3'e düşmesi mevcut bakiyeleri değil bu ihraç bileşenini azaltır."
+    ],
+    "Hash": [
+      "Özet değeri (hash)",
+      "Hash, bir özetleme işleviyle veriden hesaplanan sabit uzunluklu özettir. Girdide küçük değişiklik genellikle özeti büyük ölçüde değiştirir; özetleme şifreleme değildir."
+    ],
+    "Block": [
+      "Blok",
+      "Blok, blokzincir kurallarına göre kayıtları ve üst verileri gruplar. Genellikle önceki bloğa başvurur; ağlar blokların kabul edilme biçiminde farklıdır."
+    ],
+    "Node": [
+      "Ağ düğümü",
+      "Düğüm, bir ağa katılan yazılım veya makinedir. Bazı düğümler kayıtları bağımsız doğrular, diğerleri hafif istemcilere hizmet verir veya veri iletir."
+    ],
+    "Consensus": [
+      "Mutabakat (konsensüs)",
+      "Mutabakat, katılımcıların geçerli kayıt durumu üzerinde anlaşmasını sağlayan kurallar ve mekanizmalardır. Farklı protokoller rakip geçmişleri farklı yollarla çözer."
+    ],
+    "Proof of Work (PoW)": [
+      "İş ispatı (PoW)",
+      "PoW, rakip blok geçmişleri önermeyi maliyetli kılmak için hesaplama işi kullanır. Bitcoin madencileri geçerli hash arar, düğümler sonuçları doğrular."
+    ],
+    "Proof of Stake (PoS)": [
+      "Hisse ispatı (PoS)",
+      "PoS, doğrulayıcıları seçmek veya disipline etmek için taahhüt edilen varlık ve protokol teşvikleri kullanır. Kurallar değişir; dürüst olmayan davranış cezalara yol açabilir."
+    ],
+    "Mining": [
+      "Madencilik",
+      "PoW madenciliği, hesaplama yoluyla geçerli blok üretmek için rekabet etmektir. Ödüller, donanım ve enerji maliyetleri ekonomik sonucu belirler; kâr garanti değildir."
+    ],
+    "Validator": [
+      "Doğrulayıcı",
+      "Doğrulayıcı, mutabakat kurallarına göre blokları kontrol eder veya önerir. Birçok PoS sisteminde varlık kilitlemesi ve erişilebilirlik koşullarını karşılaması gerekir."
+    ],
+    "Transaction ID (TxID)": [
+      "İşlem kimliği (TxID)",
+      "İşlem kimliği ağdaki bir işlemi tanımlar ve gezginde durumunu bulmaya yardım eder. Kimlik tek başına işlemin başarılı olduğunu kanıtlamaz."
+    ],
+    "Confirmation": [
+      "Onay",
+      "Onay, ağ kuralları uyarınca işlemin dahil edilmesini veya ek blokları ifade eder. Daha fazla onay genellikle geri dönüş riskini azaltır ancak kabul politikaları farklıdır."
+    ],
+    "Finality": [
+      "Kesinlik (finality)",
+      "Kesinlik, ağın işlemi ne kadar kesin olarak tamamlanmış saydığını anlatır. Bazı protokoller olasılıksal kesinlik, diğerleri belirli varsayımlar altında açık kesinleştirme sağlar."
+    ]
+  }
+}
