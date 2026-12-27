@@ -1,0 +1,44 @@
+/* Sun Finance Academy: module navigator. All rules scoped to the course detail. */
+#sl-finance-material .sf-course-navigation{--sf-violet:#c6a7ff;--sf-accent:#9461e8;--sf-stroke:#604b864f;--sf-ink:#ede8f8;--sf-muted:#b8aacd;display:grid;gap:14px;min-width:0;margin:16px 0 18px;box-sizing:border-box;color:var(--sf-ink)}
+#sl-finance-material .sf-course-overview{position:relative;display:grid;gap:10px;min-width:0;padding:20px;border:1px solid #a780ec52;border-radius:16px;background:radial-gradient(ellipse at 90% 5%,#39235980,transparent 65%),linear-gradient(155deg,#221a33,#171622 70%);box-shadow:0 12px 26px #0b051733,inset 0 1px 0 #e4d4ff13}
+#sl-finance-material .sf-course-overview-head{display:flex;align-items:center;justify-content:space-between;gap:12px}
+#sl-finance-material .sf-course-title{font-size:clamp(17px,2vw,22px);font-weight:750;letter-spacing:.01em;color:#eadcff;margin:0}
+#sl-finance-material .sf-course-percent{font-variant-numeric:tabular-nums;font-size:clamp(21px,3vw,30px);letter-spacing:-.02em;color:var(--sf-violet);text-shadow:0 0 14px #b87cff66}
+#sl-finance-material .sf-course-meter{display:block;width:100%;height:9px;overflow:hidden;border:0;border-radius:999px;background:#100d1b;accent-color:#b991ff;appearance:none;-webkit-appearance:none}
+#sl-finance-material .sf-course-meter::-webkit-progress-bar{background:#100d1b;border-radius:999px}
+#sl-finance-material .sf-course-meter::-webkit-progress-value{background:linear-gradient(90deg,#8256da,#bc96ff);border-radius:999px}
+#sl-finance-material .sf-course-meter::-moz-progress-bar{background:linear-gradient(90deg,#8256da,#bc96ff);border-radius:999px}
+#sl-finance-material .sf-course-summary,#sl-finance-material .sf-course-status,#sl-finance-material .sf-course-goal{margin:0;font-size:13px;line-height:1.5;color:var(--sf-muted);overflow-wrap:anywhere}
+#sl-finance-material .sf-course-summary{color:#e3d4fa;font-weight:650}
+#sl-finance-material .sf-course-goal{color:#dfcffa}
+#sl-finance-material .sf-course-continue{justify-self:start;background:linear-gradient(115deg,#9e72ef,#7448db)!important;color:#fff!important;border:1px solid #c5a0ff75!important;border-radius:10px!important;min-height:44px;padding:11px 19px!important;font:inherit;font-weight:700;box-shadow:0 5px 18px #8d54ed37;text-align:center;max-width:100%;white-space:normal;cursor:pointer}
+#sl-finance-material .sf-course-continue:disabled{opacity:.58;cursor:default;box-shadow:none}
+#sl-finance-material .sf-course-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;min-width:0}
+#sl-finance-material .sf-course-module{appearance:none;-webkit-appearance:none;display:flex!important;flex-direction:column;align-items:stretch;text-align:start;gap:7px;min-width:0;min-height:116px;width:100%;padding:12px!important;border:1px solid #64518265!important;border-radius:13px!important;background:linear-gradient(145deg,#211c2e,#191723)!important;color:var(--sf-ink)!important;font:inherit;box-shadow:none;cursor:pointer;white-space:normal;overflow-wrap:anywhere;transition:border-color .18s,background .18s,box-shadow .18s}
+#sl-finance-material .sf-course-module:hover{border-color:#b58cf1a8!important;background:linear-gradient(145deg,#2e2442,#1c192a)!important}
+#sl-finance-material .sf-course-module[aria-pressed="true"]{border-color:#b98cff!important;background:radial-gradient(ellipse at top right,#4b2e7485,transparent 70%),#272038!important;box-shadow:0 0 0 1px #b98cff26,0 5px 13px #794ddc21}
+#sl-finance-material .sf-course-module[data-complete="true"]{border-color:#62a88d75!important}
+#sl-finance-material .sf-course-module[data-complete="true"][aria-pressed="true"]{border-color:#b98cff!important}
+#sl-finance-material .sf-course-module-head{display:flex;align-items:center;justify-content:space-between;gap:8px}
+#sl-finance-material .sf-course-module-number{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;width:30px;height:27px;border:1px solid #a585df3d;border-radius:7px;background:#a17cdd14;color:#d6b9ff;font-size:12px;font-weight:700;font-variant-numeric:tabular-nums}
+#sl-finance-material .sf-course-module[aria-pressed="true"] .sf-course-module-number{background:#8f62d9;color:#fff;border-color:#b995fa}
+#sl-finance-material .sf-course-module-check{margin-inline-start:auto;color:#8fe2bc;font-weight:800;font-size:15px}
+#sl-finance-material .sf-course-module-check[hidden]{display:none!important}
+#sl-finance-material .sf-course-module-title{display:block;color:#e8dcfa;font-size:13px;line-height:1.35;font-weight:700;overflow-wrap:anywhere;min-width:0}
+#sl-finance-material .sf-course-module-count{display:block;margin-top:auto;color:#baa9ce;font-size:11px;line-height:1.4;font-variant-numeric:tabular-nums}
+#sl-finance-material .sf-course-module-bar{display:block;height:4px;min-height:4px;background:#100e18;border-radius:99px;overflow:hidden}
+#sl-finance-material .sf-course-module-fill{display:block;width:0;height:100%;background:#a37aeb;border-radius:99px}
+#sl-finance-material .sf-course-module[data-complete="true"] .sf-course-module-fill{background:#73c4a0}
+#sl-finance-material .sf-course-route{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+#sl-finance-material .sf-course-route-button{min-width:0;min-height:44px;border:1px solid #795f9b69!important;background:#211b2f!important;color:#d8bfff!important;border-radius:9px!important;font:inherit;font-size:13px;font-weight:650;white-space:normal;overflow-wrap:anywhere;padding:8px 10px!important;cursor:pointer}
+#sl-finance-material .sf-course-route-button:hover,#sl-finance-material .sf-course-route-button[aria-pressed="true"]{border-color:#b788ffaf!important;background:#37264a!important}
+#sl-finance-material .sf-course-route-button:disabled{opacity:.42;cursor:default}
+#sl-finance-material .sf-course-current{margin:0;padding:10px 0 4px;border-bottom:1px solid #c2a0ff29;color:#d8bbff;font-weight:700;font-size:14px;line-height:1.5;overflow-wrap:anywhere}
+#sl-finance-material .sf-course-lesson-number{display:inline;color:#b38ce9;font-weight:700;font-variant-numeric:tabular-nums}
+#sl-finance-material .sf-course-navigation button:focus-visible{outline:2px solid #d6b5ff;outline-offset:2px}
+@media(max-width:850px){#sl-finance-material .sf-course-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:620px){#sl-finance-material .sf-course-navigation{gap:12px;margin-top:12px}#sl-finance-material .sf-course-overview{padding:15px}#sl-finance-material .sf-course-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}#sl-finance-material .sf-course-module{padding:10px!important;min-height:108px}#sl-finance-material .sf-course-module-title{font-size:12px}#sl-finance-material .sf-course-continue{justify-self:stretch;width:100%}#sl-finance-material .sf-course-route-button{font-size:12px;padding:8px 6px!important}}
+@media(max-width:340px){#sl-finance-material .sf-course-grid{grid-template-columns:1fr}#sl-finance-material .sf-course-module{min-height:100px}#sl-finance-material .sf-course-route{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){#sl-finance-material .sf-course-navigation *{transition:none!important}}
+#sl-finance-material .sf-course-lesson-check{color:#8fe2bc;font-weight:800;margin-inline-start:6px}
+#sl-finance-material .sf-course-lesson-check[hidden]{display:none!important}
