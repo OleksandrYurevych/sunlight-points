@@ -1,0 +1,85 @@
+/* Light of the Sun: shared, non-destructive page refresh. */
+(() => {
+  'use strict';
+  if (window.SLProjectRefresh) return;
+  const d=document,w=window;
+  const app=location.pathname.split('/').filter(Boolean)[0]||'';
+  const key='sl.project.refresh.v1:'+location.pathname+location.search;
+  const id='sl-project-refresh-button';
+  const labels={en:'Refresh',uk:'Оновити',ru:'Обновить',pl:'Odśwież',ro:'Reîmprospătează',de:'Aktualisieren',fr:'Actualiser',es:'Actualizar',it:'Aggiorna',pt:'Atualizar',nl:'Vernieuwen',sv:'Uppdatera',no:'Oppdater',da:'Opdater',fi:'Päivitä',cs:'Obnovit',sk:'Obnoviť',hu:'Frissítés',bg:'Обнови',el:'Ανανέωση',tr:'Yenile',ar:'تحديث',he:'רענון',ka:'განახლება',hy:'Թարմացնել',az:'Yenilə',kk:'Жаңарту',uz:'Yangilash',zh:'刷新',ja:'更新',ko:'새로고침',hi:'रीफ़्रेश',id:'Segarkan',hr:'Osvježi',sr:'Освежи',sl:'Osveži',mk:'Освежи',sq:'Rifresko',lt:'Atnaujinti',lv:'Atsvaidzināt',et:'Värskenda',th:'รีเฟรช',vi:'Làm mới'};
+  const guardText={en:'Refresh paused to keep this activity or unsaved input safe. Finish or save it first.',uk:'Оновлення призупинено, щоб не втратити поточне завдання або незбережені дані. Спочатку завершіть або збережіть їх.',ru:'Обновление приостановлено, чтобы не потерять текущее занятие или несохранённые данные. Сначала завершите или сохраните их.'};
+  const lang=()=>String(w.SunlightLanguage?.get?.()||d.documentElement.lang||'en').toLowerCase().split('-')[0].replace(/^ua$/,'uk').replace(/^nb$/,'no');
+  const selectors={'light-of-the-sun':location.pathname.endsWith('/education.html')?'.language-panel':location.pathname.endsWith('/list.html')?'.toolbar':location.pathname.endsWith('/courses.html')?'main > nav':' .home-project-heading','sunlight-driving':'.gem-toolbar','sunlight-languages':'.header-actions','sunlight-elegance-etiquette':'.topnav > div','charity-for-animals':'.topbar','extreme-sport':'.account-bar','sunlight-culinary':'header .culinary-back-group','sunlight-lifehack':'.lp-toolbar','sunlight':'header .sl-project-home-row','sunlight-holidays':'header','sunlight-writers':'main > nav','sun-pixel':'.account-header','sunlight-certificates':'header'};
+  const safeNavigation={
+    'sunlight-driving':[['#sd-safety-article','#sd-safety-toggle'],['#sd-blog-panel','#sd-blog-toggle'],['#sd-projects-panel','#sd-projects-toggle'],['#home','#sd-education-toggle']],
+    'light-of-the-sun':location.pathname.endsWith('/education.html')?[['#education-tables','#mode-tables'],['#education-teachers','#mode-teachers'],['#education-science','#mode-science']]:[],
+  };
+  const visible=e=>!!(e&&!e.closest('[hidden],.hidden,[inert]')&&e.getClientRects().length&&getComputedStyle(e).visibility!=='hidden');
+  const allowlistedSelector=()=> (safeNavigation[app]||[]).find(([panel,control])=>visible(d.querySelector(panel))&&d.querySelector(control))?.[1]||null;
+  const detailRoot=()=> app==='sunlight-elegance-etiquette'?d.querySelector('#etiquette-modules'):app==='light-of-the-sun'&&location.pathname.endsWith('/education.html')?d.querySelector('main'):null;
+  const details=()=>Array.from(detailRoot()?.querySelectorAll('details')||[]).filter(e=>!e.closest('dialog'));
+  // Record only UI position. Never capture passwords, forms, balances, answers, tokens or account details.
+  const dirty=new Set();
+  d.addEventListener('input',e=>{let t=e.target;if(t instanceof Element&&t.matches('textarea,input:not([type=button]):not([type=submit]):not([type=reset]):not([type=range]):not([type=search]):not([type=hidden])'))dirty.add(t);},true);
+  d.addEventListener('reset',e=>{for(const t of dirty)if(e.target.contains(t))dirty.delete(t);},true);
+  function blocked(){
+    if(d.querySelector('dialog[open]'))return true;
+    if([...dirty].some(t=>t.isConnected&&visible(t)&&(t.type==='checkbox'||t.type==='radio'?t.checked!==t.defaultChecked:t.value!==t.defaultValue&&t.value!=='')))return true;
+    // These applications currently keep the exact exercise/question/game session in JS memory.
+    if(app==='sunlight-driving'&&visible(d.getElementById('lesson')))return true;
+    if(app==='sunlight-languages'&&visible(d.getElementById('back')))return true;
+    if(app==='charity-for-animals'&&visible(d.getElementById('animalQuiz')))return true;
+    if(app==='sun-pixel'&&d.querySelector('canvas')&&visible(d.querySelector('canvas')))return true;
+    if(app==='sunlight-points'&&visible(d.getElementById('back')))return true;
+    return false;
+  }
+  function warn(){
+    let n=d.getElementById('sl-project-refresh-notice');
+    if(!n){n=d.createElement('div');n.id='sl-project-refresh-notice';n.setAttribute('role','status');n.style.cssText='position:fixed;bottom:18px;left:50%;transform:translateX(-50%);z-index:2147483000;max-width:min(90vw,460px);border:1px solid #cfaa56;border-radius:10px;background:#20242d;color:#fff;padding:12px 15px;text-align:center;font:600 14px/1.4 system-ui;box-shadow:0 4px 18px #0008;pointer-events:none';d.body.append(n);}
+    n.textContent=guardText[lang()]||guardText.en;clearTimeout(n._hide);n._hide=setTimeout(()=>n.remove(),5500);
+  }
+  function refresh(){
+    if(blocked()){warn();return false;}
+    try{
+      const list=details(),nav=allowlistedSelector(),state={at:Date.now(),hash:location.hash,x:w.scrollX,y:w.scrollY,nav,detailCount:list.length,open:list.flatMap((e,i)=>e.open?[i]:[])};
+      // Storage unavailable: native route/scroll may not restore; do not discard a known in-memory view.
+      sessionStorage.setItem(key,JSON.stringify(state));
+    }catch(e){warn();return false;}
+    location.reload();return true;
+  }
+  function restore(){
+    let s=null;
+    try{s=JSON.parse(sessionStorage.getItem(key)||'null');sessionStorage.removeItem(key);}catch{}
+    if(!s||!Number.isFinite(s.at)||Date.now()-s.at>120000||s.hash!==location.hash)return;
+    if(s.nav&&(safeNavigation[app]||[]).some(([panel,button])=>button===s.nav&&!visible(d.querySelector(panel)))){
+      // Only explicit, audited read-only navigation handlers. Never click an answer, order, purchase or completion button.
+      d.querySelector(s.nav)?.click();
+    }
+    const list=details();
+    if(list.length===s.detailCount&&Array.isArray(s.open)){
+      const indexes=new Set(s.open.filter(Number.isInteger));
+      list.forEach((e,i)=>{if(e.open!==indexes.has(i))e.open=indexes.has(i);});
+    }
+    if(Number.isFinite(s.x)&&Number.isFinite(s.y)){
+      const position=()=>w.scrollTo({left:s.x,top:s.y,behavior:'instant'});
+      requestAnimationFrame(position);setTimeout(position,180);
+    }
+  }
+  function mount(){
+    if(!d.body||d.getElementById(id))return;
+    // Finance has its own refresh controls and URL based sections. Do not duplicate or override them.
+    if(d.querySelector('#sp-page-refresh,#sf-page-refresh')||(app==='sunlight-points'&&/^\/sunlight-points\/(?:index\.html)?$/.test(location.pathname)))return;
+    const parent=d.querySelector(selectors[app]||'header')||d.querySelector('.lp-toolbar,main > nav,main > header,header')||d.querySelector('main');
+    if(!parent)return;
+    let b=d.createElement('button');b.id=id;b.type='button';b.className='sl-project-refresh';b.style.cssText='display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;gap:5px;max-width:100%;min-width:42px;min-height:42px;padding:6px 10px;border:1px solid #c5a24e;border-radius:8px;color:inherit;background:transparent;font:600 13px/1.2 system-ui;cursor:pointer;white-space:nowrap;vertical-align:middle';
+    const icon=d.createElement('span');icon.textContent='↻';icon.setAttribute('aria-hidden','true');icon.style.fontSize='21px';b.append(icon);
+    const label=d.createElement('span');b.append(label);
+    const sync=()=>{let t=labels[lang()]||labels.en;label.textContent=t;b.title=t;b.setAttribute('aria-label',t)};
+    sync();new MutationObserver(sync).observe(d.documentElement,{attributes:true,attributeFilter:['lang']});
+    d.addEventListener('change',()=>setTimeout(sync,0));b.addEventListener('click',refresh);
+    parent.append(b);
+  }
+  w.SLProjectRefresh={refresh,mount,version:1};
+  const boot=()=>{mount();restore();setTimeout(mount,500);};
+  if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',boot,{once:true});else boot();
+})();
