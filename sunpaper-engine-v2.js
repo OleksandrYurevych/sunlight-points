@@ -177,7 +177,7 @@ function create(saved,config={}){
   const total=s.cash+carry+parts.reduce((n,x)=>n+x.p.margin+x.raw,0);
   s.cash=round(Math.max(0,total));
   const shortfall=Math.max(0,-total),losses=parts.reduce((n,x)=>n+Math.max(0,-x.raw),0);
-  for(const x of parts){const adjust=losses?shortfall*Math.max(0,-x.raw)/losses:0;removePart(x.p,x.p.qty);history(x.p,x.exit,x.raw+adjust,x.fee,reason,time,1,{source:'simulated-mark',slippage:null,shortfallWrittenOff:round(adjust)});}
+  for(const x of parts){const adjust=losses?shortfall*Math.max(0,-x.raw)/losses:shortfall/parts.length;removePart(x.p,x.p.qty);history(x.p,x.exit,x.raw+adjust,x.fee,reason,time,1,{source:'simulated-mark',slippage:null,shortfallWrittenOff:round(adjust)});}
   return true;
  }
  function closePart(whole,qty,exit,reason,time,execution){
@@ -229,13 +229,13 @@ function create(saved,config={}){
    if(p.marginMode==='isolated'){amount=Math.max(-p.margin,requested);p.margin=Math.max(0,p.margin+amount);}
    else if(requested>=0)s.cash=round(s.cash+requested);
    else{
-    const debit=-requested;let left=debit;const taken=Math.min(left,s.cash);s.cash=round(s.cash-taken);left-=taken;
+    const a=crossAccount(),debit=a.complete?Math.min(-requested,Math.max(0,a.equity)):-requested;let left=debit;const taken=Math.min(left,s.cash);s.cash=round(s.cash-taken);left-=taken;
     for(const cp of s.positions.filter(x=>x.marginMode==='cross')){const use=Math.min(left,cp.margin);cp.margin-=use;left-=use;if(left<=EPS)break;}
-    amount=requested;
+    amount=-debit;
     if(left>EPS&&crossAccount().complete)settleCross('cross-funding',time,{},-left);else if(left>EPS)amount=-(debit-left);
    }
    p.funding=(p.funding||0)+amount;s.funding=round(s.funding+amount);s.realized=round(s.realized+amount);
-   s.fundingHistory.unshift({id:p.id,symbol:p.symbol,marginMode:p.marginMode,side:p.side,amount:round(amount),rate:m.funding_rate,time,bucket,mark:m.mark_price,skipped:Math.max(0,bucket-last-1),simulated:true});s.fundingHistory=s.fundingHistory.slice(0,200);
+   s.fundingHistory.unshift({id:p.id,symbol:p.symbol,marginMode:p.marginMode,side:p.side,amount:round(amount),requested:round(requested),rate:m.funding_rate,time,bucket,mark:m.mark_price,skipped:Math.max(0,bucket-last-1),simulated:true});s.fundingHistory=s.fundingHistory.slice(0,200);
   }return changed;
  }
  function enforceRisk(time){
@@ -263,6 +263,8 @@ function create(saved,config={}){
   const next={side:p.side==='long'?'short':'long',type:'market',lev:p.lev,margin:p.margin,tp:null,sl:null,symbol:p.symbol,marginMode:p.marginMode};
   const possible=walk(m,p.side==='long'?'sell':'buy',p.qty,null,Infinity,false);
   if(possible.qty<p.qty-EPS)throw Error('liquidity');
+  if(!valid(next.margin)||next.margin<1)throw Error('balance');
+  if(!m.legacy){const b=bookFor(m),available=(p.side==='long'?b.bids:b.asks).reduce((n,x)=>n+x.qty,0);if(available<=p.qty+EPS)throw Error('liquidity');}
   const net=positionNet(p,possible.avgPrice);const after=s.cash+(p.marginMode==='isolated'?Math.max(0,p.margin+net):p.margin+net);
   if(next.margin*(1+next.lev*FEE)>after+EPS)throw Error('balance');
   close(id,quote,'reverse',time);return submit(next,quote,time);
@@ -280,6 +282,7 @@ function create(saved,config={}){
   const positionList=[...s.positions],isMap=q&&typeof q==='object'&&!('price'in q)&&!('symbol'in q),quotes=new Map();
   if(!positionList.length)return {closed:0,failures:[]};
   for(const p of positionList){if(quotes.has(p.symbol))continue;const quote=isMap?q[p.symbol]:q;const m=normalize(quote,p.symbol),old=s.marks[m.symbol];if(old&&finite(old.updated_at)&&finite(m.updated_at)&&m.updated_at<old.updated_at)throw Error('stale');quotes.set(p.symbol,quote);}
+  for(const [symbol,quote] of quotes)rememberMark(normalize(quote,symbol));
   for(const p of positionList){
    if(!s.positions.includes(p))continue;
    try{const original=p.qty;close(p.id,quotes.get(p.symbol),'manual',time);const left=s.positions.find(x=>x.id===p.id)?.qty??0;if(left>EPS)failures.push({id:p.id,symbol:p.symbol,reason:'partial',remainingQty:left});closed+=original-left;}catch(e){failures.push({id:p.id,symbol:p.symbol,reason:e.message});}
