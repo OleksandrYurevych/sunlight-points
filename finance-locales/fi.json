@@ -1,0 +1,1510 @@
+{
+  "version": 1,
+  "locale": "fi",
+  "entries": {
+    "Budget": [
+      "Budjetti",
+      "Budjetti suunnittelee tietyn ajanjakson tulot ja menot. Jos tulot ovat 1 000 ja menot 800, jäljelle jää 200 kohdennettavaksi."
+    ],
+    "Savings": [
+      "Säästöt",
+      "Säästöt ovat tulevia tarpeita varten varattuja resursseja. Kun säästetään 50 kuukaudessa 12 kuukauden ajan, kertyy 600 ennen korkoja."
+    ],
+    "Inflation": [
+      "Inflaatio",
+      "Inflaatio on yleisen hintatason jatkuva nousu, joka vähentää ostovoimaa. Jos ostoskori maksaa ensin 100 ja myöhemmin 110, sen hinta nousi 10 %."
+    ],
+    "Liquidity": [
+      "Likviditeetti",
+      "Likviditeetti tarkoittaa kykyä käydä kauppaa nopeasti ilman suurta hintavaikutusta. Markkinat, joilla on useita ostajia lähellä nykyhintaa, ovat likvidimmät kuin markkinat, joilla on vain yksi kaukainen ostotarjous."
+    ],
+    "Interest": [
+      "Korko",
+      "Korko on lainan kustannus tai korvaus pääoman lainaamisesta. Jos yksinkertainen vuosikorko on 5 %, 1 000 tuottaa tai maksaa 50 vuodessa ennen kuluja."
+    ],
+    "Diversification": [
+      "Hajauttaminen",
+      "Hajauttaminen jakaa altistusta eri riskilähteille. Kolme tapahtumiin eri tavalla reagoivaa omaisuuserää voi vähentää keskittymäriskiä, mutta ei poistaa tappioita."
+    ],
+    "Risk": [
+      "Riski",
+      "Riski on lopputuloksen epävarmuutta, esimerkiksi tappiota, pääsyn viivästymistä tai epäonnistumista. Omaisuuserällä, jonka arvo voi pudota 20 %, on laskuriski, vaikka se voisi myös nousta."
+    ],
+    "Cash flow": [
+      "Kassavirta",
+      "Kassavirta mittaa todellisia saatuja ja maksettuja rahamääriä. Yrityksen saadessa tällä viikolla 300 ja maksaessa 400 nettokassavirta on −100, vaikka se olisi kirjannut voittoa."
+    ],
+    "Asset": [
+      "Omaisuuserä",
+      "Omaisuuserä on omistettu tai hallittu resurssi, joka voi tuottaa taloudellista hyötyä. Käteinen, laitteet tai saaminen voivat olla omaisuuseriä; niiden arvot voivat muuttua."
+    ],
+    "Liability": [
+      "Velka (velvoite)",
+      "Velka on jo olemassa oleva velvoite luovuttaa resursseja. Lainasaldo 500 on velka, vaikka takaisinmaksu erääntyisi ensi vuonna."
+    ],
+    "Order": [
+      "Toimeksianto",
+      "Toimeksianto antaa markkinoille ohjeen ostaa tai myydä määrätyillä ehdoilla. Tarjoamalla 100 yksikköä toisen omaisuuserän 50 yksikköä vastaan syntyy toimeksianto, ei välttämättä toteutunut kauppa."
+    ],
+    "Limit order": [
+      "Rajahintainen toimeksianto",
+      "Ostoraja asettaa enimmäishinnan ja myyntiraja vähimmäishinnan. Ostoraja 10 sallii hinnan 10 tai alle, mutta voi jäädä toteutumatta. SunPoint Centerin automaattinen täsmäytys perustuu täsmälleen samaan hintaan ja määrään."
+    ],
+    "Order book": [
+      "Toimeksiantokirja",
+      "Toimeksiantokirja näyttää avoimet osto- ja myyntitarjoukset eri hinnoilla ja määrillä. 10 yksikön tarjous hintaan 5 ei todista, että kauppa hintaan 5 on jo tehty."
+    ],
+    "Trading pair": [
+      "Kaupankäyntipari",
+      "Pari ilmaisee yhden omaisuuserän hinnan toisessa. Kun A/B = 2, yksi A maksaa kaksi B:tä. SP ja MV ovat esimerkkejä projektin virtuaaliomaisuudesta."
+    ],
+    "Trading volume": [
+      "Kaupankäyntivolyymi",
+      "Volyymi mittaa ajanjakson toteutuneita kauppoja yksikköinä tai noteerattuna arvona. 10 ja 15 yksikön kaupat tuottavat 25 yksikön volyymin; avoimia toimeksiantoja ei lasketa mukaan."
+    ],
+    "Candlestick": [
+      "Kynttiläkaavio",
+      "Kynttilä tiivistää ajanjakson avaus-, ylin-, alin- ja päätöshinnan. Kun O=10, H=14, L=9 ja C=12, runko ulottuu 10–12:een ja sydänlangat 9:ään ja 14:ään."
+    ],
+    "Spread": [
+      "Osto- ja myyntihinnan erotus (spread)",
+      "Spread on parhaan myynti- ja ostotarjouksen välinen erotus. Jos ostajat tarjoavat 98 ja myyjät pyytävät 100, spread on 2; se on epäsuora kaupankäyntikustannus, ei palkkio."
+    ],
+    "Reserved assets": [
+      "Varatut omaisuuserät",
+      "Avoimeen toimeksiantoon varattua omaisuutta ei voi käyttää uudelleen. Jos 100:n saldosta on varattu 30, vain 70 on käytettävissä toteutukseen tai vapautukseen asti."
+    ],
+    "Volatility": [
+      "Volatiliteetti",
+      "Volatiliteetti kuvaa hintamuutosten suuruutta, ei suuntaa. Hinta, joka nousee 100:sta 120:een ja laskee sitten 90:een, vaihtelee enemmän kuin lähellä 100:aa pysyvä hinta."
+    ],
+    "Commission": [
+      "Välityspalkkio",
+      "Välityspalkkio on palvelusta tai kaupasta nimenomaisesti perittävä maksu. Jos palkkio on 2 % sadasta, se on 2; todelliset maksut riippuvat säännöistä."
+    ],
+    "Income": [
+      "Tulot",
+      "Tulot ovat ajanjaksolla ansaittua arvoa. Palkka 800 ja freelance-työstä 100 antavat tuloksi 900 ennen vähennyksiä."
+    ],
+    "Expense": [
+      "Meno",
+      "Meno on tarpeen täyttämisestä tai yrityksen toiminnasta aiheutuva kustannus. Vuokra 300 ja ruoka 200 ovat yhteensä 500 menoja."
+    ],
+    "Profit": [
+      "Voitto",
+      "Voitto on ajanjakson tuotto vähennettynä sovellettavilla kuluilla. Tuotto 500 miinus kustannukset 350 antaa 150 voittoa ennen mahdollisia huomioimattomia veroja."
+    ],
+    "Loss": [
+      "Tappio",
+      "Tappio syntyy, kun kustannukset ylittävät tulot tai omaisuuserä myydään hankintamenonsa alle. Ostaminen hintaan 100 ja myyminen hintaan 80 tuottaa 20 tappiota ennen kuluja."
+    ],
+    "Net worth": [
+      "Nettovarallisuus",
+      "Nettovarallisuus on varat vähennettynä veloilla. Varat 5 000 ja velat 2 000 jättävät 3 000 nettovarallisuutta."
+    ],
+    "Principal": [
+      "Pääoma",
+      "Pääoma on alkuperäinen tai jäljellä oleva määrä ennen korkoa. Lainassa 1 000, jossa korkoa on 50, alkuperäinen pääoma on 1 000."
+    ],
+    "Compound interest": [
+      "Korkoa korolle",
+      "Korkoa korolle -ilmiössä tuotot kohdistuvat sekä pääomaan että kertyneisiin tuottoihin. Vakiolla 10 %:n vuosituotolla 100 muuttuu 110:ksi ja sitten 121:ksi kahdessa vuodessa ilman kuluja."
+    ],
+    "Purchasing power": [
+      "Ostovoima",
+      "Ostovoima kertoo, mitä rahamäärällä voi ostaa. Jos leivän hinta nousee 2:sta 2,5:een, samalla 10:llä saa neljä leipää viiden sijasta."
+    ],
+    "Deflation": [
+      "Deflaatio",
+      "Deflaatio on yleisen hintatason jatkuva lasku. Laaja 2 %:n hintojen lasku eroaa yhden tuotteen alennuksesta; velkataakka voi kasvaa reaalisesti."
+    ],
+    "Emergency fund": [
+      "Hätävara",
+      "Hätävara tarkoittaa helposti käytettäviä säästöjä yllättäviin kuluihin tai tulonmenetykseen. Äkillinen 300:n korjauslasku osoittaa likviditeetin tärkeyden."
+    ],
+    "Debt": [
+      "Velka",
+      "Velka on toiselle osapuolelle sovituin ehdoin palautettavaa lainattua arvoa. 1 000:n laina, joka maksetaan takaisin viidellä 220:n erällä, maksaa 100 pääoman yli."
+    ],
+    "Collateral": [
+      "Vakuus",
+      "Vakuus turvaa velvoitteen ja voidaan sopimuksen nojalla ottaa tai myydä, jos takaisinmaksu epäonnistuu. 200:n arvoisella omaisuudella vakuutettu laina voi vaarantaa omaisuuden."
+    ],
+    "Exchange rate": [
+      "Valuuttakurssi",
+      "Valuuttakurssi ilmaisee yhden valuutan hinnan toisessa. Kurssilla 2 B:tä yhtä A:ta kohti 10 A:ta muuttuu 20 B:ksi ennen spreadia ja maksuja."
+    ],
+    "Real return": [
+      "Reaalituotto",
+      "Reaalituotto oikaisee nimellistuoton inflaatiolla. 10 % nimellistuotto ja 5 % inflaatio tarkoittavat noin 4,76 % reaalituottoa: 1,10/1,05−1."
+    ],
+    "ROI": [
+      "Sijoitetun pääoman tuotto (ROI)",
+      "ROI vertaa nettovoittoa alkuperäiseen kustannukseen. Kustannus 100 ja nettotulot 120 antavat 20 % ROI:n; se ei yksin ota aikaa huomioon."
+    ],
+    "Portfolio": [
+      "Salkku",
+      "Salkku on hallussa olevien omaisuuserien kokoelma. Jos omistukset 60 ja 40 ovat yhteensä 100, alkuperäiset painot ovat 60 % ja 40 %."
+    ],
+    "Drawdown": [
+      "Huipusta lasku (drawdown)",
+      "Drawdown mittaa laskua aiemmasta huipusta. Salkun putoaminen 1 000:sta 750:een on 25 %:n lasku; paluu 1 000:een vaatii sitten 33,3 % kasvua."
+    ],
+    "Position size": [
+      "Position koko",
+      "Position koko on kaupassa altistuva määrä. Kun ostetaan 100 yksikköä hintaan 2, nimellinen altistus on 200; se eroaa mahdollisesta tappiosta."
+    ],
+    "Risk/reward ratio": [
+      "Riski-tuottosuhde",
+      "Suhde vertaa suunniteltua tappiota mahdolliseen voittoon. 10:n riskeeraaminen 20:n mahdolliseksi voitoksi on 1:2; se ei kerro onnistumisen todennäköisyydestä."
+    ],
+    "Bid": [
+      "Ostotarjous (bid)",
+      "Ostotarjous on ostajan tarjoama hinta. Aktiiviset tarjoukset 9 ja 10 tekevät 10:stä parhaan ostotarjouksen."
+    ],
+    "Ask": [
+      "Myyntitarjous (ask)",
+      "Myyntitarjous on myyjän pyytämä hinta. Aktiiviset tarjoukset 11 ja 12 tekevät 11:stä parhaan myyntihinnan."
+    ],
+    "Market order": [
+      "Markkinahintainen toimeksianto",
+      "Markkinatoimeksianto tavoittelee välitöntä toteutusta saatavilla olevia toimeksiantoja vastaan, ei taattua hintaa. Suuri toimeksianto voi toteutua usealla hinnalla."
+    ],
+    "Stop order": [
+      "Stop-toimeksianto",
+      "Stop-toimeksianto aktivoituu, kun laukaisuhinta saavutetaan kaupankäyntipaikan sääntöjen mukaan. Hintaan 90 asetettu markkinastop voi toteutua alle 90:n nopeassa laskussa."
+    ],
+    "Stop-limit order": [
+      "Stop-limit-toimeksianto",
+      "Laukaisu vapauttaa rajahintaisen toimeksiannon markkinatoimeksiannon sijaan. Myyntistop 90 ja raja 88 voivat jäädä toteutumatta, jos hinta hyppää 85:een."
+    ],
+    "Fill": [
+      "Toteutunut toimeksiannon osa",
+      "Toteutunut osa on toimeksiannon käyty kauppa. Jos 100 yksiköstä vaihdetaan 30, toimeksianto on toteutunut osittain 30:n osalta ja 70 jää jäljelle, jos osittainen toteutus on tuettu."
+    ],
+    "Maker": [
+      "Likviditeetin lisääjä (maker)",
+      "Maker lisää odottavan toimeksiannon toimeksiantokirjaan. Paras myyntihinta alittava rajahintainen ostotoimeksianto usein lisää likviditeettiä sen sijaan, että toteutuisi heti."
+    ],
+    "Taker": [
+      "Likviditeetin ottaja (taker)",
+      "Taker toteuttaa kaupan olemassa olevaa toimeksiantoa vastaan ja käyttää saatavilla olevaa likviditeettiä. Markkinaosto olemassa olevaa myyntitoimeksiantoa vastaan on tyypillinen esimerkki."
+    ],
+    "Slippage": [
+      "Hintaliukuma (slippage)",
+      "Liukuma on odotetun ja todellisen toteutushinnan ero. Jos odottaa hintaa 10 mutta maksaa 10,2, epäedullinen liukuma on 0,2 yksiköltä."
+    ],
+    "Market depth": [
+      "Markkinoiden syvyys",
+      "Syvyys on eri hintatasoilla tarjolla oleva määrä. Jos vain 5 yksikköä on tarjolla hintaan 10 ja 20 yksikköä hintaan 11, 10 yksikön osto voi ulottua toiselle tasolle."
+    ],
+    "Spot market": [
+      "Spot-markkinat",
+      "Spot-markkinoilla käydään kauppaa omaisuudella kaupankäyntipaikan tavanomaisten selvityssääntöjen mukaisesti. Coinin ostaminen spot-markkinoilta eroaa sen hintaa seuraavan sopimuksen ostamisesta."
+    ],
+    "Futures": [
+      "Futuurisopimus",
+      "Futuuri määrittelee altistuksen omaisuuserälle tulevaa selvitystä varten vakioehdoin. Se voi nousta tai laskea arvossa ilman kohde-etuuden omistamista."
+    ],
+    "Perpetual contract": [
+      "Eräpäivätön futuuri",
+      "Eräpäivättömällä johdannaisella ei yleensä ole kiinteää eräpäivää. Rahoitusmaksut ja marginaalisäännöt vaikuttavat kustannuksiin, ja positioita voidaan pakkosulkea."
+    ],
+    "Leverage": [
+      "Vipu",
+      "Vipu suurentaa altistusta suhteessa pääomaan. Kun vakuus on 100 ja vipu 5×, altistus on 500; 10 % epäedullinen liike vastaa 50:tä ennen muita kuluja."
+    ],
+    "Margin": [
+      "Marginaali (vakuusvaatimus)",
+      "Marginaali on vipualtistuksen tueksi vaadittu vakuus. Alku- ja ylläpitomarginaalit eroavat; alitus voi laukaista pakkosulkemisen."
+    ],
+    "Liquidation": [
+      "Pakkolikvidointi",
+      "Likvidointi on pakotettu position pienentäminen tai sulkeminen vakuussääntöjen mukaan. Vipupositio voidaan sulkea ennen omistajan päätöstä poistua; kulut ja hintahypyt voivat pahentaa tappioita."
+    ],
+    "Long position": [
+      "Pitkä positio",
+      "Pitkä positio yleensä hyötyy omaisuuserän hinnan noususta ja kärsii laskusta. Ostaminen 10:llä ja myyminen 12:lla antaa 2 yksiköltä ennen kuluja."
+    ],
+    "Short position": [
+      "Lyhyt positio",
+      "Lyhyt positio yleensä hyötyy hinnan laskusta ja kärsii noususta. Lainatun omaisuuden myynti 10:llä ja takaisinosto 8:lla antaa 2 ennen kuluja; tappiot voivat olla suuria."
+    ],
+    "Funding rate": [
+      "Rahoituskorko",
+      "Rahoitus on monilla eräpäivättömien johdannaisten markkinoilla osapuolten välinen määräaikainen maksu. Sen etumerkki ja laskenta määräävät maksajan; se voi muuttua jatkuvasti."
+    ],
+    "OHLC": [
+      "OHLC",
+      "OHLC tarkoittaa avaus-, ylintä, alinta ja päätöshintaa. Arvot 10, 13, 8, 11 tiivistävät ajanjakson, mutta eivät paljasta hintojen järjestystä sen aikana."
+    ],
+    "Timeframe": [
+      "Aikaväli",
+      "Aikaväli on kaavion palkin kuvaama jakso. Neljä 15 minuutin palkkia kattaa tunnin, mutta yksittäinen tuntikynttilä piilottaa sisäisen vaihtelun."
+    ],
+    "Trend": [
+      "Trendi",
+      "Trendi on hintojen pysyvä suunta tarkastelujaksolla. Korkeammat huiput ja pohjat voivat kuvata nousutrendiä, mutta eivät takaa jatkumista."
+    ],
+    "Support": [
+      "Tukitaso",
+      "Tukitaso on alue, jolla ostot ovat aiemmin hidastaneet laskua. Useat palautumiset lähellä 90:tä voivat osoittaa tuen, mutta taso voi rikkoutua."
+    ],
+    "Resistance": [
+      "Vastustaso",
+      "Vastustaso on alue, jolla myynnit ovat aiemmin hidastaneet nousua. Kääntymiset 110:n lähellä voivat osoittaa vastusta ennustamatta tulevia hintoja."
+    ],
+    "Moving average (MA)": [
+      "Liukuva keskiarvo (MA)",
+      "Yksinkertainen liukuva keskiarvo tasoittaa kiinteän määrän viimeaikaisia havaintoja. Hintojen 10, 12 ja 14 kolmen jakson keskiarvo on 12; se seuraa hintaa viiveellä."
+    ],
+    "EMA": [
+      "Eksponentiaalinen liukuva keskiarvo (EMA)",
+      "EMA painottaa viimeaikaisia hintoja enemmän kuin vanhempia. Se reagoi samanpituista yksinkertaista keskiarvoa nopeammin, mutta voi silti antaa harhaanjohtavia signaaleja."
+    ],
+    "RSI": [
+      "Suhteellinen vahvuusindeksi (RSI)",
+      "RSI on momentumoskillaattori, joka vertaa viimeaikaisia nousuja ja laskuja asteikolla 0–100. Yli 70:n arvo voi osoittaa voimakkaita viimeaikaisia nousuja, ei automaattista myyntisignaalia."
+    ],
+    "MACD": [
+      "MACD",
+      "MACD yleensä vähentää nopeasta EMA:sta hitaamman EMA:n ja vertaa tulosta signaaliviivaan. Se kuvaa trendin momentumia; viivojen risteykset eivät ole varmoja ennusteita."
+    ],
+    "Bull market": [
+      "Härkämarkkinat",
+      "Härkämarkkinat ovat laajasti nousevat markkinat pitkähkön ajan. Yksi positiivinen päivä ei riitä niiden toteamiseen."
+    ],
+    "Bear market": [
+      "Karhumarkkinat",
+      "Karhumarkkinat ovat pitkäkestoinen laaja lasku. Tilapäisesti voidaan nähdä nousuja ilman, että pidempi lasku päättyy."
+    ],
+    "Consolidation": [
+      "Konsolidaatio",
+      "Konsolidaatio kuvaa suhteellisen kapeaa hintavaihtelua trendien jälkeen tai niiden välissä. 95:n ja 105:n välillä vaihtelevat hinnat voivat kuvata vaihteluväliä."
+    ],
+    "ATH / ATL": [
+      "Kaikkien aikojen ylin/alin (ATH / ATL)",
+      "ATH ja ATL ovat määrätyssä historiassa kirjatut korkein ja matalin hinta. Ne riippuvat kaupankäyntipaikasta ja aineiston kattavuudesta ja voidaan ylittää."
+    ],
+    "Blockchain": [
+      "Lohkoketju",
+      "Lohkoketju säilyttää järjestettyjä tietueita linkitetyissä lohkoissa, jotka varmennetaan verkon sääntöjen mukaan. Vanhan tietueen muuttaminen vaatii yleensä verkon turvaoletusten voittamisen; muuttumattomuus ei ole maagista."
+    ],
+    "Cryptocurrency": [
+      "Kryptovaluutta",
+      "Kryptovaluutta on digitaalinen omaisuuserä, jonka siirrot käyttävät kryptografista valtuutusta ja verkon tilikirjaa. Markkina-arvo voi vaihdella eikä se ole sama kuin pankkitalletus."
+    ],
+    "Bitcoin (BTC)": [
+      "Bitcoin (BTC)",
+      "Bitcoin on vertaisverkko, johon kuuluu natiivi BTC-vara ja joka käyttää työntodistetta. Tapahtumat kirjataan lohkoketjuun; omistus ja hinta ovat erillisiä kysymyksiä."
+    ],
+    "Ethereum (ETH)": [
+      "Ethereum (ETH)",
+      "Ethereum on ohjelmoitava lohkoketju, joka käyttää ETH:ta verkkomaksuihin ja panostodisteen turvallisuuteen. Sovellukset voivat suorittaa älysopimuksia pelkkien saldosiirtojen sijaan."
+    ],
+    "Coin": [
+      "Natiivikolikko (coin)",
+      "Coin on yleensä lohkoketjun oma natiivi vara, esimerkiksi BTC Bitcoinissa tai ETH Ethereumissa. Natiivikolikoilla voidaan maksaa verkkomaksuja."
+    ],
+    "Token": [
+      "Token",
+      "Lohkoketjutoken edustaa tavallisesti oikeuksia tai saldoja, joita sopimus tai protokolla hallinnoi olemassa olevassa verkossa. Sillä ei tarvitse olla omaa lohkoketjua tai markkina-arvoa."
+    ],
+    "Altcoin": [
+      "Altcoin",
+      "Altcoin on epävirallinen nimitys muille kryptovaluutoille kuin Bitcoinille ja sen käyttö vaihtelee. Nimitys ei yksin kerro laadusta tai riskistä."
+    ],
+    "Stablecoin": [
+      "Vakaavaluutta (stablecoin)",
+      "Stablecoin pyrkii seuraamaan viitearvoa, usein fiat-valuuttaa. Varannot, vakuudet tai algoritmit voivat tukea kiinnitystä, mutta token voi silti menettää sen."
+    ],
+    "Depeg": [
+      "Ankkurihinnasta irtoaminen (depeg)",
+      "Depeg tapahtuu, kun omaisuuserä poikkeaa tavoitehinnastaan. Dollariin sidottu token, jolla käydään kauppaa 0,85 dollarilla, kuvaa 15 %:n poikkeamaa tavoitteen alapuolelle."
+    ],
+    "Tokenomics": [
+      "Tokenien talousmalli (tokenomics)",
+      "Tokenomics kuvaa tokenjärjestelmän tarjontaa, jakautumista, vapautusaikatauluja ja taloudellisia kannustimia. Suuri tuleva vapautus voi lisätä kiertävää tarjontaa takaamatta hinnan laskua."
+    ],
+    "Market capitalization": [
+      "Markkina-arvo",
+      "Markkina-arvo on yleensä kiertävä tarjonta kerrottuna nykyhinnalla. Miljoona yksikköä hintaan 2 antaa 2 miljoonaa; se ei ole sijoitettua tai nostettavissa olevaa käteistä."
+    ],
+    "Circulating supply": [
+      "Kiertävä tarjonta",
+      "Kiertävä tarjonta arvioi yleisön saatavilla olevat yksiköt tiedontarjoajan menetelmän mukaisesti. Jos 1 000 tokenia on olemassa mutta lukitut 400 jätetään pois, kiertävä tarjonta voi olla 600."
+    ],
+    "Maximum supply": [
+      "Enimmäistarjonta",
+      "Enimmäistarjonta on protokollan sääntöjen mukainen liikkeeseenlaskun yläraja, jos sellainen on. 1 000:n raja ei tarkoita, että kaikki 1 000 olisi jo laskettu liikkeeseen."
+    ],
+    "FDV": [
+      "Täysin laimennettu arvo (FDV)",
+      "FDV arvioi arvostusta laajemmalla tarjontamittarilla, usein enimmäistarjonnalla, kerrottuna nykyhinnalla. 1 000:n raja hintaan 2 antaa 2 000 tiedontarjoajan määritelmän mukaan."
+    ],
+    "Minting": [
+      "Tokenien luonti (minting)",
+      "Minting luo uusia yksiköitä tokenin tai protokollan sääntöjen mukaisesti. 100 uuden tokenin liikkeeseenlasku kasvattaa kokonaistarjontaa 100:lla, elleivät muut muutokset kompensoi sitä."
+    ],
+    "Token burn": [
+      "Tokenien polttaminen",
+      "Poltto poistaa tokeneita käytettävissä olevasta tarjonnasta protokollan sääntöjen mukaan. 100:n polttaminen 1 000:sta jättää 900 käytettäväksi, jos mikään muu ei muutu; hinnan ei tarvitse nousta."
+    ],
+    "Vesting": [
+      "Asteittainen vapautuminen (vesting)",
+      "Vesting tekee jaetuista tokeneista käytettäviä ehtojen tai aikataulun mukaisesti. 120 tokenin vapauttaminen tasaisesti 12 kuukaudessa antaa 10 kuukaudessa."
+    ],
+    "Halving": [
+      "Puolittuminen (halving)",
+      "Puolittuminen leikkaa protokollan määrittämän liikkeeseenlaskupalkkion puoleen. Palkkion lasku 6:sta 3:een pienentää tätä liikkeeseenlaskun osaa, ei olemassa olevia saldoja."
+    ],
+    "Hash": [
+      "Tiiviste (hash)",
+      "Hash on kiinteän pituinen tiiviste, joka lasketaan tiedosta tiivistefunktiolla. Pieni syötteen muutos muuttaa tavallisesti tiivistettä paljon; tiivistäminen ei ole salausta."
+    ],
+    "Block": [
+      "Lohko",
+      "Lohko ryhmittelee tietueita ja metatietoja lohkoketjun sääntöjen mukaisesti. Se viittaa yleensä edelliseen lohkoon; verkot eroavat lohkojen hyväksymisessä."
+    ],
+    "Node": [
+      "Solmu",
+      "Solmu on verkkoon osallistuva ohjelmisto tai laite. Jotkut solmut varmentavat tietueita itsenäisesti, toiset palvelevat kevyitä asiakkaita tai välittävät tietoa."
+    ],
+    "Consensus": [
+      "Konsensus",
+      "Konsensus käsittää säännöt ja mekanismit, joilla osallistujat sopivat tilikirjan pätevästä tilasta. Eri protokollat ratkaisevat kilpailevat historiat eri tavoin."
+    ],
+    "Proof of Work (PoW)": [
+      "Työntodiste (PoW)",
+      "PoW käyttää laskennallista työtä tehdäkseen kilpailevien lohkohistorioiden ehdottamisesta kallista. Bitcoin-louhijat etsivät päteviä tiivisteitä ja solmut varmentavat tulokset."
+    ],
+    "Proof of Stake (PoS)": [
+      "Panostodiste (PoS)",
+      "PoS käyttää sidottuja panoksia ja protokollakannustimia validaattorien valintaan tai kurinpitoon. Säännöt vaihtelevat ja epärehellinen toiminta voi johtaa seuraamuksiin."
+    ],
+    "Mining": [
+      "Louhinta",
+      "PoW-louhinnassa kilpaillaan pätevien lohkojen tuottamisesta laskennalla. Palkkiot, laitteisto- ja energiakustannukset määräävät taloudellisen tuloksen; voittoa ei taata."
+    ],
+    "Validator": [
+      "Validaattori",
+      "Validaattori osallistuu lohkojen tarkastamiseen tai ehdottamiseen konsensussääntöjen mukaisesti. Monissa PoS-järjestelmissä sen on panostettava varoja ja täytettävä saatavuusvaatimukset."
+    ],
+    "Transaction ID (TxID)": [
+      "Tapahtumatunniste (TxID)",
+      "TxID yksilöi verkkotapahtuman ja auttaa löytämään sen tilan lohkoketjuselaimessa. Tunniste yksin ei todista suorituksen onnistumista."
+    ],
+    "Confirmation": [
+      "Vahvistus",
+      "Vahvistus osoittaa tapahtuman sisällyttämisen tai lisälohkoja verkon sääntöjen mukaan. Useammat vahvistukset usein pienentävät peruutusriskiä, mutta hyväksymiskäytännöt eroavat."
+    ],
+    "Finality": [
+      "Lopullisuus",
+      "Lopullisuus kuvaa, kuinka varmasti verkko pitää tapahtumaa selvitettynä. Jotkut protokollat tarjoavat todennäköisyyteen perustuvaa lopullisuutta, toiset nimenomaista lopullistamista oletusten puitteissa."
+    ],
+    "Mempool": [
+      "Tapahtumamuistipooli (mempool)",
+      "Mempool on solmun kokoelma odottavia tapahtumia, jotka odottavat lohkoon sisällyttämistä. Solmuilla voi olla erilaiset odottavien tapahtumien joukot, eikä sisällyttämistä taata."
+    ],
+    "Gas": [
+      "Gas",
+      "Gas mittaa laskentaresurssien käyttöä esimerkiksi Ethereum-verkossa. Käytetty gas kerrottuna toteutuneella gas-hinnalla määrää maksun osan; monimutkaiset toiminnot vaativat usein enemmän gasia."
+    ],
+    "Smart contract": [
+      "Älysopimus",
+      "Älysopimus on verkossa suoritettavaa koodia, joka muuttaa tilaa määrätyillä säännöillä. Sulkutilisopimus voi vapauttaa varat, kun koodatut ehdot täyttyvät, mutta virheet tai väärät syötteet ovat mahdollisia."
+    ],
+    "Layer 1": [
+      "Ensimmäinen kerros (Layer 1)",
+      "Layer 1 on peruslohkoketju, jonka oma konsensus selvittää tapahtumat. Bitcoin ja Ethereum ovat esimerkkejä; niiden turvallisuus ja kapasiteetti eroavat."
+    ],
+    "Layer 2": [
+      "Toinen kerros (Layer 2)",
+      "Layer 2 -järjestelmät käsittelevät toimintaa perussuorituskerroksen ulkopuolella ja käyttävät L1:tä selvityksen tai turvallisuuden osiin. Toteutuksilla on erilaiset nosto- ja luottamusoletukset."
+    ],
+    "Fork": [
+      "Haarautuminen (fork)",
+      "Haarautuminen on lohkoketjun historian tai protokollan sääntöjen erkaantuminen. Kova haarautuminen voi luoda yhteensopimattomia sääntöjä; se ei aina luo erillistä pysyvää valuuttaa."
+    ],
+    "Bridge": [
+      "Lohkoketjusilta",
+      "Silta siirtää viestejä tai omaisuuserien edustuksia verkkojen välillä. Se voi lukita varoja yhdessä verkossa ja laskea niiden edustuksia liikkeeseen toisessa; viat voivat aiheuttaa tappioita."
+    ],
+    "Oracle": [
+      "Oraakkeli",
+      "Oraakkeli toimittaa lohkoketjusovellukselle tietoa, kuten ulkoisen hinnan. Jos lainasopimus saa virheellisen hinnan, myös sen päätökset voivat olla virheellisiä."
+    ],
+    "DeFi": [
+      "Hajautettu rahoitus (DeFi)",
+      "DeFi tarkoittaa lohkoketjuprotokollien päälle rakennettuja rahoitussovelluksia, joita käytetään usein suoraan lompakoista. Koodin, hallinnon, likviditeetin ja oraakkelien riskit säilyvät."
+    ],
+    "CEX": [
+      "Keskitetty pörssi (CEX)",
+      "CEX on keskitetyn organisaation hallinnoima pörssi, joka usein säilyttää asiakkaiden varoja. Tilisaldot voivat olla sisäisiä kirjauksia eivätkä suoria lohkoketjuomistuksia."
+    ],
+    "DEX": [
+      "Hajautettu pörssi (DEX)",
+      "DEX toteuttaa vaihtoja lohkoketjuprotokollien kautta, yleensä käyttäjien lompakoilla. Jotkin käyttävät likviditeettipooleja, toiset toimeksiantokirjoja; älysopimusriskit säilyvät."
+    ],
+    "AMM": [
+      "Automaattinen markkinatakaaja (AMM)",
+      "AMM käyttää sääntöä vaihtohintojen määrittämiseksi yhdistetyistä varoista. Yleinen malli käyttää x×y=k; yhden varan ostaminen muuttaa suhdetta ja siten noteerattua hintaa."
+    ],
+    "Liquidity pool": [
+      "Likviditeettipooli",
+      "Poolissa säilytetään varoja protokollan vaihtoja tai muita toimintoja varten. Sen koko ja koostumus vaikuttavat noteerauksiin, maksuihin ja tarjoajien altistukseen."
+    ],
+    "Liquidity provider (LP)": [
+      "Likviditeetin tarjoaja (LP)",
+      "LP sitoo varoja markkinaan tai pooliin sen sääntöjen mukaisesti. Maksuja voi kertyä, mutta omaisuuserien hinnanmuutokset ja sopimusviat voivat aiheuttaa tappioita."
+    ],
+    "Impermanent loss": [
+      "Väliaikainen tappio (impermanent loss)",
+      "Väliaikainen tappio vertaa AMM-tarjoajan positiota pelkkään talletettujen varojen omistamiseen suhteellisten hintojen muuttuessa. Maksut voivat korvata eron, mutta nosto voi realisoida vajauksen."
+    ],
+    "Staking": [
+      "Steikkaus (staking)",
+      "Protokollasteikkaus sitoo varoja tukemaan verkon konsensusta ja voi tuottaa palkkioita. Lukitukset, rangaistukset ja hintatappiot voivat ylittää palkkiot; pörssituotteet voivat toimia eri tavoin."
+    ],
+    "Yield farming": [
+      "Tuottofarmailu (yield farming)",
+      "Yield farming käyttää DeFi-positioita maksujen, korkojen tai kannustintokenien tavoitteluun. Ilmoitetut tuotot voivat muuttua nopeasti, eivätkä ne ole taattuja voittoja."
+    ],
+    "APR": [
+      "Vuosikorko (APR)",
+      "APR muuntaa koron vuositasolle ilman oletusta uudelleensijoittamisesta yksinkertaisessa esimerkissä. 12 %:n yksinkertaisella vuosikorolla 100 tuottaa 12 vuodessa ennen maksuja; luottotiedoissa saatetaan huomioida kulut."
+    ],
+    "APY": [
+      "Efektiivinen vuosituotto (APY)",
+      "APY ilmaisee vuosikasvun korkoa korolle huomioiden annetuilla oletuksilla. Kuukausittainen vakio 1 % uudelleensijoitettuna antaa noin 12,68 % vuodessa; todelliset tulokset voivat poiketa."
+    ],
+    "TVL": [
+      "Lukittu kokonaisarvo (TVL)",
+      "TVL arvioi protokollaan talletettujen varojen nykyarvon. Protokollan TVL voi kasvaa pelkästään tokenhintojen noustessa; laskentamenetelmät vaihtelevat."
+    ],
+    "DAO": [
+      "Hajautettu autonominen organisaatio (DAO)",
+      "DAO koordinoi päätöksiä sovituilla hallintamekanismeilla, usein sopimuksilla ja äänestyksillä. Äänivalta voi keskittyä; hajautus riippuu toteutuksesta."
+    ],
+    "NFT": [
+      "Yksilöllinen token (NFT)",
+      "NFT on token, joka erotetaan tunnisteella eikä keskenään vaihdettavina yksikköinä. Taiteeseen liitetyn NFT:n omistaminen ei automaattisesti anna tekijänoikeutta."
+    ],
+    "Wallet": [
+      "Digitaalinen lompakko",
+      "Lompakko hallitsee tunnisteita tai käyttöliittymiä tapahtumien valtuuttamiseksi. Varat kirjataan tilikirjaan, eivätkä ne ole fyysisesti lompakkosovelluksessa."
+    ],
+    "Public address": [
+      "Julkinen osoite",
+      "Osoite yksilöi verkon kohteen tai tilin. Yhden ketjun kanssa yhteensopiva osoite ei välttämättä ole turvallinen toisessa; varmista verkko ja vastaanottaja."
+    ],
+    "Private key": [
+      "Yksityinen avain",
+      "Yksityinen avain valtuuttaa omaisuutta tai tilejä hallitsevat allekirjoitukset. Sen saava henkilö voi saada hallinnan; älä jaa sitä tukihenkilöille tai syötä tuntemattomille sivustoille."
+    ],
+    "Seed phrase": [
+      "Palautuslause (seed phrase)",
+      "Palautuslause voi luoda lompakon avaimet uudelleen johtamissääntöjen mukaan. Sen haltija voi palauttaa lompakon; älä koskaan paljasta sitä viesteissä, kuvakaappauksissa tai videotunneilla."
+    ],
+    "Custodial wallet": [
+      "Säilytyspalvelulompakko",
+      "Säilyttäjä hallitsee avaimia tai varojen käyttöä käyttäjän puolesta. Tilin palautus voi olla helpompaa, mutta pääsy riippuu palveluntarjoajan maksukyvystä ja käytännöistä."
+    ],
+    "Self-custody": [
+      "Itsesäilytys",
+      "Itsesäilytyksessä käyttäjä hallitsee allekirjoitustunnisteita. Palautustietojen menettäminen tai haitallisen tapahtuman allekirjoitus voi poistaa varojen käyttöoikeuden pysyvästi."
+    ],
+    "Hot wallet": [
+      "Kuuma lompakko",
+      "Kuuma lompakko käyttää allekirjoitustunnisteita internetiin yhdistetyssä ympäristössä. Se voi olla kätevä, mutta altistuu haittaohjelmille ja tietojenkalastelulle."
+    ],
+    "Cold wallet": [
+      "Kylmä lompakko",
+      "Kylmäsäilytys pitää allekirjoitustunnisteet verkkoyhteyden ulkopuolella. Se vähentää verkkoriskejä, mutta fyysinen menetys, huonot varmuuskopiot ja haitalliset hyväksynnät ovat mahdollisia."
+    ],
+    "2FA": [
+      "Kaksivaiheinen tunnistautuminen (2FA)",
+      "2FA vaatii kaksi erillistä tunnistautumistekijää, kuten salasanan ja laiteavaimen. Se auttaa suojaamaan tilejä, mutta ei voi perua varastetulla avaimella allekirjoitettua tapahtumaa."
+    ],
+    "Phishing": [
+      "Tietojenkalastelu",
+      "Tietojenkalastelu jäljittelee luotettuja palveluja tunnisteiden tai hyväksyntöjen varastamiseksi. Palautuslausetta pyytävä valheellinen tukiviesti on varoitusmerkki brändistä riippumatta."
+    ],
+    "Rug pull": [
+      "Irtautumishuijaus (rug pull)",
+      "Rug pull on harhaanjohtava projektista poistuminen, jossa toimijat tyhjentävät tai hylkäävät luvatun arvon. Huoliteltu verkkosivusto tai auditointi ei poista riskiä."
+    ],
+    "Pump and dump": [
+      "Kurssin pumppaus ja myynti (pump and dump)",
+      "Järjestelyssä omaisuuserää markkinoidaan keinotekoisesti ennen kuin sisäpiiriläiset myyvät kysyntään. Myöhäiset ostajat voivat kärsiä tappioita kysynnän romahtaessa; koordinoitu manipulointi voi olla laitonta."
+    ],
+    "FOMO": [
+      "Menettämisen pelko (FOMO)",
+      "FOMO on paine toimia siksi, että muut näyttävät hyötyvän. Nopea hinnannousu voi aiheuttaa kiireellisyyttä antamatta näyttöä tulevasta arvosta."
+    ],
+    "FUD": [
+      "Pelko, epävarmuus ja epäilys (FUD)",
+      "FUD kuvaa pelkoa, epävarmuutta ja epäilystä markkinakeskustelussa. Negatiiviset uutiset voivat olla totta tai harhaanjohtavia; nimitys ei ratkaise kumpaa."
+    ],
+    "Token approval": [
+      "Tokenin käyttövaltuutus",
+      "Hyväksyntä voi valtuuttaa sopimuksen käyttämään tokeneita tiettyyn rajaan asti. Rajaton hyväksyntä voi altistaa tulevat saldot hyväksytyn käyttäjän väärinkäytölle."
+    ],
+    "Smart-contract audit": [
+      "Älysopimuksen auditointi",
+      "Auditointi tarkastelee koodia virheiden ja tietoturvaongelmien varalta määrätyssä laajuudessa. Valmiskaan auditointi ei takaa sopimuksen turvallisuutta tai tokenin arvon säilymistä."
+    ],
+    "SunPoints (SP)": [
+      "SunPoints (SP)",
+      "SunPoints ovat sisäisiä virtuaalisia koulutuspalkintoja, eivät laillinen maksuväline tai lohkoketjukryptovaluutta. Harjoitussaldo ei ole pankkisaldo eikä lupaus lunastamisesta oikeaksi rahaksi."
+    ],
+    "ELcoin": [
+      "ELcoin",
+      "ELcoin on projektin sisäinen virtuaalinen muuntoyksikkö. Se havainnollistaa koulutusvarojen muuntamista projektin sääntöjen mukaan eikä ole julkisesti vaihdettava kryptovaluutta."
+    ],
+    "VIP minutes (MV)": [
+      "VIP-minuutit (MV)",
+      "MV edustaa projektin VIP-ajan virtuaalisia yksiköitä. Esimerkiksi 60 minuuttia vastaa yhtä tuntia aikaa, ei 60 rahayksikköä."
+    ],
+    "Virtual market": [
+      "Virtuaalimarkkinat",
+      "Sisäiset markkinat havainnollistavat vaihtoa, toimeksiantoja ja hinnanmuodostusta virtuaalivaroilla. Yleiset todellisia rahoitustuotteita käsittelevät oppitunnit eivät tarkoita niiden olevan täällä saatavilla."
+    ],
+    "Bank deposit": [
+      "Pankkitalletus",
+      "Talletus on pankkiin sovituin ehdoin sijoitettua rahaa. Määräaikaistalletuksessa ennenaikaista nostoa voidaan rajoittaa; korko ja suoja riippuvat sopimuksesta ja lainkäyttöalueesta."
+    ],
+    "Current account": [
+      "Käyttötili",
+      "Käyttötili on tarkoitettu päivittäisiin maksuihin ja tuloihin. Palkka voi tulla tilille ja vuokra voidaan maksaa sieltä; saldon ei tarvitse tuottaa korkoa."
+    ],
+    "Credit limit": [
+      "Luottoraja",
+      "Luottoraja on sopimuksen mukainen enimmäislainamäärä. Jos raja on 500 ja lainaa jäljellä 200, käytettävissä on yleensä 300, mahdolliset varaukset ja maksut huomioiden."
+    ],
+    "Grace period": [
+      "Koroton maksuaika",
+      "Maksuaika voi sallia korottoman takaisinmaksun ehtojen täyttyessä. Pakollisen maksun laiminlyönti voi aiheuttaa korkoa; käteisnostot voivat olla poissuljettuja."
+    ],
+    "Overdraft": [
+      "Tilinylitys",
+      "Tilinylitys sallii oman tilisaldon ylittämisen sovituissa rajoissa. Jos käytettävissä on 100 ja käytetään 120, tilinylitystä on 20 ennen maksuja."
+    ],
+    "Mortgage": [
+      "Asuntolaina (kiinnitysluotto)",
+      "Kiinnitysluotto käyttää kiinteää omaisuutta vakuutena. Lainanottaja voi menettää kiinteistön ulosoton kautta, jos takaisinmaksuvelvoitteita ei täytetä; menettely riippuu paikallisesta laista."
+    ],
+    "Amortization schedule": [
+      "Lyhennyssuunnitelma",
+      "Lyhennyssuunnitelma osoittaa, kuinka maksut vähentävät pääomaa ja kattavat koron. Maksu 100, joka sisältää korkoa 30, vähentää pääomaa 70:llä ilman kuluja."
+    ],
+    "Refinancing": [
+      "Jälleenrahoitus",
+      "Jälleenrahoitus korvaa olemassa olevan velan uudella rahoituksella. Matalampi korko voi vähentää korkokuluja, mutta pidempi laina-aika tai järjestelykulut voivat lisätä kokonaiskustannusta."
+    ],
+    "Fixed interest rate": [
+      "Kiinteä korko",
+      "Kiinteä korko pysyy muuttumattomana sopimuksessa määrätyn ajan. Kolmeksi vuodeksi 6 %:iin kiinnitetty laina ei seuraa automaattisesti markkinakorkomuutoksia tuona aikana."
+    ],
+    "Variable interest rate": [
+      "Vaihtuva korko",
+      "Vaihtuva korko muuttuu viitearvon tai sopimussäännön mukaan. 3 % viitekorko ja 2 % marginaali tuottavat 5 %; viitekoron nousu voi kasvattaa maksuja."
+    ],
+    "Credit history": [
+      "Luottohistoria",
+      "Luottohistoria tallentaa tiedot aikaisemmista lainoista ja takaisinmaksusta. Ajallaan maksetut erät ja maksuviiveet voivat vaikuttaa luotonantajan arvioon sen sääntöjen mukaan."
+    ],
+    "Default": [
+      "Maksulaiminlyönti (default)",
+      "Maksulaiminlyönti tarkoittaa velkavelvoitteen täyttämättä jättämistä ehtojen mukaisesti. Pakollisen joukkovelkakirjamaksun puuttuminen voi muodostaa laiminlyönnin; oikeudelliset seuraukset vaihtelevat."
+    ],
+    "Deposit insurance": [
+      "Talletussuoja",
+      "Talletussuojajärjestelmät voivat korvata kelvolliset talletukset lakisääteiseen rajaan asti katetun pankin kaatuessa. Ne eivät tavallisesti suojaa osakkeiden tai kryptovaluuttojen markkinatappioilta."
+    ],
+    "KYC": [
+      "Asiakkaan tunteminen (KYC)",
+      "KYC-menettelyt varmistavat henkilöllisyyden ja toisinaan tilin käyttötarkoituksen. Säännelty palveluntarjoaja voi pyytää henkilötodistusta; älä lähetä asiakirjoja varmistamattomille yhteyshenkilöille."
+    ],
+    "AML": [
+      "Rahanpesun torjunta (AML)",
+      "AML kattaa valvontatoimet, joilla pyritään havaitsemaan ja estämään laittomien varojen pesu. Pankki voi tarkastella poikkeavia siirtoja tai pyytää näyttöä niiden alkuperästä sovellettavien sääntöjen mukaan."
+    ],
+    "GDP": [
+      "Bruttokansantuote (BKT)",
+      "BKT mittaa taloudessa ajanjaksolla tuotettujen lopputuotteiden ja palveluiden arvoa. Se mittaa tuotantoa, ei elintason kaikkia ulottuvuuksia."
+    ],
+    "Nominal GDP": [
+      "Nimellinen BKT",
+      "Nimellinen BKT käyttää käypiä hintoja. Jos tuotanto pysyy samana mutta hinnat nousevat 10 %, nimellinen BKT voi kasvaa 10 % ilman fyysisen tuotannon lisäystä."
+    ],
+    "Real GDP": [
+      "Reaalinen BKT",
+      "Reaalinen BKT oikaisee tuotantomittarit hintamuutosten mukaan. Jos tuotanto kasvaa 3 % hintavaikutusten poistamisen jälkeen, reaalinen BKT kasvaa noin 3 %."
+    ],
+    "Consumer price index (CPI)": [
+      "Kuluttajahintaindeksi (KHI)",
+      "KHI seuraa edustavan kulutuskorin hinnanmuutoksia. Nousu 100:sta 105:een merkitsee 5 %:n nousua indeksissä, ei välttämättä jokaisen kotitalouden menoissa."
+    ],
+    "Producer price index (PPI)": [
+      "Tuottajahintaindeksi (PPI)",
+      "PPI mittaa tuottajien saamien hintojen muutoksia tilastollisen menetelmän mukaan. Tehdashintojen nousu voi vaikuttaa myöhemmin kuluttajahintoihin, mutta siirtyminen ei ole automaattista."
+    ],
+    "Recession": [
+      "Taantuma",
+      "Taantuma on laaja ja merkittävä taloudellisen toiminnan väheneminen ajanjaksolla. Kaksi neljännestä laskevaa reaalista BKT:tä on yleinen yksinkertaistus, ei universaali virallinen määritelmä."
+    ],
+    "Stagflation": [
+      "Stagflaatio",
+      "Stagflaatio yhdistää heikon taloudellisen toiminnan ja korkean inflaation. Hinnat voivat nousta samalla, kun tuotanto pysähtyy ja työllisyysolot heikkenevät."
+    ],
+    "Disinflation": [
+      "Disinflaatio",
+      "Disinflaatio tarkoittaa inflaatiovauhdin hidastumista, vaikka hinnat voivat edelleen nousta. Inflaation lasku 8 %:sta 3 %:iin on hitaampaa hintojen nousua, ei hintojen laskua."
+    ],
+    "Central bank": [
+      "Keskuspankki",
+      "Keskuspankki hoitaa rahatalouden toimintoja, kuten ohjauskorkoja ja selvitysinfrastruktuuria. Sen tehtäviin voi kuulua hintavakaus; se ei ole tavallinen vähittäispankki."
+    ],
+    "Policy rate": [
+      "Ohjauskorko",
+      "Ohjauskorko on keskuspankin korkoväline. Sen nosto voi kiristää rahoitusehtoja, mutta vähittäisluottojen korkojen ei tarvitse muuttua yhtä paljon."
+    ],
+    "Monetary policy": [
+      "Rahapolitiikka",
+      "Rahapolitiikka käyttää keskuspankin välineitä rahoitusehtoihin ja talouteen vaikuttamiseksi. Korkomuutokset voivat vaikuttaa lainanottoon, kysyntään ja inflaatioon viiveellä."
+    ],
+    "Fiscal policy": [
+      "Finanssipolitiikka",
+      "Finanssipolitiikka koskee julkisia menoja ja verotusta. Julkisten investointien lisääminen voi vaikuttaa kysyntään; rahoitus ja pitkän aikavälin vaikutukset ovat myös tärkeitä."
+    ],
+    "Budget deficit": [
+      "Budjettialijäämä",
+      "Julkinen budjettialijäämä syntyy, kun menot ylittävät tulot ajanjaksolla. Menot 120 ja tulot 100 antavat 20 alijäämää, joka eroaa kokonaisvelasta."
+    ],
+    "Public debt": [
+      "Julkinen velka",
+      "Julkinen velka on määritelmän mukainen julkisyhteisöjen jäljellä oleva lainamäärä. Se on velvoitteiden varanto, kun taas budjettialijäämä on ajallinen virta."
+    ],
+    "Quantitative easing (QE)": [
+      "Määrällinen elvytys (QE)",
+      "QE sisältää yleensä keskuspankin omaisuuserien ostoja rahoitusehtojen helpottamiseksi. Ostot voivat laskea pitkän aikavälin korkoja, mutta talousvaikutukset vaihtelevat."
+    ],
+    "Currency depreciation": [
+      "Valuutan heikkeneminen",
+      "Heikkeneminen on valuutan vaihtoarvon lasku suhteessa toiseen. Jos yksi A ostaa 0,8 B:tä aiemman yhden B:n sijaan, A on heikentynyt 20 % B:tä vastaan."
+    ],
+    "Trade balance": [
+      "Kauppatase",
+      "Kauppatase on vienti miinus tuonti määritellyllä mittarilla. Vienti 80 ja tuonti 100 tuottavat 20 alijäämää."
+    ],
+    "Stock": [
+      "Osake",
+      "Osake edustaa omistusosuutta yrityksessä. Omistaja voi saada osinkoja tai äänioikeuksia osake-ehtojen mukaan, mutta hinta ja maksut ovat epävarmoja."
+    ],
+    "Bond": [
+      "Joukkovelkakirja",
+      "Joukkovelkakirja on velkapaperi määrätyillä maksuehdoilla. Nimellisarvoltaan 1 000:n velkakirja, joka maksaa vuosittain 5 %, lupaa 50 vuodessa ehtojensa mukaan liikkeeseenlaskijan maksulaiminlyöntiriski huomioiden."
+    ],
+    "Coupon": [
+      "Kuponkikorko",
+      "Kuponki on joukkovelkakirjan ehdoissa määritelty korkomaksu. Kiinteä 4 %:n vuosikuponki 1 000:n nimellisarvolle on 40 vuodessa nykyisestä markkinahinnasta riippumatta."
+    ],
+    "Maturity": [
+      "Erääntymisaika",
+      "Eräpäivä on velkainstrumentin suunniteltu päättymispäivä. Viiden vuoden joukkovelkakirjassa pääoma yleensä erääntyy silloin, elleivät ehdot tai maksulaiminlyönti muuta lopputulosta."
+    ],
+    "Face value": [
+      "Nimellisarvo",
+      "Nimellisarvo on velkapaperin ilmoitettu pääoma. Nimellisarvoltaan 100:n joukkovelkakirjalla voidaan käydä kauppaa hintaan 95 tai 105, mutta sopimuspääoma pysyy 100:ssa."
+    ],
+    "Yield to maturity (YTM)": [
+      "Efektiivinen tuotto eräpäivään (YTM)",
+      "YTM on diskonttokorko, joka rinnastaa joukkovelkakirjan hinnan jäljellä oleviin luvattuihin kassavirtoihin. Se on oletuksiin perustuva arvio, ei taattu toteutunut tuotto."
+    ],
+    "Modified duration": [
+      "Modifioitu duraatio",
+      "Modifioitu duraatio arvioi joukkovelkakirjan hinnan herkkyyttä tuotolle. Duraatio 4 merkitsee noin 4 % hinnan laskua yhden prosenttiyksikön tuoton nousussa muiden tekijöiden pysyessä ennallaan."
+    ],
+    "Dividend": [
+      "Osinko",
+      "Osinko jakaa arvoa osakkeenomistajille, kun se päätetään yhtiön sääntöjen mukaan. Osinko 2 osakkeelta kymmenelle osakkeelle antaa 20 ennen veroja; tulevat maksut voivat muuttua."
+    ],
+    "Dividend yield": [
+      "Osinkotuotto",
+      "Osinkotuotto vertaa vuosittaisia osinkoja osaketta kohti nykyiseen osakehintaan. Osingot 3 hinnalla 60 merkitsevät 5 %; korkea tuotto voi heijastaa hintojen laskua."
+    ],
+    "ETF": [
+      "Pörssinoteerattu rahasto (ETF)",
+      "ETF kokoaa omaisuutta ja sen osuuksilla käydään kauppaa pörssissä. Rahasto voi seurata indeksiä tai käyttää aktiivista strategiaa; kulut, markkinahinnat ja kohde-etuuksien riskit vaihtelevat."
+    ],
+    "Mutual fund": [
+      "Sijoitusrahasto",
+      "Sijoitusrahasto kokoaa sijoittajien rahat rahaston sääntöjen mukaan hallinnoituun salkkuun. Sijoittajat omistavat rahasto-osuuksia eivätkä suoraan jokaista kohdearvopaperia."
+    ],
+    "Index fund": [
+      "Indeksirahasto",
+      "Indeksirahasto pyrkii jäljittelemään vertailuarvon tuottoa ennen kuluja. Seurantavirheet ja maksut voivat tehdä tuloksesta erilaisen kuin vertailuindeksin."
+    ],
+    "Expense ratio": [
+      "Kulusuhde",
+      "Kulusuhde suhteuttaa rahaston vuotuiset toimintakulut omaisuuteen. 0,5 %:n suhde vastaa noin 5:tä vuodessa keskimääräista 1 000:n omaisuutta kohti ilman muita kuluja."
+    ],
+    "NAV": [
+      "Rahasto-osuuden nettoarvo (NAV)",
+      "Rahaston NAV osuutta kohti on varat miinus velat jaettuna ulkona olevilla osuuksilla. Nettovarat 1 000 jaettuna 100 osuudella antavat NAV:n 10."
+    ],
+    "IPO": [
+      "Listautumisanti (IPO)",
+      "IPO on yhtiön ensimmäinen julkinen osakeanti. Tarjoushinta ei takaa markkinahintaa kaupankäynnin alettua."
+    ],
+    "Stock split": [
+      "Osakkeiden jakaminen (split)",
+      "Split muuttaa osakkeiden määrää ja oikaisee viitehintaa suhteessa. 2:1-jaossa 10 osaketta hintaan 100 muuttuvat 20:ksi noin hintaan 50 ennen markkinaliikkeitä."
+    ],
+    "Share buyback": [
+      "Omien osakkeiden takaisinosto",
+      "Takaisinosto tapahtuu, kun yritys hankkii omia osakkeitaan. Ulkona olevien osakkeiden määrä voi vähentyä, mutta vaikutus osakasarvoon riippuu hinnasta ja rahoituksesta."
+    ],
+    "Commodity": [
+      "Raaka-aine",
+      "Raaka-aine on laajalti standardoitu fyysinen hyödyke, kuten vehnä tai kupari. Hinnat riippuvat tarjonnasta, kysynnästä, varastoista ja toimitusehdoista."
+    ],
+    "REIT": [
+      "Kiinteistösijoitusyhtiö (REIT)",
+      "REIT sijoittaa kiinteistöihin tai niihin liittyvään rahoitukseen lainkäyttöalueen sääntöjen mukaan. Sen osakkeiden hinta voi vaihdella, vaikka se omistaisi fyysisiä kiinteistöjä."
+    ],
+    "Option": [
+      "Optio",
+      "Optio antaa ostajalle sopimusoikeuden, ei velvollisuutta, käydä kauppaa määrätyin ehdoin. Ostaja maksaa preemion; myyjille voi koitua suuria tappioita."
+    ],
+    "Call option": [
+      "Osto-optio (call)",
+      "Osto-optio antaa oikeuden ostaa kohde-etuus määrätyllä toteutushinnalla sopimusehtojen mukaan. Toteutushinta 100 ja kohde-etuuden hinta 120 eräpäivänä antavat sisäiseksi arvoksi 20 ennen preemiota."
+    ],
+    "Put option": [
+      "Myyntioptio (put)",
+      "Myyntioptio antaa oikeuden myydä kohde-etuus määrätyllä toteutushinnalla. Toteutushinta 100 ja kohde-etuuden hinta 80 eräpäivänä antavat sisäiseksi arvoksi 20 ennen preemiota."
+    ],
+    "Strike price": [
+      "Toteutushinta",
+      "Toteutushinta on option käyttämiseen tai selvityksen laskemiseen käytettävä sopimushinta. Se on eri asia kuin itse optiosta maksettu preemio."
+    ],
+    "Balance sheet": [
+      "Tase",
+      "Tase näyttää varat, velat ja oman pääoman tiettynä ajankohtana. Varat 100 ja velat 60 merkitsevät omaa pääomaa 40."
+    ],
+    "Income statement": [
+      "Tuloslaskelma",
+      "Tuloslaskelma tiivistää ajanjakson kirjatut tuotot ja kulut. Tuotot 300 miinus kirjatut kulut 250 antavat voittoa 50."
+    ],
+    "Revenue": [
+      "Liikevaihto",
+      "Liikevaihto on varsinaisen toiminnan tuotto ennen siihen liittyviä kuluja. Kymmenen tuotteen myynti hintaan 20 tuottaa 200 liikevaihtoa, ei 200 voittoa."
+    ],
+    "Cost of goods sold (COGS)": [
+      "Myytyjen tuotteiden kustannus (COGS)",
+      "COGS on tosiasiassa myytyjen tuotteiden kirjattu kustannus. Jos hintaan 12 hankittu tuote myydään 20:llä, sen COGS on 12 ennen muita liiketoiminnan kuluja."
+    ],
+    "Gross margin": [
+      "Myyntikateprosentti",
+      "Myyntikateprosentti on bruttovoiton osuus liikevaihdosta. Liikevaihto 100 ja COGS 60 tuottavat 40 % myyntikateprosentin; muut kulut on vielä katettava."
+    ],
+    "Net margin": [
+      "Nettovoittomarginaali",
+      "Nettomarginaali suhteuttaa nettovoiton liikevaihtoon. Jos nettovoitto on 15 ja liikevaihto 100, marginaali on 15 % nettotulokseen sisällytettyjen kulujen jälkeen."
+    ],
+    "EBITDA": [
+      "Käyttökate (EBITDA)",
+      "EBITDA mittaa tulosta ennen korkoja, veroja ja poistoja tietyn laskentatavan mukaisesti. Se ei ole vapaata kassavirtaa ja voi jättää pois merkittävät investointimenot."
+    ],
+    "CAPEX": [
+      "Investointimenot (CAPEX)",
+      "CAPEX tarkoittaa pitkäikäisten omaisuuserien hankinta- tai parannusmenoja. Laitteen ostaminen 1 000:lla kuluttaa rahaa heti, mutta kirjanpidon kulu voidaan jakaa vuosille."
+    ],
+    "OPEX": [
+      "Toimintamenot (OPEX)",
+      "OPEX kattaa toistuvat toimintakulut, kuten vuokrat ja palkat. Kuukausivuokra 200 on yleensä toimintameno toisin kuin laitteen hankinta."
+    ],
+    "Depreciation expense": [
+      "Poistokulu",
+      "Poisto jaksottaa omaisuuserän poistokelpoisen kustannuksen sen käyttöiälle. 1 000:n hintaisen laitteen, jonka jäännösarvo on nolla viiden vuoden jälkeen, tasapoisto on 200 vuodessa."
+    ],
+    "Working capital": [
+      "Nettokäyttöpääoma",
+      "Nettokäyttöpääoma on lyhytaikaiset varat miinus lyhytaikaiset velat. Lyhytaikaiset varat 500 ja velat 300 antavat 200; se ei ole sama kuin käteinen."
+    ],
+    "Break-even point": [
+      "Kriittinen piste (break-even)",
+      "Kriittinen piste on myyntitaso, jolla liikevaihto kattaa kustannukset. Kiinteät kustannukset 100 ja katetuotto 5 yksikköä kohti vaativat 20 yksikköä yksinkertaisessa mallissa."
+    ],
+    "Accounts receivable": [
+      "Myyntisaamiset",
+      "Saamiset ovat asiakkaiden tai muiden osapuolten yritykselle velkaa olevia määriä. 100:n laskutettu mutta maksamaton myynti luo saamisen, ei saatua käteistä."
+    ],
+    "Accounts payable": [
+      "Ostovelat",
+      "Ostovelat ovat määriä, jotka yritys on velkaa toimittajille tai muille osapuolille. Maksamaton 80:n toimittajalasku on velvoite, kunnes se maksetaan."
+    ],
+    "Free cash flow": [
+      "Vapaa kassavirta",
+      "Yleinen vapaan kassavirran mittari vähentää investointimenot liiketoiminnan kassavirrasta. Liiketoiminnan kassavirta 200 miinus CAPEX 70 antaa tämän määritelmän mukaan 130."
+    ],
+    "Correlation": [
+      "Korrelaatio",
+      "Korrelaatio mittaa lineaarista yhteisliikettä asteikolla −1–+1. Lähellä +1 oleva arvo osoittaa otoksessa samankaltaisia liikkeitä, ei syy-yhteyttä tai tulevan käyttäytymisen varmuutta."
+    ],
+    "Sharpe ratio": [
+      "Sharpen luku",
+      "Sharpen luku vertaa keskimääräistä ylituottoa sen keskihajontaan yhtenäisillä ajanjaksoilla. Ylituotto 6 % ja volatiliteetti 12 % antavat vertailukelpoisilla vuosiluvuilla 0,5."
+    ],
+    "Beta": [
+      "Beeta",
+      "Beeta arvioi omaisuuserän tuottojen herkkyyttä vertailuarvon tuotoille. Beeta 1,2 viittaa sovitetussa mallissa voimakkaampaan keskimääräiseen yhteisliikkeeseen, ei taattuun hintareaktioon."
+    ],
+    "Rebalancing": [
+      "Tasapainottaminen",
+      "Tasapainottaminen säätää omaisuuserien painoja kohti valittua jakaumaa. Jos 50/50-salkku muuttuu 60/40-salkuksi, kaupat tai uudet sijoitukset voivat palauttaa painot; kuluja ja veroja voi syntyä."
+    ],
+    "Hedging": [
+      "Suojautuminen (hedging)",
+      "Suojautumisessa käytetään toista positiota tai sopimusta määrätyn riskin vähentämiseksi. Valuuttavelvoitteita omaava yritys voi lukita tulevan valuuttakurssin; suojautumisella on myös kuluja ja rajoituksia."
+    ],
+    "Counterparty risk": [
+      "Vastapuoliriski",
+      "Vastapuoliriski on mahdollisuus, ettei toinen osapuoli täytä velvoitteitaan. Voitollinenkin sopimus voi aiheuttaa tappioita, jos maksuvelvollinen ei kykene maksamaan."
+    ],
+    "Opportunity cost": [
+      "Vaihtoehtoiskustannus",
+      "Vaihtoehtoiskustannus on parhaan pois jätetyn vaihtoehdon arvo. Vapaan tunnin käyttäminen yhteen tehtävään tarkoittaa luopumista tunnin parhaan muun käytön hyödystä."
+    ],
+    "Dollar-cost averaging (DCA)": [
+      "Ajallinen hajauttaminen (DCA)",
+      "DCA tarkoittaa säännöllisiä ostoja yhtä suurilla rahamäärillä. Käyttämällä 100 hintaan 10 ja toiset 100 hintaan 20 ostetaan yhteensä 15 yksikköä keskihintaan 13,33; tappiot eivät katoa."
+    ],
+    "Arbitrage": [
+      "Arbitraasi",
+      "Arbitraasi tavoittelee hyötyä vastaavien altistusten epäjohdonmukaisista hinnoista. Hintaero 2 voi kadota kulujen, siirtoviiveiden ja toteutusriskin vuoksi."
+    ],
+    "Settlement": [
+      "Kaupan selvitys",
+      "Selvitys on omaisuuserien vaihdon ja maksun loppuunsaattaminen kaupan jälkeen. Toteutunut kauppa voi edeltää lopullista toimitusta markkinasääntöjen mukaan."
+    ],
+    "Time in force": [
+      "Toimeksiannon voimassaoloaika",
+      "Voimassaoloaika määrittää, milloin toimeksianto vanhenee tai peruutetaan. Päivätoimeksianto yleensä päättyy kaupankäyntisession loppuessa, ellei se toteudu."
+    ],
+    "Open interest": [
+      "Avoin sopimuskanta (open interest)",
+      "Open interest laskee avoimia johdannaissopimuksia, ei kaikkia päivän kauppoja. Uuden täsmäytetyn sopimuksen avaaminen lisää sitä yhdellä; sulkeminen vähentää yhdellä."
+    ],
+    "VWAP": [
+      "Volyymipainotettu keskihinta (VWAP)",
+      "VWAP painottaa toteutuneita hintoja ajanjakson volyymilla. Kymmenen yksikköä hintaan 5 ja kaksikymmentä hintaan 8 antavat (50+160)/30 = 7, eivät yksinkertaista keskiarvoa 6,5."
+    ],
+    "Bollinger Bands": [
+      "Bollingerin nauhat",
+      "Nauhat asettavat liikkuvan keskiarvon ympärille ylä- ja alarajat keskihajonnan avulla. Leveämmät nauhat osoittavat suurempaa viimeaikaista hajontaa; nauhan kosketus ei takaa kääntymistä."
+    ],
+    "Average true range (ATR)": [
+      "Keskimääräinen todellinen vaihteluväli (ATR)",
+      "ATR tasoittaa todellisia vaihteluvälejä, joihin sisältyvät myös erot edellisestä päätöshinnasta. Suurempi ATR ilmaisee suurempia viimeaikaisia vaihteluvälejä, ei tulevan liikkeen suuntaa."
+    ],
+    "Price gap": [
+      "Hintagap",
+      "Gap on hyppy peräkkäisten kaupankäyntialueiden välillä, jossa välihinnoilla ei ole havaintoaineistossa kauppoja. Aiempi ylin 100 ja seuraava alin 105 kuvaavat nousevaa aukkoa."
+    ],
+    "Breakout": [
+      "Läpimurto (breakout)",
+      "Läpimurto kuvaa hinnan siirtymistä aiemmin havaitun vaihteluvälin tai tason ulkopuolelle. Nousua 100:n vastuksen yli voidaan kutsua läpimurroksi, mutta hinta voi palata sen alle."
+    ],
+    "Airdrop": [
+      "Tokenjakelu (airdrop)",
+      "Airdrop jakaa tokeneita kelvollisille osoitteille tai käyttäjille projektin sääntöjen mukaan. Lunastuksella voi olla ehtoja; pyytämättömät lunastuslinkit voivat olla huijauksia."
+    ],
+    "Token unlock": [
+      "Tokenien lukituksen avaus",
+      "Lukituksen avaus vapauttaa aiemmin rajoitetut tokenit käyttöön tai siirtoon. 100 yksikön vapautus ei välttämättä luo uusia yksiköitä eikä tarkoita kaikkien myymistä."
+    ],
+    "Wrapped token": [
+      "Kääritty token (wrapped token)",
+      "Kääritty token edustaa toista omaisuutta sillan, säilyttäjän tai protokollan järjestelyssä. Sen arvo riippuu mekanismista ja lunastus- tai katteen ylläpitokyvystä."
+    ],
+    "Governance token": [
+      "Hallintotoken",
+      "Hallintotoken voi antaa protokollassa ääni- tai ehdotusoikeuksia. Se ei välttämättä edusta omaa pääomaa, tulooikeuksia tai merkittävää hallintaa, jos äänet ovat keskittyneet."
+    ],
+    "CBDC": [
+      "Keskuspankin digitaalinen valuutta (CBDC)",
+      "CBDC on keskuspankin velkana liikkeeseen laskettua digitaalista rahaa. Sen ei tarvitse käyttää julkista lohkoketjua, ja se eroaa yksityisistä stablecoineista."
+    ],
+    "Nonce": [
+      "Nonce",
+      "Ethereumissa tilin nonce laskee peräkkäisiä lähteviä tapahtumia ja estää niiden uudelleentoistoa. Louhinnassa noncella on eri tehtävä: sitä muutetaan pätevää tiivistettä etsittäessä."
+    ],
+    "UTXO": [
+      "Käyttämätön tapahtumatuloste (UTXO)",
+      "UTXO on käyttämätön tapahtuman tuloste, jota käytetään myöhemmin syötteenä. 10:n tulosteen käyttäminen voi luoda vastaanottajan tulosteen ja vaihtorahan, maksulla vähennettynä."
+    ],
+    "Rollup": [
+      "Rollup",
+      "Rollup suorittaa tai kokoaa tapahtumia L1:n ulkopuolella ja julkaisee toteutuksensa mukaisia tietoja tai sitoumuksia. Varmennus- ja nostosäännöt riippuvat rollup-tyypistä."
+    ],
+    "Zero-knowledge proof": [
+      "Nollatietotodistus",
+      "Nollatietotodistus voi osoittaa väitteen paljastamatta salaista todistajatietoa sen enempää kuin väite antaa ymmärtää. Esimerkiksi voidaan todistaa salaisuuden tunteminen paljastamatta salaisuutta."
+    ],
+    "Slashing": [
+      "Panoksen leikkaus (slashing)",
+      "Slashing rankaisee tietyistä validaattorin rikkomuksista vähentämällä panosta protokollan sääntöjen mukaan. Kaikki käyttökatkot eivät laukaise rangaistusta; tarkat seuraamukset vaihtelevat verkoittain."
+    ],
+    "Block explorer": [
+      "Lohkoketjuselain",
+      "Lohkoketjuselain näyttää indeksoitua julkisen tilikirjan tietoa. Tapahtumatunnisteella voi tarkistaa tapahtuman tilan, mutta selain ei ole itse konsensusviranomainen."
+    ],
+    "Overcollateralization": [
+      "Ylivakuus",
+      "Ylivakuus tarkoittaa, että vakuuden arvo ylittää velan. 150:n vakuus 100:n velalle antaa 150 %:n vakuussuhteen; hintojen lasku voi silti johtaa pakkolikvidointiin."
+    ],
+    "Loan-to-value (LTV)": [
+      "Luototusaste (LTV)",
+      "LTV jakaa jäljellä olevan velan vakuuden arvolla. Velka 60 ja vakuus 100 antavat 60 %; jos vakuus putoaa 80:een, LTV nousee 75 %:iin."
+    ],
+    "Flash loan": [
+      "Pikalaina (flash loan)",
+      "Flash loan on protokollalaina, joka pitää maksaa takaisin saman atomisen tapahtuman aikana, muuten tapahtuma peruuntuu sääntöjen mukaan. Se ei ole perinteinen pitkäaikainen laina."
+    ],
+    "Liquid staking": [
+      "Likvidi steikkaus",
+      "Likvidi steikkaus tarjoaa tavallisesti siirrettävän tokenin, joka edustaa panostettuihin varoihin liittyvää saamista. Se tuo lisää sopimus-, lunastus- ja hintariskejä."
+    ],
+    "Multisig": [
+      "Moniallekirjoitus (multisig)",
+      "Moniallekirjoitus edellyttää määrättyä määrää hyväksyntöjä tapahtumien valtuuttamiseksi. Kaksi kolmesta -sääntö vaatii kahden kolmesta valtuutetusta allekirjoittajasta hyväksynnän; liian monen avaimen menettäminen voi estää käytön."
+    ],
+    "Proof of reserves": [
+      "Todiste varannoista",
+      "Todiste varannoista voi osoittaa tiettyjä varoja tiettynä ajankohtana. Ilman luotettavaa tietoa veloista ja hallinnasta se ei yksin osoita maksukykyä."
+    ],
+    "Ponzi scheme": [
+      "Ponzi-huijaus",
+      "Ponzi-järjestelmä maksaa väitettyjä tuottoja uusien osallistujien rahasta eikä aidosta kestävästä tuotosta. Se romahtaa, kun uusi raha ei kata luvattuja maksuja."
+    ],
+    "Wash trading": [
+      "Näennäiskaupankäynti (wash trading)",
+      "Wash trading luo harhaanjohtavaa kaupankäyntiä ilman todellista muutosta tosiasiallisessa omistuksessa. Suuri ilmoitettu volyymi voi siis liioitella aitoa kysyntää; toiminta voi rikkoa markkinasääntöjä."
+    ],
+    "Earnings per share (EPS)": [
+      "Osakekohtainen tulos (EPS)",
+      "EPS suhteuttaa kantaosakkeenomistajille kuuluvan tuloksen osakkeiden painotettuun keskimäärään. Tulos 200 ja 100 osaketta antaa perus-EPS:n 2."
+    ],
+    "Price-to-earnings (P/E)": [
+      "P/E-luku",
+      "P/E jakaa osakkeen hinnan osakekohtaisella tuloksella. Hinta 60 ja vuosittainen EPS 3 merkitsevät 20:tä; se ei ole taattu takaisinmaksuaika."
+    ],
+    "Price-to-book (P/B)": [
+      "P/B-luku",
+      "P/B vertaa oman pääoman markkina-arvoa kirjanpidolliseen omaan pääomaan. Markkina-arvo 200 ja kirjanpitoarvo 100 antavat 2; kirjanpitoarvot voivat erota taloudellisista arvoista."
+    ],
+    "Price-to-sales (P/S)": [
+      "P/S-luku",
+      "P/S jakaa markkina-arvon vuotuisella liikevaihdolla. Arvo 300 ja liikevaihto 150 antavat 2; myynti yksin ei osoita kannattavuutta."
+    ],
+    "Enterprise value (EV)": [
+      "Yritysarvo (EV)",
+      "Yksinkertaistettu EV lisää markkina-arvoon velat ja vähentää kassan. Oma pääoma 500, velka 100 ja kassa 50 antavat EV:n 550; laajennetuissa määritelmissä huomioidaan muitakin vaateita."
+    ],
+    "EV/EBITDA": [
+      "EV/EBITDA",
+      "Tämä kerroin vertaa yritysarvoa käyttökatteeseen. EV 600 ja EBITDA 100 antavat 6; investointimenojen ja velkojen erot vaikuttavat edelleen."
+    ],
+    "Return on equity (ROE)": [
+      "Oman pääoman tuotto (ROE)",
+      "ROE vertaa nettotulosta keskimääräiseen omaan pääomaan. Voitto 20 keskimääräisestä 100:n omasta pääomasta antaa 20 %; velkaantuminen voi vaikuttaa tähän tunnuslukuun."
+    ],
+    "Return on assets (ROA)": [
+      "Kokonaispääoman tuotto (ROA)",
+      "Yleinen ROA-laskenta jakaa nettotuloksen keskimääräisillä varoilla. Voitto 10 ja varat 200 antavat 5 %; laskentakäytännöt voivat erota."
+    ],
+    "Current ratio": [
+      "Current ratio (maksuvalmius)",
+      "Lyhytaikaisten varojen jakaminen lyhytaikaisilla veloilla mittaa taseen lyhytaikaista kattavuutta. Varat 150 ja velat 100 antavat 1,5, eivät todistetta laskujen maksamisesta ajoissa."
+    ],
+    "Quick ratio": [
+      "Quick ratio (rahoitusomaisuuden suhde)",
+      "Quick ratio vertaa nopeasti realisoitavia lyhytaikaisia varoja lyhytaikaisiin velkoihin yleensä varasto pois lukien. Nopeat varat 80 suhteessa velkoihin 100 antavat 0,8."
+    ],
+    "Debt-to-equity": [
+      "Velkaantumisaste (debt-to-equity)",
+      "Suhdeluku jakaa määritellyn velan omalla pääomalla. Velka 75 ja oma pääoma 50 antavat 1,5; velan määritelmät eroavat ja negatiivinen oma pääoma vaikeuttaa tulkintaa."
+    ],
+    "Interest coverage": [
+      "Korkokate",
+      "Yleinen mittari jakaa liiketoiminnan tuloksen ennen korkoja ja veroja korkokuluilla. EBIT 80 ja korko 20 antavat nelinkertaisen kattavuuden."
+    ],
+    "Discounted cash flow (DCF)": [
+      "Diskontattu kassavirta (DCF)",
+      "DCF arvioi nykyarvoa tulevista kassavirroista ja diskonttokoroista. 110:n saaminen vuoden kuluttua 10 %:n diskonttokorolla on nykyarvoltaan 100; ennusteet ovat epävarmoja."
+    ],
+    "Net present value (NPV)": [
+      "Nettonykyarvo (NPV)",
+      "NPV vähentää ulosmaksujen nykyarvon sisäänmaksujen nykyarvosta. 100:n investointi, jonka diskontatut tulot ovat 120, antaa oletuksillaan NPV:n 20."
+    ],
+    "Internal rate of return (IRR)": [
+      "Sisäinen korkokanta (IRR)",
+      "IRR on diskonttokorko, jolla NPV on nolla. Maksamalla 100 nyt ja saamalla 115 vuoden kuluttua IRR on 15 %; monimutkaisilla kassavirroilla voi olla useita ratkaisuja."
+    ],
+    "Payback period": [
+      "Takaisinmaksuaika",
+      "Yksinkertainen takaisinmaksuaika arvioi, milloin kertyneet nettokassatulot kattavat alkuperäisen kustannuksen. 120:n sijoittaminen ja 30:n vuotuinen tuotto antavat neljä vuotta, kun diskonttaus ja myöhemmät virrat jätetään huomiotta."
+    ],
+    "Book value": [
+      "Kirjanpitoarvo",
+      "Kirjanpitoarvo on laskentasääntöjen mukainen kirjattu määrä. 500:lla ostetun laitteen, jonka kertyneet poistot ovat 200, kirjanpitoarvo on 300 ennen muita oikaisuja."
+    ],
+    "Goodwill": [
+      "Liikearvo (goodwill)",
+      "Liikearvo voi syntyä yritysostossa, kun vastike ylittää yksilöitävät nettovarat kirjanpitosääntöjen mukaisesti. Sen arvo voi myöhemmin alentua; se ei ole käteistä."
+    ],
+    "Tax base": [
+      "Veropohja",
+      "Veropohja on rahamäärä tai arvo, johon verolaskenta kohdistuu. Jos sovellettava pohja on 500 ja tasavero 10 %, vero on 50 ennen oikaisuja."
+    ],
+    "Marginal tax rate": [
+      "Marginaaliveroaste",
+      "Marginaaliveroaste kohdistuu verotettavan tulon lisäosaan. 20 %:n marginaaliveroaste ei välttämättä tarkoita kaiken tulon verottamista 20 %:lla."
+    ],
+    "Effective tax rate": [
+      "Efektiivinen veroaste",
+      "Efektiivinen veroaste suhteuttaa kokonaisveron valittuun tulopohjaan. 150 vero 1 000:n tulosta vastaa 15 %:a, vaikka ylin marginaaliveroaste olisi suurempi."
+    ],
+    "Progressive tax": [
+      "Progressiivinen verotus",
+      "Progressiivinen vero soveltaa suurempia verokantoja pohjan suurempiin osiin. Oletusjärjestelmässä ensimmäiset 100 verotetaan 10 %:lla ja seuraavat 100 20 %:lla, jolloin kokonaisvero on 30."
+    ],
+    "Tax deduction": [
+      "Verovähennys",
+      "Vähennys yleensä pienentää veropohjaa, kun se sallitaan. Pohjasta 500 vähennettävä hyväksytty 100 jättää 400; todellinen kelpoisuus riippuu lainkäyttöalueesta."
+    ],
+    "Tax credit": [
+      "Verohyvitys",
+      "Joissakin järjestelmissä verohyvitys alentaa laskettua veroa suoraan. Vero 80 miinus hyväksytty hyvitys 20 jättää 60 paikallisten sääntöjen mukaisesti."
+    ],
+    "VAT": [
+      "Arvonlisävero (ALV)",
+      "ALV on kulutusvero, joka kerätään yleensä tuotanto- ja jakeluvaiheissa vähennyskelpoisen panosveron hyvityksin. Oletetulla 20 %:n verokannalla nettohinta 100 muuttuu 120:ksi."
+    ],
+    "Capital gain": [
+      "Luovutusvoitto",
+      "Luovutusvoitto on omaisuuserän toteutunut tai mitattu arvonnousu hankintamenoon verrattuna. Myynti hintaan 130 oston 100 jälkeen antaa 30 voittoa ennen oikaisuja; verosäännöt vaihtelevat."
+    ],
+    "Withholding tax": [
+      "Ennakonpidätys",
+      "Ennakonpidätyksessä maksaja pidättää summan veroa varten ja tilittää sen vaaditusti. Bruttomaksu 100 ja pidätys 10 antavat 90 saatua; lopullinen verovelka voi poiketa."
+    ],
+    "Tax residency": [
+      "Verotuksellinen asuinpaikka",
+      "Verotuksellinen asuinpaikka määrittää henkilön tai yhteisön veroaseman sovellettavien lakien ja sopimusten mukaan. Kansalaisuus ei aina yksin ratkaise sitä; fyysinen läsnäolo ja muut yhteydet voivat vaikuttaa."
+    ],
+    "Insurance premium": [
+      "Vakuutusmaksu",
+      "Vakuutusmaksu on suojasta maksettava hinta. Maksamalla 20 kuukaudessa kustannus on 240 vuodessa, jos hinta pysyy samana; suoja riippuu vakuutusehdoista."
+    ],
+    "Insurance deductible": [
+      "Omavastuu",
+      "Omavastuu on vakuutetun itse kantama määrä ennen sovellettavaa korvausta. Katetussa 500:n vahingossa ja 100:n omavastuulla yksinkertainen vakuutus voi maksaa 400."
+    ],
+    "Coverage limit": [
+      "Korvausraja",
+      "Korvausraja rajoittaa määriteltyjen vahinkojen korvausta vakuutusehtojen mukaan. Katettu 1 500:n vahinko 1 000:n rajalla voi jättää ainakin 500 korvaamatta."
+    ],
+    "Insurance exclusion": [
+      "Vakuutuksen rajoitusehto",
+      "Rajoitus määrittelee olosuhteet tai vahingot, joita vakuutus ei kata. Tulvarajoitus voi esimerkiksi jättää tulvavahingon korvaamatta, vaikka muut vesivahingot katettaisiin."
+    ],
+    "Insurance claim": [
+      "Vakuutuskorvaushakemus",
+      "Korvaushakemus on pyyntö vakuutusetuudesta katetun tapahtuman jälkeen. Hakemuksen tekeminen aloittaa arvioinnin, ei takaa hyväksyntää."
+    ],
+    "Underwriting": [
+      "Vakuutus- ja luottoriskin arviointi (underwriting)",
+      "Underwriting arvioi riskiä ja päättää, tarjotaanko suojaa tai rahoitusta ja millä ehdoilla. Arviointi voi johtaa erilaiseen maksuun, rajaan tai hylkäykseen."
+    ],
+    "Reinsurance": [
+      "Jälleenvakuutus",
+      "Jälleenvakuutus siirtää osan vakuuttajan riskistä toiselle vakuuttajalle sopimuksella. Se voi hajauttaa suuria tappioita mutta lisää altistusta jälleenvakuuttajalle."
+    ],
+    "Debit card": [
+      "Debit-kortti",
+      "Debit-kortti käyttää yleensä linkitetyn tilin varoja luottokorttilainan luomisen sijaan. Maksu voidaan valtuuttaa ennen lopullista tiliveloitusta."
+    ],
+    "Credit card": [
+      "Luottokortti",
+      "Luottokortti mahdollistaa maksujen rahoittamisen sovitussa luottorajassa. 50:n ostos voi kasvattaa jäljellä olevaa velkaa 50:llä; korko riippuu takaisinmaksusta ja sopimuksesta."
+    ],
+    "Payment authorization": [
+      "Maksun valtuutus",
+      "Valtuutus tarkistaa, voidaanko maksu hyväksyä, ja voi tehdä tilapäisen varauksen. Se ei välttämättä ole lopullinen rahansiirto kauppiaalle."
+    ],
+    "Clearing": [
+      "Maksuselvitys (clearing)",
+      "Clearing laskee ja täsmäyttää velvoitteet ennen lopullista selvitystä. Jos kaksi osallistujaa on toisilleen velkaa 100 ja 70, hyväksytty nettoutus voi jättää 30 maksuvelvoitteen."
+    ],
+    "Chargeback": [
+      "Takaisinveloitus (chargeback)",
+      "Chargeback peruu korttimaksun riitautusmenettelyssä korttiverkon sääntöjen mukaisesti. Se eroaa kauppiaan vapaaehtoisesta hyvityksestä, eikä sitä taata jokaisessa riidassa."
+    ],
+    "Refund": [
+      "Hyvitys",
+      "Hyvitys palauttaa aikaisemman maksun kokonaan tai osittain. 20 hyvitys 50:n ostoksesta jättää nettomaksun 30 ilman muita kuluja."
+    ],
+    "IBAN": [
+      "IBAN",
+      "IBAN on osallistuvien pankkijärjestelmien standardoitu tilitunniste. Se tunnistaa tilin, ei salasanaa; varmista vastaanottajan tiedot ennen siirtoja."
+    ],
+    "SWIFT": [
+      "SWIFT",
+      "SWIFT tarjoaa standardoitua turvallista viestintää rahoituslaitosten välillä. Viestit sisältävät maksuohjeita; varsinainen siirto selvitetään asiaankuuluvien tilien tai järjestelmien kautta."
+    ],
+    "SEPA": [
+      "SEPA",
+      "SEPA yhdenmukaistaa tiettyjä euromaksuja osallistuvien maiden ja laitosten välillä. Kaikki kansainväliset siirrot eivät ole SEPA-siirtoja; kelpoisuus riippuu maksujärjestelmästä."
+    ],
+    "Remittance": [
+      "Rahansiirto",
+      "Rahansiirto tarkoittaa yleensä rahan lähettämistä toiselle henkilölle, usein ulkomaille. 100:n lähettäminen 3:n maksulla voi maksaa lähettäjälle 103 sen mukaan, miten maksu veloitetaan."
+    ],
+    "Payment gateway": [
+      "Maksuyhdyskäytävä",
+      "Yhdyskäytävä ohjaa maksutietoja kauppiaan ja maksupalvelujen välillä. Se auttaa lähettämään tapahtumapyyntöjä, mutta ei välttämättä itse säilytä varoja."
+    ],
+    "Acquiring": [
+      "Korttimaksujen vastaanottopalvelu",
+      "Acquiring on kauppiaalle tarjottu korttimaksujen hyväksyntä- ja käsittelypalvelu. Kauppa voi saada myyntitulot sopimusmaksuilla vähennettynä selvityksen jälkeen."
+    ],
+    "Escrow": [
+      "Sulkutili (escrow)",
+      "Sulkutili pitää rahat tai omaisuuden, kunnes sovitut vapautusehdot täyttyvät. Välittäjä voi esimerkiksi vapauttaa maksun dokumentoidun toimituksen jälkeen; ehdot ja riskit vaihtelevat."
+    ],
+    "Payment reconciliation": [
+      "Maksujen täsmäytys",
+      "Täsmäytys vertaa maksutallenteita tiliotteisiin ja laskuihin. Jos kirjaukset näyttävät 100 mutta pankki hyvittää 97, ero voi olla maksu tai selvitettävä virhe."
+    ],
+    "Fixed expenses": [
+      "Kiinteät menot",
+      "Kiinteät menot pysyvät suhteellisen vakaina valitun ajanjakson tai toimintatason aikana. Kuukausivuokra 400 voi olla kiinteä, vaikka ruokamenot muuttuvat."
+    ],
+    "Variable expenses": [
+      "Muuttuvat menot",
+      "Muuttuvat menot muuttuvat toiminnan tai kulutuksen mukaan. 2:n maksaminen matkaa kohti tekee kuljetuskustannukseksi 20 kymmenellä matkalla ja 40 kahdellakymmenellä."
+    ],
+    "Disposable income": [
+      "Käytettävissä oleva tulo",
+      "Käytettävissä oleva tulo on sovellettavien välittömien verojen ja vastaavien vähennysten jälkeen jäljelle jäävä tulo käytetyn määritelmän mukaan. Tulo 1 000 miinus 150 jättää 850 kulutukseen tai säästämiseen."
+    ],
+    "Savings rate": [
+      "Säästämisaste",
+      "Säästämisaste suhteuttaa säästöt määriteltyyn tulomittariin. Kun käytettävissä olevista 500:n tuloista säästetään 100, aste on 20 %."
+    ],
+    "Sinking fund": [
+      "Varautumisrahasto",
+      "Varautumisrahastoon siirretään rahaa tiedossa olevaa tulevaa kulua varten. 240:n lasku kahdentoista kuukauden kuluttua voidaan rahoittaa säästämällä 20 kuukaudessa."
+    ],
+    "Cash reserve": [
+      "Kassavara",
+      "Kassavara koostuu nopeasti käytettävistä varoista epävarmoja tarpeita varten. Yritys, joka pitää 300 varalla palkanmaksun häiriöihin, ylläpitää reserviä eikä välttämättä tee sijoitusta."
+    ],
+    "Debt consolidation": [
+      "Velkojen yhdistäminen",
+      "Yhdistämisessä useita velkoja kootaan yhdeksi rahoitusjärjestelyksi. Maksujen väheneminen voi helpottaa hallintoa, mutta uusi kokonaiskustannus voi olla suurempi."
+    ],
+    "Loan term": [
+      "Laina-aika",
+      "Laina-aika on sovittu takaisinmaksun kesto. Pidempi aika voi pienentää jokaista maksuerää ja samalla lisätä kokonaiskorkoa muuten vastaavilla ehdoilla."
+    ],
+    "Installment": [
+      "Maksuerä",
+      "Maksuerä on ajoitettu velvoitteen osittainen maksu. Kuusi 50:n maksuerää kattaa 300, jos lisäkuluja ei ole."
+    ],
+    "Arrears": [
+      "Maksurästit",
+      "Maksurästit ovat eräpäivän jälkeen maksamatta olevia määriä. Maksamatta jäänyt 40:n erä voi aiheuttaa 40 rästiä ja sovellettavat lisäkulut."
+    ],
+    "Debt service": [
+      "Velanhoitomenot",
+      "Velanhoito on ajanjaksolla maksettava pääoma ja korko. 80 pääoman ja 20 koron maksaminen kuukaudessa tuottaa velanhoitomenoksi 100 ennen muita kuluja."
+    ],
+    "Unemployment rate": [
+      "Työttömyysaste",
+      "Työttömyysaste on työttömien osuus työvoimasta tilastollisen määritelmän mukaan. Kun työttömiä on 5 ja työllisiä 95, aste on 5 %, ei 5 % koko väestöstä."
+    ],
+    "Productivity": [
+      "Tuottavuus",
+      "Tuottavuus suhteuttaa tuotoksen panokseen, esimerkiksi työtunteihin. 60 yksikön tuotanto kymmenessä tunnissa antaa kuusi yksikköä tunnissa myyntihinnasta riippumatta."
+    ],
+    "Business cycle": [
+      "Suhdannekierto",
+      "Suhdannekierto kuvaa taloudellisen toiminnan vuorottelevia laajenemisen ja supistumisen jaksoja. Vaiheet eivät noudata kiinteää kalenteria tai ennustettavaa kestoa."
+    ],
+    "Money supply": [
+      "Rahan määrä",
+      "Rahan määrä mittaa rahamaisia saldoja määritellyillä raha-aggregaateilla. Käteinen ja kelvolliset pankkitalletukset voivat sisältyä; eri aggregaatit kattavat eri välineet."
+    ],
+    "Quantitative tightening (QT)": [
+      "Määrällinen kiristäminen (QT)",
+      "QT vähentää keskuspankin omaisuuserien omistuksia esimerkiksi antamalla arvopaperien erääntyä ilman täyttä uudelleensijoittamista. Vaikutukset likviditeettiin ja korkoihin riippuvat olosuhteista."
+    ],
+    "Yield curve": [
+      "Korkokäyrä",
+      "Korkokäyrä vertaa samankaltaisten velkojen tuottoja eri juoksuajoilla. Yhden vuoden tuotto 3 % ja kymmenen vuoden tuotto 4 % kuvaavat nousevaa kaltevuutta näissä kohdissa."
+    ],
+    "Primary market": [
+      "Ensisijaismarkkinat",
+      "Ensisijaismarkkinoilla myydään juuri liikkeeseen laskettuja arvopapereita sijoittajille. Uusia osakkeita laskeva yhtiö voi saada myyntituloja; myöhempi jälleenmyynti on erillinen tapahtuma."
+    ],
+    "Secondary market": [
+      "Jälkimarkkinat",
+      "Jälkimarkkinat vaihtavat aiemmin liikkeeseen laskettuja arvopapereita omistajien kesken. Olemassa olevan osakkeen ostaminen toiselta sijoittajalta ei yleensä rahoita liikkeeseenlaskijaa suoraan."
+    ],
+    "Issuer": [
+      "Liikkeeseenlaskija",
+      "Liikkeeseenlaskija luo arvopapereita tai instrumentteja sovellettavien sääntöjen mukaan. Joukkovelkakirjoja laskeva yritys ottaa sopimusvelvoitteita niiden omistajia kohtaan."
+    ],
+    "Broker": [
+      "Välittäjä",
+      "Välittäjä välittää asiakkaille kauppoja palveluehtojensa mukaisesti. Se voi periä palkkioita tai saada muita korvauksia; toteutus- ja säilytysjärjestelyt vaihtelevat."
+    ],
+    "Benchmark index": [
+      "Vertailuindeksi",
+      "Vertailuindeksi seuraa määriteltyä koria tai markkinasegmenttiä. Salkku, joka tuottaa 6 %, kun asianmukainen vertailuindeksi tuottaa 8 %, jää kaksi prosenttiyksikköä jälkeen."
+    ],
+    "Treasury bill": [
+      "Valtion velkasitoumus",
+      "Valtion velkasitoumus on lyhytaikainen valtion velkainstrumentti, joka myydään usein alle nimellisarvon. Ostaminen 98:lla ja 100:n saaminen eräpäivänä tuottaa 2 ennen kustannuksia."
+    ],
+    "Convertible bond": [
+      "Vaihtovelkakirja",
+      "Vaihtovelkakirja voidaan ehtojensa mukaan vaihtaa määrättyihin osakkeisiin. Sen arvo riippuu velan takaisinmaksun näkymistä ja vaihto-oikeuksista."
+    ],
+    "Forward contract": [
+      "Termiinisopimus (forward)",
+      "Termiini sopii tänään tulevan päivän kaupasta tai selvityksestä. Toisin kuin standardoidut pörssifutuurit, termiinit neuvotellaan usein yksilöllisesti ja altistavat osapuolet vastapuoliriskille."
+    ],
+    "Swap contract": [
+      "Vaihtosopimus (swap)",
+      "Swap vaihtaa osapuolten välillä sovittuja kassavirtoja tai altistuksia. Koronvaihtosopimus voi vaihtaa kiinteäkorkoiset maksut vaihtuvakorkoisiin maksuihin sopimuksen mukaan."
+    ],
+    "Option premium": [
+      "Optiopreemio",
+      "Preemio on optiosta maksettava hinta. Jos osto-optiosta maksetaan 3 yksiköltä ja sisäinen arvo eräpäivänä on 5, nettotulos on 2 yksiköltä ennen kuluja."
+    ],
+    "Gross profit": [
+      "Bruttovoitto",
+      "Bruttovoitto on liikevaihto miinus asianmukainen myynnin kustannus. Liikevaihto 250 ja myynnin kustannus 150 antavat bruttovoiton 100 ennen muita kuluja."
+    ],
+    "Operating profit": [
+      "Liikevoitto",
+      "Liikevoitto mittaa liiketoiminnan tulosta sovellettavan kirjanpitokäytännön mukaan. Bruttovoitto 100 miinus toimintakulut 60 antaa yksinkertaisessa esimerkissä 40."
+    ],
+    "Retained earnings": [
+      "Kertyneet voittovarat",
+      "Kertyneet voittovarat kokoavat kirjattuja voittoja vähennettyinä voitonjaolla ja asiaankuuluvilla oikaisuilla. Voitto 50 ja osingot 20 lisäävät voittovaroja 30:llä ennen muita muutoksia."
+    ],
+    "Inventory": [
+      "Vaihto-omaisuus",
+      "Vaihto-omaisuus sisältää myyntiä tai tuotantoa varten pidettävät tavarat ja materiaalit. Kymmenen kappaleen ostaminen hintaan 5 luo varastomenon 50 ennen muita hyväksyttäviä kustannuksia tai arvonalennuksia."
+    ],
+    "Accrual accounting": [
+      "Suoriteperusteinen kirjanpito",
+      "Suoriteperuste kirjaa taloudelliset tapahtumat kirjaamisedellytysten täyttyessä eikä ainoastaan rahan liikkuessa. Toimitettu palvelu voi tuottaa liikevaihtoa ennen asiakkaan maksua."
+    ],
+    "Cash accounting": [
+      "Maksuperusteinen kirjanpito",
+      "Maksuperusteinen kirjanpito kirjaa yleensä saadut ja maksetut summat, kun raha vaihtaa omistajaa sen sääntöjen mukaan. Seuraavassa kuussa maksava asiakas voi siirtää kirjattavan tulon siihen kuukauteen."
+    ],
+    "Contribution margin": [
+      "Katetuotto",
+      "Katetuotto on myyntituotto miinus muuttuvat kustannukset. Hintaan 20 myyminen muuttuvalla 12:n kustannuksella jättää 8 kiinteiden kulujen ja voiton kattamiseen."
+    ],
+    "Markup": [
+      "Hinnoittelulisä (markup)",
+      "Markup mittaa kustannuksen ylittävää lisäystä yleensä prosenttina kustannuksesta. Kustannus 80 ja myyntihinta 100 antavat 25 %:n lisän, mutta 20 %:n myyntikatteen."
+    ],
+    "Burn rate": [
+      "Kassankulutusvauhti (burn rate)",
+      "Nettokulutusvauhti kuvaa, kuinka nopeasti kassavarat pienenevät. Jos startup käyttää 50 ja saa 20 kuukaudessa, yksinkertaistettu nettokulutus on 30 kuukaudessa."
+    ],
+    "Cash runway": [
+      "Kassan riittävyysaika (runway)",
+      "Runway arvioi kuinka kauan käytettävissä oleva kassa riittää oletetulla kulutusvauhdilla. Kassa 300 ja kuukausittainen nettokulutus 30 merkitsevät kymmentä kuukautta, jos olosuhteet säilyvät."
+    ],
+    "Tick size": [
+      "Pienin hintaporras (tick size)",
+      "Tick size on kaupankäyntipaikan pienin sallittu hinnan muutosaskel. Porrastuksella 0,05 hinnat 10,00 ja 10,05 voivat olla sallittuja mutta 10,03 ei."
+    ],
+    "Lot size": [
+      "Kaupankäyntierän koko (lot size)",
+      "Eräkoko määrittää kaupankäyntimäärän tai sallitun määräaskeleen. 10 yksikön erä voi tarkoittaa, että toimeksiannot tehdään 10:n kerrannaisina markkinasääntöjen mukaisesti."
+    ],
+    "Notional value": [
+      "Nimellinen altistusarvo",
+      "Nimellisarvo mittaa position kohde-etuutta koskevaa altistusta. Sopimus 20 yksiköstä hintaan 50 on nimellisarvoltaan 1 000 eikä välttämättä maksettu vakuus."
+    ],
+    "Good-till-cancelled (GTC)": [
+      "Voimassa peruutukseen asti (GTC)",
+      "GTC pitää toimeksiannon aktiivisena toteutukseen, peruutukseen tai kaupankäyntipaikan määrittämään päättymiseen asti. Nimitys ei takaa rajatonta voimassaoloa kaikilla alustoilla."
+    ],
+    "Immediate-or-cancel (IOC)": [
+      "Toteuta heti tai peruuta (IOC)",
+      "IOC toteutuu heti sallittuun määrään asti ja peruuttaa toteutumattoman lopun. Jos 50:stä voidaan toteuttaa vain 30, loput 20 peruutetaan tavallisilla IOC-säännöillä."
+    ],
+    "Fill-or-kill (FOK)": [
+      "Toteuta kokonaan tai peruuta (FOK)",
+      "FOK edellyttää välitöntä täydellistä toteutusta tai peruutusta. Toimeksiantoa 50:stä ei toteuteta osittain, kun saatavilla on vain 30, tavallisilla FOK-säännöillä."
+    ],
+    "Mark price": [
+      "Viitehinta (mark price)",
+      "Jotkin johdannaisalustat käyttävät laskettua viitehintaa realisoitumattomille tuloksille tai likvidoinnille. Se voi erota viimeisestä toteutuneesta hinnasta kaupankäyntipaikan menetelmästä riippuen."
+    ],
+    "Margin call": [
+      "Lisävakuuspyyntö (margin call)",
+      "Margin call pyytää lisävakuutta tai altistuksen pienentämistä vaatimuksen rikkouduttua. Jotkin alustat likvidoivat automaattisesti antamatta aikaa vastata."
+    ],
+    "Doji": [
+      "Doji",
+      "Dojilla on samat tai hyvin lähellä toisiaan olevat avaus- ja päätöshinnat. Se kuvaa epävarmuutta tai tasapainoa ajanjaksolla, ei taattua käännekohtaa."
+    ],
+    "Hammer candlestick": [
+      "Vasarakynttilä",
+      "Vasarakuviossa on pieni runko lähellä yläreunaa ja pitkä alasuuntaan ulottuva varjo, jota usein tarkastellaan laskun jälkeen. Se kuvaa hinnan hylkäystä ajanjaksolla, ei todisteita toipumisesta."
+    ],
+    "Engulfing pattern": [
+      "Syleilevä kynttiläkuvio (engulfing)",
+      "Kuvio tarkoittaa yleensä, että toisen kynttilän todellinen runko peittää edellisen rungon vastakkaiseen suuntaan. Tulkinta riippuu asiayhteydestä eikä ole varma ennuste."
+    ],
+    "Momentum": [
+      "Momentum",
+      "Momentum kuvaa viimeaikaisen hintaliikkeen nopeutta tai voimakkuutta. Nousulla 100:sta 110:een viiden jakson aikana on yksinkertainen hintamomentum 10 tällä mittarilla."
+    ],
+    "Stochastic oscillator": [
+      "Stokastinen oskillaattori",
+      "Stokastinen oskillaattori vertaa päätöshintaa viimeaikaiseen ylimmän ja alimman hinnan vaihteluväliin. Päätös 90 vaihteluvälillä 50–100 antaa tavallisella kaavalla raaka-%K:n 80."
+    ],
+    "False breakout": [
+      "Väärä läpimurto",
+      "Väärä läpimurto tapahtuu, kun hinta ylittää tason mutta palaa entiseen vaihteluväliin. Nousu 100:n yläpuolelle ja putoaminen 98:aan voi havainnollistaa sitä jälkikäteen."
+    ],
+    "Market risk": [
+      "Markkinariski",
+      "Markkinariski on altistumista markkinahintojen, korkojen tai valuuttakurssien muutoksille. Omaisuuserän hinnan lasku 100:sta 80:een osoittaa 20:n mahdollisen markkinatappion."
+    ],
+    "Credit risk": [
+      "Luottoriski",
+      "Luottoriski on mahdollisuus, ettei lainanottaja tai liikkeeseenlaskija maksa sovittuja velvoitteita. Joukkovelkakirja voi menettää arvoaan, jos liikkeeseenlaskijan takaisinmaksukyky heikkenee."
+    ],
+    "Liquidity risk": [
+      "Likviditeettiriski",
+      "Likviditeettiriski kattaa omaisuuden myymisen vaikeuden kohtuullisilla hinnoilla tai maksujen hoitamisen eräpäivinä. Näennäinen 100:n arvo ei auta, jos ostajaa ei ole käteistä tarvittaessa."
+    ],
+    "Operational risk": [
+      "Operatiivinen riski",
+      "Operatiivinen riski syntyy epäonnistuneista prosesseista, ihmisistä, järjestelmistä tai ulkoisista tapahtumista. Maksujärjestelmän katkos voi aiheuttaa tappioita, vaikka omaisuushinnat ovat vakaita."
+    ],
+    "Concentration risk": [
+      "Keskittymäriski",
+      "Keskittymäriski on liiallinen altistus yhdelle omaisuuserälle, liikkeeseenlaskijalle tai yhteiselle riskilähteelle. Viiden saman toimialan omaisuuserän pitäminen voi edelleen aiheuttaa merkittävän yhteisen altistuksen."
+    ],
+    "Scenario analysis": [
+      "Skenaarioanalyysi",
+      "Skenaarioanalyysi tutkii tuloksia eri oletetuissa olosuhteissa. Myynnin 5 %, 15 % ja 30 % laskujen vertailu auttaa tarkastelemaan herkkyyttä ennustamatta todennäköisyyksiä."
+    ],
+    "Stress testing": [
+      "Stressitestaus",
+      "Stressitestaus tarkastelee kestävyyttä vakavien mutta uskottavien oletusten aikana. Suuren hintalaskun ja viivästyneiden maksujen testaus voi paljastaa haavoittuvuuksia; se ei kata kaikkia tulevia tapahtumia."
+    ],
+    "Total token supply": [
+      "Tokenien kokonaistarjonta",
+      "Kokonaistarjonta laskee yleensä liikkeeseen lasketut tokenit miinus tunnustetut poltot. Jos 1 000 luotiin ja 100 poltettiin, kokonaistarjonta on tällä määritelmällä 900; osa voi pysyä lukittuna."
+    ],
+    "Initial coin offering (ICO)": [
+      "Ensimmäinen kolikkoanti (ICO)",
+      "ICO jakaa tokeneita kerätäkseen resursseja projektille. Tokenoikeudet, tiedonantovelvollisuus, sääntelykohtelu ja projektin epäonnistumisen mahdollisuus vaihtelevat suuresti."
+    ],
+    "Utility token": [
+      "Hyötytoken (utility token)",
+      "Hyötytoken on tavallisesti suunniteltu antamaan pääsy palveluun tai toimintoon. Nimitys yksin ei määrittele oikeudellista luokitusta, lunastusoikeuksia tai hintavakautta."
+    ],
+    "Tokenized asset": [
+      "Tokenisoitu omaisuuserä",
+      "Tokenisointi edustaa omaisuuserää tai siihen liittyvää saamista digitaalisilla tokeneilla. Kiinteistöön liittyvä token ei automaattisesti välitä laillista omistusoikeutta; asiakirjat ja täytäntöönpanokelpoiset oikeudet ovat tärkeitä."
+    ],
+    "Real-world assets (RWA)": [
+      "Reaalimaailman omaisuuserät (RWA)",
+      "Kryptossa RWA tarkoittaa ketjun ulkopuolisia omaisuuseriä tai saatavia, joita edustetaan tai käytetään lohkoketjujärjestelmissä. Joukkovelkakirjaan sidottu token riippuu ketjun ulkopuolisista oikeudellisista ja säilytysjärjestelyistä."
+    ],
+    "Digital signature": [
+      "Digitaalinen allekirjoitus",
+      "Kryptografinen allekirjoitus antaa muiden varmentaa valtuutuksen ja viestin eheyden julkisella avaimella. Allekirjoitetun tapahtuman muuttaminen yleensä mitätöi allekirjoituksen; viestiä ei piiloteta."
+    ],
+    "Merkle tree": [
+      "Merkle-puu",
+      "Merkle-puu yhdistää tiivisteet juureksi, joka sitoutuu tietojoukkoon. Sisällyttämistodistus voi varmistaa yhden tietueen pienellä tiivistejoukolla kaikkien tietueiden lataamisen sijaan."
+    ],
+    "Chain reorganization": [
+      "Ketjun uudelleenjärjestely",
+      "Uudelleenjärjestely korvaa äskettäin hyväksytyn ketjuhistorian toisella kelvollisella historialla konsensussääntöjen mukaan. Aiemmin sisällytetyt tapahtumat voivat palata odottaviksi tai sisältyä muualla."
+    ],
+    "Account abstraction": [
+      "Tiliabstraktio",
+      "Tiliabstraktio mahdollistaa ohjelmoitavan tapahtumavaltuutuksen sen sijaan, että luotettaisiin vain yhteen avaimeen. Älytili voi vaatia useita hyväksyntöjä tai tukea palautusta koodinsa mukaisesti."
+    ],
+    "Maximal extractable value (MEV)": [
+      "Enimmäispoimittava arvo (MEV)",
+      "MEV tarkoittaa arvoa, jota voidaan saada valinnoilla tapahtumien sisällyttämisestä ja järjestämisestä lohkoissa. Tällaiset kannustimet voivat vaikuttaa käyttäjän toteutuskustannuksiin ja verkon suunnitteluun."
+    ],
+    "EVM": [
+      "Ethereumin virtuaalikone (EVM)",
+      "EVM on Ethereumin älysopimusten tavukoodin suoritusympäristö. Solmut käsittelevät toimintoja yhteisten sääntöjen mukaan voidakseen sopia tilamuutoksista."
+    ],
+    "Liquidity mining": [
+      "Likviditeettilouhinta",
+      "Likviditeettilouhinta palkitsee hyväksyttävän likviditeetin tarjoamisen kannustimilla, usein tokeneilla. Palkkiot voivat menettää arvoaan eivätkä välttämättä kata kohdeposition tappioita."
+    ],
+    "Health factor": [
+      "Terveyskerroin (health factor)",
+      "Jotkin lainaprotokollat laskevat terveyskerrointa oikaistusta vakuudesta ja velasta. Lähellä protokollan likvidointirajaa oleva arvo osoittaa haavoittuvuutta; kaavat eroavat."
+    ],
+    "Price impact": [
+      "Hintavaikutus",
+      "Hintavaikutus on kaupan oman koon aiheuttama muutos saatavilla olevaan noteeraukseen. Suurempi vaihto matalassa poolissa voi tuottaa huonomman keskihinnan ilman ulkopuolisia kaupankäyntejäkin."
+    ],
+    "Protocol treasury": [
+      "Protokollan rahasto",
+      "Protokollan rahasto säilyttää resursseja hyväksyttyihin tarkoituksiin, kuten kehitykseen tai kannustimiin. Sen omistukset eivät välttämättä ole jaettavissa tokenien omistajille."
+    ],
+    "Social engineering": [
+      "Sosiaalinen manipulointi",
+      "Sosiaalinen manipulointi houkuttelee ihmisiä paljastamaan tietoa tai hyväksymään toimia. Väitetty kiireinen tukipyyntö voi olla suunniteltu ohittamaan normaali varmistus."
+    ],
+    "Address poisoning": [
+      "Osoitemyrkytys",
+      "Osoitemyrkytys pyrkii saamaan harhaanjohtavan osoitteen tapahtumahistoriaan. Koko kohdeosoitteen vertaaminen riippumattomasti varmistettuun osoitteeseen auttaa välttämään virheellisiä siirtoja."
+    ],
+    "Recovery scam": [
+      "Palautushuijaus",
+      "Palautushuijaukset lupaavat palauttaa menetetyt varat maksua tai arkaluonteista tietoa vastaan. Taattu palautusväite ei ole näyttö kyvystä; älä paljasta lompakon salaisuuksia."
+    ],
+    "Loss aversion": [
+      "Tappionkarttaminen",
+      "Tappionkarttaminen kuvaa taipumusta kokea tappiot voimakkaammin kuin vastaavat voitot. 10:n menetys voi tuntua tuskallisemmalta kuin 10:n voitto palkitsevalta, mikä vaikuttaa päätöksiin."
+    ],
+    "Confirmation bias": [
+      "Vahvistusharha",
+      "Vahvistusharha suosii tietoa, joka tukee olemassa olevia uskomuksia. Henkilö voi huomata omistamaansa omaisuutta koskevat myönteiset ennusteet ja sivuuttaa uskottavan vastakkaisen näytön."
+    ],
+    "Sunk cost fallacy": [
+      "Uponneiden kustannusten harha",
+      "Harha pitää peruuttamattomia aiempia menoja syynä jatkaa. Jo käytettyä rahaa ei saada takaisin vain lisäämällä panoksia; tulevat kustannukset ja hyödyt ovat erillisiä kysymyksiä."
+    ]
+  }
+}
