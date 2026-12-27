@@ -35,12 +35,12 @@ function create(saved){
  else s.orders.push(p);
  return p.id;
  }
- function close(id,price,reason='manual',time=Date.now()){
+ function close(id,price,reason='manual',time=Date.now(),portion=1){
  if(!valid(price))throw Error('offline');
  const i=s.positions.findIndex(p=>p.id===id);if(i<0)throw Error('invalid');
- const p=s.positions.splice(i,1)[0],exitFee=Math.min(closeFee(p,price),Math.max(0,p.margin+pnl(p,price))),real=net(p,price);
+ if(!Number.isFinite(portion)||portion<=0||portion>1)throw Error('invalid');const whole=s.positions[i],p={...whole,qty:whole.qty*portion,margin:whole.margin*portion,fee:whole.fee*portion};if(portion===1)s.positions.splice(i,1);else{s.positions[i]={...whole,qty:whole.qty-p.qty,margin:whole.margin-p.margin,fee:whole.fee-p.fee};}const exitFee=Math.min(closeFee(p,price),Math.max(0,p.margin+pnl(p,price))),real=net(p,price);
  s.cash=round(s.cash+Math.max(0,p.margin+real));
- s.history.unshift({id:p.id,side:p.side,entry:p.entry,exit:price,qty:p.qty,margin:p.margin,lev:p.lev,pnl:round(real-p.fee),fees:round(p.fee+exitFee),reason,time});
+ s.history.unshift({id:p.id,side:p.side,entry:p.entry,exit:price,qty:p.qty,margin:p.margin,lev:p.lev,portion,pnl:round(real-p.fee),fees:round(p.fee+exitFee),reason,time});
  s.realized=round(s.realized+real-p.fee);s.history=s.history.slice(0,200);return real;
  }
  function cancel(id){const i=s.orders.findIndex(o=>o.id===id);if(i<0)throw Error('invalid');const o=s.orders.splice(i,1)[0];s.cash=round(s.cash+o.margin+o.fee);}
