@@ -21,7 +21,7 @@ function financeUI(lang){
 }
 window.sunlightFinanceUI=financeUI;
 const financeEmbedded=new Set(['en','uk','ru','pl','ar']);
-const financePackManifest={ro:{count:376,version:'20261227-2'},es:{count:376,version:'20261227-1'},fr:{count:376,version:'20261227-1'},de:{count:376,version:'20261227-1'},pt:{count:376,version:'20261227-1'},it:{count:376,version:'20261227-1'},hy:{count:376,version:'20261227-1'},ka:{count:376,version:'20261227-1'},nl:{count:376,version:'20261227-1'},tr:{count:376,version:'20261227-1'},el:{count:376,version:'20261227-1'},bg:{count:376,version:'20261227-1'},cs:{count:376,version:'20261227-1'}};
+const financePackManifest={ro:{count:376,version:'20261227-2'},es:{count:376,version:'20261227-1'},fr:{count:376,version:'20261227-1'},de:{count:376,version:'20261227-1'},pt:{count:376,version:'20261227-1'},it:{count:376,version:'20261227-1'},hy:{count:376,version:'20261227-1'},ka:{count:376,version:'20261227-1'},nl:{count:376,version:'20261227-1'},tr:{count:376,version:'20261227-1'},el:{count:376,version:'20261227-1'},bg:{count:376,version:'20261227-1'},cs:{count:376,version:'20261227-1'},sk:{count:376,version:'20261227-1'},hu:{count:376,version:'20261227-1'},sv:{count:376,version:'20261227-1'},nb:{count:376,version:'20261227-1'},da:{count:376,version:'20261227-1'}};
 const financePacks=new Map(),financePackPromises=new Map(),financePackErrors=new Set();
 const validTerms=new Set(rows.map(r=>r[1]));
 window.sunlightFinanceCoverage=Object.freeze(Object.fromEntries([...Object.keys(financeUIExtra),...Object.keys(financeUIPacked)].map(l=>[l,financeEmbedded.has(l)?rows.length:(financePackManifest[l]?.count||0)])));
