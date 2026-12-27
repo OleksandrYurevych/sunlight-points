@@ -1,0 +1,40 @@
+/* Dark journal and performance dashboard for closed demo records. */
+#sunpaper-journal{display:grid;gap:14px;background:#141522;color:#eeeaf7;border:1px solid #51466b;border-radius:12px;padding:clamp(12px,2vw,22px);margin:8px 0;min-width:0;overflow-wrap:anywhere}
+#sunpaper-journal[hidden]{display:none!important}
+#sunpaper-journal *{box-sizing:border-box;min-width:0}
+#sunpaper-journal .pj-head{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:12px}
+#sunpaper-journal h3,#sunpaper-journal h4{color:#e1c9ff!important;font-weight:750;margin:0 0 7px!important;line-height:1.4}
+#sunpaper-journal h3{font-size:clamp(20px,2.4vw,28px)}
+#sunpaper-journal h4{font-size:16px}
+#sunpaper-journal p{font-size:13px;line-height:1.65;color:#c9c5dc;margin:0}
+#sunpaper-journal .pj-course,#sunpaper-journal button{display:inline-flex;align-items:center;justify-content:center;background:#35274d;border:1px solid #8e6cc5;border-radius:8px;min-height:44px;color:#f0e5ff!important;font:650 13px/1.35 system-ui;text-decoration:none;cursor:pointer;padding:9px 12px;white-space:normal;overflow-wrap:anywhere}
+#sunpaper-journal .pj-filters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr)) auto auto;align-items:end;gap:8px}
+#sunpaper-journal .pj-field{display:grid;gap:5px;color:#cfc5e5;font-size:12px;font-weight:640}
+#sunpaper-journal :is(select,input,textarea){background:#141523;border:1px solid #57506b;border-radius:7px;min-height:44px;padding:8px 10px;color:#ece7fa;font:inherit;width:100%;color-scheme:dark}
+#sunpaper-journal :is(button,a,input,select,textarea,summary):focus-visible{outline:2px solid #e6caff;outline-offset:2px}
+#sunpaper-journal .pj-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+#sunpaper-journal .pj-metric{display:grid;gap:5px;padding:13px;background:linear-gradient(145deg,#282039,#1b1928);border:1px solid #59496e;border-radius:10px}
+#sunpaper-journal .pj-metric span{font-size:12px;color:#cbbce2;line-height:1.35}
+#sunpaper-journal .pj-metric strong{font-size:clamp(16px,1.6vw,23px);color:#e4d0ff;font-variant-numeric:tabular-nums}
+#sunpaper-journal .pj-positive{color:#85ebbe!important}
+#sunpaper-journal .pj-negative{color:#ffa0b2!important}
+#sunpaper-journal .pj-curve{background:#1a1828;border:1px solid #534367;padding:13px;border-radius:10px}
+#sunpaper-journal .pj-curve svg{display:block;width:100%;height:auto;max-height:300px;background:#12131d;border:1px solid #383448;border-radius:8px;margin:8px 0}
+#sunpaper-journal .pj-notice{color:#cbbfdf;font-size:12px;line-height:1.55}
+#sunpaper-journal .pj-records{display:grid;gap:10px}
+#sunpaper-journal .pj-record{display:grid;gap:9px;border:1px solid #4b405e;background:#1d1a2b;padding:15px;border-radius:10px}
+#sunpaper-journal .pj-record-heading{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;color:#f2e9fa}
+#sunpaper-journal .pj-record-heading>div{display:grid;gap:4px}
+#sunpaper-journal .pj-record-heading small{color:#c5b9d8;font-size:12px}
+#sunpaper-journal .pj-record-info{margin:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
+#sunpaper-journal .pj-record-info>div{padding:7px;background:#141523;border-radius:6px}
+#sunpaper-journal .pj-record-info dt{font-size:11px;color:#bfb3d8}
+#sunpaper-journal .pj-record-info dd{font-size:12px;margin:4px 0 0;color:#f0eafa;font-weight:650;overflow-wrap:anywhere}
+#sunpaper-journal .pj-reflect{border-top:1px solid #463b5c;padding-top:8px}
+#sunpaper-journal .pj-reflect summary{min-height:44px;padding:10px 0;cursor:pointer;color:#dec4ff;font-weight:650;font-size:13px}
+#sunpaper-journal .pj-reflect textarea{resize:vertical;line-height:1.5;display:block;margin:4px 0 8px}
+#sunpaper-journal .pj-save-status{color:#a5edcf;margin-inline-start:8px;font-size:12px}
+#sunpaper-journal .pj-empty{padding:20px;text-align:center}
+@media(max-width:1050px){#sunpaper-journal .pj-filters{grid-template-columns:repeat(3,minmax(0,1fr))}#sunpaper-journal .pj-record-info{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:650px){#sunpaper-journal .pj-metrics,#sunpaper-journal .pj-filters,#sunpaper-journal .pj-record-info{grid-template-columns:repeat(2,minmax(0,1fr))}#sunpaper-journal .pj-record{padding:11px}#sunpaper-journal .pj-course{width:100%}}
+@media(max-width:340px){#sunpaper-journal .pj-filters{grid-template-columns:minmax(0,1fr)}}
