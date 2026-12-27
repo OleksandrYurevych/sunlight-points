@@ -1,0 +1,1510 @@
+{
+  "version": 1,
+  "locale": "lv",
+  "entries": {
+    "Budget": [
+      "Budžets",
+      "Budžets paredz ienākumus un izdevumus noteiktā laikposmā. Ja ienākumi ir 1000 un izdevumi 800, sadalei atliek 200."
+    ],
+    "Savings": [
+      "Uzkrājumi",
+      "Uzkrājumi ir nākotnes vajadzībām atlikti līdzekļi. Krājot 50 mēnesī 12 mēnešus, uzkrājas 600 pirms procentiem."
+    ],
+    "Inflation": [
+      "Inflācija",
+      "Inflācija ir ilgstošs vispārējā cenu līmeņa kāpums, kas samazina pirktspēju. Ja preču grozs maksā 100 un vēlāk 110, tā cena pieaugusi par 10%."
+    ],
+    "Liquidity": [
+      "Likviditāte",
+      "Likviditāte ir iespēja ātri tirgoties, būtiski neietekmējot cenu. Tirgus ar daudziem pircējiem tuvu pašreizējai cenai ir likvīdāks nekā tirgus ar vienu attālu pirkšanas piedāvājumu."
+    ],
+    "Interest": [
+      "Procenti",
+      "Procenti ir aizņemšanās izmaksas vai atlīdzība par kapitāla aizdošanu. Pie 5% vienkāršās gada procentu likmes 1000 gada laikā dod 50 ienākumu vai izmaksu pirms komisijas maksām."
+    ],
+    "Diversification": [
+      "Diversifikācija",
+      "Diversifikācija sadala ekspozīciju starp dažādiem riska avotiem. Trīs aktīvi, kas uz notikumiem reaģē atšķirīgi, var mazināt koncentrāciju, bet nevar novērst zaudējumus."
+    ],
+    "Risk": [
+      "Risks",
+      "Risks ir nenoteiktība par iznākumu, tostarp zaudējumiem, kavētu piekļuvi vai neveiksmi. Aktīvam ar iespējamu 20% kritumu piemīt zaudējumu risks, pat ja tā cena var arī pieaugt."
+    ],
+    "Cash flow": [
+      "Naudas plūsma",
+      "Naudas plūsma mēra faktiski saņemto un samaksāto naudu. Uzņēmumam, kas šonedēļ saņem 300 un samaksā 400, neto naudas plūsma ir −100, pat ja uzskaitē reģistrēta peļņa."
+    ],
+    "Asset": [
+      "Aktīvs",
+      "Aktīvs ir īpašumā vai kontrolē esošs resurss, kas var sniegt ekonomisku labumu. Skaidra nauda, aprīkojums vai finanšu prasījums var būt aktīvi; to vērtība var mainīties."
+    ],
+    "Liability": [
+      "Saistības",
+      "Saistības ir pastāvošs pienākums nodot resursus. Aizdevuma atlikums 500 ir saistības, pat ja atmaksas termiņš ir nākamgad."
+    ],
+    "Order": [
+      "Rīkojums",
+      "Rīkojums sniedz tirgum norādījumus pirkt vai pārdot saskaņā ar noteiktiem nosacījumiem. Piedāvājot 100 vienības apmaiņā pret 50 cita aktīva vienībām, tiek izveidots rīkojums, bet ne obligāti pabeigts darījums."
+    ],
+    "Limit order": [
+      "Limita rīkojums",
+      "Pirkšanas limits nosaka maksimālo cenu, pārdošanas limits — minimālo. Pirkšanas limits 10 atļauj cenu 10 vai zemāku, taču rīkojumu var neizpildīt. SunPoint Center automātiskā savietošana izmanto precīzu cenas un daudzuma atbilstību."
+    ],
+    "Order book": [
+      "Rīkojumu grāmata",
+      "Rīkojumu grāmata parāda neizpildītos pirkšanas un pārdošanas piedāvājumus ar dažādām cenām un daudzumiem. Piedāvājums pirkt 10 vienības par 5 nav pierādījums, ka darījums par 5 jau noticis."
+    ],
+    "Trading pair": [
+      "Tirdzniecības pāris",
+      "Pāris rāda viena aktīva cenu citā aktīvā. Ja A/B=2, viena A vienība maksā divas B vienības. SP un MV ir projekta virtuālo aktīvu piemēri."
+    ],
+    "Trading volume": [
+      "Tirdzniecības apjoms",
+      "Apjoms mēra noteiktā laikposmā izpildītos darījumus vienībās vai kotācijas vērtībā. Darījumi ar 10 un 15 vienībām veido 25 vienību apjomu; atvērtos rīkojumus neieskaita."
+    ],
+    "Candlestick": [
+      "Japāņu svece",
+      "Svece apkopo intervāla atvēršanas, augstāko, zemāko un slēgšanas cenu. Ja O=10, H=14, L=9, C=12, ķermenis aptver 10–12, bet ēnas sasniedz 9 un 14."
+    ],
+    "Spread": [
+      "Cenu starpība (spread)",
+      "Spread ir starpība starp labāko pārdošanas un labāko pirkšanas cenu. Ja pircēji piedāvā 98 un pārdevēji prasa 100, starpība ir 2; tās ir netiešas tirdzniecības izmaksas, nevis komisijas maksa."
+    ],
+    "Reserved assets": [
+      "Rezervētie aktīvi",
+      "Aktīvus, kas rezervēti atvērtam rīkojumam, nevar iztērēt atkārtoti. Ja no 100 atlikuma rezervēti 30, līdz izpildei vai atbrīvošanai pieejami tikai 70."
+    ],
+    "Volatility": [
+      "Svārstīgums (volatilitāte)",
+      "Svārstīgums raksturo cenu izmaiņu lielumu, nevis virzienu. Cena, kas mainās no 100 uz 120 un tad uz 90, ir svārstīgāka par cenu, kas paliek tuvu 100."
+    ],
+    "Commission": [
+      "Komisijas maksa",
+      "Komisijas maksa ir skaidri noteikta maksa par pakalpojumu vai darījumu. Ja maksa ir 2% no 100, tā ir 2; faktiskās maksas atkarīgas no piemērojamajiem noteikumiem."
+    ],
+    "Income": [
+      "Ienākumi",
+      "Ienākumi ir noteiktā laikposmā nopelnītā vērtība. Alga 800 plus 100 no ārštata darba veido 900 ienākumu pirms atskaitījumiem."
+    ],
+    "Expense": [
+      "Izdevumi",
+      "Izdevumi ir izmaksas, kas radušās vajadzības apmierināšanai vai uzņēmējdarbībai. Īre 300 un pārtika 200 kopā veido 500 izdevumu."
+    ],
+    "Profit": [
+      "Peļņa",
+      "Peļņa ir ieņēmumi, no kuriem atskaitīti attiecīgie izdevumi laikposmā. Ieņēmumi 500 mīnus izmaksas 350 dod 150 peļņu pirms neiekļautajiem nodokļiem."
+    ],
+    "Loss": [
+      "Zaudējumi",
+      "Zaudējumi rodas, ja izmaksas pārsniedz ienākumus vai aktīvu pārdod zem tā iegādes izmaksām. Pirkums par 100 un pārdošana par 80 rada 20 zaudējumu pirms komisijas maksām."
+    ],
+    "Net worth": [
+      "Neto mantas vērtība",
+      "Neto mantas vērtība ir aktīvi mīnus saistības. Aktīvi 5000 un parādi 2000 dod neto mantas vērtību 3000."
+    ],
+    "Principal": [
+      "Pamatsumma",
+      "Pamatsumma ir sākotnējā vai neatmaksātā summa pirms procentiem. Aizdevumam 1000 ar 50 procentiem sākotnējā pamatsumma ir 1000."
+    ],
+    "Compound interest": [
+      "Saliktie procenti",
+      "Kapitalizējot procentus, ienesīgumu piemēro gan pamatsummai, gan uzkrātajam ienesīgumam. Pie nemainīgiem 10% gadā 100 kļūst par 110 un pēc diviem gadiem par 121, bez maksām."
+    ],
+    "Purchasing power": [
+      "Pirktspēja",
+      "Pirktspēja rāda, ko var iegādāties par noteiktu summu. Ja maize sadārdzinās no 2 līdz 2,5, par tiem pašiem 10 var nopirkt četrus klaipus piecu vietā."
+    ],
+    "Deflation": [
+      "Deflācija",
+      "Deflācija ir ilgstošs vispārējā cenu līmeņa kritums. Plašs cenu kritums par 2% atšķiras no viena produkta atlaides; parādu reālais slogs var pieaugt."
+    ],
+    "Emergency fund": [
+      "Ārkārtas uzkrājumu fonds",
+      "Ārkārtas fonds ir pieejami uzkrājumi neparedzētiem izdevumiem vai ienākumu zaudējumam. Pēkšņs remonts par 300 ilustrē likviditātes nozīmi."
+    ],
+    "Debt": [
+      "Parāds",
+      "Parāds ir aizņemta vērtība, kas saskaņā ar norunātajiem nosacījumiem jāatdod citai pusei. Aizdevums 1000, ko atmaksā piecos maksājumos pa 220, izmaksā par 100 vairāk nekā pamatsumma."
+    ],
+    "Collateral": [
+      "Nodrošinājums (ķīla)",
+      "Nodrošinājums garantē saistības, un saskaņā ar līgumu to var pārņemt vai pārdot, ja parādu neatmaksā. Aizdevums ar aktīvu 200 vērtībā kā nodrošinājumu var apdraudēt šo aktīvu."
+    ],
+    "Exchange rate": [
+      "Valūtas kurss",
+      "Valūtas kurss izsaka vienas valūtas cenu citā. Ja par vienu A dod divas B vienības, 10 A pārvēršas par 20 B pirms cenu starpības un maksām."
+    ],
+    "Real return": [
+      "Reālais ienesīgums",
+      "Reālais ienesīgums koriģē nominālo ienesīgumu atbilstoši inflācijai. 10% nominālais pieaugums pie 5% inflācijas dod aptuveni 4,76% reālo ienesīgumu: 1,10/1,05−1."
+    ],
+    "ROI": [
+      "Ieguldījumu atdeve (ROI)",
+      "ROI salīdzina neto ieguvumu ar sākotnējām izmaksām. Izmaksas 100 un neto ieņēmumi 120 dod ROI 20%; rādītājs pats par sevi neņem vērā laiku."
+    ],
+    "Portfolio": [
+      "Ieguldījumu portfelis",
+      "Portfelis ir turētu aktīvu kopums. Ja aktīvu pozīcijas 60 un 40 kopā veido 100, to sākotnējie svari ir 60% un 40%."
+    ],
+    "Drawdown": [
+      "Kritums no maksimuma (drawdown)",
+      "Drawdown mēra kritumu no iepriekšējā maksimuma. Portfelim, kas no 1000 samazinās līdz 750, kritums ir 25%; lai atgrieztos līdz 1000, vajadzīgs 33,3% pieaugums."
+    ],
+    "Position size": [
+      "Pozīcijas lielums",
+      "Pozīcijas lielums ir darījumā riskam pakļautā summa. Nopērkot 100 vienības par 2, nominālā ekspozīcija ir 200; tā atšķiras no potenciālā zaudējuma."
+    ],
+    "Risk/reward ratio": [
+      "Riska un ieguvuma attiecība",
+      "Šī attiecība salīdzina plānoto zaudējumu ar iespējamo ieguvumu. Riskēt ar 10, lai varētu iegūt 20, nozīmē 1:2; tas neko nepasaka par panākumu varbūtību."
+    ],
+    "Bid": [
+      "Pirkšanas piedāvājums (bid)",
+      "Bid ir pircēja piedāvātā cena. Piedāvājumi par 9 un 10 veido 10 kā labāko pirkšanas cenu, ja rīkojumi ir aktīvi."
+    ],
+    "Ask": [
+      "Pārdošanas piedāvājums (ask)",
+      "Ask ir pārdevēja prasītā cena. Aktīvi piedāvājumi par 11 un 12 veido 11 kā labāko pārdošanas cenu."
+    ],
+    "Market order": [
+      "Tirgus rīkojums",
+      "Tirgus rīkojums tiecas pēc tūlītējas izpildes pret pieejamiem rīkojumiem, nevis garantētas cenas. Lielu rīkojumu var izpildīt par vairākām cenām."
+    ],
+    "Stop order": [
+      "Stop rīkojums",
+      "Stop rīkojums aktivizējas, sasniedzot noteikto sliekšņa cenu saskaņā ar platformas noteikumiem. Stop tirgus rīkojumu ar slieksni 90 strauja krituma laikā var izpildīt zem 90."
+    ],
+    "Stop-limit order": [
+      "Stop limita rīkojums",
+      "Sliekšņa sasniegšana aktivizē limita, nevis tirgus rīkojumu. Pārdošanas stop pie 90 ar limitu 88 var palikt neizpildīts, ja cena nokrīt līdz 85."
+    ],
+    "Fill": [
+      "Rīkojuma izpilde (fill)",
+      "Fill ir izpildītā rīkojuma daļa. Ja no 100 vienībām tiek tirgotas 30, rīkojums daļēji izpildīts par 30 un paliek 70, ja daļēja izpilde ir atļauta."
+    ],
+    "Maker": [
+      "Likviditāti pievienojošs dalībnieks (maker)",
+      "Maker ievieto gaidošu rīkojumu rīkojumu grāmatā. Pirkšanas limits zem labākās pārdošanas cenas bieži papildina likviditāti, nevis tūlīt izpildās."
+    ],
+    "Taker": [
+      "Likviditāti izmantojošs dalībnieks (taker)",
+      "Taker tirgojas pret esošu rīkojumu, izmantojot pieejamo likviditāti. Tirgus pirkums, kas savietots ar esošu pārdošanas rīkojumu, ir tipisks piemērs."
+    ],
+    "Slippage": [
+      "Cenas novirze izpildē (slippage)",
+      "Slippage ir starpība starp gaidīto un faktisko izpildes cenu. Ja gaidāt 10, bet samaksājat 10,2, nelabvēlīgā novirze ir 0,2 par vienību."
+    ],
+    "Market depth": [
+      "Tirgus dziļums",
+      "Dziļums ir dažādos cenu līmeņos piedāvātais daudzums. Ja tikai 5 vienības pieejamas par 10 un 20 par 11, pirkums ar 10 vienībām var sasniegt otro līmeni."
+    ],
+    "Spot market": [
+      "Tūlītējo darījumu tirgus (spot)",
+      "Spot tirgū tirgo aktīvus piegādei saskaņā ar platformas parastajiem norēķinu noteikumiem. Monētas pirkšana spot tirgū atšķiras no līguma pirkšanas, kas seko tās cenai."
+    ],
+    "Futures": [
+      "Nākotnes līgumi (futures)",
+      "Fjūčeru līgums nosaka ekspozīciju pret aktīvu nākotnes norēķiniem saskaņā ar standartizētiem nosacījumiem. Tas var iegūt vai zaudēt vērtību bez pamataktīva turēšanas."
+    ],
+    "Perpetual contract": [
+      "Beztermiņa līgums",
+      "Beztermiņa atvasinātajam instrumentam parasti nav fiksēta beigu datuma. Finansējuma maksājumi un maržas noteikumi ietekmē tā izmaksas, un pozīcijas var tikt likvidētas."
+    ],
+    "Leverage": [
+      "Finanšu svira (leverage)",
+      "Finanšu svira palielina ekspozīciju attiecībā pret kapitālu. Ar 100 maržu un 5× sviru ekspozīcija ir 500; 10% nelabvēlīga kustība atbilst 50 pirms citām izmaksām."
+    ],
+    "Margin": [
+      "Marža",
+      "Marža ir nodrošinājums, kas vajadzīgs sviras ekspozīcijas uzturēšanai. Sākotnējās un uzturēšanas prasības atšķiras; kritums zem uzturēšanas prasībām var izraisīt likvidāciju."
+    ],
+    "Liquidation": [
+      "Piespiedu pozīcijas slēgšana (likvidācija)",
+      "Likvidācija ir piespiedu samazināšana vai slēgšana saskaņā ar nodrošinājuma noteikumiem. Sviras pozīciju var slēgt, pirms īpašnieks izvēlas izstāties; maksas un cenu pārrāvumi var pastiprināt zaudējumus."
+    ],
+    "Long position": [
+      "Garā pozīcija (long)",
+      "Garā pozīcija parasti gūst labumu, kad aktīva cena kāpj, un zaudē, kad tā krītas. Pirkšana par 10 un pārdošana par 12 dod 2 par vienību pirms izmaksām."
+    ],
+    "Short position": [
+      "Īsā pozīcija (short)",
+      "Īsā pozīcija parasti gūst peļņu, cenai krītot, un zaudē, tai kāpjot. Aizņemtu aktīvu pārdošana par 10 un atpirkšana par 8 dod 2 pirms izmaksām; zaudējumi var būt ievērojami."
+    ],
+    "Funding rate": [
+      "Finansējuma likme (funding rate)",
+      "Finansējums ir periodisks maksājums starp pusēm daudzos beztermiņa līgumu tirgos. Likmes zīme un aprēķins nosaka maksātāju; tā var vairākkārt mainīties."
+    ],
+    "OHLC": [
+      "OHLC",
+      "OHLC nozīmē atvēršanas, augstāko, zemāko un slēgšanas cenu. Vērtības 10, 13, 8, 11 apkopo periodu, bet neatklāj cenu secību tā ietvaros."
+    ],
+    "Timeframe": [
+      "Laika ietvars",
+      "Laika ietvars ir intervāls, ko attēlo viena diagrammas svece. Četras 15 minūšu sveces aptver vienu stundu, taču viena stundas svece slēpj to iekšējās svārstības."
+    ],
+    "Trend": [
+      "Tendence",
+      "Tendence ir noturīgs cenu virziens novērotā laikposmā. Augstāki maksimumi un augstāki minimumi var raksturot augšupejošu tendenci, bet negarantē tās turpinājumu."
+    ],
+    "Support": [
+      "Atbalsta līmenis",
+      "Atbalsts ir zona, kurā pirkšana iepriekš bremzējusi kritumus. Vairāki atlēcieni ap 90 var norādīt uz atbalstu, taču šo līmeni var pārvarēt."
+    ],
+    "Resistance": [
+      "Pretestības līmenis",
+      "Pretestība ir zona, kurā pārdošana iepriekš bremzējusi kāpumus. Cenas atgriešanās lejup ap 110 var norādīt uz pretestību, neparedzot nākotnes cenas."
+    ],
+    "Moving average (MA)": [
+      "Slīdošais vidējais (MA)",
+      "Vienkāršais slīdošais vidējais izlīdzina noteiktu skaitu nesenu novērojumu. Cenām 10, 12, 14 trīs periodu vidējais ir 12; tas atpaliek no cenas."
+    ],
+    "EMA": [
+      "Eksponenciālais slīdošais vidējais (EMA)",
+      "EMA piešķir lielāku svaru nesenajām cenām nekā senākajām. Tas reaģē ātrāk nekā tāda paša garuma vienkāršais vidējais, bet joprojām var radīt maldinošus signālus."
+    ],
+    "RSI": [
+      "Relatīvā spēka indekss (RSI)",
+      "RSI ir impulsa oscilators, kas salīdzina nesenos kāpumus un kritumus skalā no 0 līdz 100. Rādījums virs 70 var liecināt par spēcīgu neseno kāpumu, nevis automātisku pārdošanas signālu."
+    ],
+    "MACD": [
+      "Slīdošo vidējo konverģence un diverģence (MACD)",
+      "MACD parasti atņem lēnāku EMA no ātrāka EMA un salīdzina ar signāla līniju. Tas raksturo tendences impulsu; līniju krustojumi nav garantētas prognozes."
+    ],
+    "Bull market": [
+      "Augošs jeb buļļu tirgus",
+      "Buļļu tirgus ir plaši augošs tirgus ilgstošā periodā. Viena pozitīva diena nav pietiekama, lai to konstatētu."
+    ],
+    "Bear market": [
+      "Krītošs jeb lāču tirgus",
+      "Lāču tirgus ir ilgstošs plašs kritums. Tā laikā var būt īslaicīgi kāpumi, neizbeidzot ilgāko lejupslīdi."
+    ],
+    "Consolidation": [
+      "Konsolidācija",
+      "Konsolidācija raksturo relatīvi šauras cenu kustības periodu pēc tendences vai starp tendencēm. Cenas, kas svārstās starp 95 un 105, var ilustrēt diapazonu."
+    ],
+    "ATH / ATL": [
+      "Vēsturiskais maksimums/minimums (ATH/ATL)",
+      "ATH un ATL ir augstākā un zemākā reģistrētā cena noteiktā vēsturē. Tie atkarīgi no platformas un datu pārklājuma un var tikt pārspēti."
+    ],
+    "Blockchain": [
+      "Blokķēde",
+      "Blokķēde glabā sakārtotus ierakstus saistītos blokos, kurus pārbauda saskaņā ar tīkla noteikumiem. Veca ieraksta mainīšanai parasti jāpārvar tīkla drošības priekšnoteikumi; tā nav absolūti nemainīga."
+    ],
+    "Cryptocurrency": [
+      "Kriptovalūta",
+      "Kriptovalūta ir digitāls aktīvs, kura pārskaitījumos izmanto kriptogrāfisku autorizāciju un tīkla virsgrāmatu. Tās tirgus vērtība var svārstīties, un tā nav tas pats, kas bankas noguldījums."
+    ],
+    "Bitcoin (BTC)": [
+      "Bitcoin (BTC)",
+      "Bitcoin ir vienādranga tīkls ar savu aktīvu BTC, kas izmanto darba apliecinājumu. Darījumus reģistrē tā blokķēdē; īpašumtiesības un cena ir atšķirīgi jautājumi."
+    ],
+    "Ethereum (ETH)": [
+      "Ethereum (ETH)",
+      "Ethereum ir programmējama blokķēde, kas izmanto ETH tīkla maksām un likmes apliecinājumā balstītai drošībai. Lietotnes var izpildīt viedos līgumus, nevis tikai pārskaitīt atlikumus."
+    ],
+    "Coin": [
+      "Tīkla pamata monēta (coin)",
+      "Coin parasti ir blokķēdes pamata aktīvs, piemēram, BTC Bitcoin tīklā vai ETH Ethereum tīklā. Pamata monētas var izmantot tīkla maksām."
+    ],
+    "Token": [
+      "Tokens",
+      "Blokķēdes tokens parasti apzīmē tiesības vai atlikumus, ko esošā tīklā pārvalda līgums vai protokols. Tam nav obligāti savas blokķēdes vai tirgus vērtības."
+    ],
+    "Altcoin": [
+      "Altkoini",
+      "Altkoini ir neformāls apzīmējums kriptovalūtām, kas nav Bitcoin, ar dažādu lietojumu. Apzīmējums viens pats neko nepasaka par kvalitāti vai risku."
+    ],
+    "Stablecoin": [
+      "Stabilā kriptomonēta (stablecoin)",
+      "Stablecoin tiecas sekot atsauces vērtībai, bieži fiat valūtai. Rezerves, nodrošinājums vai algoritmi var uzturēt piesaisti, taču tokens to joprojām var zaudēt."
+    ],
+    "Depeg": [
+      "Cenas piesaistes zaudēšana (depeg)",
+      "Depeg notiek, kad aktīvs novirzās no mērķa cenas. Dolāram piesaistīts tokens, kas tirgojas par 0,85 dolāriem, ilustrē 15% novirzi zem mērķa."
+    ],
+    "Tokenomics": [
+      "Tokenu ekonomika (tokenomics)",
+      "Tokenomics raksturo tokenu sistēmas piedāvājumu, sadalījumu, atbrīvošanas grafikus un ekonomiskos stimulus. Gaidāma liela atbloķēšana var palielināt apgrozībā esošo piedāvājumu, negarantējot cenas kritumu."
+    ],
+    "Market capitalization": [
+      "Tirgus kapitalizācija",
+      "Tirgus kapitalizācija parasti ir apgrozībā esošais piedāvājums, reizināts ar pašreizējo cenu. Miljons vienību par 2 dod 2 miljonus; tā nav ieguldītā vai izmaksai pieejamā nauda."
+    ],
+    "Circulating supply": [
+      "Apgrozībā esošais piedāvājums",
+      "Apgrozībā esošais piedāvājums novērtē sabiedrībai pieejamās vienības pēc datu sniedzēja metodikas. Ja ir 1000 tokenu, bet 400 izslēgti kā bloķēti, apgrozībā esošais piedāvājums var būt 600."
+    ],
+    "Maximum supply": [
+      "Maksimālais piedāvājums",
+      "Maksimālais piedāvājums ir emisijas augšējā robeža saskaņā ar protokola noteikumiem, ja tāda pastāv. Robeža 1000 nenozīmē, ka visas 1000 vienības jau emitētas."
+    ],
+    "FDV": [
+      "Pilnībā atšķaidīts novērtējums (FDV)",
+      "FDV novērtē vērtību, reizinot plašāku piedāvājuma rādītāju, bieži maksimālo piedāvājumu, ar pašreizējo cenu. Robeža 1000 par cenu 2 dod 2000, atkarībā no datu sniedzēja definīcijas."
+    ],
+    "Minting": [
+      "Tokenu emisija (minting)",
+      "Minting rada jaunas vienības saskaņā ar tokena vai protokola noteikumiem. 100 jaunu tokenu emisija palielina kopējo piedāvājumu par 100, ja citas izmaiņas to nekompensē."
+    ],
+    "Token burn": [
+      "Tokenu dedzināšana",
+      "Dedzināšana izņem tokenus no izlietojamā piedāvājuma saskaņā ar protokola noteikumiem. Sadedzinot 100 no 1000, paliek 900 izlietojamu vienību, ja nekas cits nemainās; cenai nav obligāti jāpieaug."
+    ],
+    "Vesting": [
+      "Pakāpeniska atbloķēšana (vesting)",
+      "Vesting nodrošina piešķirto tokenu pieejamību saskaņā ar nosacījumiem vai grafiku. Piešķīrums 120, kas atbrīvots 12 vienādās mēneša daļās, dod 10 mēnesī."
+    ],
+    "Halving": [
+      "Atlīdzības samazināšana uz pusi (halving)",
+      "Halving uz pusi samazina protokolā noteikto emisijas atlīdzību. Atlīdzības samazināšana no 6 uz 3 samazina šo emisijas daļu, nevis esošos atlikumus."
+    ],
+    "Hash": [
+      "Jaucējvērtība (hash)",
+      "Jaucējvērtība ir fiksēta garuma datu kopsavilkums, ko aprēķina ar jaukšanas funkciju. Nelielas ievades izmaiņas parasti ievērojami maina rezultātu; jaukšana nav šifrēšana."
+    ],
+    "Block": [
+      "Bloks",
+      "Bloks grupē ierakstus un metadatus saskaņā ar blokķēdes noteikumiem. Parasti tas atsaucas uz iepriekšējo bloku; tīkli atšķiras pēc bloku pieņemšanas veida."
+    ],
+    "Node": [
+      "Tīkla mezgls (node)",
+      "Mezgls ir programmatūra vai ierīce, kas piedalās tīklā. Daži mezgli pārbauda ierakstus neatkarīgi; citi apkalpo vieglākus klientus vai pārsūta datus."
+    ],
+    "Consensus": [
+      "Konsenss",
+      "Konsenss ietver noteikumus un mehānismus, kas ļauj dalībniekiem vienoties par derīgo virsgrāmatas stāvokli. Atšķirīgi protokoli izmanto atšķirīgus veidus konkurējošu vēsturu atrisināšanai."
+    ],
+    "Proof of Work (PoW)": [
+      "Darba apliecinājums (PoW)",
+      "PoW izmanto skaitļošanas darbu, lai konkurējošu bloku vēsturu ierosināšana būtu dārga. Bitcoin racēji meklē derīgas jaucējvērtības, savukārt mezgli pārbauda rezultātus."
+    ],
+    "Proof of Stake (PoS)": [
+      "Likmes apliecinājums (PoS)",
+      "PoS izmanto piesaistītās likmes un protokola stimulus, lai izvēlētos vai disciplinētu validatorus. Noteikumi atšķiras, un negodprātīga rīcība var izraisīt sodus."
+    ],
+    "Mining": [
+      "Kriptorakšana (mining)",
+      "Rakšana PoW ietver sacensību derīgu bloku radīšanā ar aprēķiniem. Atlīdzības, aparatūras un enerģijas izmaksas nosaka ekonomiskos rezultātus; peļņa nav garantēta."
+    ],
+    "Validator": [
+      "Validators",
+      "Validators piedalās bloku pārbaudē vai ierosināšanā saskaņā ar konsensa noteikumiem. Daudzās PoS sistēmās tam jāieķīlā aktīvi kā likme un jāizpilda pieejamības prasības."
+    ],
+    "Transaction ID (TxID)": [
+      "Darījuma identifikators (TxID)",
+      "Darījuma identifikators identificē tīkla darījumu un palīdz atrast tā statusu blokķēdes pārlūkā. Identifikators viens pats nepierāda veiksmīgu izpildi."
+    ],
+    "Confirmation": [
+      "Apstiprinājums",
+      "Apstiprinājums norāda darījuma iekļaušanu vai turpmākus blokus saskaņā ar tīkla noteikumiem. Vairāk apstiprinājumu bieži samazina atcelšanas risku, bet pieņemšanas noteikumi atšķiras."
+    ],
+    "Finality": [
+      "Galīgums (finality)",
+      "Galīgums raksturo, cik droši tīkls darījumu uzskata par noregulētu. Daži protokoli piedāvā varbūtisku galīgumu, citi — skaidru finalizēšanu pie noteiktiem priekšnoteikumiem."
+    ],
+    "Mempool": [
+      "Gaidošo darījumu kopa (mempool)",
+      "Mempool ir mezgla neapstiprināto darījumu kopa, kas gaida iekļaušanu blokā. Mezglos var būt atšķirīgas gaidošo darījumu kopas, un iekļaušana nav garantēta."
+    ],
+    "Gas": [
+      "Gāze (gas)",
+      "Gāze mēra skaitļošanas resursu izmantojumu tādos tīklos kā Ethereum. Izmantotā gāze, reizināta ar faktisko gāzes cenu, nosaka maksas sastāvdaļu; sarežģītām darbībām bieži vajag vairāk gāzes."
+    ],
+    "Smart contract": [
+      "Viedais līgums",
+      "Viedais līgums ir tīklā izpildāms kods, kas maina stāvokli saskaņā ar noteiktiem noteikumiem. Darījuma konta līgums var atbrīvot līdzekļus, ja izpildīti tā kodētie nosacījumi, taču joprojām iespējamas koda kļūdas vai nepareizi ievades dati."
+    ],
+    "Layer 1": [
+      "Pirmais slānis (Layer 1)",
+      "Pirmais slānis ir pamata blokķēde, kur tās pašas konsenss nodrošina darījumu norēķinus. Bitcoin un Ethereum ir piemēri; to drošība un jauda atšķiras."
+    ],
+    "Layer 2": [
+      "Otrais slānis (Layer 2)",
+      "Otrā slāņa sistēmas apstrādā darbības ārpus pamata izpildes slāņa un izmanto L1 daļai norēķinu vai drošības funkciju. Konstrukcijām ir atšķirīgi līdzekļu izņemšanas un uzticēšanās priekšnoteikumi."
+    ],
+    "Fork": [
+      "Atzarojums (fork)",
+      "Fork ir atšķirība blokķēdes vēsturē vai protokola noteikumos. Hard fork var izveidot nesaderīgus noteikumus; tas ne vienmēr rada atsevišķu ilgstošu valūtu."
+    ],
+    "Bridge": [
+      "Starpķēžu tilts (bridge)",
+      "Tilts pārsūta ziņojumus vai aktīvu attēlojumus starp tīkliem. Tas var bloķēt aktīvus vienā tīklā un emitēt to attēlojumus citā; kļūmes var radīt zaudējumus."
+    ],
+    "Oracle": [
+      "Orākuls",
+      "Orākuls nodrošina blokķēdes lietotnei datus, piemēram, ārēju cenu. Ja aizdošanas līgums saņem nepareizu cenu, arī tā lēmumi var būt nepareizi."
+    ],
+    "DeFi": [
+      "Decentralizētās finanses (DeFi)",
+      "DeFi attiecas uz finanšu lietotnēm, kas veidotas uz blokķēdes protokoliem un bieži pieejamas tieši no maka. Koda, pārvaldības, likviditātes un orākulu riski joprojām pastāv."
+    ],
+    "CEX": [
+      "Centralizēta birža (CEX)",
+      "CEX ir centralizētas organizācijas pārvaldīta birža, kura bieži glabā klientu aktīvus. Konta atlikumi var būt iekšēji ieraksti, nevis tieši blokķēdes aktīvi."
+    ],
+    "DEX": [
+      "Decentralizēta birža (DEX)",
+      "DEX izpilda apmaiņas, izmantojot blokķēdes protokolus, parasti ar lietotāju makiem. Daļa izmanto likviditātes kopas, citas — rīkojumu grāmatas; viedo līgumu riski saglabājas."
+    ],
+    "AMM": [
+      "Automatizēts tirgus veidotājs (AMM)",
+      "AMM izmanto noteikumu apmaiņas cenu kotēšanai no apvienotiem aktīviem. Izplatīts modelis izmanto x×y=k; viena aktīva pirkšana maina attiecību un tādējādi kotēto cenu."
+    ],
+    "Liquidity pool": [
+      "Likviditātes kopa (liquidity pool)",
+      "Kopā ir aktīvi, kas pieejami protokola apmaiņām vai citām darbībām. Tās lielums un aktīvu sastāvs ietekmē kotācijas, maksas un nodrošinātāju ekspozīciju."
+    ],
+    "Liquidity provider (LP)": [
+      "Likviditātes nodrošinātājs (LP)",
+      "LP piešķir aktīvus tirgum vai kopai saskaņā ar tās noteikumiem. Var uzkrāties komisijas maksas, bet aktīvu cenu izmaiņas un līguma kļūmes var radīt zaudējumus."
+    ],
+    "Impermanent loss": [
+      "Nepastāvīgie zaudējumi (impermanent loss)",
+      "Nepastāvīgie zaudējumi salīdzina AMM nodrošinātāja pozīciju ar vienkāršu noguldīto aktīvu turēšanu pēc to relatīvo cenu izmaiņām. Maksas var tos kompensēt, taču izņemšana var realizēt starpību kā zaudējumus."
+    ],
+    "Staking": [
+      "Staking (aktīvu piesaiste likmei)",
+      "Staking protokolā piesaista aktīvus tīkla konsensa atbalstam, iespējami saņemot atlīdzību. Bloķēšana, sodi un cenu zaudējumi var pārsniegt atlīdzību; biržu produkti var darboties citādi."
+    ],
+    "Yield farming": [
+      "Ienesīguma kultivēšana (yield farming)",
+      "Yield farming izmanto DeFi pozīcijas, lai meklētu komisijas maksas, procentus vai stimulējošus tokenus. Norādītā ienesīguma vērtības var ātri mainīties un nav garantēta peļņa."
+    ],
+    "APR": [
+      "Gada procentu likme (APR)",
+      "APR vienkāršajā piemērā pārrēķina likmi gada izteiksmē, nepieņemot atkārtotu ieguldīšanu. Pie 12% vienkāršās gada likmes 100 gada laikā nopelna 12 pirms maksām; kreditēšanas informācija var ietvert maksas."
+    ],
+    "APY": [
+      "Efektīvais gada ienesīgums (APY)",
+      "APY izsaka gada pieaugumu ar kapitalizāciju pie norādītiem pieņēmumiem. Nemainīgs 1% mēnesī, atkārtoti ieguldīts, dod aptuveni 12,68% gadā; faktiskie rezultāti var atšķirties."
+    ],
+    "TVL": [
+      "Kopējā bloķētā vērtība (TVL)",
+      "TVL aplēš protokolā noguldīto aktīvu pašreizējo vērtību. Protokola TVL var kāpt tikai tokenu cenu kāpuma dēļ; uzskaites metodes atšķiras."
+    ],
+    "DAO": [
+      "Decentralizēta autonoma organizācija (DAO)",
+      "DAO koordinē lēmumus ar saskaņotiem pārvaldības mehānismiem, bieži līgumiem un balsošanu. Balsstiesības var būt koncentrētas; decentralizācija atšķiras pēc konstrukcijas."
+    ],
+    "NFT": [
+      "Neaizvietojams tokens (NFT)",
+      "NFT ir tokens, ko atšķir pēc identifikatora, nevis savstarpēji aizvietojamām vienībām. Ar mākslas darbu saistīta NFT īpašumtiesības automātiski nenodrošina autortiesības."
+    ],
+    "Wallet": [
+      "Digitālais maks",
+      "Maks pārvalda akreditācijas datus vai saskarnes darījumu autorizācijai. Aktīvi reģistrēti virsgrāmatā, nevis fiziski glabāti maka lietotnē."
+    ],
+    "Public address": [
+      "Publiskā adrese",
+      "Adrese identificē mērķi vai kontu tīklā. Adresi, kas saderīga ar vienu ķēdi, var nebūt droši izmantot citā; pārbaudiet tīklu un saņēmēju."
+    ],
+    "Private key": [
+      "Privātā atslēga",
+      "Privātā atslēga autorizē parakstus, kas kontrolē aktīvus vai kontus. Ikviens, kas to iegūst, var pārņemt kontroli; to nedrīkst izpaust atbalsta darbiniekiem vai ievadīt nepazīstamās vietnēs."
+    ],
+    "Seed phrase": [
+      "Atkopšanas frāze (seed phrase)",
+      "Atkopšanas frāze var atjaunot maka atslēgas saskaņā ar to atvasināšanas noteikumiem. Ikviens ar šo frāzi var atjaunot maku; nekad neizpaudiet to sarakstē, ekrānattēlos vai video nodarbībās."
+    ],
+    "Custodial wallet": [
+      "Glabātāja pārvaldīts maks",
+      "Glabātājs pārvalda atslēgas vai piekļuvi aktīviem lietotāja vārdā. Konta atkopšana var būt vieglāka, taču piekļuve ir atkarīga no pakalpojumu sniedzēja maksātspējas un noteikumiem."
+    ],
+    "Self-custody": [
+      "Patstāvīga aktīvu glabāšana (self-custody)",
+      "Patstāvīga glabāšana nozīmē, ka lietotājs pats kontrolē parakstīšanas datus. Atkopšanas informācijas zaudēšana vai ļaunprātīga darījuma parakstīšana var neatgriezeniski liegt piekļuvi aktīviem."
+    ],
+    "Hot wallet": [
+      "Tiešsaistes maks (hot wallet)",
+      "Tiešsaistes maks izmanto parakstīšanas datus ar internetu savienotā vidē. Tas var būt ērts, taču pakļauts ļaunprogrammatūras un pikšķerēšanas riskam."
+    ],
+    "Cold wallet": [
+      "Bezsaistes maks (cold wallet)",
+      "Aukstā glabāšana tur parakstīšanas datus bezsaistē. Tā samazina dažus tiešsaistes riskus, taču joprojām iespējami fiziski zudumi, sliktas rezerves kopijas un ļaunprātīgi apstiprinājumi."
+    ],
+    "2FA": [
+      "Divfaktoru autentifikācija (2FA)",
+      "2FA prasa divus atšķirīgus autentifikācijas faktorus, piemēram, paroli un aparatūras atslēgu. Tā palīdz aizsargāt kontus, bet nevar atcelt darījumu, kas parakstīts ar nozagtu atslēgu."
+    ],
+    "Phishing": [
+      "Pikšķerēšana (phishing)",
+      "Pikšķerēšanā krāpnieki izliekas par uzticamiem pakalpojumiem, lai nozagtu akreditācijas datus vai atļaujas. Viltus atbalsta ziņa, kas prasa atkopšanas frāzi, ir brīdinājuma zīme neatkarīgi no tās noformējuma."
+    ],
+    "Rug pull": [
+      "Krāpnieciska projekta pamešana (rug pull)",
+      "Rug pull ir krāpnieciska projekta izbeigšana, kurā operatori iztukšo līdzekļus vai pamet solīto vērtību. Kvalitatīva vietne vai audits šo risku nenovērš."
+    ],
+    "Pump and dump": [
+      "Mākslīga cenas celšana un izpārdošana (pump and dump)",
+      "Pump-and-dump shēmā mākslīgi reklamē aktīvu, pirms iekšējās personas pārdod pie pieaugušā pieprasījuma. Vēlākie pircēji var ciest zaudējumus, pieprasījumam sabrūkot; koordinēta manipulācija var būt nelikumīga."
+    ],
+    "FOMO": [
+      "Bailes palaist garām iespēju (FOMO)",
+      "FOMO ir spiediens rīkoties, jo šķiet, ka citi pelna. Straujš cenas kāpums var radīt steidzamības izjūtu, nesniedzot pierādījumus par nākotnes vērtību."
+    ],
+    "FUD": [
+      "Bailes, nenoteiktība un šaubas (FUD)",
+      "FUD raksturo bailes, nenoteiktību un šaubas tirgus diskusijās. Negatīvas ziņas var būt patiesas vai maldinošas; apzīmējums nenosaka, kurš gadījums ir īstais."
+    ],
+    "Token approval": [
+      "Tokenu izmantošanas atļauja",
+      "Atļauja var pilnvarot līgumu izlietot tokenus līdz noteiktai robežai. Neierobežota atļauja var pakļaut nākotnes atlikumus ļaunprātīgai izmantošanai no pilnvarotās puses."
+    ],
+    "Smart-contract audit": [
+      "Viedā līguma audits",
+      "Auditā pārbauda kodu, meklējot defektus un drošības problēmas noteiktā tvērumā. Pat pabeigts audits nevar garantēt līguma drošību vai tokena vērtības saglabāšanos."
+    ],
+    "SunPoints (SP)": [
+      "SunPoints (SP)",
+      "SunPoints ir iekšējas virtuālas mācību atlīdzības, nevis likumīgs maksāšanas līdzeklis vai blokķēdes kriptovalūta. Mācību atlikums nav bankas konta atlikums vai solījums to apmainīt pret īstu naudu."
+    ],
+    "ELcoin": [
+      "ELcoin",
+      "ELcoin ir projekta iekšējā virtuālā konvertācijas vienība. Tā ilustrē apmaiņu starp mācību aktīviem saskaņā ar projekta noteikumiem, nevis ir publiski tirgota kriptovalūta."
+    ],
+    "VIP minutes (MV)": [
+      "VIP minūtes (MV)",
+      "MV apzīmē virtuālas VIP laika vienības projektā. Piemēram, 60 minūtes ir viena stunda laika, nevis 60 naudas vienības."
+    ],
+    "Virtual market": [
+      "Virtuālais tirgus",
+      "Iekšējais tirgus ilustrē apmaiņu, rīkojumus un cenu veidošanos, izmantojot virtuālus aktīvus. Vispārīgas nodarbības par reāliem finanšu produktiem nenozīmē, ka šie produkti šeit ir pieejami."
+    ],
+    "Bank deposit": [
+      "Bankas noguldījums",
+      "Noguldījums ir bankā izvietota nauda saskaņā ar norunātiem nosacījumiem. Termiņnoguldījums var ierobežot priekšlaicīgu izņemšanu; procenti un aizsardzība atkarīga no līguma un jurisdikcijas."
+    ],
+    "Current account": [
+      "Norēķinu konts",
+      "Norēķinu kontu izmanto ikdienas maksājumiem un ieņēmumiem. Tajā var saņemt algu un no tā maksāt īri; atlikumam nav obligāti jāpelna procenti."
+    ],
+    "Credit limit": [
+      "Kredītlimits",
+      "Kredītlimits ir līgumā atļautā maksimālā aizņemšanās summa. Pie limita 500 un neatmaksāta aizņēmuma 200 atlikušais limits parasti ir 300, ievērojot rezervētās summas un maksas."
+    ],
+    "Grace period": [
+      "Labvēlības periods",
+      "Labvēlības periods var ļaut atmaksāt bez procentiem, ja izpildīti nosacījumi. Obligāta maksājuma nokavēšana var izraisīt procentu piemērošanu; skaidras naudas izņemšana var būt izslēgta."
+    ],
+    "Overdraft": [
+      "Overdrafts",
+      "Overdrafts atļauj saskaņotajās robežās tērēt vairāk par konta paša atlikumu. Iztērējot 120, ja pieejami 100, tiek izmantots 20 overdrafts pirms maksām."
+    ],
+    "Mortgage": [
+      "Hipotekārais kredīts",
+      "Hipotekārais kredīts ir nodrošināts ar nekustamo īpašumu. Aizņēmējs var zaudēt īpašumu piespiedu izpildē, ja neizpilda atmaksas pienākumus; procedūras atkarīgas no vietējiem likumiem."
+    ],
+    "Amortization schedule": [
+      "Atmaksas grafiks",
+      "Atmaksas grafiks rāda, kā maksājumi samazina pamatsummu un sedz procentus. Maksājums 100, kurā iekļauti 30 procenti, samazina pamatsummu par 70, neieskaitot maksas."
+    ],
+    "Refinancing": [
+      "Refinansēšana",
+      "Refinansēšana aizstāj esošo parādu ar jaunu finansējumu. Zemāka likme var samazināt procentus, bet ilgāks termiņš vai noformēšanas maksas var palielināt kopējās izmaksas."
+    ],
+    "Fixed interest rate": [
+      "Fiksēta procentu likme",
+      "Fiksēta likme nemainās līgumā noteiktajā laikposmā. Aizdevums ar 6% fiksētu likmi uz trim gadiem šajā laikposmā automātiski neseko tirgus likmju izmaiņām."
+    ],
+    "Variable interest rate": [
+      "Mainīga procentu likme",
+      "Mainīga likme pielāgojas atsauces rādītājam vai līguma noteikumam. Atsauces likme 3% plus 2% marža dod 5%; atsauces likmes kāpums var palielināt maksājumus."
+    ],
+    "Credit history": [
+      "Kredītvēsture",
+      "Kredītvēsture reģistrē informāciju par iepriekšējiem aizņēmumiem un atmaksām. Savlaicīgi maksājumi un kavējumi var ietekmēt kreditētāja vērtējumu atkarībā no tā noteikumiem."
+    ],
+    "Default": [
+      "Parāda saistību neizpilde (default)",
+      "Default nozīmē parāda saistību neizpildīšanu saskaņā ar to nosacījumiem. Obligāta obligācijas maksājuma nokavēšana var būt saistību neizpilde; juridiskās sekas atšķiras."
+    ],
+    "Deposit insurance": [
+      "Noguldījumu garantija",
+      "Noguldījumu aizsardzības shēmas var atlīdzināt atbilstīgus noguldījumus līdz likumā noteiktam limitam, ja aptvertā banka bankrotē. Tās parasti neaizsargā pret akciju vai kriptoaktīvu tirgus zaudējumiem."
+    ],
+    "KYC": [
+      "Pazīsti savu klientu (KYC)",
+      "KYC procedūras pārbauda identitāti un dažkārt arī konta mērķi. Regulēts pakalpojumu sniedzējs var pieprasīt identifikācijas dokumentus; nekad nesūtiet dokumentus nepārbaudītiem kontaktiem."
+    ],
+    "AML": [
+      "Noziedzīgi iegūtu līdzekļu legalizācijas novēršana (AML)",
+      "AML ietver kontroles, kas paredzētas nelikumīgu līdzekļu legalizācijas atklāšanai un novēršanai. Banka var pārbaudīt neparastus pārskaitījumus vai pieprasīt izcelsmes pierādījumus saskaņā ar piemērojamiem noteikumiem."
+    ],
+    "GDP": [
+      "Iekšzemes kopprodukts (IKP)",
+      "IKP mēra ekonomikā noteiktajā laikposmā saražoto galapreču un pakalpojumu vērtību. Tas mēra ražošanu, nevis visus dzīves līmeņa aspektus."
+    ],
+    "Nominal GDP": [
+      "Nominālais IKP",
+      "Nominālais IKP izmanto pašreizējās cenas. Ja ražošana nemainās, bet cenas kāpj par 10%, nominālais IKP var pieaugt par 10% bez fiziskās produkcijas kāpuma."
+    ],
+    "Real GDP": [
+      "Reālais IKP",
+      "Reālais IKP pielāgo ražošanas rādītājus cenu izmaiņām. Ja produkcija pēc cenu ietekmes izslēgšanas pieaug par 3%, reālā IKP pieaugums ir aptuveni 3%."
+    ],
+    "Consumer price index (CPI)": [
+      "Patēriņa cenu indekss (PCI/CPI)",
+      "PCI seko reprezentatīva patēriņa groza cenas izmaiņām. Kāpums no 100 līdz 105 nozīmē 5% indeksa pieaugumu, ne obligāti katras mājsaimniecības izdevumu pieaugumu."
+    ],
+    "Producer price index (PPI)": [
+      "Ražotāju cenu indekss (PPI)",
+      "PPI mēra ražotāju saņemto cenu izmaiņas pēc statistiskas metodikas. Augošas rūpnīcu cenas vēlāk var ietekmēt patēriņa cenas, taču pārnese nav automātiska."
+    ],
+    "Recession": [
+      "Recesija",
+      "Recesija ir nozīmīgs un plašs ekonomiskās aktivitātes kritums noteiktā laikposmā. Divi reālā IKP krituma ceturkšņi ir izplatīts orientieris, nevis universāla oficiālā definīcija."
+    ],
+    "Stagflation": [
+      "Stagflācija",
+      "Stagflācija apvieno vāju ekonomisko aktivitāti ar augstu inflāciju. Cenas var kāpt pat tad, ja ražošana stagnē un nodarbinātības apstākļi pasliktinās."
+    ],
+    "Disinflation": [
+      "Dezinflācija",
+      "Dezinflācija nozīmē inflācijas tempa samazināšanos, lai gan cenas vēl var kāpt. Inflācijas kritums no 8% līdz 3% ir lēnāks cenu kāpums, nevis cenu samazināšanās."
+    ],
+    "Central bank": [
+      "Centrālā banka",
+      "Centrālā banka pārvalda monetārās funkcijas, piemēram, politikas procentu likmes un norēķinu infrastruktūru. Tās mandāts var ietvert cenu stabilitāti; tā nav parasta privātpersonu apkalpošanas banka."
+    ],
+    "Policy rate": [
+      "Monetārās politikas procentu likme",
+      "Politikas likme ir centrālās bankas procentu likmju instruments. Tās paaugstināšana var padarīt finansēšanas nosacījumus stingrākus, bet privātpersonu kredītu likmēm nav obligāti jāmainās par tādu pašu apjomu."
+    ],
+    "Monetary policy": [
+      "Monetārā politika",
+      "Monetārā politika izmanto centrālās bankas instrumentus finansēšanas nosacījumu un ekonomikas ietekmēšanai. Likmju izmaiņas ar aizkavēšanos var ietekmēt aizņemšanos, pieprasījumu un inflāciju."
+    ],
+    "Fiscal policy": [
+      "Fiskālā politika",
+      "Fiskālā politika attiecas uz valdības izdevumiem un nodokļiem. Publisko ieguldījumu palielināšana var ietekmēt pieprasījumu; svarīga ir arī finansēšana un ilgtermiņa ietekme."
+    ],
+    "Budget deficit": [
+      "Budžeta deficīts",
+      "Publiskā budžeta deficīts rodas, ja izdevumi laikposmā pārsniedz ieņēmumus. Izdevumi 120 un ieņēmumi 100 dod deficītu 20, kas atšķiras no kopējā parāda."
+    ],
+    "Public debt": [
+      "Valsts parāds",
+      "Valsts parāds ir valdības struktūru neatmaksātie aizņēmumi saskaņā ar norādīto definīciju. Tas ir saistību krājums, savukārt budžeta deficīts ir plūsma laikā."
+    ],
+    "Quantitative easing (QE)": [
+      "Kvantitatīvā mīkstināšana (QE)",
+      "QE parasti ietver centrālās bankas aktīvu pirkumus, lai atvieglotu finanšu nosacījumus. Pirkumi var samazināt ilgāka termiņa ienesīgumu, taču to ekonomiskā ietekme atšķiras."
+    ],
+    "Currency depreciation": [
+      "Valūtas vērtības samazināšanās",
+      "Valūtas vērtības samazināšanās ir vienas valūtas apmaiņas vērtības kritums attiecībā pret citu. Ja viena A pērk 0,8 B, nevis 1 B, A vērtība pret B sarukusi par 20%."
+    ],
+    "Trade balance": [
+      "Tirdzniecības bilance",
+      "Tirdzniecības bilance ir eksports mīnus imports saskaņā ar noteiktu rādītāju. Eksports 80 un imports 100 rada deficītu 20."
+    ],
+    "Stock": [
+      "Akcija",
+      "Akcija apzīmē īpašuma daļu uzņēmumā. Turētājs var saņemt dividendes vai balsstiesības saskaņā ar akcijas nosacījumiem, taču cena un izmaksas ir nenoteiktas."
+    ],
+    "Bond": [
+      "Obligācija",
+      "Obligācija ir parāda vērtspapīrs ar noteiktiem maksājumu nosacījumiem. Obligācija ar nominālu 1000 un 5% gada maksājumu saskaņā ar nosacījumiem sola 50 gadā, ievērojot emitenta saistību neizpildes risku."
+    ],
+    "Coupon": [
+      "Kupons",
+      "Kupons ir obligācijas nosacījumos noteikts procentu maksājums. Gada kupons 4% no nomināla 1000 ir 40 gadā neatkarīgi no pašreizējās tirgus cenas, ja kupons ir fiksēts."
+    ],
+    "Maturity": [
+      "Dzēšanas termiņš",
+      "Dzēšanas termiņš ir plānotais parāda instrumenta beigu datums. Piecu gadu obligācijas pamatsumma parasti ir maksājama šajā datumā, ja nosacījumi vai neizpilde nemaina iznākumu."
+    ],
+    "Face value": [
+      "Nominālvērtība",
+      "Nominālvērtība ir norādītā parāda vērtspapīra pamatsumma. Obligāciju ar nominālvērtību 100 var tirgot par 95 vai 105, kamēr tās līgumiskā pamatsumma paliek 100."
+    ],
+    "Yield to maturity (YTM)": [
+      "Ienesīgums līdz termiņa beigām (YTM)",
+      "YTM ir diskonta likme, kas vienādo obligācijas cenu ar atlikušajām solītajām naudas plūsmām. Tā ir aplēse pie noteiktiem pieņēmumiem, nevis garantēts realizētais ienesīgums."
+    ],
+    "Modified duration": [
+      "Modificētais ilgums (duration)",
+      "Modificētais ilgums novērtē obligācijas cenas jutīgumu pret ienesīgumu. Ilgums 4 nozīmē aptuveni 4% cenas kritumu, ja ienesīgums pieaug par vienu procentpunktu un viss pārējais nemainās."
+    ],
+    "Dividend": [
+      "Dividende",
+      "Dividende sadala vērtību akcionāriem, kad tā izsludināta saskaņā ar uzņēmuma noteikumiem. Dividende 2 par akciju pie 10 akcijām dod 20 pirms nodokļiem; nākotnes maksājumi var mainīties."
+    ],
+    "Dividend yield": [
+      "Dividenžu ienesīgums",
+      "Dividenžu ienesīgums salīdzina gada dividendes par akciju ar akcijas pašreizējo cenu. Dividendes 3 pie cenas 60 nozīmē 5%; augsts ienesīgums var atspoguļot krītošas cenas."
+    ],
+    "ETF": [
+      "Biržā tirgotais fonds (ETF)",
+      "ETF apvieno aktīvus un tam ir biržā tirgotas daļas. Fonds var sekot indeksam vai izmantot aktīvu stratēģiju; maksas, tirgus cenas un pamataktīvu riski atšķiras."
+    ],
+    "Mutual fund": [
+      "Savstarpējo ieguldījumu fonds",
+      "Fonds apvieno ieguldītāju naudu portfelī, ko pārvalda saskaņā ar fonda noteikumiem. Ieguldītājiem pieder fonda daļas, nevis tiešas īpašumtiesības uz katru pamatā esošo vērtspapīru."
+    ],
+    "Index fund": [
+      "Indeksu fonds",
+      "Indeksu fonds tiecas atkārtot etalona rādītāja rezultātus pirms izmaksām. Sekošanas kļūdas un maksas nozīmē, ka tā rezultāts var atšķirties no etalona."
+    ],
+    "Expense ratio": [
+      "Izmaksu attiecība",
+      "Izmaksu attiecība samēro fonda gada darbības izdevumus ar aktīviem. 0,5% attiecība nozīmē aptuveni 5 gadā uz 1000 vidējo aktīvu, neieskaitot citas izmaksas."
+    ],
+    "NAV": [
+      "Neto aktīvu vērtība (NAV)",
+      "Fonda NAV uz daļu ir aktīvi mīnus saistības, dalīts ar apgrozībā esošo daļu skaitu. Neto aktīvi 1000, dalīti ar 100 daļām, dod NAV 10."
+    ],
+    "IPO": [
+      "Sākotnējais publiskais piedāvājums (IPO)",
+      "IPO ir uzņēmuma pirmais publiskais akciju piedāvājums. Piedāvājuma cena negarantē tirgus cenu pēc tirdzniecības sākuma."
+    ],
+    "Stock split": [
+      "Akciju sadalīšana (stock split)",
+      "Sadalīšana maina akciju skaitu un proporcionāli koriģē atsauces cenu. Sadalot 2 pret 1, 10 akcijas par 100 kļūst par 20 akcijām par aptuveni 50 pirms tirgus svārstībām."
+    ],
+    "Share buyback": [
+      "Akciju atpirkšana",
+      "Atpirkšana notiek, kad uzņēmums atpērk pats savas akcijas. Apgrozībā esošo akciju skaits var samazināties, bet ietekme uz akcionāru vērtību atkarīga no cenas un finansējuma."
+    ],
+    "Commodity": [
+      "Izejviela (commodity)",
+      "Izejviela ir plaši standartizēta fiziska prece, piemēram, kvieši vai varš. Cenas atkarīgas no piedāvājuma, pieprasījuma, krājumiem un piegādes nosacījumiem."
+    ],
+    "REIT": [
+      "Nekustamā īpašuma ieguldījumu sabiedrība (REIT)",
+      "REIT ir vienība, kas iegulda nekustamajā īpašumā vai saistītā finansējumā saskaņā ar jurisdikcijas noteikumiem. Tās akcijas var svārstīties, pat ja tai pieder fiziski īpašumi."
+    ],
+    "Option": [
+      "Opcija",
+      "Opcija dod pircējam līgumiskas tiesības, nevis pienākumu, veikt darījumu saskaņā ar noteiktiem nosacījumiem. Pircējs maksā prēmiju; pārdevēji var ciest būtiskus zaudējumus."
+    ],
+    "Call option": [
+      "Pirkšanas opcija (call)",
+      "Call dod tiesības pirkt pamataktīvu par noteiktu izpildes cenu saskaņā ar līgumu. Izpildes cena 100 un pamataktīva cena 120 termiņa beigās dod iekšējo vērtību 20 pirms prēmijas."
+    ],
+    "Put option": [
+      "Pārdošanas opcija (put)",
+      "Put dod tiesības pārdot pamataktīvu par noteiktu izpildes cenu. Izpildes cena 100 un pamataktīva cena 80 termiņa beigās dod iekšējo vērtību 20 pirms prēmijas."
+    ],
+    "Strike price": [
+      "Izpildes cena (strike)",
+      "Strike ir līgumā noteiktā cena opcijas izpildei vai norēķinu aprēķināšanai. Tā atšķiras no prēmijas, kas samaksāta par pašu opciju."
+    ],
+    "Balance sheet": [
+      "Bilance",
+      "Bilance rāda aktīvus, saistības un pašu kapitālu konkrētā brīdī. Aktīvi 100 un saistības 60 nozīmē pašu kapitālu 40."
+    ],
+    "Income statement": [
+      "Peļņas vai zaudējumu aprēķins",
+      "Šis pārskats apkopo laikposmā atzītos ieņēmumus un izdevumus. Ieņēmumi 300 mīnus atzītie izdevumi 250 dod peļņu 50."
+    ],
+    "Revenue": [
+      "Pamatdarbības ieņēmumi",
+      "Ieņēmumi ir ienākumi no parastās darbības pirms saistītajiem izdevumiem. Desmit preču pārdošana par 20 katra rada 200 ieņēmumu, nevis 200 peļņu."
+    ],
+    "Cost of goods sold (COGS)": [
+      "Pārdoto preču pašizmaksa (COGS)",
+      "COGS ir atzītā faktiski pārdoto preču pašizmaksa. Ja preci, kas maksā 12, pārdod par 20, tās COGS ir 12 pirms citiem uzņēmējdarbības izdevumiem."
+    ],
+    "Gross margin": [
+      "Bruto peļņas marža",
+      "Bruto marža ir bruto peļņas daļa ieņēmumos. Ieņēmumi 100 un COGS 60 rada 40% bruto maržu; vēl jāsedz pārējās izmaksas."
+    ],
+    "Net margin": [
+      "Neto peļņas marža",
+      "Neto marža samēro neto peļņu ar ieņēmumiem. Ja neto peļņa ir 15 pie ieņēmumiem 100, marža ir 15% pēc izdevumiem, kas ietverti neto rezultātā."
+    ],
+    "EBITDA": [
+      "EBITDA",
+      "EBITDA mēra peļņu pirms procentu maksājumiem, nodokļiem, nolietojuma un amortizācijas saskaņā ar noteiktu aprēķinu. Tā nav brīvā naudas plūsma un var neietvert ievērojamus kapitālizdevumus."
+    ],
+    "CAPEX": [
+      "Kapitālizdevumi (CAPEX)",
+      "CAPEX ir izdevumi ilgtermiņa aktīvu iegādei vai uzlabošanai. Nopērkot aprīkojumu par 1000, nauda tiek izlietota tagad, taču grāmatvedības izdevumus var sadalīt pa gadiem."
+    ],
+    "OPEX": [
+      "Darbības izdevumi (OPEX)",
+      "OPEX aptver regulāras darbības izmaksas, piemēram, īri vai algas. Mēneša īre 200 parasti ir darbības izdevumi, atšķirībā no aprīkojuma iegādes."
+    ],
+    "Depreciation expense": [
+      "Nolietojuma izdevumi",
+      "Nolietojums sadala aktīva nolietojamo vērtību tā lietderīgās izmantošanas laikā. Aprīkojumam ar izmaksām 1000, nulles atlikušo vērtību un piecu gadu lietošanas laiku lineārie izdevumi ir 200 gadā."
+    ],
+    "Working capital": [
+      "Apgrozāmais kapitāls",
+      "Neto apgrozāmais kapitāls ir apgrozāmie līdzekļi mīnus īstermiņa saistības. Apgrozāmie līdzekļi 500 un īstermiņa saistības 300 dod 200; tas nav tas pats, kas nauda."
+    ],
+    "Break-even point": [
+      "Bezzaudējumu punkts",
+      "Bezzaudējumu punkts ir pārdošanas līmenis, kurā ieņēmumi sedz izmaksas. Fiksētas izmaksas 100 un segums 5 uz vienību vienkāršā modelī prasa 20 vienības, lai sasniegtu bezzaudējumu punktu."
+    ],
+    "Accounts receivable": [
+      "Debitoru parādi",
+      "Debitoru parādi ir summas, ko klienti vai citas puses ir parādā uzņēmumam. Par 100 izrakstīts, bet neapmaksāts rēķins rada prasījumu, nevis saņemtu naudu."
+    ],
+    "Accounts payable": [
+      "Kreditoru parādi",
+      "Kreditoru parādi ir summas, ko uzņēmums ir parādā piegādātājiem vai citām pusēm. Neapmaksāts piegādātāja rēķins par 80 ir saistības, līdz tas apmaksāts."
+    ],
+    "Free cash flow": [
+      "Brīvā naudas plūsma",
+      "Izplatīts brīvās naudas plūsmas rādītājs no darbības naudas plūsmas atņem kapitālizdevumus. Darbības naudas plūsma 200 mīnus CAPEX 70 dod 130 saskaņā ar šo definīciju."
+    ],
+    "Correlation": [
+      "Korelācija",
+      "Korelācija mēra lineāru kopīgu kustību skalā no −1 līdz +1. Vērtība tuvu +1 norāda līdzīgas kustības izlasē, nevis cēloņsakarību vai drošību par nākotnes uzvedību."
+    ],
+    "Sharpe ratio": [
+      "Šarpa koeficients",
+      "Šarpa koeficients salīdzina vidējo virs bezriska likmes gūto ienesīgumu ar tā standartnovirzi salīdzināmos periodos. Papildu ienesīgums 6% un svārstīgums 12% dod 0,5, izmantojot atbilstošus gada rādītājus."
+    ],
+    "Beta": [
+      "Beta koeficients",
+      "Beta novērtē aktīva ienesīguma jutīgumu pret etalona ienesīgumu. Beta 1,2 pielāgotā modelī liecina par spēcīgāku vidējo kopīgo kustību, nevis garantētu cenas reakciju."
+    ],
+    "Rebalancing": [
+      "Pārbalansēšana",
+      "Pārbalansēšana koriģē aktīvu svarus uz izvēlēto sadalījumu. Ja portfelis 50/50 kļūst par 60/40, darījumi vai jaunas iemaksas var atjaunot svarus ar iespējamām izmaksām un nodokļiem."
+    ],
+    "Hedging": [
+      "Riska ierobežošana (hedging)",
+      "Hedging izmanto citu pozīciju vai līgumu, lai samazinātu konkrētu risku. Uzņēmums ar saistībām ārvalstu valūtā var fiksēt nākotnes valūtas kursu; riska ierobežošanai ir arī izmaksas un ierobežojumi."
+    ],
+    "Counterparty risk": [
+      "Darījuma partnera risks",
+      "Darījuma partnera risks ir iespēja, ka otra puse neizpilda saistības. Pat ienesīgs līgums var radīt zaudējumus, ja maksātājs nespēj samaksāt."
+    ],
+    "Opportunity cost": [
+      "Alternatīvās izmaksas",
+      "Alternatīvās izmaksas ir labākās neizmantotās alternatīvas vērtība. Izlietojot brīvu stundu vienam uzdevumam, atsakās no labuma, ko sniegtu šīs stundas labākais cits izmantojums."
+    ],
+    "Dollar-cost averaging (DCA)": [
+      "Regulāri pirkumi par fiksētu summu (DCA)",
+      "DCA nozīmē pirkšanu ar noteiktiem intervāliem par vienādām naudas summām. Iztērējot pa 100 pie cenām 10 un 20, nopērk kopā 15 vienības ar vidējām izmaksām 13,33; metode nenovērš zaudējumus."
+    ],
+    "Arbitrage": [
+      "Arbitrāža",
+      "Arbitrāža tiecas gūt peļņu no nesaskaņotām cenām ekvivalentām ekspozīcijām. Cenu starpība 2 var izzust pēc komisijas maksām, pārskaitījumu kavējumiem un izpildes riska."
+    ],
+    "Settlement": [
+      "Norēķini (settlement)",
+      "Norēķini ir aktīvu apmaiņas un samaksas pabeigšana pēc darījuma. Izpildīts darījums var būt pirms galīgās piegādes atkarībā no tirgus noteikumiem."
+    ],
+    "Time in force": [
+      "Rīkojuma derīguma termiņš",
+      "Rīkojuma termiņš norāda, kad rīkojums beidzas vai tiek atcelts. Dienas rīkojums parasti beidzas platformas sesijas beigās, ja nav izpildīts."
+    ],
+    "Open interest": [
+      "Atvērto līgumu skaits (open interest)",
+      "Open interest skaita neizbeigtos atvasināto instrumentu līgumus, nevis visus dienā veiktos darījumus. Jauna savietota līguma atvēršana palielina skaitu par vienu; slēgšana to samazina par vienu."
+    ],
+    "VWAP": [
+      "Apjomā svērtā vidējā cena (VWAP)",
+      "VWAP sver izpildītās cenas pēc tirdzniecības apjoma periodā. Desmit vienības par 5 un divdesmit par 8 dod (50+160)/30 = 7, nevis vienkāršo vidējo 6,5."
+    ],
+    "Bollinger Bands": [
+      "Bolindžera joslas",
+      "Šīs joslas ar standartnovirzi novieto augšējo un apakšējo robežu ap slīdošo vidējo. Platākas joslas liecina par lielāku neseno izkliedi; pieskaršanās joslai negarantē tendences apvērsumu."
+    ],
+    "Average true range (ATR)": [
+      "Vidējais patiesais diapazons (ATR)",
+      "ATR izlīdzina patiesos diapazonus, kas ietver cenu pārrāvumus no iepriekšējās slēgšanas cenas. Augstāks ATR rāda lielākus nesenos cenu diapazonus, nevis nākotnes kustības virzienu."
+    ],
+    "Price gap": [
+      "Cenu pārrāvums (gap)",
+      "Gap ir lēciens starp secīgiem tirdzniecības diapazoniem bez darījumiem starpcenās novērotajos datos. Iepriekšējais maksimums 100 un nākamais minimums 105 ilustrē augšupvērstu pārrāvumu."
+    ],
+    "Breakout": [
+      "Līmeņa izlaušanās (breakout)",
+      "Breakout raksturo cenas pāriešanu aiz iepriekš novērota diapazona vai līmeņa. Kustību virs pretestības pie 100 var saukt par izlaušanos, taču cena var atgriezties zem tās."
+    ],
+    "Airdrop": [
+      "Bezmaksas tokenu sadale (airdrop)",
+      "Airdrop sadala tokenus atbilstīgām adresēm vai lietotājiem saskaņā ar projekta noteikumiem. Saņemšanai var būt nosacījumi; nepieprasītas saņemšanas saites var būt krāpnieciskas."
+    ],
+    "Token unlock": [
+      "Tokenu atbloķēšana",
+      "Atbloķēšana atbrīvo iepriekš ierobežotus tokenus lietošanai vai pārskaitīšanai. 100 vienību atbloķēšana obligāti nerada jaunas vienības un nenozīmē, ka visi tiks pārdoti."
+    ],
+    "Wrapped token": [
+      "Iesaiņots tokens (wrapped token)",
+      "Wrapped tokens attēlo citu aktīvu saskaņā ar tilta, glabātāja vai protokola vienošanos. Tā vērtība atkarīga no mehānisma un atpirkšanas vai seguma uzturēšanas iespējas."
+    ],
+    "Governance token": [
+      "Pārvaldības tokens",
+      "Pārvaldības tokens var piešķirt balsošanas vai priekšlikumu iesniegšanas tiesības protokolā. Tam nav obligāti jāatspoguļo pašu kapitāls, ienākumu tiesības vai būtiska kontrole, ja balsis koncentrētas."
+    ],
+    "CBDC": [
+      "Centrālās bankas digitālā valūta (CBDC)",
+      "CBDC ir digitāla nauda, kas emitēta kā centrālās bankas saistības. Tai nav obligāti jāizmanto publiska blokķēde, un tā atšķiras no privāti emitētām stabilajām kriptomonētām."
+    ],
+    "Nonce": [
+      "Nonce",
+      "Ethereum konta nonce secīgi skaita izejošos darījumus un palīdz novērst to atkārtotu izpildi. Rakšanā nonce ir cita loma — tā ir vērtība, ko maina derīgas jaucējvērtības meklējumos."
+    ],
+    "UTXO": [
+      "Neiztērēta darījuma izeja (UTXO)",
+      "UTXO ir neiztērēta darījuma izeja, ko izmanto kā ievadi vēlākā darījumā. Iztērējot izeju 10, var rasties saņēmēja izeja un atlikums mīnus maksa."
+    ],
+    "Rollup": [
+      "Darījumu apkopošanas risinājums (rollup)",
+      "Rollup izpilda vai apkopo darījumus ārpus L1 un publicē datus vai saistību pierādījumus pēc savas konstrukcijas. Pārbaudes un izņemšanas noteikumi atkarīgi no rollup veida."
+    ],
+    "Zero-knowledge proof": [
+      "Nulles zināšanu pierādījums",
+      "Nulles zināšanu pierādījums var apliecināt apgalvojumu, neatklājot privātos pierādīšanas datus plašāk par to, ko ietver apgalvojums. Piemēram, pierādījums var apliecināt noslēpuma zināšanu, to neizpaužot."
+    ],
+    "Slashing": [
+      "Likmes samazināšanas sods (slashing)",
+      "Slashing soda noteiktus validatora pārkāpumus, samazinot likmi saskaņā ar protokola noteikumiem. Ne katra dīkstāve izraisa slashing; precīzie sodi atšķiras starp tīkliem."
+    ],
+    "Block explorer": [
+      "Blokķēdes pārlūks",
+      "Blokķēdes pārlūks attēlo indeksētu publiskās virsgrāmatas informāciju. Ar darījuma identifikatoru var pārbaudīt tā statusu, taču pārlūks pats nav konsensa noteicējs."
+    ],
+    "Overcollateralization": [
+      "Pārmērīgs nodrošinājums",
+      "Pārmērīgs nodrošinājums nozīmē, ka nodrošinājuma vērtība pārsniedz parādu. Nodrošinājums 150, kas sedz parādu 100, dod 150% nodrošinājuma attiecību; cenu kritums joprojām var izraisīt likvidāciju."
+    ],
+    "Loan-to-value (LTV)": [
+      "Aizdevuma un nodrošinājuma vērtības attiecība (LTV)",
+      "LTV dala neatmaksāto parādu ar nodrošinājuma vērtību. Parāds 60 pret nodrošinājumu 100 dod 60%; ja nodrošinājums krīt līdz 80, LTV kāpj līdz 75%."
+    ],
+    "Flash loan": [
+      "Zibensaizdevums (flash loan)",
+      "Zibensaizdevums ir protokola aizdevums, kas jāatmaksā tajā pašā atomārajā darījumā, citādi darījumu atceļ saskaņā ar noteikumiem. Tas nav parasts ilgtermiņa aizdevums."
+    ],
+    "Liquid staking": [
+      "Likvīdais staking",
+      "Likvīdais staking parasti nodrošina pārskaitāmu tokenu, kas apzīmē ar piesaistītajiem aktīviem saistītu prasījumu. Tas ievieš papildu līguma, atpirkšanas un cenu riskus."
+    ],
+    "Multisig": [
+      "Vairāku parakstu shēma (multisig)",
+      "Vairāku parakstu sistēmai darījumu autorizēšanai vajadzīgs noteikts apstiprinājumu skaits. Politika 2 no 3 prasa divus no trim pilnvarotiem parakstītājiem; pārāk daudzu atslēgu zaudēšana var bloķēt piekļuvi."
+    ],
+    "Proof of reserves": [
+      "Rezervju pierādījums",
+      "Rezervju pierādījums var apliecināt noteiktus aktīvus konkrētā brīdī. Bez uzticamas informācijas par saistībām un kontroli tas viens pats nepierāda maksātspēju."
+    ],
+    "Ponzi scheme": [
+      "Ponzi shēma",
+      "Ponzi shēma maksā šķietamo ienesīgumu no jaunu dalībnieku naudas, nevis patiesiem ilgtspējīgiem ienākumiem. Tā sabrūk, kad ienākošā nauda vairs nevar segt solītos maksājumus."
+    ],
+    "Wash trading": [
+      "Fiktīva tirdzniecība (wash trading)",
+      "Wash trading rada maldinošu tirdzniecības aktivitāti bez īstām izmaiņām patiesajā labuma guvējā. Liels norādītais apjoms tādēļ var pārspīlēt reālo pieprasījumu; šāda rīcība var pārkāpt tirgus noteikumus."
+    ],
+    "Earnings per share (EPS)": [
+      "Peļņa uz akciju (EPS)",
+      "EPS samēro parastajiem akcionāriem attiecināmo peļņu ar vidēji svērto akciju skaitu. Peļņa 200 uz 100 akcijām dod pamata EPS 2."
+    ],
+    "Price-to-earnings (P/E)": [
+      "Cenas un peļņas attiecība (P/E)",
+      "P/E dala akcijas cenu ar peļņu uz akciju. Cena 60 un gada EPS 3 nozīmē 20; tas nav garantēts atmaksāšanās periods."
+    ],
+    "Price-to-book (P/B)": [
+      "Cenas un uzskaites vērtības attiecība (P/B)",
+      "P/B salīdzina pašu kapitāla tirgus vērtību ar pašu kapitāla uzskaites vērtību. Tirgus vērtība 200 un uzskaites kapitāls 100 dod 2; grāmatvedības vērtības var atšķirties no ekonomiskajām."
+    ],
+    "Price-to-sales (P/S)": [
+      "Cenas un ieņēmumu attiecība (P/S)",
+      "P/S dala tirgus kapitalizāciju ar gada ieņēmumiem. Vērtība 300 un ieņēmumi 150 dod 2; pārdošanas apjoms viens pats nerāda rentabilitāti."
+    ],
+    "Enterprise value (EV)": [
+      "Uzņēmuma vērtība (EV)",
+      "Vienkāršots EV saskaita pašu kapitāla tirgus vērtību un parādu un atņem naudas līdzekļus. Ar kapitālu 500, parādu 100 un naudu 50 EV ir 550; pilnīgākās definīcijās ietver citus prasījumus."
+    ],
+    "EV/EBITDA": [
+      "EV/EBITDA",
+      "Šis reizinātājs salīdzina uzņēmuma vērtību ar EBITDA. EV 600 un EBITDA 100 nozīmē 6; atšķirībām kapitālizdevumos un parādos joprojām ir nozīme."
+    ],
+    "Return on equity (ROE)": [
+      "Pašu kapitāla atdeve (ROE)",
+      "ROE salīdzina neto peļņu ar vidējo pašu kapitālu. Peļņa 20 pie vidējā kapitāla 100 dod 20%; aizņemšanās var ietekmēt šo attiecību."
+    ],
+    "Return on assets (ROA)": [
+      "Aktīvu atdeve (ROA)",
+      "Viens izplatīts ROA aprēķins dala neto peļņu ar vidējiem aktīviem. Peļņa 10 pie aktīviem 200 dod 5%; aprēķina principi var atšķirties."
+    ],
+    "Current ratio": [
+      "Kopējās likviditātes koeficients",
+      "Apgrozāmie līdzekļi, dalīti ar īstermiņa saistībām, mēra bilances īstermiņa segumu. Aktīvi 150 un saistības 100 dod 1,5, bet nepierāda, ka rēķinus var samaksāt laikus."
+    ],
+    "Quick ratio": [
+      "Ātrās likviditātes koeficients",
+      "Ātrais koeficients salīdzina viegli realizējamos apgrozāmos līdzekļus ar īstermiņa saistībām, parasti neiekļaujot krājumus. Ātri realizējamie aktīvi 80 pret saistībām 100 dod 0,8."
+    ],
+    "Debt-to-equity": [
+      "Parādu un pašu kapitāla attiecība",
+      "Attiecība dala definēto parādu ar pašu kapitālu. Parāds 75 un pašu kapitāls 50 dod 1,5; parāda definīcijas atšķiras, un negatīvs pašu kapitāls apgrūtina interpretāciju."
+    ],
+    "Interest coverage": [
+      "Procentu seguma koeficients",
+      "Izplatīts seguma rādītājs dala darbības peļņu pirms procentiem un nodokļiem ar procentu izdevumiem. EBIT 80 un procenti 20 dod segumu 4 reizes."
+    ],
+    "Discounted cash flow (DCF)": [
+      "Diskontētā naudas plūsma (DCF)",
+      "DCF novērtē pašreizējo vērtību no nākotnes naudas plūsmām un diskonta likmēm. Saņemt 110 pēc gada pie 10% diskonta likmes ir līdzvērtīgi pašreizējai vērtībai 100; prognozes ir nenoteiktas."
+    ],
+    "Net present value (NPV)": [
+      "Neto pašreizējā vērtība (NPV)",
+      "NPV no naudas ieplūdes pašreizējās vērtības atņem aizplūdes pašreizējo vērtību. Ieguldījumam ar izmaksām 100 un diskontētiem ieņēmumiem 120 NPV ir 20 pie tā pieņēmumiem."
+    ],
+    "Internal rate of return (IRR)": [
+      "Iekšējā atdeves likme (IRR)",
+      "IRR ir diskonta likme, pie kuras NPV ir nulle. Maksājot 100 tagad un saņemot 115 pēc gada, IRR ir 15%; sarežģītām naudas plūsmām var būt vairāki risinājumi."
+    ],
+    "Payback period": [
+      "Atmaksāšanās periods",
+      "Vienkāršais atmaksāšanās periods novērtē, kad kumulatīvie neto naudas ieņēmumi atgūst sākotnējās izmaksas. Iztērējot 120 un saņemot 30 katru gadu, tie ir četri gadi, neņemot vērā diskontēšanu un vēlākās plūsmas."
+    ],
+    "Book value": [
+      "Uzskaites vērtība",
+      "Uzskaites vērtība ir bilancē uzrādītā summa saskaņā ar grāmatvedības noteikumiem. Aprīkojumam, kas nopirkts par 500 un kam uzkrāts nolietojums 200, uzskaites vērtība ir 300 pirms citām korekcijām."
+    ],
+    "Goodwill": [
+      "Nemateriālā vērtība (goodwill)",
+      "Nemateriālā vērtība var rasties uzņēmuma iegādē, ja atlīdzība pārsniedz identificējamos neto aktīvus saskaņā ar grāmatvedības noteikumiem. Vēlāk tās vērtību var samazināt; tā nav nauda."
+    ],
+    "Tax base": [
+      "Nodokļa bāze",
+      "Nodokļa bāze ir summa vai vērtība, kurai piemēro nodokļa aprēķinu. Ja piemērojamā bāze ir 500 un vienotā likme ir 10%, nodoklis ir 50 pirms korekcijām."
+    ],
+    "Marginal tax rate": [
+      "Nodokļa robežlikme",
+      "Robežlikme attiecas uz papildu apliekamo ienākumu daļu. 20% robežlikme nenozīmē, ka visi ienākumi noteikti tiek aplikti ar 20%."
+    ],
+    "Effective tax rate": [
+      "Efektīvā nodokļa likme",
+      "Efektīvā nodokļa likme samēro kopējo nodokli ar izvēlēto ienākumu bāzi. Nodoklis 150 par ienākumiem 1000 atbilst 15%, pat ja augstākā robežlikme ir lielāka."
+    ],
+    "Progressive tax": [
+      "Progresīvais nodoklis",
+      "Progresīvais nodoklis piemēro augstākas likmes augstākām nodokļa bāzes daļām. Hipotētiskā sistēmā pirmie 100 ar 10% un nākamie 100 ar 20% rada kopējo nodokli 30."
+    ],
+    "Tax deduction": [
+      "Nodokļa atskaitījums",
+      "Atskaitījums parasti samazina nodokļa bāzi, ja tas atļauts. Bāze 500 mīnus atbilstīgs atskaitījums 100 kļūst par 400; faktiskā atbilstība ir atkarīga no jurisdikcijas."
+    ],
+    "Tax credit": [
+      "Nodokļa kredīts",
+      "Dažās sistēmās nodokļa kredīts tieši samazina aprēķināto nodokli. Nodoklis 80 mīnus atbilstīgs kredīts 20 atstāj 60, ievērojot vietējos noteikumus."
+    ],
+    "VAT": [
+      "Pievienotās vērtības nodoklis (PVN)",
+      "PVN ir patēriņa nodoklis, ko parasti iekasē ražošanas un izplatīšanas posmos ar atļautu priekšnodokļa atskaitīšanu. Pie hipotētiskas likmes 20% neto cena 100 kļūst par 120."
+    ],
+    "Capital gain": [
+      "Kapitāla pieaugums",
+      "Kapitāla pieaugums ir realizēts vai izmērīts aktīva vērtības kāpums attiecībā pret tā iegādes vērtību. Pārdošana par 130 pēc pirkuma par 100 dod 30 pieaugumu pirms korekcijām; nodokļu noteikumi atšķiras."
+    ],
+    "Withholding tax": [
+      "Ieturējuma nodoklis",
+      "Nodokļa ieturēšana nozīmē, ka maksātājs ietur summu nodoklim un pārskaita to saskaņā ar prasībām. Bruto maksājums 100, ieturot 10, dod saņemtus 90; galīgās saistības var atšķirties."
+    ],
+    "Tax residency": [
+      "Nodokļu rezidence",
+      "Nodokļu rezidence nosaka personas vai organizācijas nodokļu statusu saskaņā ar piemērojamajiem likumiem un līgumiem. Pilsonība viena pati to ne vienmēr nosaka; nozīme var būt fiziskajai klātbūtnei un citām saitēm."
+    ],
+    "Insurance premium": [
+      "Apdrošināšanas prēmija",
+      "Prēmija ir cena, ko maksā par apdrošināšanas segumu. Maksājot 20 mēnesī, gada izmaksas ir 240, ja likme paliek fiksēta; segums atkarīgs no polises nosacījumiem."
+    ],
+    "Insurance deductible": [
+      "Apdrošināšanas pašrisks",
+      "Pašrisks ir summa, ko apdrošinātais sedz pirms piemērojamās atlīdzības. Pie segtiem zaudējumiem 500 un pašriska 100 vienkārša polise var izmaksāt 400."
+    ],
+    "Coverage limit": [
+      "Seguma limits",
+      "Seguma limits ierobežo maksājumu par noteiktiem zaudējumiem saskaņā ar polises nosacījumiem. Segti zaudējumi 1500 ar limitu 1000 var atstāt vismaz 500 neatlīdzinātus."
+    ],
+    "Insurance exclusion": [
+      "Apdrošināšanas izņēmums",
+      "Izņēmums nosaka apstākļus vai zaudējumus, ko polise nesedz. Piemēram, plūdu izņēmums var atstāt plūdu radītu kaitējumu neatlīdzinātu, pat ja cits ūdens kaitējums ir segts."
+    ],
+    "Insurance claim": [
+      "Apdrošināšanas atlīdzības prasība",
+      "Prasība ir lūgums saņemt atlīdzību saskaņā ar polisi pēc segta notikuma. Prasības iesniegšana sāk izvērtēšanu; tā negarantē apstiprinājumu."
+    ],
+    "Underwriting": [
+      "Riska izvērtēšana (underwriting)",
+      "Underwriting novērtē risku un nosaka, vai un ar kādiem nosacījumiem piedāvāt segumu vai finansējumu. Pārbaude var novest pie citas prēmijas, limita vai atteikuma."
+    ],
+    "Reinsurance": [
+      "Pārapdrošināšana",
+      "Pārapdrošināšana saskaņā ar līgumu nodod daļu apdrošinātāja riska citam apdrošinātājam. Tā var palīdzēt sadalīt lielus zaudējumus, bet palielina ekspozīciju pret pārapdrošinātāju."
+    ],
+    "Debit card": [
+      "Debetkarte",
+      "Debetkarte parasti izmanto piesaistīta konta līdzekļus, nevis rada kredītkartes aizdevumu. Maksājumu var autorizēt pirms galīgās naudas norakstīšanas no konta."
+    ],
+    "Credit card": [
+      "Kredītkarte",
+      "Kredītkarte ļauj aizņemties saskaņotā limita ietvaros, lai veiktu maksājumus. Pirkums par 50 var palielināt neatmaksāto parādu par 50; procenti atkarīgi no atmaksas un līguma nosacījumiem."
+    ],
+    "Payment authorization": [
+      "Maksājuma autorizācija",
+      "Autorizācija pārbauda, vai maksājumu var pieņemt, un var īslaicīgi rezervēt līdzekļus. Tā ne vienmēr ir naudas galīgā nodošana tirgotājam."
+    ],
+    "Clearing": [
+      "Klīrings",
+      "Klīrings aprēķina un saskaņo saistības pirms norēķiniem. Ja divi dalībnieki viens otram ir parādā 100 un 70, atļauts savstarpējs ieskaits var atstāt 30 maksājuma saistības."
+    ],
+    "Chargeback": [
+      "Kartes maksājuma apstrīdēšana un atgriešana (chargeback)",
+      "Chargeback atceļ kartes maksājumu, izmantojot strīdu procedūru saskaņā ar tīkla noteikumiem. Tā atšķiras no tirgotāja brīvprātīgas atmaksas un nav garantēta katrā strīdā."
+    ],
+    "Refund": [
+      "Naudas atmaksa (refund)",
+      "Atmaksa atgriež visu vai daļu no iepriekšēja maksājuma. Atmaksājot 20 no pirkuma par 50, neto maksājums paliek 30, neņemot vērā citas maksas."
+    ],
+    "IBAN": [
+      "IBAN",
+      "IBAN ir standartizēts konta identifikators, ko izmanto iesaistītās banku sistēmas. Tas identificē kontu, nevis tā paroli; pirms pārskaitījuma pārbaudiet saņēmēja datus."
+    ],
+    "SWIFT": [
+      "SWIFT",
+      "SWIFT nodrošina standartizētu drošu ziņojumapmaiņu starp finanšu iestādēm. Ziņojumi pārraida maksājumu norādījumus; faktiskais pārskaitījums tiek noregulēts attiecīgajos kontos vai sistēmās."
+    ],
+    "SEPA": [
+      "SEPA",
+      "SEPA saskaņo noteiktus eiro maksājumus starp iesaistītajām valstīm un iestādēm. Ne katrs starptautiskais pārskaitījums ir SEPA pārskaitījums; atbilstība atkarīga no shēmas."
+    ],
+    "Remittance": [
+      "Naudas pārvedums",
+      "Pārvedums parasti nozīmē citai personai, bieži ārzemēs, nosūtītu naudu. Nosūtīt 100 ar maksu 3 sūtītājam var izmaksāt 103 atkarībā no maksas iekasēšanas veida."
+    ],
+    "Payment gateway": [
+      "Maksājumu vārteja",
+      "Vārteja novirza maksājumu informāciju starp tirgotāju un maksājumu pakalpojumiem. Tā palīdz iesniegt darījumu pieprasījumus, bet ne vienmēr ir iestāde, kas glabā līdzekļus."
+    ],
+    "Acquiring": [
+      "Karšu maksājumu pieņemšana (acquiring)",
+      "Acquiring ir tirgotāja puses pakalpojums karšu maksājumu pieņemšanai un saistītai apstrādei. Veikals pēc norēķiniem var saņemt pārdošanas ieņēmumus mīnus līgumā noteiktās maksas."
+    ],
+    "Escrow": [
+      "Darījuma konts (escrow)",
+      "Escrow glabā naudu vai aktīvus līdz saskaņoto atbrīvošanas nosacījumu izpildei. Piemēram, starpnieks var atbrīvot maksājumu pēc dokumentētas piegādes; nosacījumi un riski atšķiras."
+    ],
+    "Payment reconciliation": [
+      "Maksājumu saskaņošana",
+      "Saskaņošana salīdzina maksājumu ierakstus ar kontu izrakstiem un rēķiniem. Ja ierakstos ir 100, bet banka ieskaita 97, starpība var būt komisijas maksa vai izmeklējama kļūda."
+    ],
+    "Fixed expenses": [
+      "Pastāvīgie izdevumi",
+      "Pastāvīgie izdevumi saglabājas relatīvi stabili izvēlētajā laikposmā vai darbības diapazonā. Mēneša īre 400 var būt fiksēta pat tad, ja pārtikas izdevumi mainās."
+    ],
+    "Variable expenses": [
+      "Mainīgie izdevumi",
+      "Mainīgie izdevumi mainās līdz ar darbību vai patēriņu. Maksājot 2 par braucienu, transporta izmaksas ir 20 par desmit braucieniem un 40 par divdesmit."
+    ],
+    "Disposable income": [
+      "Rīcībā esošie ienākumi",
+      "Rīcībā esošie ienākumi ir ienākumi, kas paliek pēc piemērojamiem tiešajiem nodokļiem un līdzīgiem atskaitījumiem saskaņā ar izmantoto definīciju. Ienākumi 1000 mīnus 150 atstāj 850 tēriņiem vai uzkrājumiem."
+    ],
+    "Savings rate": [
+      "Uzkrājumu likme",
+      "Uzkrājumu likme samēro uzkrājumus ar definētu ienākumu rādītāju. Ietaupot 100 no rīcībā esošajiem ienākumiem 500, likme ir 20%."
+    ],
+    "Sinking fund": [
+      "Mērķtiecīgs uzkrājumu fonds",
+      "Šādā fondā naudu atliek zināmiem nākotnes izdevumiem. Plānotu rēķinu 240 pēc divpadsmit mēnešiem var finansēt, krājot 20 mēnesī."
+    ],
+    "Cash reserve": [
+      "Naudas rezerve",
+      "Naudas rezerve sastāv no viegli pieejamiem līdzekļiem nenoteiktām vajadzībām. Uzņēmums, kas patur 300 iespējamiem algas izmaksu traucējumiem, uztur rezervi, nevis obligāti iegulda."
+    ],
+    "Debt consolidation": [
+      "Parādu apvienošana",
+      "Parādu konsolidācija apvieno vairākus parādus vienā finansēšanas vienošanās risinājumā. Mazāk maksājumu var vienkāršot administrēšanu, taču jaunās kopējās izmaksas var būt lielākas."
+    ],
+    "Loan term": [
+      "Aizdevuma termiņš",
+      "Aizdevuma termiņš ir saskaņotais atmaksas ilgums. Garāks termiņš var samazināt katru maksājumu, bet palielināt kopējos procentus citādi līdzīgos nosacījumos."
+    ],
+    "Installment": [
+      "Maksājuma daļa (iemaksa)",
+      "Iemaksa ir plānots daļējs saistību maksājums. Seši maksājumi pa 50 sedz 300, ja nav papildu maksas."
+    ],
+    "Arrears": [
+      "Nokavētie maksājumi",
+      "Nokavētie maksājumi ir summas, kas palikušas nesamaksātas pēc obligātā datuma. Nokavēts maksājums 40 var radīt kavējumu 40 plus piemērojamās maksas."
+    ],
+    "Debt service": [
+      "Parāda apkalpošana",
+      "Parāda apkalpošana ir noteiktā laikposmā maksājamā pamatsumma un procenti. Samaksājot 80 pamatsummu un 20 procentos mēnesī, parāda apkalpošana ir 100 pirms citām maksām."
+    ],
+    "Unemployment rate": [
+      "Bezdarba līmenis",
+      "Bezdarba līmenis ir bezdarbnieku īpatsvars darbaspēkā pēc statistiskas definīcijas. Pie 5 bezdarbniekiem un 95 nodarbinātajiem tas ir 5%, nevis 5% no visiem iedzīvotājiem."
+    ],
+    "Productivity": [
+      "Ražīgums",
+      "Ražīgums samēro produkciju ar ieguldītajiem resursiem, piemēram, nostrādātajām stundām. Saražojot 60 vienības desmit stundās, ražīgums ir sešas vienības stundā neatkarīgi no pārdošanas cenas."
+    ],
+    "Business cycle": [
+      "Ekonomikas cikls",
+      "Ekonomikas cikls raksturo savstarpēji mainīgus ekonomiskās aktivitātes izaugsmes un sarukuma periodus. Tā fāzēm nav fiksēta kalendāra vai prognozējama ilguma."
+    ],
+    "Money supply": [
+      "Naudas piedāvājums",
+      "Naudas piedāvājums mēra naudai līdzīgus atlikumus ar definētiem agregātiem. Var iekļaut skaidru naudu un atbilstīgus banku noguldījumus; dažādi agregāti aptver dažādus instrumentus."
+    ],
+    "Quantitative tightening (QT)": [
+      "Kvantitatīvā stingrības palielināšana (QT)",
+      "QT samazina centrālās bankas aktīvu turējumus, piemēram, ļaujot vērtspapīriem sasniegt dzēšanas termiņu bez pilnīgas reinvestēšanas. Ietekme uz likviditāti un likmēm atkarīga no apstākļiem."
+    ],
+    "Yield curve": [
+      "Ienesīguma līkne",
+      "Ienesīguma līkne salīdzina līdzvērtīgu parāda instrumentu ienesīgumus dažādos termiņos. Viena gada ienesīgums 3% un desmit gadu ienesīgums 4% ilustrē augšupejošu slīpumu šajos punktos."
+    ],
+    "Primary market": [
+      "Primārais tirgus",
+      "Primārajā tirgū jaunemitēti vērtspapīri tiek pārdoti ieguldītājiem. Uzņēmums, kas emitē jaunas akcijas, var saņemt ieņēmumus; vēlāka tālākpārdošana ir atsevišķs darījums."
+    ],
+    "Secondary market": [
+      "Sekundārais tirgus",
+      "Sekundārajā tirgū iepriekš emitētie vērtspapīri tiek tirgoti starp turētājiem. Esošas akcijas pirkšana no cita ieguldītāja parasti tieši nefinansē emitentu."
+    ],
+    "Issuer": [
+      "Emitents",
+      "Emitents rada vērtspapīrus vai instrumentus saskaņā ar piemērojamiem noteikumiem. Uzņēmums, kas emitē obligācijas, uzņemas līgumiskas saistības pret obligāciju turētājiem."
+    ],
+    "Broker": [
+      "Brokeris",
+      "Brokeris klientiem nodrošina darījumu starpniecību saskaņā ar pakalpojuma nosacījumiem. Tas var iekasēt komisijas maksas vai saņemt citu atlīdzību; izpildes un glabāšanas kārtība atšķiras."
+    ],
+    "Benchmark index": [
+      "Etalona indekss",
+      "Etalona indekss seko noteiktam grozam vai tirgus segmentam. Portfelis ar 6% ienesīgumu, kamēr atbilstošais etalons dod 8%, atpaliek par diviem procentpunktiem."
+    ],
+    "Treasury bill": [
+      "Valsts parādzīme",
+      "Valsts parādzīme ir īstermiņa valsts parāda instruments, ko bieži pārdod zem nominālvērtības. Pērkot par 98 un saņemot 100 termiņa beigās, ienesīgums ir 2 pirms izmaksām."
+    ],
+    "Convertible bond": [
+      "Konvertējamā obligācija",
+      "Konvertējamo obligāciju saskaņā ar nosacījumiem var apmainīt pret noteiktām akcijām. Tās vērtība atkarīga no parāda atmaksas iespējām un konvertēšanas tiesībām."
+    ],
+    "Forward contract": [
+      "Nestandartizēts nākotnes līgums (forward)",
+      "Forward šodien vienojas par darījumu vai norēķinu nākotnes datumā. Atšķirībā no standartizētiem biržā tirgotiem fjūčeriem, forward līgumi bieži tiek individuāli saskaņoti un pakļauj puses darījuma partnera riskam."
+    ],
+    "Swap contract": [
+      "Mijmaiņas līgums (swap)",
+      "Swap apmaina norunātas naudas plūsmas vai ekspozīcijas starp pusēm. Procentu likmju swap saskaņā ar līgumu var apmainīt fiksētas likmes maksājumus pret mainīgas likmes maksājumiem."
+    ],
+    "Option premium": [
+      "Opcijas prēmija",
+      "Prēmija ir cena, kas samaksāta par opciju. Maksājot 3 par vienību par call opciju, kuras iekšējā vērtība termiņa beigās ir 5, neto rezultāts ir 2 par vienību pirms maksām."
+    ],
+    "Gross profit": [
+      "Bruto peļņa",
+      "Bruto peļņa ir ieņēmumi mīnus attiecīgā pārdošanas pašizmaksa. Ieņēmumi 250 un pārdošanas pašizmaksa 150 dod bruto peļņu 100 pirms citiem izdevumiem."
+    ],
+    "Operating profit": [
+      "Darbības peļņa",
+      "Darbības peļņa mēra darbības rezultātus saskaņā ar piemērojamo grāmatvedības uzrādīšanu. Bruto peļņa 100 mīnus darbības izdevumi 60 dod 40 vienkāršotā piemērā."
+    ],
+    "Retained earnings": [
+      "Nesadalītā peļņa",
+      "Nesadalītā peļņa uzkrāj atzīto peļņu mīnus sadalītā peļņa un attiecīgās korekcijas. Peļņa 50 un dividendes 20 palielina nesadalīto peļņu par 30 pirms citām izmaiņām."
+    ],
+    "Inventory": [
+      "Krājumi",
+      "Krājumi ietver preces vai materiālus, kas tiek turēti pārdošanai vai ražošanai. Nopērkot desmit preces par 5, krājumu izmaksas ir 50 pirms citām atbilstīgām izmaksām vai vērtības norakstīšanas."
+    ],
+    "Accrual accounting": [
+      "Uzkrājumu principa grāmatvedība",
+      "Uzkrājumu principa grāmatvedība atzīst ekonomiskos notikumus, kad izpildīti atzīšanas kritēriji, ne tikai tad, kad pārvietojas nauda. Sniegts pakalpojums var radīt ieņēmumus pirms klienta samaksas."
+    ],
+    "Cash accounting": [
+      "Kases principa grāmatvedība",
+      "Naudas principa grāmatvedībā parasti reģistrē ieņēmumus un maksājumus brīdī, kad nauda tiek saņemta vai samaksāta, saskaņā ar noteikumiem. Klients, kas maksā nākamajā mēnesī, var pārcelt uzskaitīto ieņēmumu uz šo mēnesi."
+    ],
+    "Contribution margin": [
+      "Seguma summa (contribution margin)",
+      "Seguma summa ir pārdošanas ieņēmumi mīnus mainīgās izmaksas. Pārdodot par 20 ar mainīgām izmaksām 12, paliek 8 pastāvīgo izmaksu segšanai un peļņai."
+    ],
+    "Markup": [
+      "Uzcenojums (markup)",
+      "Uzcenojums mēra pieaugumu virs pašizmaksas, parasti procentos no pašizmaksas. Pašizmaksa 80 un pārdošanas cena 100 dod 25% uzcenojumu, bet 20% bruto maržu."
+    ],
+    "Burn rate": [
+      "Naudas izlietojuma temps (burn rate)",
+      "Neto naudas izlietojuma temps rāda, cik ātri sarūk naudas rezerves. Ja jaunuzņēmums mēnesī iztērē 50 un saņem 20, tā vienkāršotais neto izlietojums ir 30 mēnesī."
+    ],
+    "Cash runway": [
+      "Naudas pietiekamības periods (runway)",
+      "Runway aplēš, cik ilgam laikam pietiks pieejamās naudas pie pieņemtā izlietojuma tempa. Nauda 300 un mēneša neto izlietojums 30 nozīmē desmit mēnešus, ja apstākļi nemainās."
+    ],
+    "Tick size": [
+      "Minimālais cenas solis (tick size)",
+      "Tick size ir minimālais platformā atļautais cenas solis. Pie soļa 0,05 kotācijas 10,00 un 10,05 var būt derīgas, bet 10,03 — nederīga."
+    ],
+    "Lot size": [
+      "Lotes lielums",
+      "Lotes lielums nosaka tirdzniecības daudzumu vai atļauto daudzuma soli. Lote ar 10 vienībām var nozīmēt, ka rīkojumi izvietojami daudzumos, kas dalās ar 10, saskaņā ar tirgus noteikumiem."
+    ],
+    "Notional value": [
+      "Nominālā ekspozīcijas vērtība",
+      "Nominālā vērtība mēra pozīcijas pamatā esošo ekspozīciju. Līgumam par 20 vienībām ar cenu 50 nominālā vērtība ir 1000, nevis obligāti samaksātā marža."
+    ],
+    "Good-till-cancelled (GTC)": [
+      "Derīgs līdz atcelšanai (GTC)",
+      "GTC saglabā rīkojumu aktīvu līdz izpildei, atcelšanai vai platformas noteiktam beigu termiņam. Apzīmējums negarantē bezgalīgu derīgumu katrā platformā."
+    ],
+    "Immediate-or-cancel (IOC)": [
+      "Tūlītēja izpilde vai atcelšana (IOC)",
+      "IOC nekavējoties izpilda rīkojumu atļautajā apjomā un atceļ neizpildīto daļu. Ja no 50 var izpildīt tikai 30, atlikušās 20 atceļ saskaņā ar tipiskiem IOC noteikumiem."
+    ],
+    "Fill-or-kill (FOK)": [
+      "Pilna tūlītēja izpilde vai atcelšana (FOK)",
+      "FOK prasa nekavējoties izpildīt pilnībā vai atcelt. Rīkojumu par 50, ja pieejamas tikai 30 vienības, saskaņā ar tipiskiem FOK noteikumiem neizpildīs daļēji."
+    ],
+    "Mark price": [
+      "Aprēķinātā atsauces cena (mark price)",
+      "Dažas atvasināto instrumentu platformas izmanto aprēķinātu atsauces cenu nerealizētajiem rezultātiem vai likvidācijai. Tā var atšķirties no pēdējās darījuma cenas atkarībā no platformas metodikas."
+    ],
+    "Margin call": [
+      "Papildu maržas pieprasījums (margin call)",
+      "Margin call pieprasa papildu nodrošinājumu vai ekspozīcijas samazināšanu pēc prasības pārkāpuma. Dažas platformas automātiski likvidē, nedodot laiku reaģēt."
+    ],
+    "Doji": [
+      "Doji svece",
+      "Doji atvēršanas un slēgšanas cenas ir vienādas vai ļoti tuvas. Tā raksturo neizlēmību vai līdzsvaru intervālā, nevis garantētu pagrieziena punktu."
+    ],
+    "Hammer candlestick": [
+      "Āmura svece (hammer)",
+      "Āmura formai ir neliels ķermenis augšpusē un gara apakšējā ēna, ko bieži apspriež pēc krituma. Tā raksturo cenas noraidīšanu periodā, nevis pierādījumu par atkopšanos."
+    ],
+    "Engulfing pattern": [
+      "Aptverošais sveču modelis (engulfing)",
+      "Aptverošais modelis parasti nozīmē, ka otrais reālais ķermenis aptver iepriekšējo ķermeni pretējā virzienā. Tā interpretācija atkarīga no konteksta un nav droša prognoze."
+    ],
+    "Momentum": [
+      "Impulss (momentum)",
+      "Impulss raksturo nesenās cenu kustības ātrumu vai spēku. Kāpumam no 100 līdz 110 piecos periodos ir vienkāršs cenas impulss 10 saskaņā ar šo rādītāju."
+    ],
+    "Stochastic oscillator": [
+      "Stohastiskais oscilators",
+      "Stohastiskais oscilators salīdzina slēgšanas cenu ar neseno diapazonu starp maksimumu un minimumu. Slēgšana pie 90 diapazonā 50–100 dod neizlīdzinātu %K 80 pēc parastās formulas."
+    ],
+    "False breakout": [
+      "Viltus izlaušanās",
+      "Viltus izlaušanās rodas, ja cena pārsniedz līmeni, bet vēlāk atgriežas iepriekšējā diapazonā. Kāpums virs 100 un kritums atpakaļ līdz 98 var to ilustrēt retrospektīvi."
+    ],
+    "Market risk": [
+      "Tirgus risks",
+      "Tirgus risks ir ekspozīcija pret tirgus cenu, procentu likmju vai valūtas kursu izmaiņām. Aktīvs ar vērtību 100, kas nokrītas līdz 80, rāda iespējamos tirgus zaudējumus 20."
+    ],
+    "Credit risk": [
+      "Kredītrisks",
+      "Kredītrisks ir iespēja, ka aizņēmējs vai emitents neizpildīs norunātos maksājumus. Obligācija var zaudēt vērtību, ja emitenta atmaksas spēja pasliktinās."
+    ],
+    "Liquidity risk": [
+      "Likviditātes risks",
+      "Likviditātes risks ietver grūtības pārdot aktīvu par saprātīgām cenām vai izpildīt maksājumus noteiktajā termiņā. Šķietama vērtība 100 nepalīdz, ja naudas vajadzības brīdī nav pircēja."
+    ],
+    "Operational risk": [
+      "Operatīvais risks",
+      "Operatīvais risks rodas no procesu, cilvēku, sistēmu kļūmēm vai ārējiem notikumiem. Maksājumu sistēmas pārtraukums var radīt zaudējumus, pat ja aktīvu cenas ir stabilas."
+    ],
+    "Concentration risk": [
+      "Koncentrācijas risks",
+      "Koncentrācijas risks ir pārmērīga ekspozīcija pret vienu aktīvu, emitentu vai kopēju riska avotu. Pieci vienas nozares aktīvi joprojām var radīt ievērojamu kopīgu ekspozīciju."
+    ],
+    "Scenario analysis": [
+      "Scenāriju analīze",
+      "Scenāriju analīze pārbauda rezultātus atšķirīgos pieņemtos apstākļos. Salīdzinot pārdošanas kritumus 5%, 15% un 30%, var pētīt jutīgumu, neprognozējot varbūtības."
+    ],
+    "Stress testing": [
+      "Stresa testēšana",
+      "Stresa testēšana pārbauda noturību pie smagiem, bet ticamiem pieņēmumiem. Liela cenu krituma un aizkavētu maksājumu testēšana var atklāt ievainojamību; tā neaptver katru nākotnes notikumu."
+    ],
+    "Total token supply": [
+      "Kopējais tokenu piedāvājums",
+      "Kopējais piedāvājums parasti skaita emitētos tokenus mīnus atzītie sadedzinātie tokeni. Ja emitēti 1000 un sadedzināti 100, kopējais piedāvājums ir 900 pēc šīs definīcijas; daļa var palikt bloķēta."
+    ],
+    "Initial coin offering (ICO)": [
+      "Sākotnējais monētu piedāvājums (ICO)",
+      "ICO sadala tokenus, lai piesaistītu projektam resursus. Tokenu tiesības, informācijas atklāšana, regulējuma režīms un projekta neveiksmes iespēja ievērojami atšķiras."
+    ],
+    "Utility token": [
+      "Lietojuma tokens (utility token)",
+      "Lietojuma tokens parasti paredzēts piekļuvei pakalpojumam vai funkcijai. Apzīmējums viens pats nenosaka juridisko klasifikāciju, atpirkšanas tiesības vai cenas stabilitāti."
+    ],
+    "Tokenized asset": [
+      "Tokenizēts aktīvs",
+      "Tokenizācija apzīmē aktīvu vai saistītu prasījumu ar digitāliem tokeniem. Ar īpašumu saistīts tokens automātiski nenodod juridiskās īpašumtiesības; svarīga ir dokumentācija un izpildāmas tiesības."
+    ],
+    "Real-world assets (RWA)": [
+      "Reālās pasaules aktīvi (RWA)",
+      "Kripto jomā RWA attiecas uz ārpus blokķēdes esošiem aktīviem vai prasījumiem, ko attēlo vai izmanto blokķēdes sistēmās. Ar obligāciju saistīts tokens atkarīgs no juridiskām un glabāšanas vienošanām ārpus ķēdes."
+    ],
+    "Digital signature": [
+      "Digitālais paraksts",
+      "Kriptogrāfisks paraksts ļauj citiem pārbaudīt autorizāciju un ziņojuma integritāti, izmantojot publisko atslēgu. Parakstīta darījuma mainīšana parasti padara parakstu nederīgu; tas neslēpj ziņojumu."
+    ],
+    "Merkle tree": [
+      "Merkla koks",
+      "Merkla koks apvieno jaucējvērtības saknē, kas kriptogrāfiski saista datu kopu. Iekļaušanas pierādījums var pārbaudīt vienu ierakstu ar mazu jaucējvērtību kopu, nevis lejupielādējot visus ierakstus."
+    ],
+    "Chain reorganization": [
+      "Ķēdes reorganizācija",
+      "Reorganizācija aizstāj nesen pieņemtu ķēdes vēsturi ar citu derīgu vēsturi saskaņā ar konsensa noteikumiem. Iepriekš iekļautie darījumi var atgriezties gaidīšanas stāvoklī vai tikt iekļauti citur."
+    ],
+    "Account abstraction": [
+      "Kontu abstrakcija",
+      "Kontu abstrakcija ļauj programmējami autorizēt darījumus, nevis paļauties tikai uz vienu atslēgu. Viedais konts var prasīt vairākus apstiprinājumus vai atbalstīt atkopšanu saskaņā ar kodu."
+    ],
+    "Maximal extractable value (MEV)": [
+      "Maksimālā iegūstamā vērtība (MEV)",
+      "MEV attiecas uz vērtību, ko var iegūt, izvēloties darījumu iekļaušanu un secību blokos. Šādi stimuli var ietekmēt lietotāju izpildes izmaksas un tīkla konstrukciju."
+    ],
+    "EVM": [
+      "Ethereum virtuālā mašīna (EVM)",
+      "EVM ir Ethereum viedo līgumu baitkoda izpildes vide. Mezgli apstrādā darbības saskaņā ar kopīgiem noteikumiem, lai vienotos par stāvokļa izmaiņām."
+    ],
+    "Liquidity mining": [
+      "Likviditātes ieguve (liquidity mining)",
+      "Likviditātes ieguve atalgo atbilstīgu likviditātes sniegšanu ar stimuliem, bieži tokeniem. Atlīdzība var zaudēt vērtību un var nesegt pamatā esošās pozīcijas zaudējumus."
+    ],
+    "Health factor": [
+      "Pozīcijas drošības koeficients (health factor)",
+      "Daži aizdošanas protokoli aprēķina šo koeficientu no koriģētā nodrošinājuma un parāda. Vērtība tuvu protokola likvidācijas slieksnim norāda ievainojamību; formulas atšķiras."
+    ],
+    "Price impact": [
+      "Ietekme uz cenu",
+      "Cenas ietekme ir pieejamās kotācijas izmaiņas, ko rada paša darījuma lielums. Lielāka apmaiņa likviditātes kopā ar mazu dziļumu var radīt sliktāku vidējo cenu pat bez ārējiem darījumiem."
+    ],
+    "Protocol treasury": [
+      "Protokola kase",
+      "Protokola kase glabā resursus apstiprinātiem mērķiem, piemēram, attīstībai vai stimuliem. Tās turējumi ne vienmēr ir sadalāmi tokenu īpašniekiem."
+    ],
+    "Social engineering": [
+      "Sociālā inženierija",
+      "Sociālā inženierija manipulē ar cilvēkiem, lai tie izpaustu informāciju vai apstiprinātu darbības. Šķietami steidzams atbalsta pieprasījums var būt veidots, lai apietu parasto verifikāciju."
+    ],
+    "Address poisoning": [
+      "Adrešu saindēšana (address poisoning)",
+      "Adrešu saindēšana mēģina panākt maldinošas adreses parādīšanos darījumu vēsturē. Pilnas mērķa adreses salīdzināšana ar neatkarīgi pārbaudītu adresi palīdz novērst kļūdainus pārskaitījumus."
+    ],
+    "Recovery scam": [
+      "Aktīvu atgūšanas krāpšana",
+      "Atgūšanas krāpšana sola atgūt zaudētus aktīvus apmaiņā pret maksām vai sensitīvu informāciju. Solījums par garantētu atgūšanu nav spēju pierādījums; neizpaudiet maka slepenos datus."
+    ],
+    "Loss aversion": [
+      "Izvairīšanās no zaudējumiem",
+      "Šī tendence raksturo tieksmi zaudējumus just spēcīgāk par līdzvērtīgu ieguvumu. Zaudēt 10 var šķist sāpīgāk, nekā ir patīkami iegūt 10, ietekmējot lēmumus."
+    ],
+    "Confirmation bias": [
+      "Apstiprinājuma aizspriedums",
+      "Apstiprinājuma aizspriedums dod priekšroku informācijai, kas atbalsta esošos uzskatus. Persona var pamanīt pozitīvas prognozes par sev piederošu aktīvu un ignorēt ticamus pretējus pierādījumus."
+    ],
+    "Sunk cost fallacy": [
+      "Neatgūstamo izmaksu malds",
+      "Šis malds uzskata neatgūstamus pagātnes izdevumus par iemeslu turpināšanai. Jau iztērētu naudu nevar atgūt, vienkārši tērējot vēl vairāk; nākotnes izmaksas un labumi ir atsevišķi."
+    ]
+  }
+}
