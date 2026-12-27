@@ -1,0 +1,25 @@
+/* SunMarket candle inspector; scoped to its own host. */
+.smci{box-sizing:border-box;min-width:0;width:100%;max-width:100%;padding:12px;border:1px solid #7556a6;border-radius:12px;background:#141827;color:#e9e6f4;font:inherit;overflow-wrap:anywhere}
+.smci *{box-sizing:border-box;min-width:0}
+.smci-title{margin:0 0 10px;color:#ddc7ff;font-size:1rem;font-weight:750}
+.smci-head{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin-bottom:8px}
+.smci-shape{padding:6px 9px;border:1px solid #8963bb;border-radius:7px;background:#2f2444;color:#f0e3ff;font-size:.94rem;line-height:1.25}
+.smci-shape.smci-up{border-color:#3caa85;background:#133b32;color:#9df3ce}
+.smci-shape.smci-down{border-color:#b55468;background:#42212d;color:#ffb7c4}
+.smci-direction,.smci-status{color:#cdd4df;font-size:.79rem}
+.smci-status{padding:3px 6px;border:1px solid #556175;border-radius:5px}
+.smci-time{color:#cbd5e1;font-size:.79rem;flex-basis:100%;font-variant-numeric:tabular-nums}
+.smci-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,105px),1fr));gap:6px;margin:10px 0}
+.smci-metric{padding:7px;border:1px solid #664f96;border-radius:8px;background:#251c36;min-width:0}
+.smci-metric dt{margin:0 0 4px;color:#d8c8f4;font-size:.69rem;line-height:1.25}
+.smci-metric dd{margin:0;color:#fff;font-weight:700;font-size:.82rem;line-height:1.35;font-variant-numeric:tabular-nums;overflow-wrap:anywhere;direction:ltr;text-align:start}
+.smci-metric.smci-green{background:#142e26;border-color:#387f68}
+.smci-metric.smci-green dt{color:#a7ead1}
+.smci-metric.smci-yellow{background:#362e1d;border-color:#99782d}
+.smci-metric.smci-yellow dt{color:#ffe0a1}
+.smci-metric.smci-red{background:#38202a;border-color:#aa576a}
+.smci-metric.smci-red dt{color:#ffc0ce}
+.smci-context,.smci-geometry,.smci-empty{margin:6px 0;color:#e1dfed;font-size:.78rem;line-height:1.48}
+.smci-note{margin:10px 0 0;padding:8px;border-inline-start:3px solid #dbb957;background:#262518;border-radius:5px;color:#ead8a4;font-size:.73rem;line-height:1.45}
+@media(max-width:480px){.smci{padding:9px}.smci-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}.smci-metric{padding:6px}.smci-metric dt{font-size:.68rem}.smci-metric dd{font-size:.78rem}}
+@media(prefers-reduced-motion:reduce){.smci *{transition:none!important;animation:none!important}}
