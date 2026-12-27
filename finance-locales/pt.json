@@ -1201,6 +1201,310 @@
     "Disposable income": [
       "Rendimento disponível",
       "O rendimento disponível é o que resta após impostos diretos aplicáveis e deduções semelhantes segundo a definição adotada. Rendimento de 1.000 menos 150 deixa 850 para gastar ou poupar."
+    ],
+    "Savings rate": [
+      "Taxa de poupança",
+      "A taxa de poupança relaciona a poupança com uma medida definida de rendimento. Poupar 100 de um rendimento disponível de 500 dá uma taxa de 20%."
+    ],
+    "Sinking fund": [
+      "Fundo para despesas previstas",
+      "Um fundo de provisão reserva dinheiro para uma despesa futura conhecida. Uma conta prevista de 240 dentro de doze meses pode ser financiada poupando 20 por mês."
+    ],
+    "Cash reserve": [
+      "Reserva de caixa",
+      "Uma reserva de caixa consiste em fundos prontamente disponíveis para necessidades incertas. Uma empresa que mantém 300 para perturbações na folha salarial detém uma reserva, não necessariamente um investimento."
+    ],
+    "Debt consolidation": [
+      "Consolidação de dívidas",
+      "A consolidação combina várias dívidas num único financiamento. Menos pagamentos podem simplificar a administração, mas o novo custo total pode ser maior."
+    ],
+    "Loan term": [
+      "Prazo de empréstimo",
+      "O prazo do empréstimo é a duração acordada para o pagamento. Um prazo maior pode reduzir cada prestação, aumentando os juros totais em condições semelhantes."
+    ],
+    "Installment": [
+      "Prestação",
+      "Uma prestação é um pagamento parcial programado de uma obrigação. Seis prestações de 50 cobrem 300 se não houver encargos adicionais."
+    ],
+    "Arrears": [
+      "Dívidas em atraso",
+      "São montantes devidos mas não pagos após a data exigida. Uma prestação de 40 não paga pode criar atrasos de 40 mais os encargos aplicáveis."
+    ],
+    "Debt service": [
+      "Serviço da dívida",
+      "O serviço da dívida é o capital e juros a pagar num período. Pagar 80 de capital e 20 de juros num mês gera serviço da dívida de 100 antes de outras taxas."
+    ],
+    "Unemployment rate": [
+      "Taxa de desemprego",
+      "A taxa de desemprego é a proporção de desempregados na força de trabalho segundo uma definição estatística. Com 5 desempregados e 95 empregados, é 5%, não 5% da população total."
+    ],
+    "Productivity": [
+      "Produtividade",
+      "A produtividade relaciona produção e recursos utilizados, como horas de trabalho. Produzir 60 unidades em dez horas dá seis unidades por hora, independentemente do preço de venda."
+    ],
+    "Business cycle": [
+      "Ciclo económico",
+      "Um ciclo económico descreve períodos alternados de expansão e contração da atividade económica. As fases não seguem calendário fixo ou duração previsível."
+    ],
+    "Money supply": [
+      "Oferta monetária",
+      "A oferta monetária mede saldos semelhantes a dinheiro usando agregados definidos. Numerário e depósitos bancários elegíveis podem ser incluídos; os diversos agregados abrangem instrumentos diferentes."
+    ],
+    "Quantitative tightening (QT)": [
+      "Aperto quantitativo (QT)",
+      "O QT reduz os ativos detidos pelo banco central, por exemplo deixando títulos vencer sem reinvestimento integral. Os efeitos sobre liquidez e taxas dependem das condições."
+    ],
+    "Yield curve": [
+      "Curva de rendimentos",
+      "Uma curva de rendimentos compara as taxas de títulos de dívida comparáveis entre maturidades. Um rendimento a um ano de 3% e a dez anos de 4% ilustram uma inclinação ascendente nesses pontos."
+    ],
+    "Primary market": [
+      "Mercado primário",
+      "O mercado primário vende títulos recém-emitidos aos investidores. Uma empresa que emite novas ações pode receber os recursos; a revenda posterior é uma transação separada."
+    ],
+    "Secondary market": [
+      "Mercado secundário",
+      "O mercado secundário negoceia títulos já emitidos entre detentores. Comprar uma ação existente de outro investidor normalmente não financia diretamente o emitente."
+    ],
+    "Issuer": [
+      "Emitente",
+      "Um emitente cria títulos ou instrumentos segundo as regras aplicáveis. Uma empresa que emite obrigações assume deveres contratuais perante os obrigacionistas."
+    ],
+    "Broker": [
+      "Corretor",
+      "Um corretor intermedeia transações para clientes segundo os termos do serviço. Pode cobrar comissões ou receber outras remunerações; os modelos de execução e custódia variam."
+    ],
+    "Benchmark index": [
+      "Índice de referência",
+      "Um índice de referência acompanha um cabaz ou segmento de mercado definido. Uma carteira com retorno de 6% quando a referência apropriada rende 8% ficou dois pontos percentuais abaixo."
+    ],
+    "Treasury bill": [
+      "Bilhete do Tesouro",
+      "Um bilhete do Tesouro é um instrumento de dívida pública a curto prazo, frequentemente vendido abaixo do nominal. Comprar a 98 e receber 100 no vencimento rende 2 antes de custos."
+    ],
+    "Convertible bond": [
+      "Obrigação convertível",
+      "Uma obrigação convertível pode ser trocada por ações específicas segundo os seus termos. O valor depende das perspetivas de pagamento da dívida e dos direitos de conversão."
+    ],
+    "Forward contract": [
+      "Contrato a prazo (forward)",
+      "Um forward acorda hoje uma transação ou liquidação numa data futura. Ao contrário dos futuros padronizados negociados em bolsa, os forwards são frequentemente negociados individualmente e expõem as partes ao risco de contraparte."
+    ],
+    "Swap contract": [
+      "Contrato de permuta (swap)",
+      "Um swap troca fluxos de caixa ou exposições acordados entre as partes. Um swap de taxas de juro pode trocar pagamentos a taxa fixa por pagamentos a taxa variável ao abrigo de um contrato."
+    ],
+    "Option premium": [
+      "Prémio de opção",
+      "O prémio é o preço pago por uma opção. Pagar 3 por unidade por uma call com valor intrínseco de 5 no vencimento dá um resultado líquido de 2 por unidade antes de taxas."
+    ],
+    "Gross profit": [
+      "Lucro bruto",
+      "O lucro bruto é a receita menos o custo de vendas relevante. Receita de 250 e custo de vendas de 150 dão lucro bruto de 100 antes de outras despesas."
+    ],
+    "Operating profit": [
+      "Lucro operacional",
+      "O lucro operacional mede resultados das operações segundo a apresentação contabilística aplicável. Lucro bruto de 100 menos despesas operacionais de 60 dá 40 num exemplo simplificado."
+    ],
+    "Retained earnings": [
+      "Lucros retidos",
+      "Os lucros retidos acumulam resultados reconhecidos menos distribuições e ajustes relevantes. Lucro de 50 com dividendos de 20 aumenta os lucros retidos em 30 antes de outras alterações."
+    ],
+    "Inventory": [
+      "Inventário (existências)",
+      "O inventário inclui bens ou materiais detidos para venda ou produção. Comprar dez artigos a 5 cria custo de inventário de 50 antes de outros custos qualificáveis ou reduções de valor."
+    ],
+    "Accrual accounting": [
+      "Contabilidade pelo regime de competência",
+      "O regime de competência reconhece eventos económicos quando os critérios de reconhecimento são cumpridos, não apenas quando o dinheiro circula. Um serviço prestado pode gerar receita antes de o cliente pagar."
+    ],
+    "Cash accounting": [
+      "Contabilidade pelo regime de caixa",
+      "O regime de caixa normalmente regista recebimentos e pagamentos quando o dinheiro muda de mãos segundo as suas regras. Um cliente que paga no próximo mês pode deslocar o recebimento registado para esse mês."
+    ],
+    "Contribution margin": [
+      "Margem de contribuição",
+      "A margem de contribuição é a receita das vendas menos os custos variáveis. Vender por 20 com custo variável de 12 deixa 8 para cobrir custos fixos e lucro."
+    ],
+    "Markup": [
+      "Margem sobre custo (markup)",
+      "O markup mede o acréscimo sobre o custo, normalmente em percentagem do custo. Custo de 80 e preço de venda de 100 dão markup de 25%, mas margem bruta de 20%."
+    ],
+    "Burn rate": [
+      "Taxa de consumo de caixa (burn rate)",
+      "O burn rate líquido descreve a velocidade a que diminuem as reservas de caixa. Se uma startup gasta 50 e recebe 20 por mês, o seu consumo líquido simplificado é 30 por mês."
+    ],
+    "Cash runway": [
+      "Autonomia financeira (cash runway)",
+      "O runway estima quanto tempo o caixa disponível dura à taxa de consumo pressuposta. Caixa de 300 e consumo líquido mensal de 30 implicam dez meses se as condições não mudarem."
+    ],
+    "Tick size": [
+      "Incremento mínimo de preço (tick size)",
+      "O tick size é o menor incremento de preço permitido numa plataforma. Com tick de 0,05, cotações de 10,00 e 10,05 podem ser válidas, mas 10,03 pode não ser."
+    ],
+    "Lot size": [
+      "Tamanho do lote",
+      "O tamanho do lote estabelece uma quantidade de negociação ou incremento de quantidade permitido. Um lote de 10 unidades pode significar que as ordens são colocadas em múltiplos de 10 conforme as regras."
+    ],
+    "Notional value": [
+      "Valor nocional",
+      "O valor nocional mede a exposição subjacente de uma posição. Um contrato de 20 unidades a 50 tem valor nocional de 1.000, não necessariamente a margem paga."
+    ],
+    "Good-till-cancelled (GTC)": [
+      "Válida até cancelamento (GTC)",
+      "Uma GTC mantém a ordem ativa até execução, cancelamento ou prazo definido pela plataforma. A designação não garante validade indefinida em todas as plataformas."
+    ],
+    "Immediate-or-cancel (IOC)": [
+      "Execução imediata ou cancelamento (IOC)",
+      "Uma IOC executa imediatamente na medida permitida e cancela o restante não executado. Se apenas 30 de 50 puderem ser executadas, as restantes 20 são canceladas sob regras IOC típicas."
+    ],
+    "Fill-or-kill (FOK)": [
+      "Execução integral ou cancelamento (FOK)",
+      "Uma FOK exige execução completa imediata ou cancelamento. Uma ordem de 50 com apenas 30 disponíveis não será executada parcialmente segundo as regras FOK típicas."
+    ],
+    "Mark price": [
+      "Preço de referência (mark price)",
+      "Algumas plataformas de derivados usam um preço de referência calculado para resultados não realizados ou liquidação. Pode diferir do último preço negociado, conforme a metodologia da plataforma."
+    ],
+    "Margin call": [
+      "Chamada de margem",
+      "Uma chamada de margem solicita garantias adicionais ou redução da exposição após violação de um requisito. Algumas plataformas liquidam automaticamente sem conceder tempo para responder."
+    ],
+    "Doji": [
+      "Doji",
+      "Um doji tem preços de abertura e fecho iguais ou muito próximos. Descreve indecisão ou equilíbrio durante um intervalo, não um ponto de viragem garantido."
+    ],
+    "Hammer candlestick": [
+      "Vela martelo",
+      "Um martelo tem um corpo pequeno junto do topo e uma longa sombra inferior, frequentemente analisado após uma queda. Descreve rejeição de preço num período, não prova de recuperação."
+    ],
+    "Engulfing pattern": [
+      "Padrão de engolfo",
+      "O engolfo normalmente significa que o segundo corpo real cobre o corpo anterior na direção oposta. A interpretação do padrão depende do contexto e não oferece certeza preditiva."
+    ],
+    "Momentum": [
+      "Momentum",
+      "O momentum descreve a velocidade ou força dos movimentos de preço recentes. Uma subida de 100 para 110 em cinco períodos tem momentum simples de preço de 10 segundo essa medida."
+    ],
+    "Stochastic oscillator": [
+      "Oscilador estocástico",
+      "O oscilador estocástico compara um preço de fecho com o intervalo recente entre máximo e mínimo. Um fecho de 90 num intervalo de 50 a 100 dá %K bruto de 80 segundo a fórmula usual."
+    ],
+    "False breakout": [
+      "Falso rompimento",
+      "Um falso rompimento ocorre quando o preço ultrapassa um nível mas depois retorna ao intervalo anterior. Subir acima de 100 e recuar a 98 pode ilustrá-lo retrospetivamente."
+    ],
+    "Market risk": [
+      "Risco de mercado",
+      "O risco de mercado é a exposição a variações dos preços, taxas de juro ou câmbio. Um ativo de 100 que cai para 80 demonstra uma perda de mercado possível de 20."
+    ],
+    "Credit risk": [
+      "Risco de crédito",
+      "O risco de crédito é a possibilidade de um mutuário ou emitente não pagar obrigações acordadas. Uma obrigação pode perder valor quando a capacidade de pagamento do emitente se deteriora."
+    ],
+    "Liquidity risk": [
+      "Risco de liquidez",
+      "O risco de liquidez inclui dificuldades em vender um ativo a preços razoáveis ou cumprir pagamentos no vencimento. Um valor aparente de 100 não ajuda se não houver comprador quando é preciso dinheiro."
+    ],
+    "Operational risk": [
+      "Risco operacional",
+      "O risco operacional resulta de falhas de processos, pessoas, sistemas ou eventos externos. Uma falha do sistema de pagamentos pode causar perdas mesmo com preços dos ativos estáveis."
+    ],
+    "Concentration risk": [
+      "Risco de concentração",
+      "O risco de concentração é exposição excessiva a um ativo, emitente ou fonte de risco comum. Deter cinco ativos de um único setor pode manter uma exposição comum substancial."
+    ],
+    "Scenario analysis": [
+      "Análise de cenários",
+      "A análise de cenários examina resultados sob diferentes condições assumidas. Comparar quedas de vendas de 5%, 15% e 30% permite explorar sensibilidades sem prever probabilidades."
+    ],
+    "Stress testing": [
+      "Testes de esforço (stress tests)",
+      "Testes de esforço examinam a resiliência sob premissas graves mas plausíveis. Testar uma grande queda de preço e atrasos de pagamento pode revelar vulnerabilidades; não abrange todos os acontecimentos futuros."
+    ],
+    "Total token supply": [
+      "Oferta total de tokens",
+      "A oferta total normalmente conta tokens emitidos menos queimas reconhecidas. Se 1.000 foram emitidos e 100 queimados, a oferta total é de 900 segundo essa definição; alguns podem continuar bloqueados."
+    ],
+    "Initial coin offering (ICO)": [
+      "Oferta inicial de moedas (ICO)",
+      "Uma ICO distribui tokens para angariar recursos para um projeto. Direitos dos tokens, informações divulgadas, tratamento regulatório e probabilidade de fracasso do projeto variam muito."
+    ],
+    "Utility token": [
+      "Token de utilidade",
+      "Um token de utilidade geralmente destina-se a proporcionar acesso a um serviço ou função. A designação por si só não determina classificação legal, direitos de resgate ou estabilidade de preço."
+    ],
+    "Tokenized asset": [
+      "Ativo tokenizado",
+      "A tokenização representa um ativo ou direito relacionado através de tokens digitais. Um token ligado a um imóvel não transfere automaticamente a propriedade legal; documentação e direitos executáveis importam."
+    ],
+    "Real-world assets (RWA)": [
+      "Ativos do mundo real (RWA)",
+      "Em cripto, RWA refere-se a ativos ou direitos fora da blockchain representados ou usados em sistemas blockchain. Um token ligado a uma obrigação depende de acordos legais e de custódia fora da cadeia."
+    ],
+    "Digital signature": [
+      "Assinatura digital",
+      "Uma assinatura criptográfica permite a outros verificar autorização e integridade da mensagem através de uma chave pública. Alterar uma transação assinada geralmente invalida a assinatura; não oculta a mensagem."
+    ],
+    "Merkle tree": [
+      "Árvore de Merkle",
+      "Uma árvore de Merkle combina hashes numa raiz que vincula um conjunto de dados. Uma prova de inclusão verifica um registo usando um pequeno conjunto de hashes em vez de descarregar todos os registos."
+    ],
+    "Chain reorganization": [
+      "Reorganização da cadeia",
+      "Uma reorganização substitui um histórico de cadeia recentemente aceite por outro válido, segundo as regras de consenso. Transações já incluídas podem regressar ao estado pendente ou ser incluídas noutro local."
+    ],
+    "Account abstraction": [
+      "Abstração de conta",
+      "A abstração de conta permite autorização programável de transações em vez de depender apenas de uma chave. Uma conta inteligente pode exigir várias aprovações ou suportar recuperação segundo o código."
+    ],
+    "Maximal extractable value (MEV)": [
+      "Valor máximo extraível (MEV)",
+      "O MEV refere-se ao valor obtenível através de decisões de inclusão e ordenação de transações nos blocos. Tais incentivos podem afetar os custos de execução do utilizador e a arquitetura da rede."
+    ],
+    "EVM": [
+      "Máquina virtual Ethereum (EVM)",
+      "A EVM é o ambiente de execução do bytecode dos contratos inteligentes Ethereum. Os nós processam operações segundo regras partilhadas para concordarem nas mudanças de estado."
+    ],
+    "Liquidity mining": [
+      "Mineração de liquidez",
+      "A mineração de liquidez recompensa o fornecimento elegível de liquidez com incentivos, frequentemente tokens. As recompensas podem perder valor e não cobrir perdas na posição subjacente."
+    ],
+    "Health factor": [
+      "Fator de saúde",
+      "Alguns protocolos de empréstimo calculam um fator de saúde a partir de garantia ajustada e dívida. Um valor próximo do limite de liquidação do protocolo indica vulnerabilidade; as fórmulas diferem."
+    ],
+    "Price impact": [
+      "Impacto no preço",
+      "O impacto no preço é a alteração da cotação disponível causada pela dimensão da própria transação. Uma troca maior num pool pouco profundo pode gerar pior preço médio mesmo sem transações externas."
+    ],
+    "Protocol treasury": [
+      "Tesouraria do protocolo",
+      "A tesouraria de um protocolo detém recursos destinados a usos aprovados, como desenvolvimento ou incentivos. Os seus ativos não são necessariamente distribuíveis aos detentores de tokens."
+    ],
+    "Social engineering": [
+      "Engenharia social",
+      "A engenharia social manipula pessoas para que revelem informações ou aprovem ações. Um suposto pedido urgente de suporte pode ser concebido para contornar a verificação normal."
+    ],
+    "Address poisoning": [
+      "Envenenamento de endereços",
+      "O envenenamento de endereços procura fazer um endereço enganador aparecer no histórico de transações. Comparar o endereço completo com uma referência verificada independentemente ajuda a evitar transferências erradas."
+    ],
+    "Recovery scam": [
+      "Fraude de recuperação",
+      "Fraudes de recuperação prometem recuperar ativos perdidos em troca de taxas ou informações sensíveis. Uma garantia de recuperação não prova capacidade; não divulgue os segredos da carteira."
+    ],
+    "Loss aversion": [
+      "Aversão à perda",
+      "A aversão à perda descreve a tendência para sentir perdas mais intensamente do que ganhos equivalentes. Perder 10 pode ser mais doloroso do que ganhar 10 é gratificante, afetando decisões."
+    ],
+    "Confirmation bias": [
+      "Viés de confirmação",
+      "O viés de confirmação favorece informação que apoia crenças existentes. Uma pessoa pode reparar em previsões positivas sobre um ativo que detém e ignorar provas contrárias credíveis."
+    ],
+    "Sunk cost fallacy": [
+      "Falácia dos custos irrecuperáveis",
+      "A falácia trata despesas passadas irrecuperáveis como motivo para continuar. Dinheiro já gasto não pode ser recuperado apenas comprometendo mais recursos; custos e benefícios futuros são questões separadas."
     ]
   }
 }
