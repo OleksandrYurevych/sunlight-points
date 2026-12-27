@@ -1,0 +1,1510 @@
+{
+  "version": 1,
+  "locale": "hu",
+  "entries": {
+    "Budget": [
+      "Költségvetés",
+      "A költségvetés egy adott időszak bevételeit és kiadásait tervezi meg. 1000 bevétel és 800 kiadás mellett 200 marad más célokra."
+    ],
+    "Savings": [
+      "Megtakarítás",
+      "A megtakarítás jövőbeli szükségletekre félretett forrás. Ha 12 hónapon át havonta 50-et teszünk félre, kamat nélkül 600 gyűlik össze."
+    ],
+    "Inflation": [
+      "Infláció",
+      "Az infláció az általános árszínvonal tartós emelkedése, amely csökkenti a vásárlóerőt. Ha egy kosár ára 100-ról 110-re nő, 10%-kal drágult."
+    ],
+    "Liquidity": [
+      "Likviditás",
+      "A likviditás azt jelzi, milyen gyorsan lehet kereskedni az ár jelentős elmozdítása nélkül. A sok, aktuális árhoz közeli vevővel rendelkező piac likvidebb, mint az egyetlen távoli vételi ajánlattal működő piac."
+    ],
+    "Interest": [
+      "Kamat",
+      "A kamat a kölcsönvétel költsége vagy a kölcsönadott tőke ellenértéke. Évi 5% egyszerű kamat mellett 1000 egy év alatt 50 kamatot hoz vagy jelent költségként a díjak előtt."
+    ],
+    "Diversification": [
+      "Diverzifikáció",
+      "A diverzifikáció megosztja a kitettséget a különböző kockázati források között. Három, eseményekre eltérően reagáló eszköz tartása csökkentheti a koncentrációt, de nem zárja ki a veszteséget."
+    ],
+    "Risk": [
+      "Kockázat",
+      "A kockázat a kimenetel bizonytalansága, beleértve a veszteséget, a késedelmes hozzáférést vagy a meghibásodást. Egy akár 20%-ot is eső eszköznek akkor is van lefelé mutató kockázata, ha drágulhat is."
+    ],
+    "Cash flow": [
+      "Pénzáramlás",
+      "A pénzáramlás a tényleges pénzbevételeket és kifizetéseket méri. Ha egy vállalkozás egy héten 300-at kap és 400-at fizet, nettó pénzáramlása −100, még könyvelt nyereség esetén is."
+    ],
+    "Asset": [
+      "Eszköz",
+      "Az eszköz olyan ellenőrzött vagy birtokolt erőforrás, amely gazdasági előnyt nyújthat. A készpénz, felszerelés vagy pénzügyi követelés eszköz lehet; értékük változhat."
+    ],
+    "Liability": [
+      "Kötelezettség",
+      "A kötelezettség fennálló erőforrás-átadási kötelem. Az 500 összegű hiteltartozás akkor is kötelezettség, ha csak jövőre kell visszafizetni."
+    ],
+    "Order": [
+      "Megbízás",
+      "A megbízás meghatározott feltételekkel vételi vagy eladási utasítást ad a piacnak. Ha 100 egységet kínálunk egy másik eszköz 50 egységéért, megbízást hozunk létre, nem feltétlenül teljesült ügyletet."
+    ],
+    "Limit order": [
+      "Limitáras megbízás",
+      "Vételnél a limit a maximális, eladásnál a minimális árat adja meg. A 10-es vételi limit engedi a 10-es vagy alacsonyabb árat, de teljesítetlen maradhat. A SunPoint Center automatikus párosítása pontos ár- és mennyiségegyezést használ."
+    ],
+    "Order book": [
+      "Ajánlati könyv",
+      "Az ajánlati könyv különböző árú és mennyiségű, függőben lévő vételi és eladási ajánlatokat mutat. A 10 egységre szóló 5-ös vételi ajánlat nem bizonyítja, hogy már kötöttek ügyletet 5-ös áron."
+    ],
+    "Trading pair": [
+      "Kereskedési pár",
+      "A pár az egyik eszköz másikban kifejezett árát mutatja. Ha A/B = 2, egy A ára két B. Az SP és az MV a projekt virtuális eszközeinek példái."
+    ],
+    "Trading volume": [
+      "Kereskedési volumen",
+      "A volumen egy időszak teljesült ügyleteit méri egységekben vagy jegyzett értékben. A 10 és 15 egységnyi ügyletek 25 egységnyi volument adnak; nyitott megbízások nem számítanak bele."
+    ],
+    "Candlestick": [
+      "Gyertya",
+      "A gyertya egy időintervallum nyitó-, maximum-, minimum- és záróárát összegzi. O=10, H=14, L=9, C=12 esetén a test 10–12 között van, az árnyékok 9-ig és 14-ig érnek."
+    ],
+    "Spread": [
+      "Árrés (spread)",
+      "Az árrés a legjobb eladási és vételi ár különbsége. Ha a vevők 98-at ajánlanak, az eladók pedig 100-at kérnek, az árrés 2; ez implicit kereskedési költség, nem díj."
+    ],
+    "Reserved assets": [
+      "Lefoglalt eszközök",
+      "A nyitott megbízásra lefoglalt eszközök nem költhetők el ismét. Ha 100 egyenlegből 30 foglalt, teljesítésig vagy feloldásig csak 70 elérhető."
+    ],
+    "Volatility": [
+      "Volatilitás",
+      "A volatilitás az ármozgások nagyságát, nem irányát írja le. A 100-ról 120-ra, majd 90-re változó ár ingadozóbb, mint a 100 közelében maradó ár."
+    ],
+    "Commission": [
+      "Jutalék",
+      "A jutalék egy szolgáltatás vagy ügylet kifejezett díja. 100 után 2%-os díj esetén 2 fizetendő; a tényleges díj az alkalmazandó szabályoktól függ."
+    ],
+    "Income": [
+      "Jövedelem",
+      "A jövedelem az egy időszakban megszerzett érték. 800 munkabér és 100 szabadúszó bevétel levonások előtt 900 jövedelmet jelent."
+    ],
+    "Expense": [
+      "Kiadás",
+      "A kiadás egy szükséglet kielégítése vagy vállalkozás működtetése során felmerülő költség. 300 lakbér és 200 élelmiszer összesen 500 kiadás."
+    ],
+    "Profit": [
+      "Nyereség",
+      "A nyereség az időszaki bevétel és az alkalmazandó költségek különbsége. 500 bevételből 350 költséget levonva 150 nyereség marad a még figyelembe nem vett adók előtt."
+    ],
+    "Loss": [
+      "Veszteség",
+      "Veszteség keletkezik, ha a költség meghaladja a bevételt vagy az eszközt a bekerülési értéke alatt adják el. 100-as vétel és 80-as eladás díjak előtt 20 veszteséget eredményez."
+    ],
+    "Net worth": [
+      "Nettó vagyon",
+      "A nettó vagyon az eszközök és a kötelezettségek különbsége. 5000 eszköz és 2000 tartozás mellett 3000 a nettó vagyon."
+    ],
+    "Principal": [
+      "Tőkeösszeg",
+      "A tőkeösszeg az eredeti vagy fennálló összeg a kamat előtt. 1000 hitel és 50 kamat esetén a kezdeti tőke 1000."
+    ],
+    "Compound interest": [
+      "Kamatos kamat",
+      "A tőkésítés során a hozam az eredeti tőkére és a felhalmozott hozamra egyaránt vonatkozik. Állandó évi 10%-kal a 100 előbb 110, majd két év után 121 lesz díjak nélkül."
+    ],
+    "Purchasing power": [
+      "Vásárlóerő",
+      "A vásárlóerő azt mutatja, mit lehet egy összegért megvenni. Ha a kenyér ára 2-ről 2,5-re emelkedik, ugyanaz a 10 már csak négy kenyeret vesz öt helyett."
+    ],
+    "Deflation": [
+      "Defláció",
+      "A defláció az általános árszínvonal tartós csökkenése. A széles körű 2%-os áresés nem ugyanaz, mint egyetlen termék akciója; a tartozások reálterhe nőhet."
+    ],
+    "Emergency fund": [
+      "Vésztartalék",
+      "A vésztartalék hozzáférhető megtakarítás váratlan kiadás vagy kieső jövedelem esetére. Egy hirtelen 300-ba kerülő javítás szemlélteti a likviditás fontosságát."
+    ],
+    "Debt": [
+      "Adósság",
+      "Az adósság megállapodás szerint másik félnek visszafizetendő kölcsönvett érték. Az 1000 összegű kölcsön öt 220-as részlettel történő visszafizetése a tőkén felül 100-ba kerül."
+    ],
+    "Collateral": [
+      "Fedezet",
+      "A fedezet biztosítja a kötelezettséget, és nemfizetés esetén a szerződés alapján elvonható vagy értékesíthető. Egy 200 értékű eszközzel biztosított hitel veszélyeztetheti az eszközt."
+    ],
+    "Exchange rate": [
+      "Árfolyam",
+      "Az árfolyam egy pénznem másik pénznemben kifejezett ára. Ha egy A 2 B-t ér, 10 A árrés és díjak előtt 20 B-re váltható."
+    ],
+    "Real return": [
+      "Reálhozam",
+      "A reálhozam az inflációval korrigált nominális hozam. 10% nominális hozam és 5% infláció mellett a reálhozam megközelítőleg 4,76%: 1,10/1,05−1."
+    ],
+    "ROI": [
+      "Befektetés megtérülése (ROI)",
+      "A ROI a nettó nyereséget a kezdeti költséggel veti össze. 100 költség és 120 nettó bevétel mellett a ROI 20%; önmagában nem veszi figyelembe az időt."
+    ],
+    "Portfolio": [
+      "Portfólió",
+      "A portfólió a birtokolt eszközök összessége. Ha 60 és 40 értékű eszköz együtt 100-at tesz ki, kezdeti súlyuk 60% és 40%."
+    ],
+    "Drawdown": [
+      "Csúcstól mért visszaesés (drawdown)",
+      "A visszaesés az előző csúcstól való értékcsökkenést méri. Az 1000-ről 750-re eső portfólió 25%-ot veszít a csúcshoz képest; 1000-re visszatérni ezután 33,3%-os növekedést igényel."
+    ],
+    "Position size": [
+      "Pozícióméret",
+      "A pozícióméret az ügyletben vállalt kitettség összege. 2-es áron megvett 100 egység névleges kitettsége 200; ez nem azonos a lehetséges veszteséggel."
+    ],
+    "Risk/reward ratio": [
+      "Kockázat/hozam arány",
+      "Az arány a tervezett veszteséget a lehetséges nyereséghez viszonyítja. 10 kockáztatása 20 lehetséges nyereségért 1:2 arány; a siker valószínűségéről nem árulkodik."
+    ],
+    "Bid": [
+      "Vételi ajánlat (bid)",
+      "A bid a vevő ajánlott ára. 9-es és 10-es aktív ajánlat esetén a 10 a legjobb vételi ár."
+    ],
+    "Ask": [
+      "Eladási ajánlat (ask)",
+      "Az ask az eladó által kért ár. 11-es és 12-es aktív ajánlat esetén a 11 a legjobb eladási ár."
+    ],
+    "Market order": [
+      "Piaci megbízás",
+      "A piaci megbízás azonnali végrehajtást keres az elérhető ajánlatokkal szemben, nem garantált árat. Nagyobb megbízás több árszinten is teljesülhet."
+    ],
+    "Stop order": [
+      "Stop megbízás",
+      "A stop megbízás a platform szabályai szerint egy aktiváló ár elérésekor lép működésbe. A 90-es stop-piaci megbízás gyors esésnél 90 alatt is teljesülhet."
+    ],
+    "Stop-limit order": [
+      "Stop-limit megbízás",
+      "Az aktiválás piaci megbízás helyett limitáras megbízást indít. A 90-es eladási stop 88-as limittel teljesítetlen maradhat, ha az ár 85-re ugrik."
+    ],
+    "Fill": [
+      "Teljesítés (fill)",
+      "A teljesítés a megbízás végrehajtott része. Ha a 100 egységből 30-mal kereskednek, a megbízás 30-ra részben teljesült és 70 marad, ahol részleges végrehajtás támogatott."
+    ],
+    "Maker": [
+      "Likviditást biztosító fél (maker)",
+      "A maker függőben lévő megbízást ad az ajánlati könyvhöz. A legjobb eladási ár alatti vételi limit gyakran likviditást ad hozzá azonnali kereskedés helyett."
+    ],
+    "Taker": [
+      "Likviditást igénybe vevő fél (taker)",
+      "A taker már meglévő ajánlattal szemben kereskedik, felhasználva az elérhető likviditást. Tipikus példa a meglévő eladási ajánlattal párosított piaci vétel."
+    ],
+    "Slippage": [
+      "Árcsúszás (slippage)",
+      "Az árcsúszás a várt és a tényleges végrehajtási ár különbsége. Ha 10 helyett 10,2-t fizetünk, az egységenként 0,2 kedvezőtlen árcsúszás."
+    ],
+    "Market depth": [
+      "Piaci mélység",
+      "A mélység a különböző árszinteken felkínált mennyiség. Ha 10-es áron csak 5 egység, 11-es áron pedig 20 érhető el, 10 egység vétele elérheti a második szintet."
+    ],
+    "Spot market": [
+      "Azonnali piac (spot)",
+      "A spot piacon az eszközökkel a piac szokásos elszámolási szabályai szerinti átadással kereskednek. Egy érme spot vétele különbözik az árát követő szerződés vételétől."
+    ],
+    "Futures": [
+      "Határidős kontraktus (futures)",
+      "A futures szerződés szabványos feltételekkel határozza meg a jövőbeli elszámolásig fennálló eszközkitettséget. Értéke az alapul szolgáló eszköz birtoklása nélkül is nőhet vagy csökkenhet."
+    ],
+    "Perpetual contract": [
+      "Lejárat nélküli kontraktus (perpetual)",
+      "Egy lejárat nélküli származtatott ügylet általában nem rendelkezik meghatározott lejárattal. A finanszírozási fizetések és fedezeti szabályok befolyásolják költségét, pozíciói pedig kényszerzárhatók."
+    ],
+    "Leverage": [
+      "Tőkeáttétel",
+      "A tőkeáttétel a tőkéhez viszonyított kitettséget növeli. 100 letét és 5× tőkeáttétel mellett a kitettség 500; 10%-os kedvezőtlen mozgás egyéb költségek előtt 50-nek felel meg."
+    ],
+    "Margin": [
+      "Letéti fedezet (margin)",
+      "A margin tőkeáttételes kitettség fenntartásához szükséges biztosíték. A kezdeti és fenntartási követelmény eltérhet; az utóbbi alá esés kényszerzárást válthat ki."
+    ],
+    "Liquidation": [
+      "Kényszerzárás (likvidálás)",
+      "A kényszerzárás fedezeti szabályok szerinti kötelező csökkentés vagy lezárás. A tőkeáttételes pozíció a tulajdonos döntése előtt lezárulhat; díjak és árugrások növelhetik a veszteséget."
+    ],
+    "Long position": [
+      "Vételi (long) pozíció",
+      "A long pozíció általában emelkedő árnál nyer, eső árnál veszít. 10-es vétel és 12-es eladás költségek előtt egységenként 2-t hoz."
+    ],
+    "Short position": [
+      "Eladási (short) pozíció",
+      "A short pozíció általában áresésnél nyer, áremelkedésnél veszít. A kölcsönvett eszköz 10-es eladása és 8-as visszavétele költségek előtt 2-t hoz; a veszteség jelentős lehet."
+    ],
+    "Funding rate": [
+      "Finanszírozási ráta",
+      "A finanszírozás sok lejárat nélküli piacon a két oldal közötti időszakos fizetés. Előjele és számítása határozza meg, ki fizet; ismételten változhat."
+    ],
+    "OHLC": [
+      "Nyitó-, maximum-, minimum- és záróár (OHLC)",
+      "Az OHLC a nyitó-, maximum-, minimum- és záróárat jelenti. A 10, 13, 8, 11 értékek egy időszakot összegeznek, de az időszakon belüli árak sorrendjét nem mutatják."
+    ],
+    "Timeframe": [
+      "Idősík",
+      "Az idősík a diagram egy oszlopa által lefedett időintervallum. Négy 15 perces gyertya egy órát fed le, de egyetlen órás gyertya elrejti belső változásaikat."
+    ],
+    "Trend": [
+      "Trend",
+      "A trend az árak tartós iránya a megfigyelt időszakban. Az emelkedő csúcsok és mélypontok emelkedő trendet írhatnak le, de nem garantálják folytatódását."
+    ],
+    "Support": [
+      "Támasz",
+      "A támasz olyan zóna, amelyben a vétel korábban lassította az áresést. A 90 közelében tapasztalt többszöri visszapattanás támaszt jelezhet, de a szint áttörhető."
+    ],
+    "Resistance": [
+      "Ellenállás",
+      "Az ellenállás olyan zóna, amelyben az eladás korábban lassította az emelkedést. A 110 közelében elutasított ármozgások ellenállást jelezhetnek, nem a jövőbeni árakat."
+    ],
+    "Moving average (MA)": [
+      "Mozgóátlag (MA)",
+      "Az egyszerű mozgóátlag rögzített számú közelmúltbeli megfigyelést simít. A 10, 12, 14 árak három időszakos átlaga 12; az árhoz képest késik."
+    ],
+    "EMA": [
+      "Exponenciális mozgóátlag (EMA)",
+      "Az EMA nagyobb súlyt ad a friss áraknak, mint a régieknek. Az azonos hosszúságú egyszerű átlagnál gyorsabban reagál, de félrevezető jelzéseket is adhat."
+    ],
+    "RSI": [
+      "Relatív erősség index (RSI)",
+      "Az RSI a közelmúltbeli nyereségeket és veszteségeket összehasonlító momentumoszcillátor 0–100 skálán. A 70 feletti érték erős közelmúltbeli emelkedést jelezhet, nem automatikus eladási jel."
+    ],
+    "MACD": [
+      "Mozgóátlag-konvergencia/divergencia (MACD)",
+      "A MACD általában a gyorsabb EMA-ból kivonja a lassabbat, és az eredményt a jelzővonallal hasonlítja össze. A trend lendületét írja le; a vonalak kereszteződése nem garantált előrejelzés."
+    ],
+    "Bull market": [
+      "Bikapiac",
+      "A bikapiac egy tartós időszakban általánosan emelkedő piac. Egyetlen pozitív nap nem elegendő a megállapításához."
+    ],
+    "Bear market": [
+      "Medvepiac",
+      "A medvepiac tartós, széles körű visszaesés. Átmeneti fellendülések előfordulhatnak a hosszabb esés vége nélkül."
+    ],
+    "Consolidation": [
+      "Konszolidáció",
+      "A konszolidáció viszonylag szűk ármozgási időszakot ír le trendek után vagy között. A 95 és 105 között ingadozó árak egy lehetséges sávot szemléltetnek."
+    ],
+    "ATH / ATL": [
+      "Történelmi maximum/minimum (ATH / ATL)",
+      "Az ATH és az ATL egy meghatározott időszak legmagasabb és legalacsonyabb rögzített ára. A piactértől és az adatok lefedettségétől függnek, és megdőlhetnek."
+    ],
+    "Blockchain": [
+      "Blokklánc",
+      "A blokklánc összekapcsolt blokkokban tárol sorrendbe állított, a hálózat szabályai szerint ellenőrzött rekordokat. A régi rekord módosításához általában a hálózat biztonsági feltételeit kell leküzdeni; nem varázslatosan megváltoztathatatlan."
+    ],
+    "Cryptocurrency": [
+      "Kriptovaluta",
+      "A kriptovaluta digitális eszköz, amelynek átutalásai kriptográfiai engedélyezést és hálózati főkönyvet használnak. Piaci értéke ingadozhat, és nem azonos a bankbetéttel."
+    ],
+    "Bitcoin (BTC)": [
+      "Bitcoin (BTC)",
+      "A Bitcoin peer-to-peer hálózat saját BTC eszközzel, proof-of-work konszenzussal. Tranzakcióit a blokkláncán rögzítik; a tulajdon és az ár külön kérdés."
+    ],
+    "Ethereum (ETH)": [
+      "Ethereum (ETH)",
+      "Az Ethereum programozható blokklánc, amely ETH-t használ hálózati díjakra és proof-of-stake biztonságra. Az alkalmazások okosszerződéseket is futtathatnak, nem csak egyenlegeket utalhatnak."
+    ],
+    "Coin": [
+      "Érme (coin)",
+      "Az érme általában egy blokklánc natív eszköze, például a BTC a Bitcoinon vagy az ETH az Ethereumon. Natív érmékkel hálózati díjak fizethetők."
+    ],
+    "Token": [
+      "Token",
+      "A blokkláncos token általában egy meglévő hálózat szerződése vagy protokollja által kezelt jogokat vagy egyenlegeket képvisel. Nem szükséges saját blokklánccal vagy akár piaci értékkel rendelkeznie."
+    ],
+    "Altcoin": [
+      "Altcoin",
+      "Az altcoin a Bitcoinon kívüli kriptovaluták nem hivatalos elnevezése, változó használattal. A név önmagában nem mond semmit a minőségről vagy a kockázatról."
+    ],
+    "Stablecoin": [
+      "Stablecoin (stabil értékű token)",
+      "A stablecoin egy referenciaértéket, gyakran fiat pénznemet igyekszik követni. Tartalékok, fedezet vagy algoritmusok támogathatják a kötést, de a token elveszítheti azt."
+    ],
+    "Depeg": [
+      "Árfolyamkötés elvesztése (depeg)",
+      "Depeg akkor következik be, amikor egy eszköz eltér a célárától. Egy dollárhoz kötött, 0,85 dolláron kereskedett token 15%-os eltérést szemléltet a cél alatt."
+    ],
+    "Tokenomics": [
+      "Tokenomika",
+      "A tokenomika a tokenrendszer kínálatát, elosztását, kibocsátási ütemezését és gazdasági ösztönzőit írja le. Egy nagy közelgő feloldás növelheti a forgalomban lévő kínálatot anélkül, hogy garantálná az áresést."
+    ],
+    "Market capitalization": [
+      "Piaci kapitalizáció",
+      "A piaci kapitalizáció rendszerint a forgalomban lévő kínálat és az aktuális ár szorzata. Egymillió egység 2-es áron 2 milliót ad; ez nem a befektetett vagy kivehető készpénz."
+    ],
+    "Circulating supply": [
+      "Forgalomban lévő kínálat",
+      "A forgalomban lévő kínálat az adatszolgáltató módszertana szerint a nyilvánosság számára elérhető egységeket becsüli. Ha 1000 token létezik, de 400 zárolt, a keringő kínálat 600 lehet."
+    ],
+    "Maximum supply": [
+      "Maximális kínálat",
+      "A maximális kínálat a protokoll szabályai szerinti kibocsátási felső határ, ha létezik. Az 1000-es plafon nem jelenti, hogy már mind az 1000-et kibocsátották."
+    ],
+    "FDV": [
+      "Teljesen hígított értékelés (FDV)",
+      "Az FDV tágabb kínálati mérőszámmal, gyakran a maximális kínálattal szorozza az aktuális árat. Az 1000-es plafon 2-es áron 2000-et ad az adatszolgáltató definíciójától függően."
+    ],
+    "Minting": [
+      "Tokenkibocsátás (minting)",
+      "A minting a token vagy protokoll szabályai szerint új egységeket hoz létre. 100 új token kibocsátása 100-zal növeli a teljes kínálatot, ha más változás nem ellensúlyozza."
+    ],
+    "Token burn": [
+      "Tokenégetés",
+      "Az égetés a protokoll szabályai szerint kivonja a tokeneket az elkölthető kínálatból. Ha 1000-ből 100-at elégetnek, más változás nélkül 900 elkölthető marad; az árnak nem kell emelkednie."
+    ],
+    "Vesting": [
+      "Fokozatos felszabadítás (vesting)",
+      "A vesting feltételek vagy ütemterv szerint hozzáférhetővé teszi a kiosztott tokeneket. Egy 120-as kiosztás 12 egyenlő hónapra bontva havonta 10-et ad."
+    ],
+    "Halving": [
+      "Felezés (halving)",
+      "A felezés a protokollban meghatározott kibocsátási jutalmat felére csökkenti. A 6-ról 3-ra csökkenő jutalom a kibocsátás ezen összetevőjét csökkenti, nem a meglévő egyenlegeket."
+    ],
+    "Hash": [
+      "Hash (lenyomat)",
+      "A hash adatokból hashfüggvény által számított rögzített hosszúságú lenyomat. A bemenet apró változása rendszerint nagyon megváltoztatja a lenyomatot; a hashelés nem titkosítás."
+    ],
+    "Block": [
+      "Blokk",
+      "Egy blokk a blokklánc szabályai szerint csoportosít rekordokat és metaadatokat. Általában az előző blokkra hivatkozik; a blokkok elfogadásának módja hálózatonként eltérő."
+    ],
+    "Node": [
+      "Csomópont (node)",
+      "A csomópont hálózatban részt vevő szoftver vagy gép. Egyes csomópontok önállóan ellenőrzik a rekordokat, mások könnyűsúlyú klienseket szolgálnak ki vagy adatokat továbbítanak."
+    ],
+    "Consensus": [
+      "Konszenzus",
+      "A konszenzus olyan szabályok és mechanizmusok összessége, amelyek lehetővé teszik a résztvevőknek az érvényes főkönyvállapot egyeztetését. A protokollok eltérően kezelik a versengő előzményeket."
+    ],
+    "Proof of Work (PoW)": [
+      "Munkabizonyíték (PoW)",
+      "A PoW számítási munkával teszi költségessé a versengő blokktörténetek javaslását. A Bitcoin bányászai érvényes hasheket keresnek, a csomópontok pedig ellenőrzik az eredményt."
+    ],
+    "Proof of Stake (PoS)": [
+      "Részesedésbizonyíték (PoS)",
+      "A PoS lekötött részesedést és protokollösztönzőket használ a validátorok kiválasztására vagy fegyelmezésére. A szabályok eltérnek; tisztességtelen viselkedés büntetést vonhat maga után."
+    ],
+    "Mining": [
+      "Bányászat",
+      "A PoW-bányászat számítási verseny érvényes blokkok előállítására. A jutalmak, hardverköltségek és energiaköltségek határozzák meg a gazdasági eredményt; nyereség nem garantált."
+    ],
+    "Validator": [
+      "Validátor",
+      "A validátor a konszenzusszabályok szerint blokkok ellenőrzésében vagy javaslásában vesz részt. Sok PoS rendszerben eszközöket kell lekötnie, és rendelkezésre állási követelményeknek kell megfelelnie."
+    ],
+    "Transaction ID (TxID)": [
+      "Tranzakcióazonosító (TxID)",
+      "A tranzakcióazonosító egy hálózati tranzakciót azonosít, és segít annak állapotát blokkböngészőben megtalálni. Az azonosító önmagában nem bizonyítja a sikeres végrehajtást."
+    ],
+    "Confirmation": [
+      "Megerősítés",
+      "A megerősítés a hálózati szabályok szerinti blokkba foglalást vagy további blokkokat jelzi. Több megerősítés gyakran csökkenti a visszafordítás kockázatát, de az elfogadási szabályok eltérnek."
+    ],
+    "Finality": [
+      "Véglegesség (finality)",
+      "A véglegesség azt írja le, milyen biztosan tekint egy hálózat egy tranzakciót lezártnak. Egyes protokollok valószínűségi véglegességet nyújtanak, mások meghatározott feltételekkel kifejezett véglegesítést."
+    ],
+    "Mempool": [
+      "Tranzakciós várólista (mempool)",
+      "A mempool egy csomópont függőben lévő, blokkba foglalásra váró tranzakcióinak gyűjteménye. A csomópontok különböző tranzakciókat tárolhatnak, a blokkba kerülés nem garantált."
+    ],
+    "Gas": [
+      "Gas (számítási egység)",
+      "A gas a számítási erőforrás felhasználását méri olyan hálózatokon, mint az Ethereum. A felhasznált gas és effektív gasár szorzata meghatározza a díj egyik összetevőjét; összetett műveletek gyakran többet igényelnek."
+    ],
+    "Smart contract": [
+      "Okosszerződés",
+      "Az okosszerződés hálózaton végrehajtott kód, amely meghatározott szabályok szerint módosítja az állapotot. Egy letéti szerződés teljesült kódfeltételeknél felszabadíthatja a pénzt, de hibák vagy téves bemenetek lehetségesek."
+    ],
+    "Layer 1": [
+      "Első réteg (Layer 1)",
+      "A Layer 1 az alapblokklánc, amelynek saját konszenzusa számolja el a tranzakciókat. A Bitcoin és az Ethereum példák; biztonságuk és kapacitásuk eltér."
+    ],
+    "Layer 2": [
+      "Második réteg (Layer 2)",
+      "A Layer 2 rendszerek az alap végrehajtási rétegen kívül dolgozzák fel a tevékenységet, és az L1-et használják az elszámolás vagy a biztonság bizonyos részeihez. Kialakításonként eltérnek a kiutalási és bizalmi feltételek."
+    ],
+    "Fork": [
+      "Elágazás (fork)",
+      "A fork a blokklánc történetének vagy protokollszabályainak szétválása. A hard fork összeférhetetlen szabályokat hozhat létre; nem mindig teremt külön tartós pénznemet."
+    ],
+    "Bridge": [
+      "Híd (bridge)",
+      "A híd üzeneteket vagy eszközreprezentációkat továbbít hálózatok között. Egyik hálózaton zárolhat eszközöket, a másikon reprezentációkat bocsáthat ki; meghibásodás esetén veszteség keletkezhet."
+    ],
+    "Oracle": [
+      "Orákulum",
+      "Az orákulum adatokat, például külső árat nyújt a blokkláncos alkalmazásnak. Ha egy hitelezési szerződés hibás árat kap, döntései is hibásak lehetnek."
+    ],
+    "DeFi": [
+      "Decentralizált pénzügyek (DeFi)",
+      "A DeFi blokkláncprotokollokra épülő pénzügyi alkalmazásokat jelöl, amelyek gyakran közvetlenül tárcából elérhetők. A kóddal, irányítással, likviditással és orákulumokkal kapcsolatos kockázatok fennmaradnak."
+    ],
+    "CEX": [
+      "Centralizált tőzsde (CEX)",
+      "A CEX központi szervezet által működtetett tőzsde, amely gyakran ügyféleszközöket is őriz. A számlaegyenlegek belső nyilvántartások lehetnek közvetlen blokkláncos eszközök helyett."
+    ],
+    "DEX": [
+      "Decentralizált tőzsde (DEX)",
+      "A DEX blokkláncprotokollokon hajtja végre a cseréket, gyakran felhasználói tárcákból. Egyesek likviditási poolokat, mások ajánlati könyveket használnak; az okosszerződés-kockázat megmarad."
+    ],
+    "AMM": [
+      "Automatizált árjegyző (AMM)",
+      "Az AMM poolba helyezett eszközökből szabály szerint jegyzi a csereárakat. Egy gyakori modell az x×y=k; az egyik eszköz vétele módosítja az arányt, így a jegyzett árat is."
+    ],
+    "Liquidity pool": [
+      "Likviditási alap (pool)",
+      "A pool protokollcserékhez vagy egyéb műveletekhez rendelkezésre álló eszközöket tart. Mérete és eszközösszetétele befolyásolja az árajánlatokat, díjakat és a szolgáltatók kitettségét."
+    ],
+    "Liquidity provider (LP)": [
+      "Likviditásszolgáltató (LP)",
+      "Az LP eszközöket köt le egy piacon vagy poolban annak szabályai szerint. Díjakat kaphat, de az eszközárak változása és a szerződés hibái veszteséget okozhatnak."
+    ],
+    "Impermanent loss": [
+      "Nem állandó veszteség (impermanent loss)",
+      "A nem állandó veszteség az AMM-szolgáltató pozícióját a befizetett eszközök puszta tartásával veti össze relatív árváltozások után. A díjak ellensúlyozhatják, de kivonáskor a veszteség realizálódhat."
+    ],
+    "Staking": [
+      "Staking (részesedés lekötése)",
+      "A protokollszintű staking eszközöket köt le a hálózati konszenzus támogatására, esetleges jutalmakért. A zárolás, büntetés és árveszteség meghaladhatja a jutalmat; a tőzsdei termékek eltérően működhetnek."
+    ],
+    "Yield farming": [
+      "Hozamfarmolás (yield farming)",
+      "A hozamfarmolás DeFi-pozíciókból díjakat, kamatot vagy ösztönző tokeneket igyekszik szerezni. A jegyzett hozamok gyorsan változhatnak, nem garantált nyereségek."
+    ],
+    "APR": [
+      "Éves százalékos kamatláb (APR)",
+      "Az APR egyszerű példában újrabefektetés feltételezése nélkül évesíti a kamatlábat. Évi 12% egyszerű kamattal 100 egy év alatt 12-t hoz díjak előtt; a hiteltájékoztatás díjakat is tartalmazhat."
+    ],
+    "APY": [
+      "Éves százalékos hozam (APY)",
+      "Az APY meghatározott feltételekkel, tőkésítéssel fejezi ki az éves növekedést. Az állandó, újrabefektetett havi 1% éves szinten körülbelül 12,68%-ot ad; a valós eredmény eltérhet."
+    ],
+    "TVL": [
+      "Összes lekötött érték (TVL)",
+      "A TVL a protokollba befizetett eszközök aktuális értékét becsüli. A TVL a tokenárak emelkedésétől önmagában is nőhet; számítási módszerek eltérnek."
+    ],
+    "DAO": [
+      "Decentralizált autonóm szervezet (DAO)",
+      "A DAO megállapodott irányítási mechanizmusokkal, gyakran szerződésekkel és szavazással koordinál döntéseket. A szavazati erő koncentrálódhat; a decentralizáció kialakításonként eltér."
+    ],
+    "NFT": [
+      "Nem helyettesíthető token (NFT)",
+      "Az NFT azonosítóval megkülönböztetett token, nem felcserélhető egység. Egy műalkotáshoz kapcsolódó NFT birtoklása nem biztosít automatikusan szerzői jogot."
+    ],
+    "Wallet": [
+      "Kriptotárca",
+      "A tárca a tranzakciók engedélyezéséhez szükséges hitelesítési adatokat vagy felületeket kezeli. Az eszközöket a főkönyvben tartják nyilván, nem fizikailag a tárcaalkalmazásban."
+    ],
+    "Public address": [
+      "Nyilvános cím",
+      "A cím egy hálózati célt vagy számlát azonosít. Egy láncon kompatibilis címet nem feltétlenül biztonságos egy másikon használni; ellenőrizzük a hálózatot és a címzettet."
+    ],
+    "Private key": [
+      "Privát kulcs",
+      "A privát kulcs engedélyezi az eszközök vagy számlák feletti rendelkezést biztosító aláírásokat. Aki megszerzi, átveheti az ellenőrzést; ne osszuk meg ügyfélszolgálattal, és ne írjuk be ismeretlen oldalon."
+    ],
+    "Seed phrase": [
+      "Helyreállító kifejezés (seed phrase)",
+      "A helyreállító kifejezés a származtatási szabályok szerint újragenerálhatja a tárca kulcsait. Bárki helyreállíthatja vele a tárcát; soha ne fedjük fel üzenetben, képernyőképen vagy videóleckében."
+    ],
+    "Custodial wallet": [
+      "Letétkezelői tárca",
+      "A letétkezelő a felhasználó nevében kezeli a kulcsokat vagy az eszközhozzáférést. A fiók helyreállítása könnyebb lehet, de a hozzáférés a szolgáltató fizetőképességétől és szabályaitól függ."
+    ],
+    "Self-custody": [
+      "Önálló eszközőrzés (self-custody)",
+      "Önálló őrzéskor a felhasználó kezeli az aláírási adatokat. A helyreállítási adatok elvesztése vagy rosszindulatú tranzakció aláírása végleg megszüntetheti az eszközökhöz való hozzáférést."
+    ],
+    "Hot wallet": [
+      "Forró tárca (hot wallet)",
+      "A forró tárca internethez kapcsolt környezetben használ aláírási adatokat. Kényelmes lehet, de rosszindulatú programoknak és adathalászatnak van kitéve."
+    ],
+    "Cold wallet": [
+      "Hideg tárca (cold wallet)",
+      "A hideg tárolás offline tartja az aláírási adatokat. Csökkenti az online kockázatok egy részét, de fizikai elvesztés, hibás mentés és rosszindulatú jóváhagyás lehetséges."
+    ],
+    "2FA": [
+      "Kétfaktoros hitelesítés (2FA)",
+      "A 2FA két különböző hitelesítési tényezőt igényel, például jelszót és hardverkulcsot. Segít védeni a fiókokat, de nem vonhat vissza ellopott kulccsal aláírt tranzakciót."
+    ],
+    "Phishing": [
+      "Adathalászat",
+      "Az adathalász megbízható szolgáltatásnak adja ki magát, hogy hitelesítési adatokat vagy jóváhagyásokat szerezzen. A seed phrase-t kérő hamis ügyfélszolgálati üzenet a márkajelzéstől függetlenül intő jel."
+    ],
+    "Rug pull": [
+      "Csalárd projektkivonulás (rug pull)",
+      "A rug pull megtévesztő projektkivonulás, amely során a működtetők kivonják vagy hátrahagyják a megígért értéket. Egy igényes weboldal vagy audit sem szünteti meg ezt a kockázatot."
+    ],
+    "Pump and dump": [
+      "Árfelfújás és eladás (pump and dump)",
+      "A pump-and-dump séma mesterségesen népszerűsít egy eszközt, mielőtt a bennfentesek eladnak a felhajtott keresletre. A későbbi vevők veszteséget szenvedhetnek a kereslet összeomlásakor; az összehangolt manipuláció jogellenes lehet."
+    ],
+    "FOMO": [
+      "Kimaradástól való félelem (FOMO)",
+      "A FOMO olyan cselekvési nyomás, amelyet mások látszólagos nyeresége vált ki. A gyors áremelkedés sürgető érzést kelthet a jövőbeli értékről szóló bizonyíték nélkül."
+    ],
+    "FUD": [
+      "Félelem, bizonytalanság és kétely (FUD)",
+      "A FUD a piaci beszélgetésekben megjelenő félelmet, bizonytalanságot és kételyt írja le. A negatív hír lehet valódi vagy megtévesztő; a címke nem dönti el, melyik."
+    ],
+    "Token approval": [
+      "Tokenköltési engedély",
+      "Az engedély egy szerződést jogosíthat fel tokenek költésére adott határig. A korlátlan engedély a jövőbeni egyenlegeket is kiteheti a jogosult fél visszaélésének."
+    ],
+    "Smart-contract audit": [
+      "Okosszerződés-audit",
+      "Az audit meghatározott hatókörben vizsgálja a kód hibáit és biztonsági problémáit. Egy befejezett audit sem garantálja a szerződés biztonságát vagy a token értékének megmaradását."
+    ],
+    "SunPoints (SP)": [
+      "SunPoints – virtuális pontok (SP)",
+      "A SunPoints belső, virtuális oktatási jutalom, nem törvényes fizetőeszköz vagy blokkláncos kriptovaluta. A gyakorlóegyenleg nem bankegyenleg és nem ígéret valós pénzre váltásra."
+    ],
+    "ELcoin": [
+      "ELcoin – virtuális átváltási egység",
+      "Az ELcoin a projekt belső virtuális átváltási egysége. A projekt szabályai szerinti oktatási eszközök közötti átváltást szemlélteti, nem nyilvánosan kereskedett kriptovaluta."
+    ],
+    "VIP minutes (MV)": [
+      "VIP-percek (MV)",
+      "Az MV a projektben a VIP-idő virtuális egységeit jelöli. Például 60 perc egy órának felel meg, nem 60 pénzegységnek."
+    ],
+    "Virtual market": [
+      "Virtuális piac",
+      "Egy belső piac virtuális eszközökkel szemlélteti a cserét, a megbízásokat és az árképzést. A valós pénzügyi termékekről szóló általános leckék nem jelentik, hogy ezek a termékek itt elérhetők."
+    ],
+    "Bank deposit": [
+      "Bankbetét",
+      "A betét megállapodott feltételek szerint bankban elhelyezett pénz. A lekötött betét korlátozhatja a korai felvételt; a kamat és a védelem a szerződéstől és a joghatóságtól függ."
+    ],
+    "Current account": [
+      "Folyószámla",
+      "A folyószámla mindennapi befizetésekre és kifizetésekre szolgál. Ide érkezhet a munkabér, és innen fizethető a lakbér; az egyenlegnek nem feltétlenül jár kamata."
+    ],
+    "Credit limit": [
+      "Hitelkeret",
+      "A hitelkeret a szerződés szerint engedélyezett legnagyobb kölcsönösszeg. 500-as keret és 200 fennálló hitel mellett a fennmaradó keret általában 300, zárolások és díjak függvényében."
+    ],
+    "Grace period": [
+      "Türelmi idő",
+      "A türelmi idő a feltételek teljesülésekor kamatmentes visszafizetést engedhet. A kötelező fizetés elmaradása kamatot válthat ki; készpénzfelvétel kizárható."
+    ],
+    "Overdraft": [
+      "Folyószámlahitel",
+      "A folyószámlahitel megállapodott keretig engedi, hogy a számla a saját egyenlegén felül költsön. Ha 100 elérhető összeg mellett 120-at költünk, díjak előtt 20 folyószámlahitelt használunk."
+    ],
+    "Mortgage": [
+      "Jelzáloghitel",
+      "A jelzáloghitelt ingatlan biztosítja. A visszafizetési kötelezettség elmulasztásakor a hitelfelvevő végrehajtás során elveszítheti az ingatlant; az eljárás a helyi jogtól függ."
+    ],
+    "Amortization schedule": [
+      "Törlesztési ütemterv",
+      "A törlesztési ütemterv bemutatja, hogyan csökkentik a fizetések a tőkét és fedezik a kamatot. Egy 100-as törlesztés, amely 30 kamatot tartalmaz, díjak nélkül 70-nel csökkenti a tőkét."
+    ],
+    "Refinancing": [
+      "Refinanszírozás",
+      "A refinanszírozás meglévő adósságot új finanszírozással vált ki. Az alacsonyabb kamatláb csökkentheti a kamatot, de hosszabb futamidő vagy induló díjak növelhetik az összköltséget."
+    ],
+    "Fixed interest rate": [
+      "Rögzített kamatláb",
+      "A rögzített kamatláb a szerződésben megadott időszakra változatlan marad. Egy három évre 6%-on rögzített hitel ezalatt nem követi automatikusan a piaci kamatlábakat."
+    ],
+    "Variable interest rate": [
+      "Változó kamatláb",
+      "A változó kamatláb referenciaérték vagy szerződéses szabály szerint módosul. 3%-os referencia és 2%-os kamatfelár 5%-ot ad; a referencia emelkedése növelheti a fizetendő összeget."
+    ],
+    "Credit history": [
+      "Hiteltörténet",
+      "A hiteltörténet korábbi hitelfelvételi és visszafizetési információkat rögzít. A pontos fizetés és késedelem a hitelező szabályaitól függően befolyásolhatja az értékelést."
+    ],
+    "Default": [
+      "Nemteljesítés (default)",
+      "Nemteljesítés, amikor az adós nem teljesíti a tartozás feltételei szerinti kötelezettségét. Egy kötvény kötelező fizetésének elmulasztása nemteljesítésnek minősülhet; a jogi következmények eltérnek."
+    ],
+    "Deposit insurance": [
+      "Betétbiztosítás",
+      "A betétvédelmi rendszerek a biztosított bank csődje esetén jogszabályi határig megtéríthetik a jogosult betéteket. Rendszerint nem védik a részvényeket vagy a kriptoeszközök piaci veszteségeit."
+    ],
+    "KYC": [
+      "Ügyfél-azonosítás (KYC)",
+      "A „know your customer” eljárások az ügyfél személyazonosságát, olykor a számla célját ellenőrzik. Szabályozott szolgáltató személyazonosító okmányt kérhet; ellenőrizetlen kapcsolatoknak soha ne küldjünk dokumentumokat."
+    ],
+    "AML": [
+      "Pénzmosás elleni védekezés (AML)",
+      "Az AML a tiltott forrásból származó pénzek tisztára mosásának felderítésére és megelőzésére szolgáló ellenőrzéseket foglalja magában. A bank az alkalmazandó szabályok alapján megvizsgálhat szokatlan utalásokat vagy igazolást kérhet eredetükről."
+    ],
+    "GDP": [
+      "Bruttó hazai termék (GDP)",
+      "A GDP egy gazdaságban adott időszak alatt előállított végső termékek és szolgáltatások értékét méri. A termelést méri, nem az életszínvonal minden aspektusát."
+    ],
+    "Nominal GDP": [
+      "Nominális GDP",
+      "A nominális GDP folyó árakat használ. Ha a termelés változatlan, de az árak 10%-kal nőnek, a nominális GDP fizikai többletkibocsátás nélkül is 10%-kal emelkedhet."
+    ],
+    "Real GDP": [
+      "Reál-GDP",
+      "A reál-GDP az árváltozásokkal korrigálja a termelés mérését. Ha az árhatások kiszűrése után a kibocsátás 3%-kal nő, a reál-GDP növekedése körülbelül 3%."
+    ],
+    "Consumer price index (CPI)": [
+      "Fogyasztói árindex (CPI)",
+      "A CPI egy reprezentatív fogyasztói kosár árának változását követi. A 100-ról 105-re emelkedés az index 5%-os növekedése, nem feltétlenül minden háztartás költségeié."
+    ],
+    "Producer price index (PPI)": [
+      "Termelői árindex (PPI)",
+      "A PPI a termelők által kapott árak változását méri statisztikai módszertan alapján. A gyári árak emelkedése később hatással lehet a fogyasztói árakra, de ez nem automatikus."
+    ],
+    "Recession": [
+      "Recesszió",
+      "A recesszió a gazdasági aktivitás jelentős, széles körű csökkenése egy időszakban. A reál-GDP két negyedévnyi esése elterjedt rövidítés, nem általánosan érvényes hivatalos definíció."
+    ],
+    "Stagflation": [
+      "Stagfláció",
+      "A stagfláció a gyenge gazdasági aktivitást magas inflációval párosítja. Az árak akkor is emelkedhetnek, ha a termelés stagnál és a foglalkoztatási feltételek romlanak."
+    ],
+    "Disinflation": [
+      "Dezinfláció",
+      "A dezinfláció az inflációs ráta csökkenését jelenti, miközben az árak még emelkedhetnek. A 8%-ról 3%-ra csökkenő infláció lassabb áremelkedés, nem áresés."
+    ],
+    "Central bank": [
+      "Központi bank",
+      "A központi bank monetáris funkciókat kezel, például irányadó kamatokat és elszámolási infrastruktúrát. Mandátumába tartozhat az árstabilitás; nem közönséges lakossági bank."
+    ],
+    "Policy rate": [
+      "Irányadó kamatláb",
+      "Az irányadó kamat a központi bank kamateszköze. Emelése szigoríthatja a finanszírozási feltételeket, de a lakossági hitelkamatoknak nem kell ugyanannyival változniuk."
+    ],
+    "Monetary policy": [
+      "Monetáris politika",
+      "A monetáris politika központi banki eszközökkel befolyásolja a finanszírozási feltételeket és a gazdaságot. A kamatváltozások késleltetve hathatnak a hitelezésre, keresletre és inflációra."
+    ],
+    "Fiscal policy": [
+      "Költségvetési politika",
+      "A költségvetési politika az állami kiadásokat és adóztatást érinti. Az állami beruházás növelése hathat a keresletre; a finanszírozás és hosszú távú hatások is számítanak."
+    ],
+    "Budget deficit": [
+      "Költségvetési hiány",
+      "Államháztartási hiány keletkezik, ha egy időszak kiadásai meghaladják bevételeit. 120 kiadás és 100 bevétel 20-as hiányt ad, amely eltér a teljes adósságtól."
+    ],
+    "Public debt": [
+      "Államadósság",
+      "Az államadósság a meghatározott körbe tartozó állami szervezetek fennálló kölcsöntartozása. Kötelezettségállomány, míg a költségvetési hiány időbeli áramlás."
+    ],
+    "Quantitative easing (QE)": [
+      "Mennyiségi lazítás (QE)",
+      "A QE általában központi banki eszközvásárlást jelent a pénzügyi feltételek enyhítésére. A vásárlások csökkenthetik a hosszú távú hozamokat, de gazdasági hatásuk változó."
+    ],
+    "Currency depreciation": [
+      "Pénznem leértékelődése",
+      "A leértékelődés egy pénznem másikhoz viszonyított árfolyamértékének esése. Ha egy A 1 B helyett 0,8 B-t vesz, A 20%-kal gyengült B-hez képest."
+    ],
+    "Trade balance": [
+      "Külkereskedelmi mérleg",
+      "A külkereskedelmi mérleg egy meghatározott mérés szerint az export és az import különbsége. 80 export és 100 import 20-as hiányt eredményez."
+    ],
+    "Stock": [
+      "Részvény",
+      "A részvény tulajdonrészt képvisel egy vállalatban. Birtokosa a részvény feltételei alapján osztalékot vagy szavazati jogot kaphat, de az ár és a kifizetések bizonytalanok."
+    ],
+    "Bond": [
+      "Kötvény",
+      "A kötvény meghatározott fizetési feltételekkel rendelkező hitelviszonyt megtestesítő értékpapír. Egy 1000 névértékű, évi 5%-ot fizető kötvény feltételei szerint évi 50-et ígér, a kibocsátó nemfizetési kockázatával."
+    ],
+    "Coupon": [
+      "Kupon (kötvénykamat)",
+      "A kupon a kötvényfeltételekben rögzített kamatfizetés. 1000 névértéken a rögzített évi 4%-os kupon évi 40, az aktuális piaci ártól függetlenül."
+    ],
+    "Maturity": [
+      "Lejárat",
+      "A lejárat a hitelviszonyt megtestesítő instrumentum ütemezett végnapja. Egy ötéves kötvény tőkéje általában ekkor esedékes, kivéve ha feltételei vagy a nemteljesítés módosítja az eredményt."
+    ],
+    "Face value": [
+      "Névérték",
+      "A névérték a hitelviszonyt megtestesítő értékpapír megjelölt tőkeösszege. Egy 100 névértékű kötvény 95-ön vagy 105-ön is foroghat, miközben szerződéses tőkeösszege 100 marad."
+    ],
+    "Yield to maturity (YTM)": [
+      "Lejáratig számított hozam (YTM)",
+      "A YTM az a diszkontráta, amely a kötvény árát a megígért hátralévő pénzáramokhoz egyenlíti. Feltételeken alapuló becslés, nem garantált tényleges hozam."
+    ],
+    "Modified duration": [
+      "Módosított duráció",
+      "A módosított duráció megközelítőleg méri a kötvényár hozamérzékenységét. A 4-es duráció egy százalékpontos hozamemelkedésnél mintegy 4%-os áresést jelent, egyéb feltételek változatlansága mellett."
+    ],
+    "Dividend": [
+      "Osztalék",
+      "Az osztalék a részvényeseknek juttatott érték a vállalati szabályok szerinti bejelentés után. 10 részvény esetén a részvényenkénti 2-es osztalék adók előtt 20-at ad; a jövőbeli fizetések változhatnak."
+    ],
+    "Dividend yield": [
+      "Osztalékhozam",
+      "Az osztalékhozam az egy részvényre jutó éves osztalékot az aktuális részvényárhoz viszonyítja. 60-as árhoz 3 osztalék 5%-ot jelent; a magas hozam csökkenő árakat tükrözhet."
+    ],
+    "ETF": [
+      "Tőzsdén kereskedett alap (ETF)",
+      "Az ETF eszközöket egyesít, és részjegyei tőzsdén forognak. Követhet indexet vagy alkalmazhat aktív stratégiát; a díjak, piaci árak és mögöttes kockázatok eltérnek."
+    ],
+    "Mutual fund": [
+      "Befektetési alap",
+      "A befektetési alap befektetői pénzeket egyesít az alap szabályai szerint kezelt portfólióban. A befektetők alapjegyeket birtokolnak, nem minden mögöttes értékpapír közvetlen tulajdonjogát."
+    ],
+    "Index fund": [
+      "Indexalap",
+      "Az indexalap a referenciaindex teljesítményét igyekszik reprodukálni költségek előtt. Követési hibák és díjak miatt a teljesítmény eltérhet a referenciaértéktől."
+    ],
+    "Expense ratio": [
+      "Költséghányados",
+      "A költséghányados az alap éves működési költségeit az eszközállományhoz viszonyítja. A 0,5%-os arány évente körülbelül 5-nek felel meg 1000 átlagos eszközértékre, egyéb költségek nélkül."
+    ],
+    "NAV": [
+      "Nettó eszközérték (NAV)",
+      "Az alap egységenkénti NAV-ja az eszközök és kötelezettségek különbsége osztva a forgalomban lévő egységekkel. 1000 nettó eszközérték 100 egységre osztva 10 NAV-ot ad."
+    ],
+    "IPO": [
+      "Első nyilvános részvénykibocsátás (IPO)",
+      "Az IPO a vállalat első nyilvános részvényajánlata. Az ajánlati ár nem garantálja a kereskedés indulása utáni piaci árat."
+    ],
+    "Stock split": [
+      "Részvényfelosztás",
+      "A felosztás megváltoztatja a részvények számát és arányosan korrigálja a referenciaárat. 2:1 felosztásnál 10 darab 100-as részvényből 20 darab lesz nagyjából 50-es áron a piaci mozgások előtt."
+    ],
+    "Share buyback": [
+      "Sajátrészvény-visszavásárlás",
+      "Visszavásárláskor a vállalat saját részvényeit vásárolja meg. A forgalomban lévő részvények száma csökkenhet, de a részvényesi értékre gyakorolt hatás az ártól és finanszírozástól függ."
+    ],
+    "Commodity": [
+      "Árupiaci termék",
+      "Az árupiaci termék széles körben szabványosított fizikai áru, például búza vagy réz. Árát a kínálat, kereslet, készletek és szállítási feltételek befolyásolják."
+    ],
+    "REIT": [
+      "Ingatlanbefektetési társaság (REIT)",
+      "A REIT valamely joghatóság szabályai szerint ingatlanba vagy kapcsolódó finanszírozásba befektető szervezet. Részvényei akkor is ingadozhatnak, ha fizikai ingatlant birtokol."
+    ],
+    "Option": [
+      "Opció",
+      "Az opció szerződéses jogot, nem kötelezettséget ad vevőjének a meghatározott feltételek szerinti ügyletre. A vevő prémiumot fizet; az eladók jelentős veszteséggel szembesülhetnek."
+    ],
+    "Call option": [
+      "Vételi opció (call)",
+      "A call jogot ad az alapul szolgáló eszköz megvételére egy meghatározott kötési áron, a szerződés szerint. 100-as kötési ár és 120-as lejáratkori mögöttes ár 20 belső értéket ad a prémium előtt."
+    ],
+    "Put option": [
+      "Eladási opció (put)",
+      "A put jogot ad az alapul szolgáló eszköz eladására meghatározott kötési áron. 100-as kötési ár és 80-as lejáratkori mögöttes ár 20 belső értéket ad a prémium előtt."
+    ],
+    "Strike price": [
+      "Kötési ár (strike)",
+      "A kötési ár az opció lehívásához vagy elszámolásának kiszámításához használt szerződéses ár. Nem azonos az opcióért fizetett prémiummal."
+    ],
+    "Balance sheet": [
+      "Mérleg",
+      "A mérleg adott időpontban mutatja az eszközöket, kötelezettségeket és saját tőkét. 100 eszköz és 60 kötelezettség mellett a saját tőke 40."
+    ],
+    "Income statement": [
+      "Eredménykimutatás",
+      "Az eredménykimutatás egy időszak elszámolt bevételeit és ráfordításait összegzi. 300 bevétel és 250 elszámolt ráfordítás 50 nyereséget ad."
+    ],
+    "Revenue": [
+      "Árbevétel",
+      "Az árbevétel a szokásos tevékenységből származó bevétel a kapcsolódó költségek levonása előtt. Tíz termék darabonként 20-ért történő eladása 200 árbevételt eredményez, nem 200 nyereséget."
+    ],
+    "Cost of goods sold (COGS)": [
+      "Eladott áruk beszerzési értéke (COGS)",
+      "A COGS a ténylegesen eladott termékek elszámolt költsége. Ha a 12-be kerülő termék 20-ért kel el, COGS értéke 12 az egyéb üzleti ráfordítások előtt."
+    ],
+    "Gross margin": [
+      "Bruttó árrés",
+      "A bruttó árrés a bruttó nyereség árbevételhez viszonyított aránya. 100 árbevétel és 60 COGS 40%-os bruttó árrést eredményez; egyéb költségeket még fedezni kell."
+    ],
+    "Net margin": [
+      "Nettó nyereséghányad",
+      "A nettó nyereséghányad a nettó eredményt az árbevételhez viszonyítja. Ha 100 árbevételből 15 a nettó nyereség, a hányad az eredményben figyelembe vett költségek után 15%."
+    ],
+    "EBITDA": [
+      "Kamatok, adók és értékcsökkenés előtti eredmény (EBITDA)",
+      "Az EBITDA a kamatok, adók, tárgyi és immateriális eszközök értékcsökkenése előtti eredményt méri adott számítás szerint. Nem szabad pénzáramlás, és jelentős tőkekiadásokat hagyhat figyelmen kívül."
+    ],
+    "CAPEX": [
+      "Tőkekiadás (CAPEX)",
+      "A CAPEX tartós eszközök megszerzésére vagy fejlesztésére fordított kiadás. 1000 értékű berendezés megvétele most igényel készpénzt, miközben a számviteli ráfordítás évekre osztható."
+    ],
+    "OPEX": [
+      "Működési kiadás (OPEX)",
+      "Az OPEX ismétlődő működési költségeket foglal magában, például bérleti díjat vagy munkabért. A havi 200 bérleti díj általában működési költség, a berendezésvásárlással ellentétben."
+    ],
+    "Depreciation expense": [
+      "Értékcsökkenési ráfordítás",
+      "Az értékcsökkenés az eszköz leírható költségét hasznos élettartamára osztja. Az 1000-be kerülő, nulla maradványértékű berendezés öt év alatt lineáris módszerrel évi 200 ráfordítást eredményez."
+    ],
+    "Working capital": [
+      "Forgótőke",
+      "A nettó forgótőke a forgóeszközök és a rövid lejáratú kötelezettségek különbsége. 500 forgóeszköz és 300 rövid lejáratú kötelezettség 200-at ad; ez nem azonos a készpénzzel."
+    ],
+    "Break-even point": [
+      "Fedezeti pont",
+      "A fedezeti pont az az értékesítési szint, ahol a bevétel fedezi a költségeket. 100 fix költségnél és egységenként 5 fedezeti hozzájárulásnál egy egyszerű modellben 20 egység szükséges a fedezeti ponthoz."
+    ],
+    "Accounts receivable": [
+      "Vevőkövetelések",
+      "A követelések az ügyfelek vagy más felek által a vállalkozásnak fizetendő összegek. Egy kiszámlázott, de ki nem fizetett 100-as eladás követelést hoz létre, nem befolyt készpénzt."
+    ],
+    "Accounts payable": [
+      "Szállítói kötelezettségek",
+      "A kötelezettségek a vállalkozás szállítóinak vagy más feleknek fizetendő összegek. A 80-as kifizetetlen szállítói számla rendezésig kötelezettség."
+    ],
+    "Free cash flow": [
+      "Szabad pénzáramlás",
+      "A szabad pénzáramlás egyik gyakori mérőszáma a tőkekiadást vonja le a működési pénzáramlásból. 200 működési pénzáramból 70 CAPEX-et levonva e definíció szerint 130 adódik."
+    ],
+    "Correlation": [
+      "Korreláció",
+      "A korreláció a lineáris együttmozgást méri −1-től +1-ig terjedő skálán. A +1-hez közeli érték a mintában hasonló mozgást jelez, nem ok-okozati kapcsolatot vagy a jövő biztos viselkedését."
+    ],
+    "Sharpe ratio": [
+      "Sharpe-mutató",
+      "A Sharpe-mutató az átlagos többlethozamot viszonyítja annak szórásához összehangolt időszakokra. 6% többlethozam és 12% volatilitás azonos éves adatokkal 0,5-öt ad."
+    ],
+    "Beta": [
+      "Béta",
+      "A béta egy eszköz hozamának érzékenységét becsüli a referenciahozamra. Az 1,2-es béta egy illesztett modell szerint erősebb átlagos együttmozgást jelez, nem garantált árreakciót."
+    ],
+    "Rebalancing": [
+      "Újrasúlyozás",
+      "Az újrasúlyozás a választott elosztás felé módosítja az eszközsúlyokat. Ha egy 50/50 portfólió 60/40 lesz, ügyletekkel vagy új befizetésekkel helyreállíthatók a súlyok, lehetséges költségekkel és adókkal."
+    ],
+    "Hedging": [
+      "Fedezeti ügylet (hedging)",
+      "A fedezeti ügylet másik pozícióval vagy megállapodással csökkent meghatározott kockázatot. Egy devizakötelezettségekkel rendelkező vállalkozás előre rögzíthet jövőbeni árfolyamot; a fedezésnek is vannak költségei és korlátai."
+    ],
+    "Counterparty risk": [
+      "Partnerkockázat",
+      "A partnerkockázat annak lehetősége, hogy a másik szerződő fél nem teljesíti kötelezettségeit. Egy nyereséges szerződés is veszteséget okozhat, ha a fizetésre köteles fél nem tud fizetni."
+    ],
+    "Opportunity cost": [
+      "Alternatív költség",
+      "Az alternatív költség a legjobb elvetett lehetőség értéke. Egy szabad óra egy feladatra fordítása azt jelenti, hogy lemondunk az óra legjobb más felhasználásának előnyéről."
+    ],
+    "Dollar-cost averaging (DCA)": [
+      "Rendszeres fix összegű vásárlás (DCA)",
+      "A DCA azonos pénzösszeggel, időközönként történő vásárlást jelent. A 10-es és 20-as árakon elköltött 100-100 összesen 15 egységet vesz 13,33 átlagáron; ez nem zárja ki a veszteséget."
+    ],
+    "Arbitrage": [
+      "Arbitrázs",
+      "Az arbitrázs egyenértékű kitettségek eltérő áraiból próbál nyereséget elérni. A 2-es árkülönbség eltűnhet díjak, átutalási késések és végrehajtási kockázatok után."
+    ],
+    "Settlement": [
+      "Elszámolás (settlement)",
+      "Az elszámolás az ügylet utáni eszköz- és fizetéscsere befejezése. A végrehajtott ügylet a piaci szabályoktól függően megelőzheti a végleges átadást."
+    ],
+    "Time in force": [
+      "Megbízás érvényességi ideje",
+      "Az érvényességi idő meghatározza, mikor jár le vagy törlődik egy megbízás. Egy napos megbízás rendszerint a piac adott kereskedési napjának végén lejár, ha nem teljesül."
+    ],
+    "Open interest": [
+      "Nyitott kötésállomány (open interest)",
+      "A nyitott kötésállomány a fennálló származtatott kontraktusokat számolja, nem az összes napi ügyletet. Új párosított kontraktus nyitása eggyel növeli, lezárása eggyel csökkenti."
+    ],
+    "VWAP": [
+      "Volumennel súlyozott átlagár (VWAP)",
+      "A VWAP az időszakban teljesült árakat volumennel súlyozza. Tíz egység 5-ön és húsz 8-on (50+160)/30 = 7-et ad, nem a 6,5 egyszerű átlagot."
+    ],
+    "Bollinger Bands": [
+      "Bollinger-szalagok",
+      "A szalagok szórás alapján helyeznek felső és alsó határt a mozgóátlag köré. A szélesebb szalagok nagyobb közelmúltbeli szóródást jeleznek; a szalag érintése nem garantált fordulat."
+    ],
+    "Average true range (ATR)": [
+      "Átlagos valódi tartomány (ATR)",
+      "Az ATR simítja azokat a valódi tartományokat, amelyek az előző záróárhoz képest kialakult árugrásokat is figyelembe veszik. Magasabb ATR nagyobb közelmúltbeli ártartományt, nem a jövő mozgásirányát jelzi."
+    ],
+    "Price gap": [
+      "Árrés a grafikonon (gap)",
+      "A gap két egymást követő kereskedési tartomány közötti ugrás, ahol a megfigyelt adatok szerint nincs kötés közbenső árakon. A korábbi 100 maximum és a következő 105 minimum felfelé irányuló rést szemléltet."
+    ],
+    "Breakout": [
+      "Kitörés",
+      "A kitörés az ár korábban megfigyelt tartományon vagy szinten kívülre mozdulását jelenti. A 100-as ellenállás fölé kerülés kitörésnek nevezhető, de az ár visszatérhet alá."
+    ],
+    "Airdrop": [
+      "Airdrop (tokenosztás)",
+      "Az airdrop a projekt szabályai szerint jogosult címeknek vagy felhasználóknak oszt ki tokeneket. Az igénylés feltételekhez kötött lehet; kéretlen igénylési linkek csalások lehetnek."
+    ],
+    "Token unlock": [
+      "Tokenfeloldás",
+      "A feloldás korábban korlátozott tokeneket szabadít fel használatra vagy átutalásra. 100 egység feloldása nem feltétlenül hoz létre új egységeket, és nem jelenti, hogy mindet eladják."
+    ],
+    "Wrapped token": [
+      "Csomagolt token (wrapped token)",
+      "A wrapped token másik eszközt képvisel híd, letétkezelő vagy protokoll konstrukciójában. Értéke a mechanizmustól, a visszaválthatóságtól vagy a fedezet fenntartásától függ."
+    ],
+    "Governance token": [
+      "Irányítási token",
+      "Egy irányítási token szavazati vagy javaslattételi jogokat biztosíthat a protokollban. Nem feltétlenül jelent tulajdonrészt, jövedelemhez való jogot vagy érdemi ellenőrzést, ha a szavazati erő koncentrált."
+    ],
+    "CBDC": [
+      "Jegybanki digitális pénz (CBDC)",
+      "A CBDC a központi bank kötelezettségeként kibocsátott digitális pénz. Nem kell nyilvános blokkláncot használnia, és eltér a magánkibocsátású stablecoinoktól."
+    ],
+    "Nonce": [
+      "Nonce (egyszeri sorszám)",
+      "Az Ethereumon a számla nonce értéke sorban számolja a kimenő tranzakciókat, és segít megelőzni az ismételt végrehajtást. Bányászatnál más szerepe van: érvényes hash keresésekor változtatott érték."
+    ],
+    "UTXO": [
+      "Elköltetlen tranzakciókimenet (UTXO)",
+      "Az UTXO elköltetlen tranzakciókimenet, amely egy későbbi tranzakció bemenete lehet. Egy 10-es kimenet elköltése címzetti kimenetet és visszajárót hozhat létre a díj levonásával."
+    ],
+    "Rollup": [
+      "Rollup (összesítés)",
+      "A rollup az L1-en kívül hajt végre vagy összesít tranzakciókat, majd kialakításának megfelelően adatokat vagy kriptográfiai kötelezettségvállalásokat tesz közzé. Az ellenőrzés és kivonás szabályai a rollup típusától függnek."
+    ],
+    "Zero-knowledge proof": [
+      "Nullaismeretű bizonyítás",
+      "A nullaismeretű bizonyítás igazolhat egy állítást anélkül, hogy az állításból szükségszerűen következőn túl felfedné a privát tanút. Például bizonyíthatja egy titok ismeretét anélkül, hogy elárulná a titkot."
+    ],
+    "Slashing": [
+      "Részesedés levonása (slashing)",
+      "A slashing bizonyos validátori szabálysértéseket a lekötött részesedés csökkentésével büntet a protokoll szabályai szerint. Nem minden üzemszünet váltja ki; a pontos büntetések hálózatonként eltérnek."
+    ],
+    "Block explorer": [
+      "Blokkláncböngésző",
+      "A blokkláncböngésző indexelt nyilvános főkönyvi információt jelenít meg. Tranzakcióazonosítóval ellenőrizhető egy tranzakció állapota, de a böngésző maga nem a konszenzus hatósága."
+    ],
+    "Overcollateralization": [
+      "Túlfedezettség",
+      "A túlfedezettség azt jelenti, hogy a fedezet értéke meghaladja az adósságot. 100 adósságot biztosító 150 fedezet 150%-os fedezeti arányt ad; az áresés ennek ellenére likvidálást okozhat."
+    ],
+    "Loan-to-value (LTV)": [
+      "Hitel/fedezet arány (LTV)",
+      "Az LTV a fennálló adósságot osztja a fedezet értékével. 60 adósság 100 fedezet ellenében 60%; ha a fedezet 80-ra esik, az LTV 75%-ra nő."
+    ],
+    "Flash loan": [
+      "Azonnali hitel (flash loan)",
+      "A flash loan olyan protokollhitel, amelyet ugyanazon atomi tranzakción belül kell visszafizetni, különben szabályai szerint a tranzakció visszafordul. Nem hagyományos hosszú lejáratú kölcsön."
+    ],
+    "Liquid staking": [
+      "Likvid staking",
+      "A likvid staking rendszerint átruházható tokent biztosít, amely a lekötött eszközökhöz kapcsolódó követelést képvisel. További szerződéses, visszaváltási és árkockázatokat teremt."
+    ],
+    "Multisig": [
+      "Többszörös aláírás (multisig)",
+      "A többaláírásos konstrukció meghatározott számú jóváhagyást követel a tranzakció engedélyezéséhez. A 2/3 szabály három jogosult aláíróból kettőt igényel; túl sok kulcs elvesztése blokkolhatja a hozzáférést."
+    ],
+    "Proof of reserves": [
+      "Tartalékigazolás (proof of reserves)",
+      "A tartalékigazolás adott időpontban bizonyos eszközök meglétét igazolhatja. Megbízható kötelezettségi és ellenőrzési információ nélkül önmagában nem bizonyít fizetőképességet."
+    ],
+    "Ponzi scheme": [
+      "Ponzi-séma",
+      "A Ponzi-séma új résztvevők pénzéből fizet látszólagos hozamot valódi, fenntartható jövedelem helyett. Összeomlik, amikor a befolyó pénz nem fedezi a megígért fizetéseket."
+    ],
+    "Wash trading": [
+      "Látszatkereskedés (wash trading)",
+      "A wash trading megtévesztő kereskedési aktivitást hoz létre a tényleges tulajdonos megváltozása nélkül. A nagy jelentett volumen túlbecsülheti a valós keresletet; az ilyen tevékenység sértheti a piaci szabályokat."
+    ],
+    "Earnings per share (EPS)": [
+      "Egy részvényre jutó eredmény (EPS)",
+      "Az EPS a törzsrészvényesekre jutó eredményt a részvények súlyozott átlagos számához viszonyítja. 200 eredmény 100 részvényen 2 alap EPS-t ad."
+    ],
+    "Price-to-earnings (P/E)": [
+      "Ár/nyereség mutató (P/E)",
+      "A P/E osztja a részvényárat az egy részvényre jutó eredménnyel. A 60-as ár és az évi 3 EPS 20-at jelent; ez nem garantált megtérülési idő."
+    ],
+    "Price-to-book (P/B)": [
+      "Ár/könyv szerinti érték (P/B)",
+      "A P/B összehasonlítja a saját tőke piaci értékét könyv szerinti értékével. 200 piaci érték és 100 könyv szerinti saját tőke 2-t jelent; a számviteli értékek eltérhetnek a gazdasági értékektől."
+    ],
+    "Price-to-sales (P/S)": [
+      "Ár/árbevétel mutató (P/S)",
+      "A P/S a piaci kapitalizációt osztja az éves árbevétellel. 300 kapitalizáció és 150 árbevétel 2-t ad; az értékesítés önmagában nem mutatja a nyereségességet."
+    ],
+    "Enterprise value (EV)": [
+      "Vállalatérték (EV)",
+      "Az egyszerűsített EV összeadja a saját tőke piaci értékét és a tartozást, majd levonja a készpénzt. 500 saját tőke, 100 adósság és 50 pénz mellett az EV 550; a teljesebb definíciók más követeléseket is figyelembe vesznek."
+    ],
+    "EV/EBITDA": [
+      "Vállalatérték/EBITDA (EV/EBITDA)",
+      "A mutató a vállalatértéket az EBITDA-hoz viszonyítja. 600 EV és 100 EBITDA 6-ot jelent; a tőkekiadások és adósságok különbsége továbbra is számít."
+    ],
+    "Return on equity (ROE)": [
+      "Sajáttőke-arányos megtérülés (ROE)",
+      "A ROE a nettó eredményt az átlagos saját tőkéhez viszonyítja. 20 nyereség 100 átlagos saját tőkén 20%-ot ad; a hitelfelvétel befolyásolhatja a mutatót."
+    ],
+    "Return on assets (ROA)": [
+      "Eszközarányos megtérülés (ROA)",
+      "A ROA egyik gyakori számítása a nettó eredményt osztja az átlagos eszközállománnyal. 10 nyereség 200 eszközön 5%-ot ad; a számítási konvenciók eltérhetnek."
+    ],
+    "Current ratio": [
+      "Likviditási ráta",
+      "A forgóeszközök és rövid lejáratú kötelezettségek hányadosa a rövid távú mérlegfedezetet méri. 150 eszköz és 100 kötelezettség 1,5-öt ad, nem bizonyíték a számlák határidőre fizethetőségére."
+    ],
+    "Quick ratio": [
+      "Likviditási gyorsráta",
+      "A gyorsráta a könnyen realizálható forgóeszközöket viszonyítja a rövid lejáratú kötelezettségekhez, általában készletek nélkül. 80 gyorsan realizálható eszköz 100 kötelezettséggel szemben 0,8-at ad."
+    ],
+    "Debt-to-equity": [
+      "Adósság/saját tőke arány",
+      "A mutató az adott definíció szerinti adósságot osztja a saját tőkével. 75 adósság és 50 saját tőke 1,5-öt ad; az adósság definíciója eltérhet, a negatív saját tőke nehezíti az értelmezést."
+    ],
+    "Interest coverage": [
+      "Kamatfedezeti mutató",
+      "Egy gyakori kamatfedezeti mutató a kamatok és adók előtti működési eredményt osztja a kamatráfordítással. 80 EBIT és 20 kamat 4-szeres fedezetet ad."
+    ],
+    "Discounted cash flow (DCF)": [
+      "Diszkontált pénzáramlás (DCF)",
+      "A DCF jövőbeni pénzáramok és diszkontráták alapján becsli a jelenértéket. Az egy év múlva kapott 110 10%-os diszkontráta mellett 100 jelenértékű; az előrejelzések bizonytalanok."
+    ],
+    "Net present value (NPV)": [
+      "Nettó jelenérték (NPV)",
+      "Az NPV a beáramlások jelenértékéből kivonja a kiáramlások jelenértékét. A 100-ba kerülő befektetés 120 diszkontált befolyással feltételei szerint 20 NPV-t eredményez."
+    ],
+    "Internal rate of return (IRR)": [
+      "Belső megtérülési ráta (IRR)",
+      "Az IRR az a diszkontráta, amely mellett az NPV nulla. 100 mostani fizetése és 115 egy év múlva történő beérkezése 15% IRR-t ad; összetett pénzáramoknak több megoldásuk is lehet."
+    ],
+    "Payback period": [
+      "Megtérülési idő",
+      "Az egyszerű megtérülési idő azt becsüli, mikor fedezi a kumulált nettó pénzbevétel a kezdeti költséget. 120 elköltése és évi 30 befolyás négy évet jelent a diszkontálás és a későbbi pénzáramok figyelmen kívül hagyásával."
+    ],
+    "Book value": [
+      "Könyv szerinti érték",
+      "A könyv szerinti érték a számviteli szabályok szerinti nyilvántartott összeg. Egy 500-ért vásárolt, 200 felhalmozott értékcsökkenéssel rendelkező berendezés könyv szerinti értéke 300 további korrekciók előtt."
+    ],
+    "Goodwill": [
+      "Üzleti vagy cégérték (goodwill)",
+      "A goodwill vállalatfelvásárláskor keletkezhet, ha az ellenérték meghaladja a számviteli szabályok szerint azonosítható nettó eszközöket. Később értékvesztés érintheti; nem készpénz."
+    ],
+    "Tax base": [
+      "Adóalap",
+      "Az adóalap az az összeg vagy érték, amelyre az adószámítás vonatkozik. Ha az alap 500 és az egységes kulcs 10%, az adó korrekciók előtt 50."
+    ],
+    "Marginal tax rate": [
+      "Határadókulcs",
+      "A határadókulcs az adóköteles jövedelem további részére alkalmazott kulcs. A 20%-os határadókulcs nem jelenti feltétlenül, hogy minden jövedelmet 20%-kal adóztatnak."
+    ],
+    "Effective tax rate": [
+      "Tényleges adókulcs",
+      "A tényleges adókulcs a teljes adót a választott jövedelemalaphoz viszonyítja. 1000 jövedelem után 150 adó 15%-nak felel meg, még ha a legmagasabb határkulcs magasabb is."
+    ],
+    "Progressive tax": [
+      "Progresszív adó",
+      "A progresszív adó az adóalap magasabb sávjaira magasabb kulcsokat alkalmaz. Egy hipotetikus rendszerben az első 100 10%-on és a következő 100 20%-on összesen 30 adót eredményez."
+    ],
+    "Tax deduction": [
+      "Adóalap-kedvezmény",
+      "A levonás engedélyezés esetén általában az adóalapot csökkenti. 500 alapból 100 jogosult levonás után 400 marad; a tényleges jogosultság joghatóságonként eltér."
+    ],
+    "Tax credit": [
+      "Adójóváírás",
+      "Egyes rendszerekben az adójóváírás közvetlenül csökkenti a kiszámított adót. 80 adóból 20 jogosult jóváírás 60-at hagy, a helyi szabályok szerint."
+    ],
+    "VAT": [
+      "Általános forgalmi adó (áfa, VAT)",
+      "Az áfa fogyasztási adó, amelyet rendszerint a termelési és értékesítési lépésekben szednek be, jogosult beszerzési adó levonásával. Hipotetikus 20%-os kulcs mellett 100 nettó ár 120 lesz."
+    ],
+    "Capital gain": [
+      "Tőkenyereség",
+      "A tőkenyereség egy eszköz realizált vagy mért értéknövekedése a bekerülési alaphoz képest. 100-as vétel utáni 130-as eladás korrekciók előtt 30 nyereséget ad; az adószabályok eltérnek."
+    ],
+    "Withholding tax": [
+      "Forrásadó",
+      "Forrásnál levonáskor a kifizető adóként visszatart egy összeget és előírás szerint befizeti. A 100 bruttó kifizetésből 10 levonása után 90 érkezik; a végleges adókötelezettség eltérhet."
+    ],
+    "Tax residency": [
+      "Adóügyi illetőség",
+      "Az adóügyi illetőség az alkalmazandó jogszabályok és egyezmények szerint meghatározza egy személy vagy szervezet adózási státuszát. Az állampolgárság önmagában nem mindig döntő; a fizikai jelenlét és más kapcsolatok számíthatnak."
+    ],
+    "Insurance premium": [
+      "Biztosítási díj",
+      "A díj a biztosítási fedezetért fizetett ár. Ha havonta 20-at fizetünk, változatlan díj mellett egy évben 240-be kerül; a fedezet a kötvény feltételeitől függ."
+    ],
+    "Insurance deductible": [
+      "Önrész",
+      "Az önrész az az összeg, amelyet a biztosított a vonatkozó térítés előtt maga visel. 500 fedezett kár és 100 önrész mellett az egyszerű biztosítás 400-at fizethet."
+    ],
+    "Coverage limit": [
+      "Fedezeti limit",
+      "A fedezeti limit a biztosítás feltételei szerinti meghatározott károk kifizetésének felső határa. 1500 fedezett kár esetén az 1000-es limit legalább 500 kifizetetlen összeget hagyhat."
+    ],
+    "Insurance exclusion": [
+      "Biztosítási kizárás",
+      "A kizárás azokat a körülményeket vagy károkat jelöli meg, amelyekre a biztosítás nem terjed ki. Árvízkizárás például térítés nélkül hagyhatja az árvízkárt, még ha más vízkár fedezett is."
+    ],
+    "Insurance claim": [
+      "Biztosítási kárigény",
+      "A kárigény a biztosítás alapján fedezett esemény után kért szolgáltatás. Bejelentése elindítja az értékelést; nem garantálja a jóváhagyást."
+    ],
+    "Underwriting": [
+      "Kockázatelbírálás (underwriting)",
+      "Az underwriting értékeli a kockázatot és meghatározza, hogy nyújtanak-e fedezetet vagy finanszírozást és milyen feltételekkel. Az elbírálás eltérő díjat, limitet vagy elutasítást eredményezhet."
+    ],
+    "Reinsurance": [
+      "Viszontbiztosítás",
+      "A viszontbiztosítás a biztosító kockázatának egy részét szerződés alapján más biztosítóra ruházza. Segíthet elosztani a nagy károkat, de viszontbiztosítói kitettséget hoz létre."
+    ],
+    "Debit card": [
+      "Betéti kártya",
+      "A betéti kártya rendszerint a kapcsolt számlán lévő pénzt használja, nem hitelkártyakölcsönt hoz létre. A fizetés a számla tényleges megterhelése előtt engedélyezhető."
+    ],
+    "Credit card": [
+      "Hitelkártya",
+      "A hitelkártya megállapodott keretig lehetővé teszi a hitelből történő fizetést. Egy 50-es vásárlás 50-nel növelheti a fennálló tartozást; a kamat a visszafizetéstől és a szerződéstől függ."
+    ],
+    "Payment authorization": [
+      "Fizetés engedélyezése",
+      "Az engedélyezés ellenőrzi, elfogadható-e egy fizetés, és átmeneti zárolást helyezhet el. Nem feltétlenül a pénz kereskedőnek történő végleges átutalása."
+    ],
+    "Clearing": [
+      "Klíring (elszámolás előkészítése)",
+      "A klíring az elszámolás előtt kiszámítja és egyezteti a kötelezettségeket. Ha két résztvevő egymásnak 100-zal és 70-nel tartozik, az engedélyezett nettósítás 30 fizetési kötelezettséget hagyhat."
+    ],
+    "Chargeback": [
+      "Kártyás visszaterhelés (chargeback)",
+      "A visszaterhelés kártyahálózati szabályok szerinti vitás eljárással fordítja vissza a kártyafizetést. Eltér a kereskedő önkéntes visszatérítésétől, és nem garantált minden vita esetén."
+    ],
+    "Refund": [
+      "Visszatérítés",
+      "A visszatérítés egy korábbi fizetés egészét vagy részét adja vissza. Egy 50-es vásárlásból 20 visszatérítése 30 nettó fizetést hagy egyéb díjak figyelembevétele nélkül."
+    ],
+    "IBAN": [
+      "Nemzetközi bankszámlaszám (IBAN)",
+      "Az IBAN szabványos számlaazonosító a részt vevő bankrendszerekben. A számlát azonosítja, nem jelszavát; átutalás előtt ellenőrizzük a címzett adatait."
+    ],
+    "SWIFT": [
+      "Bankközi üzenetküldés (SWIFT)",
+      "A SWIFT szabványos biztonságos üzenetküldést biztosít a pénzügyi intézmények között. Az üzenetek fizetési utasításokat közvetítenek; a tényleges átutalás az érintett számlákon vagy rendszereken keresztül számolódik el."
+    ],
+    "SEPA": [
+      "Egységes eurófizetési térség (SEPA)",
+      "A SEPA összehangolja a meghatározott eurófizetéseket a részt vevő országok és intézmények között. Nem minden nemzetközi átutalás SEPA-átutalás; a jogosultság a rendszertől függ."
+    ],
+    "Remittance": [
+      "Pénzküldés (remittance)",
+      "A remittance rendszerint egy másik személynek, gyakran külföldre küldött pénzt jelent. 100 elküldése 3 díjjal 103-ba kerülhet a feladónak a díjak felszámításától függően."
+    ],
+    "Payment gateway": [
+      "Fizetési átjáró",
+      "Az átjáró a fizetési adatokat a kereskedő és fizetési szolgáltatások között továbbítja. Segíti a tranzakciós kérelmek benyújtását, de nem feltétlenül az az intézmény, amely a pénzt tartja."
+    ],
+    "Acquiring": [
+      "Kártyaelfogadói szolgáltatás (acquiring)",
+      "Az acquiring a kereskedő oldali szolgáltatás kártyafizetések elfogadására és kapcsolódó feldolgozására. Egy bolt elszámolás után a szerződéses díjakkal csökkentett értékesítési bevételt kaphatja."
+    ],
+    "Escrow": [
+      "Letéti megállapodás (escrow)",
+      "Az escrow pénzt vagy eszközöket tart a megállapodott felszabadítási feltételek teljesüléséig. Egy közvetítő például dokumentált kézbesítés után engedheti ki a fizetést; a feltételek és kockázatok eltérnek."
+    ],
+    "Payment reconciliation": [
+      "Fizetések egyeztetése",
+      "Az egyeztetés összehasonlítja a fizetési nyilvántartást a kivonatokkal és számlákkal. Ha a nyilvántartás 100-at mutat, a bank pedig 97-et ír jóvá, a különbség díj vagy kivizsgálandó hiba lehet."
+    ],
+    "Fixed expenses": [
+      "Fix kiadások",
+      "A fix kiadások egy választott időszakban vagy aktivitási tartományban viszonylag állandóak. A 400 havi lakbér akkor is fix lehet, ha az élelmiszerkiadás változik."
+    ],
+    "Variable expenses": [
+      "Változó kiadások",
+      "A változó kiadások a tevékenységgel vagy fogyasztással változnak. Utanként 2 fizetése tíz utat 20-ba, húsz utat 40-be kerülővé tesz."
+    ],
+    "Disposable income": [
+      "Rendelkezésre álló jövedelem",
+      "A rendelkezésre álló jövedelem a vonatkozó közvetlen adók és hasonló levonások után megmaradó jövedelem a választott meghatározás szerint. 1000 jövedelemből 150 levonás után 850 marad költésre vagy megtakarításra."
+    ],
+    "Savings rate": [
+      "Megtakarítási ráta",
+      "A megtakarítási ráta a megtakarítást a meghatározott jövedelemmutatóhoz viszonyítja. 500 rendelkezésre álló jövedelemből 100 megtakarítása 20%-os rátát ad."
+    ],
+    "Sinking fund": [
+      "Célmegtakarítási alap",
+      "A célmegtakarítási alap ismert jövőbeli kiadásra tesz félre pénzt. Tizenkét hónap múlva esedékes, tervezett 240-es számla havi 20 megtakarításával finanszírozható."
+    ],
+    "Cash reserve": [
+      "Készpénztartalék",
+      "A készpénztartalék bizonytalan szükségletekre tartott, könnyen hozzáférhető pénzeszköz. Egy vállalkozás, amely a bérfizetés zavara esetére 300-at tart, tartalékot képez, nem feltétlenül befektet."
+    ],
+    "Debt consolidation": [
+      "Adósságkonszolidáció",
+      "A konszolidáció több tartozást egy finanszírozási megállapodásba von össze. A kevesebb fizetés egyszerűsítheti az ügyintézést, de az új összköltség magasabb lehet."
+    ],
+    "Loan term": [
+      "Hitelfutamidő",
+      "A hitel futamideje a visszafizetésre megállapodott időtartam. Hosszabb futamidő egyéb hasonló feltételek mellett csökkentheti az egyes részleteket, miközben növeli az összes kamatot."
+    ],
+    "Installment": [
+      "Részletfizetés",
+      "A részlet egy kötelezettség terv szerinti részleges kifizetése. Hat, egyenként 50-es részlet 300-at fedez, ha nincs további díj."
+    ],
+    "Arrears": [
+      "Hátralék",
+      "A hátralék az esedékesség után ki nem fizetett összeg. Egy 40-es fizetés elmulasztása 40 hátralékot és az alkalmazandó díjakat eredményezheti."
+    ],
+    "Debt service": [
+      "Adósságszolgálat",
+      "Az adósságszolgálat egy időszak fizetendő tőkéjét és kamatát jelenti. Egy hónapban 80 tőke és 20 kamat fizetése egyéb díjak előtt 100 adósságszolgálatot ad."
+    ],
+    "Unemployment rate": [
+      "Munkanélküliségi ráta",
+      "A munkanélküliségi ráta a munkanélküliek munkaerő-állományon belüli aránya statisztikai definíció szerint. 5 munkanélküli és 95 foglalkoztatott mellett 5%, nem a teljes népesség 5%-a."
+    ],
+    "Productivity": [
+      "Termelékenység",
+      "A termelékenység a kibocsátást viszonyítja a ráfordításhoz, például a ledolgozott órákhoz. 60 egység tíz óra alatt óránként hat egység, az eladási ártól függetlenül."
+    ],
+    "Business cycle": [
+      "Gazdasági ciklus",
+      "A gazdasági ciklus a gazdasági aktivitás bővülő és szűkülő időszakainak váltakozását írja le. Szakaszai nem rögzített naptár vagy kiszámítható időtartam szerint követik egymást."
+    ],
+    "Money supply": [
+      "Pénzkínálat",
+      "A pénzkínálat meghatározott aggregátumokkal méri a pénzszerű egyenlegeket. Készpénz és jogosult bankbetétek is beletartozhatnak; a különböző aggregátumok különböző instrumentumokat fednek le."
+    ],
+    "Quantitative tightening (QT)": [
+      "Mennyiségi szigorítás (QT)",
+      "A QT csökkenti a központi bank eszközállományát, például az értékpapírok lejáratának engedésével teljes újrabefektetés nélkül. Hatása a likviditásra és a kamatokra a körülményektől függ."
+    ],
+    "Yield curve": [
+      "Hozamgörbe",
+      "A hozamgörbe összehasonlítható hitelviszonyt megtestesítő eszközök különböző lejáratú hozamait veti össze. Az egyéves 3%-os és tízéves 4%-os hozam e pontokon emelkedő görbét szemléltet."
+    ],
+    "Primary market": [
+      "Elsődleges piac",
+      "Az elsődleges piacon az újonnan kibocsátott értékpapírokat befektetőknek értékesítik. Új részvényeket kibocsátó vállalat bevételhez juthat; a későbbi továbbértékesítés külön ügylet."
+    ],
+    "Secondary market": [
+      "Másodlagos piac",
+      "A másodlagos piacon korábban kibocsátott értékpapírokkal kereskednek a tulajdonosok. Egy meglévő részvény más befektetőtől való megvétele rendszerint nem finanszírozza közvetlenül a kibocsátót."
+    ],
+    "Issuer": [
+      "Kibocsátó",
+      "A kibocsátó az alkalmazandó szabályok szerint értékpapírokat vagy instrumentumokat hoz létre. Egy kötvényeket kibocsátó vállalat szerződéses kötelezettségeket vállal a kötvénytulajdonosok felé."
+    ],
+    "Broker": [
+      "Bróker",
+      "A bróker szolgáltatási feltételei szerint közvetít ügyfelek ügyleteiben. Jutalékot számíthat fel vagy más javadalmazást kaphat; a végrehajtás és letétkezelés módja eltérhet."
+    ],
+    "Benchmark index": [
+      "Referenciaindex",
+      "A referenciaindex meghatározott kosarat vagy piaci szegmenst követ. Egy 6%-ot elérő portfólió két százalékponttal maradt el a megfelelő 8%-os referenciahozamtól."
+    ],
+    "Treasury bill": [
+      "Kincstárjegy",
+      "A kincstárjegy rövid távú állami adósságinstrumentum, amelyet gyakran névérték alatt adnak el. A 98-as vétel és 100-as lejáratkori kifizetés költségek előtt 2-t hoz."
+    ],
+    "Convertible bond": [
+      "Átváltható kötvény",
+      "Az átváltható kötvény feltételei szerint meghatározott részvényekre cserélhető. Értéke az adósság visszafizetési kilátásaitól és az átváltási jogoktól függ."
+    ],
+    "Forward contract": [
+      "Egyedi határidős szerződés (forward)",
+      "A forward ma állapodik meg egy jövőbeli időpontban megvalósuló ügyletben vagy elszámolásban. A szabványosított tőzsdei futures ügyletekkel szemben a forwardokat gyakran egyedileg tárgyalják meg, és partnerkockázatot teremtenek."
+    ],
+    "Swap contract": [
+      "Csereügylet (swap)",
+      "A swap megállapodott pénzáramlásokat vagy kitettségeket cserél fel a felek között. Egy kamatswap rögzített kamatú fizetéseket cserélhet változó kamatú fizetésekre a szerződés alapján."
+    ],
+    "Option premium": [
+      "Opciós prémium",
+      "A prémium az opcióért fizetett ár. Ha egységenként 3 prémiumot fizetünk egy vételi opcióért, amelynek lejáratkor belső értéke 5, a díjak előtti nettó kifizetés egységenként 2."
+    ],
+    "Gross profit": [
+      "Bruttó nyereség",
+      "A bruttó nyereség az árbevétel mínusz a vonatkozó értékesítési költség. 250 árbevétel és 150 értékesítési költség 100 bruttó nyereséget ad egyéb költségek előtt."
+    ],
+    "Operating profit": [
+      "Üzemi eredmény",
+      "Az üzemi eredmény az üzleti működés eredményét méri az alkalmazandó számviteli bemutatás szerint. Egyszerűsített példában 100 bruttó nyereségből 60 működési ráfordítást levonva 40 marad."
+    ],
+    "Retained earnings": [
+      "Eredménytartalék",
+      "Az eredménytartalék a felhalmozott elszámolt eredményt tartalmazza a kifizetések és megfelelő korrekciók levonásával. 50 nyereség és 20 osztalék egyéb változások előtt 30-cal növeli az eredménytartalékot."
+    ],
+    "Inventory": [
+      "Készlet",
+      "A készlet értékesítésre vagy termelésre tartott árukat és anyagokat foglal magában. Tíz termék egyenként 5-ért való megvásárlása 50 készletköltséget hoz létre más elszámolható költségek vagy leírások előtt."
+    ],
+    "Accrual accounting": [
+      "Eredményszemléletű számvitel",
+      "Az eredményszemlélet a gazdasági eseményeket az elszámolási feltételek teljesülésekor ismeri el, nem csak a pénzmozgáskor. Egy nyújtott szolgáltatás az ügyfél fizetése előtt is bevételt eredményezhet."
+    ],
+    "Cash accounting": [
+      "Pénzforgalmi számvitel",
+      "A pénzforgalmi számvitel általában a tényleges pénzmozgáskor rögzíti a bevételeket és kiadásokat a szabályai szerint. Ha egy ügyfél jövő hónapban fizet, a rögzített bevétel arra a hónapra kerülhet."
+    ],
+    "Contribution margin": [
+      "Fedezeti hozzájárulás",
+      "A fedezeti hozzájárulás az értékesítési bevétel és a változó költségek különbsége. 20-as ár és 12 változó költség mellett 8 marad a fix költségek és a nyereség fedezésére."
+    ],
+    "Markup": [
+      "Haszonkulcs a költséghez képest (markup)",
+      "A markup a bekerülési költség feletti emelést méri, általában a költség százalékában. 80 költség és 100 eladási ár 25% felárat, de 20% bruttó árrést ad."
+    ],
+    "Burn rate": [
+      "Pénzfelhasználási ütem (burn rate)",
+      "A nettó burn rate azt írja le, milyen gyorsan csökkennek a pénztartalékok. Ha egy startup havonta 50-et költ és 20-at kap, egyszerűsített nettó felhasználási üteme havonta 30."
+    ],
+    "Cash runway": [
+      "Pénzügyi kifutási idő (runway)",
+      "A runway azt becsüli, mennyi ideig tart ki az elérhető készpénz a feltételezett felhasználási ütem mellett. 300 készpénz és havi 30 nettó fogyás tíz hónapot jelent változatlan feltételekkel."
+    ],
+    "Tick size": [
+      "Minimális árlépés (tick size)",
+      "A tick size a minimális engedélyezett árváltoztatási egység a platformon. 0,05-ös árlépésnél a 10,00 és 10,05 érvényes lehet, de a 10,03 nem feltétlenül."
+    ],
+    "Lot size": [
+      "Kötési egység (lot size)",
+      "A lot size kereskedési mennyiséget vagy megengedett mennyiségi lépésközt szab meg. A 10 egységnyi lot jelentheti, hogy a piaci szabályok szerint a megbízások 10 többszörösei lehetnek."
+    ],
+    "Notional value": [
+      "Névleges kitettség (notional value)",
+      "A névleges érték a pozíció mögöttes kitettségét méri. A 20 egységre szóló, 50-es árú szerződés névleges értéke 1000, nem feltétlenül a befizetett letét."
+    ],
+    "Good-till-cancelled (GTC)": [
+      "Visszavonásig érvényes megbízás (GTC)",
+      "A GTC teljesítésig, visszavonásig vagy platform által meghatározott lejáratig aktívan tartja a megbízást. Az elnevezés nem garantál korlátlan érvényességet minden platformon."
+    ],
+    "Immediate-or-cancel (IOC)": [
+      "Azonnal teljesítendő vagy törlendő megbízás (IOC)",
+      "Az IOC a lehetséges mértékig azonnal végrehajtja a megbízást, és törli a teljesítetlen maradékot. Ha 50-ből csak 30 teljesülhet, tipikus IOC szabályok szerint a maradék 20 törlődik."
+    ],
+    "Fill-or-kill (FOK)": [
+      "Teljes egészében azonnal teljesítendő vagy törlendő megbízás (FOK)",
+      "A FOK azonnali, teljes végrehajtást vagy törlést követel. Egy 50-es megbízás, amelyhez csak 30 elérhető, tipikus FOK szabályok szerint nem teljesül részben."
+    ],
+    "Mark price": [
+      "Jelölőár (mark price)",
+      "Egyes származtatott piacok számított referenciaárat használnak a nem realizált eredményhez vagy kényszerzáráshoz. A platform módszertanától függően eltérhet a legutóbbi kötési ártól."
+    ],
+    "Margin call": [
+      "Fedezetpótlási felszólítás (margin call)",
+      "A margin call további fedezetet vagy a kitettség csökkentését kéri egy követelmény megszegése után. Egyes platformok automatikusan likvidálnak válaszadási idő nélkül."
+    ],
+    "Doji": [
+      "Doji gyertya",
+      "A doji nyitó- és záróára azonos vagy nagyon közeli. Egy időintervallum bizonytalanságát vagy egyensúlyát írja le, nem garantált fordulópontot."
+    ],
+    "Hammer candlestick": [
+      "Kalapácsgyertya",
+      "A kalapács alakú gyertya kis felső testtel és hosszú alsó árnyékkal rendelkezik, jellemzően esés után tárgyalják. Időszakon belüli árelutasítást ír le, nem a felépülés bizonyítékát."
+    ],
+    "Engulfing pattern": [
+      "Elnyelő gyertyaalakzat",
+      "Az elnyelő alakzat általában azt jelenti, hogy a második gyertya valódi teste ellenkező irányban befedi az előző testet. Értelmezése a környezettől függ, nem bizonyosság az előrejelzésben."
+    ],
+    "Momentum": [
+      "Momentum (lendület)",
+      "A momentum a közelmúltbeli ármozgás sebességét vagy erejét írja le. A 100-ról 110-re emelkedés öt időszak alatt e mérőszám szerint 10 egyszerű ármomentumot ad."
+    ],
+    "Stochastic oscillator": [
+      "Sztochasztikus oszcillátor",
+      "A sztochasztikus oszcillátor a záróárat a közelmúlt maximum-minimum tartományával veti össze. A 90-es záróár az 50–100 tartományban a szokásos képlet szerint 80 nyers %K értéket ad."
+    ],
+    "False breakout": [
+      "Hamis kitörés",
+      "Hamis kitörés történik, amikor az ár kilép egy szinten túlra, majd visszatér az előző tartományba. A 100 fölé emelkedés, majd 98-ra visszaesés utólag ezt szemléltetheti."
+    ],
+    "Market risk": [
+      "Piaci kockázat",
+      "A piaci kockázat a piaci árak, kamatok vagy árfolyamok változásának való kitettség. Egy 100 értékű, 80-ra eső eszköz 20 lehetséges piaci veszteséget mutat."
+    ],
+    "Credit risk": [
+      "Hitelkockázat",
+      "A hitelkockázat annak lehetősége, hogy a hitelfelvevő vagy kibocsátó nem fizeti meg vállalt kötelezettségeit. A kötvény értéket veszíthet, ha a kibocsátó visszafizetési képessége romlik."
+    ],
+    "Liquidity risk": [
+      "Likviditási kockázat",
+      "A likviditási kockázat magában foglalja egy eszköz elfogadható áron való értékesítésének vagy az esedékes fizetések teljesítésének nehézségét. A látszólagos 100 érték nem segít, ha pénzre van szükség és nincs vevő."
+    ],
+    "Operational risk": [
+      "Működési kockázat",
+      "A működési kockázat hibás folyamatokból, emberi tényezőkből, rendszerekből vagy külső eseményekből származik. A fizetési rendszer leállása stabil eszközárak mellett is veszteséget okozhat."
+    ],
+    "Concentration risk": [
+      "Koncentrációs kockázat",
+      "A koncentrációs kockázat túlzott kitettség egyetlen eszköz, kibocsátó vagy közös kockázati forrás felé. Egyetlen iparág öt eszközének tartása továbbra is jelentős közös kitettséget eredményezhet."
+    ],
+    "Scenario analysis": [
+      "Forgatókönyv-elemzés",
+      "A forgatókönyv-elemzés eltérő feltételezett körülmények mellett vizsgál kimeneteleket. Az 5%, 15% és 30% értékesítéscsökkenés összevetése a valószínűségek előrejelzése nélkül segít az érzékenység feltárásában."
+    ],
+    "Stress testing": [
+      "Stresszteszt",
+      "A stresszteszt súlyos, de hihető feltételezések mellett vizsgálja az ellenálló képességet. Nagy áresés és késedelmes kifizetések tesztelése sebezhetőségeket tárhat fel; nem fedi le az összes jövőbeli eseményt."
+    ],
+    "Total token supply": [
+      "Teljes tokenkínálat",
+      "A teljes kínálat általában a kibocsátott tokenek száma mínusz az elismert égetések. Ha 1000-et hoztak létre és 100-at elégettek, e meghatározás szerint a teljes kínálat 900; egy részük zárolt maradhat."
+    ],
+    "Initial coin offering (ICO)": [
+      "Első tokenkibocsátás (ICO)",
+      "Az ICO tokeneket oszt ki a projekt erőforrásainak megszerzéséhez. A tokenjogok, közzététel, szabályozási besorolás és a projekt kudarcának esélye jelentősen eltérhet."
+    ],
+    "Utility token": [
+      "Használati token (utility token)",
+      "A utility token jellemzően egy szolgáltatáshoz vagy funkcióhoz nyújt hozzáférést. Elnevezése önmagában nem állapítja meg a jogi besorolást, visszaváltási jogokat vagy árstabilitást."
+    ],
+    "Tokenized asset": [
+      "Tokenizált eszköz",
+      "A tokenizáció digitális tokennel jelenít meg eszközt vagy kapcsolódó követelést. Egy ingatlanhoz kötött token nem ruház át automatikusan jogi tulajdonjogot; a dokumentáció és az érvényesíthető jogok számítanak."
+    ],
+    "Real-world assets (RWA)": [
+      "Valós világbeli eszközök (RWA)",
+      "A kriptopiacon az RWA a blokkláncon kívüli eszközöket vagy követeléseket jelöli, amelyek blokkláncrendszerekben jelennek meg vagy használatosak. A kötvényhez kötött token láncon kívüli jogi és letétkezelési megállapodásoktól függ."
+    ],
+    "Digital signature": [
+      "Digitális aláírás",
+      "A kriptográfiai aláírás lehetővé teszi az engedélyezés és az üzenet sértetlenségének nyilvános kulccsal történő ellenőrzését. Egy aláírt tranzakció módosítása általában érvényteleníti az aláírást; az üzenetet nem rejti el."
+    ],
+    "Merkle tree": [
+      "Merkle-fa",
+      "A Merkle-fa hasheket egyesít egy gyökérbe, amely kriptográfiailag elkötelez egy adathalmaz mellett. Egy befoglalási bizonyíték kis számú hash segítségével ellenőrizhet egy rekordot az összes adat letöltése nélkül."
+    ],
+    "Chain reorganization": [
+      "Láncátszervezés (reorg)",
+      "A láncátszervezés a konszenzusszabályok szerint egy nemrég elfogadott lánctörténetet másik érvényesre cserél. Korábban befoglalt tranzakciók visszakerülhetnek függő állapotba, vagy máshol foglalhatók be."
+    ],
+    "Account abstraction": [
+      "Fiókabsztrakció",
+      "A fiókabsztrakció programozható tranzakcióengedélyezést tesz lehetővé a kizárólag egyetlen kulcsra támaszkodás helyett. Egy okos fiók több jóváhagyást igényelhet vagy kódja szerint helyreállítást támogathat."
+    ],
+    "Maximal extractable value (MEV)": [
+      "Maximálisan kinyerhető érték (MEV)",
+      "Az MEV a tranzakciók blokkokba foglalásával és sorrendjével kapcsolatos választásokból megszerezhető értéket jelenti. Az ilyen ösztönzők befolyásolhatják a felhasználók végrehajtási költségeit és a hálózat kialakítását."
+    ],
+    "EVM": [
+      "Ethereum virtuális gép (EVM)",
+      "Az EVM az Ethereum-okosszerződések bájtkódjának végrehajtási környezete. A csomópontok közös szabályok szerint dolgozzák fel a műveleteket, hogy az állapotváltozásokban egyetértsenek."
+    ],
+    "Liquidity mining": [
+      "Likviditásbányászat",
+      "A likviditásbányászat az ösztönzésre jogosult likviditásnyújtást jutalmazza, gyakran tokenekkel. A jutalmak értéke eshet, és nem feltétlenül fedezik a mögöttes pozíció veszteségeit."
+    ],
+    "Health factor": [
+      "Fedezeti biztonsági mutató (health factor)",
+      "Egyes hitelezési protokollok módosított fedezetből és adósságból számítanak biztonsági mutatót. A likvidálási küszöbhöz közeli érték sebezhetőséget jelez; a képletek eltérnek."
+    ],
+    "Price impact": [
+      "Árhatás (price impact)",
+      "Az árhatás az elérhető ár saját ügyletméret által okozott változása. Egy sekély poollal szembeni nagyobb csere külső ügyletek nélkül is rosszabb átlagárat eredményezhet."
+    ],
+    "Protocol treasury": [
+      "Protokollkincstár",
+      "A protokollkincstár jóváhagyott felhasználásokra, például fejlesztésre vagy ösztönzőkre tart erőforrásokat. Vagyona nem feltétlenül osztható szét a tokentulajdonosok között."
+    ],
+    "Social engineering": [
+      "Pszichológiai manipuláció (social engineering)",
+      "A social engineering embereket manipulál információk felfedésére vagy műveletek jóváhagyására. Egy állítólag sürgős ügyfélszolgálati kérés célja a normál ellenőrzés megkerülése lehet."
+    ],
+    "Address poisoning": [
+      "Címmérgezés (address poisoning)",
+      "A címmérgezés megtévesztő címet próbál a tranzakciótörténetben megjeleníteni. A teljes célcím függetlenül ellenőrzött címmel való összevetése segít a téves átutalások elkerülésében."
+    ],
+    "Recovery scam": [
+      "Helyreállítási csalás",
+      "A helyreállítási csalások elveszett eszközök visszaszerzését ígérik díjak vagy bizalmas információk ellenében. A garantált helyreállítás ígérete nem bizonyít képességet; ne adjuk ki a tárca titkait."
+    ],
+    "Loss aversion": [
+      "Veszteségkerülés",
+      "A veszteségkerülés arra a hajlamra utal, hogy az azonos mértékű veszteséget erősebben érezzük, mint a nyereséget. A 10 elvesztése fájdalmasabb lehet, mint amennyire 10 nyereség örömteli, és ez befolyásolja a döntéseket."
+    ],
+    "Confirmation bias": [
+      "Megerősítési torzítás",
+      "A megerősítési torzítás a meglévő meggyőződéseket támogató információt részesíti előnyben. Valaki észreveheti egy birtokolt eszköz pozitív előrejelzéseit, közben figyelmen kívül hagyhat hiteles ellenbizonyítékokat."
+    ],
+    "Sunk cost fallacy": [
+      "Elsüllyedt költség tévedése",
+      "Az elsüllyedt költség tévedése vissza nem nyerhető korábbi ráfordítást tekint a folytatás indokának. A már elköltött pénz pusztán új ráfordítással nem nyerhető vissza; a jövő költségei és előnyei külön értékelendők."
+    ]
+  }
+}
