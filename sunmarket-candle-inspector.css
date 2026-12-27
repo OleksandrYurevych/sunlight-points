@@ -23,3 +23,11 @@
 .smci-note{margin:10px 0 0;padding:8px;border-inline-start:3px solid #dbb957;background:#262518;border-radius:5px;color:#ead8a4;font-size:.73rem;line-height:1.45}
 @media(max-width:480px){.smci{padding:9px}.smci-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}.smci-metric{padding:6px}.smci-metric dt{font-size:.68rem}.smci-metric dd{font-size:.78rem}}
 @media(prefers-reduced-motion:reduce){.smci *{transition:none!important;animation:none!important}}
+
+/* The selected candle is repeated next to its own description. */
+.smci-overview{display:flex;align-items:center;gap:12px;margin-bottom:8px;min-width:0}
+.smci-candle-preview{display:block;flex:0 0 66px;width:66px;height:104px;border:1px solid #675184;border-radius:8px;background:#0c131d;overflow:hidden}
+.smci-summary{flex:1;min-width:0}
+.smci-summary .smci-head{margin-bottom:5px}
+.smci-summary .smci-geometry,.smci-summary .smci-context{margin:4px 0}
+@media(max-width:480px){.smci-overview{gap:8px;align-items:flex-start}.smci-candle-preview{width:54px;flex-basis:54px;height:88px}.smci-summary .smci-head{gap:5px}}

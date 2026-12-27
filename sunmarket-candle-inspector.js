@@ -61,6 +61,23 @@ function empty(host){
  host.classList.add('smci');host.dir=locale()==='ar'?'rtl':'ltr';
  host.replaceChildren(make('h3','smci-title',tr('Candle inspector')),make('p','smci-empty',tr('Select a candle on the chart')));
 }
+
+// Draw the actual selected OHLC on an independent vertical scale. No synthetic shadows.
+function candlePreview(a,l,val){
+ const NS='http://www.w3.org/2000/svg',svg=document.createElementNS(NS,'svg');svg.setAttribute('viewBox','0 0 64 100');svg.setAttribute('class','smci-candle-preview');svg.setAttribute('role','img');
+ const desc=[tr(a.shape,l),tr(a.direction,l),tr('Open',l)+': '+val(a.c.o),tr('High',l)+': '+val(a.c.h),tr('Low',l)+': '+val(a.c.l),tr('Close',l)+': '+val(a.c.c),tr('Upper shadow',l)+': '+val(a.upper),tr('Lower shadow',l)+': '+val(a.lower)].join(' · ');svg.setAttribute('aria-label',desc);
+ function mark(tag,attrs){const e=document.createElementNS(NS,tag);for(const [k,v] of Object.entries(attrs))e.setAttribute(k,String(v));svg.append(e);return e}
+ const title=mark('title',{});title.textContent=desc;
+ const color=a.c.c>=a.c.o?'#22b994':'#e95a70',range=a.range;
+ const y=p=>range>0?8+(a.c.h-p)/range*84:50;
+ const top=y(Math.max(a.c.o,a.c.c)),bottom=y(Math.min(a.c.o,a.c.c)),hi=y(a.c.h),lo=y(a.c.l);
+ if(a.upper>0)mark('line',{class:'smci-preview-upper',x1:32,x2:32,y1:hi,y2:top,stroke:color,'stroke-width':2.2});
+ if(a.lower>0)mark('line',{class:'smci-preview-lower',x1:32,x2:32,y1:bottom,y2:lo,stroke:color,'stroke-width':2.2});
+ if(a.body===0)mark('line',{class:'smci-preview-body',x1:18,x2:46,y1:top,y2:top,stroke:color,'stroke-width':2.2});
+ else mark('rect',{class:'smci-preview-body',x:18,y:top,width:28,height:Math.max(.6,bottom-top),fill:color,rx:.7});
+ return svg;
+}
+
 function render(host,options){
  if(!host||typeof host.replaceChildren!=='function')return null;
  const a=analyze(options),l=locale();if(!a){empty(host);return null;}
@@ -78,7 +95,7 @@ function render(host,options){
  metric('Range',val(a.range));metric('Body',val(a.body)+' · '+pc(a.bodyPct),'yellow');metric('Upper shadow',val(a.upper)+' · '+pc(a.upperPct));metric('Lower shadow',val(a.lower)+' · '+pc(a.lowerPct));
  metric('Volume',val(a.volume),'yellow');metric('Average prior volume',val(a.avg)+(a.avg===null?'':' · n='+a.volumeCount)+(a.volumeRatio===null?'':' · ×'+pf.format(a.volumeRatio)),'green');
  const note=make('p','smci-note',tr('Shape only; this is a bot simulation, not a forecast or trading signal.',l));
- host.replaceChildren(title,head,geometry,context,grid,note);return a;
+ const overview=make('div','smci-overview'),summary=make('div','smci-summary');summary.append(head,geometry,context);overview.append(candlePreview(a,l,val),summary);host.replaceChildren(title,overview,grid,note);return a;
  function subtitleFor(a,head,shape,status,date){shape.classList.add(a.change>0?'smci-up':a.change<0?'smci-down':'smci-neutral');head.append(shape,make('span','smci-direction',tr(a.direction,l)),status,make('time','smci-time',date));head.lastElementChild.dateTime=new Date(a.c.time).toISOString();}
 }
 root.SunMarketCandleInspector=Object.freeze({render,empty,analyze,locales:Object.freeze(Object.keys(rows))});
