@@ -11,7 +11,7 @@ function normalizeMarket(r){
 }
 function normalizeBar(r){
  const time=Date.parse(r.bucket),o=num(r.open),h=num(r.high),l=num(r.low),c=num(r.close),v=num(r.volume);if(!Number.isFinite(time)||![o,h,l,c].every(valid)||!Number.isFinite(v)||v<0||h<Math.max(o,c)||l>Math.min(o,c)||h<l)return null;
- return {time,o,h,l,c,qty:v,v:v*c,turnover:v*c,ticks:num(r.ticks)||0};
+ return {time,o,h,l,c,qty:v,v,turnover:v*c,ticks:num(r.ticks)||0};
 }
 function aggregate(bars,minutes){
  if(!Number.isFinite(minutes)||minutes<1)return [];const buckets=new Map(),ms=minutes*60000;
