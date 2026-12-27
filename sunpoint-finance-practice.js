@@ -12,7 +12,7 @@ function maskAnswer(record){
  const terms=new Set([record.title,record.id,...String(record.title||'').matchAll(/\(([^)]+)\)/g)].map(x=>Array.isArray(x)?x[1]:x).filter(Boolean).map(x=>String(x).trim()));
  for(const term of [...terms].sort((a,b)=>b.length-a.length)){
   if(term.length<2)continue;
-  const escaped=term.replace(/[.*+?^${}()|[\]\\]/g,'\\function buildQuestions(records,moduleId,rng=rand){');
+  const escaped=[...term].map(c=>["\\","^","$",".","*","+","?","(",")","[","]","{","}","|"].includes(c)?"\\"+c:c).join('');
   if(/^[A-Za-z0-9]{2,4}$/.test(term)){const re=new RegExp('(^|[^\\p{L}\\p{N}])('+escaped+')(?=$|[^\\p{L}\\p{N}])','giu');text=text.replace(re,(_,before)=>before+'____');}
   else text=text.replace(new RegExp(escaped,'giu'),'____');
  }
