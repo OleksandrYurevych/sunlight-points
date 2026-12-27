@@ -22,7 +22,13 @@
   "A blockchain links records in a sequence of blocks.",
   "Today",
   "Weather",
-  "Unread notifications"
+  "Unread notifications",
+  "Reference FX rates",
+  "Loading…",
+  "Unavailable",
+  "Outdated",
+  "Sunlight takes about 8 minutes 20 seconds to reach Earth on average.",
+  "A light-year is a unit of distance, not time."
  ],
  "ru": [
   "Пауза",
@@ -42,7 +48,13 @@
   "Блокчейн связывает записи в последовательность блоков.",
   "Сегодня",
   "Погода",
-  "Непрочитанные уведомления"
+  "Непрочитанные уведомления",
+  "Справочные курсы валют",
+  "Загрузка…",
+  "Недоступно",
+  "Устаревшие данные",
+  "Солнечный свет в среднем достигает Земли за 8 минут 20 секунд.",
+  "Световой год — единица расстояния, а не времени."
  ],
  "uk": [
   "Пауза",
@@ -62,7 +74,13 @@
   "Блокчейн об’єднує записи в послідовність блоків.",
   "Сьогодні",
   "Погода",
-  "Непрочитані сповіщення"
+  "Непрочитані сповіщення",
+  "Довідкові курси валют",
+  "Завантаження…",
+  "Недоступно",
+  "Застарілі дані",
+  "Сонячне світло в середньому досягає Землі за 8 хвилин 20 секунд.",
+  "Світловий рік — одиниця відстані, а не часу."
  ],
  "pl": [
   "Wstrzymaj",
@@ -82,7 +100,13 @@
   "Blockchain łączy zapisy w ciąg bloków.",
   "Dzisiaj",
   "Pogoda",
-  "Nieprzeczytane powiadomienia"
+  "Nieprzeczytane powiadomienia",
+  "Referencyjne kursy walut",
+  "Ładowanie…",
+  "Niedostępne",
+  "Nieaktualne dane",
+  "Światło słoneczne dociera do Ziemi średnio po 8 minutach i 20 sekundach.",
+  "Rok świetlny to jednostka odległości, a nie czasu."
  ],
  "ro": [
   "Pauză",
@@ -102,7 +126,13 @@
   "Un blockchain leagă înregistrările într-o succesiune de blocuri.",
   "Astăzi",
   "Vremea",
-  "Notificări necitite"
+  "Notificări necitite",
+  "Cursuri valutare de referință",
+  "Se încarcă…",
+  "Indisponibil",
+  "Date neactualizate",
+  "Lumina Soarelui ajunge la Pământ în medie în 8 minute și 20 de secunde.",
+  "Anul-lumină este o unitate de distanță, nu de timp."
  ],
  "de": [
   "Anhalten",
@@ -122,7 +152,13 @@
   "Eine Blockchain verbindet Datensätze in einer Folge von Blöcken.",
   "Heute",
   "Wetter",
-  "Ungelesene Benachrichtigungen"
+  "Ungelesene Benachrichtigungen",
+  "Referenzwechselkurse",
+  "Wird geladen…",
+  "Nicht verfügbar",
+  "Veraltete Daten",
+  "Sonnenlicht braucht im Mittel etwa 8 Minuten und 20 Sekunden zur Erde.",
+  "Ein Lichtjahr ist eine Entfernungseinheit, keine Zeiteinheit."
  ],
  "fr": [
   "Pause",
@@ -142,7 +178,13 @@
   "Une blockchain relie des enregistrements en une suite de blocs.",
   "Aujourd’hui",
   "Météo",
-  "Notifications non lues"
+  "Notifications non lues",
+  "Taux de change de référence",
+  "Chargement…",
+  "Indisponible",
+  "Données anciennes",
+  "La lumière du Soleil met en moyenne environ 8 minutes et 20 secondes pour atteindre la Terre.",
+  "L’année-lumière est une unité de distance, pas de temps."
  ],
  "es": [
   "Pausar",
@@ -162,7 +204,13 @@
   "Una cadena de bloques enlaza registros en una secuencia de bloques.",
   "Hoy",
   "Tiempo",
-  "Notificaciones sin leer"
+  "Notificaciones sin leer",
+  "Tipos de cambio de referencia",
+  "Cargando…",
+  "No disponible",
+  "Datos desactualizados",
+  "La luz solar tarda de media unos 8 minutos y 20 segundos en llegar a la Tierra.",
+  "Un año luz es una unidad de distancia, no de tiempo."
  ],
  "it": [
   "Pausa",
@@ -182,7 +230,13 @@
   "Una blockchain collega i dati in una sequenza di blocchi.",
   "Oggi",
   "Meteo",
-  "Notifiche non lette"
+  "Notifiche non lette",
+  "Tassi di cambio di riferimento",
+  "Caricamento…",
+  "Non disponibile",
+  "Dati non aggiornati",
+  "La luce solare impiega in media circa 8 minuti e 20 secondi per raggiungere la Terra.",
+  "L’anno luce è un’unità di distanza, non di tempo."
  ],
  "pt": [
   "Pausar",
@@ -202,7 +256,13 @@
   "Uma blockchain liga registos numa sequência de blocos.",
   "Hoje",
   "Tempo",
-  "Notificações não lidas"
+  "Notificações não lidas",
+  "Taxas de câmbio de referência",
+  "A carregar…",
+  "Indisponível",
+  "Dados desatualizados",
+  "A luz solar demora, em média, cerca de 8 minutos e 20 segundos a chegar à Terra.",
+  "Um ano-luz é uma unidade de distância, não de tempo."
  ],
  "tr": [
   "Duraklat",
@@ -222,7 +282,13 @@
   "Blok zinciri kayıtları birbirine bağlı bloklarda birleştirir.",
   "Bugün",
   "Hava durumu",
-  "Okunmamış bildirimler"
+  "Okunmamış bildirimler",
+  "Referans döviz kurları",
+  "Yükleniyor…",
+  "Kullanılamıyor",
+  "Güncel olmayan veriler",
+  "Güneş ışığı Dünya’ya ortalama 8 dakika 20 saniyede ulaşır.",
+  "Işık yılı bir zaman değil, uzaklık birimidir."
  ],
  "el": [
   "Παύση",
@@ -242,7 +308,13 @@
   "Ένα blockchain συνδέει εγγραφές σε μια ακολουθία μπλοκ.",
   "Σήμερα",
   "Καιρός",
-  "Μη αναγνωσμένες ειδοποιήσεις"
+  "Μη αναγνωσμένες ειδοποιήσεις",
+  "Ενδεικτικές συναλλαγματικές ισοτιμίες",
+  "Φόρτωση…",
+  "Μη διαθέσιμο",
+  "Παλαιά δεδομένα",
+  "Το ηλιακό φως φτάνει στη Γη σε περίπου 8 λεπτά και 20 δευτερόλεπτα κατά μέσο όρο.",
+  "Το έτος φωτός είναι μονάδα απόστασης, όχι χρόνου."
  ],
  "ar": [
   "إيقاف مؤقت",
@@ -262,7 +334,13 @@
   "تربط سلسلة الكتل السجلات في سلسلة من الكتل.",
   "اليوم",
   "الطقس",
-  "الإشعارات غير المقروءة"
+  "الإشعارات غير المقروءة",
+  "أسعار الصرف المرجعية",
+  "جارٍ التحميل…",
+  "غير متاح",
+  "بيانات قديمة",
+  "يصل ضوء الشمس إلى الأرض في نحو ٨ دقائق و٢٠ ثانية في المتوسط.",
+  "السنة الضوئية وحدة مسافة وليست وحدة زمن."
  ],
  "he": [
   "השהיה",
@@ -282,7 +360,13 @@
   "בלוקצ׳יין מחבר רשומות לרצף של בלוקים.",
   "היום",
   "מזג האוויר",
-  "התראות שלא נקראו"
+  "התראות שלא נקראו",
+  "שערי חליפין לייחוס",
+  "בטעינה…",
+  "לא זמין",
+  "נתונים לא מעודכנים",
+  "אור השמש מגיע לכדור הארץ תוך כ־8 דקות ו־20 שניות בממוצע.",
+  "שנת אור היא יחידת מרחק, לא יחידת זמן."
  ],
  "ka": [
   "შეჩერება",
@@ -302,7 +386,13 @@
   "ბლოკჩეინი ჩანაწერებს ბლოკების მიმდევრობაში აკავშირებს.",
   "დღეს",
   "ამინდი",
-  "წაუკითხავი შეტყობინებები"
+  "წაუკითხავი შეტყობინებები",
+  "საცნობარო გაცვლითი კურსები",
+  "იტვირთება…",
+  "მიუწვდომელია",
+  "მოძველებული მონაცემები",
+  "მზის სინათლე დედამიწამდე საშუალოდ დაახლოებით 8 წუთსა და 20 წამში აღწევს.",
+  "სინათლის წელი მანძილის და არა დროის ერთეულია."
  ],
  "hy": [
   "Դադար",
@@ -322,7 +412,13 @@
   "Բլոկչեյնը գրառումները կապում է բլոկների հաջորդականությամբ։",
   "Այսօր",
   "Եղանակ",
-  "Չկարդացված ծանուցումներ"
+  "Չկարդացված ծանուցումներ",
+  "Տեղեկատվական փոխարժեքներ",
+  "Բեռնվում է…",
+  "Անհասանելի",
+  "Հնացած տվյալներ",
+  "Արեգակի լույսը Երկիր է հասնում միջինը մոտ 8 րոպե 20 վայրկյանում։",
+  "Լուսատարին հեռավորության, ոչ թե ժամանակի միավոր է։"
  ],
  "az": [
   "Fasilə",
@@ -342,7 +438,13 @@
   "Blokçeyn qeydləri bloklar ardıcıllığında birləşdirir.",
   "Bu gün",
   "Hava",
-  "Oxunmamış bildirişlər"
+  "Oxunmamış bildirişlər",
+  "İstinad valyuta məzənnələri",
+  "Yüklənir…",
+  "Mövcud deyil",
+  "Köhnəlmiş məlumatlar",
+  "Günəş işığı Yerə orta hesabla təxminən 8 dəqiqə 20 saniyədə çatır.",
+  "İşıq ili zaman deyil, məsafə vahididir."
  ],
  "kk": [
   "Кідірту",
@@ -362,7 +464,13 @@
   "Блокчейн жазбаларды блоктар тізбегіне біріктіреді.",
   "Бүгін",
   "Ауа райы",
-  "Оқылмаған хабарландырулар"
+  "Оқылмаған хабарландырулар",
+  "Анықтамалық валюта бағамдары",
+  "Жүктелуде…",
+  "Қолжетімсіз",
+  "Ескірген деректер",
+  "Күн сәулесі Жерге орта есеппен шамамен 8 минут 20 секундта жетеді.",
+  "Жарық жылы — уақыт емес, қашықтық бірлігі."
  ],
  "nl": [
   "Pauzeren",
@@ -382,7 +490,13 @@
   "Een blockchain koppelt gegevens in een reeks blokken.",
   "Vandaag",
   "Weer",
-  "Ongelezen meldingen"
+  "Ongelezen meldingen",
+  "Referentiewisselkoersen",
+  "Laden…",
+  "Niet beschikbaar",
+  "Verouderde gegevens",
+  "Zonlicht doet er gemiddeld ongeveer 8 minuten en 20 seconden over om de aarde te bereiken.",
+  "Een lichtjaar is een eenheid van afstand, niet van tijd."
  ],
  "sv": [
   "Pausa",
@@ -402,7 +516,13 @@
   "En blockkedja länkar poster i en följd av block.",
   "I dag",
   "Väder",
-  "Olästa meddelanden"
+  "Olästa meddelanden",
+  "Referensväxelkurser",
+  "Laddar…",
+  "Inte tillgängligt",
+  "Inaktuella data",
+  "Solljus tar i genomsnitt ungefär 8 minuter och 20 sekunder att nå jorden.",
+  "Ett ljusår är en längdenhet, inte en tidsenhet."
  ],
  "nb": [
   "Pause",
@@ -422,7 +542,13 @@
   "En blokkjede kobler poster i en rekke blokker.",
   "I dag",
   "Vær",
-  "Uleste varsler"
+  "Uleste varsler",
+  "Referansevalutakurser",
+  "Laster…",
+  "Ikke tilgjengelig",
+  "Utdaterte data",
+  "Sollyset bruker i gjennomsnitt rundt 8 minutter og 20 sekunder på å nå jorden.",
+  "Et lysår er en avstandsenhet, ikke en tidsenhet."
  ],
  "da": [
   "Pause",
@@ -442,7 +568,13 @@
   "En blockchain forbinder poster i en række blokke.",
   "I dag",
   "Vejr",
-  "Ulæste notifikationer"
+  "Ulæste notifikationer",
+  "Referencevalutakurser",
+  "Indlæser…",
+  "Ikke tilgængelig",
+  "Forældede data",
+  "Sollyset bruger i gennemsnit omkring 8 minutter og 20 sekunder på at nå Jorden.",
+  "Et lysår er en afstandsenhed, ikke en tidsenhed."
  ],
  "fi": [
   "Tauko",
@@ -462,7 +594,13 @@
   "Lohkoketju yhdistää tietueet lohkojen ketjuksi.",
   "Tänään",
   "Sää",
-  "Lukemattomat ilmoitukset"
+  "Lukemattomat ilmoitukset",
+  "Valuuttakurssien viitearvot",
+  "Ladataan…",
+  "Ei saatavilla",
+  "Vanhentuneet tiedot",
+  "Auringon valo saavuttaa Maan keskimäärin noin 8 minuutissa ja 20 sekunnissa.",
+  "Valovuosi on etäisyyden eikä ajan yksikkö."
  ],
  "et": [
   "Paus",
@@ -482,7 +620,13 @@
   "Plokiahel ühendab kirjed plokkide jadaks.",
   "Täna",
   "Ilm",
-  "Lugemata teated"
+  "Lugemata teated",
+  "Võrdluskursid",
+  "Laadimine…",
+  "Pole saadaval",
+  "Vananenud andmed",
+  "Päikesevalgusel kulub Maale jõudmiseks keskmiselt umbes 8 minutit ja 20 sekundit.",
+  "Valgusaasta on kauguse, mitte aja ühik."
  ],
  "lv": [
   "Pauze",
@@ -502,7 +646,13 @@
   "Blokķēde savieno ierakstus bloku virknē.",
   "Šodien",
   "Laikapstākļi",
-  "Nelasīti paziņojumi"
+  "Nelasīti paziņojumi",
+  "Valūtu atsauces kursi",
+  "Ielādē…",
+  "Nav pieejams",
+  "Novecojuši dati",
+  "Saules gaisma sasniedz Zemi vidēji aptuveni 8 minūtēs un 20 sekundēs.",
+  "Gaismas gads ir attāluma, nevis laika mērvienība."
  ],
  "lt": [
   "Pristabdyti",
@@ -522,7 +672,13 @@
   "Blokų grandinė sujungia įrašus į blokų seką.",
   "Šiandien",
   "Orai",
-  "Neskaityti pranešimai"
+  "Neskaityti pranešimai",
+  "Orientaciniai valiutų kursai",
+  "Įkeliama…",
+  "Nepasiekiama",
+  "Pasenę duomenys",
+  "Saulės šviesa Žemę pasiekia vidutiniškai maždaug per 8 minutes ir 20 sekundžių.",
+  "Šviesmetis yra atstumo, o ne laiko matavimo vienetas."
  ],
  "cs": [
   "Pozastavit",
@@ -542,7 +698,13 @@
   "Blockchain spojuje záznamy do posloupnosti bloků.",
   "Dnes",
   "Počasí",
-  "Nepřečtená oznámení"
+  "Nepřečtená oznámení",
+  "Referenční směnné kurzy",
+  "Načítání…",
+  "Nedostupné",
+  "Zastaralé údaje",
+  "Sluneční světlo dosáhne Země v průměru přibližně za 8 minut a 20 sekund.",
+  "Světelný rok je jednotka vzdálenosti, nikoli času."
  ],
  "sk": [
   "Pozastaviť",
@@ -562,7 +724,13 @@
   "Blockchain spája záznamy do postupnosti blokov.",
   "Dnes",
   "Počasie",
-  "Neprečítané oznámenia"
+  "Neprečítané oznámenia",
+  "Referenčné výmenné kurzy",
+  "Načítava sa…",
+  "Nedostupné",
+  "Zastarané údaje",
+  "Slnečné svetlo dorazí na Zem v priemere približne za 8 minút a 20 sekúnd.",
+  "Svetelný rok je jednotka vzdialenosti, nie času."
  ],
  "hu": [
   "Szünet",
@@ -582,7 +750,13 @@
   "A blokklánc blokkok sorozatába kapcsolja az adatokat.",
   "Ma",
   "Időjárás",
-  "Olvasatlan értesítések"
+  "Olvasatlan értesítések",
+  "Referencia-devizaárfolyamok",
+  "Betöltés…",
+  "Nem elérhető",
+  "Elavult adatok",
+  "A napfény átlagosan körülbelül 8 perc 20 másodperc alatt éri el a Földet.",
+  "A fényév a távolság, nem az idő mértékegysége."
  ],
  "bg": [
   "Пауза",
@@ -602,7 +776,13 @@
   "Блокчейнът свързва записи в последователност от блокове.",
   "Днес",
   "Времето",
-  "Непрочетени известия"
+  "Непрочетени известия",
+  "Референтни валутни курсове",
+  "Зарежда се…",
+  "Недостъпно",
+  "Остарели данни",
+  "Слънчевата светлина достига Земята средно за около 8 минути и 20 секунди.",
+  "Светлинната година е единица за разстояние, а не за време."
  ],
  "hr": [
   "Pauza",
@@ -622,7 +802,13 @@
   "Blockchain povezuje zapise u niz blokova.",
   "Danas",
   "Vrijeme",
-  "Nepročitane obavijesti"
+  "Nepročitane obavijesti",
+  "Referentni tečajevi",
+  "Učitavanje…",
+  "Nije dostupno",
+  "Zastarjeli podaci",
+  "Sunčeva svjetlost do Zemlje u prosjeku stiže za oko 8 minuta i 20 sekundi.",
+  "Svjetlosna godina je jedinica udaljenosti, a ne vremena."
  ],
  "sr": [
   "Пауза",
@@ -642,7 +828,13 @@
   "Блокчејн повезује записе у низ блокова.",
   "Данас",
   "Време",
-  "Непрочитана обавештења"
+  "Непрочитана обавештења",
+  "Референтни девизни курсеви",
+  "Учитавање…",
+  "Недоступно",
+  "Застарели подаци",
+  "Сунчева светлост стиже до Земље у просеку за око 8 минута и 20 секунди.",
+  "Светлосна година је јединица удаљености, а не времена."
  ],
  "sl": [
   "Premor",
@@ -662,7 +854,13 @@
   "Veriga blokov povezuje zapise v zaporedje blokov.",
   "Danes",
   "Vreme",
-  "Neprebrana obvestila"
+  "Neprebrana obvestila",
+  "Referenčni devizni tečaji",
+  "Nalaganje…",
+  "Ni na voljo",
+  "Zastareli podatki",
+  "Sončna svetloba doseže Zemljo v povprečju v približno 8 minutah in 20 sekundah.",
+  "Svetlobno leto je enota za razdaljo, ne za čas."
  ],
  "zh": [
   "暂停",
@@ -682,7 +880,13 @@
   "区块链将记录连接成一系列区块。",
   "今天",
   "天气",
-  "未读通知"
+  "未读通知",
+  "参考汇率",
+  "加载中…",
+  "暂不可用",
+  "数据已过时",
+  "太阳光平均约需 8 分 20 秒到达地球。",
+  "光年是距离单位，而非时间单位。"
  ],
  "ja": [
   "一時停止",
@@ -702,7 +906,13 @@
   "ブロックチェーンは記録を連続するブロックとしてつなぎます。",
   "今日",
   "天気",
-  "未読の通知"
+  "未読の通知",
+  "参考為替レート",
+  "読み込み中…",
+  "取得できません",
+  "古いデータ",
+  "太陽の光が地球に届くまで平均約8分20秒かかります。",
+  "光年は時間ではなく距離の単位です。"
  ],
  "ko": [
   "일시 정지",
@@ -722,7 +932,13 @@
   "블록체인은 기록을 일련의 블록으로 연결합니다.",
   "오늘",
   "날씨",
-  "읽지 않은 알림"
+  "읽지 않은 알림",
+  "참고 환율",
+  "불러오는 중…",
+  "사용할 수 없음",
+  "오래된 데이터",
+  "태양빛이 지구에 도달하는 데 평균 약 8분 20초가 걸립니다.",
+  "광년은 시간이 아니라 거리의 단위입니다."
  ],
  "hi": [
   "रोकें",
@@ -742,7 +958,13 @@
   "ब्लॉकचेन रिकॉर्ड को ब्लॉक की एक श्रृंखला में जोड़ता है।",
   "आज",
   "मौसम",
-  "अपठित सूचनाएँ"
+  "अपठित सूचनाएँ",
+  "संदर्भ विनिमय दरें",
+  "लोड हो रहा है…",
+  "उपलब्ध नहीं",
+  "पुराने आँकड़े",
+  "सूर्य का प्रकाश औसतन लगभग 8 मिनट 20 सेकंड में पृथ्वी तक पहुँचता है।",
+  "प्रकाश वर्ष दूरी की इकाई है, समय की नहीं।"
  ],
  "id": [
   "Jeda",
@@ -762,7 +984,13 @@
   "Blockchain menghubungkan catatan dalam rangkaian blok.",
   "Hari ini",
   "Cuaca",
-  "Notifikasi belum dibaca"
+  "Notifikasi belum dibaca",
+  "Kurs valuta referensi",
+  "Memuat…",
+  "Tidak tersedia",
+  "Data kedaluwarsa",
+  "Cahaya dari Matahari rata-rata membutuhkan sekitar 8 menit 20 detik untuk mencapai Bumi.",
+  "Tahun cahaya adalah satuan jarak, bukan waktu."
  ],
  "vi": [
   "Tạm dừng",
@@ -782,7 +1010,13 @@
   "Blockchain liên kết các bản ghi thành chuỗi khối.",
   "Hôm nay",
   "Thời tiết",
-  "Thông báo chưa đọc"
+  "Thông báo chưa đọc",
+  "Tỷ giá tham chiếu",
+  "Đang tải…",
+  "Không có dữ liệu",
+  "Dữ liệu đã cũ",
+  "Ánh sáng Mặt Trời mất trung bình khoảng 8 phút 20 giây để đến Trái Đất.",
+  "Năm ánh sáng là đơn vị đo khoảng cách, không phải thời gian."
  ],
  "th": [
   "หยุดชั่วคราว",
@@ -802,14 +1036,25 @@
   "บล็อกเชนเชื่อมโยงข้อมูลเป็นลำดับของบล็อก",
   "วันนี้",
   "สภาพอากาศ",
-  "การแจ้งเตือนที่ยังไม่ได้อ่าน"
+  "การแจ้งเตือนที่ยังไม่ได้อ่าน",
+  "อัตราแลกเปลี่ยนอ้างอิง",
+  "กำลังโหลด…",
+  "ไม่พร้อมใช้งาน",
+  "ข้อมูลเก่า",
+  "แสงอาทิตย์เดินทางมาถึงโลกโดยเฉลี่ยประมาณ 8 นาที 20 วินาที",
+  "ปีแสงเป็นหน่วยวัดระยะทาง ไม่ใช่เวลา"
  ]
 };
   const official=["en","ru","uk","pl","sr","sl","el","tr","az","ar","he","kk","de","fr","es","it","pt","ro","nl","cs","sk","bg","hr","sv","nb","da","fi","et","hu","hi","hy","id","ja","ka","lt","lv","zh","ko","vi","th"];
   const aliases={ua:'uk',no:'nb'};
   const language=()=>{let raw=String(w.SLGlobalLanguage?.get?.()||w.SunlightLanguage?.get?.()||d.documentElement.lang||navigator.language||'en').toLowerCase().split('-')[0];return aliases[raw]||raw;};const locale=()=>words[language()]||words.en;
-  const facts=Array.from({length:12},(_,i)=>i+3); // 3..14 curated items; 15=date, 16=weather, 17=unread count.
-  let host=null,root=null,track=null,viewport=null,active=false,manual=false,inView=false,hover=false,focus=false,bag=[],queue=[],lastPicked=null,lastWeatherAttempt=0,lastUnreadCycle=-100,cycle=0,backupTimer=0,animationId=0;
+  const facts=[...Array.from({length:12},(_,i)=>i+3),22,23]; // 15=date, 16=weather, 17=unread, 18=FX; 22–23 are astrophysics.
+  const baseCategories={3:'wisdom',4:'finance',5:'language',6:'driving',7:'animals',8:'health',9:'culinary',10:'math',11:'wisdom',12:'astronomy',13:'etiquette',14:'crypto',15:'date',16:'weather',17:'notice',18:'finance',22:'astronomy',23:'astronomy'};
+  const extraRows=()=>{const pool=w.SLKnowledgeExtraFacts;return Array.isArray(pool?.[language()])?pool[language()]:Array.isArray(pool?.en)?pool.en:[];};
+  const extraAt=id=>{if(typeof id!=='string'||!id.startsWith('extra:'))return null;const i=Number(id.slice(6));if(!Number.isInteger(i)||i<0||i>2000)return null;const row=extraRows()[i]||w.SLKnowledgeExtraFacts?.en?.[i];return row&&typeof row.text==='string'&&row.text.trim()?row:null;};
+  const allFacts=()=>facts.concat(extraRows().slice(0,2001).flatMap((row,i)=>row&&typeof row.text==='string'&&row.text.trim()?['extra:'+i]:[]));
+  function category(id){const c=String(extraAt(id)?.category||baseCategories[id]||'general').toLowerCase();return ({astrophysics:'astronomy',space:'astronomy',mathematics:'math',cars:'driving',automotive:'driving',nutrition:'health',inspiration:'wisdom',motivation:'wisdom',currency:'finance',fx:'finance',blockchain:'crypto'})[c]||c;}
+  let host=null,root=null,track=null,viewport=null,active=false,manual=false,inView=false,bag=[],queue=[],lastPicked=null,lastWeatherAttempt=0,lastFxAttempt=0,weatherStatus='idle',fxStatus='idle',lastUnreadCycle=0,cycle=0,backupTimer=0,animationId=0;
   const motion=w.matchMedia?.('(prefers-reduced-motion: reduce)')||{matches:false};
   const random=arr=>arr[Math.floor(Math.random()*arr.length)];
   const noticeVisible=e=>!!(e&&!e.hidden&&!e.inert&&!e.disabled&&!e.closest?.('[hidden],[inert]')&&(!e.getClientRects||e.getClientRects().length));
@@ -822,20 +1067,51 @@
     return /^(?:[1-9]\d{0,4})\+?$/.test(raw)?{number:raw,button}:null;
   }
   function weather(){try{const v=w.slWeatherTickerSnapshot?.();const temp=v?.temperature??v?.temp,at=v?.observedAt??v?.at;if(!v||typeof v.city!=='string'||!v.city.trim()||!Number.isFinite(temp)||Math.abs(temp)>100||!Number.isFinite(at)||Date.now()-at>1800000||Date.now()-at< -60000)return null;return {...v,temp};}catch{return null;}}
-  function requestWeather(){if(!inView||d.hidden||Date.now()-lastWeatherAttempt<300000)return;lastWeatherAttempt=Date.now();try{Promise.resolve(w.slWeatherTickerRefresh?.()).catch(()=>{});}catch{}}
+  const currencyOrder=['EUR','GBP','CHF','UAH','PLN','MDL'];
+  function fx(){
+    try {
+      const v=w.slKnowledgeFxSnapshot?.(),rawAt=v?.updatedAt;
+      if(!v||v.base!=='USD'||!v.rates||!Number.isFinite(rawAt))return null;
+      const at=rawAt<1e12?rawAt*1000:rawAt;
+      if(at<=0||at>Date.now()+60000)return null;
+      const values=currencyOrder.flatMap(code=>Number.isFinite(v.rates[code])&&v.rates[code]>0?[[code,v.rates[code]]]:[]);
+      if(!values.length)return null;
+      return {values,at,stale:!!v.stale||Date.now()-at>3*86400000,source:v.source==='ExchangeRate-API'?'ExchangeRate-API':''};
+    }catch{return null;}
+  }
+  function providerDone(kind){
+    if(kind===16)weatherStatus=weather()?'ready':'unavailable';else fxStatus=fx()?'ready':'unavailable';
+    // No mutation while a strip is translating; the next exact item boundary updates it.
+    if(host?.isConnected&&!active&&inView&&!d.hidden)sync();
+  }
+  function requestWeather(){
+    if(!inView||d.hidden||weather()||weatherStatus==='loading'||typeof w.slWeatherTickerRefresh!=='function'||Date.now()-lastWeatherAttempt<300000)return;
+    lastWeatherAttempt=Date.now();weatherStatus='loading';
+    try{Promise.resolve(w.slWeatherTickerRefresh()).then(()=>providerDone(16),()=>providerDone(16));}catch{Promise.resolve().then(()=>providerDone(16));}
+  }
+  function requestFx(){
+    const v=fx();
+    if(!inView||d.hidden||v&&!v.stale||fxStatus==='loading'||typeof w.slKnowledgeFxRefresh!=='function'||Date.now()-lastFxAttempt<900000)return;
+    lastFxAttempt=Date.now();fxStatus='loading';
+    try{Promise.resolve(w.slKnowledgeFxRefresh()).then(()=>providerDone(18),()=>providerDone(18));}catch{Promise.resolve().then(()=>providerDone(18));}
+  }
+  function pending(t,kind){return t[(kind===16?weatherStatus:fxStatus)==='loading'?19:20];}
+  function shuffle(items){
+    const result=items.slice();for(let i=result.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[result[i],result[j]]=[result[j],result[i]];}
+    return result;
+  }
 
   function choose(initial=false){
     cycle++;
     if(!initial&&unread()&&cycle-lastUnreadCycle>=5&&lastPicked!==17){lastUnreadCycle=cycle;lastPicked=17;return 17;}
     if(!bag.length){
-      bag=[...facts,15,16];
-      for(let i=bag.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[bag[i],bag[j]]=[bag[j],bag[i]];}
+      bag=shuffle([...allFacts(),15,16,18]);
       if(bag[0]===lastPicked&&bag.length>1)[bag[0],bag[1]]=[bag[1],bag[0]];
     }
-    if(initial){let n=random(facts.filter(k=>k!==lastPicked));bag.splice(bag.indexOf(n),1);lastPicked=n;return n;}
-    let next=bag.shift();
-    if(next===16&&!weather())requestWeather();
-    if(next===lastPicked&&bag.length){bag.push(next);next=bag.shift();}
+    if(initial){const available=allFacts(),eligible=bag.filter(k=>available.includes(k)&&k!==lastPicked&&category(k)!==category(lastPicked));let n=random(eligible.length?eligible:available.filter(k=>k!==lastPicked&&category(k)!==category(lastPicked)));if(n===undefined)n=random(available.filter(k=>k!==lastPicked));const i=bag.indexOf(n);if(i>=0)bag.splice(i,1);lastPicked=n;return n;}
+    let pick=bag.findIndex(k=>k!==lastPicked&&category(k)!==category(lastPicked));if(pick<0)pick=bag.findIndex(k=>k!==lastPicked);if(pick<0)pick=0;
+    let next=bag.splice(pick,1)[0];
+    if(next===16&&!weather())requestWeather();if(next===18)requestFx();
     lastPicked=next;return next;
   }
   function dateText(t){
@@ -855,11 +1131,20 @@
     if(item.kind===15){node.textContent=dateText(t);return;}
     if(item.kind===16){
       const v=weather();
-      if(!v){node.textContent=queue.some(other=>other!==item&&other.kind===15)?t[11]:dateText(t);return;}
+      if(!v){node.textContent='🌤️ '+t[16]+': '+pending(t,16);return;}
       const code=v.weatherCode??v.code,icon=!Number.isFinite(code)?'🌤️':code===0?(v.isDay===false?'🌙':'☀️'):code<=3?'⛅':code<=48?'🌫️':code<=67?'🌧️':code<=77?'❄️':code<=86?'🌦️':'⛈️';
       node.textContent=icon+' '+t[16]+': ≈ '+v.city.slice(0,70)+' · '+Math.round(v.temp)+' °C · Open-Meteo / ipwho.is';
       node.title='Open-Meteo · ipwho.is';return;
     }
+    if(item.kind===18){
+      const v=fx();
+      if(!v){node.textContent='💱 '+t[18]+': '+pending(t,18);return;}
+      let date,fmt;try{date=new Intl.DateTimeFormat(language(),{day:'numeric',month:'short',year:'numeric'}).format(new Date(v.at));fmt=new Intl.NumberFormat(language(),{maximumSignificantDigits:5});}catch{date=new Intl.DateTimeFormat('en',{dateStyle:'medium'}).format(new Date(v.at));fmt=new Intl.NumberFormat('en',{maximumSignificantDigits:5});}
+      const text=v.values.map(([code,value])=>fmt.format(value)+' '+code).join(' · ');
+      node.textContent='💱 '+t[18]+': 1 USD = '+text+' · '+date+(v.stale?' · '+t[21]:'')+(v.source?' · '+v.source:'');
+      if(v.source)node.title=v.source;return;
+    }
+    if(typeof item.kind==='string'){const row=extraAt(item.kind);if(row){node.textContent=row.text;return;}item.kind=choose(true);return updateItem(item);}
     node.textContent=t[item.kind]||words.en[item.kind];
   }
   function addItem(kind){
@@ -870,8 +1155,8 @@
     node.addEventListener('click',open);node.addEventListener('keydown',e=>{if(item.kind===17&&(e.key==='Enter'||e.key===' ')){e.preventDefault();e.stopPropagation();open();}});
     queue.push(item);track.append(node);return item;
   }
-  const blocked=()=>manual||hover||focus||motion.matches||d.hidden||!inView;
-  const showStatic=()=>manual||hover||focus||motion.matches;
+  const blocked=()=>manual||motion.matches||d.hidden||!inView;
+  const showStatic=()=>manual||motion.matches;
   const itemWidth=item=>Math.max(1,item?.node.getBoundingClientRect().width||1);
   function fill(){
     // Geometry is measured only on a phrase boundary/resize, never per frame.
@@ -895,9 +1180,10 @@
     stop(false);const old=queue.shift();old?.node.remove();fill();run();
   }
   function run(){
-    stop();if(!host?.isConnected||blocked())return;
-    queue.filter(item=>item.kind>=15).forEach(updateItem);
-    if(queue.some(item=>item.kind===16)&&!weather())requestWeather();
+    stop();if(!host?.isConnected)return;
+    if(inView&&!d.hidden){if(queue.some(item=>item.kind===16))requestWeather();if(queue.some(item=>item.kind===18))requestFx();}
+    queue.filter(item=>[15,16,17,18].includes(item.kind)).forEach(updateItem);
+    if(blocked())return;
     fill();
     const distance=itemWidth(queue[0]);
     const speed=Math.max(20,Math.min(50,(viewport.clientWidth||375)*0.043));
@@ -910,13 +1196,26 @@
     // fallback keeps a browser that suppresses the event from stalling.
     backupTimer=setTimeout(()=>advance(token),seconds*1000+350);
   }
+  let renderedLanguage='',renderedDirection='';
   function sync(){
+    renderedLanguage=language();renderedDirection=d.documentElement.dir||'';
     const t=locale();host.setAttribute('aria-label',t[2]+' · '+t[0]+' / '+t[1]);
     host.title=t[2];queue.forEach(updateItem);run();
   }
+  function syncLanguage(){if(renderedLanguage!==language()||renderedDirection!==(d.documentElement.dir||''))sync();}
+  let fittedWidth=0;
+  function fitWidth(){
+    const width=Math.floor(d.documentElement.clientWidth||w.innerWidth||0);
+    if(!host||width<1)return;
+    const rect=host.getBoundingClientRect();
+    if(fittedWidth===width&&Math.abs(rect.left||0)<.5)return;
+    fittedWidth=width;host.style.width=width+'px';host.style.marginLeft='0px';host.style.marginRight='0px';host.style.left='0px';
+    const before=host.getBoundingClientRect();if(Number.isFinite(before.left))host.style.marginLeft=(-before.left)+'px';
+    const after=host.getBoundingClientRect();if(Number.isFinite(after.left)&&Math.abs(after.left)>.5)host.style.left=(-after.left)+'px';
+  }
   function mount(){
     if(host?.isConnected||!d.body)return;
-    host=d.createElement('aside');host.id=id;host.style.cssText='display:block;box-sizing:border-box;width:100%;max-width:100%;min-width:0;margin:9px 0 0;flex:0 0 100%;clear:both;';host.setAttribute('role','region');host.tabIndex=0;
+    host=d.createElement('aside');host.id=id;host.style.cssText='display:block;box-sizing:border-box;width:100%;max-width:none;min-width:0;margin:9px 0 0;position:relative;align-self:flex-start;justify-self:start;flex:0 0 auto;clear:both;';host.setAttribute('role','region');host.tabIndex=0;
     root=host.attachShadow({mode:'open'});
     const style=d.createElement('style');style.textContent=`
       :host{display:block;min-width:0;max-width:100%;direction:ltr;color:#ffdf96;font:650 clamp(12px,1.35vw,14px)/1.35 system-ui,sans-serif;letter-spacing:.035em;outline:none}
@@ -940,31 +1239,50 @@
     viewport=d.createElement('div');viewport.className='viewport';
     track=d.createElement('div');track.className='track';track.setAttribute('aria-live','off');
     viewport.append(track);bar.append(viewport);root.append(bar);
-    const footers=Array.from(d.querySelectorAll('footer')).filter(e=>!e.closest('dialog,[hidden]'));
-    const footer=footers.at(-1),main=d.querySelector('main');
-    if(footer)footer.after(host);else if(main)main.append(host);else d.body.append(host);
-    // Initial buffer contains several different phrases with no visual gap.
+    // The document's bottom, not a narrow centered card or footer. Use clientWidth
+    // (excludes classic scrollbars) and measured offset for a safe viewport breakout.
+    d.body.append(host);fitWidth();
+    // Exact first three on every entry/reload, then a fresh shuffled learning pool.
+    bag=shuffle(allFacts());addItem(15);addItem(16);addItem(18);lastPicked=18;
     fill();sync();
     track.addEventListener('animationend',e=>{if(e.target===track&&e.animationName==='slNewsFlow')advance(animationId);});
-    // No visible pause controls. Hover/focus exposes all queued text; touch users
-    // can tap a non-notification phrase to hold/release the stream.
-    host.addEventListener('pointerenter',e=>{if(e.pointerType!=='touch'){hover=true;stop(true);}});
-    host.addEventListener('pointerleave',()=>{hover=false;run();});
-    host.addEventListener('focusin',()=>{focus=true;stop(true);});
-    host.addEventListener('focusout',e=>{if(e.relatedTarget&&(e.relatedTarget===host||root.contains(e.relatedTarget)))return;focus=false;run();});
+    // No pointer- or focus-driven pauses. The stream keeps moving while a
+    // mouse hovers or a touch scrolls. Keyboard Space/Enter on the ticker
+    // is the deliberate pause/resume action; reduced motion stays static.
     host.addEventListener('keydown',e=>{if(e.target===host&&(e.key===' '||e.key==='Enter')){e.preventDefault();manual=!manual;run();}});
-    host.addEventListener('click',e=>{if(e.pointerType==='touch'&&!e.composedPath().some(node=>node.classList?.contains('sl-notice'))){manual=!manual;run();}});
-    // Observe only visible header badge controls, not notification content.
-    for(const badge of [d.getElementById('header-project-unread'),d.getElementById('header-project-notices'),d.getElementById('sl-holiday-notice-button'),d.getElementById('lp-shared-notice')])if(badge&&typeof MutationObserver!=='undefined')new MutationObserver(()=>{if(!unread()||!active){queue.filter(item=>item.kind===17).forEach(updateItem);if(active)run();}}).observe(badge,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:['hidden','inert','disabled']});
-    if('IntersectionObserver'in w){const io=new IntersectionObserver(entries=>{inView=entries.some(e=>e.isIntersecting);if(inView)run();else stop();},{threshold:0.05});io.observe(host);}else{inView=true;run();}
-    d.addEventListener('visibilitychange',()=>{if(d.hidden)stop();else run();});
+    // Observe only visible header badge controls. Don't restart on routine
+    // badge DOM updates unless an existing displayed unread item must be removed.
+    for(const badge of [d.getElementById('header-project-unread'),d.getElementById('header-project-notices'),d.getElementById('sl-holiday-notice-button'),d.getElementById('lp-shared-notice')])if(badge&&typeof MutationObserver!=='undefined')new MutationObserver(()=>{
+      const notices=queue.filter(item=>item.kind===17);if(!notices.length)return;
+      if(!unread()||!active){notices.forEach(updateItem);if(active)run();}
+    }).observe(badge,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:['hidden','inert','disabled']});
+    function setVisible(visible){
+      if(inView===visible)return;
+      inView=visible;if(inView)run();else stop();
+    }
+    function checkVisible(){
+      if(d.hidden||!host?.isConnected){setVisible(false);return;}
+      const r=host.getBoundingClientRect(),height=w.innerHeight||d.documentElement.clientHeight;
+      if(Number.isFinite(r.top)&&Number.isFinite(r.bottom)&&height>0)setVisible(r.width>0&&r.height>0&&r.bottom>0&&r.top<height);
+    }
+    let visTimer=0;
+    const checkSoon=()=>{if(visTimer)return;visTimer=setTimeout(()=>{visTimer=0;checkVisible();},80);};
+    if('IntersectionObserver'in w){
+      try{const io=new IntersectionObserver(entries=>setVisible(entries.some(e=>e.isIntersecting)),{threshold:0});io.observe(host);}catch{checkVisible();}
+    }else{checkVisible();}
+    // Initial geometry check and passive scroll fallback cover delayed observers,
+    // nested layouts and browser visibility edge cases without resetting a moving stream.
+    checkVisible();setTimeout(checkSoon,100);
+    w.addEventListener('scroll',checkSoon,{passive:true,capture:true});
+    d.addEventListener('visibilitychange',()=>{if(d.hidden)stop();else {checkVisible();if(inView&&!active)run();}});
     motion.addEventListener?.('change',sync);
-    let resizeTimer;w.addEventListener('resize',()=>{clearTimeout(resizeTimer);resizeTimer=setTimeout(()=>{if(active)run();},180);},{passive:true});
-    if(typeof MutationObserver!=='undefined')new MutationObserver(sync).observe(d.documentElement,{attributes:true,attributeFilter:['lang','dir']});
-    d.addEventListener('change',e=>{if(e.target?.matches?.('select[aria-label="Language"],select#lang,select#language,select#home-language,select#course-lang'))setTimeout(sync,0);},true);
-    w.addEventListener('storage',e=>{if(e.key==='sl-global-interface-language-v1')sync();});
-    w.addEventListener('pagehide',stop);w.addEventListener('pageshow',run);
+    let resizeTimer,lastWidth=viewport.clientWidth;
+    w.addEventListener('resize',()=>{clearTimeout(resizeTimer);resizeTimer=setTimeout(()=>{fitWidth();checkVisible();const width=viewport.clientWidth;if(Math.abs(width-lastWidth)>1){lastWidth=width;if(active)run();}},180);},{passive:true});
+    if(typeof MutationObserver!=='undefined')new MutationObserver(syncLanguage).observe(d.documentElement,{attributes:true,attributeFilter:['lang','dir']});
+    d.addEventListener('change',e=>{if(e.target?.matches?.('select[aria-label="Language"],select#lang,select#language,select#home-language,select#course-lang'))setTimeout(syncLanguage,0);},true);
+    w.addEventListener('storage',e=>{if(e.key==='sl-global-interface-language-v1')syncLanguage();});
+    w.addEventListener('pagehide',()=>stop());w.addEventListener('pageshow',()=>{fitWidth();checkVisible();if(inView&&!active)run();});
   }
-  w.SLKnowledgeTicker={version:3,locales:official.length,mount};
+  w.SLKnowledgeTicker={version:4,locales:official.length,mount};
   if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',mount,{once:true});else mount();
 })();
