@@ -145,5 +145,10 @@ if(!selectors)return;const e=document.createElement('script');e.src=new URL('lan
 /* Refresh controls: audited route adapters and guarded active sessions. */
 (()=>{'use strict';const s=document.currentScript;if(!s||document.querySelector('script[src*="project-refresh-state.js"]'))return;const e=document.createElement('script');e.src=new URL('project-refresh-state.js?v=c6ab622',s.src).href;e.defer=true;document.head.append(e)})();
 
-/* Bottom-of-page learning ticker; no overlay and no eager weather lookup. */
-(()=>{'use strict';const base=document.currentScript;if(!base)return;function addTicker(){if(window.SLKnowledgeTicker||document.querySelector('script[src*="project-knowledge-ticker.js"]'))return;const e=document.createElement('script');e.src=new URL('project-knowledge-ticker.js?v=3e8da79',base.src).href;e.defer=true;document.head.append(e)}function ready(){if(!window.slWeatherTickerSnapshot){const e=document.createElement('script');e.src=new URL('weather-widget.js?v=866d92a',base.src).href;e.defer=true;e.dataset.tickerOnly='1';e.addEventListener('load',addTicker,{once:true});e.addEventListener('error',addTicker,{once:true});document.head.append(e)}else addTicker()}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',ready,{once:true});else ready()})();
+/* Bottom learning stream: providers are lazy and loaded before the ticker. */
+(()=>{'use strict';const base=document.currentScript;if(!base)return;
+function inject(path,options={}){return new Promise(resolve=>{const e=document.createElement('script');e.src=new URL(path,base.src).href;e.defer=true;for(const[k,v]of Object.entries(options))e.dataset[k]=v;e.addEventListener('load',resolve,{once:true});e.addEventListener('error',resolve,{once:true});document.head.append(e)})}
+function addTicker(){if(window.SLKnowledgeTicker||document.querySelector('script[src*="project-knowledge-ticker.js"]'))return;inject('project-knowledge-ticker.js?v=219ae7e')}
+function ready(){const deps=[];if(!window.slWeatherTickerSnapshot)deps.push(inject('weather-widget.js?v=866d92a',{tickerOnly:'1'}));if(!window.slKnowledgeFxSnapshot)deps.push(inject('knowledge-fx.js?v=619d8fa'));Promise.all(deps).then(addTicker)}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',ready,{once:true});else ready()
+})();
