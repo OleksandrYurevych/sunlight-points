@@ -16,6 +16,52 @@
   };
   const visible=e=>!!(e&&!e.closest('[hidden],.hidden,[inert]')&&e.getClientRects().length&&getComputedStyle(e).visibility!=='hidden');
   const allowlistedSelector=()=> (safeNavigation[app]||[]).find(([panel,control])=>visible(d.querySelector(panel))&&d.querySelector(control))?.[1]||null;
+  // Languages uses an in-memory menu, but the course/lesson entrance is explicit and its progress is stored by the application. 
+  const languageTrail={direction:null,course:null,lesson:null};
+  const languageCourses=new Set(['starter','foundation','A1','A2','B1','B2']);
+  function languageDirection(){
+    const source=d.getElementById('source'),target=d.getElementById('target');
+    if(source&&target)return [source.value,target.value].join('>');
+    return languageTrail.direction;
+  }
+  if(app==='sunlight-languages')d.addEventListener('click',e=>{
+    const b=e.target.closest?.('button');if(!b||b.disabled)return;
+    if(b.id==='start'){languageTrail.direction=languageDirection();languageTrail.course=null;languageTrail.lesson=null;}
+    else if(b.dataset.course&&languageCourses.has(b.dataset.course)){languageTrail.course=b.dataset.course;languageTrail.lesson=null;}
+    else if(b.dataset.courseLesson&&Number.isInteger(+b.dataset.courseLesson)){languageTrail.lesson=+b.dataset.courseLesson;}
+  },true);
+  function languageSnapshot(){
+    if(app!=='sunlight-languages')return null;
+    const direction=languageDirection();
+    if(!direction||!/^[-a-zA-Z]{2,12}>[-a-zA-Z]{2,12}$/.test(direction))return null;
+    if(visible(d.getElementById('source')))return {direction,page:'start'};
+    if(d.querySelector('.course-grid'))return {direction,page:'catalog'};
+    if(languageCourses.has(languageTrail.course)&&d.querySelector('[data-course-lesson]'))return {direction,page:'course',course:languageTrail.course};
+    if(languageCourses.has(languageTrail.course)&&Number.isInteger(languageTrail.lesson)&&languageTrail.lesson>=0&&visible(d.getElementById('play'))&&d.querySelector('.wordrow'))return {direction,page:'reading',course:languageTrail.course,lesson:languageTrail.lesson};
+    return null;
+  }
+  function restoreLanguage(l,done){
+    if(!l||app!=='sunlight-languages'||l.page==='start'){done();return;}
+    if(!['catalog','course','reading'].includes(l.page)||(l.page!=='catalog'&&!languageCourses.has(l.course))){done();return;}
+    // Wait for initial language/account hydration and only enter the same language direction.
+    let attempts=0;
+    function enter(){
+      const source=d.getElementById('source'),target=d.getElementById('target'),start=d.getElementById('start');
+      if(!source||!target||!start){if(++attempts<10)setTimeout(enter,250);else done();return;}
+      if([source.value,target.value].join('>')!==l.direction){if(++attempts<10)setTimeout(enter,250);else done();return;}
+      start.click();
+      if(l.page==='catalog'){done();return;}
+      const course=d.querySelector('[data-course="'+l.course+'"]');
+      if(!course||course.disabled){done();return;}
+      course.click();
+      if(l.page==='reading'&&Number.isInteger(l.lesson)&&l.lesson>=0&&l.lesson<20000){
+        const lesson=d.querySelector('[data-course-lesson="'+l.lesson+'"]');
+        if(lesson&&!lesson.disabled)lesson.click();
+      }
+      done();
+    }
+    setTimeout(enter,600);
+  }
   const detailRoot=()=> app==='sunlight-elegance-etiquette'?d.querySelector('#etiquette-modules'):app==='light-of-the-sun'&&location.pathname.endsWith('/education.html')?d.querySelector('main'):null;
   const details=()=>Array.from(detailRoot()?.querySelectorAll('details')||[]).filter(e=>!e.closest('dialog'));
   // Record only UI position. Never capture passwords, forms, balances, answers, tokens or account details.
@@ -27,7 +73,7 @@
     if([...dirty].some(t=>t.isConnected&&visible(t)&&(t.type==='checkbox'||t.type==='radio'?t.checked!==t.defaultChecked:t.value!==t.defaultValue&&t.value!=='')))return true;
     // These applications currently keep the exact exercise/question/game session in JS memory.
     if(app==='sunlight-driving'&&visible(d.getElementById('lesson')))return true;
-    if(app==='sunlight-languages'&&visible(d.getElementById('back')))return true;
+    if(app==='sunlight-languages'&&visible(d.getElementById('back'))&&!languageSnapshot())return true;
     if(app==='charity-for-animals'&&visible(d.getElementById('animalQuiz')))return true;
     if(app==='sun-pixel'&&d.querySelector('canvas')&&visible(d.querySelector('canvas')))return true;
     if(app==='sunlight-points'&&visible(d.getElementById('back')))return true;
@@ -41,7 +87,7 @@
   function refresh(){
     if(blocked()){warn();return false;}
     try{
-      const list=details(),nav=allowlistedSelector(),state={at:Date.now(),hash:location.hash,x:w.scrollX,y:w.scrollY,nav,detailCount:list.length,open:list.flatMap((e,i)=>e.open?[i]:[])};
+      const list=details(),nav=allowlistedSelector(),state={at:Date.now(),hash:location.hash,x:w.scrollX,y:w.scrollY,nav,language:languageSnapshot(),detailCount:list.length,open:list.flatMap((e,i)=>e.open?[i]:[])};
       // Storage unavailable: native route/scroll may not restore; do not discard a known in-memory view.
       sessionStorage.setItem(key,JSON.stringify(state));
     }catch(e){warn();return false;}
@@ -55,7 +101,7 @@
       // Only explicit, audited read-only navigation handlers. Never click an answer, order, purchase or completion button.
       d.querySelector(s.nav)?.click();
     }
-    const list=details();
+    const finish=()=>{const list=details();
     if(list.length===s.detailCount&&Array.isArray(s.open)){
       const indexes=new Set(s.open.filter(Number.isInteger));
       list.forEach((e,i)=>{if(e.open!==indexes.has(i))e.open=indexes.has(i);});
@@ -63,7 +109,8 @@
     if(Number.isFinite(s.x)&&Number.isFinite(s.y)){
       const position=()=>w.scrollTo({left:s.x,top:s.y,behavior:'instant'});
       requestAnimationFrame(position);setTimeout(position,180);
-    }
+    }};
+    if(s.language)restoreLanguage(s.language,finish);else finish();
   }
   function mount(){
     if(!d.body||d.getElementById(id))return;
@@ -79,7 +126,7 @@
     d.addEventListener('change',()=>setTimeout(sync,0));b.addEventListener('click',refresh);
     parent.append(b);
   }
-  w.SLProjectRefresh={refresh,mount,version:1};
+  w.SLProjectRefresh={refresh,mount,version:2};
   const boot=()=>{mount();restore();setTimeout(mount,500);};
   if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',boot,{once:true});else boot();
 })();
