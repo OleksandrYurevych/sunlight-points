@@ -1,4 +1,4 @@
-/* Localized knowledge ticker facts; stable sequence; additional alloys, metal markets, and gemstones. */
+/* Localized knowledge ticker facts; stable sequence; additional diamond science and practical carat examples. */
 window.SLKnowledgeExtraFacts={
   "en": [
     {
@@ -484,6 +484,50 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "crypto",
       "text": "XPTUSD and XPDUSD are examples of platinum and palladium traditional-market products on Bybit TradFi, not necessarily crypto tokens."
+    },
+    {
+      "category": "jewelry",
+      "text": "A gemstone weighing 20 g has a mass of 100 ct, regardless of its mineral type."
+    },
+    {
+      "category": "jewelry",
+      "text": "18K gold means 18/24 gold by mass (75%); an 18 ct gemstone instead weighs 3.6 g."
+    },
+    {
+      "category": "jewelry",
+      "text": "Natural diamonds form through geological processes deep in the Earth; laboratory-grown diamonds form through technology."
+    },
+    {
+      "category": "jewelry",
+      "text": "HPHT stands for high-pressure, high-temperature growth; CVD stands for chemical vapor deposition, two lab-grown diamond methods."
+    },
+    {
+      "category": "jewelry",
+      "text": "Natural and laboratory-grown diamonds share crystalline carbon and essentially the same chemical and physical characteristics."
+    },
+    {
+      "category": "jewelry",
+      "text": "Cubic zirconia and moissanite can resemble diamonds, but have different chemical compositions and properties."
+    },
+    {
+      "category": "jewelry",
+      "text": "Diamond shape describes the outline; cut quality concerns how proportions, facets and polish affect light performance."
+    },
+    {
+      "category": "jewelry",
+      "text": "Carat weight is mass, not diameter; two diamonds of the same carat weight can look different in size."
+    },
+    {
+      "category": "jewelry",
+      "text": "Diamond clarity considers inclusions inside the stone and blemishes on the surface."
+    },
+    {
+      "category": "jewelry",
+      "text": "Natural and laboratory-grown diamonds cannot reliably be distinguished with the naked eye; specialized gemological testing helps identify origin and treatments."
+    },
+    {
+      "category": "jewelry",
+      "text": "Comparable diamond appearance does not guarantee equal prices or resale value; origin, quality and market demand can affect them."
     }
   ],
   "uk": [
@@ -970,6 +1014,50 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "crypto",
       "text": "XPTUSD і XPDUSD — приклади продуктів традиційного ринку платини й паладію на Bybit TradFi, не обов’язково криптотокени."
+    },
+    {
+      "category": "jewelry",
+      "text": "Коштовний камінь масою 20 г має масу 100 ct незалежно від виду мінералу."
+    },
+    {
+      "category": "jewelry",
+      "text": "Золото 18K означає 18/24 золота за масою (75%); камінь 18 ct натомість важить 3,6 г."
+    },
+    {
+      "category": "jewelry",
+      "text": "Природні алмази утворюються внаслідок геологічних процесів у глибинах Землі; лабораторні — за допомогою технологій."
+    },
+    {
+      "category": "jewelry",
+      "text": "HPHT означає вирощування за високого тиску й температури, CVD — хімічне осадження з газової фази; це два методи вирощування алмазів."
+    },
+    {
+      "category": "jewelry",
+      "text": "Природні й лабораторні алмази мають кристалічний вуглець і по суті однакові хімічні та фізичні властивості."
+    },
+    {
+      "category": "jewelry",
+      "text": "Фіаніт і муасаніт можуть нагадувати алмази, але мають інший хімічний склад та властивості."
+    },
+    {
+      "category": "jewelry",
+      "text": "Форма алмазу описує його контур; якість огранювання — вплив пропорцій, граней і полірування на проходження світла."
+    },
+    {
+      "category": "jewelry",
+      "text": "Каратова маса — це маса, а не діаметр; два алмази однакової маси можуть виглядати різними за розміром."
+    },
+    {
+      "category": "jewelry",
+      "text": "Чистота алмазу враховує включення всередині каменю та дефекти на поверхні."
+    },
+    {
+      "category": "jewelry",
+      "text": "Природні й лабораторні алмази неможливо надійно відрізнити неозброєним оком; спеціальне гемологічне дослідження допомагає визначити походження й обробку."
+    },
+    {
+      "category": "jewelry",
+      "text": "Схожий вигляд алмазів не гарантує однакової ціни або вартості перепродажу; на них впливають походження, якість і попит."
     }
   ],
   "ru": [
@@ -1456,6 +1544,50 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "crypto",
       "text": "XPTUSD и XPDUSD — примеры продуктов традиционного рынка платины и палладия на Bybit TradFi, не обязательно криптотокены."
+    },
+    {
+      "category": "jewelry",
+      "text": "Камень массой 20 г имеет массу 100 ct независимо от вида минерала."
+    },
+    {
+      "category": "jewelry",
+      "text": "Золото 18K означает 18/24 золота по массе (75%); камень 18 ct, напротив, весит 3,6 г."
+    },
+    {
+      "category": "jewelry",
+      "text": "Природные алмазы образуются в результате геологических процессов в глубинах Земли; лабораторные — с помощью технологий."
+    },
+    {
+      "category": "jewelry",
+      "text": "HPHT означает выращивание при высоком давлении и температуре, CVD — химическое осаждение из газовой фазы; это два метода выращивания алмазов."
+    },
+    {
+      "category": "jewelry",
+      "text": "Природные и лабораторные алмазы состоят из кристаллического углерода и имеют практически одинаковые химические и физические свойства."
+    },
+    {
+      "category": "jewelry",
+      "text": "Фианит и муассанит могут напоминать алмазы, но имеют другой химический состав и свойства."
+    },
+    {
+      "category": "jewelry",
+      "text": "Форма алмаза описывает его контур; качество огранки — влияние пропорций, граней и полировки на взаимодействие со светом."
+    },
+    {
+      "category": "jewelry",
+      "text": "Каратная масса — это масса, а не диаметр; два алмаза одинаковой массы могут выглядеть разными по размеру."
+    },
+    {
+      "category": "jewelry",
+      "text": "Чистота алмаза учитывает включения внутри камня и дефекты на поверхности."
+    },
+    {
+      "category": "jewelry",
+      "text": "Природные и лабораторные алмазы нельзя надёжно различить невооружённым глазом; специальное геммологическое исследование помогает определить происхождение и обработку."
+    },
+    {
+      "category": "jewelry",
+      "text": "Схожий вид алмазов не гарантирует одинаковой цены или стоимости перепродажи; на них влияют происхождение, качество и спрос."
     }
   ],
   "ka": [
@@ -1942,6 +2074,50 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "crypto",
       "text": "XPTUSD და XPDUSD Bybit TradFi-ზე პლატინისა და პალადიუმის ტრადიციული საბაზრო პროდუქტების მაგალითებია და არა აუცილებლად კრიპტოტოკენები."
+    },
+    {
+      "category": "jewelry",
+      "text": "20 გრამის ძვირფასი ქვის მასა 100 ct-ია, მინერალის სახეობის მიუხედავად."
+    },
+    {
+      "category": "jewelry",
+      "text": "18K ოქრო მასის 18/24 ნაწილს ოქროს (75%) ნიშნავს; 18 ct ძვირფასი ქვა კი 3,6 გრამია."
+    },
+    {
+      "category": "jewelry",
+      "text": "ბუნებრივი ალმასები დედამიწის სიღრმეში გეოლოგიური პროცესებით იქმნება; ლაბორატორიული — ტექნოლოგიით."
+    },
+    {
+      "category": "jewelry",
+      "text": "HPHT მაღალი წნევისა და ტემპერატურის პირობებში ზრდას, CVD ორთქლის ფაზიდან ქიმიურ დალექვას ნიშნავს; ალმასის ზრდის ორი მეთოდია."
+    },
+    {
+      "category": "jewelry",
+      "text": "ბუნებრივი და ლაბორატორიული ალმასები კრისტალური ნახშირბადისგან შედგება და არსებითად ერთნაირი ქიმიური და ფიზიკური თვისებები აქვთ."
+    },
+    {
+      "category": "jewelry",
+      "text": "კუბური ცირკონია და მოისანიტი შეიძლება ალმასს ჰგავდეს, მაგრამ განსხვავებული ქიმიური შემადგენლობა და თვისებები აქვთ."
+    },
+    {
+      "category": "jewelry",
+      "text": "ალმასის ფორმა მის კონტურს აღწერს; წახნაგვის ხარისხი იმას, თუ როგორ მოქმედებს პროპორციები, წახნაგები და გაპრიალება სინათლეზე."
+    },
+    {
+      "category": "jewelry",
+      "text": "კარატული წონა მასაა და არა დიამეტრი; თანაბარი მასის ორი ალმასი სხვადასხვა ზომის შეიძლება ჩანდეს."
+    },
+    {
+      "category": "jewelry",
+      "text": "ალმასის სიწმინდე ქვის შიგნით ჩანართებსა და ზედაპირის ნაკლოვანებებს ითვალისწინებს."
+    },
+    {
+      "category": "jewelry",
+      "text": "ბუნებრივი და ლაბორატორიული ალმასების საიმედოდ გარჩევა შეუიარაღებელი თვალით შეუძლებელია; სპეციალური გემოლოგიური კვლევა წარმომავლობისა და დამუშავების დადგენაში გვეხმარება."
+    },
+    {
+      "category": "jewelry",
+      "text": "მსგავსი გარეგნობა ერთსა და იმავე ფასს ან გადაყიდვის ღირებულებას არ უზრუნველყოფს; წარმომავლობა, ხარისხი და მოთხოვნა შეიძლება გავლენას ახდენდეს."
     }
   ],
   "ar": [
@@ -2428,6 +2604,50 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "crypto",
       "text": "XPTUSD وXPDUSD مثالان لمنتجات السوق التقليدية للبلاتين والبلاديوم على Bybit TradFi، وليسا بالضرورة رموزًا مشفرة."
+    },
+    {
+      "category": "jewelry",
+      "text": "حجر كريم كتلته 20 غرامًا يساوي 100 ct بغض النظر عن نوع معدنه."
+    },
+    {
+      "category": "jewelry",
+      "text": "ذهب 18K يعني 18/24 ذهبًا بالكتلة (75%)؛ أما حجر 18 ct فكتلته 3.6 غرام."
+    },
+    {
+      "category": "jewelry",
+      "text": "يتكون الألماس الطبيعي بفعل عمليات جيولوجية في أعماق الأرض؛ أما الألماس المختبري فيتكون بالتكنولوجيا."
+    },
+    {
+      "category": "jewelry",
+      "text": "HPHT يعني النمو تحت ضغط وحرارة مرتفعين؛ وCVD الترسيب الكيميائي للبخار، وهما طريقتان لتنمية الألماس."
+    },
+    {
+      "category": "jewelry",
+      "text": "الألماس الطبيعي والمختبري يتكونان من الكربون البلوري وتتشابه خصائصهما الكيميائية والفيزيائية جوهريًا."
+    },
+    {
+      "category": "jewelry",
+      "text": "قد تشبه الزركونيا المكعبة والمويسانيت الألماس، لكن لهما تركيب كيميائي وخصائص مختلفة."
+    },
+    {
+      "category": "jewelry",
+      "text": "شكل الألماس يصف محيطه؛ بينما جودة القطع تتعلق بتأثير النسب والأوجه والصقل على الضوء."
+    },
+    {
+      "category": "jewelry",
+      "text": "وزن القيراط يقيس الكتلة لا القطر؛ وقد تبدو ألماستان بالوزن نفسه مختلفتين في الحجم."
+    },
+    {
+      "category": "jewelry",
+      "text": "تراعي درجة نقاء الألماس الشوائب الداخلية والعيوب السطحية."
+    },
+    {
+      "category": "jewelry",
+      "text": "لا يمكن التمييز بثقة بين الألماس الطبيعي والمختبري بالعين المجردة؛ وتساعد الفحوص المتخصصة للأحجار الكريمة في تحديد المنشأ والمعالجات."
+    },
+    {
+      "category": "jewelry",
+      "text": "تشابه المظهر لا يضمن تساوي السعر أو قيمة إعادة البيع؛ قد يؤثر المنشأ والجودة والطلب."
     }
   ],
   "hy": [
@@ -2914,6 +3134,50 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "crypto",
       "text": "XPTUSD-ն և XPDUSD-ն Bybit TradFi-ում պլատինի ու պալադիումի ավանդական շուկայի գործիքների օրինակներ են, ոչ պարտադիր կրիպտոթոքեններ։"
+    },
+    {
+      "category": "jewelry",
+      "text": "20 գ զանգվածով թանկարժեք քարը ունի 100 ct զանգված՝ անկախ հանքանյութի տեսակից։"
+    },
+    {
+      "category": "jewelry",
+      "text": "18K ոսկին նշանակում է 18/24 ոսկի զանգվածով (75%)․ 18 ct քարը, սակայն, ունի 3,6 գ զանգված։"
+    },
+    {
+      "category": "jewelry",
+      "text": "Բնական ադամանդները առաջանում են Երկրի խորքում երկրաբանական գործընթացներով, լաբորատորները՝ տեխնոլոգիայով։"
+    },
+    {
+      "category": "jewelry",
+      "text": "HPHT նշանակում է աճ բարձր ճնշման և ջերմաստիճանի պայմաններում, CVD՝ գոլորշու փուլից քիմիական նստեցում․ ադամանդ աճեցնելու երկու մեթոդ են։"
+    },
+    {
+      "category": "jewelry",
+      "text": "Բնական և լաբորատոր ադամանդները բաղկացած են բյուրեղային ածխածնից և ըստ էության ունեն նույն քիմիական ու ֆիզիկական հատկությունները։"
+    },
+    {
+      "category": "jewelry",
+      "text": "Խորանարդ ցիրկոնիումը և մոիսանիտը կարող են նմանվել ադամանդին, բայց ունեն այլ քիմիական բաղադրություն ու հատկություններ։"
+    },
+    {
+      "category": "jewelry",
+      "text": "Ադամանդի ձևը նկարագրում է ուրվագիծը, իսկ հղկման որակը՝ համամասնությունների, նիստերի և փայլեցման ազդեցությունը լույսի վրա։"
+    },
+    {
+      "category": "jewelry",
+      "text": "Կարատային քաշը չափում է զանգվածը, ոչ տրամագիծը․ նույն զանգվածով երկու ադամանդ կարող է տարբեր չափի թվալ։"
+    },
+    {
+      "category": "jewelry",
+      "text": "Ադամանդի մաքրությունը հաշվի է առնում ներքին ներառումները և մակերեսի թերությունները։"
+    },
+    {
+      "category": "jewelry",
+      "text": "Բնական ու լաբորատոր ադամանդներն անզեն աչքով հուսալի տարբերել հնարավոր չէ․ մասնագիտական գեմոլոգիական հետազոտություններն օգնում են որոշել ծագումն ու մշակումները։"
+    },
+    {
+      "category": "jewelry",
+      "text": "Նման արտաքինն ընդհանուր գին կամ վերավաճառքի արժեք չի երաշխավորում․ դրանց վրա կարող են ազդել ծագումը, որակը և պահանջարկը։"
     }
   ],
   "pl": [
@@ -3400,6 +3664,50 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "crypto",
       "text": "XPTUSD i XPDUSD to przykłady tradycyjnych produktów rynku platyny i palladu w Bybit TradFi, niekoniecznie tokeny kryptowalutowe."
+    },
+    {
+      "category": "jewelry",
+      "text": "Kamień o masie 20 g ma 100 ct niezależnie od rodzaju minerału."
+    },
+    {
+      "category": "jewelry",
+      "text": "18K złoto oznacza 18/24 złota w masie (75%); kamień 18 ct natomiast waży 3,6 g."
+    },
+    {
+      "category": "jewelry",
+      "text": "Naturalne diamenty powstają w procesach geologicznych głęboko w Ziemi; laboratoryjne — dzięki technologii."
+    },
+    {
+      "category": "jewelry",
+      "text": "HPHT oznacza wzrost pod wysokim ciśnieniem i w wysokiej temperaturze, CVD — chemiczne osadzanie z fazy gazowej; to dwie metody wzrostu diamentów."
+    },
+    {
+      "category": "jewelry",
+      "text": "Diamenty naturalne i laboratoryjne zawierają krystaliczny węgiel i mają zasadniczo te same właściwości chemiczne i fizyczne."
+    },
+    {
+      "category": "jewelry",
+      "text": "Cyrkonia i moissanit mogą przypominać diamenty, ale mają inny skład chemiczny i właściwości."
+    },
+    {
+      "category": "jewelry",
+      "text": "Kształt diamentu opisuje jego obrys; jakość szlifu określa wpływ proporcji, faset i polerowania na światło."
+    },
+    {
+      "category": "jewelry",
+      "text": "Masa w karatach nie jest średnicą; dwa diamenty o tej samej masie mogą różnić się wizualną wielkością."
+    },
+    {
+      "category": "jewelry",
+      "text": "Czystość diamentu uwzględnia inkluzje wewnątrz kamienia i skazy na powierzchni."
+    },
+    {
+      "category": "jewelry",
+      "text": "Diamentów naturalnych i laboratoryjnych nie da się wiarygodnie odróżnić gołym okiem; specjalistyczne badanie gemmologiczne pomaga ustalić pochodzenie i obróbkę."
+    },
+    {
+      "category": "jewelry",
+      "text": "Podobny wygląd nie gwarantuje tej samej ceny ani wartości odsprzedaży; wpływają na nie pochodzenie, jakość i popyt."
     }
   ],
   "ro": [
@@ -3886,6 +4194,50 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "crypto",
       "text": "XPTUSD și XPDUSD sunt exemple de produse tradiționale pentru platină și paladiu în Bybit TradFi, nu neapărat criptotokenuri."
+    },
+    {
+      "category": "jewelry",
+      "text": "O piatră prețioasă de 20 g are masa de 100 ct, indiferent de mineral."
+    },
+    {
+      "category": "jewelry",
+      "text": "Aurul 18K înseamnă 18/24 aur în masă (75%); o piatră de 18 ct cântărește în schimb 3,6 g."
+    },
+    {
+      "category": "jewelry",
+      "text": "Diamantele naturale se formează prin procese geologice adânc în Pământ; cele de laborator, prin tehnologie."
+    },
+    {
+      "category": "jewelry",
+      "text": "HPHT înseamnă creștere la presiune și temperatură ridicate, CVD depunere chimică din fază de vapori; două metode de creștere a diamantelor."
+    },
+    {
+      "category": "jewelry",
+      "text": "Diamantele naturale și cele de laborator au carbon cristalin și proprietăți chimice și fizice în esență identice."
+    },
+    {
+      "category": "jewelry",
+      "text": "Zirconia cubică și moissanitul pot semăna cu diamantele, dar au altă compoziție chimică și alte proprietăți."
+    },
+    {
+      "category": "jewelry",
+      "text": "Forma diamantului descrie conturul; calitatea tăieturii arată cum proporțiile, fațetele și lustruirea influențează lumina."
+    },
+    {
+      "category": "jewelry",
+      "text": "Greutatea în carate măsoară masa, nu diametrul; două diamante de aceeași greutate pot părea de dimensiuni diferite."
+    },
+    {
+      "category": "jewelry",
+      "text": "Claritatea diamantului ia în calcul incluziunile interne și imperfecțiunile de suprafață."
+    },
+    {
+      "category": "jewelry",
+      "text": "Diamantele naturale și cele de laborator nu se disting fiabil cu ochiul liber; testele gemologice specializate ajută la identificarea originii și tratamentelor."
+    },
+    {
+      "category": "jewelry",
+      "text": "Aspectul asemănător nu garantează același preț sau aceeași valoare de revânzare; originea, calitatea și cererea le pot influența."
     }
   ],
   "de": [
@@ -4372,6 +4724,50 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "crypto",
       "text": "XPTUSD und XPDUSD sind Beispiele traditioneller Platin- und Palladiummarkt-Produkte bei Bybit TradFi, nicht unbedingt Kryptotoken."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ein Edelstein von 20 g hat unabhängig von seiner Mineralart eine Masse von 100 ct."
+    },
+    {
+      "category": "jewelry",
+      "text": "18K-Gold bedeutet 18/24 Gold nach Masse (75%); ein Edelstein mit 18 ct wiegt hingegen 3,6 g."
+    },
+    {
+      "category": "jewelry",
+      "text": "Natürliche Diamanten entstehen durch geologische Prozesse tief in der Erde; Labordiamanten durch Technologie."
+    },
+    {
+      "category": "jewelry",
+      "text": "HPHT bedeutet Wachstum bei hohem Druck und hoher Temperatur, CVD chemische Gasphasenabscheidung; dies sind zwei Verfahren zur Diamantzucht."
+    },
+    {
+      "category": "jewelry",
+      "text": "Natürliche und Labordiamanten bestehen aus kristallinem Kohlenstoff und haben im Wesentlichen dieselben chemischen und physikalischen Eigenschaften."
+    },
+    {
+      "category": "jewelry",
+      "text": "Zirkonia und Moissanit können Diamanten ähneln, haben aber eine andere chemische Zusammensetzung und andere Eigenschaften."
+    },
+    {
+      "category": "jewelry",
+      "text": "Die Form eines Diamanten beschreibt den Umriss; die Schliffqualität zeigt, wie Proportionen, Facetten und Politur die Lichtwirkung beeinflussen."
+    },
+    {
+      "category": "jewelry",
+      "text": "Karatgewicht ist Masse, nicht Durchmesser; zwei gleich schwere Diamanten können unterschiedlich groß wirken."
+    },
+    {
+      "category": "jewelry",
+      "text": "Die Reinheit eines Diamanten berücksichtigt Einschlüsse im Stein und Merkmale an der Oberfläche."
+    },
+    {
+      "category": "jewelry",
+      "text": "Natürliche und Labordiamanten lassen sich mit bloßem Auge nicht zuverlässig unterscheiden; spezielle gemmologische Prüfungen helfen bei der Bestimmung von Ursprung und Behandlung."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ähnliches Aussehen garantiert keine gleichen Preise oder Wiederverkaufswerte; Herkunft, Qualität und Nachfrage können diese beeinflussen."
     }
   ],
   "fr": [
@@ -4858,6 +5254,50 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "crypto",
       "text": "XPTUSD et XPDUSD sont des exemples de produits traditionnels sur le platine et le palladium chez Bybit TradFi, pas nécessairement des jetons crypto."
+    },
+    {
+      "category": "jewelry",
+      "text": "Une gemme de 20 g a une masse de 100 ct, quel que soit son minéral."
+    },
+    {
+      "category": "jewelry",
+      "text": "L’or 18K contient 18/24 d’or en masse (75%); une gemme de 18 ct pèse quant à elle 3,6 g."
+    },
+    {
+      "category": "jewelry",
+      "text": "Les diamants naturels se forment par des processus géologiques en profondeur; les diamants de laboratoire grâce à la technologie."
+    },
+    {
+      "category": "jewelry",
+      "text": "HPHT signifie croissance sous haute pression et haute température, CVD dépôt chimique en phase vapeur; deux méthodes de croissance des diamants."
+    },
+    {
+      "category": "jewelry",
+      "text": "Diamants naturels et de laboratoire sont constitués de carbone cristallin et ont des propriétés chimiques et physiques essentiellement identiques."
+    },
+    {
+      "category": "jewelry",
+      "text": "La zircone cubique et la moissanite ressemblent parfois au diamant, mais ont des compositions chimiques et des propriétés différentes."
+    },
+    {
+      "category": "jewelry",
+      "text": "La forme du diamant décrit son contour; la qualité de taille concerne l’effet des proportions, des facettes et du polissage sur la lumière."
+    },
+    {
+      "category": "jewelry",
+      "text": "Le poids en carats mesure la masse et non le diamètre; deux diamants du même poids peuvent sembler de tailles différentes."
+    },
+    {
+      "category": "jewelry",
+      "text": "La pureté du diamant tient compte des inclusions internes et des imperfections en surface."
+    },
+    {
+      "category": "jewelry",
+      "text": "Il est impossible de distinguer de façon fiable à l’œil nu les diamants naturels et de laboratoire; des tests gemmologiques spécialisés aident à identifier origine et traitement."
+    },
+    {
+      "category": "jewelry",
+      "text": "Des diamants d’apparence comparable n’ont pas forcément le même prix ni la même valeur de revente; origine, qualité et demande peuvent influer."
     }
   ],
   "es": [
@@ -5344,6 +5784,50 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "crypto",
       "text": "XPTUSD y XPDUSD son ejemplos de productos tradicionales de platino y paladio en Bybit TradFi, no necesariamente tokens cripto."
+    },
+    {
+      "category": "jewelry",
+      "text": "Una gema de 20 g tiene una masa de 100 ct, independientemente de su mineral."
+    },
+    {
+      "category": "jewelry",
+      "text": "El oro 18K significa 18/24 de oro en masa (75%); una gema de 18 ct, en cambio, pesa 3,6 g."
+    },
+    {
+      "category": "jewelry",
+      "text": "Los diamantes naturales se forman por procesos geológicos en las profundidades terrestres; los de laboratorio mediante tecnología."
+    },
+    {
+      "category": "jewelry",
+      "text": "HPHT significa crecimiento a alta presión y temperatura; CVD, deposición química de vapor: dos métodos de crecimiento de diamantes."
+    },
+    {
+      "category": "jewelry",
+      "text": "Los diamantes naturales y de laboratorio comparten carbono cristalino y propiedades químicas y físicas esencialmente iguales."
+    },
+    {
+      "category": "jewelry",
+      "text": "La circonita cúbica y la moissanita pueden parecer diamantes, pero tienen composición química y propiedades distintas."
+    },
+    {
+      "category": "jewelry",
+      "text": "La forma del diamante indica su contorno; la calidad de la talla indica cómo las proporciones, facetas y pulido afectan a la luz."
+    },
+    {
+      "category": "jewelry",
+      "text": "El peso en quilates mide masa, no diámetro; dos diamantes de igual peso pueden parecer de distinto tamaño."
+    },
+    {
+      "category": "jewelry",
+      "text": "La pureza del diamante considera inclusiones internas e imperfecciones de la superficie."
+    },
+    {
+      "category": "jewelry",
+      "text": "No se distinguen con fiabilidad a simple vista los diamantes naturales y los de laboratorio; las pruebas gemológicas especializadas ayudan a identificar origen y tratamientos."
+    },
+    {
+      "category": "jewelry",
+      "text": "Un aspecto similar no garantiza el mismo precio ni reventa; el origen, la calidad y la demanda pueden influir."
     }
   ],
   "it": [
@@ -5830,6 +6314,50 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "crypto",
       "text": "XPTUSD e XPDUSD sono esempi di prodotti tradizionali su platino e palladio in Bybit TradFi, non necessariamente token cripto."
+    },
+    {
+      "category": "jewelry",
+      "text": "Una gemma di 20 g ha una massa di 100 ct, indipendentemente dal minerale."
+    },
+    {
+      "category": "jewelry",
+      "text": "L’oro 18K indica 18/24 di oro in massa (75%); una gemma di 18 ct pesa invece 3,6 g."
+    },
+    {
+      "category": "jewelry",
+      "text": "I diamanti naturali si formano mediante processi geologici nelle profondità della Terra; quelli di laboratorio mediante tecnologia."
+    },
+    {
+      "category": "jewelry",
+      "text": "HPHT indica crescita ad alta pressione e temperatura, CVD deposizione chimica da vapore: due metodi di crescita dei diamanti."
+    },
+    {
+      "category": "jewelry",
+      "text": "Diamanti naturali e di laboratorio condividono il carbonio cristallino e proprietà chimiche e fisiche sostanzialmente uguali."
+    },
+    {
+      "category": "jewelry",
+      "text": "Zirconia cubica e moissanite possono somigliare al diamante, ma hanno composizioni chimiche e proprietà diverse."
+    },
+    {
+      "category": "jewelry",
+      "text": "La forma del diamante ne descrive il contorno; la qualità del taglio riguarda l’effetto di proporzioni, faccette e lucidatura sulla luce."
+    },
+    {
+      "category": "jewelry",
+      "text": "Il peso in carati misura la massa, non il diametro; diamanti di pari peso possono apparire di dimensioni diverse."
+    },
+    {
+      "category": "jewelry",
+      "text": "La purezza del diamante considera inclusioni interne e imperfezioni superficiali."
+    },
+    {
+      "category": "jewelry",
+      "text": "Diamanti naturali e di laboratorio non si distinguono in modo affidabile a occhio nudo; esami gemmologici specializzati aiutano a identificare origine e trattamenti."
+    },
+    {
+      "category": "jewelry",
+      "text": "Un aspetto simile non garantisce prezzo o valore di rivendita identici; origine, qualità e domanda possono influire."
     }
   ],
   "pt": [
@@ -6316,6 +6844,50 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "crypto",
       "text": "XPTUSD e XPDUSD são exemplos de produtos tradicionais de platina e paládio na Bybit TradFi, não necessariamente tokens cripto."
+    },
+    {
+      "category": "jewelry",
+      "text": "Uma gema de 20 g tem massa de 100 ct, independentemente do mineral."
+    },
+    {
+      "category": "jewelry",
+      "text": "O ouro 18K significa 18/24 de ouro em massa (75%); uma gema de 18 ct pesa 3,6 g."
+    },
+    {
+      "category": "jewelry",
+      "text": "Diamantes naturais formam-se por processos geológicos nas profundezas da Terra; diamantes de laboratório por tecnologia."
+    },
+    {
+      "category": "jewelry",
+      "text": "HPHT significa crescimento a alta pressão e alta temperatura; CVD, deposição química em fase de vapor, dois métodos de crescimento de diamantes."
+    },
+    {
+      "category": "jewelry",
+      "text": "Diamantes naturais e de laboratório partilham carbono cristalino e propriedades químicas e físicas essencialmente iguais."
+    },
+    {
+      "category": "jewelry",
+      "text": "Zircónia cúbica e moissanite podem parecer diamantes, mas têm composição química e propriedades diferentes."
+    },
+    {
+      "category": "jewelry",
+      "text": "A forma do diamante descreve o contorno; a qualidade da lapidação refere-se ao efeito de proporções, facetas e polimento na luz."
+    },
+    {
+      "category": "jewelry",
+      "text": "O peso em quilates mede massa, não diâmetro; diamantes de igual peso podem parecer de tamanhos diferentes."
+    },
+    {
+      "category": "jewelry",
+      "text": "A pureza do diamante considera inclusões internas e imperfeições na superfície."
+    },
+    {
+      "category": "jewelry",
+      "text": "Não é possível distinguir de forma fiável a olho nu diamantes naturais e de laboratório; testes gemológicos especializados ajudam a identificar origem e tratamentos."
+    },
+    {
+      "category": "jewelry",
+      "text": "Uma aparência semelhante não garante preços ou valor de revenda iguais; origem, qualidade e procura podem influenciá-los."
     }
   ],
   "nl": [
@@ -6802,6 +7374,50 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "crypto",
       "text": "XPTUSD en XPDUSD zijn voorbeelden van traditionele platina- en palladiumproducten bij Bybit TradFi, niet noodzakelijk cryptotokens."
+    },
+    {
+      "category": "jewelry",
+      "text": "Een edelsteen van 20 g heeft een massa van 100 ct, ongeacht het mineraal."
+    },
+    {
+      "category": "jewelry",
+      "text": "18K-goud betekent 18/24 goud naar massa (75%); een edelsteen van 18 ct weegt daarentegen 3,6 g."
+    },
+    {
+      "category": "jewelry",
+      "text": "Natuurlijke diamanten ontstaan door geologische processen diep in de aarde; labdiamanten door technologie."
+    },
+    {
+      "category": "jewelry",
+      "text": "HPHT betekent groei bij hoge druk en temperatuur; CVD is chemische dampdepositie, twee methoden voor diamantgroei."
+    },
+    {
+      "category": "jewelry",
+      "text": "Natuurlijke en laboratoriumdiamanten bestaan uit kristallijne koolstof en hebben in wezen dezelfde chemische en fysische eigenschappen."
+    },
+    {
+      "category": "jewelry",
+      "text": "Kubisch zirkonia en moissaniet kunnen op diamant lijken, maar hebben een andere chemische samenstelling en eigenschappen."
+    },
+    {
+      "category": "jewelry",
+      "text": "Diamantvorm beschrijft de omtrek; slijpkwaliteit gaat over het effect van verhoudingen, facetten en polijsting op licht."
+    },
+    {
+      "category": "jewelry",
+      "text": "Karaatgewicht meet massa, niet diameter; twee diamanten van hetzelfde gewicht kunnen verschillend groot lijken."
+    },
+    {
+      "category": "jewelry",
+      "text": "Diamantzuiverheid houdt rekening met insluitsels binnen de steen en oppervlakkige onvolkomenheden."
+    },
+    {
+      "category": "jewelry",
+      "text": "Natuurlijke en labdiamanten zijn met het blote oog niet betrouwbaar te onderscheiden; gespecialiseerd gemmologisch onderzoek helpt herkomst en behandelingen vaststellen."
+    },
+    {
+      "category": "jewelry",
+      "text": "Een vergelijkbaar uiterlijk garandeert geen gelijke prijs of doorverkoopwaarde; herkomst, kwaliteit en vraag hebben invloed."
     }
   ],
   "sv": [
@@ -7288,6 +7904,50 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "crypto",
       "text": "XPTUSD och XPDUSD är exempel på traditionella produkter för platina och palladium hos Bybit TradFi, inte nödvändigtvis kryptotokens."
+    },
+    {
+      "category": "jewelry",
+      "text": "En ädelsten på 20 g har massan 100 ct, oavsett mineraltyp."
+    },
+    {
+      "category": "jewelry",
+      "text": "18K-guld betyder 18/24 guld efter massa (75%); en ädelsten på 18 ct väger däremot 3,6 g."
+    },
+    {
+      "category": "jewelry",
+      "text": "Naturliga diamanter bildas genom geologiska processer djupt i jorden; laboratoriediamanter genom teknik."
+    },
+    {
+      "category": "jewelry",
+      "text": "HPHT betyder tillväxt med högt tryck och hög temperatur; CVD är kemisk ångdeponering, två metoder för diamantodling."
+    },
+    {
+      "category": "jewelry",
+      "text": "Naturliga och laboratorieodlade diamanter består av kristallint kol och har i huvudsak samma kemiska och fysikaliska egenskaper."
+    },
+    {
+      "category": "jewelry",
+      "text": "Kubisk zirkonia och moissanit kan likna diamant men har annan kemisk sammansättning och egenskaper."
+    },
+    {
+      "category": "jewelry",
+      "text": "Diamantens form beskriver konturen; slipkvaliteten gäller hur proportioner, fasetter och polering påverkar ljuset."
+    },
+    {
+      "category": "jewelry",
+      "text": "Caratvikt mäter massa, inte diameter; diamanter med samma vikt kan se olika stora ut."
+    },
+    {
+      "category": "jewelry",
+      "text": "Diamantens klarhet tar hänsyn till inneslutningar och ojämnheter på ytan."
+    },
+    {
+      "category": "jewelry",
+      "text": "Naturliga och laboratorieodlade diamanter kan inte tillförlitligt särskiljas med blotta ögat; specialiserade gemmologiska tester hjälper identifiera ursprung och behandlingar."
+    },
+    {
+      "category": "jewelry",
+      "text": "Liknande utseende garanterar inte samma pris eller återförsäljningsvärde; ursprung, kvalitet och efterfrågan påverkar."
     }
   ],
   "no": [
@@ -7774,6 +8434,50 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "crypto",
       "text": "XPTUSD og XPDUSD er eksempler på tradisjonelle platina- og palladiumprodukter hos Bybit TradFi, ikke nødvendigvis kryptotokens."
+    },
+    {
+      "category": "jewelry",
+      "text": "En edelsten på 20 g har massen 100 ct, uansett mineraltype."
+    },
+    {
+      "category": "jewelry",
+      "text": "18K-gull betyr 18/24 gull etter masse (75%); en edelsten på 18 ct veier derimot 3,6 g."
+    },
+    {
+      "category": "jewelry",
+      "text": "Naturlige diamanter dannes gjennom geologiske prosesser dypt i jorden; laboratoriediamanter gjennom teknologi."
+    },
+    {
+      "category": "jewelry",
+      "text": "HPHT betyr vekst ved høyt trykk og høy temperatur; CVD er kjemisk dampavsetning, to metoder for diamantvekst."
+    },
+    {
+      "category": "jewelry",
+      "text": "Naturlige og laboratoriedyrkede diamanter består av krystallinsk karbon og har i hovedsak samme kjemiske og fysiske egenskaper."
+    },
+    {
+      "category": "jewelry",
+      "text": "Kubisk zirkonia og moissanitt kan ligne diamanter, men har annen kjemisk sammensetning og egenskaper."
+    },
+    {
+      "category": "jewelry",
+      "text": "Diamantens form beskriver omrisset; slipekvaliteten gjelder hvordan proporsjoner, fasetter og polering påvirker lys."
+    },
+    {
+      "category": "jewelry",
+      "text": "Karatvekt måler masse, ikke diameter; diamanter med samme vekt kan se forskjellige ut i størrelse."
+    },
+    {
+      "category": "jewelry",
+      "text": "Diamantens klarhet vurderer inneslutninger inni steinen og ujevnheter på overflaten."
+    },
+    {
+      "category": "jewelry",
+      "text": "Naturlige og laboratoriedyrkede diamanter kan ikke skilles pålitelig med det blotte øyet; spesialiserte gemmologiske undersøkelser kan bidra til å fastslå opprinnelse og behandlinger."
+    },
+    {
+      "category": "jewelry",
+      "text": "Liknende utseende garanterer ikke samme pris eller videresalgsverdi; opprinnelse, kvalitet og etterspørsel kan påvirke dem."
     }
   ],
   "da": [
@@ -8260,6 +8964,50 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "crypto",
       "text": "XPTUSD og XPDUSD er eksempler på traditionelle platin- og palladiumprodukter hos Bybit TradFi, ikke nødvendigvis kryptotokens."
+    },
+    {
+      "category": "jewelry",
+      "text": "En ædelsten på 20 g har en masse på 100 ct uanset mineraltype."
+    },
+    {
+      "category": "jewelry",
+      "text": "18K-guld betyder 18/24 guld efter masse (75%); en ædelsten på 18 ct vejer derimod 3,6 g."
+    },
+    {
+      "category": "jewelry",
+      "text": "Naturlige diamanter dannes gennem geologiske processer dybt i Jorden; laboratoriediamanter gennem teknologi."
+    },
+    {
+      "category": "jewelry",
+      "text": "HPHT betyder vækst ved højt tryk og høj temperatur; CVD er kemisk dampaflejring, to metoder til diamantvækst."
+    },
+    {
+      "category": "jewelry",
+      "text": "Naturlige og laboratoriedyrkede diamanter består af krystallinsk kulstof og har stort set samme kemiske og fysiske egenskaber."
+    },
+    {
+      "category": "jewelry",
+      "text": "Kubisk zirkonia og moissanit kan ligne diamanter, men har en anden kemisk sammensætning og andre egenskaber."
+    },
+    {
+      "category": "jewelry",
+      "text": "Diamantens form beskriver omridset; slibekvaliteten handler om, hvordan proportioner, facetter og polering påvirker lyset."
+    },
+    {
+      "category": "jewelry",
+      "text": "Karatvægt måler masse, ikke diameter; diamanter med samme vægt kan se forskellige ud i størrelse."
+    },
+    {
+      "category": "jewelry",
+      "text": "Diamantens klarhed vurderer indeslutninger i stenen og ujævnheder på overfladen."
+    },
+    {
+      "category": "jewelry",
+      "text": "Naturlige og laboratoriedyrkede diamanter kan ikke skelnes pålideligt med det blotte øje; specialiserede gemmologiske tests hjælper med at fastslå oprindelse og behandlinger."
+    },
+    {
+      "category": "jewelry",
+      "text": "Lignende udseende garanterer ikke samme pris eller videresalgsværdi; oprindelse, kvalitet og efterspørgsel kan påvirke dem."
     }
   ],
   "fi": [
@@ -8746,6 +9494,50 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "crypto",
       "text": "XPTUSD ja XPDUSD ovat esimerkkejä perinteisistä platina- ja palladiumtuotteista Bybit TradFi -palvelussa, eivät välttämättä kryptotokeneita."
+    },
+    {
+      "category": "jewelry",
+      "text": "20 g:n jalokiven massa on 100 ct mineraalilajista riippumatta."
+    },
+    {
+      "category": "jewelry",
+      "text": "18K-kulta tarkoittaa 18/24 kultaa massasta (75%); 18 ct:n jalokivi puolestaan painaa 3,6 g."
+    },
+    {
+      "category": "jewelry",
+      "text": "Luonnontimantit syntyvät geologisissa prosesseissa syvällä Maassa; laboratoriotimantit teknologian avulla."
+    },
+    {
+      "category": "jewelry",
+      "text": "HPHT tarkoittaa kasvattamista korkeassa paineessa ja lämpötilassa, CVD kemiallista kaasufaasipinnoitusta; kaksi timanttien kasvatusmenetelmää."
+    },
+    {
+      "category": "jewelry",
+      "text": "Luonnontimantit ja laboratoriotimantit ovat kiteistä hiiltä ja niiden kemialliset ja fysikaaliset ominaisuudet ovat olennaisesti samat."
+    },
+    {
+      "category": "jewelry",
+      "text": "Kuutiollinen zirkonia ja moissaniitti voivat näyttää timanteilta, mutta niiden kemiallinen koostumus ja ominaisuudet ovat erilaisia."
+    },
+    {
+      "category": "jewelry",
+      "text": "Timantin muoto kuvaa ääriviivaa; hionnan laatu kertoo mittasuhteiden, viisteiden ja kiillotuksen vaikutuksesta valoon."
+    },
+    {
+      "category": "jewelry",
+      "text": "Karaattipaino mittaa massaa, ei halkaisijaa; samanpainoiset timantit voivat näyttää erikokoisilta."
+    },
+    {
+      "category": "jewelry",
+      "text": "Timantin puhtaudessa huomioidaan sisäiset sulkeumat ja pinnan epätäydellisyydet."
+    },
+    {
+      "category": "jewelry",
+      "text": "Luonnon- ja laboratoriotimantteja ei voi erottaa luotettavasti paljaalla silmällä; erityiset gemmologiset tutkimukset auttavat tunnistamaan alkuperän ja käsittelyt."
+    },
+    {
+      "category": "jewelry",
+      "text": "Samankaltainen ulkonäkö ei takaa samaa hintaa tai jälleenmyyntiarvoa; alkuperä, laatu ja kysyntä voivat vaikuttaa."
     }
   ],
   "cs": [
@@ -9232,6 +10024,50 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "crypto",
       "text": "XPTUSD a XPDUSD jsou příklady tradičních platinových a palladiových produktů v Bybit TradFi, nikoli nutně kryptotokeny."
+    },
+    {
+      "category": "jewelry",
+      "text": "Drahokam o hmotnosti 20 g má 100 ct bez ohledu na druh minerálu."
+    },
+    {
+      "category": "jewelry",
+      "text": "Zlato 18K znamená 18/24 zlata podle hmotnosti (75%); drahokam 18 ct naopak váží 3,6 g."
+    },
+    {
+      "category": "jewelry",
+      "text": "Přírodní diamanty vznikají geologickými procesy hluboko v Zemi; laboratorní pomocí technologie."
+    },
+    {
+      "category": "jewelry",
+      "text": "HPHT znamená růst za vysokého tlaku a teploty, CVD chemickou depozici z plynné fáze; dvě metody pěstování diamantů."
+    },
+    {
+      "category": "jewelry",
+      "text": "Přírodní i laboratorní diamanty tvoří krystalický uhlík a mají v zásadě stejné chemické a fyzikální vlastnosti."
+    },
+    {
+      "category": "jewelry",
+      "text": "Kubická zirkonie a moissanit mohou připomínat diamant, ale mají jiné chemické složení a vlastnosti."
+    },
+    {
+      "category": "jewelry",
+      "text": "Tvar diamantu popisuje obrys; kvalita brusu vyjadřuje vliv proporcí, faset a leštění na světlo."
+    },
+    {
+      "category": "jewelry",
+      "text": "Karátová hmotnost je hmotnost, nikoliv průměr; dva stejně těžké diamanty mohou vypadat různě velké."
+    },
+    {
+      "category": "jewelry",
+      "text": "Čistota diamantu zohledňuje vnitřní inkluze a nedokonalosti povrchu."
+    },
+    {
+      "category": "jewelry",
+      "text": "Přírodní a laboratorní diamanty nelze spolehlivě rozlišit pouhým okem; specializované gemologické zkoušky pomáhají určit původ a úpravy."
+    },
+    {
+      "category": "jewelry",
+      "text": "Podobný vzhled nezaručuje stejnou cenu ani hodnotu dalšího prodeje; ovlivňují ji původ, kvalita a poptávka."
     }
   ],
   "sk": [
@@ -9718,6 +10554,50 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "crypto",
       "text": "XPTUSD a XPDUSD sú príklady tradičných platinových a paládiových produktov v Bybit TradFi, nie nevyhnutne kryptotokeny."
+    },
+    {
+      "category": "jewelry",
+      "text": "Drahokam s hmotnosťou 20 g má 100 ct bez ohľadu na druh minerálu."
+    },
+    {
+      "category": "jewelry",
+      "text": "Zlato 18K znamená 18/24 zlata podľa hmotnosti (75%); drahokam 18 ct naopak váži 3,6 g."
+    },
+    {
+      "category": "jewelry",
+      "text": "Prírodné diamanty vznikajú geologickými procesmi hlboko v Zemi; laboratórne pomocou technológie."
+    },
+    {
+      "category": "jewelry",
+      "text": "HPHT znamená rast za vysokého tlaku a teploty, CVD chemickú depozíciu z plynnej fázy; dve metódy pestovania diamantov."
+    },
+    {
+      "category": "jewelry",
+      "text": "Prírodné aj laboratórne diamanty tvorí kryštalický uhlík a majú v zásade rovnaké chemické a fyzikálne vlastnosti."
+    },
+    {
+      "category": "jewelry",
+      "text": "Kubická zirkónia a moissanit môžu pripomínať diamant, ale majú iné chemické zloženie a vlastnosti."
+    },
+    {
+      "category": "jewelry",
+      "text": "Tvar diamantu opisuje obrys; kvalita výbrusu vyjadruje vplyv proporcií, faziet a leštenia na svetlo."
+    },
+    {
+      "category": "jewelry",
+      "text": "Karátová hmotnosť je hmotnosť, nie priemer; dva rovnako ťažké diamanty môžu vyzerať rôzne veľké."
+    },
+    {
+      "category": "jewelry",
+      "text": "Čistota diamantu zohľadňuje vnútorné inklúzie a povrchové nedokonalosti."
+    },
+    {
+      "category": "jewelry",
+      "text": "Prírodné a laboratórne diamanty nemožno spoľahlivo odlíšiť voľným okom; špecializované gemologické skúšky pomáhajú určiť pôvod a úpravy."
+    },
+    {
+      "category": "jewelry",
+      "text": "Podobný vzhľad nezaručuje rovnakú cenu ani hodnotu ďalšieho predaja; ovplyvňujú ju pôvod, kvalita a dopyt."
     }
   ],
   "hu": [
@@ -10204,6 +11084,50 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "crypto",
       "text": "Az XPTUSD és XPDUSD a Bybit TradFi hagyományos platina- és palládiumtermékeinek példái, nem szükségképpen kriptotokenek."
+    },
+    {
+      "category": "jewelry",
+      "text": "A 20 g tömegű drágakő 100 ct, függetlenül az ásvány fajtájától."
+    },
+    {
+      "category": "jewelry",
+      "text": "A 18K arany tömegének 18/24 része arany (75%); a 18 ct-os drágakő viszont 3,6 g."
+    },
+    {
+      "category": "jewelry",
+      "text": "A természetes gyémánt mélyen a Földben geológiai folyamatokkal, a laboratóriumi technológiával keletkezik."
+    },
+    {
+      "category": "jewelry",
+      "text": "A HPHT nagy nyomású, magas hőmérsékletű növesztést, a CVD kémiai gőzfázisú leválasztást jelent; két gyémántnövesztési módszer."
+    },
+    {
+      "category": "jewelry",
+      "text": "A természetes és laboratóriumi gyémánt kristályos szénből áll, lényegében azonos kémiai és fizikai tulajdonságokkal."
+    },
+    {
+      "category": "jewelry",
+      "text": "A köbös cirkónia és a moissanit hasonlíthat a gyémántra, de más kémiai összetételű és tulajdonságú."
+    },
+    {
+      "category": "jewelry",
+      "text": "A gyémánt formája a körvonal; a csiszolás minősége az arányok, lapok és polírozás fényre gyakorolt hatásáról szól."
+    },
+    {
+      "category": "jewelry",
+      "text": "A karáttömeg a tömeget méri, nem az átmérőt; azonos tömegű gyémántok különböző méretűnek látszhatnak."
+    },
+    {
+      "category": "jewelry",
+      "text": "A tisztaság a belső zárványokat és a felszíni hibákat veszi figyelembe."
+    },
+    {
+      "category": "jewelry",
+      "text": "A természetes és laboratóriumi gyémánt szabad szemmel nem különíthető el megbízhatóan; speciális gemmológiai vizsgálatok segítenek az eredet és a kezelések azonosításában."
+    },
+    {
+      "category": "jewelry",
+      "text": "A hasonló megjelenés nem garantál azonos árat vagy újraértékesítési értéket; az eredet, minőség és kereslet befolyásolhatja."
     }
   ],
   "bg": [
@@ -10690,6 +11614,50 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "crypto",
       "text": "XPTUSD и XPDUSD са примери за традиционни продукти за платина и паладий в Bybit TradFi, не непременно криптотокени."
+    },
+    {
+      "category": "jewelry",
+      "text": "Скъпоценен камък с маса 20 г има 100 ct независимо от минерала."
+    },
+    {
+      "category": "jewelry",
+      "text": "Злато 18K означава 18/24 злато по маса (75%); камък от 18 ct тежи 3,6 г."
+    },
+    {
+      "category": "jewelry",
+      "text": "Природните диаманти се образуват чрез геоложки процеси дълбоко в Земята; лабораторните — чрез технология."
+    },
+    {
+      "category": "jewelry",
+      "text": "HPHT означава растеж при високо налягане и температура, CVD — химично отлагане от газова фаза; два метода за отглеждане на диаманти."
+    },
+    {
+      "category": "jewelry",
+      "text": "Природните и лабораторните диаманти са кристален въглерод с по същество еднакви химични и физични свойства."
+    },
+    {
+      "category": "jewelry",
+      "text": "Кубичният цирконий и моасанитът могат да наподобяват диаманти, но имат различен химичен състав и свойства."
+    },
+    {
+      "category": "jewelry",
+      "text": "Формата на диаманта описва контура; качеството на шлифовката описва как пропорциите, фасетите и полирането влияят на светлината."
+    },
+    {
+      "category": "jewelry",
+      "text": "Масата в карати е маса, а не диаметър; два диаманта с еднаква маса могат да изглеждат различни по размер."
+    },
+    {
+      "category": "jewelry",
+      "text": "Чистотата на диаманта отчита вътрешни включения и повърхностни дефекти."
+    },
+    {
+      "category": "jewelry",
+      "text": "Природните и лабораторните диаманти не могат да се различат надеждно с невъоръжено око; специализирани гемоложки тестове помагат за определяне на произхода и обработките."
+    },
+    {
+      "category": "jewelry",
+      "text": "Подобният външен вид не гарантира еднаква цена или стойност при препродажба; произходът, качеството и търсенето влияят."
     }
   ],
   "el": [
@@ -11176,6 +12144,50 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "crypto",
       "text": "Τα XPTUSD και XPDUSD είναι παραδείγματα παραδοσιακών προϊόντων πλατίνας και παλλαδίου στο Bybit TradFi, όχι απαραίτητα κρυπτομάρκες."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ένας πολύτιμος λίθος 20 g έχει μάζα 100 ct ανεξάρτητα από το είδος ορυκτού."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ο χρυσός 18K σημαίνει 18/24 χρυσό κατά μάζα (75%)· ένας λίθος 18 ct ζυγίζει αντίθετα 3,6 g."
+    },
+    {
+      "category": "jewelry",
+      "text": "Τα φυσικά διαμάντια σχηματίζονται με γεωλογικές διεργασίες βαθιά στη Γη· τα εργαστηριακά μέσω τεχνολογίας."
+    },
+    {
+      "category": "jewelry",
+      "text": "HPHT σημαίνει ανάπτυξη υπό υψηλή πίεση και θερμοκρασία, CVD χημική εναπόθεση ατμών· δύο μέθοδοι ανάπτυξης διαμαντιών."
+    },
+    {
+      "category": "jewelry",
+      "text": "Τα φυσικά και εργαστηριακά διαμάντια αποτελούνται από κρυσταλλικό άνθρακα και έχουν ουσιαστικά ίδιες χημικές και φυσικές ιδιότητες."
+    },
+    {
+      "category": "jewelry",
+      "text": "Η κυβική ζιρκονία και ο μοϊσανίτης μπορεί να μοιάζουν με διαμάντι, αλλά έχουν διαφορετική χημική σύσταση και ιδιότητες."
+    },
+    {
+      "category": "jewelry",
+      "text": "Το σχήμα του διαμαντιού περιγράφει το περίγραμμα· η ποιότητα κοπής αφορά την επίδραση αναλογιών, εδρών και στιλβώματος στο φως."
+    },
+    {
+      "category": "jewelry",
+      "text": "Το βάρος σε καράτια μετρά μάζα, όχι διάμετρο· δύο διαμάντια ίσης μάζας μπορεί να φαίνονται διαφορετικού μεγέθους."
+    },
+    {
+      "category": "jewelry",
+      "text": "Η διαύγεια του διαμαντιού εξετάζει εσωτερικά εγκλείσματα και επιφανειακές ατέλειες."
+    },
+    {
+      "category": "jewelry",
+      "text": "Τα φυσικά και εργαστηριακά διαμάντια δεν διακρίνονται αξιόπιστα με γυμνό μάτι· εξειδικευμένες γεμολογικές δοκιμές βοηθούν στην αναγνώριση προέλευσης και επεξεργασίας."
+    },
+    {
+      "category": "jewelry",
+      "text": "Παρόμοια εμφάνιση δεν εγγυάται ίδια τιμή ή αξία μεταπώλησης· η προέλευση, η ποιότητα και η ζήτηση μπορούν να τις επηρεάσουν."
     }
   ],
   "tr": [
@@ -11662,6 +12674,50 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "crypto",
       "text": "XPTUSD ve XPDUSD Bybit TradFi'de geleneksel platin ve paladyum piyasası ürünlerine örnektir, mutlaka kripto token değildir."
+    },
+    {
+      "category": "jewelry",
+      "text": "20 g ağırlığındaki bir değerli taş mineral türünden bağımsız olarak 100 ct kütleye sahiptir."
+    },
+    {
+      "category": "jewelry",
+      "text": "18K altın kütlece 18/24 altın (%75) demektir; 18 ct değerli taş ise 3,6 g ağırlığındadır."
+    },
+    {
+      "category": "jewelry",
+      "text": "Doğal elmaslar Dünya'nın derinliklerindeki jeolojik süreçlerle, laboratuvar elmasları teknolojiyle oluşur."
+    },
+    {
+      "category": "jewelry",
+      "text": "HPHT yüksek basınç ve sıcaklık altında büyütme, CVD kimyasal buhar biriktirme demektir; iki elmas büyütme yöntemidir."
+    },
+    {
+      "category": "jewelry",
+      "text": "Doğal ve laboratuvarda büyütülen elmaslar kristal karbon içerir ve esasen aynı kimyasal ve fiziksel özelliklere sahiptir."
+    },
+    {
+      "category": "jewelry",
+      "text": "Kübik zirkonya ve mozanit elmasa benzeyebilir, ancak kimyasal bileşimleri ve özellikleri farklıdır."
+    },
+    {
+      "category": "jewelry",
+      "text": "Elmas şekli dış hatları; kesim kalitesi ise oran, faset ve cilalamanın ışık üzerindeki etkisini açıklar."
+    },
+    {
+      "category": "jewelry",
+      "text": "Karat ağırlığı çapı değil kütleyi ölçer; eşit ağırlıklı iki elmas farklı boyutta görünebilir."
+    },
+    {
+      "category": "jewelry",
+      "text": "Elmas berraklığında taşın içindeki kapanımlar ve yüzey kusurları dikkate alınır."
+    },
+    {
+      "category": "jewelry",
+      "text": "Doğal ve laboratuvar elmasları çıplak gözle güvenilir biçimde ayırt edilemez; özel gemolojik testler kökeni ve işlemleri belirlemeye yardımcı olur."
+    },
+    {
+      "category": "jewelry",
+      "text": "Benzer görünüm aynı fiyatı veya yeniden satış değerini garanti etmez; köken, kalite ve talep etkili olabilir."
     }
   ],
   "he": [
@@ -12148,6 +13204,50 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "crypto",
       "text": "XPTUSD ו־XPDUSD הם דוגמאות למוצרים בשוק המסורתי של פלטינה ופלדיום ב־Bybit TradFi, ולא בהכרח טוקני קריפטו."
+    },
+    {
+      "category": "jewelry",
+      "text": "לאבן חן של 20 גרם מסה של 100 ct, בלי קשר לסוג המינרל."
+    },
+    {
+      "category": "jewelry",
+      "text": "זהב 18K משמעו 18/24 זהב לפי מסה (75%); אבן חן של 18 ct שוקלת לעומת זאת 3.6 גרם."
+    },
+    {
+      "category": "jewelry",
+      "text": "יהלומים טבעיים נוצרים בתהליכים גאולוגיים בעומק כדור הארץ; יהלומי מעבדה נוצרים בטכנולוגיה."
+    },
+    {
+      "category": "jewelry",
+      "text": "HPHT משמעו גידול בלחץ ובטמפרטורה גבוהים; CVD הוא שיקוע כימי מאדים, שתי שיטות לגידול יהלומים."
+    },
+    {
+      "category": "jewelry",
+      "text": "יהלומים טבעיים ויהלומי מעבדה מורכבים מפחמן גבישי ותכונותיהם הכימיות והפיזיקליות זהות בעיקרן."
+    },
+    {
+      "category": "jewelry",
+      "text": "זירקוניה מעוקבת ומואסנייט עשויים להיראות כיהלומים, אך הרכבם הכימי ותכונותיהם שונים."
+    },
+    {
+      "category": "jewelry",
+      "text": "צורת היהלום מתארת את קווי המתאר; איכות הליטוש נוגעת לאופן שבו הפרופורציות, הפאות והליטוש משפיעים על האור."
+    },
+    {
+      "category": "jewelry",
+      "text": "משקל בקראט מודד מסה, לא קוטר; שני יהלומים באותו משקל יכולים להיראות בגדלים שונים."
+    },
+    {
+      "category": "jewelry",
+      "text": "ניקיון היהלום מביא בחשבון תכלילים בתוך האבן ופגמים על פניה."
+    },
+    {
+      "category": "jewelry",
+      "text": "לא ניתן להבדיל באופן אמין בין יהלומים טבעיים ליהלומי מעבדה בעין בלתי מזוינת; בדיקות גמולוגיות מיוחדות מסייעות בזיהוי מקור וטיפולים."
+    },
+    {
+      "category": "jewelry",
+      "text": "מראה דומה אינו מבטיח מחיר או ערך מכירה חוזרת שווים; מקור, איכות וביקוש עשויים להשפיע."
     }
   ],
   "fa": [
@@ -12634,6 +13734,50 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "crypto",
       "text": "XPTUSD و XPDUSD نمونه‌هایی از محصولات بازار سنتی پلاتین و پالادیم در Bybit TradFi هستند، نه لزوماً توکن رمزارز."
+    },
+    {
+      "category": "jewelry",
+      "text": "سنگی به جرم ۲۰ گرم دارای ۱۰۰ ct جرم است، صرف‌نظر از نوع کانی آن."
+    },
+    {
+      "category": "jewelry",
+      "text": "طلای 18K یعنی ۱۸/۲۴ طلا برحسب جرم (۷۵٪)؛ اما سنگ ۱۸ ct جرم ۳٫۶ گرم دارد."
+    },
+    {
+      "category": "jewelry",
+      "text": "الماس طبیعی بر اثر فرایندهای زمین‌شناسی در عمق زمین تشکیل می‌شود؛ نوع آزمایشگاهی با فناوری تولید می‌شود."
+    },
+    {
+      "category": "jewelry",
+      "text": "HPHT یعنی رشد در فشار و دمای بالا و CVD یعنی رسوب‌دهی شیمیایی بخار؛ دو روش رشد الماس‌اند."
+    },
+    {
+      "category": "jewelry",
+      "text": "الماس طبیعی و آزمایشگاهی از کربن بلوری تشکیل شده و اساساً خواص شیمیایی و فیزیکی یکسان دارند."
+    },
+    {
+      "category": "jewelry",
+      "text": "زیرکونیای مکعبی و مویسانایت می‌توانند شبیه الماس باشند، اما ترکیب شیمیایی و خواص متفاوت دارند."
+    },
+    {
+      "category": "jewelry",
+      "text": "شکل الماس نمای بیرونی آن را توصیف می‌کند؛ کیفیت تراش به اثر تناسبات، وجوه و پرداخت بر نور مربوط است."
+    },
+    {
+      "category": "jewelry",
+      "text": "وزن قیراطی جرم را می‌سنجد، نه قطر؛ دو الماس هم‌وزن ممکن است اندازه‌های ظاهری متفاوتی داشته باشند."
+    },
+    {
+      "category": "jewelry",
+      "text": "پاکی الماس، درون‌گیرها و عیوب سطحی سنگ را در نظر می‌گیرد."
+    },
+    {
+      "category": "jewelry",
+      "text": "تمایز قابل اعتماد الماس طبیعی و آزمایشگاهی با چشم غیرمسلح ممکن نیست؛ آزمایش تخصصی گوهرشناسی به شناسایی منشأ و بهسازی‌ها کمک می‌کند."
+    },
+    {
+      "category": "jewelry",
+      "text": "ظاهر مشابه قیمت یا ارزش فروش مجدد برابر را تضمین نمی‌کند؛ منشأ، کیفیت و تقاضا ممکن است بر آن‌ها اثر بگذارند."
     }
   ],
   "az": [
@@ -13120,6 +14264,50 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "crypto",
       "text": "XPTUSD və XPDUSD Bybit TradFi-də ənənəvi platin və palladium bazarı məhsullarına nümunədir, mütləq kripto token deyil."
+    },
+    {
+      "category": "jewelry",
+      "text": "20 qramlıq qiymətli daş mineral növündən asılı olmayaraq 100 ct kütləyə malikdir."
+    },
+    {
+      "category": "jewelry",
+      "text": "18K qızıl kütlə üzrə 18/24 qızıl (75%) deməkdir; 18 ct qiymətli daş isə 3,6 qramdır."
+    },
+    {
+      "category": "jewelry",
+      "text": "Təbii almazlar Yerin dərinliklərində geoloji proseslərlə, laboratoriya almazları texnologiya ilə yaranır."
+    },
+    {
+      "category": "jewelry",
+      "text": "HPHT yüksək təzyiq və temperaturda böyütmə, CVD kimyəvi buxar çökdürməsi deməkdir; iki almaz yetişdirmə üsuludur."
+    },
+    {
+      "category": "jewelry",
+      "text": "Təbii və laboratoriyada yetişdirilmiş almazlar kristal karbondan ibarətdir və əsasən eyni kimyəvi və fiziki xüsusiyyətlərə malikdir."
+    },
+    {
+      "category": "jewelry",
+      "text": "Kubik sirkoniya və muassanit almaza bənzəyə bilər, amma kimyəvi tərkibi və xüsusiyyətləri fərqlidir."
+    },
+    {
+      "category": "jewelry",
+      "text": "Almazın forması konturu, kəsimin keyfiyyəti isə nisbətlərin, üzlərin və cilalamanın işığa təsirini təsvir edir."
+    },
+    {
+      "category": "jewelry",
+      "text": "Karat çəkisi diametri deyil, kütləni ölçür; eyni kütləli iki almaz müxtəlif ölçüdə görünə bilər."
+    },
+    {
+      "category": "jewelry",
+      "text": "Almazın təmizliyi daxili daxilolmaları və səth qüsurlarını nəzərə alır."
+    },
+    {
+      "category": "jewelry",
+      "text": "Təbii və laboratoriya almazlarını adi gözlə etibarlı ayırmaq olmur; xüsusi gemoloji testlər mənşə və emalı müəyyən etməyə kömək edir."
+    },
+    {
+      "category": "jewelry",
+      "text": "Oxşar görünüş eyni qiymət və ya təkrar satış dəyərinə zəmanət vermir; mənşə, keyfiyyət və tələb təsir edə bilər."
     }
   ],
   "kk": [
@@ -13606,6 +14794,50 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "crypto",
       "text": "XPTUSD және XPDUSD — Bybit TradFi дәстүрлі платина және палладий нарық өнімдерінің мысалы, міндетті түрде криптотокен емес."
+    },
+    {
+      "category": "jewelry",
+      "text": "Массасы 20 г асыл тас минерал түріне қарамастан 100 ct болады."
+    },
+    {
+      "category": "jewelry",
+      "text": "18K алтын — массасы бойынша 18/24 алтын (75%); ал 18 ct асыл тастың массасы 3,6 г."
+    },
+    {
+      "category": "jewelry",
+      "text": "Табиғи алмас Жердің тереңіндегі геологиялық процестерден, зертханалық алмас технология арқылы түзіледі."
+    },
+    {
+      "category": "jewelry",
+      "text": "HPHT — жоғары қысым мен температурада өсіру, CVD — газ фазасынан химиялық тұндыру; алмас өсірудің екі әдісі."
+    },
+    {
+      "category": "jewelry",
+      "text": "Табиғи және зертханалық алмас кристалдық көміртектен тұрады және негізінен бірдей химиялық, физикалық қасиеттерге ие."
+    },
+    {
+      "category": "jewelry",
+      "text": "Текше цирконий мен муассанит алмасқа ұқсауы мүмкін, бірақ химиялық құрамы мен қасиеттері өзгеше."
+    },
+    {
+      "category": "jewelry",
+      "text": "Алмас пішіні контурды, ал қырлау сапасы пропорциялар, қырлар мен жылтыратудың жарыққа әсерін сипаттайды."
+    },
+    {
+      "category": "jewelry",
+      "text": "Караттық салмақ диаметр емес, масса; массасы бірдей екі алмас әртүрлі көлемде көрінуі мүмкін."
+    },
+    {
+      "category": "jewelry",
+      "text": "Алмастың тазалығы ішкі кірікпелер мен беткі ақауларды ескереді."
+    },
+    {
+      "category": "jewelry",
+      "text": "Табиғи және зертханалық алмасты жай көзбен сенімді ажырату мүмкін емес; арнайы геммологиялық сынақтар шығу тегі мен өңделуін анықтауға көмектеседі."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ұқсас сыртқы түр бірдей баға немесе қайта сату құнын кепілдемейді; шығу тегі, сапа және сұраныс әсер етуі мүмкін."
     }
   ],
   "zh": [
@@ -14092,6 +15324,50 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "crypto",
       "text": "XPTUSD和XPDUSD是Bybit TradFi上铂和钯的传统市场产品示例，不一定是加密代币。"
+    },
+    {
+      "category": "jewelry",
+      "text": "20克宝石的质量为100 ct，与矿物种类无关。"
+    },
+    {
+      "category": "jewelry",
+      "text": "18K金表示质量的18/24为黄金（75%）；18 ct的宝石则重3.6克。"
+    },
+    {
+      "category": "jewelry",
+      "text": "天然钻石由地球深处的地质过程形成；实验室培育钻石由技术手段形成。"
+    },
+    {
+      "category": "jewelry",
+      "text": "HPHT指高温高压生长，CVD指化学气相沉积，是两种培育钻石的方法。"
+    },
+    {
+      "category": "jewelry",
+      "text": "天然钻石和实验室培育钻石都是结晶碳，化学和物理性质基本相同。"
+    },
+    {
+      "category": "jewelry",
+      "text": "立方氧化锆和莫桑石可能外观类似钻石，但化学组成和性质不同。"
+    },
+    {
+      "category": "jewelry",
+      "text": "钻石形状描述外轮廓；切工质量关注比例、刻面和抛光对光学效果的影响。"
+    },
+    {
+      "category": "jewelry",
+      "text": "克拉重量衡量质量而非直径；重量相同的两颗钻石看起来可能大小不同。"
+    },
+    {
+      "category": "jewelry",
+      "text": "钻石净度考虑内部内含物以及表面的瑕疵。"
+    },
+    {
+      "category": "jewelry",
+      "text": "肉眼无法可靠区分天然钻石和实验室培育钻石；专业宝石学检测有助于确认来源和处理情况。"
+    },
+    {
+      "category": "jewelry",
+      "text": "外观相似不保证钻石价格或转售价值相同；来源、品质和市场需求均可能产生影响。"
     }
   ],
   "ja": [
@@ -14578,6 +15854,50 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "crypto",
       "text": "XPTUSDとXPDUSDはBybit TradFiのプラチナ・パラジウム伝統市場商品の例で、必ずしも暗号資産トークンではありません。"
+    },
+    {
+      "category": "jewelry",
+      "text": "20 gの宝石は鉱物の種類にかかわらず100 ctです。"
+    },
+    {
+      "category": "jewelry",
+      "text": "18K金は質量の18/24が金（75%）であることを示し、18 ctの宝石は3.6 gです。"
+    },
+    {
+      "category": "jewelry",
+      "text": "天然ダイヤモンドは地球深部の地質学的過程で形成され、ラボグロウンダイヤモンドは技術によって成長します。"
+    },
+    {
+      "category": "jewelry",
+      "text": "HPHTは高温高圧法、CVDは化学気相成長法であり、ダイヤモンドを育成する二つの方法です。"
+    },
+    {
+      "category": "jewelry",
+      "text": "天然およびラボグロウンダイヤモンドは結晶性炭素で、化学的・物理的性質は本質的に同じです。"
+    },
+    {
+      "category": "jewelry",
+      "text": "キュービックジルコニアやモアサナイトはダイヤモンドに似ることがありますが、化学組成と性質が異なります。"
+    },
+    {
+      "category": "jewelry",
+      "text": "ダイヤモンドの形は輪郭を示し、カットの品質は比率、ファセット、研磨が光の効果に与える影響を指します。"
+    },
+    {
+      "category": "jewelry",
+      "text": "カラット重量は直径でなく質量です。同じ重量の二つのダイヤモンドでも見た目の大きさが異なることがあります。"
+    },
+    {
+      "category": "jewelry",
+      "text": "ダイヤモンドのクラリティは石の内部の内包物と表面の傷などを考慮します。"
+    },
+    {
+      "category": "jewelry",
+      "text": "天然とラボグロウンのダイヤモンドを肉眼で確実に識別することはできません。専門的な宝石学検査が成因や処理の判定に役立ちます。"
+    },
+    {
+      "category": "jewelry",
+      "text": "見た目が似ていても同じ価格や再販価値になるとは限りません。成因、品質、需要が影響します。"
     }
   ],
   "ko": [
@@ -15064,6 +16384,50 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "crypto",
       "text": "XPTUSD와 XPDUSD는 Bybit TradFi의 전통적 백금·팔라듐 시장 상품 예이며 반드시 가상자산 토큰인 것은 아닙니다."
+    },
+    {
+      "category": "jewelry",
+      "text": "질량이 20 g인 보석은 광물의 종류와 무관하게 100 ct입니다."
+    },
+    {
+      "category": "jewelry",
+      "text": "18K 금은 질량의 18/24가 금(75%)이라는 뜻이며 18 ct 보석은 3.6 g입니다."
+    },
+    {
+      "category": "jewelry",
+      "text": "천연 다이아몬드는 지구 깊은 곳에서 지질학적 과정으로, 랩그로운 다이아몬드는 기술로 형성됩니다."
+    },
+    {
+      "category": "jewelry",
+      "text": "HPHT는 고압·고온 성장법이고 CVD는 화학 기상 증착법이며 다이아몬드를 성장시키는 두 가지 방법입니다."
+    },
+    {
+      "category": "jewelry",
+      "text": "천연 및 랩그로운 다이아몬드는 결정질 탄소로 이루어지며 화학적·물리적 특성이 본질적으로 같습니다."
+    },
+    {
+      "category": "jewelry",
+      "text": "큐빅 지르코니아와 모이사나이트는 다이아몬드와 비슷해 보일 수 있지만 화학적 조성과 특성이 다릅니다."
+    },
+    {
+      "category": "jewelry",
+      "text": "다이아몬드의 형태는 윤곽을, 컷 품질은 비율과 패싯 및 연마가 빛에 미치는 영향을 나타냅니다."
+    },
+    {
+      "category": "jewelry",
+      "text": "캐럿 중량은 지름이 아닌 질량입니다. 질량이 같은 두 다이아몬드도 크기가 달라 보일 수 있습니다."
+    },
+    {
+      "category": "jewelry",
+      "text": "다이아몬드 투명도는 내부 내포물과 표면 결함을 고려합니다."
+    },
+    {
+      "category": "jewelry",
+      "text": "천연 및 랩그로운 다이아몬드를 육안으로 확실히 구별하기는 어렵습니다. 전문 보석학 검사가 기원과 처리 여부 확인에 도움이 됩니다."
+    },
+    {
+      "category": "jewelry",
+      "text": "겉모습이 비슷해도 가격이나 재판매 가치가 같다는 보장은 없으며 기원, 품질, 시장 수요가 영향을 미칠 수 있습니다."
     }
   ],
   "hi": [
@@ -15550,6 +16914,50 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "crypto",
       "text": "XPTUSD और XPDUSD Bybit TradFi के प्लैटिनम और पैलेडियम के पारंपरिक बाज़ार उत्पादों के उदाहरण हैं, ज़रूरी नहीं कि क्रिप्टो टोकन हों।"
+    },
+    {
+      "category": "jewelry",
+      "text": "20 ग्राम के रत्न का द्रव्यमान 100 ct है, चाहे वह कोई भी खनिज हो।"
+    },
+    {
+      "category": "jewelry",
+      "text": "18K सोना द्रव्यमान के 18/24 हिस्से सोना (75%) होने का संकेत है; 18 ct रत्न का द्रव्यमान 3.6 ग्राम है।"
+    },
+    {
+      "category": "jewelry",
+      "text": "प्राकृतिक हीरे पृथ्वी की गहराई में भूवैज्ञानिक प्रक्रियाओं से बनते हैं; प्रयोगशाला वाले तकनीक से उगाए जाते हैं।"
+    },
+    {
+      "category": "jewelry",
+      "text": "HPHT का अर्थ उच्च दबाव और उच्च तापमान में वृद्धि है, CVD का अर्थ रासायनिक वाष्प निक्षेपण; ये हीरे उगाने की दो विधियाँ हैं।"
+    },
+    {
+      "category": "jewelry",
+      "text": "प्राकृतिक और प्रयोगशाला के हीरे क्रिस्टलीय कार्बन से बने होते हैं और उनके रासायनिक तथा भौतिक गुण मूलतः समान हैं।"
+    },
+    {
+      "category": "jewelry",
+      "text": "क्यूबिक ज़िरकोनिया और मोइसानाइट हीरे जैसे दिख सकते हैं, पर उनका रासायनिक संघटन और गुण अलग हैं।"
+    },
+    {
+      "category": "jewelry",
+      "text": "हीरे का आकार बाहरी रूप बताता है; कट की गुणवत्ता अनुपात, फलकों और पॉलिश के प्रकाश पर प्रभाव से जुड़ी है।"
+    },
+    {
+      "category": "jewelry",
+      "text": "कैरेट वजन द्रव्यमान बताता है, व्यास नहीं; समान वजन के दो हीरे अलग आकार के दिख सकते हैं।"
+    },
+    {
+      "category": "jewelry",
+      "text": "हीरे की स्वच्छता में आंतरिक समावेशन और सतह के दोष देखे जाते हैं।"
+    },
+    {
+      "category": "jewelry",
+      "text": "प्राकृतिक और प्रयोगशाला के हीरों को खुली आँख से विश्वसनीय रूप से अलग नहीं किया जा सकता; विशेषज्ञ रत्न-परीक्षण उद्गम और उपचार पहचानने में मदद करता है।"
+    },
+    {
+      "category": "jewelry",
+      "text": "समान दिखने वाले हीरों की कीमत या पुनर्विक्रय मूल्य समान होना तय नहीं; उद्गम, गुणवत्ता और माँग प्रभाव डाल सकते हैं।"
     }
   ],
   "bn": [
@@ -16036,6 +17444,50 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "crypto",
       "text": "XPTUSD ও XPDUSD Bybit TradFi-তে প্ল্যাটিনাম ও প্যালাডিয়ামের প্রচলিত বাজার পণ্যের উদাহরণ, অগত্যা ক্রিপ্টো টোকেন নয়।"
+    },
+    {
+      "category": "jewelry",
+      "text": "20 গ্রাম ভরের রত্নের ভর 100 ct, খনিজের ধরন যাই হোক না কেন।"
+    },
+    {
+      "category": "jewelry",
+      "text": "18K সোনা মানে ভরের 18/24 অংশ সোনা (75%); কিন্তু 18 ct রত্নের ভর 3.6 গ্রাম।"
+    },
+    {
+      "category": "jewelry",
+      "text": "প্রাকৃতিক হীরা পৃথিবীর গভীরে ভূতাত্ত্বিক প্রক্রিয়ায় তৈরি হয়; ল্যাবের হীরা প্রযুক্তিতে উৎপন্ন হয়।"
+    },
+    {
+      "category": "jewelry",
+      "text": "HPHT হলো উচ্চ চাপ ও তাপমাত্রায় বৃদ্ধি, CVD হলো রাসায়নিক বাষ্প জমা; হীরা তৈরির দুটি পদ্ধতি।"
+    },
+    {
+      "category": "jewelry",
+      "text": "প্রাকৃতিক ও ল্যাবে তৈরি হীরা স্ফটিক কার্বন দিয়ে গঠিত এবং মূলত একই রাসায়নিক ও ভৌত বৈশিষ্ট্যের অধিকারী।"
+    },
+    {
+      "category": "jewelry",
+      "text": "কিউবিক জিরকোনিয়া ও মোয়াসানাইট হীরার মতো দেখতে পারে, তবে রাসায়নিক গঠন ও বৈশিষ্ট্য আলাদা।"
+    },
+    {
+      "category": "jewelry",
+      "text": "হীরার আকৃতি বাইরের রেখা বোঝায়; কাটের মান নির্ভর করে অনুপাত, ফ্যাসেট ও পালিশের আলোয় প্রভাবের ওপর।"
+    },
+    {
+      "category": "jewelry",
+      "text": "ক্যারেট ওজন ভর মাপে, ব্যাস নয়; সমান ভরের দুটি হীরা আকারে আলাদা দেখাতে পারে।"
+    },
+    {
+      "category": "jewelry",
+      "text": "হীরার স্বচ্ছতা পাথরের অভ্যন্তরের অন্তর্ভুক্ত বস্তু ও পৃষ্ঠের ত্রুটি বিবেচনা করে।"
+    },
+    {
+      "category": "jewelry",
+      "text": "প্রাকৃতিক ও ল্যাবের হীরা খালি চোখে নির্ভরযোগ্যভাবে আলাদা করা যায় না; বিশেষ রত্নবৈজ্ঞানিক পরীক্ষা উৎস ও প্রক্রিয়াকরণ শনাক্ত করতে সহায়তা করে।"
+    },
+    {
+      "category": "jewelry",
+      "text": "একই রকম দেখালেও হীরার দাম বা পুনর্বিক্রয় মূল্য একই হওয়ার নিশ্চয়তা নেই; উৎস, গুণমান ও চাহিদা প্রভাব ফেলতে পারে।"
     }
   ],
   "ur": [
@@ -16522,6 +17974,50 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "crypto",
       "text": "XPTUSD اور XPDUSD Bybit TradFi میں پلاٹینم اور پیلاڈیم کے روایتی مارکیٹ پروڈکٹس کی مثالیں ہیں، لازماً کرپٹو ٹوکن نہیں۔"
+    },
+    {
+      "category": "jewelry",
+      "text": "20 گرام کمیت والا قیمتی پتھر 100 ct ہے، خواہ اس کا معدنی مادہ کوئی بھی ہو۔"
+    },
+    {
+      "category": "jewelry",
+      "text": "18K سونے کا مطلب کمیت کا 18/24 حصہ سونا (75%) ہے؛ جبکہ 18 ct کا پتھر 3.6 گرام وزن رکھتا ہے۔"
+    },
+    {
+      "category": "jewelry",
+      "text": "قدرتی ہیرے زمین کی گہرائی میں ارضیاتی عمل سے بنتے ہیں؛ لیبارٹری کے ہیرے ٹیکنالوجی سے اگائے جاتے ہیں۔"
+    },
+    {
+      "category": "jewelry",
+      "text": "HPHT سے مراد بلند دباؤ اور درجہ حرارت میں افزائش ہے، CVD کیمیائی بخاراتی تہہ نشینی؛ یہ ہیرے اگانے کے دو طریقے ہیں۔"
+    },
+    {
+      "category": "jewelry",
+      "text": "قدرتی اور لیبارٹری کے ہیرے قلمی کاربن سے بنتے ہیں اور بنیادی طور پر یکساں کیمیائی و طبعی خصوصیات رکھتے ہیں۔"
+    },
+    {
+      "category": "jewelry",
+      "text": "کیوبک زرکونیا اور موئسانائٹ ہیرے جیسے لگ سکتے ہیں مگر کیمیائی ترکیب اور خصوصیات مختلف ہیں۔"
+    },
+    {
+      "category": "jewelry",
+      "text": "ہیرے کی شکل بیرونی خاکہ بتاتی ہے؛ تراش کا معیار تناسب، رخ اور پالش کے روشنی پر اثر سے متعلق ہے۔"
+    },
+    {
+      "category": "jewelry",
+      "text": "قیراطی وزن کمیت بتاتا ہے، قطر نہیں؛ برابر وزن کے دو ہیرے مختلف سائز کے نظر آ سکتے ہیں۔"
+    },
+    {
+      "category": "jewelry",
+      "text": "ہیرے کی شفافیت میں اندرونی شمولیات اور سطحی نقائص کو مدنظر رکھا جاتا ہے۔"
+    },
+    {
+      "category": "jewelry",
+      "text": "قدرتی اور لیبارٹری کے ہیروں کو ننگی آنکھ سے معتبر طور پر الگ نہیں کیا جا سکتا؛ خصوصی علمِ جواہر کی جانچ اصل اور ٹریٹمنٹ پہچاننے میں مدد دیتی ہے۔"
+    },
+    {
+      "category": "jewelry",
+      "text": "یکساں ظاہری صورت یکساں قیمت یا دوبارہ فروخت کی قدر کی ضمانت نہیں؛ اصل، معیار اور طلب اثر انداز ہو سکتے ہیں۔"
     }
   ],
   "id": [
@@ -17008,6 +18504,50 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "crypto",
       "text": "XPTUSD dan XPDUSD adalah contoh produk pasar tradisional platina dan paladium di Bybit TradFi, tidak selalu token kripto."
+    },
+    {
+      "category": "jewelry",
+      "text": "Batu permata bermassa 20 g memiliki massa 100 ct, apa pun jenis mineralnya."
+    },
+    {
+      "category": "jewelry",
+      "text": "Emas 18K berarti 18/24 emas berdasarkan massa (75%); batu permata 18 ct justru bermassa 3,6 g."
+    },
+    {
+      "category": "jewelry",
+      "text": "Berlian alami terbentuk melalui proses geologis jauh di dalam Bumi; berlian laboratorium melalui teknologi."
+    },
+    {
+      "category": "jewelry",
+      "text": "HPHT adalah pertumbuhan dengan tekanan dan suhu tinggi, CVD deposisi uap kimia; dua metode penumbuhan berlian."
+    },
+    {
+      "category": "jewelry",
+      "text": "Berlian alami dan laboratorium terdiri dari karbon kristal dengan sifat kimia dan fisika yang pada dasarnya sama."
+    },
+    {
+      "category": "jewelry",
+      "text": "Zirkonia kubik dan moissanite dapat menyerupai berlian, tetapi memiliki komposisi kimia dan sifat berbeda."
+    },
+    {
+      "category": "jewelry",
+      "text": "Bentuk berlian menggambarkan garis luar; kualitas potongan membahas pengaruh proporsi, faset dan pemolesan terhadap cahaya."
+    },
+    {
+      "category": "jewelry",
+      "text": "Berat karat mengukur massa, bukan diameter; dua berlian berbobot sama dapat terlihat berbeda ukuran."
+    },
+    {
+      "category": "jewelry",
+      "text": "Kejernihan berlian mempertimbangkan inklusi di dalam batu dan cacat pada permukaan."
+    },
+    {
+      "category": "jewelry",
+      "text": "Berlian alami dan laboratorium tidak dapat dibedakan secara andal dengan mata telanjang; pengujian gemologi khusus membantu mengidentifikasi asal dan perlakuan."
+    },
+    {
+      "category": "jewelry",
+      "text": "Tampilan serupa tidak menjamin harga atau nilai jual kembali yang sama; asal, kualitas dan permintaan pasar dapat berpengaruh."
     }
   ],
   "vi": [
@@ -17494,6 +19034,50 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "crypto",
       "text": "XPTUSD và XPDUSD là ví dụ sản phẩm thị trường truyền thống platin và paladi trên Bybit TradFi, không nhất thiết là token tiền mã hóa."
+    },
+    {
+      "category": "jewelry",
+      "text": "Đá quý nặng 20 g có khối lượng 100 ct, bất kể loại khoáng vật."
+    },
+    {
+      "category": "jewelry",
+      "text": "Vàng 18K nghĩa là 18/24 khối lượng là vàng (75%); còn đá quý 18 ct nặng 3,6 g."
+    },
+    {
+      "category": "jewelry",
+      "text": "Kim cương tự nhiên hình thành qua quá trình địa chất sâu trong Trái Đất; kim cương phòng thí nghiệm hình thành nhờ công nghệ."
+    },
+    {
+      "category": "jewelry",
+      "text": "HPHT là tăng trưởng ở áp suất và nhiệt độ cao; CVD là lắng đọng hơi hóa học, hai phương pháp nuôi cấy kim cương."
+    },
+    {
+      "category": "jewelry",
+      "text": "Kim cương tự nhiên và phòng thí nghiệm đều là carbon tinh thể và có tính chất hóa học, vật lý về cơ bản giống nhau."
+    },
+    {
+      "category": "jewelry",
+      "text": "Zirconia lập phương và moissanite có thể giống kim cương nhưng thành phần hóa học và tính chất khác."
+    },
+    {
+      "category": "jewelry",
+      "text": "Hình dạng kim cương mô tả đường viền; chất lượng giác cắt nói về ảnh hưởng của tỷ lệ, mặt giác và đánh bóng đến ánh sáng."
+    },
+    {
+      "category": "jewelry",
+      "text": "Trọng lượng carat đo khối lượng, không phải đường kính; hai viên kim cương cùng trọng lượng có thể trông khác kích thước."
+    },
+    {
+      "category": "jewelry",
+      "text": "Độ tinh khiết kim cương xem xét các bao thể bên trong và khuyết điểm bề mặt."
+    },
+    {
+      "category": "jewelry",
+      "text": "Không thể phân biệt đáng tin cậy kim cương tự nhiên và phòng thí nghiệm bằng mắt thường; xét nghiệm đá quý chuyên biệt giúp nhận diện nguồn gốc và xử lý."
+    },
+    {
+      "category": "jewelry",
+      "text": "Vẻ ngoài giống nhau không đảm bảo giá hay giá trị bán lại bằng nhau; nguồn gốc, chất lượng và nhu cầu có thể ảnh hưởng."
     }
   ],
   "th": [
@@ -17980,6 +19564,50 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "crypto",
       "text": "XPTUSD และ XPDUSD เป็นตัวอย่างผลิตภัณฑ์ตลาดดั้งเดิมของแพลทินัมและแพลเลเดียมใน Bybit TradFi ไม่จำเป็นต้องเป็นโทเคนคริปโต"
+    },
+    {
+      "category": "jewelry",
+      "text": "อัญมณีมวล 20 กรัมเท่ากับ 100 ct ไม่ว่าจะเป็นแร่ชนิดใด"
+    },
+    {
+      "category": "jewelry",
+      "text": "ทอง 18K หมายถึงทองคำ 18/24 ของมวล (75%); อัญมณี 18 ct มีมวล 3.6 กรัม"
+    },
+    {
+      "category": "jewelry",
+      "text": "เพชรธรรมชาติเกิดจากกระบวนการทางธรณีวิทยาลึกในโลก ส่วนเพชรห้องปฏิบัติการเกิดจากเทคโนโลยี"
+    },
+    {
+      "category": "jewelry",
+      "text": "HPHT คือการปลูกที่ความดันและอุณหภูมิสูง ส่วน CVD คือการสะสมไอเคมี เป็นสองวิธีปลูกเพชร"
+    },
+    {
+      "category": "jewelry",
+      "text": "เพชรธรรมชาติและเพชรที่ปลูกในห้องปฏิบัติการเป็นคาร์บอนผลึกและมีสมบัติทางเคมีกับกายภาพเหมือนกันในสาระสำคัญ"
+    },
+    {
+      "category": "jewelry",
+      "text": "คิวบิกเซอร์โคเนียและมอยซาไนต์อาจคล้ายเพชร แต่มีองค์ประกอบและสมบัติทางเคมีต่างกัน"
+    },
+    {
+      "category": "jewelry",
+      "text": "รูปทรงเพชรหมายถึงโครงร่าง ส่วนคุณภาพการเจียระไนเกี่ยวข้องกับผลของสัดส่วน หน้าเจียระไน และการขัดต่อแสง"
+    },
+    {
+      "category": "jewelry",
+      "text": "น้ำหนักกะรัตเป็นมวล ไม่ใช่เส้นผ่านศูนย์กลาง เพชรสองเม็ดที่หนักเท่ากันอาจดูมีขนาดต่างกัน"
+    },
+    {
+      "category": "jewelry",
+      "text": "ความสะอาดของเพชรพิจารณาตำหนิภายในและรอยตำหนิบนพื้นผิว"
+    },
+    {
+      "category": "jewelry",
+      "text": "ตาเปล่าไม่สามารถแยกเพชรธรรมชาติกับเพชรห้องปฏิบัติการได้อย่างน่าเชื่อถือ การทดสอบอัญมณีเฉพาะทางช่วยระบุแหล่งกำเนิดและการปรับปรุงคุณภาพ"
+    },
+    {
+      "category": "jewelry",
+      "text": "รูปลักษณ์ใกล้เคียงไม่รับประกันราคาหรือมูลค่าขายต่อเท่ากัน แหล่งกำเนิด คุณภาพ และความต้องการอาจมีผล"
     }
   ],
   "fil": [
@@ -18466,6 +20094,50 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "crypto",
       "text": "Ang XPTUSD at XPDUSD ay halimbawa ng tradisyunal na platinum at palladium market products sa Bybit TradFi, hindi kinakailangang crypto token."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ang batong hiyas na 20 g ay may masang 100 ct, anuman ang uri ng mineral."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ang 18K gold ay nangangahulugang 18/24 ginto batay sa masa (75%); ang 18 ct na hiyas naman ay 3.6 g."
+    },
+    {
+      "category": "jewelry",
+      "text": "Nabubuo ang natural na diyamante sa mga prosesong heolohikal sa kailaliman ng Daigdig; ang diyamante sa laboratoryo sa pamamagitan ng teknolohiya."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ang HPHT ay paglaki sa mataas na presyon at temperatura, at CVD ay chemical vapor deposition; dalawang paraan ng pagpapalaki ng diyamante."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ang natural at laboratory-grown na diyamante ay kristal na carbon at may halos magkaparehong katangiang kemikal at pisikal."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ang cubic zirconia at moissanite ay maaaring kamukha ng diyamante, ngunit iba ang kemikal na komposisyon at katangian."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ang hugis ng diyamante ay panlabas na balangkas; ang kalidad ng cut ay epekto ng proporsyon, facets at polishing sa liwanag."
+    },
+    {
+      "category": "jewelry",
+      "text": "Ang bigat sa carat ay masa, hindi diameter; dalawang diyamanteng magkapareho ang bigat ay maaaring magmukhang magkaiba ang laki."
+    },
+    {
+      "category": "jewelry",
+      "text": "Isinasaalang-alang ng clarity ng diyamante ang inclusions sa loob at mga depekto sa ibabaw ng bato."
+    },
+    {
+      "category": "jewelry",
+      "text": "Hindi maaasahang mapag-iba sa mata lamang ang natural at laboratory-grown na diyamante; nakatutulong ang espesyal na gemological testing sa pagtukoy sa pinagmulan at treatment."
+    },
+    {
+      "category": "jewelry",
+      "text": "Hindi ginagarantiya ng magkatulad na hitsura ang parehong presyo o resale value; maaaring makaapekto ang pinagmulan, kalidad at demand."
     }
   ],
   "sw": [
@@ -18952,6 +20624,50 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "crypto",
       "text": "XPTUSD na XPDUSD ni mifano ya bidhaa za soko la kawaida la platinamu na paladiamu kwenye Bybit TradFi, si lazima tokeni za kripto."
+    },
+    {
+      "category": "jewelry",
+      "text": "Kito chenye masi ya gramu 20 kina masi ya 100 ct bila kujali aina ya madini."
+    },
+    {
+      "category": "jewelry",
+      "text": "Dhahabu 18K ina maana sehemu 18/24 za dhahabu kwa masi (75%); kito cha 18 ct, kwa upande mwingine, kina gramu 3.6."
+    },
+    {
+      "category": "jewelry",
+      "text": "Almasi za asili huundwa na michakato ya kijiolojia ndani kabisa ya Dunia; almasi za maabara huundwa kwa teknolojia."
+    },
+    {
+      "category": "jewelry",
+      "text": "HPHT ni ukuzaji kwa shinikizo na joto la juu; CVD ni utuaji wa mvuke kwa njia ya kemikali, njia mbili za kukuza almasi."
+    },
+    {
+      "category": "jewelry",
+      "text": "Almasi za asili na za maabara zinaundwa na kaboni ya fuwele na kimsingi zina tabia sawa za kikemikali na kifizikia."
+    },
+    {
+      "category": "jewelry",
+      "text": "Zirconia ya ujazo na moissanite zinaweza kufanana na almasi, lakini zina muundo wa kikemikali na tabia tofauti."
+    },
+    {
+      "category": "jewelry",
+      "text": "Umbo la almasi huelezea muhtasari wa nje; ubora wa ukataji unahusu jinsi vipimo, nyuso na ung'arishaji vinavyoathiri mwanga."
+    },
+    {
+      "category": "jewelry",
+      "text": "Uzito kwa karati hupima masi, si kipenyo; almasi mbili zenye masi sawa zinaweza kuonekana za ukubwa tofauti."
+    },
+    {
+      "category": "jewelry",
+      "text": "Uwazi wa almasi huzingatia chembe zilizonaswa ndani na kasoro kwenye uso."
+    },
+    {
+      "category": "jewelry",
+      "text": "Almasi za asili na za maabara haziwezi kutofautishwa kwa uhakika kwa macho pekee; vipimo maalumu vya vito husaidia kutambua asili na matibabu."
+    },
+    {
+      "category": "jewelry",
+      "text": "Mwonekano unaofanana hauhakikishi bei au thamani sawa ya kuuza tena; asili, ubora na mahitaji yanaweza kuathiri."
     }
   ],
   "sr": [
@@ -19438,6 +21154,50 @@ window.SLKnowledgeExtraFacts={
     {
       "category": "crypto",
       "text": "XPTUSD i XPDUSD su primeri tradicionalnih proizvoda platine i paladijuma na Bybit TradFi, ne nužno kripto-tokeni."
+    },
+    {
+      "category": "jewelry",
+      "text": "Dragi kamen mase 20 g ima 100 ct bez obzira na vrstu minerala."
+    },
+    {
+      "category": "jewelry",
+      "text": "Zlato 18K znači 18/24 zlata po masi (75%); kamen od 18 ct teži 3,6 g."
+    },
+    {
+      "category": "jewelry",
+      "text": "Prirodni dijamanti nastaju geološkim procesima duboko u Zemlji; laboratorijski pomoću tehnologije."
+    },
+    {
+      "category": "jewelry",
+      "text": "HPHT je rast pri visokom pritisku i temperaturi, CVD hemijsko taloženje iz parne faze; dve metode rasta dijamanata."
+    },
+    {
+      "category": "jewelry",
+      "text": "Prirodni i laboratorijski dijamanti imaju kristalni ugljenik i u osnovi ista hemijska i fizička svojstva."
+    },
+    {
+      "category": "jewelry",
+      "text": "Kubni cirkonijum i moisanit mogu ličiti na dijamante, ali imaju drugačiji hemijski sastav i svojstva."
+    },
+    {
+      "category": "jewelry",
+      "text": "Oblik dijamanta opisuje konturu; kvalitet brušenja govori kako proporcije, fasete i poliranje utiču na svetlost."
+    },
+    {
+      "category": "jewelry",
+      "text": "Karatna masa je masa, ne prečnik; dva jednako teška dijamanta mogu izgledati različito po veličini."
+    },
+    {
+      "category": "jewelry",
+      "text": "Čistoća dijamanta uzima u obzir unutrašnje inkluzije i površinske nedostatke."
+    },
+    {
+      "category": "jewelry",
+      "text": "Prirodni i laboratorijski dijamanti ne mogu se pouzdano razlikovati golim okom; specijalizovani gemološki testovi pomažu u utvrđivanju porekla i obrade."
+    },
+    {
+      "category": "jewelry",
+      "text": "Sličan izgled ne garantuje istu cenu ili vrednost preprodaje; poreklo, kvalitet i potražnja mogu uticati."
     }
   ]
 };
