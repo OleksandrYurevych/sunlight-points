@@ -1,0 +1,1510 @@
+{
+  "version": 1,
+  "locale": "hr",
+  "entries": {
+    "Budget": [
+      "Proračun",
+      "Proračun planira prihode i rashode u određenom razdoblju. Uz prihod od 1.000 i rashode od 800 preostaje 200 za raspodjelu."
+    ],
+    "Savings": [
+      "Štednja",
+      "Štednja su sredstva ostavljena za buduće potrebe. Odvajanjem 50 mjesečno tijekom 12 mjeseci nastaje 600 prije kamata."
+    ],
+    "Inflation": [
+      "Inflacija",
+      "Inflacija je trajan rast opće razine cijena koji smanjuje kupovnu moć. Ako košarica stoji 100, a poslije 110, cijena joj je porasla 10 %."
+    ],
+    "Liquidity": [
+      "Likvidnost",
+      "Likvidnost je mogućnost brzog trgovanja bez velikog utjecaja na cijenu. Tržište s mnogo kupaca blizu trenutačne cijene likvidnije je od tržišta sa samo jednom udaljenom ponudom."
+    ],
+    "Interest": [
+      "Kamata",
+      "Kamata je trošak posudbe ili naknada za pozajmljivanje kapitala. Uz godišnju jednostavnu kamatu od 5 %, 1.000 donosi ili stoji 50 tijekom godine prije naknada."
+    ],
+    "Diversification": [
+      "Diversifikacija",
+      "Diversifikacija raspoređuje izloženost na različite izvore rizika. Držanje triju imovina koje različito reagiraju na događaje može smanjiti koncentraciju, ali ne uklanja gubitke."
+    ],
+    "Risk": [
+      "Rizik",
+      "Rizik je neizvjesnost ishoda, uključujući gubitak, odgođeni pristup ili neuspjeh. Imovina s mogućim padom od 20 % ima rizik gubitka čak i ako može porasti."
+    ],
+    "Cash flow": [
+      "Novčani tok",
+      "Novčani tok mjeri stvarno primljeni i isplaćeni novac. Tvrtka koja ovaj tjedan primi 300 i plati 400 ima neto tok −100 čak i ako je knjižila dobit."
+    ],
+    "Asset": [
+      "Imovina",
+      "Imovina je sredstvo koje se kontrolira ili posjeduje i može donijeti gospodarsku korist. Novac, oprema ili financijsko potraživanje mogu biti imovina čija se vrijednost mijenja."
+    ],
+    "Liability": [
+      "Obveza",
+      "Obveza je postojeća dužnost prijenosa sredstava. Preostali zajam od 500 obveza je čak i ako otplata dospijeva iduće godine."
+    ],
+    "Order": [
+      "Nalog",
+      "Nalog daje tržištu uputu za kupnju ili prodaju pod određenim uvjetima. Ponuda 100 jedinica za 50 jedinica druge imovine stvara nalog, ne nužno izvršenu transakciju."
+    ],
+    "Limit order": [
+      "Limitirani nalog",
+      "Kupovni limit određuje najvišu, a prodajni najnižu cijenu. Kupovni limit 10 dopušta cijenu 10 ili nižu, ali ne mora biti izvršen. Automatsko uparivanje SunPoint Centera koristi točnu cijenu i količinu."
+    ],
+    "Order book": [
+      "Knjiga naloga",
+      "Knjiga naloga prikazuje otvorene kupovne i prodajne ponude po različitim cijenama i količinama. Ponuda za kupnju 10 jedinica po 5 ne dokazuje da je trgovanje po 5 već izvršeno."
+    ],
+    "Trading pair": [
+      "Trgovački par",
+      "Par izražava cijenu jedne imovine u drugoj. U paru A/B po 2 jedno A stoji dva B. SP i MV primjeri su virtualne imovine projekta."
+    ],
+    "Trading volume": [
+      "Obujam trgovanja",
+      "Obujam mjeri izvršene transakcije u razdoblju, u jedinicama ili kotiranoj vrijednosti. Transakcije od 10 i 15 jedinica daju obujam 25; otvoreni nalozi ne računaju se."
+    ],
+    "Candlestick": [
+      "Svijeća",
+      "Svijeća prikazuje početnu, najvišu, najnižu i završnu cijenu intervala. Uz O=10, H=14, L=9, C=12 tijelo se proteže od 10 do 12, a sjene do 9 i 14."
+    ],
+    "Spread": [
+      "Raspon kupovne i prodajne cijene (spread)",
+      "Spread je razlika između najbolje prodajne i najbolje kupovne cijene. Ako kupci nude 98, a prodavatelji traže 100, spread je 2; neizravni je trošak trgovanja, a ne naknada."
+    ],
+    "Reserved assets": [
+      "Rezervirana imovina",
+      "Imovina rezervirana za otvoreni nalog ne može se ponovno potrošiti. Ako je od salda 100 rezervirano 30, dostupno je samo 70 do izvršenja ili oslobađanja."
+    ],
+    "Volatility": [
+      "Volatilnost",
+      "Volatilnost opisuje veličinu promjena cijene, ne njihov smjer. Cijena koja se kreće od 100 do 120 pa 90 promjenjivija je od cijene koja ostaje blizu 100."
+    ],
+    "Commission": [
+      "Provizija",
+      "Provizija je izravna naknada za uslugu ili transakciju. Uz naknadu 2 % na 100, naknada iznosi 2; stvarne naknade ovise o važećim pravilima."
+    ],
+    "Income": [
+      "Prihod",
+      "Prihod je vrijednost zarađena tijekom razdoblja. Plaća 800 i 100 od honorarnog rada daju prihod 900 prije odbitaka."
+    ],
+    "Expense": [
+      "Rashod",
+      "Rashod je trošak nastao radi zadovoljenja potrebe ili poslovanja. Najamnina 300 i hrana 200 ukupno daju 500 rashoda."
+    ],
+    "Profit": [
+      "Dobit",
+      "Dobit su prihodi umanjeni za odgovarajuće rashode razdoblja. Prihod 500 minus troškovi 350 daje dobit 150 prije neuračunatih poreza."
+    ],
+    "Loss": [
+      "Gubitak",
+      "Gubitak nastaje kada troškovi premašuju prihode ili se imovina prodaje ispod nabavne cijene. Kupnja po 100 i prodaja po 80 daju gubitak 20 prije naknada."
+    ],
+    "Net worth": [
+      "Neto imovina",
+      "Neto imovina jednaka je imovini umanjenoj za obveze. Imovina od 5.000 i dugovi od 2.000 ostavljaju neto vrijednost 3.000."
+    ],
+    "Principal": [
+      "Glavnica",
+      "Glavnica je početni ili preostali iznos bez kamata. Kod zajma od 1.000 uz kamatu 50 početna glavnica iznosi 1.000."
+    ],
+    "Compound interest": [
+      "Složena kamata",
+      "Složeno ukamaćivanje primjenjuje prinos na glavnicu i prikupljene prinose. Uz stalnih 10 % godišnje 100 postaje 110 pa 121 nakon dvije godine, bez naknada."
+    ],
+    "Purchasing power": [
+      "Kupovna moć",
+      "Kupovna moć pokazuje što se može kupiti određenim iznosom. Poskupi li kruh s 2 na 2,5, za istih 10 kupuju se četiri kruha umjesto pet."
+    ],
+    "Deflation": [
+      "Deflacija",
+      "Deflacija je trajan pad opće razine cijena. Opći pad od 2 % razlikuje se od rasprodaje jednog proizvoda; realni teret duga može porasti."
+    ],
+    "Emergency fund": [
+      "Fond za hitne slučajeve",
+      "Fond za hitne slučajeve jest dostupna štednja za nepredviđene troškove ili izgubljeni prihod. Iznenadni popravak od 300 pokazuje važnost likvidnosti."
+    ],
+    "Debt": [
+      "Dug",
+      "Dug je posuđena vrijednost koju treba vratiti drugoj strani pod dogovorenim uvjetima. Zajam od 1.000 otplaćen u pet rata od 220 stoji 100 iznad glavnice."
+    ],
+    "Collateral": [
+      "Kolateral",
+      "Kolateral osigurava obvezu i može se preuzeti ili prodati prema ugovoru ako otplata izostane. Zajam osiguran imovinom vrijednom 200 može dovesti tu imovinu u opasnost."
+    ],
+    "Exchange rate": [
+      "Tečaj",
+      "Tečaj izražava cijenu jedne valute u drugoj. Po tečaju 2 B za A, 10 A pretvara se u 20 B prije spreada i naknada."
+    ],
+    "Real return": [
+      "Realni prinos",
+      "Realni prinos prilagođava nominalni inflaciji. Nominalni dobitak 10 % uz inflaciju 5 % znači oko 4,76 % realno: 1,10/1,05−1."
+    ],
+    "ROI": [
+      "Povrat na ulaganje (ROI)",
+      "ROI uspoređuje neto dobit s početnim troškom. Trošak 100 i neto primitak 120 daju ROI 20 %; sam ne uzima u obzir vrijeme."
+    ],
+    "Portfolio": [
+      "Portfelj",
+      "Portfelj je skup imovine koju se drži. Ako stavke 60 i 40 ukupno daju 100, početni udjeli su im 60 % i 40 %."
+    ],
+    "Drawdown": [
+      "Pad od vrhunca (drawdown)",
+      "Drawdown mjeri pad od prethodnog vrhunca. Pad portfelja s 1.000 na 750 iznosi 25 %; povratak na 1.000 zatim zahtijeva rast 33,3 %."
+    ],
+    "Position size": [
+      "Veličina pozicije",
+      "Veličina pozicije jest iznos izložen u transakciji. Kupnja 100 jedinica po 2 znači nominalnu izloženost 200; razlikuje se od mogućeg gubitka."
+    ],
+    "Risk/reward ratio": [
+      "Omjer rizika i nagrade",
+      "Omjer uspoređuje planirani gubitak s mogućim dobitkom. Rizik 10 za mogući dobitak 20 daje 1:2; ne pokazuje vjerojatnost uspjeha."
+    ],
+    "Bid": [
+      "Kupovna ponuda (bid)",
+      "Bid je cijena koju nudi kupac. Aktivne ponude po 9 i 10 čine 10 najboljom kupovnom cijenom."
+    ],
+    "Ask": [
+      "Prodajna ponuda (ask)",
+      "Ask je cijena koju traži prodavatelj. Aktivne ponude po 11 i 12 čine 11 najboljom prodajnom cijenom."
+    ],
+    "Market order": [
+      "Tržišni nalog",
+      "Tržišni nalog traži trenutno izvršenje protiv dostupnih naloga, ne zajamčenu cijenu. Veliki nalog može se izvršiti po nekoliko cijena."
+    ],
+    "Stop order": [
+      "Stop nalog",
+      "Stop nalog aktivira se kad cijena dosegne okidač prema pravilima platforme. Stop tržišni nalog s okidačem 90 može se pri brzom padu izvršiti ispod 90."
+    ],
+    "Stop-limit order": [
+      "Stop limit nalog",
+      "Okidač aktivira limitirani umjesto tržišnog naloga. Prodajni stop 90 s limitom 88 može ostati neizvršen ako cijena skoči na 85."
+    ],
+    "Fill": [
+      "Izvršenje naloga",
+      "Izvršenje je realizirani dio naloga. Ako se trguje s 30 od 100 jedinica, djelomično je izvršeno 30, a preostaje 70 ako je djelomično izvršenje podržano."
+    ],
+    "Maker": [
+      "Maker",
+      "Maker dodaje čekajući nalog u knjigu naloga. Kupovni limit ispod najbolje prodajne cijene često dodaje likvidnost umjesto trenutačnog trgovanja."
+    ],
+    "Taker": [
+      "Taker",
+      "Taker trguje protiv postojećeg naloga i troši dostupnu likvidnost. Tržišna kupnja uparena s postojećim prodajnim nalogom tipičan je primjer."
+    ],
+    "Slippage": [
+      "Cjenovno klizanje (slippage)",
+      "Klizanje je razlika očekivane i stvarne cijene izvršenja. Očekujete li 10, a platite 10,2, nepovoljno klizanje iznosi 0,2 po jedinici."
+    ],
+    "Market depth": [
+      "Dubina tržišta",
+      "Dubina je ponuđena količina na raznim cjenovnim razinama. Ako je dostupno samo 5 jedinica po 10 i 20 po 11, kupnja 10 može dosegnuti drugu razinu."
+    ],
+    "Spot market": [
+      "Spot tržište",
+      "Na spot tržištu imovina se trguje s isporukom prema redovnim pravilima namire platforme. Kupnja novčića na spotu razlikuje se od kupnje ugovora koji prati njegovu cijenu."
+    ],
+    "Futures": [
+      "Terminski ugovor (futures)",
+      "Futures ugovor određuje izloženost imovini za buduću namiru pod standardiziranim uvjetima. Može dobivati ili gubiti vrijednost bez vlasništva nad temeljnom imovinom."
+    ],
+    "Perpetual contract": [
+      "Perpetualni ugovor",
+      "Perpetualni derivat uglavnom nema fiksan rok dospijeća. Plaćanja financiranja i pravila marže utječu na trošak, a pozicije se mogu likvidirati."
+    ],
+    "Leverage": [
+      "Financijska poluga",
+      "Poluga povećava izloženost u odnosu na kapital. Uz maržu 100 i polugu 5× izloženost je 500; nepovoljan pomak 10 % odgovara 50 prije ostalih troškova."
+    ],
+    "Margin": [
+      "Marža",
+      "Marža je kolateral potreban za podršku poziciji s polugom. Početni i održavajući zahtjevi razlikuju se; pad ispod praga održavanja može izazvati likvidaciju."
+    ],
+    "Liquidation": [
+      "Likvidacija",
+      "Likvidacija je prisilno smanjenje ili zatvaranje prema pravilima kolaterala. Pozicija s polugom može se zatvoriti prije odluke vlasnika; naknade i cjenovni jazovi mogu povećati gubitke."
+    ],
+    "Long position": [
+      "Duga pozicija",
+      "Duga pozicija uglavnom dobiva pri rastu cijene imovine, a gubi pri padu. Kupnja po 10 i prodaja po 12 donose 2 po jedinici prije troškova."
+    ],
+    "Short position": [
+      "Kratka pozicija",
+      "Kratka pozicija uglavnom dobiva pri padu cijene, a gubi pri rastu. Prodaja posuđene imovine po 10 i otkup po 8 donose 2 prije troškova; gubici mogu biti znatni."
+    ],
+    "Funding rate": [
+      "Stopa financiranja",
+      "Financiranje je periodično plaćanje između strana mnogih perpetualnih tržišta. Predznak i izračun određuju tko plaća; stopa se može često mijenjati."
+    ],
+    "OHLC": [
+      "OHLC",
+      "OHLC označava početnu, najvišu, najnižu i završnu cijenu. Vrijednosti 10, 13, 8, 11 sažimaju razdoblje, ali ne pokazuju redoslijed cijena unutar njega."
+    ],
+    "Timeframe": [
+      "Vremenski okvir",
+      "Vremenski okvir je interval prikazan jednim stupcem ili svijećom grafikona. Četiri 15-minutna stupca pokrivaju jedan sat, ali satna svijeća skriva njihove unutarnje promjene."
+    ],
+    "Trend": [
+      "Trend",
+      "Trend je postojan smjer cijena tijekom promatranog razdoblja. Viši vrhovi i viša dna mogu opisati uzlazni trend, ali ne jamče nastavak."
+    ],
+    "Support": [
+      "Podrška",
+      "Podrška je područje u kojem je kupnja ranije usporavala pad. Nekoliko odskoka blizu 90 može označiti podršku, ali razina se može probiti."
+    ],
+    "Resistance": [
+      "Otpor",
+      "Otpor je područje u kojem je prodaja ranije usporavala rast. Odbijanja blizu 110 mogu ukazivati na otpor bez predviđanja buduće cijene."
+    ],
+    "Moving average (MA)": [
+      "Pomični prosjek (MA)",
+      "Jednostavni pomični prosjek izglađuje fiksni broj novijih opažanja. Cijene 10, 12, 14 imaju troperiodni prosjek 12; on zaostaje za cijenom."
+    ],
+    "EMA": [
+      "EMA",
+      "EMA daje veću težinu novijim cijenama nego starijima. Reagira brže od jednostavnog prosjeka iste duljine, ali i dalje može davati pogrešne signale."
+    ],
+    "RSI": [
+      "RSI",
+      "RSI je oscilator momentuma koji uspoređuje nedavne dobitke i gubitke na ljestvici 0–100. Vrijednost iznad 70 može označiti snažne nedavne dobitke, ne automatski signal za prodaju."
+    ],
+    "MACD": [
+      "MACD",
+      "MACD obično oduzima sporiji EMA od bržeg EMA-a i uspoređuje sa signalnom linijom. Opisuje momentum trenda; presijecanje linija nije zajamčena prognoza."
+    ],
+    "Bull market": [
+      "Bikovsko tržište",
+      "Bikovsko tržište je tržište koje široko raste tijekom duljeg razdoblja. Jedan pozitivan dan nije dovoljan za njegovo utvrđivanje."
+    ],
+    "Bear market": [
+      "Medvjeđe tržište",
+      "Medvjeđe tržište je trajan široki pad. Privremeni oporavci mogu se dogoditi unutar njega bez završetka duljeg pada."
+    ],
+    "Consolidation": [
+      "Konsolidacija",
+      "Konsolidacija opisuje razdoblje relativno uskog kretanja cijene nakon ili između trendova. Cijene koje osciliraju između 95 i 105 mogu ilustrirati raspon."
+    ],
+    "ATH / ATL": [
+      "ATH / ATL",
+      "ATH i ATL najviša su i najniža zabilježena cijena u određenoj povijesti. Ovise o platformi i obuhvatu podataka te mogu biti premašene."
+    ],
+    "Blockchain": [
+      "Blockchain",
+      "Blockchain pohranjuje uređene zapise u povezanim blokovima ovjerenim prema pravilima mreže. Izmjena starog zapisa uglavnom zahtijeva nadvladavanje sigurnosnih pretpostavki mreže; nije magično nepromjenjiv."
+    ],
+    "Cryptocurrency": [
+      "Kriptovaluta",
+      "Kriptovaluta je digitalna imovina čiji prijenosi koriste kriptografsku autorizaciju i mrežnu knjigu zapisa. Njezina tržišna vrijednost može oscilirati i nije jednaka bankovnom depozitu."
+    ],
+    "Bitcoin (BTC)": [
+      "Bitcoin (BTC)",
+      "Bitcoin je ravnopravna mreža s nativnom imovinom BTC, koja koristi dokaz rada. Transakcije su zapisane u njegovu blockchainu; vlasništvo i cijena zasebna su pitanja."
+    ],
+    "Ethereum (ETH)": [
+      "Ethereum (ETH)",
+      "Ethereum je programabilni blockchain koji koristi ETH za mrežne naknade i sigurnost dokazom uloga. Aplikacije mogu izvršavati pametne ugovore, ne samo prenositi salda."
+    ],
+    "Coin": [
+      "Novčić (coin)",
+      "Novčić je najčešće nativna imovina blockchaina, primjerice BTC na Bitcoinu ili ETH na Ethereumu. Nativni novčići mogu služiti za plaćanje mrežnih naknada."
+    ],
+    "Token": [
+      "Token",
+      "Blockchain token obično predstavlja prava ili salda kojim upravlja ugovor ili protokol na postojećoj mreži. Ne mora imati zaseban blockchain ni tržišnu vrijednost."
+    ],
+    "Altcoin": [
+      "Altcoin",
+      "Altcoin je neformalni naziv za kriptovalute osim Bitcoina, s različitim načinima uporabe. Sam naziv ne govori ništa o kvaliteti ili riziku."
+    ],
+    "Stablecoin": [
+      "Stablecoin",
+      "Stablecoin nastoji pratiti referentnu vrijednost, često fiat valutu. Rezerve, kolateral ili algoritmi mogu podržavati vezanost, ali token je i dalje može izgubiti."
+    ],
+    "Depeg": [
+      "Gubitak vezanosti (depeg)",
+      "Depeg nastaje kada imovina odstupi od ciljane cijene. Token vezan uz dolar koji se trguje po 0,85 dolara pokazuje odstupanje 15 % ispod cilja."
+    ],
+    "Tokenomics": [
+      "Tokenomika",
+      "Tokenomika opisuje ponudu, raspodjelu, rasporede oslobađanja i gospodarske poticaje sustava tokena. Veliko nadolazeće otključavanje može povećati optjecaj bez jamstva pada cijene."
+    ],
+    "Market capitalization": [
+      "Tržišna kapitalizacija",
+      "Tržišna kapitalizacija obično je količina u optjecaju pomnožena trenutačnom cijenom. Milijun jedinica po 2 daje 2 milijuna; nije riječ o uloženom niti dostupnom novcu za povlačenje."
+    ],
+    "Circulating supply": [
+      "Količina u optjecaju",
+      "Količina u optjecaju procjenjuje javno dostupne jedinice prema metodologiji pružatelja podataka. Ako postoji 1.000 tokena, a 400 zaključanih se isključuje, optjecaj može biti 600."
+    ],
+    "Maximum supply": [
+      "Maksimalna ponuda",
+      "Maksimalna ponuda gornja je granica izdavanja prema pravilima protokola, ako postoji. Granica 1.000 ne znači da je svih 1.000 već izdano."
+    ],
+    "FDV": [
+      "Potpuno razrijeđena vrijednost (FDV)",
+      "FDV procjenjuje vrijednost pomoću šire mjere ponude, često maksimalne, pomnožene trenutačnom cijenom. Granica 1.000 po 2 daje 2.000, ovisno o definiciji pružatelja podataka."
+    ],
+    "Minting": [
+      "Izdavanje tokena (minting)",
+      "Minting stvara nove jedinice prema pravilima tokena ili protokola. Izdavanje 100 novih tokena povećava ukupnu ponudu za 100 ako druge promjene to ne nadoknade."
+    ],
+    "Token burn": [
+      "Spaljivanje tokena",
+      "Spaljivanje uklanja tokene iz raspoložive ponude prema pravilima protokola. Spaljivanje 100 od 1.000 ostavlja 900 raspoloživih ako se ništa drugo ne promijeni; cijena ne mora rasti."
+    ],
+    "Vesting": [
+      "Postupno stjecanje prava (vesting)",
+      "Vesting omogućuje dostupnost dodijeljenih tokena prema uvjetima ili rasporedu. Dodjela 120 oslobođenih mjesečno u 12 jednakih mjeseci daje 10 mjesečno."
+    ],
+    "Halving": [
+      "Prepolovljenje (halving)",
+      "Halving prepolavlja određenu emisijsku nagradu protokola. Pad nagrade sa 6 na 3 smanjuje tu sastavnicu izdavanja, ne postojeća salda."
+    ],
+    "Hash": [
+      "Hash",
+      "Hash je sažetak fiksne duljine izračunan iz podataka hash funkcijom. Mala promjena ulaza obično znatno mijenja sažetak; hashiranje nije šifriranje."
+    ],
+    "Block": [
+      "Blok",
+      "Blok grupira zapise i metapodatke prema pravilima blockchaina. Uglavnom upućuje na prethodni blok; mreže se razlikuju po načinu prihvaćanja blokova."
+    ],
+    "Node": [
+      "Čvor",
+      "Čvor je softver ili uređaj koji sudjeluje u mreži. Neki čvorovi samostalno provjeravaju zapise, drugi poslužuju lake klijente ili prosljeđuju podatke."
+    ],
+    "Consensus": [
+      "Konsenzus",
+      "Konsenzus obuhvaća pravila i mehanizme kojima sudionici usuglašavaju valjano stanje knjige zapisa. Različiti protokoli različito rješavaju konkurentske povijesti."
+    ],
+    "Proof of Work (PoW)": [
+      "Dokaz rada (PoW)",
+      "PoW koristi računalni rad kako bi predlaganje konkurentskih povijesti blokova bilo skupo. Rudari Bitcoina traže valjane hasheve, dok čvorovi provjeravaju rezultate."
+    ],
+    "Proof of Stake (PoS)": [
+      "Dokaz uloga (PoS)",
+      "PoS koristi založenu imovinu i poticaje protokola za odabir ili discipliniranje validatora. Pravila se razlikuju, a nepošteno ponašanje može uzrokovati kazne."
+    ],
+    "Mining": [
+      "Rudarenje",
+      "Rudarenje u PoW-u obuhvaća natjecanje u stvaranju valjanih blokova računalnim radom. Nagrade, troškovi opreme i energije određuju gospodarski rezultat; dobit nije zajamčena."
+    ],
+    "Validator": [
+      "Validator",
+      "Validator sudjeluje u provjeri ili predlaganju blokova prema pravilima konsenzusa. U mnogim PoS sustavima mora založiti imovinu i ispunjavati uvjete dostupnosti."
+    ],
+    "Transaction ID (TxID)": [
+      "Identifikator transakcije (TxID)",
+      "Identifikator transakcije označuje mrežnu transakciju i pomaže pronaći njezin status u pregledniku blockchaina. Sam ID ne dokazuje da je izvršenje uspjelo."
+    ],
+    "Confirmation": [
+      "Potvrda",
+      "Potvrda označava uključivanje transakcije ili daljnje blokove prema pravilima mreže. Više potvrda često smanjuje rizik poništenja, ali politike prihvaćanja razlikuju se."
+    ],
+    "Finality": [
+      "Konačnost (finality)",
+      "Konačnost opisuje koliko čvrsto mreža smatra transakciju namirenom. Neki protokoli nude vjerojatnosnu konačnost, drugi izričitu finalizaciju pod određenim pretpostavkama."
+    ],
+    "Mempool": [
+      "Mempool",
+      "Mempool je zbirka transakcija koje čvor drži na čekanju za uključivanje. Čvorovi mogu imati različite skupove čekajućih transakcija, a uključivanje nije zajamčeno."
+    ],
+    "Gas": [
+      "Gas",
+      "Gas mjeri potrošnju računalnih resursa na mrežama poput Ethereuma. Potrošeni gas pomnožen efektivnom cijenom gasa čini dio naknade; složenije operacije često zahtijevaju više gasa."
+    ],
+    "Smart contract": [
+      "Pametni ugovor",
+      "Pametni ugovor je kod koji mreža izvršava radi promjene stanja prema utvrđenim pravilima. Ugovor o pohrani može osloboditi sredstva kad su njegovi programirani uvjeti ispunjeni, ali pogreške koda ili ulaza ostaju moguće."
+    ],
+    "Layer 1": [
+      "Sloj 1 (L1)",
+      "Sloj 1 je osnovni blockchain na kojem vlastiti konsenzus namiruje transakcije. Bitcoin i Ethereum primjeri su; njihova sigurnost i kapacitet razlikuju se."
+    ],
+    "Layer 2": [
+      "Sloj 2 (L2)",
+      "Sustavi sloja 2 obrađuju aktivnosti izvan osnovnog izvršnog sloja i koriste L1 za neke vidove namire ili sigurnosti. Dizajni imaju različite pretpostavke povlačenja i povjerenja."
+    ],
+    "Fork": [
+      "Račvanje (fork)",
+      "Fork je razilaženje povijesti blockchaina ili pravila protokola. Hard fork može stvoriti nekompatibilna pravila; ne stvara uvijek zasebnu trajnu valutu."
+    ],
+    "Bridge": [
+      "Most (bridge)",
+      "Most prenosi poruke ili reprezentacije imovine između mreža. Može zaključati imovinu u jednoj mreži i izdati reprezentaciju u drugoj; neuspjesi mogu uzrokovati gubitke."
+    ],
+    "Oracle": [
+      "Oracle",
+      "Oracle pruža podatke blockchain aplikaciji, primjerice vanjsku cijenu. Ako ugovor o zajmu primi pogrešnu cijenu, njegove odluke također mogu biti pogrešne."
+    ],
+    "DeFi": [
+      "Decentralizirane financije (DeFi)",
+      "DeFi označava financijske aplikacije na blockchain protokolima, često dostupne izravno kroz novčanike. Rizici koda, upravljanja, likvidnosti i oraclea ostaju."
+    ],
+    "CEX": [
+      "Centralizirana burza (CEX)",
+      "CEX je burza kojom upravlja središnja organizacija, često držeći imovinu klijenata. Salda računa mogu biti interne evidencije umjesto izravnih blockchain držanja."
+    ],
+    "DEX": [
+      "Decentralizirana burza (DEX)",
+      "DEX izvršava razmjene kroz blockchain protokole, obično koristeći novčanike korisnika. Neke koriste bazene likvidnosti, druge knjige naloga; rizici pametnih ugovora ostaju."
+    ],
+    "AMM": [
+      "Automatizirani tvorac tržišta (AMM)",
+      "AMM koristi pravilo za određivanje cijene razmjene iz skupne imovine. Uobičajen model koristi x×y=k; kupnja jedne imovine mijenja omjer, a time i kotiranu cijenu."
+    ],
+    "Liquidity pool": [
+      "Bazen likvidnosti",
+      "Bazen drži imovinu dostupnu za razmjene protokola ili druge operacije. Veličina i sastav utječu na kotacije, naknade i izloženost pružatelja."
+    ],
+    "Liquidity provider (LP)": [
+      "Pružatelj likvidnosti (LP)",
+      "LP stavlja imovinu na tržište ili u bazen prema njegovim pravilima. Naknade se mogu akumulirati, ali promjene cijena i kvarovi ugovora mogu uzrokovati gubitke."
+    ],
+    "Impermanent loss": [
+      "Nestalan gubitak (impermanent loss)",
+      "Nestalan gubitak uspoređuje poziciju pružatelja AMM-a s običnim držanjem položene imovine nakon promjene relativnih cijena. Naknade ga mogu nadoknaditi, ali povlačenje može ostvariti manjak."
+    ],
+    "Staking": [
+      "Staking",
+      "Staking protokola veže imovinu za potporu mrežnom konsenzusu i može donijeti nagrade. Zaključavanje, kazne i cjenovni gubici mogu nadmašiti nagrade; burzovni proizvodi mogu djelovati drukčije."
+    ],
+    "Yield farming": [
+      "Uzgoj prinosa (yield farming)",
+      "Yield farming koristi DeFi pozicije za traženje naknada, kamata ili poticajnih tokena. Prikazani prinosi mogu se brzo mijenjati i nisu zajamčena dobit."
+    ],
+    "APR": [
+      "Godišnja postotna stopa (APR)",
+      "APR izražava stopu na godišnjoj razini bez pretpostavke reinvestiranja u jednostavnom primjeru. Uz 12 % jednostavne godišnje kamate, 100 donosi 12 godišnje prije naknada; objave o kreditima mogu uključiti naknade."
+    ],
+    "APY": [
+      "Godišnji postotni prinos (APY)",
+      "APY izražava godišnji rast sa složenim ukamaćivanjem prema navedenim pretpostavkama. Stalnih 1 % mjesečno uz reinvestiranje daje oko 12,68 % godišnje; stvarni ishodi mogu se razlikovati."
+    ],
+    "TVL": [
+      "Ukupna zaključana vrijednost (TVL)",
+      "TVL procjenjuje trenutačnu vrijednost imovine položene u protokolu. TVL može porasti samo zbog porasta cijene tokena; metode brojanja se razlikuju."
+    ],
+    "DAO": [
+      "Decentralizirana autonomna organizacija (DAO)",
+      "DAO koordinira odluke dogovorenim mehanizmima upravljanja, često ugovorima i glasanjem. Glasačka moć može biti koncentrirana; decentralizacija ovisi o dizajnu."
+    ],
+    "NFT": [
+      "Nezamjenjivi token (NFT)",
+      "NFT je token koji se razlikuje identifikatorom umjesto zamjenjivih jedinica. Posjedovanje NFT-a povezanog s umjetnošću ne daje automatski autorska prava."
+    ],
+    "Wallet": [
+      "Novčanik",
+      "Novčanik upravlja vjerodajnicama ili sučeljem za autorizaciju transakcija. Imovina se bilježi u mrežnoj knjizi, ne pohranjuje se fizički u aplikaciji novčanika."
+    ],
+    "Public address": [
+      "Javna adresa",
+      "Adresa identificira odredište ili račun na mreži. Adresa kompatibilna s jednim lancem ne mora biti sigurna na drugom; provjerite mrežu i primatelja."
+    ],
+    "Private key": [
+      "Privatni ključ",
+      "Privatni ključ autorizira potpise koji kontroliraju imovinu ili račune. Svatko tko ga dobije može preuzeti kontrolu; ne smije se dijeliti s podrškom ni unositi na nepoznate stranice."
+    ],
+    "Seed phrase": [
+      "Fraza za oporavak (seed phrase)",
+      "Fraza za oporavak može obnoviti ključeve novčanika prema njegovim pravilima izvođenja. Svatko tko je ima može obnoviti novčanik; nikada je ne otkrivajte u porukama, snimkama zaslona ili videolekcijama."
+    ],
+    "Custodial wallet": [
+      "Skrbnički novčanik",
+      "Skrbnik kontrolira ključeve ili pristup imovini u ime korisnika. Oporavak računa može biti lakši, ali pristup ovisi o solventnosti i politikama pružatelja."
+    ],
+    "Self-custody": [
+      "Samostalno skrbništvo",
+      "Samostalno skrbništvo znači da korisnik kontrolira vjerodajnice za potpisivanje. Gubitak podataka za oporavak ili potpisivanje zlonamjerne transakcije može trajno ukloniti pristup imovini."
+    ],
+    "Hot wallet": [
+      "Mrežni novčanik (hot wallet)",
+      "Hot wallet koristi vjerodajnice za potpisivanje u okruženju povezanom s internetom. Može biti praktičan, ali izložen je zlonamjernom softveru i phishingu."
+    ],
+    "Cold wallet": [
+      "Izvanmrežni novčanik (cold wallet)",
+      "Cold wallet čuva vjerodajnice za potpisivanje izvan mreže. Smanjuje neke internetske rizike, ali fizički gubitak, loše sigurnosne kopije i zlonamjerna odobrenja ostaju mogući."
+    ],
+    "2FA": [
+      "Dvofaktorska autentifikacija (2FA)",
+      "2FA zahtijeva dva različita čimbenika provjere, primjerice lozinku i hardverski ključ. Pomaže zaštititi račune, ali ne može poništiti transakciju potpisanu ukradenim ključem."
+    ],
+    "Phishing": [
+      "Phishing",
+      "Phishing oponaša pouzdane usluge radi krađe vjerodajnica ili odobrenja. Lažna poruka podrške koja traži seed frazu znak je upozorenja bez obzira na izgled."
+    ],
+    "Rug pull": [
+      "Prijevara povlačenjem sredstava (rug pull)",
+      "Rug pull je obmanjujuće napuštanje projekta pri kojem operateri izvlače ili napuštaju obećanu vrijednost. Uglađena web-stranica ili revizija ne uklanjaju rizik."
+    ],
+    "Pump and dump": [
+      "Pump and dump",
+      "Shema pump and dump umjetno promiče imovinu prije nego upućeni prodaju u rastuću potražnju. Kasniji kupci mogu izgubiti kad potražnja nestane; koordinirana manipulacija može biti nezakonita."
+    ],
+    "FOMO": [
+      "Strah od propuštanja (FOMO)",
+      "FOMO je pritisak na djelovanje jer se čini da drugi zarađuju. Brz rast cijene može izazvati hitnost bez dokaza o budućoj vrijednosti."
+    ],
+    "FUD": [
+      "Strah, neizvjesnost i sumnja (FUD)",
+      "FUD opisuje strah, neizvjesnost i sumnju u tržišnoj raspravi. Negativne vijesti mogu biti stvarne ili obmanjujuće; oznaka ne utvrđuje koje su."
+    ],
+    "Token approval": [
+      "Odobrenje tokena",
+      "Odobrenje može ovlastiti ugovor da troši tokene do određenog limita. Neograničeno odobrenje može izložiti buduća salda zlouporabi od strane ovlaštenog potrošača."
+    ],
+    "Smart-contract audit": [
+      "Revizija pametnog ugovora",
+      "Revizija pregledava kod radi nedostataka i sigurnosnih problema unutar zadanog opsega. Čak ni dovršena revizija ne jamči sigurnost ugovora ili zadržavanje vrijednosti tokena."
+    ],
+    "SunPoints (SP)": [
+      "SunPoints (SP)",
+      "SunPoints su interne virtualne obrazovne nagrade, ne zakonsko sredstvo plaćanja ni blockchain kriptovaluta. Saldo za vježbu nije bankovni saldo ni obećanje otkupa za stvarni novac."
+    ],
+    "ELcoin": [
+      "ELcoin",
+      "ELcoin je interna virtualna konverzijska jedinica projekta. Prikazuje konverziju obrazovne imovine prema pravilima projekta, a nije javno trgovana kriptovaluta."
+    ],
+    "VIP minutes (MV)": [
+      "VIP minute (MV)",
+      "MV predstavlja virtualne jedinice VIP vremena u projektu. Primjerice, 60 minuta jednako je jednom satu vremena, a ne 60 novčanih jedinica."
+    ],
+    "Virtual market": [
+      "Virtualno tržište",
+      "Interno tržište ilustrira razmjenu, naloge i oblikovanje cijena virtualnom imovinom. Opće lekcije o stvarnim financijskim proizvodima ne znače da su ti proizvodi ovdje dostupni."
+    ],
+    "Bank deposit": [
+      "Bankovni depozit",
+      "Depozit je novac položen u banku prema ugovorenim uvjetima. Oročeni depozit može ograničiti prijevremeno povlačenje; kamata i zaštita ovise o ugovoru i jurisdikciji."
+    ],
+    "Current account": [
+      "Tekući račun",
+      "Tekući račun služi svakodnevnim plaćanjima i primicima. Na njega može stizati plaća i s njega se plaćati najamnina; saldo ne mora donositi kamatu."
+    ],
+    "Credit limit": [
+      "Kreditni limit",
+      "Kreditni limit maksimalna je posudba odobrena ugovorom. Uz limit 500 i neotplaćenu posudbu 200, preostali limit obično je 300, podložno blokadama i naknadama."
+    ],
+    "Grace period": [
+      "Poček (grace period)",
+      "Poček može omogućiti otplatu bez kamata ako su uvjeti ispunjeni. Propuštanje obvezne uplate može pokrenuti kamatu; podizanje gotovine može biti isključeno."
+    ],
+    "Overdraft": [
+      "Prekoračenje računa",
+      "Prekoračenje dopušta trošenje iznad salda računa unutar ugovorenih granica. Trošenje 120 uz dostupnih 100 koristi 20 prekoračenja prije naknada."
+    ],
+    "Mortgage": [
+      "Hipotekarni kredit",
+      "Hipotekarni kredit osiguran je nekretninom. Dužnik može izgubiti nekretninu ovrhom ako ne ispuni obveze otplate; postupci ovise o lokalnim zakonima."
+    ],
+    "Amortization schedule": [
+      "Plan otplate",
+      "Plan otplate prikazuje kako uplate smanjuju glavnicu i pokrivaju kamatu. Uplata 100 koja sadrži kamatu 30 smanjuje glavnicu za 70, bez naknada."
+    ],
+    "Refinancing": [
+      "Refinanciranje",
+      "Refinanciranje zamjenjuje postojeći dug novim financiranjem. Niža stopa može smanjiti kamate, ali dulji rok ili početne naknade mogu povećati ukupni trošak."
+    ],
+    "Fixed interest rate": [
+      "Fiksna kamatna stopa",
+      "Fiksna stopa ostaje nepromijenjena tijekom ugovorenog razdoblja. Zajam fiksiran na 6 % tri godine ne prati automatski promjene tržišnih stopa tijekom tog razdoblja."
+    ],
+    "Variable interest rate": [
+      "Promjenjiva kamatna stopa",
+      "Promjenjiva stopa prilagođava se referentnoj vrijednosti ili ugovornom pravilu. Referentna stopa 3 % plus marža 2 % daje 5 %; rast referentne stope može povećati uplate."
+    ],
+    "Credit history": [
+      "Kreditna povijest",
+      "Kreditna povijest bilježi ranije zaduživanje i otplatu. Pravodobne uplate i zaostaci mogu utjecati na procjenu zajmodavca prema njegovim pravilima."
+    ],
+    "Default": [
+      "Neispunjavanje obveze (default)",
+      "Default znači neispunjavanje dužničke obveze prema propisanim uvjetima. Propuštanje obvezne uplate obveznice može predstavljati default; pravne posljedice se razlikuju."
+    ],
+    "Deposit insurance": [
+      "Osiguranje depozita",
+      "Sustavi zaštite depozita mogu nadoknaditi prihvatljive depozite do zakonske granice ako osigurana banka propadne. Obično ne štite dionice ili gubitke na kriptotržištu."
+    ],
+    "KYC": [
+      "Provjera klijenta (KYC)",
+      "KYC postupci provjeravaju identitet i ponekad svrhu računa. Regulirani pružatelj može zatražiti identifikaciju; nikad ne šaljite dokumente neprovjerenim kontaktima."
+    ],
+    "AML": [
+      "Sprječavanje pranja novca (AML)",
+      "AML obuhvaća kontrole za otkrivanje i prevenciju pranja nezakonitih sredstava. Banka može pregledati neobične prijenose ili zatražiti dokaz o podrijetlu prema važećim pravilima."
+    ],
+    "GDP": [
+      "Bruto domaći proizvod (BDP)",
+      "BDP mjeri vrijednost finalnih dobara i usluga proizvedenih unutar gospodarstva u razdoblju. Mjeri proizvodnju, ne svaki aspekt životnog standarda."
+    ],
+    "Nominal GDP": [
+      "Nominalni BDP",
+      "Nominalni BDP koristi tekuće cijene. Ostane li proizvodnja ista, a cijene porastu 10 %, nominalni BDP može porasti 10 % bez veće fizičke proizvodnje."
+    ],
+    "Real GDP": [
+      "Realni BDP",
+      "Realni BDP prilagođava mjere proizvodnje promjenama cijena. Ako proizvodnja nakon uklanjanja cjenovnih učinaka poraste 3 %, realni rast BDP-a iznosi približno 3 %."
+    ],
+    "Consumer price index (CPI)": [
+      "Indeks potrošačkih cijena (CPI)",
+      "CPI prati promjene cijena reprezentativne potrošačke košarice. Rast sa 100 na 105 znači rast indeksa za 5 %, ne nužno troškova svakog kućanstva."
+    ],
+    "Producer price index (PPI)": [
+      "Indeks proizvođačkih cijena (PPI)",
+      "PPI mjeri promjene cijena koje primaju proizvođači prema statističkoj metodologiji. Rast tvorničkih cijena može kasnije utjecati na potrošačke cijene, ali prijenos nije automatski."
+    ],
+    "Recession": [
+      "Recesija",
+      "Recesija je značajan širok pad gospodarske aktivnosti tijekom nekog razdoblja. Dva tromjesečja pada realnog BDP-a uobičajena su kratica, ne univerzalna službena definicija."
+    ],
+    "Stagflation": [
+      "Stagflacija",
+      "Stagflacija spaja slabu gospodarsku aktivnost s visokom inflacijom. Cijene mogu rasti dok proizvodnja stagnira, a uvjeti zaposlenosti se pogoršavaju."
+    ],
+    "Disinflation": [
+      "Dezinflacija",
+      "Dezinflacija znači pad stope inflacije, dok cijene i dalje mogu rasti. Pad inflacije s 8 % na 3 % sporiji je rast cijena, a ne pad cijena."
+    ],
+    "Central bank": [
+      "Središnja banka",
+      "Središnja banka upravlja monetarnim funkcijama poput ključnih stopa i infrastrukture namire. Mandat joj može uključivati stabilnost cijena; nije obična banka za građane."
+    ],
+    "Policy rate": [
+      "Referentna kamatna stopa",
+      "Referentna stopa instrument je kamatne politike središnje banke. Podizanje može pooštriti uvjete financiranja, ali kamatne stope kredita građanima ne moraju se jednako mijenjati."
+    ],
+    "Monetary policy": [
+      "Monetarna politika",
+      "Monetarna politika koristi alate središnje banke za utjecaj na uvjete financiranja i gospodarstvo. Promjene stopa mogu sa zakašnjenjem utjecati na zaduživanje, potražnju i inflaciju."
+    ],
+    "Fiscal policy": [
+      "Fiskalna politika",
+      "Fiskalna politika odnosi se na državnu potrošnju i oporezivanje. Povećanje javnih ulaganja može utjecati na potražnju; financiranje i dugoročni učinci također su važni."
+    ],
+    "Budget deficit": [
+      "Proračunski deficit",
+      "Deficit javnog proračuna nastaje kada rashodi premaše prihode u razdoblju. Potrošnja 120 i prihod 100 daju deficit 20, različit od ukupnog duga."
+    ],
+    "Public debt": [
+      "Javni dug",
+      "Javni dug je preostalo zaduženje državnih subjekata prema navedenoj definiciji. To je stanje obveza, dok je proračunski deficit tok tijekom vremena."
+    ],
+    "Quantitative easing (QE)": [
+      "Kvantitativno popuštanje (QE)",
+      "QE uglavnom podrazumijeva kupnju imovine središnje banke radi ublažavanja financijskih uvjeta. Kupnje mogu smanjiti dugoročne prinose, ali gospodarski učinak varira."
+    ],
+    "Currency depreciation": [
+      "Deprecijacija valute",
+      "Deprecijacija je pad tečajne vrijednosti valute prema drugoj. Ako jedno A kupuje 0,8 B umjesto 1 B, A je prema B oslabio 20 %."
+    ],
+    "Trade balance": [
+      "Trgovinska bilanca",
+      "Trgovinska bilanca jest izvoz minus uvoz prema određenoj mjeri. Izvoz 80 i uvoz 100 stvaraju deficit 20."
+    ],
+    "Stock": [
+      "Dionica",
+      "Dionica predstavlja vlasnički udio u društvu. Imatelj može primati dividende ili imati glasačka prava prema uvjetima dionice, ali cijena i isplate su neizvjesne."
+    ],
+    "Bond": [
+      "Obveznica",
+      "Obveznica je dužnički vrijednosni papir s utvrđenim uvjetima plaćanja. Obveznica nominalne vrijednosti 1.000 s godišnjih 5 % obećava 50 godišnje prema uvjetima, uz rizik neplaćanja izdavatelja."
+    ],
+    "Coupon": [
+      "Kupon",
+      "Kupon je plaćanje kamate prema uvjetima obveznice. Godišnji kupon 4 % na nominalu 1.000 iznosi 40 godišnje neovisno o trenutačnoj tržišnoj cijeni ako je kupon fiksan."
+    ],
+    "Maturity": [
+      "Dospijeće",
+      "Dospijeće je planirani datum završetka dužničkog instrumenta. Kod petogodišnje obveznice glavnica uglavnom dospijeva tada, osim ako uvjeti ili neplaćanje promijene ishod."
+    ],
+    "Face value": [
+      "Nominalna vrijednost",
+      "Nominalna vrijednost navedena je glavnica dužničkog vrijednosnog papira. Obveznica nominale 100 može se trgovati po 95 ili 105 dok ugovorna glavnica ostaje 100."
+    ],
+    "Yield to maturity (YTM)": [
+      "Prinos do dospijeća (YTM)",
+      "YTM je diskontna stopa koja izjednačuje cijenu obveznice s obećanim preostalim novčanim tokovima. Procjena je pod određenim pretpostavkama, ne zajamčeni ostvareni prinos."
+    ],
+    "Modified duration": [
+      "Modificirana duracija",
+      "Modificirana duracija procjenjuje osjetljivost cijene obveznice na prinos. Duracija 4 implicira približan pad cijene 4 % pri rastu prinosa od jednog postotnog boda uz ostale jednake uvjete."
+    ],
+    "Dividend": [
+      "Dividenda",
+      "Dividenda raspodjeljuje vrijednost dioničarima kada je proglašena prema pravilima društva. Dividenda 2 po dionici za 10 dionica daje 20 prije poreza; buduće isplate mogu se mijenjati."
+    ],
+    "Dividend yield": [
+      "Dividendni prinos",
+      "Dividendni prinos uspoređuje godišnje dividende po dionici s trenutačnom cijenom dionice. Dividende 3 uz cijenu 60 daju 5 %; visok prinos može odražavati pad cijene."
+    ],
+    "ETF": [
+      "Burzovno trgovani fond (ETF)",
+      "ETF okuplja imovinu, a udjeli mu se trguju na burzi. Fond može pratiti indeks ili koristiti aktivnu strategiju; naknade, tržišne cijene i temeljni rizici razlikuju se."
+    ],
+    "Mutual fund": [
+      "Uzajamni investicijski fond",
+      "Uzajamni fond okuplja novac ulagača u portfelj kojim se upravlja prema pravilima fonda. Ulagači posjeduju udjele fonda, ne izravno svaki temeljni vrijednosni papir."
+    ],
+    "Index fund": [
+      "Indeksni fond",
+      "Indeksni fond nastoji reproducirati uspješnost referentnog indeksa prije troškova. Pogreške praćenja i naknade znače da se rezultat može razlikovati od indeksa."
+    ],
+    "Expense ratio": [
+      "Omjer troškova fonda",
+      "Omjer troškova odnosi godišnje operativne troškove fonda na imovinu. Omjer 0,5 % odgovara približno 5 godišnje na 1.000 prosječne imovine, bez drugih troškova."
+    ],
+    "NAV": [
+      "Neto vrijednost imovine (NAV)",
+      "NAV fonda po jedinici jednaka je imovini minus obveze podijeljeno brojem izdanih jedinica. Neto imovina 1.000 podijeljena sa 100 daje NAV 10."
+    ],
+    "IPO": [
+      "Inicijalna javna ponuda (IPO)",
+      "IPO je prva javna ponuda dionica društva. Cijena ponude ne jamči tržišnu cijenu nakon početka trgovanja."
+    ],
+    "Stock split": [
+      "Podjela dionica (split)",
+      "Split mijenja broj dionica i proporcionalno prilagođava referentnu cijenu. Kod podjele 2 za 1, 10 dionica po 100 postaje 20 po približno 50 prije tržišnih kretanja."
+    ],
+    "Share buyback": [
+      "Otkup vlastitih dionica",
+      "Otkup nastaje kada društvo kupuje vlastite dionice. Broj dionica u optjecaju može pasti, ali učinak na vrijednost dioničara ovisi o cijeni i financiranju."
+    ],
+    "Commodity": [
+      "Roba (commodity)",
+      "Roba je široko standardizirano fizičko dobro poput pšenice ili bakra. Cijene ovise o ponudi, potražnji, zalihama i uvjetima isporuke."
+    ],
+    "REIT": [
+      "Investicijski fond za nekretnine (REIT)",
+      "REIT je subjekt koji ulaže u nekretnine ili povezano financiranje prema pravilima jurisdikcije. Cijene njegovih dionica mogu oscilirati iako posjeduje fizičke nekretnine."
+    ],
+    "Option": [
+      "Opcija",
+      "Opcija kupcu daje ugovorno pravo, ne obvezu, na transakciju pod utvrđenim uvjetima. Kupac plaća premiju; prodavatelji mogu pretrpjeti znatne gubitke."
+    ],
+    "Call option": [
+      "Kupovna opcija (call)",
+      "Call daje pravo kupnje temeljne imovine po određenoj izvršnoj cijeni prema ugovoru. Izvršna cijena 100 i temeljna cijena 120 pri isteku daju unutarnju vrijednost 20 prije premije."
+    ],
+    "Put option": [
+      "Prodajna opcija (put)",
+      "Put daje pravo prodaje temeljne imovine po određenoj izvršnoj cijeni. Izvršna cijena 100 i temeljna cijena 80 pri isteku daju unutarnju vrijednost 20 prije premije."
+    ],
+    "Strike price": [
+      "Izvršna cijena (strike)",
+      "Strike je ugovorna cijena za izvršenje opcije ili izračun namire. Razlikuje se od premije plaćene za samu opciju."
+    ],
+    "Balance sheet": [
+      "Bilanca",
+      "Bilanca prikazuje imovinu, obveze i kapital u određenom trenutku. Imovina 100 i obveze 60 impliciraju kapital 40."
+    ],
+    "Income statement": [
+      "Račun dobiti i gubitka",
+      "Račun dobiti i gubitka sažima priznate prihode i rashode tijekom razdoblja. Prihod 300 minus priznati rashodi 250 daje dobit 50."
+    ],
+    "Revenue": [
+      "Poslovni prihodi",
+      "Prihodi su primici iz redovne djelatnosti prije povezanih troškova. Prodaja deset proizvoda po 20 stvara prihod 200, a ne dobit 200."
+    ],
+    "Cost of goods sold (COGS)": [
+      "Trošak prodane robe (COGS)",
+      "COGS je priznati trošak robe koja je stvarno prodana. Ako se proizvod koji stoji 12 proda za 20, COGS je 12 prije ostalih poslovnih rashoda."
+    ],
+    "Gross margin": [
+      "Bruto marža",
+      "Bruto marža udio je bruto dobiti u prihodima. Prihod 100 s COGS-om 60 daje bruto maržu 40 %; drugi troškovi još se moraju pokriti."
+    ],
+    "Net margin": [
+      "Neto marža",
+      "Neto marža povezuje neto dobit s prihodima. Ako je neto dobit 15 uz prihod 100, marža je 15 % nakon troškova uključenih u neto rezultat."
+    ],
+    "EBITDA": [
+      "EBITDA",
+      "EBITDA mjeri dobit prije kamata, poreza, amortizacije materijalne i nematerijalne imovine prema navedenom izračunu. Nije slobodni novčani tok i može izostaviti velike kapitalne izdatke."
+    ],
+    "CAPEX": [
+      "Kapitalni izdaci (CAPEX)",
+      "CAPEX su izdaci za stjecanje ili poboljšanje dugotrajne imovine. Kupnja opreme za 1.000 troši gotovinu sada, dok se računovodstveni trošak može rasporediti na godine."
+    ],
+    "OPEX": [
+      "Operativni izdaci (OPEX)",
+      "OPEX obuhvaća ponavljajuće poslovne troškove poput najamnine ili plaća. Mjesečna najamnina 200 uglavnom je operativni trošak za razliku od kupnje opreme."
+    ],
+    "Depreciation expense": [
+      "Trošak amortizacije",
+      "Amortizacija raspoređuje amortizirajući trošak imovine kroz korisni vijek. Oprema od 1.000 bez ostatka vrijednosti tijekom pet godina ima pravocrtni godišnji trošak 200."
+    ],
+    "Working capital": [
+      "Radni kapital",
+      "Neto radni kapital jest kratkotrajna imovina umanjena za kratkoročne obveze. Kratkotrajna imovina 500 i obveze 300 daju 200; to nije jednako gotovini."
+    ],
+    "Break-even point": [
+      "Točka pokrića",
+      "Točka pokrića razina je prodaje na kojoj prihodi pokrivaju troškove. Fiksni troškovi 100 i doprinos 5 po jedinici zahtijevaju 20 jedinica za pokriće u jednostavnom modelu."
+    ],
+    "Accounts receivable": [
+      "Potraživanja",
+      "Potraživanja su iznosi koje kupci ili druge strane duguju poduzeću. Prodaja fakturirana na 100, ali neplaćena, stvara potraživanje, ne primljeni novac."
+    ],
+    "Accounts payable": [
+      "Obveze prema dobavljačima",
+      "Obveze su iznosi koje poduzeće duguje dobavljačima ili drugim stranama. Neplaćeni dobavljački račun 80 obveza je do namirenja."
+    ],
+    "Free cash flow": [
+      "Slobodni novčani tok",
+      "Uobičajena mjera slobodnog novčanog toka oduzima kapitalne izdatke od operativnog novčanog toka. Operativni tok 200 minus CAPEX 70 daje 130 prema toj definiciji."
+    ],
+    "Correlation": [
+      "Korelacija",
+      "Korelacija mjeri linearno zajedničko kretanje na ljestvici od −1 do +1. Vrijednost blizu +1 označava slična kretanja u uzorku, ne uzročnost ni sigurnost budućeg ponašanja."
+    ],
+    "Sharpe ratio": [
+      "Sharpeov omjer",
+      "Sharpeov omjer uspoređuje prosječni višak prinosa s njegovom standardnom devijacijom u usporedivim razdobljima. Višak prinosa 6 % i volatilnost 12 % daju 0,5 uz usklađene godišnje vrijednosti."
+    ],
+    "Beta": [
+      "Beta",
+      "Beta procjenjuje osjetljivost prinosa imovine na prinos referentnog indeksa. Beta 1,2 sugerira snažnije prosječno zajedničko kretanje u prilagođenom modelu, ne zajamčenu cjenovnu reakciju."
+    ],
+    "Rebalancing": [
+      "Rebalansiranje",
+      "Rebalansiranje prilagođava udjele imovine odabranoj raspodjeli. Ako portfelj 50/50 postane 60/40, transakcije ili nove uplate mogu vratiti udjele, uz moguće troškove i poreze."
+    ],
+    "Hedging": [
+      "Zaštita od rizika (hedging)",
+      "Hedging koristi drugu poziciju ili ugovor za smanjivanje određenog rizika. Tvrtka s obvezama u stranoj valuti može fiksirati budući tečaj; zaštita također ima troškove i ograničenja."
+    ],
+    "Counterparty risk": [
+      "Rizik druge ugovorne strane",
+      "Rizik druge strane mogućnost je da ona ne ispuni obveze. Unosan ugovor još može prouzročiti gubitke ako strana koja duguje plaćanje ne može platiti."
+    ],
+    "Opportunity cost": [
+      "Oportunitetni trošak",
+      "Oportunitetni trošak je vrijednost najbolje propuštene alternative. Provesti slobodan sat na jednom zadatku znači odreći se koristi najbolje druge uporabe toga sata."
+    ],
+    "Dollar-cost averaging (DCA)": [
+      "Redovito ulaganje jednakih iznosa (DCA)",
+      "DCA znači kupovanje u intervalima jednakim novčanim iznosima. Trošenje 100 pri cijenama 10 i 20 kupuje ukupno 15 jedinica po prosječnoj cijeni 13,33; gubitke ne uklanja."
+    ],
+    "Arbitrage": [
+      "Arbitraža",
+      "Arbitraža traži dobit iz nedosljednih cijena jednakovrijednih izloženosti. Razlika cijene 2 može nestati zbog naknada, kašnjenja prijenosa i rizika izvršenja."
+    ],
+    "Settlement": [
+      "Namira",
+      "Namira je dovršetak razmjene imovine i plaćanja nakon trgovanja. Izvršena transakcija može prethoditi konačnoj isporuci prema pravilima tržišta."
+    ],
+    "Time in force": [
+      "Trajanje naloga",
+      "Trajanje naloga određuje kada nalog istječe ili se otkazuje. Dnevni nalog obično istječe na kraju sesije platforme ako nije izvršen."
+    ],
+    "Open interest": [
+      "Otvoreni interes",
+      "Otvoreni interes broji postojeće derivatne ugovore, ne sve dnevne transakcije. Otvaranje novog uparenog ugovora povećava ga za jedan, zatvaranje jednog smanjuje ga za jedan."
+    ],
+    "VWAP": [
+      "VWAP",
+      "VWAP ponderira izvršene cijene obujmom u razdoblju. Deset jedinica po 5 i dvadeset po 8 daju (50+160)/30 = 7, ne jednostavni prosjek 6,5."
+    ],
+    "Bollinger Bands": [
+      "Bollingerove trake",
+      "Trake postavljaju gornju i donju granicu oko pomičnog prosjeka koristeći standardnu devijaciju. Šire trake ukazuju na veću nedavnu raspršenost; dodir trake nije zajamčen preokret."
+    ],
+    "Average true range (ATR)": [
+      "Prosječni stvarni raspon (ATR)",
+      "ATR izglađuje stvarne raspone koji uključuju jazove prema prethodnoj završnoj cijeni. Viši ATR označava veće nedavne raspone cijene, ne smjer budućeg kretanja."
+    ],
+    "Price gap": [
+      "Cjenovni jaz",
+      "Jaz je skok između uzastopnih trgovanih raspona bez transakcija po međucijenama u promatranim podacima. Prethodni maksimum 100 i sljedeći minimum 105 prikazuju uzlazni jaz."
+    ],
+    "Breakout": [
+      "Proboj",
+      "Proboj opisuje kretanje cijene izvan ranije promatranog raspona ili razine. Kretanje iznad otpora na 100 može se nazvati probojem, ali cijena se može vratiti ispod."
+    ],
+    "Airdrop": [
+      "Airdrop",
+      "Airdrop raspodjeljuje tokene prihvatljivim adresama ili korisnicima prema pravilima projekta. Preuzimanje može imati uvjete; neželjene poveznice za preuzimanje mogu biti prijevare."
+    ],
+    "Token unlock": [
+      "Otključavanje tokena",
+      "Otključavanje oslobađa ranije ograničene tokene za uporabu ili prijenos. Otključavanje 100 jedinica ne znači nužno izdavanje novih ili prodaju svih."
+    ],
+    "Wrapped token": [
+      "Omotani token (wrapped token)",
+      "Omotani token predstavlja drugu imovinu preko mosta, skrbnika ili protokola. Vrijednost mu ovisi o mehanizmu i mogućnosti otkupa ili održavanja pokrića."
+    ],
+    "Governance token": [
+      "Upravljački token",
+      "Upravljački token može davati glasačka ili predlagateljska prava u protokolu. Ne mora predstavljati vlasnički udio, pravo na prihod ili značajnu kontrolu ako su glasovi koncentrirani."
+    ],
+    "CBDC": [
+      "Digitalna valuta središnje banke (CBDC)",
+      "CBDC je digitalni novac izdan kao obveza središnje banke. Ne mora koristiti javni blockchain i razlikuje se od privatno izdanih stablecoina."
+    ],
+    "Nonce": [
+      "Nonce",
+      "U Ethereumu nonce računa broji odlazne transakcije redom i pomaže spriječiti njihovo ponovno izvršavanje. U rudarenju nonce ima drugu ulogu kao vrijednost koja se mijenja pri traženju valjanog hasha."
+    ],
+    "UTXO": [
+      "Nepotrošeni izlaz transakcije (UTXO)",
+      "UTXO je nepotrošeni izlaz transakcije koji služi kao ulaz kasnije transakcije. Trošenje izlaza 10 može proizvesti izlaz primatelja i ostatak, umanjeno za naknadu."
+    ],
+    "Rollup": [
+      "Rollup",
+      "Rollup izvršava ili agregira transakcije izvan L1 i objavljuje podatke ili kriptografske obveze prema dizajnu. Provjera i pravila povlačenja ovise o vrsti rollupa."
+    ],
+    "Zero-knowledge proof": [
+      "Dokaz s nultim znanjem",
+      "Dokaz s nultim znanjem može utvrditi tvrdnju bez otkrivanja privatnog svjedoka izvan onoga što tvrdnja podrazumijeva. Primjerice, može potvrditi poznavanje tajne bez njezina otkrivanja."
+    ],
+    "Slashing": [
+      "Slashing",
+      "Slashing kažnjava određene prekršaje validatora smanjivanjem uloga prema pravilima protokola. Ne dovodi svaki zastoj do slashinga; precizne kazne razlikuju se po mreži."
+    ],
+    "Block explorer": [
+      "Preglednik blockchaina",
+      "Preglednik blockchaina prikazuje indeksirane javne podatke knjige zapisa. Identifikator transakcije omogućuje provjeru statusa, ali preglednik sam nije autoritet konsenzusa."
+    ],
+    "Overcollateralization": [
+      "Prekomjerno osiguranje kolateralom",
+      "Prekomjerno osiguranje znači da vrijednost kolaterala premašuje dug. Kolateral 150 za dug 100 daje omjer kolaterala 150 %; pad cijena još može izazvati likvidaciju."
+    ],
+    "Loan-to-value (LTV)": [
+      "Omjer kredita i vrijednosti kolaterala (LTV)",
+      "LTV dijeli preostali dug vrijednošću kolaterala. Dug 60 prema kolateralu 100 daje 60 %; ako kolateral padne na 80, LTV raste na 75 %."
+    ],
+    "Flash loan": [
+      "Flash zajam",
+      "Flash zajam je zajam protokola koji se mora otplatiti u istoj atomskoj transakciji ili se transakcija poništava prema pravilima. Nije uobičajeni dugoročni zajam."
+    ],
+    "Liquid staking": [
+      "Likvidni staking",
+      "Likvidni staking obično daje prenosivi token koji predstavlja potraživanje povezano sa založenom imovinom. Uvodi dodatne ugovorne, otkupne i cjenovne rizike."
+    ],
+    "Multisig": [
+      "Višestruki potpis (multisig)",
+      "Višestruki potpis zahtijeva određeni broj odobrenja za autorizaciju transakcija. Pravilo 2 od 3 zahtijeva dva od tri ovlaštena potpisnika; gubitak previše ključeva može blokirati pristup."
+    ],
+    "Proof of reserves": [
+      "Dokaz rezervi",
+      "Dokaz rezervi može potvrditi određenu imovinu u danom trenutku. Bez pouzdanih podataka o obvezama i kontroli sam ne dokazuje solventnost."
+    ],
+    "Ponzi scheme": [
+      "Ponzijeva shema",
+      "Ponzijeva shema plaća navodne prinose novcem novih sudionika umjesto stvarnom održivom zaradom. Urušava se kad novi novac ne pokriva obećane isplate."
+    ],
+    "Wash trading": [
+      "Lažno trgovanje (wash trading)",
+      "Wash trading stvara obmanjujuću aktivnost bez stvarne promjene stvarnog vlasništva. Veliki prijavljeni obujam stoga može precijeniti stvarnu potražnju; takvo postupanje može kršiti tržišna pravila."
+    ],
+    "Earnings per share (EPS)": [
+      "Zarada po dionici (EPS)",
+      "EPS povezuje zaradu pripisivu redovnim dioničarima s ponderiranim prosjekom broja dionica. Zarada 200 preko 100 dionica daje osnovni EPS 2."
+    ],
+    "Price-to-earnings (P/E)": [
+      "Omjer cijene i zarade (P/E)",
+      "P/E dijeli cijenu dionice zaradom po dionici. Cijena 60 i godišnji EPS 3 impliciraju 20; to nije zajamčeno razdoblje povrata."
+    ],
+    "Price-to-book (P/B)": [
+      "Omjer cijene i knjigovodstvene vrijednosti (P/B)",
+      "P/B uspoređuje tržišnu vrijednost kapitala s knjigovodstvenim kapitalom. Tržišna vrijednost 200 i knjigovodstveni kapital 100 daju 2; računovodstvene i ekonomske vrijednosti mogu se razlikovati."
+    ],
+    "Price-to-sales (P/S)": [
+      "Omjer cijene i prihoda (P/S)",
+      "P/S dijeli tržišnu kapitalizaciju godišnjim prihodom. Vrijednost 300 i prihod 150 daju 2; prihod sam ne pokazuje profitabilnost."
+    ],
+    "Enterprise value (EV)": [
+      "Vrijednost poduzeća (EV)",
+      "Pojednostavljeni EV zbraja tržišnu vrijednost kapitala i dug te oduzima gotovinu. Uz kapital 500, dug 100 i gotovinu 50, EV je 550; potpunije definicije uključuju druga potraživanja."
+    ],
+    "EV/EBITDA": [
+      "EV/EBITDA",
+      "Ovaj višekratnik uspoređuje vrijednost poduzeća s EBITDA-om. EV 600 i EBITDA 100 daju 6; razlike kapitalnih izdataka i duga još su važne."
+    ],
+    "Return on equity (ROE)": [
+      "Povrat na kapital (ROE)",
+      "ROE uspoređuje neto dobit s prosječnim kapitalom. Dobit 20 na prosječni kapital 100 daje 20 %; zaduživanje može promijeniti omjer."
+    ],
+    "Return on assets (ROA)": [
+      "Povrat na imovinu (ROA)",
+      "Jedan uobičajen izračun ROA dijeli neto dobit prosječnom imovinom. Dobit 10 na imovinu 200 daje 5 %; konvencije izračuna mogu se razlikovati."
+    ],
+    "Current ratio": [
+      "Koeficijent tekuće likvidnosti",
+      "Kratkotrajna imovina podijeljena kratkoročnim obvezama mjeri kratkoročno bilančno pokriće. Imovina 150 i obveze 100 daju 1,5, ne dokaz da se računi mogu plaćati na vrijeme."
+    ],
+    "Quick ratio": [
+      "Koeficijent ubrzane likvidnosti",
+      "Koeficijent ubrzane likvidnosti uspoređuje lako unovčivu kratkotrajnu imovinu s kratkoročnim obvezama, obično bez zaliha. Brzo unovčiva imovina 80 prema obvezama 100 daje 0,8."
+    ],
+    "Debt-to-equity": [
+      "Omjer duga i kapitala",
+      "Omjer dijeli definirani dug kapitalom. Dug 75 i kapital 50 daju 1,5; definicije duga se razlikuju, a negativan kapital otežava tumačenje."
+    ],
+    "Interest coverage": [
+      "Pokriće kamata",
+      "Uobičajena mjera pokrića dijeli operativnu dobit prije kamata i poreza troškom kamata. EBIT 80 i kamata 20 daju pokriće četiri puta."
+    ],
+    "Discounted cash flow (DCF)": [
+      "Diskontirani novčani tok (DCF)",
+      "DCF procjenjuje sadašnju vrijednost iz budućih novčanih tokova i diskontnih stopa. Primitak 110 za godinu dana uz diskontnu stopu 10 % ima sadašnju vrijednost 100; prognoze su neizvjesne."
+    ],
+    "Net present value (NPV)": [
+      "Neto sadašnja vrijednost (NPV)",
+      "NPV oduzima sadašnju vrijednost odljeva od sadašnje vrijednosti priljeva. Ulaganje troška 100 s diskontiranim primicima 120 ima NPV 20 prema pretpostavkama."
+    ],
+    "Internal rate of return (IRR)": [
+      "Interna stopa povrata (IRR)",
+      "IRR je diskontna stopa pri kojoj NPV iznosi nula. Plaćanje 100 sada i primitak 115 za godinu dana daje IRR 15 %; složeni tokovi mogu imati više rješenja."
+    ],
+    "Payback period": [
+      "Razdoblje povrata",
+      "Jednostavno razdoblje povrata procjenjuje kada kumulativni neto novčani primici pokriju početni trošak. Trošenje 120 i primitak 30 godišnje daju četiri godine, bez diskontiranja i kasnijih tokova."
+    ],
+    "Book value": [
+      "Knjigovodstvena vrijednost",
+      "Knjigovodstvena vrijednost je iznos po kojem se imovina vodi prema računovodstvenim pravilima. Oprema kupljena za 500 s akumuliranom amortizacijom 200 ima knjigovodstvenu vrijednost 300 prije drugih prilagodbi."
+    ],
+    "Goodwill": [
+      "Goodwill",
+      "Goodwill može nastati pri poslovnim akvizicijama kada naknada premaši prepoznatljivu neto imovinu prema računovodstvenim pravilima. Kasnije se može umanjiti; nije gotovina."
+    ],
+    "Tax base": [
+      "Porezna osnovica",
+      "Porezna osnovica iznos je ili vrijednost na koju se primjenjuje obračun poreza. Ako je osnovica 500 i jedinstvena stopa 10 %, porez iznosi 50 prije prilagodbi."
+    ],
+    "Marginal tax rate": [
+      "Granična porezna stopa",
+      "Granična stopa primjenjuje se na dodatni dio oporezivog dohotka. Granična stopa 20 % ne znači nužno da se sav dohodak oporezuje s 20 %."
+    ],
+    "Effective tax rate": [
+      "Efektivna porezna stopa",
+      "Efektivna stopa odnosi ukupni porez na odabranu osnovicu dohotka. Porez 150 na dohodak 1.000 odgovara 15 %, iako je najviša granična stopa viša."
+    ],
+    "Progressive tax": [
+      "Progresivni porez",
+      "Progresivni porez koristi više stope na više dijelove osnovice. U hipotetskom sustavu prvih 100 po 10 % i sljedećih 100 po 20 % daju ukupni porez 30."
+    ],
+    "Tax deduction": [
+      "Porezni odbitak",
+      "Odbitak općenito smanjuje oporezivu osnovicu kad je dopušten. Osnovica 500 minus prihvatljivi odbitak 100 postaje 400; stvarna prihvatljivost ovisi o jurisdikciji."
+    ],
+    "Tax credit": [
+      "Porezni kredit",
+      "U nekim sustavima porezni kredit izravno smanjuje izračunati porez. Porez 80 minus prihvatljivi kredit 20 ostavlja 60 prema lokalnim pravilima."
+    ],
+    "VAT": [
+      "Porez na dodanu vrijednost (PDV)",
+      "PDV je porez na potrošnju koji se obično prikuplja u fazama proizvodnje i distribucije uz prihvatljive odbitke pretporeza. Uz hipotetsku stopu 20 %, neto cijena 100 postaje 120."
+    ],
+    "Capital gain": [
+      "Kapitalna dobit",
+      "Kapitalna dobit povećanje je vrijednosti ostvarene ili izmjerene na imovini u odnosu na nabavnu osnovicu. Prodaja po 130 nakon kupnje po 100 daje dobit 30 prije prilagodbi; porezna pravila se razlikuju."
+    ],
+    "Withholding tax": [
+      "Porez po odbitku",
+      "Odbitak znači da isplatitelj zadržava iznos za porez i prosljeđuje ga kako je propisano. Bruto uplata 100 uz zadržanih 10 daje primitak 90; konačna obveza može se razlikovati."
+    ],
+    "Tax residency": [
+      "Porezna rezidentnost",
+      "Porezna rezidentnost određuje porezni status osobe ili subjekta prema primjenjivim zakonima i ugovorima. Samo državljanstvo nije uvijek presudno; fizička prisutnost i druge veze mogu biti važne."
+    ],
+    "Insurance premium": [
+      "Premija osiguranja",
+      "Premija je cijena plaćena za osigurateljno pokriće. Plaćanje 20 mjesečno košta 240 tijekom godine uz nepromijenjenu stopu; pokriće ovisi o uvjetima police."
+    ],
+    "Insurance deductible": [
+      "Franšiza osiguranja",
+      "Franšiza je iznos koji osiguranik snosi prije primjenjive naknade. Uz pokrivenu štetu 500 i franšizu 100 jednostavna polica može isplatiti 400."
+    ],
+    "Coverage limit": [
+      "Limit pokrića",
+      "Limit pokrića ograničuje isplatu za navedene štete prema uvjetima police. Pokrivena šteta 1.500 uz limit 1.000 može ostaviti najmanje 500 neplaćenih."
+    ],
+    "Insurance exclusion": [
+      "Isključenje iz osiguranja",
+      "Isključenje određuje okolnosti ili štete koje polica ne pokriva. Primjerice, isključenje poplave može ostaviti štetu od poplave neplaćenu iako je druga šteta od vode pokrivena."
+    ],
+    "Insurance claim": [
+      "Odštetni zahtjev",
+      "Odštetni zahtjev je zahtjev za isplatu prema polici nakon pokrivenog događaja. Podnošenje pokreće procjenu, ne jamči odobrenje."
+    ],
+    "Underwriting": [
+      "Procjena rizika (underwriting)",
+      "Underwriting procjenjuje rizik i određuje hoće li se i pod kojim uvjetima ponuditi pokriće ili financiranje. Pregled može dovesti do drukčije premije, limita ili odbijanja."
+    ],
+    "Reinsurance": [
+      "Reosiguranje",
+      "Reosiguranje prenosi dio rizika osiguratelja na drugog osiguratelja prema ugovoru. Može rasporediti velike gubitke, ali dodaje izloženost reosiguratelju."
+    ],
+    "Debit card": [
+      "Debitna kartica",
+      "Debitna kartica uobičajeno koristi sredstva povezanog računa umjesto stvaranja duga kreditnom karticom. Plaćanje se može autorizirati prije konačnog terećenja računa."
+    ],
+    "Credit card": [
+      "Kreditna kartica",
+      "Kreditna kartica dopušta posuđivanje unutar ugovorenog limita za plaćanje. Kupnja 50 može povećati preostali dug za 50; kamata ovisi o otplati i uvjetima ugovora."
+    ],
+    "Payment authorization": [
+      "Autorizacija plaćanja",
+      "Autorizacija provjerava može li se plaćanje prihvatiti i može privremeno rezervirati sredstva. Nije nužno konačni prijenos novca trgovcu."
+    ],
+    "Clearing": [
+      "Obračun (clearing)",
+      "Clearing izračunava i usklađuje obveze prije namire. Ako dva sudionika duguju jedan drugome 100 i 70, dopušteno prebijanje može ostaviti obvezu plaćanja 30."
+    ],
+    "Chargeback": [
+      "Povrat kartične transakcije (chargeback)",
+      "Chargeback poništava kartično plaćanje postupkom spora prema mrežnim pravilima. Razlikuje se od dobrovoljnog povrata trgovca i nije zajamčen za svaki spor."
+    ],
+    "Refund": [
+      "Povrat novca",
+      "Povrat vraća cijelu prethodnu uplatu ili njezin dio. Povrat 20 od kupnje 50 ostavlja neto plaćanje 30 bez drugih naknada."
+    ],
+    "IBAN": [
+      "IBAN",
+      "IBAN je standardizirani identifikator računa u bankovnim sustavima sudionika. Identificira račun, ne lozinku; provjerite podatke primatelja prije prijenosa."
+    ],
+    "SWIFT": [
+      "SWIFT",
+      "SWIFT omogućuje standardiziranu sigurnu razmjenu poruka između financijskih institucija. Poruke prenose upute za plaćanje, a stvarni prijenos namiruje se preko odgovarajućih računa ili sustava."
+    ],
+    "SEPA": [
+      "SEPA",
+      "SEPA usklađuje određena plaćanja u eurima među sudjelujućim zemljama i institucijama. Nije svaki međunarodni prijenos SEPA prijenos; prihvatljivost ovisi o shemi."
+    ],
+    "Remittance": [
+      "Novčana doznaka",
+      "Doznaka obično znači novac poslan drugoj osobi, često u inozemstvo. Slanje 100 uz naknadu 3 može stajati pošiljatelja 103, ovisno o načinu naplate."
+    ],
+    "Payment gateway": [
+      "Platni pristupnik (payment gateway)",
+      "Platni pristupnik usmjerava podatke o plaćanju između trgovca i platnih usluga. Pomaže poslati zahtjeve za transakciju, ali nije nužno institucija koja drži sredstva."
+    ],
+    "Acquiring": [
+      "Prihvat kartica (acquiring)",
+      "Acquiring je usluga na strani trgovca za prihvaćanje kartičnih plaćanja i povezanu obradu. Trgovina nakon namire može primiti prihod od prodaje umanjen za ugovorne naknade."
+    ],
+    "Escrow": [
+      "Escrow (uvjetna pohrana)",
+      "Escrow čuva novac ili imovinu do ispunjenja ugovorenih uvjeta oslobađanja. Primjerice, posrednik može osloboditi plaćanje nakon dokumentirane isporuke; uvjeti i rizici razlikuju se."
+    ],
+    "Payment reconciliation": [
+      "Usklađivanje plaćanja",
+      "Usklađivanje uspoređuje evidenciju plaćanja s izvodima i računima. Ako evidencija pokazuje 100, a banka pripiše 97, razlika može biti naknada ili pogreška koju treba istražiti."
+    ],
+    "Fixed expenses": [
+      "Fiksni rashodi",
+      "Fiksni rashodi ostaju relativno stabilni tijekom odabranog razdoblja ili raspona aktivnosti. Mjesečna najamnina 400 može biti fiksna čak i kad se potrošnja hrane mijenja."
+    ],
+    "Variable expenses": [
+      "Varijabilni rashodi",
+      "Varijabilni rashodi mijenjaju se ovisno o aktivnosti ili potrošnji. Plaćanje 2 po putovanju znači trošak prijevoza 20 za deset putovanja i 40 za dvadeset."
+    ],
+    "Disposable income": [
+      "Raspoloživi dohodak",
+      "Raspoloživi dohodak ostaje nakon primjenjivih izravnih poreza i sličnih odbitaka prema korištenoj definiciji. Dohodak 1.000 minus 150 daje 850 za potrošnju ili štednju."
+    ],
+    "Savings rate": [
+      "Stopa štednje",
+      "Stopa štednje odnosi štednju na definiranu mjeru dohotka. Ušteda 100 od raspoloživog dohotka 500 daje stopu 20 %."
+    ],
+    "Sinking fund": [
+      "Namjenski fond",
+      "Namjenski fond odvaja novac za poznati budući izdatak. Planirani račun 240 za dvanaest mjeseci može se financirati štednjom od 20 mjesečno."
+    ],
+    "Cash reserve": [
+      "Novčana rezerva",
+      "Novčana rezerva sastoji se od lako dostupnih sredstava za neizvjesne potrebe. Poduzeće koje drži 300 za poremećaje isplate plaća drži rezervu, a ne nužno ulaganje."
+    ],
+    "Debt consolidation": [
+      "Konsolidacija duga",
+      "Konsolidacija spaja nekoliko dugova u jedan financijski aranžman. Manje uplata može pojednostavniti administraciju, ali novi ukupni trošak može biti viši."
+    ],
+    "Loan term": [
+      "Rok kredita",
+      "Rok kredita ugovoreno je trajanje otplate. Dulji rok može smanjiti svaku ratu, a povećati ukupne kamate pod inače sličnim uvjetima."
+    ],
+    "Installment": [
+      "Rata",
+      "Rata je planirano djelomično plaćanje obveze. Šest rata po 50 pokriva 300 ako nema dodatnih troškova."
+    ],
+    "Arrears": [
+      "Zaostale obveze",
+      "Zaostaci su dospjeli, ali neplaćeni iznosi nakon potrebnog datuma. Propuštena uplata 40 može stvoriti zaostatak 40 plus odgovarajuće troškove."
+    ],
+    "Debt service": [
+      "Servisiranje duga",
+      "Servisiranje duga jest glavnica i kamata koje treba platiti tijekom razdoblja. Plaćanje glavnice 80 i kamata 20 mjesečno daje servisiranje duga 100 prije ostalih naknada."
+    ],
+    "Unemployment rate": [
+      "Stopa nezaposlenosti",
+      "Stopa nezaposlenosti jest udio nezaposlenih u radnoj snazi prema statističkoj definiciji. Uz 5 nezaposlenih i 95 zaposlenih iznosi 5 %, ne 5 % cijelog stanovništva."
+    ],
+    "Productivity": [
+      "Produktivnost",
+      "Produktivnost odnosi učinak na utrošak, primjerice odrađene sate. Proizvodnja 60 jedinica u deset sati daje šest jedinica na sat neovisno o prodajnoj cijeni."
+    ],
+    "Business cycle": [
+      "Poslovni ciklus",
+      "Poslovni ciklus opisuje izmjenu razdoblja širenja i smanjivanja gospodarske aktivnosti. Faze ne slijede fiksni kalendar ni predvidivo trajanje."
+    ],
+    "Money supply": [
+      "Novčana masa",
+      "Novčana masa mjeri novčane salde koristeći definirane agregate. Može uključivati gotovinu i prihvatljive bankovne depozite; različiti agregati obuhvaćaju različite instrumente."
+    ],
+    "Quantitative tightening (QT)": [
+      "Kvantitativno stezanje (QT)",
+      "QT smanjuje imovinu središnje banke, primjerice dopuštajući dospijeće vrijednosnih papira bez pune reinvesticije. Učinci na likvidnost i kamatne stope ovise o uvjetima."
+    ],
+    "Yield curve": [
+      "Krivulja prinosa",
+      "Krivulja prinosa uspoređuje prinose usporedivih dužničkih instrumenata raznih dospijeća. Jednogodišnji prinos 3 % i desetogodišnji 4 % pokazuju uzlazni nagib u tim točkama."
+    ],
+    "Primary market": [
+      "Primarno tržište",
+      "Primarno tržište prodaje novoizdane vrijednosne papire ulagačima. Društvo koje izdaje nove dionice može primiti iznose; kasnija preprodaja zasebna je transakcija."
+    ],
+    "Secondary market": [
+      "Sekundarno tržište",
+      "Sekundarno tržište trguje ranije izdanim vrijednosnim papirima među imateljima. Kupnja postojeće dionice od drugog ulagača obično ne financira izravno izdavatelja."
+    ],
+    "Issuer": [
+      "Izdavatelj",
+      "Izdavatelj stvara vrijednosne papire ili instrumente prema primjenjivim pravilima. Društvo koje izdaje obveznice preuzima ugovorne obveze prema imateljima obveznica."
+    ],
+    "Broker": [
+      "Broker",
+      "Broker posreduje transakcije za klijente prema uvjetima usluge. Može naplaćivati proviziju ili primati drugu naknadu; aranžmani izvršenja i skrbništva se razlikuju."
+    ],
+    "Benchmark index": [
+      "Referentni indeks",
+      "Referentni indeks prati definiranu košaricu ili segment tržišta. Portfelj s prinosom 6 %, dok je odgovarajući referentni indeks ostvario 8 %, zaostaje dva postotna boda."
+    ],
+    "Treasury bill": [
+      "Trezorski zapis",
+      "Trezorski zapis kratkoročni je državni dužnički instrument, često prodan ispod nominalne vrijednosti. Kupnja za 98 i primitak 100 pri dospijeću daju 2 prije troškova."
+    ],
+    "Convertible bond": [
+      "Konvertibilna obveznica",
+      "Konvertibilna obveznica može se zamijeniti određenim dionicama prema njezinim uvjetima. Vrijednost ovisi o izgledima otplate duga i pravima konverzije."
+    ],
+    "Forward contract": [
+      "Forward ugovor",
+      "Forward danas dogovara transakciju ili namiru na budući datum. Za razliku od standardiziranih burzovnih futures ugovora, forwardi se često pojedinačno ugovaraju i izlažu strane riziku druge ugovorne strane."
+    ],
+    "Swap contract": [
+      "Swap ugovor",
+      "Swap razmjenjuje ugovorene novčane tokove ili izloženosti između strana. Kamatni swap prema ugovoru može zamijeniti plaćanja fiksne stope za plaćanja promjenjive stope."
+    ],
+    "Option premium": [
+      "Opcijska premija",
+      "Premija je cijena plaćena za opciju. Plaćanje 3 po jedinici za call s unutarnjom vrijednošću 5 pri isteku daje neto isplatu 2 po jedinici prije naknada."
+    ],
+    "Gross profit": [
+      "Bruto dobit",
+      "Bruto dobit su prihodi minus odgovarajući trošak prodaje. Prihod 250 i trošak prodaje 150 daju bruto dobit 100 prije drugih rashoda."
+    ],
+    "Operating profit": [
+      "Operativna dobit",
+      "Operativna dobit mjeri rezultat poslovanja prema primjenjivom računovodstvenom prikazu. Bruto dobit 100 minus operativni rashodi 60 daje 40 u pojednostavljenom primjeru."
+    ],
+    "Retained earnings": [
+      "Zadržana dobit",
+      "Zadržana dobit akumulira priznatu dobit umanjenu za raspodjele i odgovarajuće prilagodbe. Dobit 50 uz dividende 20 povećava zadržanu dobit za 30 prije drugih promjena."
+    ],
+    "Inventory": [
+      "Zalihe",
+      "Zalihe obuhvaćaju robu ili materijal namijenjene prodaji ili proizvodnji. Kupnja deset stavki po 5 stvara trošak zalihe 50 prije drugih prihvatljivih troškova ili otpisa."
+    ],
+    "Accrual accounting": [
+      "Obračunsko računovodstvo",
+      "Obračunsko računovodstvo priznaje gospodarske događaje kada su kriteriji priznanja ispunjeni, ne samo pri kretanju novca. Isporučena usluga može stvarati prihod prije plaćanja kupca."
+    ],
+    "Cash accounting": [
+      "Računovodstvo na novčanoj osnovi",
+      "Računovodstvo na novčanoj osnovi općenito evidentira primitke i izdatke kada novac promijeni vlasnika prema pravilima. Kupac koji plaća idući mjesec može pomaknuti evidentirani primitak u taj mjesec."
+    ],
+    "Contribution margin": [
+      "Marža doprinosa",
+      "Marža doprinosa jest prihod od prodaje umanjen za varijabilne troškove. Prodaja za 20 uz varijabilni trošak 12 ostavlja 8 za fiksne troškove i dobit."
+    ],
+    "Markup": [
+      "Trgovačka marža na trošak (markup)",
+      "Markup mjeri povećanje u odnosu na trošak, obično kao postotak troška. Trošak 80 i prodajna cijena 100 daju markup 25 %, ali bruto maržu 20 %."
+    ],
+    "Burn rate": [
+      "Stopa trošenja gotovine (burn rate)",
+      "Neto burn rate opisuje koliko brzo se novčane rezerve smanjuju. Ako startup mjesečno troši 50, a prima 20, pojednostavljeno neto trošenje iznosi 30 mjesečno."
+    ],
+    "Cash runway": [
+      "Preostalo trajanje gotovine (runway)",
+      "Runway procjenjuje koliko dugo dostupna gotovina traje pri pretpostavljenoj stopi trošenja. Gotovina 300 i mjesečno neto trošenje 30 impliciraju deset mjeseci ako uvjeti ostanu isti."
+    ],
+    "Tick size": [
+      "Minimalni cjenovni korak (tick size)",
+      "Tick size je najmanji dopušteni korak cijene na platformi. Uz korak 0,05 kotacije 10,00 i 10,05 mogu biti valjane, dok 10,03 možda nije."
+    ],
+    "Lot size": [
+      "Veličina lota",
+      "Veličina lota određuje trgovačku količinu ili dopušteni korak količine. Lot od 10 jedinica može značiti naloge u višekratnicima 10 prema tržišnim pravilima."
+    ],
+    "Notional value": [
+      "Nominalna vrijednost pozicije",
+      "Nominalna vrijednost mjeri temeljnu izloženost pozicije. Ugovor za 20 jedinica po 50 ima nominalnu vrijednost 1.000, ne nužno plaćenu maržu."
+    ],
+    "Good-till-cancelled (GTC)": [
+      "Nalog valjan do otkazivanja (GTC)",
+      "GTC održava nalog aktivnim do izvršenja, otkazivanja ili isteka koji definira platforma. Oznaka ne jamči neograničenu valjanost na svakoj platformi."
+    ],
+    "Immediate-or-cancel (IOC)": [
+      "Odmah izvrši ili otkaži (IOC)",
+      "IOC izvršava nalog odmah u dopuštenoj mjeri i poništava neizvršeni ostatak. Ako se može izvršiti 30 od 50, preostalih 20 se prema tipičnim pravilima IOC-a otkazuje."
+    ],
+    "Fill-or-kill (FOK)": [
+      "Izvrši sve ili poništi (FOK)",
+      "FOK zahtijeva trenutačno potpuno izvršenje ili otkazivanje. Nalog za 50 s dostupnih samo 30 neće se djelomično izvršiti prema tipičnim pravilima FOK-a."
+    ],
+    "Mark price": [
+      "Referentna cijena (mark price)",
+      "Neke derivatne platforme koriste izračunatu referentnu cijenu za nerealizirane rezultate ili likvidaciju. Može se razlikovati od posljednje trgovane cijene, ovisno o metodologiji platforme."
+    ],
+    "Margin call": [
+      "Poziv za dopunu marže (margin call)",
+      "Margin call traži dodatni kolateral ili smanjenje izloženosti nakon kršenja zahtjeva. Neke platforme automatski likvidiraju bez vremena za reakciju."
+    ],
+    "Doji": [
+      "Doji",
+      "Doji ima početnu i završnu cijenu koje su jednake ili vrlo bliske. Opisuje neodlučnost ili ravnotežu u intervalu, ne zajamčenu točku preokreta."
+    ],
+    "Hammer candlestick": [
+      "Svijećnjak čekić (hammer)",
+      "Čekić ima malo tijelo blizu vrha i dugu donju sjenu, često se razmatra nakon pada. Opisuje odbijanje cijene unutar razdoblja, ne dokaz oporavka."
+    ],
+    "Engulfing pattern": [
+      "Obuhvaćajući obrazac (engulfing)",
+      "Obuhvaćajući obrazac obično znači da drugo stvarno tijelo pokriva prethodno tijelo u suprotnom smjeru. Tumačenje ovisi o kontekstu i nije prediktivna sigurnost."
+    ],
+    "Momentum": [
+      "Momentum",
+      "Momentum opisuje brzinu ili snagu nedavnog kretanja cijena. Rast sa 100 na 110 kroz pet razdoblja prema toj jednostavnoj mjeri ima cjenovni momentum 10."
+    ],
+    "Stochastic oscillator": [
+      "Stohastički oscilator",
+      "Stohastički oscilator uspoređuje završnu cijenu s nedavnim rasponom maksimuma i minimuma. Završna cijena 90 unutar raspona 50–100 daje sirovi %K 80 prema uobičajenoj formuli."
+    ],
+    "False breakout": [
+      "Lažni proboj",
+      "Lažni proboj nastaje kada cijena prijeđe razinu, ali se potom vrati u raniji raspon. Kretanje iznad 100 i pad natrag na 98 može ga naknadno ilustrirati."
+    ],
+    "Market risk": [
+      "Tržišni rizik",
+      "Tržišni rizik izloženost je promjenama tržišnih cijena, stopa ili tečajeva. Imovina vrijedna 100 koja padne na 80 pokazuje mogući tržišni gubitak 20."
+    ],
+    "Credit risk": [
+      "Kreditni rizik",
+      "Kreditni rizik mogućnost je da zajmoprimac ili izdavatelj ne plati dogovorene obveze. Obveznica može gubiti vrijednost ako sposobnost otplate izdavatelja oslabi."
+    ],
+    "Liquidity risk": [
+      "Rizik likvidnosti",
+      "Rizik likvidnosti uključuje poteškoće prodaje imovine po razumnoj cijeni ili ispunjenja dospjelih plaćanja. Prividna vrijednost 100 ne pomaže ako nema kupca kad je potrebna gotovina."
+    ],
+    "Operational risk": [
+      "Operativni rizik",
+      "Operativni rizik proizlazi iz neuspjelih procesa, ljudi, sustava ili vanjskih događaja. Zastoj platnog sustava može uzrokovati gubitke čak i kada su cijene imovine stabilne."
+    ],
+    "Concentration risk": [
+      "Rizik koncentracije",
+      "Rizik koncentracije prekomjerna je izloženost jednoj imovini, izdavatelju ili zajedničkom izvoru rizika. Držanje pet imovina iz jedne industrije još može ostaviti znatnu zajedničku izloženost."
+    ],
+    "Scenario analysis": [
+      "Analiza scenarija",
+      "Analiza scenarija ispituje ishode pod različitim pretpostavljenim uvjetima. Usporedba pada prodaje od 5 %, 15 % i 30 % pomaže istražiti osjetljivosti bez predviđanja vjerojatnosti."
+    ],
+    "Stress testing": [
+      "Testiranje otpornosti na stres",
+      "Testiranje otpornosti ispituje otpornost pod teškim, ali vjerojatnim pretpostavkama. Testiranje velikog pada cijene i odgođenih plaćanja može otkriti ranjivosti; ne pokriva svaki budući događaj."
+    ],
+    "Total token supply": [
+      "Ukupna ponuda tokena",
+      "Ukupna ponuda obično broji izdane tokene minus priznato spaljivanje. Ako je izdano 1.000 i spaljeno 100, ukupna ponuda je 900 prema toj definiciji; neki mogu ostati zaključani."
+    ],
+    "Initial coin offering (ICO)": [
+      "Inicijalna ponuda kriptovalute (ICO)",
+      "ICO raspodjeljuje tokene radi prikupljanja sredstava za projekt. Prava tokena, objave podataka, regulatorni tretman i mogućnost propasti projekta znatno se razlikuju."
+    ],
+    "Utility token": [
+      "Korisnički token (utility token)",
+      "Korisnički token obično je dizajniran za pružanje pristupa usluzi ili funkciji. Sam naziv ne određuje pravnu klasifikaciju, prava otkupa ili stabilnost cijene."
+    ],
+    "Tokenized asset": [
+      "Tokenizirana imovina",
+      "Tokenizacija predstavlja imovinu ili povezano potraživanje digitalnim tokenima. Token vezan uz nekretninu ne prenosi automatski zakonsko vlasništvo; važni su dokumentacija i provediva prava."
+    ],
+    "Real-world assets (RWA)": [
+      "Imovina iz stvarnog svijeta (RWA)",
+      "U kriptu RWA označava imovinu izvan lanca ili potraživanja predstavljena ili korištena u blockchain sustavima. Token vezan uz obveznicu ovisi o pravnim i skrbničkim aranžmanima izvan lanca."
+    ],
+    "Digital signature": [
+      "Digitalni potpis",
+      "Kriptografski potpis omogućuje drugima provjeru autorizacije i integriteta poruke javnim ključem. Promjena potpisane transakcije obično čini potpis nevaljanim; potpis ne skriva poruku."
+    ],
+    "Merkle tree": [
+      "Merkleovo stablo",
+      "Merkleovo stablo spaja hasheve u korijen koji se kriptografski obvezuje na skup podataka. Dokaz uključenosti može provjeriti jedan zapis upotrebom malog skupa hashova umjesto preuzimanja svih zapisa."
+    ],
+    "Chain reorganization": [
+      "Reorganizacija lanca",
+      "Reorganizacija zamjenjuje nedavno prihvaćenu povijest lanca drugom valjanom poviješću prema pravilima konsenzusa. Ranije uključene transakcije mogu se vratiti na čekanje ili biti uključene drugdje."
+    ],
+    "Account abstraction": [
+      "Apstrakcija računa",
+      "Apstrakcija računa omogućuje programabilnu autorizaciju transakcija umjesto oslanjanja samo na jedan ključ. Pametni račun može zahtijevati višestruka odobrenja ili podržavati oporavak prema kodu."
+    ],
+    "Maximal extractable value (MEV)": [
+      "Maksimalna izdvojiva vrijednost (MEV)",
+      "MEV označava vrijednost dobavljivu odlukama o uključivanju i redoslijedu transakcija u blokovima. Takvi poticaji mogu utjecati na korisničke troškove izvršenja i dizajn mreže."
+    ],
+    "EVM": [
+      "Virtualni stroj Ethereum (EVM)",
+      "EVM je izvršno okruženje za bajtkod Ethereum pametnih ugovora. Čvorovi obrađuju operacije prema zajedničkim pravilima kako bi se mogli usuglasiti o promjenama stanja."
+    ],
+    "Liquidity mining": [
+      "Rudarenje likvidnosti",
+      "Rudarenje likvidnosti nagrađuje prihvatljivo pružanje likvidnosti poticajima, često tokenima. Nagrade mogu gubiti vrijednost i možda ne pokrivaju gubitke temeljne pozicije."
+    ],
+    "Health factor": [
+      "Faktor zdravlja",
+      "Neki protokoli zajmova računaju faktor zdravlja iz prilagođenog kolaterala i duga. Vrijednost blizu praga likvidacije protokola označuje ranjivost; formule se razlikuju."
+    ],
+    "Price impact": [
+      "Utjecaj na cijenu",
+      "Utjecaj na cijenu promjena je raspoložive kotacije uzrokovana veličinom same transakcije. Veća razmjena u plitkom bazenu može proizvesti lošiju prosječnu cijenu i bez vanjskih trgovanja."
+    ],
+    "Protocol treasury": [
+      "Riznica protokola",
+      "Riznica protokola čuva sredstva za odobrene svrhe poput razvoja ili poticaja. Njezina imovina nije nužno raspodjeljiva vlasnicima tokena."
+    ],
+    "Social engineering": [
+      "Društveni inženjering",
+      "Društveni inženjering manipulira ljudima da otkriju informacije ili odobre radnje. Navodni hitni zahtjev podrške može biti osmišljen radi zaobilaženja redovite provjere."
+    ],
+    "Address poisoning": [
+      "Trovanje adrese (address poisoning)",
+      "Trovanje adrese pokušava prikazati obmanjujuću adresu u povijesti transakcija. Usporedba cijelog odredišta s neovisno provjerenom adresom pomaže izbjegavanju pogrešnih prijenosa."
+    ],
+    "Recovery scam": [
+      "Prijevara povrata imovine",
+      "Prijevare povrata obećavaju povrat izgubljene imovine u zamjenu za naknade ili osjetljive podatke. Tvrdnja o zajamčenom povratu nije dokaz sposobnosti; ne otkrivajte tajne podatke novčanika."
+    ],
+    "Loss aversion": [
+      "Averzija prema gubitku",
+      "Averzija prema gubitku opisuje sklonost snažnijem osjećanju gubitaka nego jednakovrijednih dobitaka. Gubitak 10 može biti bolniji nego što je dobitak 10 ugodan, što utječe na odluke."
+    ],
+    "Confirmation bias": [
+      "Pristranost potvrđivanja",
+      "Pristranost potvrđivanja daje prednost informacijama koje podržavaju postojeća uvjerenja. Osoba može primijetiti pozitivne prognoze o imovini koju posjeduje i zanemariti vjerodostojne suprotne dokaze."
+    ],
+    "Sunk cost fallacy": [
+      "Zabluda nepovratnih troškova",
+      "Zabluda nepovratnih troškova smatra nepovratnu prošlu potrošnju razlogom za nastavak. Već potrošen novac ne može se povratiti samim dodatnim trošenjem; budući troškovi i koristi zasebni su."
+    ]
+  }
+}
