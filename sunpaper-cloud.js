@@ -35,7 +35,7 @@ function mount(client,{getSnapshot,applyRemote,getProfile,onStatus}={}){
  }
  function queue(p,delay=500){if(!valid(p))return;const slot=slotFor(p);clearTimeout(slot.timer);slot.timer=setTimeout(()=>save(p),delay);}
  function setProfile(id){if(id===profile&&slots.size)return;epoch++;for(const s of slots.values())clearTimeout(s.timer);slots.clear();profile=id||null;for(const p of PORTFOLIOS){const m=readMeta(profile,p);slots.set(p,{revision:Number.isSafeInteger(m.revision)?m.revision:0,dirty:!!m.dirty,generation:0,loaded:false,busy:false,timer:null,status:profile?'loading':'local'});notify(p,profile?'loading':'local');}if(profile&&active)for(const p of PORTFOLIOS)pull(p,true);}
- function markChanged(p){if(!valid(p))return;const slot=slotFor(p);slot.dirty=true;slot.generation++;writeMeta(p,slot);notify(p,'pending');queue(p)}
+ function markChanged(p){if(!valid(p))return;const slot=slotFor(p);slot.dirty=true;slot.generation++;writeMeta(p,slot);notify(p,'pending');queue(p,0)}
  function setActive(v){active=!!v;if(active&&profile)for(const p of PORTFOLIOS){const slot=slotFor(p);if(!slot.loaded)pull(p,true);else if(slot.dirty)queue(p,0);else pull(p);}}
  retryTimer=setInterval(()=>{if(!profile||!active||document.hidden)return;for(const p of PORTFOLIOS){const slot=slotFor(p);if(slot.dirty)queue(p,0);else pull(p);}},15000);
  return {setProfile,setActive,markChanged,status:p=>slots.get(p)?.status||'local'};
