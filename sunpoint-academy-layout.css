@@ -198,7 +198,7 @@
 #academySection .sl-academy-grid .sl-academy-share-row button:last-of-type{flex:0 0 44px;min-width:44px}
 #academySection .sl-academy-grid .sl-academy-share-status{color:#bcf3d7}
 @media(hover:hover){
-  #academySection .sl-academy-grid .sl-academy-actions .sl-academy-study:not(.sl-academy-exam):not(:disabled):hover{background:linear-gradient(125deg,#9364dc,#6b48ad)!important;box-shadow:0 0 12px #b480f36b}
+  #academySection .sl-academy-grid .sl-academy-actions .sl-academy-study:not(.sl-academy-exam):not(:disabled):hover{background:linear-gradient(125deg,#8959d2,#6b48ad)!important;box-shadow:0 0 12px #b480f36b}
   #academySection .sl-academy-grid .sl-academy-actions .sl-academy-study.sl-academy-exam:not(:disabled):hover,#academySection .sl-academy-grid .sl-academy-share-row button:not(:disabled):hover{background:#342748!important;border-color:#bd97ff!important;box-shadow:0 0 9px #ae78ec38}
 }
 #academySection .sl-academy-grid button:focus-visible {outline:2px solid #f0dfff!important;outline-offset:3px}
