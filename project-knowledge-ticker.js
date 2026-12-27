@@ -29,7 +29,13 @@
   "Outdated",
   "Sunlight takes about 8 minutes 20 seconds to reach Earth on average.",
   "A light-year is a unit of distance, not time.",
-  "Crypto · 24h"
+  "Crypto · 24h",
+  "Precious metals",
+  "USD/troy oz",
+  "Gold",
+  "Silver",
+  "Platinum",
+  "Palladium"
  ],
  "ru": [
   "Пауза",
@@ -56,7 +62,13 @@
   "Устаревшие данные",
   "Солнечный свет в среднем достигает Земли за 8 минут 20 секунд.",
   "Световой год — единица расстояния, а не времени.",
-  "Криптовалюты · 24ч"
+  "Криптовалюты · 24ч",
+  "Драгоценные металлы",
+  "USD/тройская унция",
+  "Золото",
+  "Серебро",
+  "Платина",
+  "Палладий"
  ],
  "uk": [
   "Пауза",
@@ -83,7 +95,13 @@
   "Застарілі дані",
   "Сонячне світло в середньому досягає Землі за 8 хвилин 20 секунд.",
   "Світловий рік — одиниця відстані, а не часу.",
-  "Криптовалюти · 24 год"
+  "Криптовалюти · 24 год",
+  "Дорогоцінні метали",
+  "USD/тройська унція",
+  "Золото",
+  "Срібло",
+  "Платина",
+  "Паладій"
  ],
  "pl": [
   "Wstrzymaj",
@@ -110,7 +128,13 @@
   "Nieaktualne dane",
   "Światło słoneczne dociera do Ziemi średnio po 8 minutach i 20 sekundach.",
   "Rok świetlny to jednostka odległości, a nie czasu.",
-  "Kryptowaluty · 24 godz."
+  "Kryptowaluty · 24 godz.",
+  "Metale szlachetne",
+  "USD/uncja trojańska",
+  "Złoto",
+  "Srebro",
+  "Platyna",
+  "Pallad"
  ],
  "ro": [
   "Pauză",
@@ -137,7 +161,13 @@
   "Date neactualizate",
   "Lumina Soarelui ajunge la Pământ în medie în 8 minute și 20 de secunde.",
   "Anul-lumină este o unitate de distanță, nu de timp.",
-  "Criptomonede · 24 h"
+  "Criptomonede · 24 h",
+  "Metale prețioase",
+  "USD/uncie troy",
+  "Aur",
+  "Argint",
+  "Platină",
+  "Paladiu"
  ],
  "de": [
   "Anhalten",
@@ -164,7 +194,13 @@
   "Veraltete Daten",
   "Sonnenlicht braucht im Mittel etwa 8 Minuten und 20 Sekunden zur Erde.",
   "Ein Lichtjahr ist eine Entfernungseinheit, keine Zeiteinheit.",
-  "Kryptowährungen · 24 Std."
+  "Kryptowährungen · 24 Std.",
+  "Edelmetalle",
+  "USD/Feinunze",
+  "Gold",
+  "Silber",
+  "Platin",
+  "Palladium"
  ],
  "fr": [
   "Pause",
@@ -191,7 +227,13 @@
   "Données anciennes",
   "La lumière du Soleil met en moyenne environ 8 minutes et 20 secondes pour atteindre la Terre.",
   "L’année-lumière est une unité de distance, pas de temps.",
-  "Cryptomonnaies · 24 h"
+  "Cryptomonnaies · 24 h",
+  "Métaux précieux",
+  "USD/once troy",
+  "Or",
+  "Argent",
+  "Platine",
+  "Palladium"
  ],
  "es": [
   "Pausar",
@@ -218,7 +260,13 @@
   "Datos desactualizados",
   "La luz solar tarda de media unos 8 minutos y 20 segundos en llegar a la Tierra.",
   "Un año luz es una unidad de distancia, no de tiempo.",
-  "Criptomonedas · 24 h"
+  "Criptomonedas · 24 h",
+  "Metales preciosos",
+  "USD/onza troy",
+  "Oro",
+  "Plata",
+  "Platino",
+  "Paladio"
  ],
  "it": [
   "Pausa",
@@ -245,7 +293,13 @@
   "Dati non aggiornati",
   "La luce solare impiega in media circa 8 minuti e 20 secondi per raggiungere la Terra.",
   "L’anno luce è un’unità di distanza, non di tempo.",
-  "Criptovalute · 24 h"
+  "Criptovalute · 24 h",
+  "Metalli preziosi",
+  "USD/oncia troy",
+  "Oro",
+  "Argento",
+  "Platino",
+  "Palladio"
  ],
  "pt": [
   "Pausar",
@@ -272,7 +326,13 @@
   "Dados desatualizados",
   "A luz solar demora, em média, cerca de 8 minutos e 20 segundos a chegar à Terra.",
   "Um ano-luz é uma unidade de distância, não de tempo.",
-  "Criptomoedas · 24 h"
+  "Criptomoedas · 24 h",
+  "Metais preciosos",
+  "USD/onça troy",
+  "Ouro",
+  "Prata",
+  "Platina",
+  "Paládio"
  ],
  "tr": [
   "Duraklat",
@@ -299,7 +359,13 @@
   "Güncel olmayan veriler",
   "Güneş ışığı Dünya’ya ortalama 8 dakika 20 saniyede ulaşır.",
   "Işık yılı bir zaman değil, uzaklık birimidir.",
-  "Kripto paralar · 24 sa."
+  "Kripto paralar · 24 sa.",
+  "Değerli metaller",
+  "USD/troy ons",
+  "Altın",
+  "Gümüş",
+  "Platin",
+  "Paladyum"
  ],
  "el": [
   "Παύση",
@@ -326,7 +392,13 @@
   "Παλαιά δεδομένα",
   "Το ηλιακό φως φτάνει στη Γη σε περίπου 8 λεπτά και 20 δευτερόλεπτα κατά μέσο όρο.",
   "Το έτος φωτός είναι μονάδα απόστασης, όχι χρόνου.",
-  "Κρυπτονομίσματα · 24 ώρες"
+  "Κρυπτονομίσματα · 24 ώρες",
+  "Πολύτιμα μέταλλα",
+  "USD/ουγγιά troy",
+  "Χρυσός",
+  "Άργυρος",
+  "Πλατίνα",
+  "Παλλάδιο"
  ],
  "ar": [
   "إيقاف مؤقت",
@@ -353,7 +425,13 @@
   "بيانات قديمة",
   "يصل ضوء الشمس إلى الأرض في نحو ٨ دقائق و٢٠ ثانية في المتوسط.",
   "السنة الضوئية وحدة مسافة وليست وحدة زمن.",
-  "العملات المشفرة · ٢٤ ساعة"
+  "العملات المشفرة · ٢٤ ساعة",
+  "المعادن الثمينة",
+  "USD/أونصة تروي",
+  "الذهب",
+  "الفضة",
+  "البلاتين",
+  "البلاديوم"
  ],
  "he": [
   "השהיה",
@@ -380,7 +458,13 @@
   "נתונים לא מעודכנים",
   "אור השמש מגיע לכדור הארץ תוך כ־8 דקות ו־20 שניות בממוצע.",
   "שנת אור היא יחידת מרחק, לא יחידת זמן.",
-  "מטבעות קריפטו · 24 שעות"
+  "מטבעות קריפטו · 24 שעות",
+  "מתכות יקרות",
+  "USD/אונקיית טרוי",
+  "זהב",
+  "כסף",
+  "פלטינה",
+  "פלדיום"
  ],
  "ka": [
   "შეჩერება",
@@ -407,7 +491,13 @@
   "მოძველებული მონაცემები",
   "მზის სინათლე დედამიწამდე საშუალოდ დაახლოებით 8 წუთსა და 20 წამში აღწევს.",
   "სინათლის წელი მანძილის და არა დროის ერთეულია.",
-  "კრიპტოვალუტები · 24 სთ"
+  "კრიპტოვალუტები · 24 სთ",
+  "ძვირფასი ლითონები",
+  "USD/ტროას უნცია",
+  "ოქრო",
+  "ვერცხლი",
+  "პლატინა",
+  "პალადიუმი"
  ],
  "hy": [
   "Դադար",
@@ -434,7 +524,13 @@
   "Հնացած տվյալներ",
   "Արեգակի լույսը Երկիր է հասնում միջինը մոտ 8 րոպե 20 վայրկյանում։",
   "Լուսատարին հեռավորության, ոչ թե ժամանակի միավոր է։",
-  "Կրիպտոարժույթներ · 24 ժ"
+  "Կրիպտոարժույթներ · 24 ժ",
+  "Թանկարժեք մետաղներ",
+  "USD/տրոյական ունցիա",
+  "Ոսկի",
+  "Արծաթ",
+  "Պլատին",
+  "Պալադիում"
  ],
  "az": [
   "Fasilə",
@@ -461,7 +557,13 @@
   "Köhnəlmiş məlumatlar",
   "Günəş işığı Yerə orta hesabla təxminən 8 dəqiqə 20 saniyədə çatır.",
   "İşıq ili zaman deyil, məsafə vahididir.",
-  "Kriptovalyutalar · 24 saat"
+  "Kriptovalyutalar · 24 saat",
+  "Qiymətli metallar",
+  "USD/troy unsiyası",
+  "Qızıl",
+  "Gümüş",
+  "Platin",
+  "Palladium"
  ],
  "kk": [
   "Кідірту",
@@ -488,7 +590,13 @@
   "Ескірген деректер",
   "Күн сәулесі Жерге орта есеппен шамамен 8 минут 20 секундта жетеді.",
   "Жарық жылы — уақыт емес, қашықтық бірлігі.",
-  "Криптовалюталар · 24 сағ."
+  "Криптовалюталар · 24 сағ.",
+  "Бағалы металдар",
+  "USD/трой унциясы",
+  "Алтын",
+  "Күміс",
+  "Платина",
+  "Палладий"
  ],
  "nl": [
   "Pauzeren",
@@ -515,7 +623,13 @@
   "Verouderde gegevens",
   "Zonlicht doet er gemiddeld ongeveer 8 minuten en 20 seconden over om de aarde te bereiken.",
   "Een lichtjaar is een eenheid van afstand, niet van tijd.",
-  "Cryptovaluta · 24 uur"
+  "Cryptovaluta · 24 uur",
+  "Edelmetalen",
+  "USD/troy ounce",
+  "Goud",
+  "Zilver",
+  "Platina",
+  "Palladium"
  ],
  "sv": [
   "Pausa",
@@ -542,7 +656,13 @@
   "Inaktuella data",
   "Solljus tar i genomsnitt ungefär 8 minuter och 20 sekunder att nå jorden.",
   "Ett ljusår är en längdenhet, inte en tidsenhet.",
-  "Kryptovalutor · 24 h"
+  "Kryptovalutor · 24 h",
+  "Ädelmetaller",
+  "USD/troy ounce",
+  "Guld",
+  "Silver",
+  "Platina",
+  "Palladium"
  ],
  "nb": [
   "Pause",
@@ -569,7 +689,13 @@
   "Utdaterte data",
   "Sollyset bruker i gjennomsnitt rundt 8 minutter og 20 sekunder på å nå jorden.",
   "Et lysår er en avstandsenhet, ikke en tidsenhet.",
-  "Kryptovaluta · 24 t"
+  "Kryptovaluta · 24 t",
+  "Edelmetaller",
+  "USD/troy unse",
+  "Gull",
+  "Sølv",
+  "Platina",
+  "Palladium"
  ],
  "da": [
   "Pause",
@@ -596,7 +722,13 @@
   "Forældede data",
   "Sollyset bruger i gennemsnit omkring 8 minutter og 20 sekunder på at nå Jorden.",
   "Et lysår er en afstandsenhed, ikke en tidsenhed.",
-  "Kryptovalutaer · 24 t"
+  "Kryptovalutaer · 24 t",
+  "Ædelmetaller",
+  "USD/troy ounce",
+  "Guld",
+  "Sølv",
+  "Platin",
+  "Palladium"
  ],
  "fi": [
   "Tauko",
@@ -623,7 +755,13 @@
   "Vanhentuneet tiedot",
   "Auringon valo saavuttaa Maan keskimäärin noin 8 minuutissa ja 20 sekunnissa.",
   "Valovuosi on etäisyyden eikä ajan yksikkö.",
-  "Kryptovaluutat · 24 h"
+  "Kryptovaluutat · 24 h",
+  "Jalometallit",
+  "USD/troy-unssi",
+  "Kulta",
+  "Hopea",
+  "Platina",
+  "Palladium"
  ],
  "et": [
   "Paus",
@@ -650,7 +788,13 @@
   "Vananenud andmed",
   "Päikesevalgusel kulub Maale jõudmiseks keskmiselt umbes 8 minutit ja 20 sekundit.",
   "Valgusaasta on kauguse, mitte aja ühik.",
-  "Krüptovaluutad · 24 t"
+  "Krüptovaluutad · 24 t",
+  "Väärismetallid",
+  "USD/troy unts",
+  "Kuld",
+  "Hõbe",
+  "Plaatina",
+  "Pallaadium"
  ],
  "lv": [
   "Pauze",
@@ -677,7 +821,13 @@
   "Novecojuši dati",
   "Saules gaisma sasniedz Zemi vidēji aptuveni 8 minūtēs un 20 sekundēs.",
   "Gaismas gads ir attāluma, nevis laika mērvienība.",
-  "Kriptovalūtas · 24 h"
+  "Kriptovalūtas · 24 h",
+  "Dārgmetāli",
+  "USD/trojas unce",
+  "Zelts",
+  "Sudrabs",
+  "Platīns",
+  "Pallādijs"
  ],
  "lt": [
   "Pristabdyti",
@@ -704,7 +854,13 @@
   "Pasenę duomenys",
   "Saulės šviesa Žemę pasiekia vidutiniškai maždaug per 8 minutes ir 20 sekundžių.",
   "Šviesmetis yra atstumo, o ne laiko matavimo vienetas.",
-  "Kriptovaliutos · 24 val."
+  "Kriptovaliutos · 24 val.",
+  "Taurieji metalai",
+  "USD/Trojos uncija",
+  "Auksas",
+  "Sidabras",
+  "Platina",
+  "Paladis"
  ],
  "cs": [
   "Pozastavit",
@@ -731,7 +887,13 @@
   "Zastaralé údaje",
   "Sluneční světlo dosáhne Země v průměru přibližně za 8 minut a 20 sekund.",
   "Světelný rok je jednotka vzdálenosti, nikoli času.",
-  "Kryptoměny · 24 h"
+  "Kryptoměny · 24 h",
+  "Drahé kovy",
+  "USD/trojská unce",
+  "Zlato",
+  "Stříbro",
+  "Platina",
+  "Palladium"
  ],
  "sk": [
   "Pozastaviť",
@@ -758,7 +920,13 @@
   "Zastarané údaje",
   "Slnečné svetlo dorazí na Zem v priemere približne za 8 minút a 20 sekúnd.",
   "Svetelný rok je jednotka vzdialenosti, nie času.",
-  "Kryptomeny · 24 h"
+  "Kryptomeny · 24 h",
+  "Drahé kovy",
+  "USD/trójska unca",
+  "Zlato",
+  "Striebro",
+  "Platina",
+  "Paládium"
  ],
  "hu": [
   "Szünet",
@@ -785,7 +953,13 @@
   "Elavult adatok",
   "A napfény átlagosan körülbelül 8 perc 20 másodperc alatt éri el a Földet.",
   "A fényév a távolság, nem az idő mértékegysége.",
-  "Kriptovaluták · 24 óra"
+  "Kriptovaluták · 24 óra",
+  "Nemesfémek",
+  "USD/troy uncia",
+  "Arany",
+  "Ezüst",
+  "Platina",
+  "Palládium"
  ],
  "bg": [
   "Пауза",
@@ -812,7 +986,13 @@
   "Остарели данни",
   "Слънчевата светлина достига Земята средно за около 8 минути и 20 секунди.",
   "Светлинната година е единица за разстояние, а не за време.",
-  "Криптовалути · 24 ч."
+  "Криптовалути · 24 ч.",
+  "Благородни метали",
+  "USD/тройунция",
+  "Злато",
+  "Сребро",
+  "Платина",
+  "Паладий"
  ],
  "hr": [
   "Pauza",
@@ -839,7 +1019,13 @@
   "Zastarjeli podaci",
   "Sunčeva svjetlost do Zemlje u prosjeku stiže za oko 8 minuta i 20 sekundi.",
   "Svjetlosna godina je jedinica udaljenosti, a ne vremena.",
-  "Kriptovalute · 24 h"
+  "Kriptovalute · 24 h",
+  "Plemeniti metali",
+  "USD/trojska unca",
+  "Zlato",
+  "Srebro",
+  "Platina",
+  "Paladij"
  ],
  "sr": [
   "Пауза",
@@ -866,7 +1052,13 @@
   "Застарели подаци",
   "Сунчева светлост стиже до Земље у просеку за око 8 минута и 20 секунди.",
   "Светлосна година је јединица удаљености, а не времена.",
-  "Криптовалуте · 24 ч."
+  "Криптовалуте · 24 ч.",
+  "Племенити метали",
+  "USD/тројска унца",
+  "Злато",
+  "Сребро",
+  "Платина",
+  "Паладијум"
  ],
  "sl": [
   "Premor",
@@ -893,7 +1085,13 @@
   "Zastareli podatki",
   "Sončna svetloba doseže Zemljo v povprečju v približno 8 minutah in 20 sekundah.",
   "Svetlobno leto je enota za razdaljo, ne za čas.",
-  "Kriptovalute · 24 h"
+  "Kriptovalute · 24 h",
+  "Plemenite kovine",
+  "USD/troy unča",
+  "Zlato",
+  "Srebro",
+  "Platina",
+  "Paladij"
  ],
  "zh": [
   "暂停",
@@ -920,7 +1118,13 @@
   "数据已过时",
   "太阳光平均约需 8 分 20 秒到达地球。",
   "光年是距离单位，而非时间单位。",
-  "加密货币 · 24 小时"
+  "加密货币 · 24 小时",
+  "贵金属",
+  "美元/金衡盎司",
+  "黄金",
+  "白银",
+  "铂金",
+  "钯金"
  ],
  "ja": [
   "一時停止",
@@ -947,7 +1151,13 @@
   "古いデータ",
   "太陽の光が地球に届くまで平均約8分20秒かかります。",
   "光年は時間ではなく距離の単位です。",
-  "暗号資産 · 24時間"
+  "暗号資産 · 24時間",
+  "貴金属",
+  "米ドル/トロイオンス",
+  "金",
+  "銀",
+  "プラチナ",
+  "パラジウム"
  ],
  "ko": [
   "일시 정지",
@@ -974,7 +1184,13 @@
   "오래된 데이터",
   "태양빛이 지구에 도달하는 데 평균 약 8분 20초가 걸립니다.",
   "광년은 시간이 아니라 거리의 단위입니다.",
-  "암호화폐 · 24시간"
+  "암호화폐 · 24시간",
+  "귀금속",
+  "USD/트로이온스",
+  "금",
+  "은",
+  "백금",
+  "팔라듐"
  ],
  "hi": [
   "रोकें",
@@ -1001,7 +1217,13 @@
   "पुराने आँकड़े",
   "सूर्य का प्रकाश औसतन लगभग 8 मिनट 20 सेकंड में पृथ्वी तक पहुँचता है।",
   "प्रकाश वर्ष दूरी की इकाई है, समय की नहीं।",
-  "क्रिप्टोकरेंसी · 24 घंटे"
+  "क्रिप्टोकरेंसी · 24 घंटे",
+  "कीमती धातुएँ",
+  "USD/ट्रॉय औंस",
+  "सोना",
+  "चाँदी",
+  "प्लैटिनम",
+  "पैलेडियम"
  ],
  "id": [
   "Jeda",
@@ -1028,7 +1250,13 @@
   "Data kedaluwarsa",
   "Cahaya dari Matahari rata-rata membutuhkan sekitar 8 menit 20 detik untuk mencapai Bumi.",
   "Tahun cahaya adalah satuan jarak, bukan waktu.",
-  "Kripto · 24 jam"
+  "Kripto · 24 jam",
+  "Logam mulia",
+  "USD/ons troy",
+  "Emas",
+  "Perak",
+  "Platina",
+  "Paladium"
  ],
  "vi": [
   "Tạm dừng",
@@ -1055,7 +1283,13 @@
   "Dữ liệu đã cũ",
   "Ánh sáng Mặt Trời mất trung bình khoảng 8 phút 20 giây để đến Trái Đất.",
   "Năm ánh sáng là đơn vị đo khoảng cách, không phải thời gian.",
-  "Tiền mã hóa · 24 giờ"
+  "Tiền mã hóa · 24 giờ",
+  "Kim loại quý",
+  "USD/ounce troy",
+  "Vàng",
+  "Bạc",
+  "Bạch kim",
+  "Palladium"
  ],
  "th": [
   "หยุดชั่วคราว",
@@ -1082,7 +1316,13 @@
   "ข้อมูลเก่า",
   "แสงอาทิตย์เดินทางมาถึงโลกโดยเฉลี่ยประมาณ 8 นาที 20 วินาที",
   "ปีแสงเป็นหน่วยวัดระยะทาง ไม่ใช่เวลา",
-  "คริปโทเคอร์เรนซี · 24 ชม."
+  "คริปโทเคอร์เรนซี · 24 ชม.",
+  "โลหะมีค่า",
+  "USD/ทรอยออนซ์",
+  "ทองคำ",
+  "เงิน",
+  "แพลทินัม",
+  "แพลเลเดียม"
  ],
  "no": [
   "Pause",
@@ -1109,7 +1349,13 @@
   "Utdaterte data",
   "Sollyset bruker i gjennomsnitt rundt 8 minutter og 20 sekunder på å nå jorden.",
   "Et lysår er en avstandsenhet, ikke en tidsenhet.",
-  "Kryptovaluta · 24 t"
+  "Kryptovaluta · 24 t",
+  "Edelmetaller",
+  "USD/troy unse",
+  "Gull",
+  "Sølv",
+  "Platina",
+  "Palladium"
  ],
  "fa": [
   "مکث",
@@ -1136,7 +1382,13 @@
   "داده‌های قدیمی",
   "نور خورشید به‌طور متوسط حدود ۸ دقیقه و ۲۰ ثانیه طول می‌کشد تا به زمین برسد.",
   "سال نوری واحد فاصله است، نه زمان.",
-  "رمزارزها · ۲۴ ساعت"
+  "رمزارزها · ۲۴ ساعت",
+  "فلزات گران‌بها",
+  "USD/اونس تروا",
+  "طلا",
+  "نقره",
+  "پلاتین",
+  "پالادیوم"
  ],
  "bn": [
   "বিরতি",
@@ -1163,7 +1415,13 @@
   "পুরোনো তথ্য",
   "সূর্যের আলো পৃথিবীতে পৌঁছাতে গড়ে প্রায় ৮ মিনিট ২০ সেকেন্ড লাগে।",
   "আলোকবর্ষ দূরত্বের একক, সময়ের নয়।",
-  "ক্রিপ্টো · ২৪ ঘণ্টা"
+  "ক্রিপ্টো · ২৪ ঘণ্টা",
+  "মূল্যবান ধাতু",
+  "USD/ট্রয় আউন্স",
+  "সোনা",
+  "রূপা",
+  "প্ল্যাটিনাম",
+  "প্যালাডিয়াম"
  ],
  "ur": [
   "وقفہ",
@@ -1190,7 +1448,13 @@
   "پرانے اعداد و شمار",
   "سورج کی روشنی اوسطاً ۸ منٹ ۲۰ سیکنڈ میں زمین تک پہنچتی ہے۔",
   "نوری سال فاصلے کی اکائی ہے، وقت کی نہیں۔",
-  "کرپٹو کرنسیاں · ۲۴ گھنٹے"
+  "کرپٹو کرنسیاں · ۲۴ گھنٹے",
+  "قیمتی دھاتیں",
+  "USD/ٹرائے اونس",
+  "سونا",
+  "چاندی",
+  "پلاٹینم",
+  "پیلیڈیم"
  ],
  "fil": [
   "I-pause",
@@ -1217,7 +1481,13 @@
   "Lumang datos",
   "Karaniwang umaabot sa Daigdig ang liwanag ng Araw sa loob ng 8 minuto at 20 segundo.",
   "Ang light-year ay yunit ng distansya, hindi ng oras.",
-  "Kripto · 24 oras"
+  "Kripto · 24 oras",
+  "Mahahalagang metal",
+  "USD/troy onsa",
+  "Ginto",
+  "Pilak",
+  "Platinum",
+  "Palladium"
  ],
  "sw": [
   "Sitisha",
@@ -1244,14 +1514,21 @@
   "Data ya zamani",
   "Mwanga wa Jua hufika Duniani kwa wastani baada ya dakika 8 na sekunde 20.",
   "Mwaka-nuru ni kipimo cha umbali, si cha muda.",
-  "Sarafu za kripto · saa 24"
+  "Sarafu za kripto · saa 24",
+  "Madini ya thamani",
+  "USD/aunsi ya troy",
+  "Dhahabu",
+  "Fedha",
+  "Platinamu",
+  "Paladiamu"
  ]
 };
+  let metalsScriptURL='';try{const own=new URL(d.currentScript?.src||'',location.href);if(own.pathname.endsWith('/project-knowledge-ticker.js'))metalsScriptURL=new URL('knowledge-metals.js?v=9f17bae',own).href;}catch{}
   const official=["en","uk","ru","ka","ar","hy","pl","ro","de","fr","es","it","pt","nl","sv","no","da","fi","cs","sk","hu","bg","el","tr","he","fa","az","kk","zh","ja","ko","hi","bn","ur","id","vi","th","fil","sw","sr"];
   const aliases={ua:'uk',nb:'no',tl:'fil'};
   const language=()=>{let raw=String(w.SLGlobalLanguage?.get?.()||w.SunlightLanguage?.get?.()||d.documentElement.lang||navigator.language||'en').toLowerCase().split('-')[0];return aliases[raw]||raw;};const locale=()=>words[language()]||words.en;
   const facts=[...Array.from({length:12},(_,i)=>i+3),22,23]; // 15=date, 16=weather, 17=unread, 18=FX; 22–23 are astrophysics.
-  const baseCategories={3:'wisdom',4:'finance',5:'language',6:'driving',7:'animals',8:'health',9:'culinary',10:'math',11:'wisdom',12:'astronomy',13:'etiquette',14:'crypto',15:'date',16:'weather',17:'notice',18:'finance',22:'astronomy',23:'astronomy',24:'crypto'};
+  const baseCategories={3:'wisdom',4:'finance',5:'language',6:'driving',7:'animals',8:'health',9:'culinary',10:'math',11:'wisdom',12:'astronomy',13:'etiquette',14:'crypto',15:'date',16:'weather',17:'notice',18:'finance',22:'astronomy',23:'astronomy',24:'crypto',25:'metals'};
   const extraRows=()=>{const pool=w.SLKnowledgeExtraFacts,l=language(),rows=pool?.[l]||(l==='no'?pool?.nb:null);return Array.isArray(rows)?rows:[];};
   const extraAt=id=>{if(typeof id!=='string'||!id.startsWith('extra:'))return null;const i=Number(id.slice(6));if(!Number.isInteger(i)||i<0||i>2000)return null;const row=extraRows()[i];return row&&typeof row.text==='string'&&row.text.trim()?row:null;};
   function allFacts(){
@@ -1263,7 +1540,7 @@
     return facts.filter(id=>!duplicates.has(id)).concat(rows.slice(0,2001).flatMap((row,i)=>row&&typeof row.text==='string'&&row.text.trim()?['extra:'+i]:[]));
   }
   function category(id){const c=String(extraAt(id)?.category||baseCategories[id]||'general').toLowerCase();return ({astrophysics:'astronomy',space:'astronomy',mathematics:'math',cars:'driving',automotive:'driving',nutrition:'health',inspiration:'wisdom',motivation:'wisdom',currency:'finance',fx:'finance',blockchain:'crypto'})[c]||c;}
-  let host=null,root=null,track=null,viewport=null,active=false,manual=false,inView=false,bag=[],queue=[],lastPicked=null,lastWeatherAttempt=0,lastFxAttempt=0,lastCryptoAttempt=0,weatherStatus='idle',fxStatus='idle',cryptoStatus='idle',lastUnreadCycle=0,lastCryptoCycle=0,cycle=0,backupTimer=0,animationId=0;
+  let host=null,root=null,track=null,viewport=null,active=false,manual=false,inView=false,bag=[],queue=[],lastPicked=null,lastWeatherAttempt=0,lastFxAttempt=0,lastCryptoAttempt=0,lastMetalsAttempt=0,lastMetalsScriptAttempt=0,metalsScriptPending=false,weatherStatus='idle',fxStatus='idle',cryptoStatus='idle',metalsStatus='idle',lastUnreadCycle=0,lastCryptoCycle=0,lastMetalsCycle=0,cycle=0,backupTimer=0,animationId=0;
   const motion=w.matchMedia?.('(prefers-reduced-motion: reduce)')||{matches:false};
   const random=arr=>arr[Math.floor(Math.random()*arr.length)];
   const noticeVisible=e=>!!(e&&!e.hidden&&!e.inert&&!e.disabled&&!e.closest?.('[hidden],[inert]')&&(!e.getClientRects||e.getClientRects().length));
@@ -1290,8 +1567,10 @@
   }
   const coinOrder=['BTC','ETH','BNB','SOL','XRP'];
   function crypto(){try{const v=w.slKnowledgeCryptoSnapshot?.(),updatedAt=v?.updatedAt,checkedAt=v?.checkedAt;if(!v||!Array.isArray(v.coins)||!Number.isFinite(updatedAt)||!Number.isFinite(checkedAt)||updatedAt<=0||checkedAt<=0||updatedAt>Date.now()+60000||checkedAt>Date.now()+60000||Date.now()-checkedAt>86400000)return null;const coins=coinOrder.flatMap(symbol=>{const c=v.coins.find(row=>row?.symbol===symbol);return c&&Number.isFinite(c.price)&&c.price>0&&Number.isFinite(c.change24h)?[{symbol,price:c.price,change24h:c.change24h}]:[]});return coins.length?{coins,at:updatedAt,stale:!!v.stale||Date.now()-updatedAt>900000||Date.now()-checkedAt>300000,source:v.source==='CoinLore'?'CoinLore':''}:null;}catch{return null;}}
+  const metalOrder=['XAU','XAG','XPT','XPD'];
+  function metals(){try{const v=w.slKnowledgeMetalsSnapshot?.();if(!v||!Array.isArray(v.quotes)||!Number.isFinite(v.checkedAt)||v.checkedAt<=0||v.checkedAt>Date.now()+60000||Date.now()-v.checkedAt>7*86400000)return null;const quotes=metalOrder.flatMap(symbol=>{const q=v.quotes.find(row=>row?.symbol===symbol);return q&&Number.isFinite(q.price)&&q.price>0&&Number.isFinite(q.updatedAt)&&q.updatedAt>0&&q.updatedAt<=Date.now()+60000&&Date.now()-q.updatedAt<7*86400000?[{symbol,price:q.price,at:q.updatedAt,stale:!!q.stale||Date.now()-q.updatedAt>3600000||Date.now()-v.checkedAt>3600000}]:[]});return quotes.length?{quotes,source:v.source==='Gold API'?'Gold API':''}:null;}catch{return null;}}
   function providerDone(kind){
-    if(kind===16)weatherStatus=weather()?'ready':'unavailable';else if(kind===18)fxStatus=fx()?'ready':'unavailable';else if(kind===24)cryptoStatus=crypto()?'ready':'unavailable';
+    if(kind===16)weatherStatus=weather()?'ready':'unavailable';else if(kind===18)fxStatus=fx()?'ready':'unavailable';else if(kind===24)cryptoStatus=crypto()?'ready':'unavailable';else if(kind===25)metalsStatus=metals()?'ready':'unavailable';
     // No mutation while a strip is translating; the next exact item boundary updates it.
     if(host?.isConnected&&!active&&inView&&!d.hidden)sync();
   }
@@ -1307,7 +1586,21 @@
     try{Promise.resolve(w.slKnowledgeFxRefresh()).then(()=>providerDone(18),()=>providerDone(18));}catch{Promise.resolve().then(()=>providerDone(18));}
   }
   function requestCrypto(){const v=crypto();if(!inView||d.hidden||v&&!v.stale||cryptoStatus==='loading'||typeof w.slKnowledgeCryptoRefresh!=='function'||Date.now()-lastCryptoAttempt<120000)return;lastCryptoAttempt=Date.now();cryptoStatus='loading';try{Promise.resolve(w.slKnowledgeCryptoRefresh()).then(()=>providerDone(24),()=>providerDone(24));}catch{Promise.resolve().then(()=>providerDone(24));}}
-  function pending(t,kind){return t[(kind===16?weatherStatus:kind===18?fxStatus:cryptoStatus)==='loading'?19:20];}
+  function requestMetals(){
+    if(!inView||d.hidden)return;
+    if(typeof w.slKnowledgeMetalsRefresh!=='function'){
+      // Same-project script only, resolved from the ticker source before DOM ready.
+      // The provider's public market requests start only with visible ticker usage.
+      if(!metalsScriptURL||metalsScriptPending||Date.now()-lastMetalsScriptAttempt<300000||!d.head)return;
+      metalsScriptPending=true;lastMetalsScriptAttempt=Date.now();metalsStatus='loading';
+      const script=d.createElement('script');script.async=true;script.src=metalsScriptURL;
+      script.onload=()=>{metalsScriptPending=false;metalsStatus='idle';if(typeof w.slKnowledgeMetalsRefresh==='function'&&inView&&!d.hidden&&queue.some(item=>item.kind===25))requestMetals();else providerDone(25);};
+      script.onerror=()=>{metalsScriptPending=false;providerDone(25);};d.head.append(script);return;
+    }
+    const v=metals();if(v&&v.quotes.length===metalOrder.length&&!v.quotes.some(q=>q.stale)||metalsStatus==='loading'||Date.now()-lastMetalsAttempt<300000)return;
+    lastMetalsAttempt=Date.now();metalsStatus='loading';try{Promise.resolve(w.slKnowledgeMetalsRefresh()).then(()=>providerDone(25),()=>providerDone(25));}catch{Promise.resolve().then(()=>providerDone(25));}
+  }
+  function pending(t,kind){return t[(kind===16?weatherStatus:kind===18?fxStatus:kind===24?cryptoStatus:metalsStatus)==='loading'?19:20];}
   function shuffle(items){
     const result=items.slice();for(let i=result.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[result[i],result[j]]=[result[j],result[i]];}
     return result;
@@ -1315,6 +1608,7 @@
 
   function choose(initial=false){
     cycle++;
+    if(!initial&&cycle-lastMetalsCycle>=15&&lastPicked!==25&&category(lastPicked)!=='metals'){lastMetalsCycle=cycle;lastPicked=25;requestMetals();return 25;}
     if(!initial&&cycle-lastCryptoCycle>=12&&lastPicked!==24&&category(lastPicked)!=='crypto'){lastCryptoCycle=cycle;lastPicked=24;requestCrypto();return 24;}
     if(!initial&&unread()&&cycle-lastUnreadCycle>=5&&lastPicked!==17){lastUnreadCycle=cycle;lastPicked=17;return 17;}
     if(!bag.length){
@@ -1324,7 +1618,7 @@
     if(initial){const available=allFacts(),eligible=bag.filter(k=>available.includes(k)&&k!==lastPicked&&category(k)!==category(lastPicked));let n=random(eligible.length?eligible:available.filter(k=>k!==lastPicked&&category(k)!==category(lastPicked)));if(n===undefined)n=random(available.filter(k=>k!==lastPicked));const i=bag.indexOf(n);if(i>=0)bag.splice(i,1);lastPicked=n;return n;}
     let pick=bag.findIndex(k=>k!==lastPicked&&category(k)!==category(lastPicked));if(pick<0)pick=bag.findIndex(k=>k!==lastPicked);if(pick<0)pick=0;
     let next=bag.splice(pick,1)[0];
-    if(next===16&&!weather())requestWeather();if(next===18)requestFx();if(next===24)requestCrypto();
+    if(next===16&&!weather())requestWeather();if(next===18)requestFx();if(next===24)requestCrypto();if(next===25)requestMetals();
     lastPicked=next;return next;
   }
   function dateText(t){
@@ -1366,6 +1660,12 @@
       node.textContent='₿ '+t[24]+': '+text+' · '+stamp+(v.stale?' · '+t[21]:'')+(v.source?' · '+v.source:'');
       if(v.source)node.title=v.source;return;
     }
+    if(item.kind===25){
+      const v=metals();if(!v){node.textContent='🪙 '+t[25]+' · '+t[26]+': '+pending(t,25);return;}
+      let fmt,formatDate;try{fmt=new Intl.NumberFormat(language(),{maximumSignificantDigits:6});formatDate=new Intl.DateTimeFormat(language(),{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'});}catch{fmt=new Intl.NumberFormat('en',{maximumSignificantDigits:6});formatDate=new Intl.DateTimeFormat('en',{dateStyle:'medium',timeStyle:'short'});}
+      const display=metalOrder.map((symbol,i)=>{const q=v.quotes.find(row=>row.symbol===symbol),name=t[27+i]+' ('+symbol+')';if(!q)return name+' '+pending(t,25);return name+' '+fmt.format(q.price)+' · '+formatDate.format(new Date(q.at))+(q.stale?' · '+t[21]:'');}).join(' | ');
+      node.textContent='🪙 '+t[25]+' · '+t[26]+': '+display+(v.source?' · '+v.source:'');if(v.source)node.title=v.source;return;
+    }
     if(typeof item.kind==='string'){const row=extraAt(item.kind);if(row){node.textContent=row.text;return;}item.kind=choose(true);return updateItem(item);}
     node.textContent=t[item.kind]||words.en[item.kind];
   }
@@ -1403,8 +1703,8 @@
   }
   function run(){
     stop();if(!host?.isConnected)return;
-    if(inView&&!d.hidden){if(queue.some(item=>item.kind===16))requestWeather();if(queue.some(item=>item.kind===18))requestFx();if(queue.some(item=>item.kind===24))requestCrypto();}
-    queue.filter(item=>[15,16,17,18,24].includes(item.kind)).forEach(updateItem);
+    if(inView&&!d.hidden){if(queue.some(item=>item.kind===16))requestWeather();if(queue.some(item=>item.kind===18))requestFx();if(queue.some(item=>item.kind===24))requestCrypto();if(queue.some(item=>item.kind===25))requestMetals();}
+    queue.filter(item=>[15,16,17,18,24,25].includes(item.kind)).forEach(updateItem);
     if(blocked())return;
     fill();
     const distance=itemWidth(queue[0]);
@@ -1464,8 +1764,8 @@
     // The document's bottom, not a narrow centered card or footer. Use clientWidth
     // (excludes classic scrollbars) and measured offset for a safe viewport breakout.
     d.body.append(host);fitWidth();
-    // Exact first four on every entry/reload, then a fresh shuffled learning pool.
-    bag=shuffle(allFacts());addItem(15);addItem(16);addItem(18);addItem(24);lastPicked=24;
+    // Exact first four, followed by reference metals, then a shuffled learning pool.
+    bag=shuffle(allFacts());addItem(15);addItem(16);addItem(18);addItem(24);addItem(25);lastPicked=25;
     fill();sync();
     track.addEventListener('animationend',e=>{if(e.target===track&&e.animationName==='slNewsFlow')advance(animationId);});
     // No pointer- or focus-driven pauses. The stream keeps moving while a
@@ -1505,6 +1805,6 @@
     w.addEventListener('storage',e=>{if(e.key==='sl-global-interface-language-v1')syncLanguage();});
     w.addEventListener('pagehide',()=>stop());w.addEventListener('pageshow',()=>{fitWidth();checkVisible();if(inView&&!active)run();});
   }
-  w.SLKnowledgeTicker={version:5,locales:official.length,mount};
+  w.SLKnowledgeTicker={version:6,locales:official.length,mount};
   if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',mount,{once:true});else mount();
 })();
