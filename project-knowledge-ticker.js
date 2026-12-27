@@ -1707,7 +1707,7 @@
   "Hisa za Marekani · bei za marejeo zilizochelewa"
  ]
 };
-  let metalsScriptURL='',energyScriptURL='',stockWidgetURL='';try{const own=new URL(d.currentScript?.src||'',location.href);if(own.pathname.endsWith('/project-knowledge-ticker.js')){metalsScriptURL=new URL('knowledge-metals.js?v=9f17bae',own).href;energyScriptURL=new URL('knowledge-energy.js?v=7979134',own).href;stockWidgetURL=new URL('knowledge-stock-widget.html?v=935e00b',own).href;}}catch{}
+  let metalsScriptURL='',energyScriptURL='',stockWidgetURL='';try{const own=new URL(d.currentScript?.src||'',location.href);if(own.pathname.endsWith('/project-knowledge-ticker.js')){metalsScriptURL=new URL('knowledge-metals.js?v=9f17bae',own).href;energyScriptURL=new URL('knowledge-energy.js?v=7979134',own).href;stockWidgetURL=new URL('knowledge-stock-widget.html?v=a1bb061',own).href;}}catch{}
   const official=["en","uk","ru","ka","ar","hy","pl","ro","de","fr","es","it","pt","nl","sv","no","da","fi","cs","sk","hu","bg","el","tr","he","fa","az","kk","zh","ja","ko","hi","bn","ur","id","vi","th","fil","sw","sr"];
   const aliases={ua:'uk',nb:'no',tl:'fil'};
   const language=()=>{let raw=String(w.SLGlobalLanguage?.get?.()||w.SunlightLanguage?.get?.()||d.documentElement.lang||navigator.language||'en').toLowerCase().split('-')[0];return aliases[raw]||raw;};const locale=()=>words[language()]||words.en;
