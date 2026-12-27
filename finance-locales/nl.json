@@ -1,0 +1,406 @@
+{
+  "version": 1,
+  "locale": "nl",
+  "entries": {
+    "Budget": [
+      "Begroting",
+      "Een begroting plant inkomsten en uitgaven over een periode. Bij een inkomen van 1.000 en uitgaven van 800 blijft 200 over om te bestemmen."
+    ],
+    "Savings": [
+      "Spaargeld",
+      "Spaargeld bestaat uit middelen die voor toekomstige behoeften worden gereserveerd. Wie 12 maanden lang maandelijks 50 spaart, bouwt vóór rente 600 op."
+    ],
+    "Inflation": [
+      "Inflatie",
+      "Inflatie is een aanhoudende stijging van het algemene prijspeil, waardoor de koopkracht daalt. Kost een boodschappenmand eerst 100 en later 110, dan is de prijs met 10% gestegen."
+    ],
+    "Liquidity": [
+      "Liquiditeit",
+      "Liquiditeit is de mogelijkheid snel te handelen zonder de prijs sterk te beïnvloeden. Een markt met veel kopers rond de huidige prijs is liquider dan een markt met één verafgelegen bieding."
+    ],
+    "Interest": [
+      "Rente",
+      "Rente is de prijs van geleend kapitaal of de vergoeding voor uitgeleend kapitaal. Bij 5% enkelvoudige jaarrente levert of kost 1.000 gedurende één jaar 50 vóór kosten."
+    ],
+    "Diversification": [
+      "Spreiding",
+      "Spreiding verdeelt blootstelling over verschillende risicobronnen. Drie activa die verschillend op gebeurtenissen reageren, kunnen concentratierisico verminderen, maar verliezen niet uitsluiten."
+    ],
+    "Risk": [
+      "Risico",
+      "Risico is onzekerheid over de uitkomst, waaronder verlies, vertraagde toegang of mislukking. Een actief dat mogelijk 20% daalt, kent neerwaarts risico, ook als het kan stijgen."
+    ],
+    "Cash flow": [
+      "Kasstroom",
+      "Kasstroom meet daadwerkelijk ontvangen en betaalde bedragen. Een onderneming die deze week 300 ontvangt en 400 betaalt, heeft een netto kasstroom van −100, ook als zij winst boekt."
+    ],
+    "Asset": [
+      "Actief",
+      "Een actief is een middel dat men bezit of beheerst en dat economisch voordeel kan opleveren. Geld, apparatuur en financiële vorderingen kunnen activa zijn; hun waarde kan veranderen."
+    ],
+    "Liability": [
+      "Verplichting",
+      "Een verplichting is een bestaande plicht om middelen over te dragen. Een openstaande lening van 500 is een verplichting, ook als de aflossing pas volgend jaar verschuldigd is."
+    ],
+    "Order": [
+      "Order",
+      "Een order geeft een markt instructies om onder bepaalde voorwaarden te kopen of verkopen. Een aanbod van 100 eenheden voor 50 eenheden van een ander actief vormt een order, niet noodzakelijk een voltooide transactie."
+    ],
+    "Limit order": [
+      "Limietorder",
+      "Een kooplimiet bepaalt de maximumprijs, een verkooplimiet de minimumprijs. Een kooplimiet van 10 staat 10 of minder toe, maar kan onuitgevoerd blijven. SunPoint Center koppelt orders automatisch bij exact gelijke prijs en hoeveelheid."
+    ],
+    "Order book": [
+      "Orderboek",
+      "Een orderboek toont openstaande biedingen en aanbiedingen op verschillende prijzen en hoeveelheden. Een bod op 10 eenheden tegen 5 bewijst niet dat er al tegen 5 gehandeld is."
+    ],
+    "Trading pair": [
+      "Handelspaar",
+      "Een handelspaar geeft de prijs van het ene actief uitgedrukt in het andere. Bij A/B = 2 kost één A twee B. SP en MV zijn voorbeelden van virtuele activa binnen het project."
+    ],
+    "Trading volume": [
+      "Handelsvolume",
+      "Volume meet uitgevoerde transacties binnen een periode, in eenheden of waarde in de tweede munt. Transacties van 10 en 15 eenheden leveren een volume van 25 eenheden op; open orders tellen niet mee."
+    ],
+    "Candlestick": [
+      "Japanse kaars",
+      "Een kaars toont openingsprijs, hoogste en laagste prijs en slotkoers binnen een interval. Bij O=10, H=14, L=9, C=12 loopt het lichaam van 10–12 en reiken de schaduwen tot 9 en 14."
+    ],
+    "Spread": [
+      "Bied-laatspread",
+      "De spread is het verschil tussen de beste laat- en biedprijs. Bieden kopers 98 en vragen verkopers 100, dan is de spread 2: een impliciete handelskost, geen provisie."
+    ],
+    "Reserved assets": [
+      "Gereserveerde activa",
+      "Voor een open order gereserveerde activa kunnen niet opnieuw worden uitgegeven. Van een saldo van 100 waarvan 30 gereserveerd is, blijft slechts 70 beschikbaar tot uitvoering of vrijgave."
+    ],
+    "Volatility": [
+      "Volatiliteit",
+      "Volatiliteit beschrijft de omvang van koersbewegingen, niet de richting. Een koers die van 100 naar 120 en daarna naar 90 gaat, schommelt sterker dan een koers rond 100."
+    ],
+    "Commission": [
+      "Provisie",
+      "Een provisie is een expliciete vergoeding voor een dienst of transactie. Bij 2% over 100 bedraagt de vergoeding 2; werkelijke kosten volgen de toepasselijke regels."
+    ],
+    "Income": [
+      "Inkomen",
+      "Inkomen is waarde die gedurende een periode verdiend wordt. Een salaris van 800 en 100 uit freelancewerk geven vóór inhoudingen een inkomen van 900."
+    ],
+    "Expense": [
+      "Uitgave",
+      "Een uitgave is een kost om in een behoefte te voorzien of een bedrijf te voeren. Huur van 300 en voeding van 200 vormen samen 500 aan uitgaven."
+    ],
+    "Profit": [
+      "Winst",
+      "Winst is omzet min de toepasselijke kosten over een periode. Omzet van 500 min kosten van 350 geeft 150 winst vóór eventueel nog niet meegerekende belastingen."
+    ],
+    "Loss": [
+      "Verlies",
+      "Verlies ontstaat wanneer kosten inkomsten overtreffen of een actief onder de aankoopprijs wordt verkocht. Kopen voor 100 en verkopen voor 80 geeft vóór kosten 20 verlies."
+    ],
+    "Net worth": [
+      "Nettovermogen",
+      "Nettovermogen is activa min verplichtingen. Activa van 5.000 en schulden van 2.000 leveren een nettovermogen van 3.000 op."
+    ],
+    "Principal": [
+      "Hoofdsom",
+      "De hoofdsom is het oorspronkelijke of openstaande bedrag exclusief rente. Bij een lening van 1.000 met 50 rente is de aanvankelijke hoofdsom 1.000."
+    ],
+    "Compound interest": [
+      "Samengestelde rente",
+      "Samengestelde rente berekent rendement over zowel de hoofdsom als eerder opgebouwd rendement. Bij constant 10% per jaar groeit 100 eerst tot 110 en na twee jaar tot 121, zonder kosten."
+    ],
+    "Purchasing power": [
+      "Koopkracht",
+      "Koopkracht bepaalt wat men met een bedrag kan kopen. Stijgt brood van 2 naar 2,5, dan koopt dezelfde 10 vier broden in plaats van vijf."
+    ],
+    "Deflation": [
+      "Deflatie",
+      "Deflatie is een aanhoudende daling van het algemene prijspeil. Een brede prijsdaling van 2% is iets anders dan een aanbieding op één product; de reële schuldenlast kan toenemen."
+    ],
+    "Emergency fund": [
+      "Noodbuffer",
+      "Een noodbuffer is toegankelijk spaargeld voor onverwachte kosten of inkomensverlies. Een plotselinge reparatie van 300 illustreert waarom liquiditeit belangrijk is."
+    ],
+    "Debt": [
+      "Schuld",
+      "Schuld is geleende waarde die volgens overeengekomen voorwaarden aan een andere partij verschuldigd is. Een lening van 1.000 in vijf termijnen van 220 kost 100 boven de hoofdsom."
+    ],
+    "Collateral": [
+      "Onderpand",
+      "Onderpand dient als zekerheid voor een verplichting en kan volgens de overeenkomst worden ingenomen of verkocht bij wanbetaling. Een lening met een actief van 200 als onderpand brengt dat actief mogelijk in gevaar."
+    ],
+    "Exchange rate": [
+      "Wisselkoers",
+      "Een wisselkoers drukt de prijs van een munt uit in een andere munt. Bij 2 B per A wordt 10 A omgewisseld in 20 B vóór spread en kosten."
+    ],
+    "Real return": [
+      "Reëel rendement",
+      "Reëel rendement corrigeert het nominale rendement voor inflatie. Een nominale winst van 10% bij 5% inflatie is ongeveer 4,76% reëel: 1,10/1,05−1."
+    ],
+    "ROI": [
+      "Rendement op investering (ROI)",
+      "ROI vergelijkt de nettowinst met de initiële kosten. Bij kosten van 100 en netto-opbrengst van 120 is ROI 20%; de tijdsduur wordt op zichzelf niet meegenomen."
+    ],
+    "Portfolio": [
+      "Portefeuille",
+      "Een portefeuille is een verzameling aangehouden activa. Als posities van 60 en 40 samen 100 bedragen, zijn hun aanvankelijke gewichten 60% en 40%."
+    ],
+    "Drawdown": [
+      "Maximale terugval vanaf een piek",
+      "Drawdown meet de daling vanaf een eerdere piek. Een portefeuille die van 1.000 naar 750 daalt, heeft een drawdown van 25%; herstel tot 1.000 vergt daarna 33,3% groei."
+    ],
+    "Position size": [
+      "Positiegrootte",
+      "De positiegrootte is het bedrag dat aan een transactie blootstaat. Bij aankoop van 100 eenheden tegen 2 is de nominale blootstelling 200; dit verschilt van het mogelijke verlies."
+    ],
+    "Risk/reward ratio": [
+      "Risico-rendementsverhouding",
+      "Deze verhouding vergelijkt het geplande verlies met de mogelijke winst. Risico van 10 voor mogelijke winst van 20 is 1:2; ze zegt niets over de kans op succes."
+    ],
+    "Bid": [
+      "Biedprijs",
+      "Een biedprijs is de prijs die een koper biedt. Actieve biedingen op 9 en 10 maken 10 de beste biedprijs."
+    ],
+    "Ask": [
+      "Laatprijs",
+      "Een laatprijs is de prijs die een verkoper vraagt. Actieve aanbiedingen tegen 11 en 12 maken 11 de beste laatprijs."
+    ],
+    "Market order": [
+      "Marktorder",
+      "Een marktorder streeft naar onmiddellijke uitvoering tegen beschikbare orders, niet naar een gegarandeerde prijs. Een grote order kan tegen verschillende prijzen worden uitgevoerd."
+    ],
+    "Stop order": [
+      "Stoporder",
+      "Een stoporder wordt geactiveerd bij het bereiken van een activeringsprijs volgens de marktregels. Een stopmarktorder met trigger 90 kan bij snelle daling onder 90 worden uitgevoerd."
+    ],
+    "Stop-limit order": [
+      "Stoplimietorder",
+      "Een trigger activeert een limietorder in plaats van een marktorder. Een verkoopstop van 90 met limiet 88 kan onuitgevoerd blijven als de koers naar 85 springt."
+    ],
+    "Fill": [
+      "Uitvoering",
+      "Een uitvoering is het verhandelde deel van een order. Worden 30 van 100 eenheden verhandeld, dan zijn 30 gedeeltelijk uitgevoerd en blijven 70 over, indien gedeeltelijke uitvoering wordt ondersteund."
+    ],
+    "Maker": [
+      "Maker",
+      "Een maker voegt een rustende order aan het orderboek toe. Een kooplimiet onder de beste laatprijs voegt vaak liquiditeit toe in plaats van meteen te handelen."
+    ],
+    "Taker": [
+      "Taker",
+      "Een taker handelt tegen een bestaande order en neemt zo beschikbare liquiditeit weg. Een marktkoop tegen een bestaande verkooporder is een typisch voorbeeld."
+    ],
+    "Slippage": [
+      "Slippage",
+      "Slippage is het verschil tussen de verwachte en werkelijke uitvoeringsprijs. Wie 10 verwacht maar 10,2 betaalt, heeft nadelige slippage van 0,2 per eenheid."
+    ],
+    "Market depth": [
+      "Marktdiepte",
+      "Diepte is de aangeboden hoeveelheid op verschillende prijsniveaus. Zijn slechts 5 eenheden beschikbaar tegen 10 en 20 tegen 11, dan kan een koop van 10 het tweede niveau bereiken."
+    ],
+    "Spot market": [
+      "Spotmarkt",
+      "Op een spotmarkt worden activa verhandeld voor levering volgens de gewone afwikkelingsregels. Een munt op de spotmarkt kopen verschilt van een contract kopen dat zijn koers volgt."
+    ],
+    "Futures": [
+      "Futurescontract",
+      "Een futurescontract legt de blootstelling aan een actief voor toekomstige afwikkeling vast onder gestandaardiseerde voorwaarden. Het kan in waarde stijgen of dalen zonder eigendom van het onderliggende actief."
+    ],
+    "Perpetual contract": [
+      "Perpetueel contract",
+      "Een perpetueel derivaat heeft doorgaans geen vaste einddatum. Fundingbetalingen en marginregels beïnvloeden de kosten en posities kunnen geliquideerd worden."
+    ],
+    "Leverage": [
+      "Hefboomwerking",
+      "Een hefboom vergroot de blootstelling ten opzichte van het kapitaal. Met 100 margin en 5× hefboom is de blootstelling 500; een nadelige beweging van 10% komt vóór overige kosten overeen met 50."
+    ],
+    "Margin": [
+      "Margin",
+      "Margin is het onderpand dat nodig is om een positie met hefboom te ondersteunen. Initiële en onderhoudsmargin verschillen; onder de onderhoudsdrempel kan liquidatie volgen."
+    ],
+    "Liquidation": [
+      "Liquidatie",
+      "Liquidatie is een gedwongen verkleining of sluiting volgens onderpandregels. Een hefboompositie kan worden gesloten voordat de eigenaar zelf wil uitstappen; kosten en koerssprongen kunnen verliezen vergroten."
+    ],
+    "Long position": [
+      "Longpositie",
+      "Een longpositie profiteert doorgaans van een stijgende prijs en verliest bij een daling. Kopen voor 10 en verkopen voor 12 levert vóór kosten 2 per eenheid op."
+    ],
+    "Short position": [
+      "Shortpositie",
+      "Een shortpositie profiteert doorgaans van een dalende prijs en verliest bij een stijging. Geleende activa voor 10 verkopen en voor 8 terugkopen levert vóór kosten 2 op; verliezen kunnen aanzienlijk zijn."
+    ],
+    "Funding rate": [
+      "Fundingpercentage",
+      "Funding is een periodieke betaling tussen beide zijden van veel perpetuele markten. Het teken en de berekeningsmethode bepalen wie betaalt; het kan herhaaldelijk veranderen."
+    ],
+    "OHLC": [
+      "OHLC",
+      "OHLC staat voor opening, hoogste koers, laagste koers en slot. Waarden 10, 13, 8, 11 vatten een periode samen, maar tonen niet de volgorde van koersen daarbinnen."
+    ],
+    "Timeframe": [
+      "Tijdsinterval",
+      "Een tijdsinterval is de periode die een grafiekbalk vertegenwoordigt. Vier balken van 15 minuten beslaan één uur, maar één uurkaars verbergt de variatie daarbinnen."
+    ],
+    "Trend": [
+      "Trend",
+      "Een trend is een aanhoudende koersrichting gedurende een waargenomen periode. Hogere toppen en bodems kunnen een stijgende trend beschrijven, maar garanderen geen voortzetting."
+    ],
+    "Support": [
+      "Steun",
+      "Steun is een zone waarin koopdruk eerdere dalingen vertraagde. Meerdere oplevingen rond 90 kunnen op steun wijzen, maar dat niveau kan worden doorbroken."
+    ],
+    "Resistance": [
+      "Weerstand",
+      "Weerstand is een zone waarin verkoopdruk eerdere stijgingen vertraagde. Afwijzingen rond 110 kunnen op weerstand wijzen zonder toekomstige koersen te voorspellen."
+    ],
+    "Moving average (MA)": [
+      "Voortschrijdend gemiddelde (MA)",
+      "Een eenvoudig voortschrijdend gemiddelde vlakt een vast aantal recente waarnemingen af. Koersen 10, 12, 14 hebben een gemiddelde over drie perioden van 12; het loopt achter op de prijs."
+    ],
+    "EMA": [
+      "Exponentieel voortschrijdend gemiddelde (EMA)",
+      "EMA kent recente koersen meer gewicht toe dan oudere. Het reageert sneller dan een eenvoudig gemiddelde van dezelfde lengte, maar kan nog steeds misleidende signalen geven."
+    ],
+    "RSI": [
+      "Relatieve-sterkte-index (RSI)",
+      "RSI is een momentumoscillator die recente stijgingen en dalingen vergelijkt op een schaal van 0–100. Een waarde boven 70 kan sterke recente stijgingen aangeven, maar is geen automatisch verkoopsignaal."
+    ],
+    "MACD": [
+      "MACD",
+      "MACD trekt doorgaans een langzamere EMA af van een snellere EMA en vergelijkt het resultaat met een signaallijn. Het beschrijft trendmomentum; kruisende lijnen garanderen geen voorspelling."
+    ],
+    "Bull market": [
+      "Stierenmarkt",
+      "Een stierenmarkt is een breed stijgende markt gedurende een langere periode. Eén positieve dag volstaat niet om zo'n markt vast te stellen."
+    ],
+    "Bear market": [
+      "Berenmarkt",
+      "Een berenmarkt is een aanhoudende brede daling. Tijdelijke oplevingen kunnen daarin voorkomen zonder dat de langere daling eindigt."
+    ],
+    "Consolidation": [
+      "Consolidatie",
+      "Consolidatie beschrijft een periode van relatief beperkte koersbeweging na of tussen trends. Koersen die tussen 95 en 105 schommelen, illustreren zo'n bandbreedte."
+    ],
+    "ATH / ATL": [
+      "Recordhoogte en recordlaagte (ATH/ATL)",
+      "ATH en ATL zijn de hoogste en laagste geregistreerde koersen in een bepaalde geschiedenis. Ze hangen af van handelsplatform en databereik en kunnen worden overschreden."
+    ],
+    "Blockchain": [
+      "Blockchain",
+      "Een blockchain bewaart geordende gegevens in gekoppelde blokken die volgens netwerkregels worden gecontroleerd. Wijziging van oude gegevens vereist doorgaans het doorbreken van de beveiligingsaannames van het netwerk; de gegevens zijn niet vanzelf onveranderlijk."
+    ],
+    "Cryptocurrency": [
+      "Cryptovaluta",
+      "Een cryptovaluta is een digitaal actief waarvan overdrachten cryptografisch worden geautoriseerd en in een netwerkregister staan. De marktwaarde kan schommelen; het is niet hetzelfde als een bankdeposito."
+    ],
+    "Bitcoin (BTC)": [
+      "Bitcoin (BTC)",
+      "Bitcoin is een peer-to-peernetwerk met een eigen actief, BTC, dat proof of work gebruikt. Transacties staan op de blockchain; eigendom en prijs zijn afzonderlijke vragen."
+    ],
+    "Ethereum (ETH)": [
+      "Ethereum (ETH)",
+      "Ethereum is een programmeerbare blockchain die ETH gebruikt voor netwerkkosten en proof-of-stakebeveiliging. Applicaties kunnen slimme contracten uitvoeren in plaats van alleen saldi over te dragen."
+    ],
+    "Coin": [
+      "Coin",
+      "Een coin is gewoonlijk het oorspronkelijke actief van een blockchain, zoals BTC op Bitcoin of ETH op Ethereum. Eigen coins kunnen dienen voor betaling van netwerkkosten."
+    ],
+    "Token": [
+      "Token",
+      "Een blockchaintoken vertegenwoordigt doorgaans rechten of saldi die door een contract of protocol op een bestaand netwerk worden beheerd. Het hoeft geen eigen blockchain of marktwaarde te hebben."
+    ],
+    "Altcoin": [
+      "Altcoin",
+      "Altcoin is een informele term voor andere cryptovaluta dan Bitcoin; het gebruik varieert. De aanduiding zegt op zichzelf niets over kwaliteit of risico."
+    ],
+    "Stablecoin": [
+      "Stablecoin",
+      "Een stablecoin probeert een referentiewaarde te volgen, vaak een fiduciaire munt. Reserves, onderpand of algoritmen kunnen de koppeling ondersteunen, maar deze kan verloren gaan."
+    ],
+    "Depeg": [
+      "Verlies van de koerskoppeling (depeg)",
+      "Een depeg ontstaat wanneer een actief van zijn doelkoers afwijkt. Een dollargekoppeld token dat tegen 0,85 dollar wordt verhandeld, ligt 15% onder de doelkoers."
+    ],
+    "Tokenomics": [
+      "Tokeneconomie",
+      "Tokeneconomie beschrijft het aanbod, de verdeling, vrijgaveschema's en economische prikkels van een tokensysteem. Een grote aanstaande vrijgave kan het circulerende aanbod vergroten zonder een prijsdaling te garanderen."
+    ],
+    "Market capitalization": [
+      "Marktkapitalisatie",
+      "Marktkapitalisatie is doorgaans circulerend aanbod maal de huidige prijs. Eén miljoen eenheden tegen 2 geeft 2 miljoen; dit is niet het geïnvesteerde of opneembare geld."
+    ],
+    "Circulating supply": [
+      "Circulerend aanbod",
+      "Circulerend aanbod schat het aantal publiek beschikbare eenheden volgens de methode van een dataleverancier. Bestaan 1.000 tokens waarvan 400 als vergrendeld worden uitgesloten, dan kan het circulerende aanbod 600 zijn."
+    ],
+    "Maximum supply": [
+      "Maximaal aanbod",
+      "Maximaal aanbod is de bovengrens voor uitgifte volgens de regels van een protocol, indien aanwezig. Een plafond van 1.000 betekent niet dat alle 1.000 al zijn uitgegeven."
+    ],
+    "FDV": [
+      "Volledig verwaterde waardering (FDV)",
+      "FDV schat de waardering via een ruimere aanbodmaatstaf, vaak het maximale aanbod maal de huidige prijs. Een plafond van 1.000 tegen 2 geeft 2.000, afhankelijk van de definitie van de dataleverancier."
+    ],
+    "Minting": [
+      "Uitgifte (minting)",
+      "Minting creëert nieuwe eenheden volgens token- of protocolregels. Uitgifte van 100 nieuwe tokens verhoogt het totale aanbod met 100 tenzij andere veranderingen dit compenseren."
+    ],
+    "Token burn": [
+      "Tokenvernietiging (burn)",
+      "Een burn verwijdert tokens volgens protocolregels uit het besteedbare aanbod. Vernietiging van 100 van 1.000 laat 900 besteedbaar over als niets anders verandert; de prijs hoeft niet te stijgen."
+    ],
+    "Vesting": [
+      "Geleidelijke vrijgave (vesting)",
+      "Vesting maakt toegewezen tokens beschikbaar volgens voorwaarden of een schema. Een toewijzing van 120 die maandelijks over 12 gelijke maanden vrijkomt, levert 10 per maand."
+    ],
+    "Halving": [
+      "Halvering",
+      "Een halvering halveert de uitgiftebeloning die een protocol specificeert. Een beloning die van 6 naar 3 daalt, vermindert dat uitgifteonderdeel, niet bestaande saldi."
+    ],
+    "Hash": [
+      "Hash",
+      "Een hash is een samenvatting met vaste lengte, uit gegevens berekend door een hashfunctie. Een kleine wijziging van de invoer verandert de hash normaal sterk; hashing is geen versleuteling."
+    ],
+    "Block": [
+      "Blok",
+      "Een blok groepeert gegevens en metadata volgens blockchainregels. Het verwijst doorgaans naar een voorgaand blok; netwerken verschillen in de toelating van blokken."
+    ],
+    "Node": [
+      "Netwerkknooppunt (node)",
+      "Een node is software of een machine die deelneemt aan een netwerk. Sommige nodes controleren gegevens onafhankelijk; andere bedienen lichte clients of geven gegevens door."
+    ],
+    "Consensus": [
+      "Consensus",
+      "Consensus omvat regels en mechanismen waarmee deelnemers overeenstemming bereiken over de geldige registertoestand. Protocollen lossen concurrerende geschiedenissen op verschillende manieren op."
+    ],
+    "Proof of Work (PoW)": [
+      "Proof of work (PoW)",
+      "PoW gebruikt rekenwerk om het voorstellen van concurrerende blokgeschiedenissen kostbaar te maken. Bitcoinminers zoeken geldige hashes, terwijl nodes de resultaten controleren."
+    ],
+    "Proof of Stake (PoS)": [
+      "Proof of stake (PoS)",
+      "PoS gebruikt vastgezette inzet en protocolprikkels om validators te selecteren of verantwoordelijk te houden. De regels verschillen; oneerlijk gedrag kan worden bestraft."
+    ],
+    "Mining": [
+      "Mining",
+      "Mining bij PoW houdt in dat deelnemers via rekenwerk concurreren om geldige blokken te produceren. Beloningen, hardware- en energiekosten bepalen het economische resultaat; winst is niet verzekerd."
+    ],
+    "Validator": [
+      "Validator",
+      "Een validator neemt deel aan het controleren of voorstellen van blokken volgens consensusregels. In veel PoS-systemen moet hij activa vastzetten en aan beschikbaarheidseisen voldoen."
+    ],
+    "Transaction ID (TxID)": [
+      "Transactie-ID (TxID)",
+      "Een transactie-ID identificeert een netwerktransactie en helpt haar status in een explorer te vinden. Een ID op zichzelf bewijst geen succesvolle uitvoering."
+    ],
+    "Confirmation": [
+      "Bevestiging",
+      "Een bevestiging geeft opname of volgende blokken volgens netwerkregels aan. Meer bevestigingen verminderen vaak het risico op terugdraaiing, maar acceptatiebeleid verschilt."
+    ],
+    "Finality": [
+      "Finaliteit",
+      "Finaliteit beschrijft hoe definitief een netwerk een transactie als afgewikkeld beschouwt. Sommige protocollen bieden probabilistische finaliteit, andere expliciete finalisering onder bepaalde aannames."
+    ]
+  }
+}
