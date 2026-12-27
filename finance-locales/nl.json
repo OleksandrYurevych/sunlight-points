@@ -401,6 +401,406 @@
     "Finality": [
       "Finaliteit",
       "Finaliteit beschrijft hoe definitief een netwerk een transactie als afgewikkeld beschouwt. Sommige protocollen bieden probabilistische finaliteit, andere expliciete finalisering onder bepaalde aannames."
+    ],
+    "Mempool": [
+      "Mempool",
+      "Een mempool is de verzameling wachtende transacties van een node die nog in een blok moeten worden opgenomen. Nodes kunnen verschillende transacties bewaren en opname is niet gegarandeerd."
+    ],
+    "Gas": [
+      "Gas",
+      "Gas meet het gebruik van rekenmiddelen op netwerken zoals Ethereum. Verbruikt gas maal de effectieve gasprijs bepaalt een kostencomponent; complexe bewerkingen vragen vaak meer gas."
+    ],
+    "Smart contract": [
+      "Slim contract",
+      "Een slim contract is code die op een netwerk wordt uitgevoerd en de toestand volgens specifieke regels verandert. Een escrowcontract kan geld vrijgeven wanneer aan de geprogrammeerde voorwaarden is voldaan, maar fouten en verkeerde invoer blijven mogelijk."
+    ],
+    "Layer 1": [
+      "Basislaag (Layer 1)",
+      "Layer 1 is de basisblockchain waarop eigen consensus transacties afwikkelt. Bitcoin en Ethereum zijn voorbeelden; hun beveiliging en capaciteit verschillen."
+    ],
+    "Layer 2": [
+      "Tweede laag (Layer 2)",
+      "Layer 2-systemen verwerken activiteiten buiten de uitvoeringslaag van de basis en gebruiken L1 voor onderdelen van afwikkeling of beveiliging. Ontwerpen hebben verschillende opname- en vertrouwensaannames."
+    ],
+    "Fork": [
+      "Fork",
+      "Een fork is een splitsing in blockchainhistorie of protocolregels. Een hard fork kan onverenigbare regels creëren; er ontstaat niet altijd een afzonderlijke blijvende munt."
+    ],
+    "Bridge": [
+      "Blockchainbrug",
+      "Een brug draagt berichten of representaties van activa tussen netwerken over. Ze kan activa op één netwerk vergrendelen en representaties op een ander uitgeven; storingen kunnen verliezen veroorzaken."
+    ],
+    "Oracle": [
+      "Orakel",
+      "Een orakel levert gegevens aan een blockchaintoepassing, bijvoorbeeld een externe prijs. Ontvangt een leencontract een onjuiste prijs, dan kunnen de beslissingen ook onjuist zijn."
+    ],
+    "DeFi": [
+      "Gedecentraliseerde financiën (DeFi)",
+      "DeFi verwijst naar financiële toepassingen op blockchainprotocollen, vaak rechtstreeks toegankelijk via wallets. Risico's rond code, bestuur, liquiditeit en orakels blijven bestaan."
+    ],
+    "CEX": [
+      "Gecentraliseerde beurs (CEX)",
+      "Een CEX is een beurs die door een centrale organisatie wordt beheerd en vaak klantactiva bewaart. Saldi kunnen interne registraties zijn in plaats van directe blockchainbezittingen."
+    ],
+    "DEX": [
+      "Gedecentraliseerde beurs (DEX)",
+      "Een DEX voert uitwisselingen via blockchainprotocollen uit, meestal met wallets van gebruikers. Sommige gebruiken liquiditeitspools, andere orderboeken; risico's van slimme contracten blijven bestaan."
+    ],
+    "AMM": [
+      "Automatische marketmaker (AMM)",
+      "Een AMM gebruikt een regel om wisselkoersen uit gepoolde activa te berekenen. Een gangbaar model is x×y=k; aankoop van één actief verandert de verhouding en daarmee de aangeboden prijs."
+    ],
+    "Liquidity pool": [
+      "Liquiditeitspool",
+      "Een pool bevat activa die beschikbaar zijn voor protocoluitwisselingen of andere bewerkingen. De grootte en samenstelling beïnvloeden prijzen, kosten en blootstelling van aanbieders."
+    ],
+    "Liquidity provider (LP)": [
+      "Liquiditeitsverschaffer (LP)",
+      "Een LP stelt activa aan een markt of pool ter beschikking volgens haar regels. Er kunnen vergoedingen ontstaan, maar koersveranderingen en contractstoringen kunnen verliezen veroorzaken."
+    ],
+    "Impermanent loss": [
+      "Vergankelijk verlies (impermanent loss)",
+      "Impermanent loss vergelijkt de positie van een AMM-liquiditeitsverschaffer met het simpelweg aanhouden van de ingelegde activa na een wijziging in relatieve prijzen. Vergoedingen kunnen dit compenseren, maar opname kan het tekort realiseren."
+    ],
+    "Staking": [
+      "Staking",
+      "Protocolstaking zet activa vast om netwerkconsensus te ondersteunen en mogelijk beloningen te verdienen. Blokkades, straffen en koersverliezen kunnen groter zijn dan beloningen; beursproducten kunnen anders werken."
+    ],
+    "Yield farming": [
+      "Yield farming",
+      "Yield farming gebruikt DeFi-posities om vergoedingen, rente of beloningstokens te verkrijgen. Aangegeven rendementen kunnen snel wijzigen en vormen geen gegarandeerde winst."
+    ],
+    "APR": [
+      "Jaarlijks rentepercentage (APR)",
+      "APR herleidt een tarief tot jaarbasis zonder in het eenvoudige voorbeeld herbelegging te veronderstellen. Bij 12% enkelvoudige jaarrente verdient 100 in één jaar 12 vóór kosten; kredietinformatie kan kosten omvatten."
+    ],
+    "APY": [
+      "Effectief jaarlijks rendement (APY)",
+      "APY geeft jaarlijkse groei met samengestelde rente onder gegeven aannames. Constant 1% maandelijks herbelegd levert jaarlijks circa 12,68% op; echte resultaten kunnen afwijken."
+    ],
+    "TVL": [
+      "Totale vastgezette waarde (TVL)",
+      "TVL schat de huidige waarde van activa die in een protocol zijn ingelegd. TVL kan uitsluitend door stijgende tokenprijzen toenemen; meetmethoden verschillen."
+    ],
+    "DAO": [
+      "Gedecentraliseerde autonome organisatie (DAO)",
+      "Een DAO coördineert beslissingen via overeengekomen bestuursmechanismen, vaak contracten en stemmingen. Stemrecht kan geconcentreerd zijn; decentralisatie hangt af van het ontwerp."
+    ],
+    "NFT": [
+      "Niet-vervangbaar token (NFT)",
+      "Een NFT wordt door een afzonderlijke identificatie onderscheiden, niet door onderling verwisselbare eenheden. Bezit van een aan kunst gekoppeld NFT geeft niet automatisch auteursrecht."
+    ],
+    "Wallet": [
+      "Wallet",
+      "Een wallet beheert authenticatiegegevens of interfaces om transacties te autoriseren. Activa worden op het register bijgehouden en liggen niet fysiek in de walletapplicatie."
+    ],
+    "Public address": [
+      "Openbaar adres",
+      "Een adres identificeert een bestemming of account op een netwerk. Een adres dat met één blockchain compatibel is, hoeft niet veilig op een andere te werken; controleer netwerk en ontvanger."
+    ],
+    "Private key": [
+      "Privésleutel",
+      "Een privésleutel autoriseert handtekeningen waarmee activa of accounts worden beheerd. Iedereen die de sleutel verkrijgt, kan controle krijgen; deel hem nooit met medewerkers van support of onbekende websites."
+    ],
+    "Seed phrase": [
+      "Herstelzin (seed phrase)",
+      "Een herstelzin kan volgens afleidingsregels de sleutels van een wallet opnieuw genereren. Iedereen die deze bezit kan de wallet herstellen; deel hem nooit via berichten, screenshots of videolessen."
+    ],
+    "Custodial wallet": [
+      "Wallet in bewaring",
+      "Een bewaarder controleert sleutels of toegang tot activa namens de gebruiker. Accountherstel kan eenvoudiger zijn, maar toegang hangt af van de solvabiliteit en het beleid van de aanbieder."
+    ],
+    "Self-custody": [
+      "Eigen beheer (self-custody)",
+      "Bij eigen beheer controleert de gebruiker zelf de ondertekeningsgegevens. Verlies van herstelgegevens of het tekenen van een kwaadaardige transactie kan toegang tot activa definitief wegnemen."
+    ],
+    "Hot wallet": [
+      "Online wallet (hot wallet)",
+      "Een hot wallet gebruikt ondertekeningsgegevens in een internetverbonden omgeving. Dit is handig, maar brengt blootstelling aan malware en phishing mee."
+    ],
+    "Cold wallet": [
+      "Offline wallet (cold wallet)",
+      "Cold storage houdt ondertekeningsgegevens offline. Het vermindert sommige onlinerisico's, maar fysiek verlies, slechte back-ups en kwaadaardige machtigingen blijven mogelijk."
+    ],
+    "2FA": [
+      "Tweefactorauthenticatie (2FA)",
+      "2FA vereist twee verschillende authenticatiefactoren, zoals een wachtwoord en een hardwaresleutel. Het helpt accounts beschermen, maar kan geen transactie terugdraaien die met een gestolen sleutel is getekend."
+    ],
+    "Phishing": [
+      "Phishing",
+      "Phishing doet zich voor als een vertrouwde dienst om inloggegevens of machtigingen te stelen. Een nep-supportbericht dat om een herstelzin vraagt, is een waarschuwing, ongeacht de huisstijl."
+    ],
+    "Rug pull": [
+      "Rug pull",
+      "Een rug pull is een frauduleuze stopzetting waarbij projectbeheerders toegezegde waarde wegsluizen of achterlaten. Een verzorgde website of audit sluit dit risico niet uit."
+    ],
+    "Pump and dump": [
+      "Pump-and-dump",
+      "Bij pump-and-dump wordt een actief kunstmatig aangeprezen voordat ingewijden in de opgewekte vraag verkopen. Latere kopers kunnen verliezen lijden als de vraag instort; gecoördineerde manipulatie kan illegaal zijn."
+    ],
+    "FOMO": [
+      "Angst om iets te missen (FOMO)",
+      "FOMO is de druk om te handelen omdat anderen winst lijken te maken. Een snelle koersstijging kan urgentie oproepen zonder bewijs van toekomstige waarde."
+    ],
+    "FUD": [
+      "Angst, onzekerheid en twijfel (FUD)",
+      "FUD omschrijft angst, onzekerheid en twijfel in marktgesprekken. Negatief nieuws kan echt of misleidend zijn; de aanduiding bepaalt niet welke van beide."
+    ],
+    "Token approval": [
+      "Tokenmachtiging",
+      "Een machtiging kan een contract toestaan tokens tot een limiet uit te geven. Een onbeperkte machtiging kan toekomstige saldi blootstellen aan misbruik door de gemachtigde."
+    ],
+    "Smart-contract audit": [
+      "Audit van slimme contracten",
+      "Een audit beoordeelt binnen een bepaalde omvang code op fouten en beveiligingsproblemen. Zelfs een afgeronde audit garandeert niet dat een contract veilig is of een token waarde behoudt."
+    ],
+    "SunPoints (SP)": [
+      "SunPoints (SP)",
+      "SunPoints zijn interne virtuele educatieve beloningen, geen wettig betaalmiddel of blockchaincryptovaluta. Een oefensaldo is geen banksaldo of belofte van inwisseling voor echt geld."
+    ],
+    "ELcoin": [
+      "ELcoin",
+      "ELcoin is de interne virtuele omrekeneenheid van het project. Deze illustreert omzetting tussen educatieve activa volgens projectregels, niet een publiek verhandelde cryptovaluta."
+    ],
+    "VIP minutes (MV)": [
+      "VIP-minuten (MV)",
+      "MV vertegenwoordigt virtuele eenheden VIP-tijd in het project. Zo zijn 60 minuten gelijk aan één uur tijd, niet aan 60 geldeenheden."
+    ],
+    "Virtual market": [
+      "Virtuele markt",
+      "Een interne markt illustreert uitwisseling, orders en prijsvorming met virtuele activa. Algemene lessen over echte financiële producten betekenen niet dat die producten hier beschikbaar zijn."
+    ],
+    "Bank deposit": [
+      "Bankdeposito",
+      "Een deposito is geld dat bij een bank wordt geplaatst onder overeengekomen voorwaarden. Een termijndeposito kan vervroegde opname beperken; rente en bescherming hangen af van contract en rechtsgebied."
+    ],
+    "Current account": [
+      "Betaalrekening",
+      "Een betaalrekening dient voor dagelijkse betalingen en ontvangsten. Salaris kan erop binnenkomen en huur ervan worden betaald; het saldo hoeft geen rente op te leveren."
+    ],
+    "Credit limit": [
+      "Kredietlimiet",
+      "Een kredietlimiet is het maximale toegestane leenbedrag volgens een overeenkomst. Bij een limiet van 500 en uitstaand krediet van 200 resteert normaal 300, afhankelijk van reserveringen en kosten."
+    ],
+    "Grace period": [
+      "Rentevrije periode",
+      "Een rentevrije periode kan renteloze aflossing toestaan wanneer aan voorwaarden wordt voldaan. Het missen van een verplichte betaling kan rente veroorzaken; contante opnamen kunnen uitgesloten zijn."
+    ],
+    "Overdraft": [
+      "Roodstand",
+      "Roodstand staat toe dat een rekening binnen afgesproken grenzen meer uitgeeft dan haar eigen saldo. Wie 120 uitgeeft bij 100 beschikbaar saldo, gebruikt 20 roodstand vóór kosten."
+    ],
+    "Mortgage": [
+      "Hypotheek",
+      "Een hypothecaire lening is gedekt door onroerend goed. Bij het niet nakomen van aflossingsverplichtingen kan de lener het pand door executie verliezen; procedures hangen af van plaatselijk recht."
+    ],
+    "Amortization schedule": [
+      "Aflossingsschema",
+      "Een aflossingsschema toont hoe betalingen de hoofdsom verminderen en rente dekken. Een betaling van 100 waarvan 30 rente is, vermindert de hoofdsom met 70, exclusief kosten."
+    ],
+    "Refinancing": [
+      "Herfinanciering",
+      "Herfinanciering vervangt bestaande schuld door nieuwe financiering. Een lager tarief kan rente verminderen, maar een langere looptijd of afsluitkosten kunnen de totale kosten verhogen."
+    ],
+    "Fixed interest rate": [
+      "Vaste rente",
+      "Een vaste rente blijft ongewijzigd gedurende de contractueel bepaalde periode. Een lening met 6% vaste rente voor drie jaar volgt in die periode niet automatisch marktveranderingen."
+    ],
+    "Variable interest rate": [
+      "Variabele rente",
+      "Een variabele rente wijzigt volgens een referentietarief of contractregel. Een referentie van 3% plus een marge van 2% geeft 5%; een stijging van de referentie kan betalingen verhogen."
+    ],
+    "Credit history": [
+      "Kredietgeschiedenis",
+      "Kredietgeschiedenis registreert eerdere leen- en aflossingsgegevens. Tijdige betalingen en achterstanden kunnen de beoordeling door een kredietgever beïnvloeden, afhankelijk van zijn regels."
+    ],
+    "Default": [
+      "Wanbetaling",
+      "Wanbetaling betekent dat een schuldverplichting volgens haar voorwaarden niet wordt nagekomen. Het missen van een verplichte obligatiebetaling kan wanbetaling zijn; juridische gevolgen verschillen."
+    ],
+    "Deposit insurance": [
+      "Depositogarantiestelsel",
+      "Depositogarantiestelsels kunnen in aanmerking komende deposito's tot een wettelijke grens vergoeden als een aangesloten bank failliet gaat. Zij beschermen doorgaans niet tegen verliezen op aandelen of cryptovaluta."
+    ],
+    "KYC": [
+      "Ken-uw-klant (KYC)",
+      "Ken-uw-klantprocedures controleren identiteit en soms het doel van een rekening. Een gereguleerde aanbieder mag identiteitsbewijs vragen; stuur nooit documenten naar onbevestigde contacten."
+    ],
+    "AML": [
+      "Bestrijding van witwassen (AML)",
+      "AML omvat controles voor opsporing en bestrijding van het witwassen van illegale gelden. Een bank kan volgens toepasselijke regels ongebruikelijke overboekingen onderzoeken of bewijs van herkomst vragen."
+    ],
+    "GDP": [
+      "Bruto binnenlands product (bbp)",
+      "Het bbp meet de waarde van finale goederen en diensten die in een economie over een periode worden geproduceerd. Het meet productie, niet elk aspect van levensstandaard."
+    ],
+    "Nominal GDP": [
+      "Nominaal bbp",
+      "Nominaal bbp gebruikt actuele prijzen. Als productie gelijk blijft maar prijzen 10% stijgen, kan het nominale bbp 10% toenemen zonder meer fysieke productie."
+    ],
+    "Real GDP": [
+      "Reëel bbp",
+      "Reëel bbp corrigeert de productiemaatstaf voor prijsveranderingen. Groeit de productie na verwijdering van prijseffecten met 3%, dan is de reële bbp-groei ongeveer 3%."
+    ],
+    "Consumer price index (CPI)": [
+      "Consumentenprijsindex (CPI)",
+      "De CPI volgt prijsveranderingen van een representatief consumentenmandje. Een stijging van 100 naar 105 betekent 5% toename van die index, niet noodzakelijk van de kosten van elk huishouden."
+    ],
+    "Producer price index (PPI)": [
+      "Producentenprijsindex (PPI)",
+      "De PPI meet prijsveranderingen die producenten ontvangen volgens een statistische methodologie. Stijgende fabrieksprijzen kunnen later consumentenprijzen beïnvloeden, maar die doorwerking is niet automatisch."
+    ],
+    "Recession": [
+      "Recessie",
+      "Een recessie is een significante brede daling van economische activiteit gedurende een periode. Twee kwartalen van dalend reëel bbp zijn een gangbare vuistregel, geen universele officiële definitie."
+    ],
+    "Stagflation": [
+      "Stagflatie",
+      "Stagflatie combineert zwakke economische activiteit met hoge inflatie. Prijzen kunnen stijgen terwijl productie stagneert en arbeidsomstandigheden verslechteren."
+    ],
+    "Disinflation": [
+      "Desinflatie",
+      "Desinflatie betekent dat het inflatiepercentage daalt terwijl prijzen nog kunnen stijgen. Een daling van 8% naar 3% inflatie is tragere prijsstijging, geen daling van prijzen."
+    ],
+    "Central bank": [
+      "Centrale bank",
+      "Een centrale bank beheert monetaire functies zoals beleidsrente en afwikkelingsinfrastructuur. Haar mandaat kan prijsstabiliteit omvatten; zij is geen gewone particuliere bank."
+    ],
+    "Policy rate": [
+      "Beleidsrente",
+      "De beleidsrente is het rente-instrument van een centrale bank. Een verhoging kan financieringsvoorwaarden verkrappen, maar particuliere kredietrentes hoeven niet evenveel te veranderen."
+    ],
+    "Monetary policy": [
+      "Monetair beleid",
+      "Monetair beleid gebruikt centrale-bankinstrumenten om financieringsvoorwaarden en de economie te beïnvloeden. Rentewijzigingen kunnen met vertraging lenen, vraag en inflatie beïnvloeden."
+    ],
+    "Fiscal policy": [
+      "Begrotingsbeleid",
+      "Begrotingsbeleid betreft overheidsuitgaven en belastingen. Hogere publieke investeringen kunnen de vraag beïnvloeden; ook financiering en langetermijneffecten zijn belangrijk."
+    ],
+    "Budget deficit": [
+      "Begrotingstekort",
+      "Een overheidstekort ontstaat als uitgaven in een periode de inkomsten overtreffen. Uitgaven van 120 en inkomsten van 100 geven een tekort van 20, onderscheiden van de totale schuld."
+    ],
+    "Public debt": [
+      "Overheidsschuld",
+      "Overheidsschuld is het uitstaande leenbedrag van overheidsinstanties volgens de gegeven definitie. Het is een voorraad verplichtingen, terwijl het begrotingstekort een stroom door de tijd is."
+    ],
+    "Quantitative easing (QE)": [
+      "Kwantitatieve verruiming (QE)",
+      "QE omvat doorgaans activa-aankopen door de centrale bank om financiële voorwaarden te versoepelen. Aankopen kunnen langetermijnrendementen verlagen, maar de economische invloed varieert."
+    ],
+    "Currency depreciation": [
+      "Valutadepreciatie",
+      "Depreciatie is een daling van de wisselwaarde van een munt tegenover een andere. Wanneer één A 0,8 B in plaats van 1 B koopt, is A 20% gedeprecieerd tegenover B."
+    ],
+    "Trade balance": [
+      "Handelsbalans",
+      "De handelsbalans is export min import volgens een bepaalde meetmethode. Export van 80 en import van 100 leveren een tekort van 20 op."
+    ],
+    "Stock": [
+      "Aandeel",
+      "Een aandeel vertegenwoordigt een eigendomsbelang in een bedrijf. De houder kan volgens de aandelenvoorwaarden dividend of stemrecht ontvangen, maar koers en uitbetalingen zijn onzeker."
+    ],
+    "Bond": [
+      "Obligatie",
+      "Een obligatie is een schuldbewijs met vastgestelde betalingsvoorwaarden. Een obligatie met nominale waarde 1.000 en 5% jaarlijkse rente belooft volgens de voorwaarden 50 per jaar, onder voorbehoud van het wanbetalingsrisico van de emittent."
+    ],
+    "Coupon": [
+      "Coupon",
+      "Een coupon is een rentebetaling die in de obligatievoorwaarden staat. Een vaste jaarlijkse coupon van 4% over nominale waarde 1.000 is 40 per jaar, ongeacht de actuele beurskoers."
+    ],
+    "Maturity": [
+      "Vervaldatum",
+      "De vervaldatum is de geplande einddatum van een schuldinstrument. Bij een vijfjarige obligatie is de hoofdsom doorgaans op die datum opeisbaar, tenzij de voorwaarden of wanbetaling de uitkomst wijzigen."
+    ],
+    "Face value": [
+      "Nominale waarde",
+      "Nominale waarde is de vastgestelde hoofdsom van een schuldbewijs. Een obligatie met nominale waarde 100 kan voor 95 of 105 worden verhandeld terwijl haar contractuele hoofdsom 100 blijft."
+    ],
+    "Yield to maturity (YTM)": [
+      "Rendement tot einde looptijd (YTM)",
+      "YTM is de disconteringsvoet waarbij de obligatieprijs gelijk is aan de toegezegde resterende kasstromen. Het is een schatting onder aannames, geen gegarandeerd gerealiseerd rendement."
+    ],
+    "Modified duration": [
+      "Gewijzigde duration",
+      "Gewijzigde duration schat de prijsgevoeligheid van obligaties voor rentebewegingen. Een duration van 4 betekent bij één procentpunt stijging van het rendement bij benadering 4% prijsdaling, bij gelijkblijvende overige factoren."
+    ],
+    "Dividend": [
+      "Dividend",
+      "Dividend verdeelt waarde onder aandeelhouders wanneer het volgens bedrijfsregels wordt vastgesteld. Dividend van 2 per aandeel bij 10 aandelen geeft 20 vóór belasting; toekomstige betalingen kunnen veranderen."
+    ],
+    "Dividend yield": [
+      "Dividendrendement",
+      "Dividendrendement vergelijkt jaarlijks dividend per aandeel met de huidige aandelenprijs. Dividend van 3 bij een prijs van 60 betekent 5%; hoog rendement kan dalende koersen weerspiegelen."
+    ],
+    "ETF": [
+      "Beursgenoteerd fonds (ETF)",
+      "Een ETF bundelt activa en heeft beursverhandelbare aandelen. Het fonds kan een index volgen of actief worden beheerd; kosten, marktprijzen en onderliggende risico's verschillen."
+    ],
+    "Mutual fund": [
+      "Beleggingsfonds",
+      "Een beleggingsfonds bundelt beleggersgeld in een volgens fondsregels beheerde portefeuille. Beleggers bezitten fondsdeelbewijzen, niet rechtstreeks elk onderliggend effect."
+    ],
+    "Index fund": [
+      "Indexfonds",
+      "Een indexfonds beoogt vóór kosten de prestatie van een referentie-index te reproduceren. Volgafwijkingen en kosten betekenen dat het resultaat van de index kan afwijken."
+    ],
+    "Expense ratio": [
+      "Kostenratio",
+      "De kostenratio relateert jaarlijkse bedrijfskosten van een fonds aan zijn activa. Een ratio van 0,5% komt overeen met ongeveer 5 per jaar per 1.000 gemiddelde activa, exclusief andere kosten."
+    ],
+    "NAV": [
+      "Intrinsieke waarde (NAV)",
+      "NAV per fondsdeelbewijs is activa min verplichtingen gedeeld door het aantal uitstaande deelbewijzen. Nettoactiva van 1.000 gedeeld door 100 deelbewijzen geven een NAV van 10."
+    ],
+    "IPO": [
+      "Beursintroductie (IPO)",
+      "Een IPO is het eerste openbare aandelenaanbod van een bedrijf. De aanbiedingsprijs garandeert niet de marktprijs na aanvang van de handel."
+    ],
+    "Stock split": [
+      "Aandelensplitsing",
+      "Een splitsing wijzigt het aantal aandelen en past de referentieprijs proportioneel aan. Bij een 2-voor-1-splitsing worden 10 aandelen van 100 er 20 van circa 50 vóór marktbewegingen."
+    ],
+    "Share buyback": [
+      "Inkoop eigen aandelen",
+      "Een bedrijf koopt eigen aandelen in bij een buyback. Het aantal uitstaande aandelen kan dalen, maar het effect op aandeelhouderswaarde hangt af van prijs en financiering."
+    ],
+    "Commodity": [
+      "Grondstof",
+      "Een grondstof is een breed gestandaardiseerd fysiek goed, zoals tarwe of koper. Prijzen hangen af van aanbod, vraag, voorraden en leveringsvoorwaarden."
+    ],
+    "REIT": [
+      "Vastgoedfonds (REIT)",
+      "Een REIT is een entiteit die volgens plaatselijke regels belegt in vastgoed of bijbehorende financiering. Zijn aandelen kunnen schommelen, ook wanneer hij fysiek vastgoed bezit."
+    ],
+    "Option": [
+      "Optie",
+      "Een optie geeft de koper een contractueel recht, geen verplichting, om volgens bepaalde voorwaarden te handelen. De koper betaalt premie; verkopers kunnen aanzienlijke verliezen lijden."
+    ],
+    "Call option": [
+      "Calloptie",
+      "Een call geeft volgens contractvoorwaarden het recht om een onderliggend actief tegen een bepaalde uitoefenprijs te kopen. Uitoefenprijs 100 en onderliggende koers 120 op expiratie geven 20 intrinsieke waarde vóór premie."
+    ],
+    "Put option": [
+      "Putoptie",
+      "Een put geeft het recht een onderliggend actief tegen een bepaalde uitoefenprijs te verkopen. Uitoefenprijs 100 en onderliggende koers 80 op expiratie geven 20 intrinsieke waarde vóór premie."
+    ],
+    "Strike price": [
+      "Uitoefenprijs",
+      "De uitoefenprijs is de contractuele prijs om een optie uit te oefenen of de afwikkeling te berekenen. Deze verschilt van de premie voor de optie zelf."
+    ],
+    "Balance sheet": [
+      "Balans",
+      "Een balans toont activa, verplichtingen en eigen vermogen op een moment. Activa van 100 en verplichtingen van 60 betekenen 40 eigen vermogen."
+    ],
+    "Income statement": [
+      "Winst-en-verliesrekening",
+      "Een winst-en-verliesrekening vat opgenomen opbrengsten en kosten over een periode samen. Opbrengsten van 300 min opgenomen kosten van 250 leveren winst van 50 op."
+    ],
+    "Revenue": [
+      "Omzet",
+      "Omzet is inkomen uit gewone bedrijfsactiviteiten vóór bijbehorende kosten. Verkoop van tien goederen voor 20 per stuk levert 200 omzet op, geen 200 winst."
     ]
   }
 }
