@@ -1,0 +1,13 @@
+/* Public reference FX rates for the Light of the Sun knowledge stream.
+   Reuses the site's existing indicative USD table cache and provider. */
+(()=>{'use strict';
+ if(window.slKnowledgeFxSnapshot)return;
+ const KEY='sunpoints.worldRates.v1',SOURCE='ExchangeRate-API',CODES=['USD','EUR','GBP','CHF','UAH','PLN','MDL','AMD','GEL','TRY','AED','SAR','RON','JPY','CNY','CAD'];
+ let memory=null,pending=null,lastAttempt=0;
+ const validRate=x=>Number.isFinite(x)&&x>0;
+ const valid=x=>x&&x.result==='success'&&x.base_code==='USD'&&x.rates?.USD===1&&['EUR','GBP','CHF','UAH'].every(k=>validRate(x.rates[k]))&&Number.isFinite(x.time_last_update_unix)&&Number.isFinite(x.time_next_update_unix)&&x.time_last_update_unix>0&&x.time_next_update_unix>=x.time_last_update_unix&&x.time_last_update_unix*1000<=Date.now()+86400000;
+ function readRaw(){let local=null;try{const x=JSON.parse(localStorage.getItem(KEY)||'null');if(valid(x))local=x}catch(_){}if(local&&(!memory||local.time_last_update_unix>=memory.time_last_update_unix))memory=local;return valid(memory)?memory:null}
+ function snapshot(){const x=readRaw();if(!x||Date.now()-x.time_last_update_unix*1000>7*86400000)return null;const rates=Object.fromEntries(CODES.filter(k=>validRate(x.rates[k])).map(k=>[k,x.rates[k]]));return{base:'USD',rates,updatedAt:x.time_last_update_unix*1000,nextUpdateAt:x.time_next_update_unix*1000,stale:Date.now()>=x.time_next_update_unix*1000,source:SOURCE}}
+ async function refresh(){const current=snapshot();if(current&&!current.stale)return current;if(document.hidden)return current;if(pending)return pending;if(Date.now()-lastAttempt<900000)return current;lastAttempt=Date.now();pending=(async()=>{const ctl=new AbortController(),timeout=setTimeout(()=>ctl.abort(),12000);try{const response=await fetch('https://open.er-api.com/v6/latest/USD',{signal:ctl.signal,credentials:'omit',referrerPolicy:'no-referrer',cache:'no-cache'});if(!response.ok)return snapshot();const x=await response.json();if(!valid(x))return snapshot();if(!memory||x.time_last_update_unix>=memory.time_last_update_unix){memory=x;try{localStorage.setItem(KEY,JSON.stringify(x))}catch(_){}try{window.dispatchEvent(new CustomEvent('sl-knowledge-fx-updated'))}catch(_){}}return snapshot()}catch(_){return snapshot()}finally{clearTimeout(timeout)}})();try{return await pending}finally{pending=null}}
+ window.slKnowledgeFxSnapshot=snapshot;window.slKnowledgeFxRefresh=refresh;
+})();
