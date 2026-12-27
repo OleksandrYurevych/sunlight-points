@@ -13,3 +13,13 @@
 @media(max-width:1450px){#academySection .sl-academy-grid:has(>#sl-world-stocks-track){grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:1000px){#academySection .sl-academy-grid:has(>#sl-world-stocks-track){grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:540px){#academySection .sl-academy-grid:has(>#sl-world-stocks-track){grid-template-columns:minmax(0,1fr)}}
+/* Beginner-first reading hierarchy: visual, linguistic and numeric cues. */
+#academySection #sl-world-stocks-course :is(.dt-simple,.dt-gloss,.dt-key,.dt-why){padding:clamp(12px,2vw,18px);border-radius:10px;border-inline-start:3px solid #9c73e8;display:grid;gap:8px;min-width:0;overflow-wrap:anywhere}
+#academySection #sl-world-stocks-course .dt-simple{background:#202e2e;border-inline-start-color:#73e8ac}
+#academySection #sl-world-stocks-course .dt-simple h5{color:#a5edce}
+#academySection #sl-world-stocks-course .dt-gloss{background:#22223c;border-inline-start-color:#b7a4ff}
+#academySection #sl-world-stocks-course .dt-gloss h5{color:#d1bcff}
+#academySection #sl-world-stocks-course .dt-key{background:#332a27;border-inline-start-color:#ebc565}
+#academySection #sl-world-stocks-course .dt-key h5{color:#ffdc86}
+#academySection #sl-world-stocks-course .dt-why{background:#19352b;border-inline-start-color:#82d9b0;color:#a6eaca}
+#academySection #sl-world-stocks-course .dt-lesson p{font-size:clamp(14px,1.25vw,16px);line-height:1.65}
