@@ -812,10 +812,13 @@
   let host=null,root=null,line=null,viewport=null,toggle=null,caption=null,active=false,manual=false,inView=false,hover=false,focus=false,index=null,bag=[],timer=0,lastWeatherAttempt=0,lastUnreadCycle=-100,cycle=0;
   const motion=w.matchMedia?.('(prefers-reduced-motion: reduce)')||{matches:false};
   const random=arr=>arr[Math.floor(Math.random()*arr.length)];
+  const noticeVisible=e=>!!(e&&!e.hidden&&!e.inert&&!e.disabled&&!e.closest?.('[hidden],[inert]')&&(!e.getClientRects||e.getClientRects().length));
   function unread(){
     let badge=d.getElementById('header-project-unread'),button=d.getElementById('header-project-notices'),raw='';
-    if(badge&&button&&!badge.hidden&&!button.hidden&&!button.inert&&!button.disabled&&d.documentElement.classList.contains('lp-signed-in'))raw=badge.textContent.trim();
-    else {button=d.getElementById('sl-holiday-notice-button');if(button&&!button.hidden&&!button.inert&&!button.disabled)raw=button.textContent.match(/\d+\+?/)?.[0]||'';}
+    if(noticeVisible(badge)&&noticeVisible(button)&&d.documentElement.classList.contains('lp-signed-in'))raw=badge.textContent.trim();
+    if(!raw){button=d.getElementById('sl-holiday-notice-button');if(noticeVisible(button))raw=button.textContent.match(/\d+\+?/)?.[0]||'';}
+    if(!raw){button=d.querySelector('#lp-shared-notice .portal-account-bell');badge=button?.querySelector('.portal-unread');if(noticeVisible(button)&&noticeVisible(badge))raw=badge.textContent.trim();}
+    if(!raw){button=d.querySelector('#lp-shared-notice button[aria-label*="SunPoints notifications"]');if(noticeVisible(button)){const count=Array.from(button.querySelectorAll('.sl-central-badge,.sl-weather-badge')).filter(noticeVisible).reduce((sum,node)=>sum+Number(node.textContent.match(/\d+$/)?.[0]||0),0);if(count>0)raw=String(Math.min(count,99999));}}
     return /^(?:[1-9]\d{0,4})\+?$/.test(raw)?{number:raw,button}:null;
   }
   function weather(){try{const v=w.slWeatherTickerSnapshot?.();const temp=v?.temperature??v?.temp,at=v?.observedAt??v?.at;if(!v||typeof v.city!=='string'||!v.city.trim()||!Number.isFinite(temp)||Math.abs(temp)>100||!Number.isFinite(at)||Date.now()-at>1800000||Date.now()-at< -60000)return null;return {...v,temp};}catch{return null;}}
@@ -876,7 +879,7 @@
     toggle.addEventListener('click',()=>{manual=!manual;sync();});
     const openNotice=()=>{if(index===17){const n=unread();if(n)n.button.click();}};line.addEventListener('click',openNotice);line.addEventListener('keydown',e=>{if(index===17&&(e.key==='Enter'||e.key===' ')){e.preventDefault();openNotice();}});
     // Observe only the existing visible notification controls, never notification content or account records.
-    for(const checkbox of [d.getElementById('header-project-unread'),d.getElementById('header-project-notices'),d.getElementById('sl-holiday-notice-button')])if(checkbox&&typeof MutationObserver!=='undefined')new MutationObserver(()=>{if(index===17)sync();}).observe(checkbox,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:['hidden','inert','disabled']});
+    for(const checkbox of [d.getElementById('header-project-unread'),d.getElementById('header-project-notices'),d.getElementById('sl-holiday-notice-button'),d.getElementById('lp-shared-notice')])if(checkbox&&typeof MutationObserver!=='undefined')new MutationObserver(()=>{if(index===17)sync();}).observe(checkbox,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:['hidden','inert','disabled']});
     host.addEventListener('pointerenter',e=>{if(e.pointerType!=='touch'){hover=true;stop();}});
     host.addEventListener('pointerleave',()=>{hover=false;run();});
     host.addEventListener('focusin',()=>{focus=true;stop();});
