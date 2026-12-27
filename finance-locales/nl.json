@@ -801,6 +801,406 @@
     "Revenue": [
       "Omzet",
       "Omzet is inkomen uit gewone bedrijfsactiviteiten vóór bijbehorende kosten. Verkoop van tien goederen voor 20 per stuk levert 200 omzet op, geen 200 winst."
+    ],
+    "Cost of goods sold (COGS)": [
+      "Kostprijs van verkochte goederen (COGS)",
+      "COGS is de opgenomen kostprijs van daadwerkelijk verkochte goederen. Kost een product 12 en wordt het voor 20 verkocht, dan is de kostprijs 12 vóór overige bedrijfskosten."
+    ],
+    "Gross margin": [
+      "Brutomarge",
+      "Brutomarge is brutowinst als percentage van omzet. Omzet van 100 en kostprijs van 60 geven 40% brutomarge; overige kosten moeten nog worden gedekt."
+    ],
+    "Net margin": [
+      "Nettomarge",
+      "Nettomarge relateert nettowinst aan omzet. Bij 15 nettowinst op 100 omzet is de marge 15%, na de kosten die in het nettoresultaat zijn opgenomen."
+    ],
+    "EBITDA": [
+      "EBITDA",
+      "EBITDA meet resultaat vóór rente, belastingen, afschrijvingen en amortisatie volgens een bepaalde berekening. Het is geen vrije kasstroom en kan grote kapitaaluitgaven buiten beschouwing laten."
+    ],
+    "CAPEX": [
+      "Kapitaaluitgaven (CAPEX)",
+      "CAPEX zijn uitgaven voor aanschaf of verbetering van duurzame activa. Aankoop van apparatuur voor 1.000 kost nu geld, terwijl de boekhoudkundige kosten over jaren kunnen worden verdeeld."
+    ],
+    "OPEX": [
+      "Operationele uitgaven (OPEX)",
+      "OPEX omvat terugkerende operationele kosten, zoals huur en salarissen. Maandhuur van 200 is doorgaans een operationele kost, anders dan aanschaf van apparatuur."
+    ],
+    "Depreciation expense": [
+      "Afschrijvingskosten",
+      "Afschrijving verdeelt de afschrijfbare kostprijs van een actief over zijn gebruiksduur. Apparatuur van 1.000 zonder restwaarde over vijf jaar heeft lineaire afschrijvingskosten van 200 per jaar."
+    ],
+    "Working capital": [
+      "Werkkapitaal",
+      "Netto werkkapitaal is vlottende activa min kortlopende verplichtingen. Vlottende activa van 500 en kortlopende verplichtingen van 300 geven 200; dit is niet hetzelfde als geld."
+    ],
+    "Break-even point": [
+      "Break-evenpunt",
+      "Het break-evenpunt is het verkoopniveau waarbij opbrengsten de kosten dekken. Vaste kosten van 100 en een bijdrage van 5 per eenheid vereisen 20 eenheden om in een eenvoudig model quitte te spelen."
+    ],
+    "Accounts receivable": [
+      "Debiteuren",
+      "Debiteuren zijn bedragen die klanten of anderen aan een bedrijf verschuldigd zijn. Een gefactureerde maar onbetaalde verkoop van 100 creëert een vordering, geen ontvangen geld."
+    ],
+    "Accounts payable": [
+      "Crediteuren",
+      "Crediteuren zijn bedragen die een bedrijf aan leveranciers of andere partijen verschuldigd is. Een onbetaalde leveranciersfactuur van 80 blijft een verplichting tot afwikkeling."
+    ],
+    "Free cash flow": [
+      "Vrije kasstroom",
+      "Een gebruikelijke definitie van vrije kasstroom trekt kapitaaluitgaven af van operationele kasstroom. Operationele kasstroom van 200 min CAPEX van 70 geeft volgens die definitie 130."
+    ],
+    "Correlation": [
+      "Correlatie",
+      "Correlatie meet lineaire samenhang op een schaal van −1 tot +1. Een waarde dicht bij +1 duidt op vergelijkbare bewegingen in de steekproef, niet op causaliteit of zekerheid over toekomstig gedrag."
+    ],
+    "Sharpe ratio": [
+      "Sharpe-ratio",
+      "De Sharpe-ratio vergelijkt het gemiddelde overrendement met de standaardafwijking ervan over consistente perioden. Overrendement van 6% en volatiliteit van 12% geven 0,5 bij overeenkomstige jaarcijfers."
+    ],
+    "Beta": [
+      "Bèta",
+      "Bèta schat de gevoeligheid van rendementen van een actief voor referentierendementen. Een bèta van 1,2 suggereert in een geschat model sterkere gemiddelde samenhang, geen gegarandeerde koersreactie."
+    ],
+    "Rebalancing": [
+      "Herbalanceren",
+      "Herbalanceren brengt activagewichten terug naar een gekozen verdeling. Verandert een 50/50-portefeuille in 60/40, dan kunnen transacties of nieuwe inleg de verhoudingen herstellen, mogelijk met kosten en belastingen."
+    ],
+    "Hedging": [
+      "Afdekken (hedging)",
+      "Hedging gebruikt een andere positie of overeenkomst om een specifiek risico te verminderen. Een bedrijf met valutaverplichtingen kan een toekomstige wisselkoers vastzetten; afdekking kent ook kosten en beperkingen."
+    ],
+    "Counterparty risk": [
+      "Tegenpartijrisico",
+      "Tegenpartijrisico is de mogelijkheid dat een andere partij haar verplichtingen niet nakomt. Een winstgevend contract kan toch verlies veroorzaken als de betalende partij niet kan betalen."
+    ],
+    "Opportunity cost": [
+      "Alternatieve kosten",
+      "Alternatieve kosten zijn de waarde van het beste gemiste alternatief. Wie een vrij uur aan één taak besteedt, geeft het voordeel van de beste andere besteding van dat uur op."
+    ],
+    "Dollar-cost averaging (DCA)": [
+      "Periodiek beleggen met vaste bedragen (DCA)",
+      "DCA betekent periodiek kopen met gelijke geldbedragen. 100 uitgeven bij koersen 10 en 20 koopt in totaal 15 eenheden tegen gemiddeld 13,33; verliezen worden niet uitgesloten."
+    ],
+    "Arbitrage": [
+      "Arbitrage",
+      "Arbitrage zoekt winst uit inconsistente prijzen van gelijkwaardige blootstellingen. Een prijsverschil van 2 kan verdwijnen door kosten, overdrachtsvertragingen en uitvoeringsrisico."
+    ],
+    "Settlement": [
+      "Afwikkeling",
+      "Afwikkeling is de voltooiing van de uitwisseling van activa en betaling na een transactie. Een uitgevoerde transactie kan volgens marktregels voorafgaan aan definitieve levering."
+    ],
+    "Time in force": [
+      "Geldigheidsduur van een order",
+      "De geldigheidsduur bepaalt wanneer een order vervalt of geannuleerd wordt. Een dagorder vervalt doorgaans aan het einde van de handelssessie als deze niet is uitgevoerd."
+    ],
+    "Open interest": [
+      "Openstaande contracten (open interest)",
+      "Open interest telt openstaande derivatencontracten, niet alle transacties van een dag. Het openen van een nieuw gekoppeld contract verhoogt het aantal met één; sluiting vermindert het met één."
+    ],
+    "VWAP": [
+      "Volumegewogen gemiddelde prijs (VWAP)",
+      "VWAP weegt uitgevoerde prijzen naar handelsvolume over een periode. Tien eenheden tegen 5 en twintig tegen 8 geven (50+160)/30 = 7, niet het eenvoudige gemiddelde 6,5."
+    ],
+    "Bollinger Bands": [
+      "Bollinger-banden",
+      "Deze banden plaatsen boven- en ondergrenzen rond een voortschrijdend gemiddelde met behulp van de standaardafwijking. Bredere banden duiden op grotere recente spreiding; aanraking garandeert geen ommekeer."
+    ],
+    "Average true range (ATR)": [
+      "Gemiddelde werkelijke bandbreedte (ATR)",
+      "ATR vlakt werkelijke koersbereiken af waarin ook sprongen vanaf de vorige slotkoers meetellen. Een hogere ATR duidt op grotere recente koersbereiken, niet op toekomstige richting."
+    ],
+    "Price gap": [
+      "Koersgat",
+      "Een koersgat is een sprong tussen opeenvolgende verhandelde bereiken zonder transacties tegen tussenliggende prijzen in de waargenomen data. Een vorige top van 100 en een volgende bodem van 105 illustreren een opwaarts gat."
+    ],
+    "Breakout": [
+      "Uitbraak",
+      "Een uitbraak beschrijft een koersbeweging voorbij een eerder waargenomen bandbreedte of niveau. Stijging boven weerstand van 100 kan een uitbraak heten, maar de koers kan terugvallen."
+    ],
+    "Airdrop": [
+      "Airdrop",
+      "Een airdrop verdeelt tokens onder in aanmerking komende adressen of gebruikers volgens projectregels. Een claim kan voorwaarden hebben; ongevraagde claimlinks kunnen oplichting zijn."
+    ],
+    "Token unlock": [
+      "Tokenvrijgave",
+      "Een vrijgave maakt eerder beperkte tokens beschikbaar voor gebruik of overdracht. Vrijgave van 100 eenheden creëert niet noodzakelijk nieuwe eenheden en betekent niet dat ze allemaal worden verkocht."
+    ],
+    "Wrapped token": [
+      "Wrapped token",
+      "Een wrapped token vertegenwoordigt een ander actief binnen een brug-, bewaar- of protocolregeling. Zijn waarde hangt af van het mechanisme en de mogelijkheid om dekking of inwisselbaarheid te behouden."
+    ],
+    "Governance token": [
+      "Bestuurstoken",
+      "Een bestuurstoken kan stemrecht of voorstellingsrecht in een protocol geven. Het hoeft geen eigen vermogen, inkomstenrecht of wezenlijke zeggenschap te vertegenwoordigen als stemrechten geconcentreerd zijn."
+    ],
+    "CBDC": [
+      "Digitaal centralebankgeld (CBDC)",
+      "Een CBDC is digitaal geld dat als verplichting van een centrale bank wordt uitgegeven. Het hoeft geen openbare blockchain te gebruiken en verschilt van particulier uitgegeven stablecoins."
+    ],
+    "Nonce": [
+      "Nonce",
+      "Bij Ethereum telt een accountnonce uitgaande transacties in volgorde en helpt herhaling voorkomen. Bij mining heeft nonce een andere functie, als variabele bij het zoeken naar een geldige hash."
+    ],
+    "UTXO": [
+      "Onuitgegeven transactie-output (UTXO)",
+      "Een UTXO is een nog niet bestede transactie-output die als invoer voor een latere transactie dient. Besteding van een output van 10 kan een ontvangersoutput en wisselgeld opleveren, minus kosten."
+    ],
+    "Rollup": [
+      "Rollup",
+      "Een rollup voert transacties uit of bundelt ze buiten L1 en publiceert volgens zijn ontwerp gegevens of commitments. Verificatie- en opnameregels hangen af van het type rollup."
+    ],
+    "Zero-knowledge proof": [
+      "Zero-knowledgebewijs",
+      "Een zero-knowledgebewijs toont aan dat een bewering klopt zonder het geheime bewijsgegeven meer te onthullen dan uit die bewering volgt. Zo kan men bewijzen een geheim te kennen zonder het prijs te geven."
+    ],
+    "Slashing": [
+      "Slashing",
+      "Slashing bestraft bepaalde overtredingen van validators door hun inzet volgens protocolregels te verminderen. Niet elke onderbreking leidt tot slashing; de exacte straffen verschillen per netwerk."
+    ],
+    "Block explorer": [
+      "Blockchainverkenner",
+      "Een blockchainverkenner toont geïndexeerde openbare registergegevens. Via een transactie-ID kan men de status bekijken, maar de verkenner is zelf niet de consensusautoriteit."
+    ],
+    "Overcollateralization": [
+      "Overcollateralisatie",
+      "Overcollateralisatie betekent dat de waarde van het onderpand groter is dan de schuld. Onderpand van 150 voor schuld van 100 geeft een onderpandratio van 150%; dalende prijzen kunnen toch liquidatie veroorzaken."
+    ],
+    "Loan-to-value (LTV)": [
+      "Lening-waardeverhouding (LTV)",
+      "LTV deelt uitstaande schuld door de waarde van het onderpand. Schuld van 60 tegen onderpand van 100 geeft 60%; daalt het onderpand naar 80, dan stijgt LTV naar 75%."
+    ],
+    "Flash loan": [
+      "Flitslening",
+      "Een flitslening is een protocollening die binnen dezelfde atomaire transactie moet worden terugbetaald, anders wordt de transactie volgens de regels teruggedraaid. Ze is geen conventionele langetermijnlening."
+    ],
+    "Liquid staking": [
+      "Liquide staking",
+      "Liquide staking biedt doorgaans een overdraagbaar token dat een aanspraak verbonden aan gestakete activa vertegenwoordigt. Het voegt risico's rond contracten, inwisseling en prijzen toe."
+    ],
+    "Multisig": [
+      "Multisig",
+      "Een multisignatureregeling vereist een bepaald aantal goedkeuringen om transacties te autoriseren. Een 2-uit-3-regel vereist twee van drie bevoegde ondertekenaars; verlies van te veel sleutels kan toegang blokkeren."
+    ],
+    "Proof of reserves": [
+      "Bewijs van reserves",
+      "Bewijs van reserves kan bepaalde activa op een moment bevestigen. Zonder betrouwbare informatie over verplichtingen en beheer bewijst dit op zichzelf geen solvabiliteit."
+    ],
+    "Ponzi scheme": [
+      "Ponzifraude",
+      "Een Ponzifraude betaalt vermeende rendementen uit het geld van nieuwe deelnemers in plaats van echte duurzame inkomsten. Het systeem stort in zodra nieuwe inleg de beloofde betalingen niet meer dekt."
+    ],
+    "Wash trading": [
+      "Schijnhandel (wash trading)",
+      "Schijnhandel creëert misleidende handelsactiviteit zonder echte wijziging in uiteindelijk eigendom. Hoog gerapporteerd volume kan dus werkelijke vraag overschatten; dergelijk gedrag kan marktregels overtreden."
+    ],
+    "Earnings per share (EPS)": [
+      "Winst per aandeel (EPS)",
+      "EPS relateert aan gewone aandeelhouders toe te rekenen winst aan het gewogen gemiddelde aantal aandelen. Winst van 200 over 100 aandelen geeft een basis-EPS van 2."
+    ],
+    "Price-to-earnings (P/E)": [
+      "Koers-winstverhouding (K/W)",
+      "K/W deelt de aandelenkoers door de winst per aandeel. Een koers van 60 en jaarlijkse EPS van 3 impliceren 20; dit is geen gegarandeerde terugverdientijd."
+    ],
+    "Price-to-book (P/B)": [
+      "Koers-boekwaardeverhouding (P/B)",
+      "P/B vergelijkt de marktwaarde van het eigen vermogen met de boekwaarde daarvan. Marktwaarde van 200 en boekwaarde van 100 impliceren 2; boekhoudkundige waarden kunnen afwijken van economische waarden."
+    ],
+    "Price-to-sales (P/S)": [
+      "Koers-omzetverhouding (P/S)",
+      "P/S deelt marktkapitalisatie door jaarlijkse omzet. Een waarde van 300 en omzet van 150 geven 2; omzet alleen toont geen winstgevendheid."
+    ],
+    "Enterprise value (EV)": [
+      "Ondernemingswaarde (EV)",
+      "Een vereenvoudigde EV telt marktwaarde van eigen vermogen en schuld op en trekt liquide middelen af. Met 500 eigen vermogen, 100 schuld en 50 geld is EV 550; uitgebreidere definities omvatten andere claims."
+    ],
+    "EV/EBITDA": [
+      "EV/EBITDA",
+      "Deze multiple vergelijkt ondernemingswaarde met EBITDA. EV van 600 en EBITDA van 100 impliceren 6; verschillen in kapitaaluitgaven en schuld blijven relevant."
+    ],
+    "Return on equity (ROE)": [
+      "Rendement op eigen vermogen (ROE)",
+      "ROE vergelijkt nettowinst met gemiddeld eigen vermogen. Winst van 20 bij gemiddeld eigen vermogen van 100 geeft 20%; lenen kan deze ratio beïnvloeden."
+    ],
+    "Return on assets (ROA)": [
+      "Rendement op activa (ROA)",
+      "Een gangbare ROA-berekening deelt nettowinst door gemiddelde activa. Winst van 10 op activa van 200 geeft 5%; berekeningsconventies kunnen verschillen."
+    ],
+    "Current ratio": [
+      "Current ratio",
+      "Vlottende activa gedeeld door kortlopende verplichtingen meten de kortlopende dekking op de balans. Activa van 150 en verplichtingen van 100 geven 1,5, maar bewijzen niet dat rekeningen tijdig betaald kunnen worden."
+    ],
+    "Quick ratio": [
+      "Quick ratio",
+      "De quick ratio vergelijkt snel te gelde te maken vlottende activa met kortlopende verplichtingen, doorgaans exclusief voorraden. Snel beschikbare activa van 80 tegenover verplichtingen van 100 geven 0,8."
+    ],
+    "Debt-to-equity": [
+      "Schuld-eigenvermogensverhouding",
+      "Deze ratio deelt gedefinieerde schuld door eigen vermogen. Schuld van 75 en eigen vermogen van 50 geven 1,5; definities van schuld verschillen en negatief eigen vermogen bemoeilijkt interpretatie."
+    ],
+    "Interest coverage": [
+      "Rentedekkingsratio",
+      "Een gebruikelijke dekkingsmaatstaf deelt bedrijfsresultaat vóór rente en belasting door rentelasten. EBIT van 80 en rente van 20 geven 4 maal dekking."
+    ],
+    "Discounted cash flow (DCF)": [
+      "Verdisconteerde kasstroom (DCF)",
+      "DCF schat de contante waarde uit toekomstige kasstromen en disconteringsvoeten. Ontvangst van 110 over één jaar bij 10% disconteringsvoet heeft een contante waarde van 100; voorspellingen zijn onzeker."
+    ],
+    "Net present value (NPV)": [
+      "Netto contante waarde (NCW)",
+      "NCW trekt de contante waarde van uitstromen af van die van instromen. Een investering van 100 met verdisconteerde ontvangsten van 120 heeft onder de aannames een NCW van 20."
+    ],
+    "Internal rate of return (IRR)": [
+      "Intern rendement (IRR)",
+      "IRR is een disconteringsvoet waarbij NCW nul is. Nu 100 betalen en over één jaar 115 ontvangen geeft 15% IRR; complexe kasstromen kunnen meerdere oplossingen hebben."
+    ],
+    "Payback period": [
+      "Terugverdientijd",
+      "Eenvoudige terugverdientijd schat wanneer cumulatieve netto-ontvangsten de initiële kosten dekken. 120 uitgeven en ieder jaar 30 ontvangen geeft vier jaar, zonder discontering of latere kasstromen."
+    ],
+    "Book value": [
+      "Boekwaarde",
+      "Boekwaarde is de geregistreerde waarde volgens boekhoudregels. Apparatuur gekocht voor 500 met cumulatieve afschrijving van 200 heeft een boekwaarde van 300 vóór andere aanpassingen."
+    ],
+    "Goodwill": [
+      "Goodwill",
+      "Goodwill kan ontstaan bij een bedrijfsovername wanneer de vergoeding volgens boekhoudregels de identificeerbare nettoactiva overtreft. Later kan bijzondere waardevermindering optreden; goodwill is geen geld."
+    ],
+    "Tax base": [
+      "Belastinggrondslag",
+      "De belastinggrondslag is het bedrag of de waarde waarop een belastingberekening wordt toegepast. Bij een grondslag van 500 en een vlak tarief van 10% bedraagt belasting 50 vóór aanpassingen."
+    ],
+    "Marginal tax rate": [
+      "Marginaal belastingtarief",
+      "Het marginale tarief geldt voor een extra gedeelte van het belastbare inkomen. Een marginaal tarief van 20% betekent niet noodzakelijk dat al het inkomen tegen 20% belast wordt."
+    ],
+    "Effective tax rate": [
+      "Effectief belastingtarief",
+      "Het effectieve belastingtarief relateert totale belasting aan de gekozen inkomensgrondslag. Belasting van 150 over inkomen van 1.000 komt overeen met 15%, ook als het hoogste marginale tarief hoger is."
+    ],
+    "Progressive tax": [
+      "Progressieve belasting",
+      "Progressieve belasting gebruikt hogere tarieven voor hogere delen van de grondslag. In een hypothetisch stelsel geeft de eerste 100 tegen 10% en de volgende 100 tegen 20% een totale belasting van 30."
+    ],
+    "Tax deduction": [
+      "Belastingaftrek",
+      "Een toegestane aftrek vermindert doorgaans de belastbare grondslag. Een grondslag van 500 min een geldige aftrek van 100 wordt 400; werkelijke toelaatbaarheid is afhankelijk van het rechtsgebied."
+    ],
+    "Tax credit": [
+      "Belastingkorting",
+      "In sommige stelsels vermindert een belastingkorting rechtstreeks de berekende belasting. Belasting van 80 min een geldige korting van 20 laat 60 over, afhankelijk van lokale regels."
+    ],
+    "VAT": [
+      "Belasting over de toegevoegde waarde (btw)",
+      "Btw is een verbruiksbelasting die doorgaans langs productie- en distributiefasen wordt geïnd met verrekening van in aanmerking komende voorbelasting. Bij een hypothetisch tarief van 20% wordt een nettoprijs van 100 gelijk aan 120."
+    ],
+    "Capital gain": [
+      "Vermogenswinst",
+      "Vermogenswinst is een gerealiseerde of gemeten waardestijging van een actief tegenover zijn kostengrondslag. Verkoop voor 130 na aankoop voor 100 geeft 30 winst vóór aanpassingen; belastingregels verschillen."
+    ],
+    "Withholding tax": [
+      "Bronbelasting",
+      "Bij broninhouding houdt de betaler een bedrag voor belasting in en draagt dit af. Een brutobetaling van 100 waarvan 10 wordt ingehouden levert 90 netto op; de uiteindelijke verplichting kan afwijken."
+    ],
+    "Tax residency": [
+      "Fiscale woonplaats",
+      "De fiscale woonplaats bepaalt de belastingstatus van een persoon of entiteit volgens toepasselijke wetten en verdragen. Staatsburgerschap bepaalt die niet altijd; fysieke aanwezigheid en andere banden kunnen meetellen."
+    ],
+    "Insurance premium": [
+      "Verzekeringspremie",
+      "Een premie is de prijs die voor verzekeringsdekking wordt betaald. 20 per maand kost 240 per jaar bij een vast tarief; dekking hangt af van polisvoorwaarden."
+    ],
+    "Insurance deductible": [
+      "Eigen risico",
+      "Eigen risico is het bedrag dat de verzekerde zelf draagt vóór toepasselijke vergoeding. Bij gedekte schade van 500 en eigen risico van 100 kan een eenvoudige polis 400 uitbetalen."
+    ],
+    "Coverage limit": [
+      "Dekkingslimiet",
+      "Een dekkingslimiet begrenst uitbetaling bij gespecificeerde verliezen volgens polisvoorwaarden. Gedekte schade van 1.500 bij een limiet van 1.000 kan minstens 500 onvergoed laten."
+    ],
+    "Insurance exclusion": [
+      "Verzekeringsuitsluiting",
+      "Een uitsluiting omschrijft omstandigheden of verliezen die een polis niet dekt. Een overstromingsuitsluiting kan bijvoorbeeld overstromingsschade onvergoed laten terwijl andere waterschade gedekt is."
+    ],
+    "Insurance claim": [
+      "Schadeclaim",
+      "Een claim is een verzoek om uitkering onder een verzekeringspolis na een gedekte gebeurtenis. Indiening start de beoordeling, maar garandeert geen goedkeuring."
+    ],
+    "Underwriting": [
+      "Risicobeoordeling (underwriting)",
+      "Underwriting beoordeelt risico en bepaalt of en onder welke voorwaarden dekking of financiering wordt aangeboden. Beoordeling kan tot een andere premie, limiet of afwijzing leiden."
+    ],
+    "Reinsurance": [
+      "Herverzekering",
+      "Herverzekering draagt een deel van het risico van een verzekeraar contractueel over aan een andere verzekeraar. Dit kan grote verliezen spreiden, maar voegt blootstelling aan de herverzekeraar toe."
+    ],
+    "Debit card": [
+      "Betaalpas",
+      "Een betaalpas gebruikt normaal geld van een gekoppelde rekening in plaats van een creditcardlening te creëren. Een betaling kan worden geautoriseerd voordat de rekening definitief wordt gedebiteerd."
+    ],
+    "Credit card": [
+      "Creditcard",
+      "Een creditcard maakt lenen voor betalingen binnen een afgesproken limiet mogelijk. Een aankoop van 50 kan de uitstaande schuld met 50 verhogen; rente hangt af van aflossing en contractvoorwaarden."
+    ],
+    "Payment authorization": [
+      "Betalingsautorisatie",
+      "Autorisatie controleert of een betaling kan worden geaccepteerd en kan tijdelijk geld reserveren. Dit is niet noodzakelijk de definitieve overdracht van geld aan de verkoper."
+    ],
+    "Clearing": [
+      "Clearing",
+      "Clearing berekent en reconcilieert verplichtingen vóór afwikkeling. Zijn twee deelnemers elkaar 100 en 70 verschuldigd, dan kan toegestane saldering een betalingsverplichting van 30 opleveren."
+    ],
+    "Chargeback": [
+      "Terugboeking (chargeback)",
+      "Een chargeback draait een kaartbetaling via een geschilprocedure volgens netwerkregels terug. Dit verschilt van een vrijwillige terugbetaling door de verkoper en is niet voor elk geschil gegarandeerd."
+    ],
+    "Refund": [
+      "Terugbetaling",
+      "Een terugbetaling vergoedt geheel of gedeeltelijk een eerdere betaling. Een terugbetaling van 20 op een aankoop van 50 laat een netto betaling van 30 over, zonder andere kosten."
+    ],
+    "IBAN": [
+      "IBAN",
+      "IBAN is een gestandaardiseerde rekeningidentificatie in deelnemende banksystemen. Het identificeert een rekening, niet het wachtwoord; controleer ontvangersgegevens vóór overboekingen."
+    ],
+    "SWIFT": [
+      "SWIFT",
+      "SWIFT biedt gestandaardiseerd beveiligd berichtenverkeer tussen financiële instellingen. Berichten bevatten betalingsinstructies; de werkelijke overdracht wordt via relevante rekeningen of systemen afgewikkeld."
+    ],
+    "SEPA": [
+      "SEPA",
+      "SEPA harmoniseert bepaalde eurobetalingen tussen deelnemende landen en instellingen. Niet elke internationale overboeking is een SEPA-overboeking; toelaatbaarheid hangt af van het stelsel."
+    ],
+    "Remittance": [
+      "Geldovermaking",
+      "Een geldovermaking betekent doorgaans geld sturen aan een andere persoon, vaak in het buitenland. 100 sturen met kosten van 3 kan de afzender 103 kosten, afhankelijk van de kostentoerekening."
+    ],
+    "Payment gateway": [
+      "Betalingsgateway",
+      "Een betalingsgateway routeert betalingsinformatie tussen een verkoper en betaaldiensten. Zij helpt transactieverzoeken indienen, maar is niet noodzakelijk de instelling die geld bewaart."
+    ],
+    "Acquiring": [
+      "Kaartacceptatie (acquiring)",
+      "Acquiring omvat de dienstverlening aan verkopers voor acceptatie en verwerking van kaartbetalingen. Een winkel kan na afwikkeling verkoopopbrengsten min contractuele kosten ontvangen."
+    ],
+    "Escrow": [
+      "Escrow",
+      "Escrow houdt geld of activa vast totdat overeengekomen vrijgavevoorwaarden zijn vervuld. Een tussenpersoon kan bijvoorbeeld na gedocumenteerde levering betalen; voorwaarden en risico's verschillen."
+    ],
+    "Payment reconciliation": [
+      "Betalingsreconciliatie",
+      "Reconciliatie vergelijkt betalingsgegevens met afschriften en facturen. Tonen de gegevens 100 maar boekt de bank 97 bij, dan kan het verschil een vergoeding of een fout zijn die onderzoek vereist."
+    ],
+    "Fixed expenses": [
+      "Vaste uitgaven",
+      "Vaste uitgaven blijven relatief stabiel over een gekozen periode of activiteitsbereik. Maandhuur van 400 kan vast zijn terwijl voedingsuitgaven veranderen."
+    ],
+    "Variable expenses": [
+      "Variabele uitgaven",
+      "Variabele uitgaven veranderen met activiteit of consumptie. Bij 2 per rit kost vervoer voor tien ritten 20 en voor twintig ritten 40."
+    ],
+    "Disposable income": [
+      "Beschikbaar inkomen",
+      "Beschikbaar inkomen resteert na toepasselijke directe belastingen en vergelijkbare inhoudingen volgens de gebruikte definitie. Inkomen van 1.000 min 150 geeft 850 om uit te geven of te sparen."
     ]
   }
 }
