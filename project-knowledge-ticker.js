@@ -35,7 +35,10 @@
   "Gold",
   "Silver",
   "Platinum",
-  "Palladium"
+  "Palladium",
+  "Crude oil · latest reported spot prices",
+  "USD/barrel",
+  "Natural gas"
  ],
  "ru": [
   "Пауза",
@@ -68,7 +71,10 @@
   "Золото",
   "Серебро",
   "Платина",
-  "Палладий"
+  "Палладий",
+  "Нефть · последние опубликованные спотовые цены",
+  "USD/баррель",
+  "Природный газ"
  ],
  "uk": [
   "Пауза",
@@ -101,7 +107,10 @@
   "Золото",
   "Срібло",
   "Платина",
-  "Паладій"
+  "Паладій",
+  "Нафта · останні опубліковані спотові ціни",
+  "USD/барель",
+  "Природний газ"
  ],
  "pl": [
   "Wstrzymaj",
@@ -134,7 +143,10 @@
   "Złoto",
   "Srebro",
   "Platyna",
-  "Pallad"
+  "Pallad",
+  "Ropa naftowa · ostatnie opublikowane ceny spot",
+  "USD/baryłka",
+  "Gaz ziemny"
  ],
  "ro": [
   "Pauză",
@@ -167,7 +179,10 @@
   "Aur",
   "Argint",
   "Platină",
-  "Paladiu"
+  "Paladiu",
+  "Țiței · ultimele prețuri spot publicate",
+  "USD/baril",
+  "Gaze naturale"
  ],
  "de": [
   "Anhalten",
@@ -200,7 +215,10 @@
   "Gold",
   "Silber",
   "Platin",
-  "Palladium"
+  "Palladium",
+  "Rohöl · zuletzt veröffentlichte Spotpreise",
+  "USD/Barrel",
+  "Erdgas"
  ],
  "fr": [
   "Pause",
@@ -233,7 +251,10 @@
   "Or",
   "Argent",
   "Platine",
-  "Palladium"
+  "Palladium",
+  "Pétrole brut · derniers prix au comptant publiés",
+  "USD/baril",
+  "Gaz naturel"
  ],
  "es": [
   "Pausar",
@@ -266,7 +287,10 @@
   "Oro",
   "Plata",
   "Platino",
-  "Paladio"
+  "Paladio",
+  "Petróleo crudo · últimos precios al contado publicados",
+  "USD/barril",
+  "Gas natural"
  ],
  "it": [
   "Pausa",
@@ -299,7 +323,10 @@
   "Oro",
   "Argento",
   "Platino",
-  "Palladio"
+  "Palladio",
+  "Petrolio greggio · ultimi prezzi spot pubblicati",
+  "USD/barile",
+  "Gas naturale"
  ],
  "pt": [
   "Pausar",
@@ -332,7 +359,10 @@
   "Ouro",
   "Prata",
   "Platina",
-  "Paládio"
+  "Paládio",
+  "Petróleo bruto · últimos preços à vista publicados",
+  "USD/barril",
+  "Gás natural"
  ],
  "tr": [
   "Duraklat",
@@ -365,7 +395,10 @@
   "Altın",
   "Gümüş",
   "Platin",
-  "Paladyum"
+  "Paladyum",
+  "Ham petrol · son yayımlanan spot fiyatlar",
+  "USD/varil",
+  "Doğal gaz"
  ],
  "el": [
   "Παύση",
@@ -398,7 +431,10 @@
   "Χρυσός",
   "Άργυρος",
   "Πλατίνα",
-  "Παλλάδιο"
+  "Παλλάδιο",
+  "Αργό πετρέλαιο · τελευταίες δημοσιευμένες τιμές spot",
+  "USD/βαρέλι",
+  "Φυσικό αέριο"
  ],
  "ar": [
   "إيقاف مؤقت",
@@ -431,7 +467,10 @@
   "الذهب",
   "الفضة",
   "البلاتين",
-  "البلاديوم"
+  "البلاديوم",
+  "النفط الخام · أحدث الأسعار الفورية المنشورة",
+  "USD/برميل",
+  "الغاز الطبيعي"
  ],
  "he": [
   "השהיה",
@@ -464,7 +503,10 @@
   "זהב",
   "כסף",
   "פלטינה",
-  "פלדיום"
+  "פלדיום",
+  "נפט גולמי · מחירי ספוט אחרונים שפורסמו",
+  "USD/חבית",
+  "גז טבעי"
  ],
  "ka": [
   "შეჩერება",
@@ -497,7 +539,10 @@
   "ოქრო",
   "ვერცხლი",
   "პლატინა",
-  "პალადიუმი"
+  "პალადიუმი",
+  "ნედლი ნავთობი · ბოლო გამოქვეყნებული სპოტ ფასები",
+  "USD/ბარელი",
+  "ბუნებრივი აირი"
  ],
  "hy": [
   "Դադար",
@@ -530,7 +575,10 @@
   "Ոսկի",
   "Արծաթ",
   "Պլատին",
-  "Պալադիում"
+  "Պալադիում",
+  "Հում նավթ · վերջին հրապարակված սփոթ գները",
+  "USD/բարել",
+  "Բնական գազ"
  ],
  "az": [
   "Fasilə",
@@ -563,7 +611,10 @@
   "Qızıl",
   "Gümüş",
   "Platin",
-  "Palladium"
+  "Palladium",
+  "Xam neft · son dərc edilmiş spot qiymətlər",
+  "USD/barel",
+  "Təbii qaz"
  ],
  "kk": [
   "Кідірту",
@@ -596,7 +647,10 @@
   "Алтын",
   "Күміс",
   "Платина",
-  "Палладий"
+  "Палладий",
+  "Шикі мұнай · соңғы жарияланған спот бағалар",
+  "USD/баррель",
+  "Табиғи газ"
  ],
  "nl": [
   "Pauzeren",
@@ -629,7 +683,10 @@
   "Goud",
   "Zilver",
   "Platina",
-  "Palladium"
+  "Palladium",
+  "Ruwe olie · laatst gepubliceerde spotprijzen",
+  "USD/vat",
+  "Aardgas"
  ],
  "sv": [
   "Pausa",
@@ -662,7 +719,10 @@
   "Guld",
   "Silver",
   "Platina",
-  "Palladium"
+  "Palladium",
+  "Råolja · senast publicerade spotpriser",
+  "USD/fat",
+  "Naturgas"
  ],
  "nb": [
   "Pause",
@@ -695,7 +755,10 @@
   "Gull",
   "Sølv",
   "Platina",
-  "Palladium"
+  "Palladium",
+  "Råolje · sist publiserte spotpriser",
+  "USD/fat",
+  "Naturgass"
  ],
  "da": [
   "Pause",
@@ -728,7 +791,10 @@
   "Guld",
   "Sølv",
   "Platin",
-  "Palladium"
+  "Palladium",
+  "Råolie · senest offentliggjorte spotpriser",
+  "USD/tønde",
+  "Naturgas"
  ],
  "fi": [
   "Tauko",
@@ -761,7 +827,10 @@
   "Kulta",
   "Hopea",
   "Platina",
-  "Palladium"
+  "Palladium",
+  "Raakaöljy · viimeisimmät julkaistut spot-hinnat",
+  "USD/tynnyri",
+  "Maakaasu"
  ],
  "et": [
   "Paus",
@@ -794,7 +863,10 @@
   "Kuld",
   "Hõbe",
   "Plaatina",
-  "Pallaadium"
+  "Pallaadium",
+  "Toornafta · viimati avaldatud hetkehinnad",
+  "USD/barrel",
+  "Maagaas"
  ],
  "lv": [
   "Pauze",
@@ -827,7 +899,10 @@
   "Zelts",
   "Sudrabs",
   "Platīns",
-  "Pallādijs"
+  "Pallādijs",
+  "Jēlnafta · pēdējās publicētās tūlītējo darījumu cenas",
+  "USD/barels",
+  "Dabasgāze"
  ],
  "lt": [
   "Pristabdyti",
@@ -860,7 +935,10 @@
   "Auksas",
   "Sidabras",
   "Platina",
-  "Paladis"
+  "Paladis",
+  "Žalia nafta · naujausios paskelbtos neatidėliotinų sandorių kainos",
+  "USD/barelis",
+  "Gamtinės dujos"
  ],
  "cs": [
   "Pozastavit",
@@ -893,7 +971,10 @@
   "Zlato",
   "Stříbro",
   "Platina",
-  "Palladium"
+  "Palladium",
+  "Ropa · poslední zveřejněné spotové ceny",
+  "USD/barel",
+  "Zemní plyn"
  ],
  "sk": [
   "Pozastaviť",
@@ -926,7 +1007,10 @@
   "Zlato",
   "Striebro",
   "Platina",
-  "Paládium"
+  "Paládium",
+  "Ropa · posledné zverejnené spotové ceny",
+  "USD/barel",
+  "Zemný plyn"
  ],
  "hu": [
   "Szünet",
@@ -959,7 +1043,10 @@
   "Arany",
   "Ezüst",
   "Platina",
-  "Palládium"
+  "Palládium",
+  "Nyersolaj · legutóbb közzétett azonnali árak",
+  "USD/hordó",
+  "Földgáz"
  ],
  "bg": [
   "Пауза",
@@ -992,7 +1079,10 @@
   "Злато",
   "Сребро",
   "Платина",
-  "Паладий"
+  "Паладий",
+  "Суров петрол · последни публикувани спот цени",
+  "USD/барел",
+  "Природен газ"
  ],
  "hr": [
   "Pauza",
@@ -1025,7 +1115,10 @@
   "Zlato",
   "Srebro",
   "Platina",
-  "Paladij"
+  "Paladij",
+  "Sirova nafta · posljednje objavljene spot cijene",
+  "USD/barel",
+  "Prirodni plin"
  ],
  "sr": [
   "Пауза",
@@ -1058,7 +1151,10 @@
   "Злато",
   "Сребро",
   "Платина",
-  "Паладијум"
+  "Паладијум",
+  "Сирова нафта · последње објављене спот цене",
+  "USD/барел",
+  "Природни гас"
  ],
  "sl": [
   "Premor",
@@ -1091,7 +1187,10 @@
   "Zlato",
   "Srebro",
   "Platina",
-  "Paladij"
+  "Paladij",
+  "Surova nafta · zadnje objavljene promptne cene",
+  "USD/sod",
+  "Zemeljski plin"
  ],
  "zh": [
   "暂停",
@@ -1124,7 +1223,10 @@
   "黄金",
   "白银",
   "铂金",
-  "钯金"
+  "钯金",
+  "原油 · 最新公布的现货价格",
+  "美元/桶",
+  "天然气"
  ],
  "ja": [
   "一時停止",
@@ -1157,7 +1259,10 @@
   "金",
   "銀",
   "プラチナ",
-  "パラジウム"
+  "パラジウム",
+  "原油 · 最新公表スポット価格",
+  "米ドル/バレル",
+  "天然ガス"
  ],
  "ko": [
   "일시 정지",
@@ -1190,7 +1295,10 @@
   "금",
   "은",
   "백금",
-  "팔라듐"
+  "팔라듐",
+  "원유 · 최근 발표된 현물 가격",
+  "USD/배럴",
+  "천연가스"
  ],
  "hi": [
   "रोकें",
@@ -1223,7 +1331,10 @@
   "सोना",
   "चाँदी",
   "प्लैटिनम",
-  "पैलेडियम"
+  "पैलेडियम",
+  "कच्चा तेल · नवीनतम प्रकाशित हाज़िर भाव",
+  "USD/बैरल",
+  "प्राकृतिक गैस"
  ],
  "id": [
   "Jeda",
@@ -1256,7 +1367,10 @@
   "Emas",
   "Perak",
   "Platina",
-  "Paladium"
+  "Paladium",
+  "Minyak mentah · harga spot terbaru yang dipublikasikan",
+  "USD/barel",
+  "Gas alam"
  ],
  "vi": [
   "Tạm dừng",
@@ -1289,7 +1403,10 @@
   "Vàng",
   "Bạc",
   "Bạch kim",
-  "Palladium"
+  "Palladium",
+  "Dầu thô · giá giao ngay mới nhất đã công bố",
+  "USD/thùng",
+  "Khí tự nhiên"
  ],
  "th": [
   "หยุดชั่วคราว",
@@ -1322,7 +1439,10 @@
   "ทองคำ",
   "เงิน",
   "แพลทินัม",
-  "แพลเลเดียม"
+  "แพลเลเดียม",
+  "น้ำมันดิบ · ราคาตลาดจรล่าสุดที่เผยแพร่",
+  "USD/บาร์เรล",
+  "ก๊าซธรรมชาติ"
  ],
  "no": [
   "Pause",
@@ -1355,7 +1475,10 @@
   "Gull",
   "Sølv",
   "Platina",
-  "Palladium"
+  "Palladium",
+  "Råolje · sist publiserte spotpriser",
+  "USD/fat",
+  "Naturgass"
  ],
  "fa": [
   "مکث",
@@ -1388,7 +1511,10 @@
   "طلا",
   "نقره",
   "پلاتین",
-  "پالادیوم"
+  "پالادیوم",
+  "نفت خام · آخرین قیمت‌های نقدی منتشرشده",
+  "USD/بشکه",
+  "گاز طبیعی"
  ],
  "bn": [
   "বিরতি",
@@ -1421,7 +1547,10 @@
   "সোনা",
   "রূপা",
   "প্ল্যাটিনাম",
-  "প্যালাডিয়াম"
+  "প্যালাডিয়াম",
+  "অপরিশোধিত তেল · সর্বশেষ প্রকাশিত স্পট মূল্য",
+  "USD/ব্যারেল",
+  "প্রাকৃতিক গ্যাস"
  ],
  "ur": [
   "وقفہ",
@@ -1454,7 +1583,10 @@
   "سونا",
   "چاندی",
   "پلاٹینم",
-  "پیلیڈیم"
+  "پیلیڈیم",
+  "خام تیل · تازہ ترین شائع شدہ اسپاٹ قیمتیں",
+  "USD/بیرل",
+  "قدرتی گیس"
  ],
  "fil": [
   "I-pause",
@@ -1487,7 +1619,10 @@
   "Ginto",
   "Pilak",
   "Platinum",
-  "Palladium"
+  "Palladium",
+  "Krusong langis · pinakahuling inilathalang presyong spot",
+  "USD/bariles",
+  "Likas na gas"
  ],
  "sw": [
   "Sitisha",
@@ -1520,15 +1655,18 @@
   "Dhahabu",
   "Fedha",
   "Platinamu",
-  "Paladiamu"
+  "Paladiamu",
+  "Mafuta ghafi · bei za hivi karibuni zilizochapishwa za soko la papo hapo",
+  "USD/pipa",
+  "Gesi asilia"
  ]
 };
-  let metalsScriptURL='';try{const own=new URL(d.currentScript?.src||'',location.href);if(own.pathname.endsWith('/project-knowledge-ticker.js'))metalsScriptURL=new URL('knowledge-metals.js?v=9f17bae',own).href;}catch{}
+  let metalsScriptURL='',energyScriptURL='';try{const own=new URL(d.currentScript?.src||'',location.href);if(own.pathname.endsWith('/project-knowledge-ticker.js')){metalsScriptURL=new URL('knowledge-metals.js?v=9f17bae',own).href;energyScriptURL=new URL('knowledge-energy.js?v=7979134',own).href;}}catch{}
   const official=["en","uk","ru","ka","ar","hy","pl","ro","de","fr","es","it","pt","nl","sv","no","da","fi","cs","sk","hu","bg","el","tr","he","fa","az","kk","zh","ja","ko","hi","bn","ur","id","vi","th","fil","sw","sr"];
   const aliases={ua:'uk',nb:'no',tl:'fil'};
   const language=()=>{let raw=String(w.SLGlobalLanguage?.get?.()||w.SunlightLanguage?.get?.()||d.documentElement.lang||navigator.language||'en').toLowerCase().split('-')[0];return aliases[raw]||raw;};const locale=()=>words[language()]||words.en;
   const facts=[...Array.from({length:12},(_,i)=>i+3),22,23]; // 15=date, 16=weather, 17=unread, 18=FX; 22–23 are astrophysics.
-  const baseCategories={3:'wisdom',4:'finance',5:'language',6:'driving',7:'animals',8:'health',9:'culinary',10:'math',11:'wisdom',12:'astronomy',13:'etiquette',14:'crypto',15:'date',16:'weather',17:'notice',18:'finance',22:'astronomy',23:'astronomy',24:'crypto',25:'metals'};
+  const baseCategories={3:'wisdom',4:'finance',5:'language',6:'driving',7:'animals',8:'health',9:'culinary',10:'math',11:'wisdom',12:'astronomy',13:'etiquette',14:'crypto',15:'date',16:'weather',17:'notice',18:'finance',22:'astronomy',23:'astronomy',24:'crypto',25:'metals',31:'energy'};
   const extraRows=()=>{const pool=w.SLKnowledgeExtraFacts,l=language(),rows=pool?.[l]||(l==='no'?pool?.nb:null);return Array.isArray(rows)?rows:[];};
   const extraAt=id=>{if(typeof id!=='string'||!id.startsWith('extra:'))return null;const i=Number(id.slice(6));if(!Number.isInteger(i)||i<0||i>2000)return null;const row=extraRows()[i];return row&&typeof row.text==='string'&&row.text.trim()?row:null;};
   function allFacts(){
@@ -1540,7 +1678,7 @@
     return facts.filter(id=>!duplicates.has(id)).concat(rows.slice(0,2001).flatMap((row,i)=>row&&typeof row.text==='string'&&row.text.trim()?['extra:'+i]:[]));
   }
   function category(id){const c=String(extraAt(id)?.category||baseCategories[id]||'general').toLowerCase();return ({astrophysics:'astronomy',space:'astronomy',mathematics:'math',cars:'driving',automotive:'driving',nutrition:'health',inspiration:'wisdom',motivation:'wisdom',currency:'finance',fx:'finance',blockchain:'crypto'})[c]||c;}
-  let host=null,root=null,track=null,viewport=null,active=false,manual=false,inView=false,bag=[],queue=[],lastPicked=null,lastWeatherAttempt=0,lastFxAttempt=0,lastCryptoAttempt=0,lastMetalsAttempt=0,lastMetalsScriptAttempt=0,metalsScriptPending=false,weatherStatus='idle',fxStatus='idle',cryptoStatus='idle',metalsStatus='idle',lastUnreadCycle=0,lastCryptoCycle=0,lastMetalsCycle=0,cycle=0,backupTimer=0,animationId=0;
+  let host=null,root=null,track=null,viewport=null,active=false,manual=false,inView=false,bag=[],queue=[],lastPicked=null,lastWeatherAttempt=0,lastFxAttempt=0,lastCryptoAttempt=0,lastMetalsAttempt=0,lastMetalsScriptAttempt=0,lastEnergyAttempt=0,lastEnergyScriptAttempt=0,metalsScriptPending=false,energyScriptPending=false,weatherStatus='idle',fxStatus='idle',cryptoStatus='idle',metalsStatus='idle',energyStatus='idle',lastUnreadCycle=0,lastCryptoCycle=0,lastMetalsCycle=0,lastEnergyCycle=0,cycle=0,backupTimer=0,animationId=0;
   const motion=w.matchMedia?.('(prefers-reduced-motion: reduce)')||{matches:false};
   const random=arr=>arr[Math.floor(Math.random()*arr.length)];
   const noticeVisible=e=>!!(e&&!e.hidden&&!e.inert&&!e.disabled&&!e.closest?.('[hidden],[inert]')&&(!e.getClientRects||e.getClientRects().length));
@@ -1569,8 +1707,21 @@
   function crypto(){try{const v=w.slKnowledgeCryptoSnapshot?.(),updatedAt=v?.updatedAt,checkedAt=v?.checkedAt;if(!v||!Array.isArray(v.coins)||!Number.isFinite(updatedAt)||!Number.isFinite(checkedAt)||updatedAt<=0||checkedAt<=0||updatedAt>Date.now()+60000||checkedAt>Date.now()+60000||Date.now()-checkedAt>86400000)return null;const coins=coinOrder.flatMap(symbol=>{const c=v.coins.find(row=>row?.symbol===symbol);return c&&Number.isFinite(c.price)&&c.price>0&&Number.isFinite(c.change24h)?[{symbol,price:c.price,change24h:c.change24h}]:[]});return coins.length?{coins,at:updatedAt,stale:!!v.stale||Date.now()-updatedAt>900000||Date.now()-checkedAt>300000,source:v.source==='CoinLore'?'CoinLore':''}:null;}catch{return null;}}
   const metalOrder=['XAU','XAG','XPT','XPD'];
   function metals(){try{const v=w.slKnowledgeMetalsSnapshot?.();if(!v||!Array.isArray(v.quotes)||!Number.isFinite(v.checkedAt)||v.checkedAt<=0||v.checkedAt>Date.now()+60000||Date.now()-v.checkedAt>7*86400000)return null;const quotes=metalOrder.flatMap(symbol=>{const q=v.quotes.find(row=>row?.symbol===symbol);return q&&Number.isFinite(q.price)&&q.price>0&&Number.isFinite(q.updatedAt)&&q.updatedAt>0&&q.updatedAt<=Date.now()+60000&&Date.now()-q.updatedAt<7*86400000?[{symbol,price:q.price,at:q.updatedAt,stale:!!q.stale||Date.now()-q.updatedAt>3600000||Date.now()-v.checkedAt>3600000}]:[]});return quotes.length?{quotes,source:v.source==='Gold API'?'Gold API':''}:null;}catch{return null;}}
+  const oilOrder=['Brent','WTI'];
+  const gasOrder=[{symbol:'Henry Hub',unit:'USD/MMBtu',source:'EIA/FRED'},{symbol:'EU LNG',unit:'EUR/MWh',source:'ACER'}];
+  function observationDate(raw){if(typeof raw!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(raw))return null;const at=Date.parse(raw+'T00:00:00Z');return Number.isFinite(at)&&new Date(at).toISOString().slice(0,10)===raw&&at<=Date.now()?{date:raw,at}:null;}
+  function energy(){
+    try{
+      const v=w.slKnowledgeEnergySnapshot?.();
+      if(!v||v.source!=='EIA'||!Number.isFinite(v.checkedAt)||v.checkedAt<=0||v.checkedAt>Date.now()+60000)return null;
+      const oilRows=Array.isArray(v.quotes)?v.quotes:[],gasRows=Array.isArray(v.gas)?v.gas:[];
+      const quotes=oilOrder.flatMap(symbol=>{const q=oilRows.find(row=>row?.symbol===symbol),date=observationDate(q?.date);return q&&date&&Number.isFinite(q.price)&&q.price>0?[{symbol,price:q.price,...date}]:[]});
+      const gas=gasOrder.flatMap(row=>{const g=gasRows.find(q=>q?.symbol===row.symbol&&q?.unit===row.unit&&q?.source===row.source),date=observationDate(g?.date);return g&&date&&Number.isFinite(g.price)&&g.price>=0?[{...row,price:g.price,...date,stale:!!g.stale||Date.now()-date.at>7*86400000||Date.now()-v.checkedAt>2*86400000}]:[];});
+      return quotes.length||gas.length?{quotes,gas,source:'EIA',checkedAt:v.checkedAt,stale:!!v.stale||Date.now()-v.checkedAt>2*86400000||quotes.some(q=>Date.now()-q.at>5*86400000)}:null;
+    }catch{return null;}
+  }
   function providerDone(kind){
-    if(kind===16)weatherStatus=weather()?'ready':'unavailable';else if(kind===18)fxStatus=fx()?'ready':'unavailable';else if(kind===24)cryptoStatus=crypto()?'ready':'unavailable';else if(kind===25)metalsStatus=metals()?'ready':'unavailable';
+    if(kind===16)weatherStatus=weather()?'ready':'unavailable';else if(kind===18)fxStatus=fx()?'ready':'unavailable';else if(kind===24)cryptoStatus=crypto()?'ready':'unavailable';else if(kind===25)metalsStatus=metals()?'ready':'unavailable';else if(kind===31)energyStatus=energy()?'ready':'unavailable';
     // No mutation while a strip is translating; the next exact item boundary updates it.
     if(host?.isConnected&&!active&&inView&&!d.hidden)sync();
   }
@@ -1600,7 +1751,18 @@
     const v=metals();if(v&&v.quotes.length===metalOrder.length&&!v.quotes.some(q=>q.stale)||metalsStatus==='loading'||Date.now()-lastMetalsAttempt<300000)return;
     lastMetalsAttempt=Date.now();metalsStatus='loading';try{Promise.resolve(w.slKnowledgeMetalsRefresh()).then(()=>providerDone(25),()=>providerDone(25));}catch{Promise.resolve().then(()=>providerDone(25));}
   }
-  function pending(t,kind){return t[(kind===16?weatherStatus:kind===18?fxStatus:kind===24?cryptoStatus:metalsStatus)==='loading'?19:20];}
+  function requestEnergy(){
+    if(!inView||d.hidden)return;
+    if(typeof w.slKnowledgeEnergyRefresh!=='function'){
+      if(!energyScriptURL||energyScriptPending||Date.now()-lastEnergyScriptAttempt<300000||!d.head)return;
+      energyScriptPending=true;lastEnergyScriptAttempt=Date.now();energyStatus='loading';const script=d.createElement('script');script.async=true;script.src=energyScriptURL;
+      script.onload=()=>{energyScriptPending=false;energyStatus='idle';if(typeof w.slKnowledgeEnergyRefresh==='function'&&inView&&!d.hidden&&queue.some(item=>item.kind===31))requestEnergy();else providerDone(31);};
+      script.onerror=()=>{energyScriptPending=false;providerDone(31);};d.head.append(script);return;
+    }
+    const v=energy();if(v&&v.quotes.length===oilOrder.length&&v.gas.length===gasOrder.length&&!v.gas.some(q=>q.stale)&&!v.stale&&Date.now()-v.checkedAt<3600000||energyStatus==='loading'||Date.now()-lastEnergyAttempt<300000)return;
+    lastEnergyAttempt=Date.now();energyStatus='loading';try{Promise.resolve(w.slKnowledgeEnergyRefresh()).then(()=>providerDone(31),()=>providerDone(31));}catch{Promise.resolve().then(()=>providerDone(31));}
+  }
+  function pending(t,kind){return t[(kind===16?weatherStatus:kind===18?fxStatus:kind===24?cryptoStatus:kind===25?metalsStatus:energyStatus)==='loading'?19:20];}
   function shuffle(items){
     const result=items.slice();for(let i=result.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[result[i],result[j]]=[result[j],result[i]];}
     return result;
@@ -1608,6 +1770,7 @@
 
   function choose(initial=false){
     cycle++;
+    if(!initial&&cycle-lastEnergyCycle>=18&&lastPicked!==31&&category(lastPicked)!=='energy'){lastEnergyCycle=cycle;lastPicked=31;requestEnergy();return 31;}
     if(!initial&&cycle-lastMetalsCycle>=15&&lastPicked!==25&&category(lastPicked)!=='metals'){lastMetalsCycle=cycle;lastPicked=25;requestMetals();return 25;}
     if(!initial&&cycle-lastCryptoCycle>=12&&lastPicked!==24&&category(lastPicked)!=='crypto'){lastCryptoCycle=cycle;lastPicked=24;requestCrypto();return 24;}
     if(!initial&&unread()&&cycle-lastUnreadCycle>=5&&lastPicked!==17){lastUnreadCycle=cycle;lastPicked=17;return 17;}
@@ -1618,7 +1781,7 @@
     if(initial){const available=allFacts(),eligible=bag.filter(k=>available.includes(k)&&k!==lastPicked&&category(k)!==category(lastPicked));let n=random(eligible.length?eligible:available.filter(k=>k!==lastPicked&&category(k)!==category(lastPicked)));if(n===undefined)n=random(available.filter(k=>k!==lastPicked));const i=bag.indexOf(n);if(i>=0)bag.splice(i,1);lastPicked=n;return n;}
     let pick=bag.findIndex(k=>k!==lastPicked&&category(k)!==category(lastPicked));if(pick<0)pick=bag.findIndex(k=>k!==lastPicked);if(pick<0)pick=0;
     let next=bag.splice(pick,1)[0];
-    if(next===16&&!weather())requestWeather();if(next===18)requestFx();if(next===24)requestCrypto();if(next===25)requestMetals();
+    if(next===16&&!weather())requestWeather();if(next===18)requestFx();if(next===24)requestCrypto();if(next===25)requestMetals();if(next===31)requestEnergy();
     lastPicked=next;return next;
   }
   function dateText(t){
@@ -1666,6 +1829,12 @@
       const display=metalOrder.map((symbol,i)=>{const q=v.quotes.find(row=>row.symbol===symbol),name=t[27+i]+' ('+symbol+')';if(!q)return name+' '+pending(t,25);return name+' '+fmt.format(q.price)+' · '+formatDate.format(new Date(q.at))+(q.stale?' · '+t[21]:'');}).join(' | ');
       node.textContent='🪙 '+t[25]+' · '+t[26]+': '+display+(v.source?' · '+v.source:'');if(v.source)node.title=v.source;return;
     }
+    if(item.kind===31){
+      const v=energy();if(!v){node.textContent='🛢️ '+t[31]+' · '+t[32]+': '+pending(t,31)+' | '+t[33]+': '+gasOrder.map(row=>row.symbol+' · '+row.unit+' '+pending(t,31)).join(' | ');return;}
+      let fmt,formatDate;try{fmt=new Intl.NumberFormat(language(),{minimumFractionDigits:2,maximumFractionDigits:2});formatDate=new Intl.DateTimeFormat(language(),{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'});}catch{fmt=new Intl.NumberFormat('en',{minimumFractionDigits:2,maximumFractionDigits:2});formatDate=new Intl.DateTimeFormat('en',{dateStyle:'medium',timeZone:'UTC'});}
+      const display=oilOrder.map(symbol=>{const q=v.quotes.find(row=>row.symbol===symbol);return q?symbol+' '+fmt.format(q.price)+' · '+formatDate.format(new Date(q.at)):symbol+' '+pending(t,31);}).join(' | ');
+      const gas=gasOrder.map(row=>{const q=v.gas.find(x=>x.symbol===row.symbol);if(!q)return row.symbol+' · '+row.unit+' '+pending(t,31);let val;try{val=new Intl.NumberFormat(language(),{minimumFractionDigits:row.unit==='EUR/MWh'?3:2,maximumFractionDigits:row.unit==='EUR/MWh'?3:2}).format(q.price);}catch{val=String(q.price);}return row.symbol+' '+val+' '+row.unit+' · '+formatDate.format(new Date(q.at))+(q.stale?' · '+t[21]:'')+' · '+row.source;}).join(' | ');node.textContent='🛢️ '+t[31]+' · '+t[32]+': '+display+(v.stale?' · '+t[21]:'')+' · EIA | '+t[33]+': '+gas;node.title='EIA · EIA/FRED · ACER';return;
+    }
     if(typeof item.kind==='string'){const row=extraAt(item.kind);if(row){node.textContent=row.text;return;}item.kind=choose(true);return updateItem(item);}
     node.textContent=t[item.kind]||words.en[item.kind];
   }
@@ -1703,8 +1872,8 @@
   }
   function run(){
     stop();if(!host?.isConnected)return;
-    if(inView&&!d.hidden){if(queue.some(item=>item.kind===16))requestWeather();if(queue.some(item=>item.kind===18))requestFx();if(queue.some(item=>item.kind===24))requestCrypto();if(queue.some(item=>item.kind===25))requestMetals();}
-    queue.filter(item=>[15,16,17,18,24,25].includes(item.kind)).forEach(updateItem);
+    if(inView&&!d.hidden){if(queue.some(item=>item.kind===16))requestWeather();if(queue.some(item=>item.kind===18))requestFx();if(queue.some(item=>item.kind===24))requestCrypto();if(queue.some(item=>item.kind===25))requestMetals();if(queue.some(item=>item.kind===31))requestEnergy();}
+    queue.filter(item=>[15,16,17,18,24,25,31].includes(item.kind)).forEach(updateItem);
     if(blocked())return;
     fill();
     const distance=itemWidth(queue[0]);
@@ -1764,8 +1933,8 @@
     // The document's bottom, not a narrow centered card or footer. Use clientWidth
     // (excludes classic scrollbars) and measured offset for a safe viewport breakout.
     d.body.append(host);fitWidth();
-    // Exact first four, followed by reference metals, then a shuffled learning pool.
-    bag=shuffle(allFacts());addItem(15);addItem(16);addItem(18);addItem(24);addItem(25);lastPicked=25;
+    // Exact first four, followed by reference metals and dated oil prices, then a shuffled learning pool.
+    bag=shuffle(allFacts());addItem(15);addItem(16);addItem(18);addItem(24);addItem(25);addItem(31);lastPicked=31;
     fill();sync();
     track.addEventListener('animationend',e=>{if(e.target===track&&e.animationName==='slNewsFlow')advance(animationId);});
     // No pointer- or focus-driven pauses. The stream keeps moving while a
@@ -1805,6 +1974,6 @@
     w.addEventListener('storage',e=>{if(e.key==='sl-global-interface-language-v1')syncLanguage();});
     w.addEventListener('pagehide',()=>stop());w.addEventListener('pageshow',()=>{fitWidth();checkVisible();if(inView&&!active)run();});
   }
-  w.SLKnowledgeTicker={version:6,locales:official.length,mount};
+  w.SLKnowledgeTicker={version:7,locales:official.length,mount};
   if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',mount,{once:true});else mount();
 })();
