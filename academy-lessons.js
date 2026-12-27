@@ -65,9 +65,12 @@ async function financeLessonSnapshot(language){
   return Object.freeze({id:r[1],group:r[0],title:full?.[0]||r[1+i],explanation:full?.[1]||r[4+i],translated,locale:translated?lang:'en'});
  }));
 }
+function financeFirstIncompleteModule(){return financeCourseOrder.find(id=>(financeModuleRows.get(id)||[]).some(r=>!financeDone.has(r[1])))||'';}
+function financeModuleAllowed(id){return !id||id===financeFirstIncompleteModule()||Boolean(financeModuleRows.has(id)&&financeModuleRows.get(id).every(r=>financeDone.has(r[1])));}
 function financeNextTerm(){
- if(financeLast&&!financeDone.has(financeLast))return financeLast;
- return financeCourseRows.find(r=>!financeDone.has(r[1]))?.[1]||null;
+ const id=financeFirstIncompleteModule();if(!id)return null;
+ if(financeLast&&financeGroupOf(financeLast)===id&&!financeDone.has(financeLast))return financeLast;
+ return (financeModuleRows.get(id)||[]).find(r=>!financeDone.has(r[1]))?.[1]||null;
 }
 function financeGroupOf(term){return financeCourseRows.find(r=>r[1]===term)?.[0]||'';}
 window.SunFinanceCourse=Object.freeze({getProgress:financeProgressSnapshot,getModules:lang=>Object.freeze(financeModuleSnapshot(lang)),getLessons:financeLessonSnapshot});
@@ -93,10 +96,11 @@ function updateFinanceMarks(){
  for(const b of document.querySelectorAll('[data-sl-finance-module]')){
   const m=modules.get(b.dataset.slFinanceModule);if(!m)continue;
   b.dataset.complete=String(m.completed);b.setAttribute('aria-label',m.number+'. '+m.title+' · '+m.done+' / '+m.total+' '+cp[1]+(m.completed?' · '+w.done:''));
-  const count=b.querySelector('[data-sl-finance-module-count]'),fill=b.querySelector('[data-sl-finance-module-fill]'),badge=b.querySelector('[data-sl-finance-module-check]');
-  if(count)count.textContent=m.done+' / '+m.total+' '+cp[1];
+  const count=b.querySelector('[data-sl-finance-module-count]'),fill=b.querySelector('[data-sl-finance-module-fill]'),badge=b.querySelector('[data-sl-finance-module-check]'),locked=!financeModuleAllowed(m.id);
+  b.disabled=locked;b.dataset.locked=String(locked);if(locked)b.setAttribute('aria-label',m.number+'. '+m.title+' · '+financeGuidedCopy()[4]);
+  if(count)count.textContent=m.done+' / '+m.total+' '+cp[1]+(locked?' · '+financeGuidedCopy()[4]:'');
   if(fill)fill.style.width=100*m.done/m.total+'%';
-  if(badge)badge.hidden=!m.completed;
+  if(badge){badge.hidden=!m.completed&&!locked;badge.textContent=locked?'🔒':'✓';badge.dataset.locked=String(locked);}
  }
  for(const check of document.querySelectorAll('[data-sl-finance-lesson-check]')){check.hidden=!financeDone.has(check.dataset.slFinanceLessonCheck);check.setAttribute('aria-label',w.done);check.title=w.done;}
  for(const b of document.querySelectorAll('[data-sl-finance-resume]'))b.disabled=snap.completed;
@@ -142,13 +146,14 @@ window.renderSunlightAcademy=function(list,lang,originalLabels){
  let nav=null,previous=null,next=null,allTopics=null,moduleLabel=null;
  const moduleButtons=new Map();
  function choose(group){
+  if(group&&!financeModuleAllowed(group))return;
   search.value='';select.value=group;old.completedModule=null;old.open.clear();const term=group?initialTerm(group):null;if(term){old.open.add(term);if(!financeDone.has(term))recordFinance(term);}draw();if(term)scrollToTerm(term);
  }
  function advance(term){
-  if(financeDone.has(term))return;
+  if(financeDone.has(term)||guided()&&!financeModuleAllowed(financeGroupOf(term)))return;
   if(!guided()){recordFinance(term,true);return;}
-  const group=financeGroupOf(term),j=financeCourseOrder.indexOf(group);let target=nextInGroup(group,term),targetGroup=group;
-  if(!target){const order=[...financeCourseOrder.slice(j+1),...financeCourseOrder.slice(0,j)];for(const id of order){target=nextInGroup(id);if(target){targetGroup=id;break;}}}
+  const group=financeGroupOf(term);let target=nextInGroup(group,term),targetGroup=group;
+  if(!target){const id=financeCourseOrder.find(id=>id!==group&&nextInGroup(id));if(id){targetGroup=id;target=nextInGroup(id);}}
   if(targetGroup!==group||!target){old.completedModule=group;}else old.completedModule=null;
   recordFinance(term,true,target);old.open.clear();
   if(target){select.value=targetGroup;old.open.add(target);draw();scrollToTerm(target);}else{draw();moduleLabel?.scrollIntoView({block:'nearest',behavior:'auto'});}
@@ -181,7 +186,7 @@ window.renderSunlightAcademy=function(list,lang,originalLabels){
   }
   const route=el('div');route.className='sf-course-route';
   previous=el('button',cp[3]);previous.type='button';previous.className='sf-course-route-button';previous.onclick=()=>{const j=financeCourseOrder.indexOf(select.value);if(j>0)choose(financeCourseOrder[j-1]);};
-  next=el('button',cp[4]);next.type='button';next.className='sf-course-route-button';next.onclick=()=>{const j=financeCourseOrder.indexOf(select.value);if(j<financeCourseOrder.length-1)choose(financeCourseOrder[j+1]);};
+  next=el('button',cp[4]);next.type='button';next.className='sf-course-route-button';next.onclick=()=>{const j=financeCourseOrder.indexOf(select.value);if(j<0){choose(financeFirstIncompleteModule()||financeCourseOrder[0]);return;}if(j<financeCourseOrder.length-1&&financeModuleSnapshot(lang)[j]?.completed)choose(financeCourseOrder[j+1]);};
   allTopics=el('button',w[0]);allTopics.type='button';allTopics.className='sf-course-route-button';allTopics.onclick=()=>choose('');
   moduleLabel=el('p');moduleLabel.className='sf-course-current';moduleLabel.setAttribute('aria-live','polite');
   route.append(previous,allTopics,next);nav.append(overview,grid,route,moduleLabel);
@@ -194,12 +199,13 @@ window.renderSunlightAcademy=function(list,lang,originalLabels){
   if(!course)return;
   for(const [id,b] of moduleButtons)b.setAttribute('aria-pressed',String(id===old.group));
   const j=financeCourseOrder.indexOf(old.group),m=financeModuleSnapshot(lang)[j];
-  previous.disabled=j<=0;next.disabled=j===financeCourseOrder.length-1;
+  previous.disabled=j<=0||!financeModuleAllowed(financeCourseOrder[j-1]);next.disabled=j>=0&&(j===financeCourseOrder.length-1||!m?.completed||!financeModuleAllowed(financeCourseOrder[j+1]));
+  const reference=Boolean(search.value.trim());for(const option of select.querySelectorAll('option'))option.disabled=!reference&&Boolean(option.value)&&!financeModuleAllowed(option.value);
   allTopics.setAttribute('aria-pressed',String(j<0));
   moduleLabel.textContent=(old.completedModule?'✓ '+(ui.groups[old.completedModule]||groups[old.completedModule][i])+' · '+financeWords().done+' — ':'')+(m?(String(m.number).padStart(2,'0')+' / '+financeCourseOrder.length+' · '+m.title+' · '+m.done+' / '+m.total+' '+cp[1]):w[0]+' · '+rows.length+' '+cp[1]);
  }
  function draw(){
-  list.replaceChildren();old.query=search.value;old.group=select.value;
+  list.replaceChildren();if(guided()&&!financeModuleAllowed(select.value))select.value=financeFirstIncompleteModule();old.query=search.value;old.group=select.value;
   const active=guided()?initialTerm(old.group):null;
   if(guided()){const existing=[...old.open].find(term=>financeGroupOf(term)===old.group&&(term===active||financeDone.has(term)));old.open.clear();const term=existing||active;if(term)old.open.add(term);}
   updateNavigation();
