@@ -8,6 +8,7 @@
   try { choice = localStorage.getItem(key) || ''; } catch (_) {}
   let started = false;
   const settingsPage = /\/sunlight-points\/analytics-privacy\.html$/.test(location.pathname);
+  const homePage = /^\/light-of-the-sun\/?(?:index\.html)?$/.test(location.pathname);
   window['ga-disable-' + id] = true;
   // Existing consent is reused; never load the analytics tag on first visit without opt-in.
   const words = {
@@ -480,11 +481,11 @@
     actions.className='actions';yes.type=no.type='button';link.href=notice;link.target='_blank';link.rel='noopener noreferrer';
     const categoryList=document.createElement('ul'), essential=document.createElement('li'), optional=document.createElement('li');categoryList.className='cookie-categories';categoryList.append(essential,optional);actions.append(yes,no);panel.append(title,p,categoryList,actions,link);root.append(panel,settings);
     let footerLink=null;function labels(){const t=language();[title,p,yes,no,link,settings].forEach((e,i)=>e.textContent=t[i]);essential.textContent='✓ '+t[6];optional.textContent='◉ '+t[7];if(footerLink)footerLink.textContent=t[5];panel.setAttribute('aria-label',t[0]);}
-    function show(open){labels();panel.hidden=!settingsPage&&!open;settings.hidden=settingsPage||!!footerLink||open;host.hidden=panel.hidden&&settings.hidden;if(host.hidden)host.style.setProperty('display','none','important');else host.style.removeProperty('display');settings.setAttribute('aria-expanded',String(!panel.hidden));yes.setAttribute('aria-pressed',String(choice==='yes'));no.setAttribute('aria-pressed',String(choice==='no'));}
+    function show(open){labels();panel.hidden=!settingsPage&&!open;settings.hidden=true;host.hidden=panel.hidden&&settings.hidden;if(host.hidden)host.style.setProperty('display','none','important');else host.style.removeProperty('display');settings.setAttribute('aria-expanded',String(!panel.hidden));yes.setAttribute('aria-pressed',String(choice==='yes'));no.setAttribute('aria-pressed',String(choice==='no'));}
     yes.onclick=()=>{save('yes');start();show(false);};
     no.onclick=()=>{decline();show(false);};settings.onclick=()=>show(true);
     (settingsPage&&document.getElementById('sunlight-analytics-settings')||document.body).appendChild(host);show(choice!=='yes'&&choice!=='no');
-    if(!settingsPage){const footer=document.querySelector('footer');if(footer){footerLink=footer.querySelector('a[href*="analytics-privacy.html"]');if(!footerLink){footerLink=document.createElement('a');footerLink.href=notice;footerLink.style.cssText='font-size:.8em;margin-inline:8px;';footer.appendChild(footerLink);}footerLink.addEventListener('click',e=>{if(!e.metaKey&&!e.ctrlKey&&!e.shiftKey&&!e.altKey){e.preventDefault();show(true);}});show(choice!=='yes'&&choice!=='no');}}
+    if(!settingsPage&&homePage){const footer=document.querySelector('footer');if(footer){footerLink=footer.querySelector('a[href*="analytics-privacy.html"]');if(!footerLink){footerLink=document.createElement('a');footerLink.href=notice;footerLink.style.cssText='font-size:.8em;margin-inline:8px;';footer.appendChild(footerLink);}footerLink.addEventListener('click',e=>{if(!e.metaKey&&!e.ctrlKey&&!e.shiftKey&&!e.altKey){e.preventDefault();show(true);}});show(choice!=='yes'&&choice!=='no');}}
     window.addEventListener('storage',e=>{if(e.key!==key)return;choice=e.newValue||'';if(choice==='yes'){start();}else stop();show(choice!=='yes'&&choice!=='no');});
     if(typeof MutationObserver!=='undefined')new MutationObserver(labels).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
     window.sunlightAnalytics={open:()=>show(true)};
