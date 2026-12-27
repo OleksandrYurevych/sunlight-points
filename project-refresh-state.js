@@ -9,8 +9,9 @@
   const labels={en:'Refresh',uk:'Оновити',ru:'Обновить',pl:'Odśwież',ro:'Reîmprospătează',de:'Aktualisieren',fr:'Actualiser',es:'Actualizar',it:'Aggiorna',pt:'Atualizar',nl:'Vernieuwen',sv:'Uppdatera',no:'Oppdater',da:'Opdater',fi:'Päivitä',cs:'Obnovit',sk:'Obnoviť',hu:'Frissítés',bg:'Обнови',el:'Ανανέωση',tr:'Yenile',ar:'تحديث',he:'רענון',ka:'განახლება',hy:'Թարմացնել',az:'Yenilə',kk:'Жаңарту',uz:'Yangilash',zh:'刷新',ja:'更新',ko:'새로고침',hi:'रीफ़्रेश',id:'Segarkan',hr:'Osvježi',sr:'Освежи',sl:'Osveži',mk:'Освежи',sq:'Rifresko',lt:'Atnaujinti',lv:'Atsvaidzināt',et:'Värskenda',th:'รีเฟรช',vi:'Làm mới'};
   const guardText={en:'Refresh paused to keep this activity or unsaved input safe. Finish or save it first.',uk:'Оновлення призупинено, щоб не втратити поточне завдання або незбережені дані. Спочатку завершіть або збережіть їх.',ru:'Обновление приостановлено, чтобы не потерять текущее занятие или несохранённые данные. Сначала завершите или сохраните их.'};
   const lang=()=>String(w.SunlightLanguage?.get?.()||d.documentElement.lang||'en').toLowerCase().split('-')[0].replace(/^ua$/,'uk').replace(/^nb$/,'no');
-  const selectors={'light-of-the-sun':location.pathname.endsWith('/education.html')?'.language-panel':location.pathname.endsWith('/list.html')?'.toolbar':location.pathname.endsWith('/courses.html')?'main > nav':' .home-project-heading','sunlight-driving':'.gem-toolbar','sunlight-languages':'.header-actions','sunlight-elegance-etiquette':'.topnav > div','charity-for-animals':'.topbar','extreme-sport':'.account-bar','sunlight-culinary':'header .culinary-back-group','sunlight-lifehack':'.lp-toolbar','sunlight':'header .sl-project-home-row','sunlight-holidays':'header','sunlight-writers':'main > nav','sun-pixel':'.account-header','sunlight-certificates':'header'};
+  const selectors={'light-of-the-sun':location.pathname.endsWith('/education.html')?'.language-panel':location.pathname.endsWith('/list.html')?'.toolbar':location.pathname.endsWith('/courses.html')?'main > nav':' .home-project-heading','sunlight-driving':'.gem-toolbar','sunlight-languages':'.header-actions','sunlight-elegance-etiquette':'.topnav > div','charity-for-animals':'.topbar','extreme-sport':'.account-bar','sunlight-culinary':'header .culinary-back-group','sunlight-lifehack':'.lp-toolbar','sunlight':'header .sl-project-home-row','sunlight-holidays':'header','sunlight-writers':'main > nav','sun-pixel':'.account-header','sunlight-certificates':'header > div'};
   const safeNavigation={
+    'sunlight-elegance-etiquette':[['#etiquette-curriculum','#academy-choices button[aria-controls="etiquette-curriculum"]'],['#sunlight-modeling-entry','#academy-choices button[aria-controls="sunlight-modeling-entry"]']],
     'sunlight-driving':[['#sd-safety-article','#sd-safety-toggle'],['#sd-blog-panel','#sd-blog-toggle'],['#sd-projects-panel','#sd-projects-toggle'],['#home','#sd-education-toggle']],
     'light-of-the-sun':location.pathname.endsWith('/education.html')?[['#education-tables','#mode-tables'],['#education-teachers','#mode-teachers'],['#education-science','#mode-science']]:[],
   };
@@ -65,16 +66,18 @@
   const detailRoot=()=> app==='sunlight-elegance-etiquette'?d.querySelector('#etiquette-modules'):app==='light-of-the-sun'&&location.pathname.endsWith('/education.html')?d.querySelector('main'):null;
   const details=()=>Array.from(detailRoot()?.querySelectorAll('details')||[]).filter(e=>!e.closest('dialog'));
   // Record only UI position. Never capture passwords, forms, balances, answers, tokens or account details.
-  const dirty=new Set();
+  const dirty=new Set();let animalQuizTouched=false;
+  if(app==='charity-for-animals')d.addEventListener('click',e=>{if(e.target.closest?.('#animalQuiz'))animalQuizTouched=true;},true);
   d.addEventListener('input',e=>{let t=e.target;if(t instanceof Element&&t.matches('textarea,input:not([type=button]):not([type=submit]):not([type=reset]):not([type=range]):not([type=search]):not([type=hidden])'))dirty.add(t);},true);
   d.addEventListener('reset',e=>{for(const t of dirty)if(e.target.contains(t))dirty.delete(t);},true);
   function blocked(){
     if(d.querySelector('dialog[open]'))return true;
-    if([...dirty].some(t=>t.isConnected&&visible(t)&&(t.type==='checkbox'||t.type==='radio'?t.checked!==t.defaultChecked:t.value!==t.defaultValue&&t.value!=='')))return true;
+    if(typeof w.SLLedgerRefreshSafe==='function'&&!w.SLLedgerRefreshSafe())return true;
+    if([...dirty].some(t=>t.isConnected&&visible(t)&&!['ledgerYear','reportMonth'].includes(t.id)&&(t.type==='checkbox'||t.type==='radio'?t.checked!==t.defaultChecked:t.value!==t.defaultValue&&t.value!=='')))return true;
     // These applications currently keep the exact exercise/question/game session in JS memory.
     if(app==='sunlight-driving'&&visible(d.getElementById('lesson')))return true;
     if(app==='sunlight-languages'&&visible(d.getElementById('back'))&&!languageSnapshot())return true;
-    if(app==='charity-for-animals'&&visible(d.getElementById('animalQuiz')))return true;
+    if(app==='charity-for-animals'&&animalQuizTouched&&visible(d.getElementById('animalQuiz')))return true;
     if(app==='sun-pixel'&&d.querySelector('canvas')&&visible(d.querySelector('canvas')))return true;
     if(app==='sunlight-points'&&visible(d.getElementById('back')))return true;
     return false;
@@ -126,7 +129,7 @@
     d.addEventListener('change',()=>setTimeout(sync,0));b.addEventListener('click',refresh);
     parent.append(b);
   }
-  w.SLProjectRefresh={refresh,mount,version:2};
+  w.SLProjectRefresh={refresh,mount,version:3};
   const boot=()=>{mount();restore();setTimeout(mount,500);};
   if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',boot,{once:true});else boot();
 })();
