@@ -1707,7 +1707,7 @@
   "Hisa za Marekani · bei za marejeo zilizochelewa"
  ]
 };
-  let metalsScriptURL='',energyScriptURL='',stockWidgetURL='';try{const own=new URL(d.currentScript?.src||'',location.href);if(own.pathname.endsWith('/project-knowledge-ticker.js')){metalsScriptURL=new URL('knowledge-metals.js?v=9f17bae',own).href;energyScriptURL=new URL('knowledge-energy.js?v=7979134',own).href;stockWidgetURL=new URL('knowledge-stock-widget.html?v=469c1a9',own).href;}}catch{}
+  let metalsScriptURL='',energyScriptURL='',stockWidgetURL='';try{const own=new URL(d.currentScript?.src||'',location.href);if(own.pathname.endsWith('/project-knowledge-ticker.js')){metalsScriptURL=new URL('knowledge-metals.js?v=9f17bae',own).href;energyScriptURL=new URL('knowledge-energy.js?v=7979134',own).href;}}catch{}
   const official=["en","uk","ru","ka","ar","hy","pl","ro","de","fr","es","it","pt","nl","sv","no","da","fi","cs","sk","hu","bg","el","tr","he","fa","az","kk","zh","ja","ko","hi","bn","ur","id","vi","th","fil","sw","sr"];
   const aliases={ua:'uk',nb:'no',tl:'fil'};
   const language=()=>{let raw=String(w.SLGlobalLanguage?.get?.()||w.SunlightLanguage?.get?.()||d.documentElement.lang||navigator.language||'en').toLowerCase().split('-')[0];return aliases[raw]||raw;};const locale=()=>words[language()]||words.en;
@@ -1846,7 +1846,9 @@
     catch{formatted=new Intl.DateTimeFormat('en',{dateStyle:'full'}).format(new Date());}
     return '📅 '+t[15]+': '+formatted;
   }
-  const stockProviderLink='https://www.quotelinks.com/widgets/tickertape.html';
+  const stockProviderLink='https://www.tradingview.com/markets/stocks-usa/';
+  const stockConfig={symbols:[['NASDAQ:AAPL','Apple (AAPL)'],['NASDAQ:NVDA','NVIDIA (NVDA)'],['NASDAQ:GOOGL','Alphabet / Google (GOOGL)'],['NASDAQ:MSFT','Microsoft (MSFT)'],['NASDAQ:AMZN','Amazon (AMZN)'],['NASDAQ:META','Meta (META)'],['NASDAQ:TSLA','Tesla (TSLA)'],['NYSE:XOM','ExxonMobil (XOM)']].map(([proName,description])=>({proName,description})),showSymbolLogo:false,colorTheme:'dark',isTransparent:false,displayMode:'regular',locale:'en',width:'100%',height:56,utm_source:'oleksandryurevych.github.io',utm_medium:'widget_new',utm_campaign:'ticker-tape','page-uri':'oleksandryurevych.github.io/light-of-the-sun/'};
+  stockWidgetURL='https://www.tradingview-widget.com/embed-widget/ticker-tape/?locale=en#'+encodeURIComponent(JSON.stringify(stockConfig));
   const stockSymbols='Apple (AAPL) · NVIDIA (NVDA) · Alphabet / Google (GOOGL) · Microsoft (MSFT) · Amazon (AMZN) · Meta (META) · Tesla (TSLA) · ExxonMobil (XOM)';
   function releaseStock(item,reset=false){
     if(item.stockTimer){clearTimeout(item.stockTimer);item.stockTimer=0;}
@@ -1860,28 +1862,28 @@
     const node=item.node;
     if(!item.stockLabel){
       node.classList.add('sl-stock');const label=d.createElement('span');label.className='stock-label';item.stockLabel=label;
-      const source=d.createElement('a');source.className='stock-source';source.href=stockProviderLink;source.target='_blank';source.rel='noopener noreferrer';source.referrerPolicy='no-referrer';source.textContent='Quotelinks ↗';item.stockLink=source;
+      const source=d.createElement('a');source.className='stock-source';source.href=stockProviderLink;source.target='_blank';source.rel='noopener noreferrer';source.referrerPolicy='no-referrer';source.textContent='TradingView ↗';item.stockLink=source;
       const wrap=d.createElement('span');wrap.className='stock-wrap';item.stockWrap=wrap;
       node.append(label,source,wrap);
     }
     item.stockLabel.textContent=t[34]+':';
-    item.stockLink.title=t[34];item.stockLink.setAttribute('aria-label',t[34]+' · '+stockSymbols+' · Quotelinks');
+    item.stockLink.title=t[34];item.stockLink.setAttribute('aria-label',t[34]+' · '+stockSymbols+' · TradingView');
     // Preserve an official provider fallback even if the opaque sandbox or
     // third-party widget is blocked; never extract or reconstruct its prices.
     if(item.stockFailed)releaseStock(item);
     if(inView&&!d.hidden&&stockWidgetURL&&!item.stockFrame&&!item.stockFailed){
-      const frame=d.createElement('iframe');frame.className='stock-frame';frame.setAttribute('sandbox','allow-scripts allow-popups');frame.setAttribute('referrerpolicy','no-referrer');frame.setAttribute('loading','eager');frame.setAttribute('width','960');frame.setAttribute('height','54');frame.setAttribute('title',t[34]+' · Quotelinks');frame.src=stockWidgetURL;
+      const frame=d.createElement('iframe');frame.className='stock-frame';frame.setAttribute('sandbox','allow-scripts allow-same-origin allow-popups');frame.setAttribute('credentialless','');frame.setAttribute('referrerpolicy','no-referrer');frame.setAttribute('loading','eager');frame.setAttribute('width','520');frame.setAttribute('height','54');frame.setAttribute('title',t[34]+' · TradingView');frame.src=stockWidgetURL;
       const fail=()=>{item.stockFailed=true;releaseStock(item);if(!active)updateStocks(item,locale());};
       frame.addEventListener('error',fail,{once:true});
       item.stockFrame=frame;
-      item.stockListener=e=>{if(e.source!==frame.contentWindow||e.origin!=='null'||e.data?.type!=='sl-stock-widget-ready'||!Number.isFinite(e.data.width))return;clearTimeout(item.stockTimer);item.stockTimer=0;item.stockReady=true;item.stockWidth=Math.max(220,Math.min(960,Math.round(e.data.width)));if(!active)updateStocks(item,locale());};
-      w.addEventListener('message',item.stockListener);item.stockTimer=setTimeout(fail,13000);
+      frame.addEventListener('load',()=>{if(item.stockFrame!==frame||item.stockFailed)return;clearTimeout(item.stockTimer);item.stockTimer=setTimeout(()=>{if(item.stockFrame!==frame)return;item.stockTimer=0;item.stockReady=true;item.stockWidth=Math.max(260,Math.min(520,Math.round((viewport.clientWidth||375)*0.85)));if(!active)updateStocks(item,locale());},1800);},{once:true});
+      item.stockTimer=setTimeout(fail,13000);
       item.stockWrap.append(frame);
     }
-    if(item.stockFrame){item.stockFrame.setAttribute('title',t[34]+' · Quotelinks');
+    if(item.stockFrame){item.stockFrame.setAttribute('title',t[34]+' · TradingView');
       if(item.stockReady&&!item.stockShown&&!active){item.stockFrame.style.width=item.stockWidth+'px';item.stockFrame.classList.add('stock-ready');item.stockShown=true;}
     }
-    item.stockLink.textContent=item.stockShown?'Quotelinks ↗':stockSymbols+' · Quotelinks ↗';
+    item.stockLink.textContent=item.stockShown?'TradingView ↗':stockSymbols+' · TradingView ↗';
   }
   function updateItem(item){
     const t=locale(),node=item.node;
@@ -2012,7 +2014,7 @@
       .track{display:flex;align-items:center;gap:0;width:max-content;min-width:100%;white-space:nowrap;transform:translateX(0)}
       .phrase{display:inline-flex;align-items:center;flex:0 0 auto;max-width:none;min-width:0;padding:1px 0 1px 12px;color:#ffe2a0;text-shadow:0 0 7px #e1a74430;white-space:nowrap}
       .phrase::after{content:'✦';font-size:15px;color:#ffd36b;text-shadow:0 0 7px #ffcf6380,0 0 12px #ac7fe744;display:inline-block;flex:0 0 auto;margin:0 13px 0 22px;direction:ltr}
-      .sl-stock{gap:10px}.stock-label{color:#ffe2a0}.stock-source{color:#ffd36b;text-decoration:underline;text-underline-offset:2px}.stock-wrap{display:inline-flex;align-items:center;flex:0 0 auto;max-width:none}.stock-frame{position:absolute;visibility:hidden;pointer-events:none;display:block;border:0;width:960px;height:54px;background:#181720}.stock-frame.stock-ready{position:static;visibility:visible;pointer-events:auto;flex:0 0 auto}.sl-notice{cursor:pointer;text-decoration:underline;text-underline-offset:3px}.sl-notice:focus-visible{outline:2px solid #ffdb80;outline-offset:1px}
+      .sl-stock{gap:10px}.stock-label{color:#ffe2a0}.stock-source{color:#ffd36b;text-decoration:underline;text-underline-offset:2px}.stock-wrap{display:inline-flex;align-items:center;flex:0 0 auto;max-width:none}.stock-frame{position:absolute;visibility:hidden;pointer-events:none;display:block;border:0;width:520px;height:54px;background:#181720}.stock-frame.stock-ready{position:static;visibility:visible;pointer-events:auto;flex:0 0 auto}.sl-notice{cursor:pointer;text-decoration:underline;text-underline-offset:3px}.sl-notice:focus-visible{outline:2px solid #ffdb80;outline-offset:1px}
       :host(.sl-moving) .track{animation:slNewsFlow var(--duration,12s) linear forwards;will-change:transform}
       @keyframes slNewsFlow{from{transform:translateX(0)}to{transform:translateX(calc(-1 * var(--distance,350px)))}}
       :host(.sl-static) .track{width:100%;min-width:0;flex-wrap:wrap;justify-content:flex-start;white-space:normal}
