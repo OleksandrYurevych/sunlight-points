@@ -1,0 +1,1510 @@
+{
+  "version": 1,
+  "locale": "lt",
+  "entries": {
+    "Budget": [
+      "Biudžetas",
+      "Biudžetas suplanuoja laikotarpio pajamas ir išlaidas. Gavus 1 000 pajamų ir patyrus 800 išlaidų, lieka 200, kuriuos galima paskirstyti."
+    ],
+    "Savings": [
+      "Santaupos",
+      "Santaupos yra atidėti ištekliai būsimiems poreikiams. Taupant po 50 per mėnesį 12 mėnesių, iki palūkanų sukaupiama 600."
+    ],
+    "Inflation": [
+      "Infliacija",
+      "Infliacija yra ilgalaikis bendrojo kainų lygio kilimas, mažinantis perkamąją galią. Jei prekių krepšelis kainuoja 100, o vėliau 110, jo kaina padidėjo 10 %."
+    ],
+    "Liquidity": [
+      "Likvidumas",
+      "Likvidumas yra galimybė greitai sudaryti sandorį reikšmingai nepakeičiant kainos. Rinka su daug pirkėjų netoli dabartinės kainos yra likvidesnė už rinką su vienu gerokai nutolusiu pirkimo pasiūlymu."
+    ],
+    "Interest": [
+      "Palūkanos",
+      "Palūkanos yra skolinimosi kaina arba atlygis už paskolintą kapitalą. Esant 5 % paprastųjų metinių palūkanų normai, 1 000 per metus duoda arba kainuoja 50 iki mokesčių."
+    ],
+    "Diversification": [
+      "Diversifikavimas",
+      "Diversifikavimas paskirsto riziką tarp įvairių jos šaltinių. Trijų skirtingai į įvykius reaguojančių aktyvų laikymas gali sumažinti koncentraciją, bet negali panaikinti nuostolių."
+    ],
+    "Risk": [
+      "Rizika",
+      "Rizika yra rezultatų neapibrėžtumas, įskaitant nuostolius, pavėluotą prieigą ar nesėkmę. Turtas, kurio vertė gali sumažėti 20 %, turi nuostolio riziką, net jei vertė gali ir pakilti."
+    ],
+    "Cash flow": [
+      "Pinigų srautas",
+      "Pinigų srautas matuoja faktiškai gautus ir sumokėtus pinigus. Įmonės, per savaitę gavusios 300 ir sumokėjusios 400, grynasis pinigų srautas yra −100, net jei ji apskaitoje užfiksavo pelną."
+    ],
+    "Asset": [
+      "Turtas (aktyvas)",
+      "Turtas yra kontroliuojamas ar turimas išteklius, galintis suteikti ekonominės naudos. Grynieji pinigai, įranga ar finansinis reikalavimas gali būti turtas; jų vertės gali kisti."
+    ],
+    "Liability": [
+      "Įsipareigojimas",
+      "Įsipareigojimas yra esama pareiga perduoti išteklius. Paskolos likutis 500 yra įsipareigojimas, net jei grąžinti reikia kitais metais."
+    ],
+    "Order": [
+      "Pavedimas",
+      "Pavedimu rinkai nurodoma pirkti arba parduoti nustatytomis sąlygomis. Siūlant 100 vienetų už 50 kito turto vienetų, sukuriamas pavedimas, bet nebūtinai įvykdytas sandoris."
+    ],
+    "Limit order": [
+      "Ribinis pavedimas",
+      "Pirkimo riba nustato didžiausią kainą, pardavimo riba – mažiausią. Pirkimo riba 10 leidžia kainą 10 arba mažesnę, tačiau pavedimas gali likti neįvykdytas. SunPoint Center automatinis susiejimas naudoja tikslią kainą ir kiekį."
+    ],
+    "Order book": [
+      "Pavedimų knyga",
+      "Pavedimų knyga rodo neįvykdytus pirkimo ir pardavimo pasiūlymus įvairiomis kainomis ir kiekiais. Pasiūlymas pirkti 10 vienetų po 5 neįrodo, kad sandoris kaina 5 jau įvyko."
+    ],
+    "Trading pair": [
+      "Prekybos pora",
+      "Pora parodo vieno turto kainą kitu turtu. Kai A/B yra 2, vienas A kainuoja du B. SP ir MV yra projekto virtualaus turto pavyzdžiai."
+    ],
+    "Trading volume": [
+      "Prekybos apimtis",
+      "Apimtis matuoja per laikotarpį įvykdytus sandorius vienetais ar kotiruojama verte. 10 ir 15 vienetų sandoriai duoda 25 vienetų apimtį; atviri pavedimai neįtraukiami."
+    ],
+    "Candlestick": [
+      "Japoniška žvakė",
+      "Žvakė apibendrina intervalo atidarymo, didžiausią, mažiausią ir uždarymo kainą. Kai O=10, H=14, L=9, C=12, kūnas tęsiasi nuo 10 iki 12, o šešėliai siekia 9 ir 14."
+    ],
+    "Spread": [
+      "Pirkimo ir pardavimo kainų skirtumas (spread)",
+      "Tai skirtumas tarp geriausios pardavimo ir geriausios pirkimo kainos. Jei pirkėjai siūlo 98, o pardavėjai prašo 100, skirtumas yra 2; tai netiesioginė prekybos sąnauda, ne komisinis mokestis."
+    ],
+    "Reserved assets": [
+      "Rezervuotas turtas",
+      "Atviram pavedimui rezervuoto turto negalima išleisti dar kartą. Jei iš 100 likučio rezervuota 30, iki pavedimo įvykdymo ar atlaisvinimo prieinama tik 70."
+    ],
+    "Volatility": [
+      "Kintamumas (volatilumas)",
+      "Kintamumas apibūdina kainos pokyčių dydį, ne kryptį. Kaina, judanti nuo 100 iki 120, o vėliau iki 90, yra kintamesnė už išliekančią arti 100."
+    ],
+    "Commission": [
+      "Komisinis mokestis",
+      "Komisinis yra aiškiai nurodytas mokestis už paslaugą ar sandorį. Jei nuo 100 mokama 2 %, mokestis yra 2; faktiniai mokesčiai priklauso nuo taikomų taisyklių."
+    ],
+    "Income": [
+      "Pajamos",
+      "Pajamos yra per laikotarpį uždirbta vertė. 800 atlyginimo ir 100 iš laisvai samdomo darbo sudaro 900 pajamų iki atskaitymų."
+    ],
+    "Expense": [
+      "Išlaidos",
+      "Išlaidos – kaštai poreikiui patenkinti ar verslui vykdyti. 300 nuomos ir 200 maistui sudaro 500 išlaidų."
+    ],
+    "Profit": [
+      "Pelnas",
+      "Pelnas yra laikotarpio pajamos atėmus taikomas išlaidas. 500 pajamų atėmus 350 sąnaudų duoda 150 pelno iki dar neįtrauktų mokesčių."
+    ],
+    "Loss": [
+      "Nuostolis",
+      "Nuostolis atsiranda, kai sąnaudos viršija pajamas arba turtas parduodamas žemiau įsigijimo savikainos. Pirkimas už 100 ir pardavimas už 80 duoda 20 nuostolį iki mokesčių."
+    ],
+    "Net worth": [
+      "Grynoji turto vertė",
+      "Grynoji turto vertė lygi turtui atėmus įsipareigojimus. 5 000 turto ir 2 000 skolų palieka 3 000 grynosios turto vertės."
+    ],
+    "Principal": [
+      "Pagrindinė paskolos suma",
+      "Pagrindinė suma yra pradinė ar negrąžinta suma be palūkanų. Jei paskola 1 000, o palūkanos 50, pradinė pagrindinė suma yra 1 000."
+    ],
+    "Compound interest": [
+      "Sudėtinės palūkanos",
+      "Kapitalizuojant grąža skaičiuojama ir nuo pagrindinės sumos, ir nuo sukauptos grąžos. Esant pastoviai 10 % metinei normai, 100 virsta 110, o po dvejų metų – 121, be mokesčių."
+    ],
+    "Purchasing power": [
+      "Perkamoji galia",
+      "Perkamoji galia rodo, ką galima nupirkti už sumą. Jei duonos kaina pakyla nuo 2 iki 2,5, už tuos pačius 10 nuperkama keturi kepalai vietoj penkių."
+    ],
+    "Deflation": [
+      "Defliacija",
+      "Defliacija yra ilgalaikis bendrojo kainų lygio kritimas. Visuotinis kainų kritimas 2 % skiriasi nuo vienos prekės išpardavimo; realioji skolų našta gali padidėti."
+    ],
+    "Emergency fund": [
+      "Nenumatytų atvejų fondas",
+      "Tai prieinamos santaupos netikėtoms išlaidoms ar pajamų praradimui. Staigus remontas, kainuojantis 300, parodo likvidumo svarbą."
+    ],
+    "Debt": [
+      "Skola",
+      "Skola yra pasiskolinta vertė, kurią pagal sutartas sąlygas reikia grąžinti kitai šaliai. 1 000 paskola, grąžinama penkiomis įmokomis po 220, kainuoja 100 daugiau už pagrindinę sumą."
+    ],
+    "Collateral": [
+      "Užstatas",
+      "Užstatas užtikrina įsipareigojimą ir gali būti perimtas ar parduotas pagal sutartį, jei skola negrąžinama. Paskola, užtikrinta 200 vertės turtu, gali kelti pavojų tam turtui."
+    ],
+    "Exchange rate": [
+      "Valiutos kursas",
+      "Valiutos kursas išreiškia vienos valiutos kainą kita valiuta. Esant 2 B už A, 10 A konvertuojama į 20 B prieš kainų skirtumą ir mokesčius."
+    ],
+    "Real return": [
+      "Realioji grąža",
+      "Realioji grąža koreguoja nominaliąją grąžą pagal infliaciją. 10 % nominalus pelnas ir 5 % infliacija duoda maždaug 4,76 % realiąją grąžą: 1,10/1,05−1."
+    ],
+    "ROI": [
+      "Investicijų grąža (ROI)",
+      "ROI palygina grynąjį pelną su pradinėmis sąnaudomis. 100 sąnaudų ir 120 grynųjų įplaukų duoda 20 % ROI; savaime rodiklis neatsižvelgia į laiką."
+    ],
+    "Portfolio": [
+      "Portfelis",
+      "Portfelis yra laikomo turto rinkinys. Jei pozicijos 60 ir 40 sudaro 100, jų pradiniai svoriai yra 60 % ir 40 %."
+    ],
+    "Drawdown": [
+      "Nuosmukis nuo viršūnės (drawdown)",
+      "Nuosmukis matuoja kritimą nuo ankstesnio aukščiausio taško. Portfelis, sumažėjęs nuo 1 000 iki 750, patiria 25 % nuosmukį; grįžimui iki 1 000 reikia 33,3 % augimo."
+    ],
+    "Position size": [
+      "Pozicijos dydis",
+      "Pozicijos dydis yra sandoryje rizikai atvira suma. Nupirkus 100 vienetų po 2, nominalioji ekspozicija yra 200; ji skiriasi nuo galimo nuostolio."
+    ],
+    "Risk/reward ratio": [
+      "Rizikos ir naudos santykis",
+      "Šis santykis lygina numatytą nuostolį su galimu pelnu. Rizikuojant 10 dėl galimo pelno 20, santykis yra 1:2; jis nieko nesako apie sėkmės tikimybę."
+    ],
+    "Bid": [
+      "Pirkimo pasiūlymas (bid)",
+      "Bid yra pirkėjo siūloma kaina. Pasiūlymai 9 ir 10 reiškia, kad geriausia pirkimo kaina yra 10, jei pavedimai aktyvūs."
+    ],
+    "Ask": [
+      "Pardavimo pasiūlymas (ask)",
+      "Ask yra pardavėjo prašoma kaina. Aktyvūs pasiūlymai 11 ir 12 reiškia, kad geriausia pardavimo kaina yra 11."
+    ],
+    "Market order": [
+      "Rinkos pavedimas",
+      "Rinkos pavedimu siekiama nedelsiant įvykdyti sandorį pagal prieinamus pavedimus, o ne gauti garantuotą kainą. Didelis pavedimas gali būti įvykdytas keliomis kainomis."
+    ],
+    "Stop order": [
+      "Stop pavedimas",
+      "Stop pavedimas aktyvuojamas pasiekus nustatytą kainą pagal prekybos vietos taisykles. Stop pavedimas rinkos kaina, kurio aktyvavimo lygis 90, sparčiai krintant kainai gali būti įvykdytas žemiau 90."
+    ],
+    "Stop-limit order": [
+      "Stop-limit pavedimas",
+      "Aktyvavimo kaina paleidžia ribinį, o ne rinkos pavedimą. Pardavimo stop ties 90 su riba 88 gali likti neįvykdytas, jei kaina šokteli žemyn iki 85."
+    ],
+    "Fill": [
+      "Pavedimo įvykdymas (fill)",
+      "Įvykdymas yra sandoriu realizuota pavedimo dalis. Jei iš 100 vienetų parduodama ar nuperkama 30, dalinis įvykdymas yra 30, o 70 lieka, kai palaikomas dalinis vykdymas."
+    ],
+    "Maker": [
+      "Likvidumo kūrėjas (maker)",
+      "Maker į pavedimų knygą įtraukia laukiantį pavedimą. Ribinis pirkimas žemiau geriausios pardavimo kainos dažnai papildo likvidumą, o ne sudaro sandorį iš karto."
+    ],
+    "Taker": [
+      "Likvidumo vartotojas (taker)",
+      "Taker sudaro sandorį pagal esamą pavedimą, sunaudodamas prieinamą likvidumą. Tipinis pavyzdys yra rinkos pirkimas, susiejamas su esamu pardavimo pavedimu."
+    ],
+    "Slippage": [
+      "Kainos praslydimas (slippage)",
+      "Praslydimas yra skirtumas tarp laukiamos ir faktinės įvykdymo kainos. Tikėtis 10, bet sumokėti 10,2 reiškia nepalankų 0,2 vienetui praslydimą."
+    ],
+    "Market depth": [
+      "Rinkos gylis",
+      "Gylis yra skirtingais kainų lygiais siūlomas kiekis. Jei prieinama tik 5 vienetai po 10 ir 20 po 11, 10 vienetų pirkimas gali pasiekti antrąjį lygį."
+    ],
+    "Spot market": [
+      "Neatidėliotinų sandorių rinka (spot)",
+      "Spot rinkoje prekiaujama turtu, pristatomu pagal įprastas prekybos vietos atsiskaitymo taisykles. Pirkti monetą spot rinkoje skiriasi nuo sutarties, sekančios jos kainą, pirkimo."
+    ],
+    "Futures": [
+      "Ateities sandoris (futures)",
+      "Ateities sandoris nustato turto ekspoziciją būsimam atsiskaitymui standartizuotomis sąlygomis. Jo vertė gali kilti ar kristi net neturint pagrindinio turto."
+    ],
+    "Perpetual contract": [
+      "Neterminuota sutartis (perpetual)",
+      "Neterminuota išvestinė priemonė paprastai neturi fiksuotos galiojimo pabaigos. Finansavimo mokėjimai ir maržos taisyklės lemia jos kainą, o pozicijos gali būti likviduotos."
+    ],
+    "Leverage": [
+      "Finansinis svertas",
+      "Svertas padidina ekspoziciją kapitalo atžvilgiu. Su 100 marža ir 5× svertu ekspozicija yra 500; nepalankus 10 % pokytis atitinka 50 iki kitų sąnaudų."
+    ],
+    "Margin": [
+      "Marža",
+      "Marža yra užstatas, būtinas svertinei ekspozicijai palaikyti. Pradiniai ir palaikymo reikalavimai skiriasi; nukritus žemiau palaikymo maržos gali būti pradėtas likvidavimas."
+    ],
+    "Liquidation": [
+      "Priverstinis likvidavimas",
+      "Likvidavimas yra priverstinis pozicijos mažinimas ar uždarymas pagal užstato taisykles. Svertinė pozicija gali būti uždaryta anksčiau, nei savininkas nuspręs pasitraukti; mokesčiai ir kainų šuoliai gali padidinti nuostolius."
+    ],
+    "Long position": [
+      "Ilgoji pozicija (long)",
+      "Ilgoji pozicija paprastai pelninga turtui brangstant ir nuostolinga jam pingant. Pirkimas po 10 ir pardavimas po 12 duoda 2 vienetui iki sąnaudų."
+    ],
+    "Short position": [
+      "Trumpoji pozicija (short)",
+      "Trumpoji pozicija paprastai pelninga kainai krintant ir nuostolinga kylant. Pasiskolintų aktyvų pardavimas po 10 ir atpirkimas po 8 duoda 2 iki sąnaudų; nuostoliai gali būti dideli."
+    ],
+    "Funding rate": [
+      "Finansavimo norma",
+      "Finansavimas yra periodinis mokėjimas tarp daugelio neterminuotų sandorių rinkos pusių. Ženklas ir apskaičiavimas lemia, kas moka; norma gali kisti pakartotinai."
+    ],
+    "OHLC": [
+      "OHLC (atidarymas, maksimumas, minimumas, uždarymas)",
+      "OHLC reiškia atidarymo, didžiausią, mažiausią ir uždarymo kainą. Reikšmės 10, 13, 8, 11 apibendrina laikotarpį, tačiau neparodo kainų sekos jo viduje."
+    ],
+    "Timeframe": [
+      "Laiko intervalas",
+      "Laiko intervalas yra laikotarpis, kurį atspindi diagramos stulpelis. Keturi 15 minučių stulpeliai apima vieną valandą, bet viena valandinė žvakė paslepia vidinius svyravimus."
+    ],
+    "Trend": [
+      "Tendencija",
+      "Tendencija yra ilgiau vyraujanti kainų kryptis stebimu laikotarpiu. Aukštesnės viršūnės ir dugnai gali apibūdinti kilimo tendenciją, bet negarantuoja jos tęstinumo."
+    ],
+    "Support": [
+      "Palaikymo lygis",
+      "Palaikymas yra sritis, kurioje pirkimas anksčiau lėtino kritimą. Keli atšokimai netoli 90 gali nustatyti palaikymą, tačiau lygis gali būti pramuštas."
+    ],
+    "Resistance": [
+      "Pasipriešinimo lygis",
+      "Pasipriešinimas yra sritis, kurioje pardavimai anksčiau lėtino kilimą. Atmetimai netoli 110 gali rodyti pasipriešinimą, bet neprognozuoja ateities kainų."
+    ],
+    "Moving average (MA)": [
+      "Slenkamasis vidurkis (MA)",
+      "Paprastas slenkamasis vidurkis išlygina fiksuotą naujausių stebėjimų skaičių. Kainų 10, 12 ir 14 trijų laikotarpių vidurkis yra 12; rodiklis vėluoja kainos atžvilgiu."
+    ],
+    "EMA": [
+      "Eksponentinis slenkamasis vidurkis (EMA)",
+      "EMA naujausioms kainoms suteikia didesnį svorį nei senesnėms. Jis reaguoja greičiau už tokio pat ilgio paprastą vidurkį, bet taip pat gali duoti klaidinančių signalų."
+    ],
+    "RSI": [
+      "Santykinio stiprumo indeksas (RSI)",
+      "RSI yra impulso osciliatorius, lyginantis naujausius pelnus ir nuostolius skalėje nuo 0 iki 100. Didesnė nei 70 reikšmė gali rodyti stiprų pastarojo meto kilimą, o ne automatinį pardavimo signalą."
+    ],
+    "MACD": [
+      "Slenkamųjų vidurkių konvergencija ir divergencija (MACD)",
+      "MACD paprastai atima lėtesnį EMA iš greitesnio ir lygina rezultatą su signaline linija. Jis apibūdina tendencijos impulsą; linijų susikirtimai nėra garantuotos prognozės."
+    ],
+    "Bull market": [
+      "Bulių rinka",
+      "Bulių rinka yra plačiu mastu kylanti rinka ilgesnį laiką. Vienos teigiamos dienos neužtenka jai nustatyti."
+    ],
+    "Bear market": [
+      "Meškų rinka",
+      "Meškų rinka yra ilgalaikis, plataus masto nuosmukis. Laikini atšokimai gali įvykti nenutraukdami ilgesnio kritimo."
+    ],
+    "Consolidation": [
+      "Konsolidacija",
+      "Konsolidacija apibūdina palyginti siaurų kainos svyravimų laikotarpį po tendencijų arba tarp jų. Kainos, svyruojančios nuo 95 iki 105, gali iliustruoti diapazoną."
+    ],
+    "ATH / ATL": [
+      "Istorinis maksimumas ir minimumas (ATH/ATL)",
+      "ATH ir ATL yra didžiausia ir mažiausia konkrečioje istorijoje užregistruota kaina. Jos priklauso nuo prekybos vietos ir duomenų aprėpties, ir gali būti viršytos."
+    ],
+    "Blockchain": [
+      "Blokų grandinė (blockchain)",
+      "Blokų grandinė saugo surikiuotus įrašus susietuose blokuose, patikrintuose pagal tinklo taisykles. Pakeitus seną įrašą paprastai reikia įveikti tinklo saugumo prielaidas; grandinė nėra stebuklingai nekintama."
+    ],
+    "Cryptocurrency": [
+      "Kriptovaliuta",
+      "Kriptovaliuta yra skaitmeninis turtas, kurio pervedimams naudojamas kriptografinis autorizavimas ir tinklo apskaitos registras. Rinkos vertė gali svyruoti, ir tai nėra banko indėlis."
+    ],
+    "Bitcoin (BTC)": [
+      "Bitcoin (BTC)",
+      "Bitcoin yra tiesioginis lygiaverčių dalyvių tinklas, turintis savo aktyvą BTC ir naudojantis darbo įrodymą. Sandoriai registruojami jo blokų grandinėje; nuosavybė ir kaina yra skirtingi klausimai."
+    ],
+    "Ethereum (ETH)": [
+      "Ethereum (ETH)",
+      "Ethereum yra programuojama blokų grandinė, naudojanti ETH tinklo mokesčiams ir dalies įrodymu grindžiamam saugumui. Programos gali vykdyti išmaniąsias sutartis, ne vien pervesti likučius."
+    ],
+    "Coin": [
+      "Vietinė kriptomoneta (coin)",
+      "Moneta dažniausiai yra konkrečios blokų grandinės vietinis aktyvas, kaip BTC Bitcoin ar ETH Ethereum grandinėje. Vietinėmis monetomis gali būti mokami tinklo mokesčiai."
+    ],
+    "Token": [
+      "Žetonas (token)",
+      "Blokų grandinės žetonas paprastai atspindi teises ar likučius, valdomus sutartimi arba protokolu esamame tinkle. Jam nebūtina atskira blokų grandinė ar rinkos vertė."
+    ],
+    "Altcoin": [
+      "Alternatyvioji kriptovaliuta (altcoin)",
+      "Altcoin yra neformalus kriptovaliutų, išskyrus Bitcoin, pavadinimas, vartojamas įvairiai. Vien pavadinimas nieko nepasako apie kokybę ar riziką."
+    ],
+    "Stablecoin": [
+      "Stabilioji kriptovaliuta (stablecoin)",
+      "Stabilioji kriptovaliuta siekia sekti atskaitos vertę, dažnai įprastą valiutą. Rezervai, užstatas ar algoritmai gali palaikyti susiejimą, tačiau žetonas vis tiek gali jį prarasti."
+    ],
+    "Depeg": [
+      "Susiejimo praradimas (depeg)",
+      "Tai aktyvo nukrypimas nuo tikslinės kainos. Su doleriu susieto žetono prekyba po 0,85 dolerio iliustruoja 15 % nukrypimą žemiau tikslo."
+    ],
+    "Tokenomics": [
+      "Žetonų ekonomika (tokenomics)",
+      "Ji apibūdina žetonų sistemos pasiūlą, paskirstymą, išleidimo grafikus ir ekonomines paskatas. Artėjantis didelis atrakinimas gali padidinti cirkuliuojančią pasiūlą, bet negarantuoja kainos kritimo."
+    ],
+    "Market capitalization": [
+      "Rinkos kapitalizacija",
+      "Rinkos kapitalizacija paprastai lygi cirkuliuojančiai pasiūlai, padaugintai iš dabartinės kainos. Milijonas vienetų po 2 duoda 2 milijonus; tai nėra investuoti ar išėmimui prieinami pinigai."
+    ],
+    "Circulating supply": [
+      "Cirkuliuojanti pasiūla",
+      "Ji įvertina visuomenei prieinamus vienetus pagal duomenų teikėjo metodą. Jei yra 1 000 žetonų, bet 400 neįtraukiami kaip užrakinti, cirkuliuojanti pasiūla gali būti 600."
+    ],
+    "Maximum supply": [
+      "Maksimali pasiūla",
+      "Maksimali pasiūla yra viršutinė emisijos riba pagal protokolo taisykles, jei tokia nustatyta. 1 000 riba nereiškia, kad visi 1 000 jau išleisti."
+    ],
+    "FDV": [
+      "Visiškai praskiestas vertinimas (FDV)",
+      "FDV apskaičiuoja vertę naudodamas platesnį pasiūlos rodiklį, dažnai maksimalią pasiūlą, padaugintą iš dabartinės kainos. 1 000 riba po 2 duoda 2 000, atsižvelgiant į duomenų teikėjo apibrėžimą."
+    ],
+    "Minting": [
+      "Naujų žetonų kūrimas (minting)",
+      "Minting kuria naujus vienetus pagal žetono ar protokolo taisykles. Išleidus 100 naujų žetonų bendra pasiūla padidėja 100, nebent tą kompensuoja kiti pokyčiai."
+    ],
+    "Token burn": [
+      "Žetonų deginimas",
+      "Deginimas pašalina žetonus iš išleidžiamos pasiūlos pagal protokolo taisykles. Sudeginus 100 iš 1 000, lieka 900 panaudojamų žetonų, jei daugiau niekas nesikeičia; kaina nebūtinai kyla."
+    ],
+    "Vesting": [
+      "Laipsniškas žetonų suteikimas (vesting)",
+      "Vesting leidžia naudoti paskirstytus žetonus pagal sąlygas ar grafiką. 120 žetonų paskirstymas lygiomis dalimis per 12 mėnesių duoda po 10 per mėnesį."
+    ],
+    "Halving": [
+      "Emisijos atlygio mažinimas perpus (halving)",
+      "Halving perpus sumažina protokolo nustatytą emisijos atlygį. Atlygiui sumažėjus nuo 6 iki 3, mažėja ta emisijos dalis, o ne esami likučiai."
+    ],
+    "Hash": [
+      "Maišos reikšmė (hash)",
+      "Hash yra fiksuoto ilgio santrauka, apskaičiuota iš duomenų maišos funkcija. Nedidelis įvesties pakeitimas įprastai smarkiai pakeičia santrauką; maiša nėra šifravimas."
+    ],
+    "Block": [
+      "Blokas",
+      "Blokas sugrupuoja įrašus ir metaduomenis pagal blokų grandinės taisykles. Paprastai jis nurodo ankstesnį bloką; tinklai skiriasi tuo, kaip blokai priimami."
+    ],
+    "Node": [
+      "Mazgas",
+      "Mazgas yra tinkle dalyvaujanti programinė įranga arba įrenginys. Kai kurie mazgai įrašus patikrina nepriklausomai; kiti aptarnauja lengvuosius klientus arba persiunčia duomenis."
+    ],
+    "Consensus": [
+      "Konsensusas (sutarimas)",
+      "Konsensusas apima taisykles ir mechanizmus, leidžiančius dalyviams susitarti dėl galiojančios registro būsenos. Skirtingi protokolai nevienodai sprendžia konkuruojančių istorijų konfliktus."
+    ],
+    "Proof of Work (PoW)": [
+      "Darbo įrodymas (PoW)",
+      "PoW naudoja skaičiavimo darbą, kad konkuruojančių blokų istorijų pasiūlymas būtų brangus. Bitcoin kasėjai ieško galiojančių maišų, o mazgai patikrina rezultatus."
+    ],
+    "Proof of Stake (PoS)": [
+      "Dalies įrodymas (PoS)",
+      "PoS naudoja įšaldytą dalį ir protokolo paskatas patvirtintojams atrinkti ar drausminti. Taisyklės įvairios, o nesąžiningas elgesys gali sukelti sankcijas."
+    ],
+    "Mining": [
+      "Kasyba (mining)",
+      "PoW kasyba apima varžymąsi skaičiavimais kuriant galiojančius blokus. Atlygiai, techninės įrangos ir energijos sąnaudos lemia ekonominį rezultatą; pelnas neužtikrintas."
+    ],
+    "Validator": [
+      "Patvirtintojas (validator)",
+      "Patvirtintojas dalyvauja tikrinant ar siūlant blokus pagal konsensuso taisykles. Daugelyje PoS sistemų jis turi įšaldyti turtą ir laikytis prieinamumo reikalavimų."
+    ],
+    "Transaction ID (TxID)": [
+      "Sandorio identifikatorius (TxID)",
+      "TxID identifikuoja tinklo sandorį ir padeda rasti jo būseną blokų naršyklėje. Vien identifikatorius neįrodo, kad vykdymas buvo sėkmingas."
+    ],
+    "Confirmation": [
+      "Patvirtinimas",
+      "Patvirtinimas nurodo sandorio įtraukimą arba papildomus blokus pagal tinklo taisykles. Daugiau patvirtinimų dažnai sumažina atšaukimo riziką, tačiau priėmimo politika skiriasi."
+    ],
+    "Finality": [
+      "Galutinumas (finality)",
+      "Galutinumas nusako, kiek tvirtai tinklas laiko sandorį atsiskaitytu. Vieni protokolai siūlo tikimybinį galutinumą, kiti aiškų užbaigimą pagal tam tikras prielaidas."
+    ],
+    "Mempool": [
+      "Laukiančių sandorių telkinys (mempool)",
+      "Mempool yra mazgo surinktų sandorių, laukiančių įtraukimo, rinkinys. Skirtingi mazgai gali turėti skirtingus laukiančių sandorių rinkinius, o įtraukimas negarantuotas."
+    ],
+    "Gas": [
+      "Dujų vienetai (gas)",
+      "Gas matuoja skaičiavimo išteklių naudojimą tokiuose tinkluose kaip Ethereum. Sunaudoti gas vienetai, padauginti iš faktinės gas kainos, nustato mokesčio dalį; sudėtingos operacijos dažnai reikalauja daugiau gas."
+    ],
+    "Smart contract": [
+      "Išmanioji sutartis",
+      "Tai tinkle vykdomas kodas, keičiantis būseną pagal nurodytas taisykles. Depozitinė sutartis gali išleisti lėšas įvykdžius užprogramuotas sąlygas, tačiau klaidos ar neteisinga įvestis vis tiek galimos."
+    ],
+    "Layer 1": [
+      "1 sluoksnis (L1)",
+      "L1 yra bazinė blokų grandinė, kurios pačios konsensusas užbaigia sandorius. Bitcoin ir Ethereum yra pavyzdžiai; jų saugumas ir pajėgumai skiriasi."
+    ],
+    "Layer 2": [
+      "2 sluoksnis (L2)",
+      "L2 sistemos apdoroja veiklą už bazinio vykdymo sluoksnio ir naudoja L1 kai kuriems atsiskaitymo arba saugumo aspektams. Sprendimų išėmimo ir pasitikėjimo prielaidos skirtingos."
+    ],
+    "Fork": [
+      "Atšaka (fork)",
+      "Atšaka yra blokų grandinės istorijos ar protokolo taisyklių išsiskyrimas. Kietoji atšaka gali sukurti nesuderinamas taisykles; ji ne visada sukuria atskirą ilgalaikę valiutą."
+    ],
+    "Bridge": [
+      "Tiltas (bridge)",
+      "Tiltas perkelia pranešimus arba turto reprezentacijas tarp tinklų. Jis gali užrakinti turtą viename tinkle ir išleisti atitikmenis kitame; gedimai gali sukelti nuostolių."
+    ],
+    "Oracle": [
+      "Orakulas",
+      "Orakulas teikia blokų grandinės programai duomenis, pavyzdžiui, išorinę kainą. Jei skolinimo sutartis gauna neteisingą kainą, jos sprendimai irgi gali būti neteisingi."
+    ],
+    "DeFi": [
+      "Decentralizuotieji finansai (DeFi)",
+      "DeFi yra finansinės programos, sukurtos remiantis blokų grandinės protokolais, dažnai tiesiogiai pasiekiamos piniginėmis. Kodo, valdymo, likvidumo ir orakulų rizikos išlieka."
+    ],
+    "CEX": [
+      "Centralizuota birža (CEX)",
+      "CEX yra centrinės organizacijos valdoma birža, dažnai sauganti klientų turtą. Sąskaitų likučiai gali būti vidaus įrašai, o ne tiesioginės blokų grandinės pozicijos."
+    ],
+    "DEX": [
+      "Decentralizuota birža (DEX)",
+      "DEX vykdo mainus per blokų grandinės protokolus, paprastai naudodama naudotojų pinigines. Vienos naudoja likvidumo telkinius, kitos pavedimų knygas; išmaniųjų sutarčių rizika išlieka."
+    ],
+    "AMM": [
+      "Automatizuotas rinkos formuotojas (AMM)",
+      "AMM naudoja taisyklę keitimo kainoms iš bendro turto telkinio nustatyti. Paplitęs modelis naudoja x×y=k; perkant vieną turtą keičiasi santykis, taigi ir siūloma kaina."
+    ],
+    "Liquidity pool": [
+      "Likvidumo telkinys",
+      "Telkinyje laikomas protokolo mainams ar kitoms operacijoms prieinamas turtas. Jo dydis ir turto sudėtis veikia kotiruotes, mokesčius ir teikėjų ekspoziciją."
+    ],
+    "Liquidity provider (LP)": [
+      "Likvidumo teikėjas (LP)",
+      "LP įsipareigoja pateikti turtą rinkai ar telkiniui pagal jo taisykles. Gali būti kaupiami mokesčiai, tačiau turto kainų pokyčiai ir sutarčių gedimai gali sukelti nuostolių."
+    ],
+    "Impermanent loss": [
+      "Laikinasis nuostolis (impermanent loss)",
+      "Jis palygina AMM teikėjo poziciją su paprastu įnešto turto laikymu pasikeitus santykinėms kainoms. Mokesčių pajamos gali jį kompensuoti, tačiau išėmimas gali realizuoti skirtumą."
+    ],
+    "Staking": [
+      "Turto įšaldymas (staking)",
+      "Protokolo staking įšaldo turtą tinklo konsensusui palaikyti ir gali duoti atlygį. Užrakinimas, sankcijos ir kainų nuostoliai gali viršyti atlygius; biržų produktai gali veikti kitaip."
+    ],
+    "Yield farming": [
+      "Pajamingumo auginimas (yield farming)",
+      "Yield farming naudoja DeFi pozicijas siekiant mokesčių, palūkanų ar skatinamųjų žetonų. Skelbiama grąža gali greitai kisti ir nėra garantuotas pelnas."
+    ],
+    "APR": [
+      "Metinė procentinė norma (APR)",
+      "APR perskaičiuoja normą į metinę paprastame pavyzdyje nedarant reinvestavimo prielaidos. Esant 12 % paprastųjų metinių palūkanų normai, 100 per metus duoda 12 iki mokesčių; skolinimo atskleidimo informacija gali apimti mokesčius."
+    ],
+    "APY": [
+      "Metinis procentinis pajamingumas (APY)",
+      "APY išreiškia metinį augimą su kapitalizavimu pagal nurodytas prielaidas. Pastovus 1 % per mėnesį, reinvestuojamas, duoda apie 12,68 % per metus; faktiniai rezultatai gali skirtis."
+    ],
+    "TVL": [
+      "Bendra užrakinta vertė (TVL)",
+      "TVL apskaičiuoja dabartinę į protokolą įnešto turto vertę. TVL gali augti vien dėl kylančių žetonų kainų; skaičiavimo metodai skiriasi."
+    ],
+    "DAO": [
+      "Decentralizuota autonominė organizacija (DAO)",
+      "DAO koordinuoja sprendimus per sutartus valdymo mechanizmus, dažnai sutartis ir balsavimą. Balsavimo galia gali būti sutelkta; decentralizacija priklauso nuo projekto."
+    ],
+    "NFT": [
+      "Nepakeičiamasis žetonas (NFT)",
+      "NFT yra žetonas, atskiriamas pagal identifikatorių, o ne tarpusavyje pakeičiamus vienetus. Turint NFT, susietą su meno kūriniu, automatiškai neįgyjamos autorių teisės."
+    ],
+    "Wallet": [
+      "Skaitmeninė piniginė (wallet)",
+      "Piniginė valdo kredencialus arba sąsajas sandoriams autorizuoti. Turtas registruojamas apskaitos registre, o ne fiziškai saugomas piniginės programoje."
+    ],
+    "Public address": [
+      "Viešasis adresas",
+      "Adresas identifikuoja paskirties vietą ar sąskaitą tinkle. Vienai grandinei tinkamas adresas gali būti nesaugus kitoje; patikrink tinklą ir gavėją."
+    ],
+    "Private key": [
+      "Privatusis raktas",
+      "Privatusis raktas autorizuoja parašus, kuriais valdomas turtas ar sąskaitos. Jį gavęs asmuo gali perimti kontrolę; jo negalima perduoti pagalbos darbuotojams ar įvesti nežinomose svetainėse."
+    ],
+    "Seed phrase": [
+      "Atkūrimo frazė (seed phrase)",
+      "Atkūrimo frazė gali atkurti piniginės raktus pagal jos išvedimo taisykles. Bet kas, ją turintis, gali atkurti piniginę; niekada neatskleisk jos žinutėse, ekrano nuotraukose ar vaizdo pamokose."
+    ],
+    "Custodial wallet": [
+      "Piniginė su saugotoju",
+      "Saugotojas valdo raktus ar prieigą prie turto naudotojo vardu. Sąskaitą atkurti gali būti lengviau, tačiau prieiga priklauso nuo teikėjo mokumo ir politikos."
+    ],
+    "Self-custody": [
+      "Savarankiškas turto saugojimas (self-custody)",
+      "Tai reiškia, kad naudotojas kontroliuoja pasirašymo kredencialus. Praradus atkūrimo informaciją ar pasirašius kenkėjišką sandorį, prieiga prie turto gali būti prarasta visam laikui."
+    ],
+    "Hot wallet": [
+      "Karštoji piniginė",
+      "Karštoji piniginė naudoja pasirašymo kredencialus prie interneto prijungtoje aplinkoje. Ji gali būti patogi, bet patiria kenkėjiškos programinės įrangos ir apgaulės riziką."
+    ],
+    "Cold wallet": [
+      "Šaltoji piniginė",
+      "Šaltas saugojimas laiko pasirašymo kredencialus neprijungtus prie interneto. Tai mažina kai kurias interneto rizikas, tačiau fizinis praradimas, blogos atsarginės kopijos ir kenkėjiškos autorizacijos lieka įmanomos."
+    ],
+    "2FA": [
+      "Dviejų veiksnių autentifikavimas (2FA)",
+      "2FA reikalauja dviejų skirtingų autentifikavimo veiksnių, pavyzdžiui, slaptažodžio ir fizinio rakto. Tai padeda apsaugoti sąskaitas, bet negali atšaukti sandorio, pasirašyto pavogtu raktu."
+    ],
+    "Phishing": [
+      "Duomenų išviliojimas (phishing)",
+      "Phishing apsimeta patikimomis paslaugomis, siekiant pavogti prisijungimo duomenis ar leidimus. Netikras pagalbos pranešimas, prašantis atkūrimo frazės, yra įspėjimo ženklas nepriklausomai nuo prekės ženklo."
+    ],
+    "Rug pull": [
+      "Projekto lėšų pasisavinimas (rug pull)",
+      "Rug pull yra apgaulingas pasitraukimas iš projekto, kai operatoriai pasisavina arba palieka žadėtą vertę. Tvarkinga svetainė ar auditas šios rizikos nepanaikina."
+    ],
+    "Pump and dump": [
+      "Dirbtinis kainos kėlimas ir išpardavimas (pump and dump)",
+      "Tokia schema dirbtinai reklamuoja turtą, prieš informuotiems asmenims parduodant jį susidarius paklausai. Vėlesni pirkėjai gali patirti nuostolių paklausai žlugus; suderintas manipuliavimas gali būti neteisėtas."
+    ],
+    "FOMO": [
+      "Baimė praleisti progą (FOMO)",
+      "FOMO yra spaudimas imtis veiksmų, nes atrodo, kad kiti pelnosi. Spartus kainos kilimas gali sukelti skubos jausmą nepateikdamas būsimos vertės įrodymų."
+    ],
+    "FUD": [
+      "Baimė, netikrumas ir abejonės (FUD)",
+      "FUD apibūdina baimę, netikrumą ir abejones rinkos diskusijose. Neigiamos naujienos gali būti tikros ar klaidinančios; etiketė nenustato, kurios."
+    ],
+    "Token approval": [
+      "Žetonų išleidimo leidimas",
+      "Leidimas gali įgalioti sutartį išleisti žetonus iki nustatytos ribos. Neribotas leidimas gali atverti būsimus likučius įgalioto išleidėjo piktnaudžiavimui."
+    ],
+    "Smart-contract audit": [
+      "Išmaniųjų sutarčių auditas",
+      "Auditas tikrina kodą dėl trūkumų ir saugumo problemų nustatytoje apimtyje. Net baigtas auditas negarantuoja saugios sutarties ar žetono vertės išlikimo."
+    ],
+    "SunPoints (SP)": [
+      "SunPoints (SP)",
+      "SunPoints yra vidiniai virtualūs mokymosi atlygiai, o ne teisėta mokėjimo priemonė ar blokų grandinės kriptovaliuta. Pratybų likutis nėra banko likutis ar pažadas iškeisti į tikrus pinigus."
+    ],
+    "ELcoin": [
+      "ELcoin",
+      "ELcoin yra projekto vidinis virtualus konvertavimo vienetas. Jis iliustruoja mokymosi aktyvų keitimą pagal projekto taisykles ir nėra viešai prekiaujama kriptovaliuta."
+    ],
+    "VIP minutes (MV)": [
+      "VIP minutės (MV)",
+      "MV atspindi projekto virtualius VIP laiko vienetus. Pavyzdžiui, 60 minučių lygu vienai valandai laiko, o ne 60 pinigų vienetų."
+    ],
+    "Virtual market": [
+      "Virtuali rinka",
+      "Vidinė rinka iliustruoja mainus, pavedimus ir kainų formavimą naudojant virtualius aktyvus. Bendros pamokos apie realius finansinius produktus nereiškia, kad jie čia prieinami."
+    ],
+    "Bank deposit": [
+      "Banko indėlis",
+      "Indėlis – banke pagal sutartas sąlygas laikomi pinigai. Terminuotas indėlis gali riboti ankstyvą atsiėmimą; palūkanos ir apsauga priklauso nuo sutarties bei jurisdikcijos."
+    ],
+    "Current account": [
+      "Einamoji sąskaita",
+      "Einamoji sąskaita naudojama kasdieniams mokėjimams ir įplaukoms. Į ją galima gauti atlyginimą ir iš jos mokėti nuomą; likutis nebūtinai generuoja palūkanas."
+    ],
+    "Credit limit": [
+      "Kredito limitas",
+      "Kredito limitas yra didžiausia pagal sutartį leidžiama skolinimosi suma. Turint 500 limitą ir 200 negrąžintą skolinimąsi, paprastai lieka 300, atsižvelgiant į rezervavimus ir mokesčius."
+    ],
+    "Grace period": [
+      "Lengvatinis laikotarpis",
+      "Lengvatinis laikotarpis gali leisti grąžinti skolą be palūkanų, jei laikomasi sąlygų. Praleidus privalomą mokėjimą gali būti skaičiuojamos palūkanos; grynųjų išėmimas gali būti neįtrauktas."
+    ],
+    "Overdraft": [
+      "Sąskaitos kreditas (overdraft)",
+      "Sąskaitos kreditas leidžia išleisti daugiau už savą likutį sutartose ribose. Išleidus 120, kai prieinama 100, panaudojama 20 sąskaitos kredito iki mokesčių."
+    ],
+    "Mortgage": [
+      "Hipotekos paskola",
+      "Hipotekos paskola užtikrinama nekilnojamuoju turtu. Skolininkas gali prarasti turtą priverstinai išieškant skolą, jei nevykdo grąžinimo įsipareigojimų; procedūros priklauso nuo vietinių įstatymų."
+    ],
+    "Amortization schedule": [
+      "Paskolos grąžinimo grafikas",
+      "Grafikas rodo, kiek įmokos mažina pagrindinę sumą ir dengia palūkanas. Mokėjimas 100, iš kurio 30 yra palūkanos, sumažina pagrindinę sumą 70, neįtraukiant mokesčių."
+    ],
+    "Refinancing": [
+      "Refinansavimas",
+      "Refinansavimas pakeičia esamą skolą nauju finansavimu. Mažesnė norma gali sumažinti palūkanas, bet ilgesnis terminas ar sudarymo mokesčiai gali padidinti bendrą kainą."
+    ],
+    "Fixed interest rate": [
+      "Fiksuota palūkanų norma",
+      "Fiksuota norma sutartyje nustatytą laikotarpį nesikeičia. Trims metams fiksuota 6 % paskola tuo laikotarpiu automatiškai neseka rinkos palūkanų pokyčių."
+    ],
+    "Variable interest rate": [
+      "Kintamoji palūkanų norma",
+      "Ji koreguojama pagal atskaitos normą arba sutartinę taisyklę. 3 % atskaitos norma ir 2 % marža duoda 5 %; atskaitos normos kilimas gali padidinti įmokas."
+    ],
+    "Credit history": [
+      "Kredito istorija",
+      "Kredito istorija fiksuoja ankstesnio skolinimosi ir grąžinimo informaciją. Laiku atlikti ir pradelsti mokėjimai gali paveikti skolintojo vertinimą pagal jo taisykles."
+    ],
+    "Default": [
+      "Įsipareigojimų nevykdymas (default)",
+      "Tai skolos įsipareigojimų pagal jų sąlygas neįvykdymas. Praleistas privalomas obligacijos mokėjimas gali būti laikomas nevykdymu; teisinės pasekmės skiriasi."
+    ],
+    "Deposit insurance": [
+      "Indėlių draudimas",
+      "Indėlių apsaugos sistemos gali kompensuoti tinkamus indėlius iki teisinės ribos, jei žlunga sistemos dengiamas bankas. Paprastai jos neapsaugo akcijų ar kriptoturto rinkos nuostolių."
+    ],
+    "KYC": [
+      "Pažink savo klientą (KYC)",
+      "KYC procedūros tikrina tapatybę, kartais ir sąskaitos paskirtį. Reguliuojamas paslaugų teikėjas gali prašyti tapatybės dokumentų; niekada jų nesiųsk nepatikrintiems kontaktams."
+    ],
+    "AML": [
+      "Pinigų plovimo prevencija (AML)",
+      "AML apima kontrolę, skirtą nustatyti ir užkirsti kelią neteisėtų lėšų plovimui. Bankas pagal taikomas taisykles gali tikrinti neįprastus pervedimus arba prašyti jų kilmės įrodymų."
+    ],
+    "GDP": [
+      "Bendrasis vidaus produktas (BVP)",
+      "BVP matuoja galutinių prekių ir paslaugų, pagamintų ekonomikoje per laikotarpį, vertę. Jis matuoja gamybą, o ne visus gyvenimo lygio aspektus."
+    ],
+    "Nominal GDP": [
+      "Nominalusis BVP",
+      "Nominalusis BVP naudoja einamąsias kainas. Jei gamyba nekinta, o kainos pakyla 10 %, nominalusis BVP gali išaugti 10 % be didesnės fizinės gamybos."
+    ],
+    "Real GDP": [
+      "Realusis BVP",
+      "Realusis BVP koreguoja gamybos rodiklius pagal kainų pokyčius. Jei pašalinus kainų poveikį gamyba išauga 3 %, realiojo BVP augimas yra apie 3 %."
+    ],
+    "Consumer price index (CPI)": [
+      "Vartotojų kainų indeksas (VKI/CPI)",
+      "VKI seka reprezentatyvaus vartojimo krepšelio kainos pokyčius. Kilimas nuo 100 iki 105 reiškia 5 % indekso augimą, nebūtinai kiekvieno namų ūkio sąnaudų augimą."
+    ],
+    "Producer price index (PPI)": [
+      "Gamintojų kainų indeksas (GKI/PPI)",
+      "GKI matuoja gamintojų gaunamų kainų pokyčius pagal statistinę metodiką. Kylančios gamyklų kainos vėliau gali paveikti vartotojų kainas, bet poveikis nėra automatinis."
+    ],
+    "Recession": [
+      "Recesija",
+      "Recesija yra reikšmingas plataus masto ekonominės veiklos kritimas per laikotarpį. Du realiojo BVP kritimo ketvirčiai yra įprastas sutrumpintas kriterijus, o ne visuotinis oficialus apibrėžimas."
+    ],
+    "Stagflation": [
+      "Stagfliacija",
+      "Stagfliacija derina silpną ekonominę veiklą su didele infliacija. Kainos gali kilti net gamybai stagnuojant ir blogėjant užimtumo sąlygoms."
+    ],
+    "Disinflation": [
+      "Disinfliacija",
+      "Disinfliacija reiškia infliacijos tempo mažėjimą, nors kainos gali toliau kilti. Infliacijos kritimas nuo 8 % iki 3 % reiškia lėtesnį kainų augimą, o ne kainų kritimą."
+    ],
+    "Central bank": [
+      "Centrinis bankas",
+      "Centrinis bankas valdo pinigų funkcijas, tokias kaip politikos palūkanos ir atsiskaitymo infrastruktūra. Jo mandatas gali apimti kainų stabilumą; tai nėra paprastas mažmeninis bankas."
+    ],
+    "Policy rate": [
+      "Pagrindinė palūkanų norma",
+      "Tai centrinio banko palūkanų normos priemonė. Jos didinimas gali griežtinti finansavimo sąlygas, bet mažmeninio skolinimo normos nebūtinai keičiasi tiek pat."
+    ],
+    "Monetary policy": [
+      "Pinigų politika",
+      "Pinigų politika naudoja centrinio banko priemones finansavimo sąlygoms ir ekonomikai veikti. Palūkanų pokyčiai gali paveikti skolinimąsi, paklausą ir infliaciją su vėlavimu."
+    ],
+    "Fiscal policy": [
+      "Fiskalinė politika",
+      "Fiskalinė politika apima valstybės išlaidas ir apmokestinimą. Didesnės viešosios investicijos gali paveikti paklausą; taip pat svarbus finansavimas ir ilgalaikis poveikis."
+    ],
+    "Budget deficit": [
+      "Biudžeto deficitas",
+      "Viešojo biudžeto deficitas atsiranda, kai laikotarpio išlaidos viršija pajamas. 120 išlaidų ir 100 pajamų duoda 20 deficitą, kuris nėra tas pats, kas bendra skola."
+    ],
+    "Public debt": [
+      "Valstybės skola",
+      "Valstybės skola yra pagal nustatytą apibrėžimą negrąžintas valdžios subjektų skolinimasis. Tai įsipareigojimų atsargos, o biudžeto deficitas yra srautas per laiką."
+    ],
+    "Quantitative easing (QE)": [
+      "Kiekybinis skatinimas (QE)",
+      "QE paprastai apima centrinio banko turto pirkimus finansinėms sąlygoms palengvinti. Pirkimai gali sumažinti ilgalaikį pajamingumą, tačiau jų ekonominis poveikis skiriasi."
+    ],
+    "Currency depreciation": [
+      "Valiutos nuvertėjimas",
+      "Nuvertėjimas yra valiutos keitimo vertės kritimas kitos valiutos atžvilgiu. Jei vienas A nuperka 0,8 B vietoje 1 B, A nuvertėjo 20 % prieš B."
+    ],
+    "Trade balance": [
+      "Prekybos balansas",
+      "Prekybos balansas yra eksportas minus importas pagal nustatytą matą. 80 eksporto ir 100 importo duoda 20 deficitą."
+    ],
+    "Stock": [
+      "Akcija",
+      "Akcija atspindi dalį įmonės nuosavybės. Jos savininkas pagal akcijų sąlygas gali gauti dividendus ar balsavimo teises, bet kaina ir mokėjimai neaiškūs."
+    ],
+    "Bond": [
+      "Obligacija",
+      "Obligacija yra skolos vertybinis popierius su nustatytomis mokėjimo sąlygomis. 1 000 nominaliosios vertės obligacija, mokanti 5 % metinių palūkanų, pagal sąlygas žada 50 per metus, tačiau yra emitento nevykdymo rizika."
+    ],
+    "Coupon": [
+      "Kuponas",
+      "Kuponas yra obligacijos sąlygose nustatytas palūkanų mokėjimas. Fiksuotas 4 % metinis kuponas nuo 1 000 nominalo yra 40 per metus nepriklausomai nuo dabartinės rinkos kainos."
+    ],
+    "Maturity": [
+      "Termino pabaiga",
+      "Termino pabaiga yra suplanuota skolos priemonės galutinė data. Penkerių metų obligacijos pagrindinė suma paprastai mokama tą dieną, nebent sąlygos ar nevykdymas pakeistų rezultatą."
+    ],
+    "Face value": [
+      "Nominalioji vertė",
+      "Nominalioji vertė yra nurodyta skolos vertybinio popieriaus pagrindinė suma. 100 nominaliosios vertės obligacija gali būti prekiaujama po 95 ar 105, nors sutartinė suma lieka 100."
+    ],
+    "Yield to maturity (YTM)": [
+      "Pajamingumas iki išpirkimo (YTM)",
+      "YTM yra diskonto norma, sulyginanti obligacijos kainą su žadamų likusių pinigų srautų dabartine verte. Tai įvertis pagal prielaidas, o ne garantuota realizuota grąža."
+    ],
+    "Modified duration": [
+      "Modifikuota trukmė",
+      "Ji įvertina obligacijos kainos jautrumą pajamingumui. Trukmė 4 reiškia apytikslį 4 % kainos kritimą, pajamingumui išaugus vienu procentiniu punktu ir kitoms sąlygoms nesikeičiant."
+    ],
+    "Dividend": [
+      "Dividendas",
+      "Dividendas paskirsto vertę akcininkams, kai jis paskelbiamas pagal įmonės taisykles. 2 dividendai akcijai turint 10 akcijų duoda 20 iki mokesčių; būsimi mokėjimai gali keistis."
+    ],
+    "Dividend yield": [
+      "Dividendų pajamingumas",
+      "Jis lygina metinius dividendus akcijai su dabartine akcijos kaina. Dividendai 3, kai kaina 60, reiškia 5 %; didelis pajamingumas gali atspindėti krintančias kainas."
+    ],
+    "ETF": [
+      "Biržoje prekiaujamas fondas (ETF)",
+      "ETF jungia turtą ir turi biržoje prekiaujamų vienetų. Fondas gali sekti indeksą ar naudoti aktyvią strategiją; mokesčiai, rinkos kainos ir pagrindinė rizika skiriasi."
+    ],
+    "Mutual fund": [
+      "Investicinis fondas",
+      "Investicinis fondas sujungia investuotojų pinigus į pagal fondo taisykles valdomą portfelį. Investuotojai turi fondo vienetus, o ne tiesioginę kiekvieno pagrindinio vertybinio popieriaus nuosavybę."
+    ],
+    "Index fund": [
+      "Indeksų fondas",
+      "Indeksų fondas siekia atkartoti atskaitos indekso grąžą iki sąnaudų. Sekimo paklaidos ir mokesčiai reiškia, kad jo rezultatas gali skirtis nuo indekso."
+    ],
+    "Expense ratio": [
+      "Išlaidų koeficientas",
+      "Išlaidų koeficientas susieja metines fondo veiklos sąnaudas su turtu. 0,5 % koeficientas atitinka apie 5 per metus kiekvienam 1 000 vidutinio turto, neįtraukiant kitų sąnaudų."
+    ],
+    "NAV": [
+      "Grynoji aktyvų vertė (NAV)",
+      "Fondo NAV vienetui lygi turtui atėmus įsipareigojimus ir padalijus iš apyvartoje esančių vienetų. 1 000 grynojo turto padalijus iš 100 vienetų, NAV yra 10."
+    ],
+    "IPO": [
+      "Pirminis viešas akcijų siūlymas (IPO)",
+      "IPO yra pirmasis įmonės viešas akcijų siūlymas. Siūlymo kaina negarantuoja rinkos kainos prasidėjus prekybai."
+    ],
+    "Stock split": [
+      "Akcijų skaidymas (split)",
+      "Skaidymas pakeičia akcijų skaičių ir proporcingai pakoreguoja atskaitos kainą. Skaidant santykiu 2 už 1, 10 akcijų po 100 tampa 20 po maždaug 50 iki rinkos pokyčių."
+    ],
+    "Share buyback": [
+      "Savų akcijų supirkimas",
+      "Tai atvejis, kai bendrovė atperka savo akcijas. Apyvartoje esančių akcijų gali sumažėti, bet poveikis akcininkų vertei priklauso nuo kainos ir finansavimo."
+    ],
+    "Commodity": [
+      "Žaliava (commodity)",
+      "Žaliava yra plačiai standartizuota fizinė prekė, pavyzdžiui, kviečiai ar varis. Kainos priklauso nuo pasiūlos, paklausos, atsargų ir pristatymo sąlygų."
+    ],
+    "REIT": [
+      "Nekilnojamojo turto investicinė bendrovė (REIT)",
+      "REIT yra subjektas, investuojantis į nekilnojamąjį turtą ar susijusį finansavimą pagal jurisdikcijos taisykles. Jo akcijos gali svyruoti net turint fizinį turtą."
+    ],
+    "Option": [
+      "Pasirinkimo sandoris (opcionas)",
+      "Opcionas suteikia pirkėjui sutartinę teisę, o ne pareigą, sudaryti sandorį nustatytomis sąlygomis. Pirkėjas moka premiją; pardavėjai gali patirti didelių nuostolių."
+    ],
+    "Call option": [
+      "Pirkimo opcionas (call)",
+      "Call suteikia teisę pirkti pagrindinį turtą nustatyta vykdymo kaina pagal sutartį. Vykdymo kaina 100 ir pagrindinio turto kaina 120 termino pabaigoje duoda 20 vidinę vertę iki premijos."
+    ],
+    "Put option": [
+      "Pardavimo opcionas (put)",
+      "Put suteikia teisę parduoti pagrindinį turtą nustatyta vykdymo kaina. Vykdymo kaina 100 ir pagrindinio turto kaina 80 termino pabaigoje duoda 20 vidinę vertę iki premijos."
+    ],
+    "Strike price": [
+      "Vykdymo kaina (strike)",
+      "Strike yra sutartinė kaina, naudojama opcionui vykdyti arba atsiskaitymui apskaičiuoti. Ji skiriasi nuo premijos, sumokėtos už patį opcioną."
+    ],
+    "Balance sheet": [
+      "Balansas",
+      "Balansas rodo turtą, įsipareigojimus ir nuosavą kapitalą konkrečiu momentu. 100 turto ir 60 įsipareigojimų reiškia 40 nuosavo kapitalo."
+    ],
+    "Income statement": [
+      "Pelno (nuostolių) ataskaita",
+      "Ataskaita apibendrina per laikotarpį pripažintas pajamas ir sąnaudas. 300 pajamų atėmus 250 pripažintų sąnaudų duoda 50 pelno."
+    ],
+    "Revenue": [
+      "Pardavimo pajamos",
+      "Tai įprastinės veiklos pajamos iki susijusių sąnaudų. Pardavus dešimt prekių po 20, gaunama 200 pajamų, o ne 200 pelno."
+    ],
+    "Cost of goods sold (COGS)": [
+      "Parduotų prekių savikaina (COGS)",
+      "COGS yra faktiškai parduotų prekių pripažinta savikaina. Jei 12 kainavęs produktas parduotas už 20, jo COGS yra 12 iki kitų verslo išlaidų."
+    ],
+    "Gross margin": [
+      "Bendroji marža",
+      "Bendroji marža yra bendrojo pelno dalis pajamose. 100 pajamų ir 60 parduotų prekių savikaina duoda 40 % bendrąją maržą; dar reikia padengti kitas sąnaudas."
+    ],
+    "Net margin": [
+      "Grynoji marža",
+      "Grynoji marža susieja grynąjį pelną su pajamomis. Jei grynasis pelnas 15, o pajamos 100, marža yra 15 %, atėmus į grynąjį rezultatą įtrauktas sąnaudas."
+    ],
+    "EBITDA": [
+      "Pelnas prieš palūkanas, mokesčius ir nusidėvėjimą bei amortizaciją (EBITDA)",
+      "EBITDA matuoja pelną prieš palūkanas, mokesčius, materialiojo turto nusidėvėjimą ir nematerialiojo amortizaciją pagal nustatytą skaičiavimą. Tai nėra laisvasis pinigų srautas ir gali neapimti didelių kapitalo išlaidų."
+    ],
+    "CAPEX": [
+      "Kapitalo išlaidos (CAPEX)",
+      "CAPEX yra ilgalaikio turto įsigijimo ar gerinimo išlaidos. Įrangos pirkimas už 1 000 sunaudoja pinigus dabar, o apskaitos sąnaudos gali būti paskirstytos per kelerius metus."
+    ],
+    "OPEX": [
+      "Veiklos sąnaudos (OPEX)",
+      "OPEX apima pasikartojančias veiklos išlaidas, tokias kaip nuoma ar atlyginimai. 200 mėnesinė nuoma paprastai yra veiklos sąnaudos, kitaip nei įrangos pirkimas."
+    ],
+    "Depreciation expense": [
+      "Nusidėvėjimo sąnaudos",
+      "Nusidėvėjimas paskirsto nudėvimą turto kainą per naudingo tarnavimo laiką. Įrangos, kainavusios 1 000, su nuline likutine verte per penkerius metus tiesinio nusidėvėjimo sąnaudos yra 200 per metus."
+    ],
+    "Working capital": [
+      "Apyvartinis kapitalas",
+      "Grynasis apyvartinis kapitalas yra trumpalaikis turtas minus trumpalaikiai įsipareigojimai. Trumpalaikis turtas 500 ir įsipareigojimai 300 duoda 200; tai netolygu gryniesiems pinigams."
+    ],
+    "Break-even point": [
+      "Lūžio taškas (break-even)",
+      "Tai pardavimo lygis, kai pajamos padengia sąnaudas. 100 pastoviųjų sąnaudų ir 5 vieneto įnašas į padengimą reiškia, kad paprastame modelyje lūžio taškui reikia 20 vienetų."
+    ],
+    "Accounts receivable": [
+      "Gautinos sumos",
+      "Gautinos sumos – tai klientų ar kitų šalių įmonei mokėtinos sumos. 100 sąskaita faktūra, už kurią neapmokėta, sukuria gautiną sumą, o ne gautus pinigus."
+    ],
+    "Accounts payable": [
+      "Mokėtinos sumos",
+      "Mokėtinos sumos yra sumos, kurias įmonė skolinga tiekėjams ar kitoms šalims. Neapmokėta tiekėjo 80 sąskaita faktūra lieka įsipareigojimu iki atsiskaitymo."
+    ],
+    "Free cash flow": [
+      "Laisvasis pinigų srautas",
+      "Dažnas laisvojo pinigų srauto matas iš veiklos pinigų srauto atima kapitalo išlaidas. 200 veiklos pinigų srauto minus 70 CAPEX duoda 130 pagal šį apibrėžimą."
+    ],
+    "Correlation": [
+      "Koreliacija",
+      "Koreliacija matuoja tiesinį bendrą kitimą skalėje nuo −1 iki +1. Reikšmė arti +1 rodo panašų judėjimą imtyje, o ne priežastinį ryšį ar būsimo elgesio tikrumą."
+    ],
+    "Sharpe ratio": [
+      "Sharpe rodiklis",
+      "Sharpe rodiklis lygina vidutinę perteklinę grąžą su jos standartiniu nuokrypiu vienodais laikotarpiais. 6 % perteklinė grąža ir 12 % kintamumas duoda 0,5, naudojant suderintus metinius rodiklius."
+    ],
+    "Beta": [
+      "Beta koeficientas",
+      "Beta įvertina turto grąžos jautrumą atskaitos rodiklio grąžai. 1,2 beta rodo stipresnį vidutinį bendrą judėjimą pritaikytame modelyje, bet ne garantuotą kainos reakciją."
+    ],
+    "Rebalancing": [
+      "Portfelio perbalansavimas",
+      "Perbalansavimas koreguoja turto svorius link pasirinkto paskirstymo. Jei 50/50 portfelis tampa 60/40, sandoriai ar naujos įmokos gali atstatyti svorius, bet galimos sąnaudos ir mokesčiai."
+    ],
+    "Hedging": [
+      "Rizikos draudimas (hedging)",
+      "Rizikos draudimas naudoja kitą poziciją ar susitarimą konkrečiai rizikai sumažinti. Įmonė, turinti įsipareigojimų užsienio valiuta, gali užfiksuoti būsimą kursą; apsidraudimas taip pat turi kainą ir ribas."
+    ],
+    "Counterparty risk": [
+      "Sandorio šalies rizika",
+      "Tai galimybė, kad kita šalis neįvykdys įsipareigojimų. Net pelninga sutartis gali sukelti nuostolių, jei mokėti privalanti šalis negali atsiskaityti."
+    ],
+    "Opportunity cost": [
+      "Alternatyviosios sąnaudos",
+      "Alternatyviosios sąnaudos yra geriausios atsisakytos alternatyvos vertė. Skirdamas laisvą valandą vienai užduočiai atsisakai naudos, kurią suteiktų geriausias kitas tos valandos panaudojimas."
+    ],
+    "Dollar-cost averaging (DCA)": [
+      "Periodinis investavimas vienodomis sumomis (DCA)",
+      "DCA reiškia pirkimą intervalais už lygias pinigų sumas. Išleidus po 100, kai kainos 10 ir 20, nuperkama iš viso 15 vienetų vidutine 13,33 kaina; tai nepanaikina nuostolių."
+    ],
+    "Arbitrage": [
+      "Arbitražas",
+      "Arbitražu siekiama pelno iš nesuderintų lygiaverčių ekspozicijų kainų. 2 kainos skirtumas gali išnykti dėl mokesčių, pervedimo vėlavimo ir įvykdymo rizikos."
+    ],
+    "Settlement": [
+      "Atsiskaitymas",
+      "Atsiskaitymas yra turto ir mokėjimo mainų užbaigimas po sandorio. Įvykdytas sandoris gali įvykti anksčiau už galutinį pristatymą, priklausomai nuo rinkos taisyklių."
+    ],
+    "Time in force": [
+      "Pavedimo galiojimo laikas",
+      "Jis nurodo, kada pavedimas nustoja galioti arba atšaukiamas. Dienos pavedimas paprastai nustoja galioti prekybos sesijos pabaigoje, jei neįvykdytas."
+    ],
+    "Open interest": [
+      "Atvirų pozicijų skaičius (open interest)",
+      "Tai nebaigtų išvestinių sutarčių, o ne visų dienos sandorių skaičius. Atidarius naują suderintą sutartį rodiklis padidėja vienetu; uždarius vieną sumažėja vienetu."
+    ],
+    "VWAP": [
+      "Apimtimi svertinė vidutinė kaina (VWAP)",
+      "VWAP vykdymo kainoms suteikia svorį pagal laikotarpio apimtį. Dešimt vienetų po 5 ir dvidešimt po 8 duoda (50+160)/30 = 7, o ne paprastą 6,5 vidurkį."
+    ],
+    "Bollinger Bands": [
+      "Bollinger juostos",
+      "Jos nustato viršutinę ir apatinę ribas aplink slenkamąjį vidurkį, naudojant standartinį nuokrypį. Platesnės juostos rodo didesnę naujausią sklaidą; juostos palietimas negarantuoja krypties pasikeitimo."
+    ],
+    "Average true range (ATR)": [
+      "Vidutinis tikrasis diapazonas (ATR)",
+      "ATR išlygina tikruosius diapazonus, apimančius atotrūkį nuo ankstesnės uždarymo kainos. Didesnis ATR rodo didesnius naujausius kainų diapazonus, ne būsimo judėjimo kryptį."
+    ],
+    "Price gap": [
+      "Kainų tarpas (gap)",
+      "Tarpas yra šuolis tarp gretimų prekybos diapazonų, kai stebėtuose duomenyse tarpinėmis kainomis neprekiauta. Ankstesnis 100 maksimumas ir kitas 105 minimumas iliustruoja kilimo tarpą."
+    ],
+    "Breakout": [
+      "Pramušimas (breakout)",
+      "Pramušimas apibūdina kainos judėjimą už anksčiau stebėto diapazono ar lygio. Pakilimas virš pasipriešinimo ties 100 gali būti vadinamas pramušimu, tačiau kaina gali sugrįžti žemiau."
+    ],
+    "Airdrop": [
+      "Nemokamas žetonų dalijimas (airdrop)",
+      "Airdrop paskirsto žetonus tinkamiems adresams ar naudotojams pagal projekto taisykles. Atsiėmimui gali būti sąlygų; nelauktos atsiėmimo nuorodos gali būti apgaulingos."
+    ],
+    "Token unlock": [
+      "Žetonų atrakinimas",
+      "Atrakinimas atlaisvina anksčiau apribotus žetonus naudojimui ar perdavimui. 100 vienetų atrakinimas nebūtinai sukuria naujus vienetus ar reiškia, kad visi bus parduoti."
+    ],
+    "Wrapped token": [
+      "Apgaubtasis žetonas (wrapped token)",
+      "Toks žetonas atstovauja kitam turtui pagal tilto, saugotojo ar protokolo susitarimą. Jo vertė priklauso nuo mechanizmo ir galimybės išpirkti arba išlaikyti padengimą."
+    ],
+    "Governance token": [
+      "Valdymo žetonas",
+      "Valdymo žetonas gali suteikti balsavimo ar pasiūlymų teises protokole. Jis nebūtinai atspindi nuosavą kapitalą, pajamų teises ar reikšmingą kontrolę, jei balsai sutelkti."
+    ],
+    "CBDC": [
+      "Centrinio banko skaitmeninė valiuta (CBDC)",
+      "CBDC yra skaitmeniniai pinigai, išleisti kaip centrinio banko įsipareigojimas. Jai nebūtina vieša blokų grandinė, ir ji skiriasi nuo privačių stabiliųjų kriptovaliutų."
+    ],
+    "Nonce": [
+      "Vienkartinė reikšmė (nonce)",
+      "Ethereum sąskaitos nonce iš eilės skaičiuoja išeinančius sandorius ir padeda užkirsti kelią jų pakartojimui. Kasyboje nonce atlieka kitą vaidmenį – tai reikšmė, keičiama ieškant galiojančios maišos."
+    ],
+    "UTXO": [
+      "Nepanaudota sandorio išvestis (UTXO)",
+      "UTXO yra nepanaudota sandorio išvestis, naudojama kaip įvestis vėlesniame sandoryje. Išleidus 10 išvestį, gali būti sukurta išvestis gavėjui ir grąža, atėmus mokestį."
+    ],
+    "Rollup": [
+      "Sandorių grupavimas (rollup)",
+      "Rollup vykdo arba grupuoja sandorius už L1 ribų ir skelbia duomenis ar įsipareigojimus pagal savo dizainą. Tikrinimo ir išėmimo taisyklės priklauso nuo rollup tipo."
+    ],
+    "Zero-knowledge proof": [
+      "Nulinių žinių įrodymas",
+      "Jis gali pagrįsti teiginį neatskleisdamas privataus liudijimo daugiau, nei teiginys implikuoja. Pavyzdžiui, įrodymas gali patvirtinti paslapties žinojimą jos neatskleisdamas."
+    ],
+    "Slashing": [
+      "Įšaldytos dalies sumažinimas (slashing)",
+      "Slashing už kai kuriuos patvirtintojų pažeidimus baudžia sumažindamas įšaldytą dalį pagal protokolo taisykles. Ne visos prastovos sukelia baudą; tikslios sankcijos skiriasi pagal tinklą."
+    ],
+    "Block explorer": [
+      "Blokų naršyklė",
+      "Blokų naršyklė rodo indeksuotą viešo registro informaciją. Sandorio identifikatorius leidžia patikrinti jo būseną, bet naršyklė pati nėra konsensuso institucija."
+    ],
+    "Overcollateralization": [
+      "Perteklinis užstatas",
+      "Tai situacija, kai užstato vertė viršija skolą. 150 užstatas, užtikrinantis 100 skolą, duoda 150 % užstato santykį; kainų kritimas vis tiek gali sukelti likvidavimą."
+    ],
+    "Loan-to-value (LTV)": [
+      "Paskolos ir turto vertės santykis (LTV)",
+      "LTV dalija negrąžintą skolą iš užstato vertės. 60 skola esant 100 užstatui duoda 60 %; užstatui sumažėjus iki 80, LTV pakyla iki 75 %."
+    ],
+    "Flash loan": [
+      "Momentinė paskola (flash loan)",
+      "Tai protokolo paskola, kuri turi būti grąžinta tame pačiame atominiame sandoryje, antraip sandoris atšaukiamas pagal taisykles. Tai nėra įprastinė ilgalaikė paskola."
+    ],
+    "Liquid staking": [
+      "Likvidusis staking",
+      "Likvidusis staking paprastai suteikia perleidžiamą žetoną, atspindintį reikalavimo teisę į įšaldytą turtą. Jis sukelia papildomą sutarties, išpirkimo ir kainos riziką."
+    ],
+    "Multisig": [
+      "Daugiaparašė schema (multisig)",
+      "Daugiaparašė tvarka reikalauja nustatyto patvirtinimų skaičiaus sandoriams autorizuoti. 2 iš 3 taisyklė reikalauja dviejų iš trijų įgaliotų pasirašančiųjų; praradus per daug raktų, prieiga gali būti užblokuota."
+    ],
+    "Proof of reserves": [
+      "Rezervų įrodymas",
+      "Rezervų įrodymas gali patvirtinti tam tikrą turtą konkrečiu momentu. Be patikimos informacijos apie įsipareigojimus ir kontrolę jis vienas nenustato mokumo."
+    ],
+    "Ponzi scheme": [
+      "Ponzi schema",
+      "Ponzi schema tariamą grąžą moka iš naujų dalyvių pinigų, o ne iš tikro tvaraus uždarbio. Ji žlunga, kai gaunami pinigai nepadengia žadėtų mokėjimų."
+    ],
+    "Wash trading": [
+      "Fiktyvioji prekyba (wash trading)",
+      "Ji sukuria klaidinančią prekybos veiklą be tikrojo naudos gavėjo pasikeitimo. Didelė deklaruota apimtis gali perdėti realią paklausą; toks elgesys gali pažeisti rinkos taisykles."
+    ],
+    "Earnings per share (EPS)": [
+      "Pelnas vienai akcijai (EPS)",
+      "EPS sieja paprastiesiems akcininkams tenkantį pelną su svertiniu vidutiniu akcijų skaičiumi. 200 pelno iš 100 akcijų duoda bazinį EPS 2."
+    ],
+    "Price-to-earnings (P/E)": [
+      "Kainos ir pelno santykis (P/E)",
+      "P/E dalija akcijos kainą iš pelno akcijai. Kaina 60 ir metinis EPS 3 reiškia 20; tai nėra garantuotas atsipirkimo laikas."
+    ],
+    "Price-to-book (P/B)": [
+      "Kainos ir balansinės vertės santykis (P/B)",
+      "P/B lygina nuosavo kapitalo rinkos vertę su balansine verte. 200 rinkos vertė ir 100 balansinė nuosavybė reiškia 2; apskaitos vertės gali skirtis nuo ekonominių."
+    ],
+    "Price-to-sales (P/S)": [
+      "Kainos ir pardavimo pajamų santykis (P/S)",
+      "P/S dalija rinkos kapitalizaciją iš metinių pardavimo pajamų. 300 vertė ir 150 pajamų duoda 2; pardavimai vieni neparodo pelningumo."
+    ],
+    "Enterprise value (EV)": [
+      "Įmonės vertė (EV)",
+      "Supaprastinta EV prideda nuosavo kapitalo rinkos vertę ir skolą bei atima grynuosius pinigus. Esant 500 kapitalui, 100 skolai ir 50 grynųjų, EV yra 550; išsamesni apibrėžimai apima kitus reikalavimus."
+    ],
+    "EV/EBITDA": [
+      "EV/EBITDA daugiklis",
+      "Šis daugiklis lygina įmonės vertę su EBITDA. EV 600 ir EBITDA 100 reiškia 6; kapitalo išlaidų ir skolos skirtumai vis tiek svarbūs."
+    ],
+    "Return on equity (ROE)": [
+      "Nuosavo kapitalo grąža (ROE)",
+      "ROE lygina grynąjį pelną su vidutiniu nuosavu kapitalu. 20 pelnas esant 100 vidutiniam nuosavam kapitalui duoda 20 %; skolinimasis gali paveikti rodiklį."
+    ],
+    "Return on assets (ROA)": [
+      "Turto grąža (ROA)",
+      "Dažnas ROA skaičiavimas dalija grynąjį pelną iš vidutinio turto. 10 pelno esant 200 turto duoda 5 %; skaičiavimo konvencijos gali skirtis."
+    ],
+    "Current ratio": [
+      "Bendrojo likvidumo koeficientas",
+      "Trumpalaikis turtas, padalytas iš trumpalaikių įsipareigojimų, matuoja trumpalaikį padengimą balanse. 150 turto ir 100 įsipareigojimų duoda 1,5, bet neįrodo, kad sąskaitas galima apmokėti laiku."
+    ],
+    "Quick ratio": [
+      "Skubaus likvidumo koeficientas (quick ratio)",
+      "Lygina lengvai realizuojamą trumpalaikį turtą su trumpalaikiais įsipareigojimais, dažniausiai neįtraukiant atsargų. Greitai realizuojamas turtas 80 prieš įsipareigojimus 100 duoda 0,8."
+    ],
+    "Debt-to-equity": [
+      "Skolos ir nuosavo kapitalo santykis",
+      "Rodiklis dalija apibrėžtą skolą iš nuosavo kapitalo. 75 skola ir 50 kapitalas duoda 1,5; skolos apibrėžimai skiriasi, o neigiamas kapitalas apsunkina interpretaciją."
+    ],
+    "Interest coverage": [
+      "Palūkanų padengimas",
+      "Dažnas padengimo matas dalija veiklos pelną prieš palūkanas ir mokesčius iš palūkanų sąnaudų. 80 EBIT ir 20 palūkanų duoda keturiskart padengimą."
+    ],
+    "Discounted cash flow (DCF)": [
+      "Diskontuotieji pinigų srautai (DCF)",
+      "DCF įvertina dabartinę vertę iš būsimų pinigų srautų ir diskonto normų. 110 gavimas po vienų metų taikant 10 % diskonto normą turi dabartinę vertę 100; prognozės neapibrėžtos."
+    ],
+    "Net present value (NPV)": [
+      "Grynoji dabartinė vertė (GDV/NPV)",
+      "GDV atima išmokų dabartinę vertę iš įplaukų dabartinės vertės. 100 kainuojanti investicija su 120 diskontuotų įplaukų turi GDV 20 pagal savo prielaidas."
+    ],
+    "Internal rate of return (IRR)": [
+      "Vidinė grąžos norma (VGN/IRR)",
+      "IRR yra diskonto norma, kai GDV lygi nuliui. Sumokėjus 100 dabar ir gavus 115 po metų, IRR yra 15 %; sudėtingi srautai gali turėti kelis sprendimus."
+    ],
+    "Payback period": [
+      "Atsipirkimo laikotarpis",
+      "Paprastas atsipirkimas įvertina, kada sukauptos grynosios pinigų įplaukos padengs pradines sąnaudas. Išleidus 120 ir kasmet gaunant 30, atsipirkimas trunka ketverius metus, neatsižvelgiant į diskontavimą ir vėlesnius srautus."
+    ],
+    "Book value": [
+      "Balansinė vertė",
+      "Balansinė vertė yra apskaitinė suma pagal apskaitos taisykles. Įrangos, nupirktos už 500, sukauptam nusidėvėjimui esant 200, balansinė vertė yra 300 prieš kitus koregavimus."
+    ],
+    "Goodwill": [
+      "Prestižas (goodwill)",
+      "Prestižas gali atsirasti įsigyjant verslą, kai atlygis viršija identifikuojamą grynąjį turtą pagal apskaitos taisykles. Vėliau jo vertė gali būti sumažinta; tai nėra grynieji pinigai."
+    ],
+    "Tax base": [
+      "Mokesčio bazė",
+      "Mokesčio bazė yra suma ar vertė, kuriai taikomas mokesčio skaičiavimas. Jei bazė 500, o vienodas tarifas 10 %, mokestis yra 50 iki koregavimų."
+    ],
+    "Marginal tax rate": [
+      "Ribinis mokesčio tarifas",
+      "Ribinis tarifas taikomas papildomai apmokestinamųjų pajamų daliai. 20 % ribinis tarifas nebūtinai reiškia, kad visos pajamos apmokestinamos 20 %."
+    ],
+    "Effective tax rate": [
+      "Efektyvusis mokesčio tarifas",
+      "Efektyvusis tarifas susieja bendrą mokestį su pasirinkta pajamų baze. 150 mokestis nuo 1 000 pajamų atitinka 15 %, net jei didžiausias ribinis tarifas aukštesnis."
+    ],
+    "Progressive tax": [
+      "Progresinis mokestis",
+      "Progresinis mokestis taiko didesnius tarifus didesnėms bazės dalims. Hipotetinėje sistemoje pirmieji 100 su 10 % ir kiti 100 su 20 % duoda bendrą 30 mokestį."
+    ],
+    "Tax deduction": [
+      "Mokesčių atskaitymas",
+      "Atskaitymas paprastai mažina apmokestinamąją bazę, kai tai leidžiama. 500 bazė minus leistinas 100 atskaitymas tampa 400; faktinis tinkamumas priklauso nuo jurisdikcijos."
+    ],
+    "Tax credit": [
+      "Mokesčio kreditas",
+      "Kai kuriose sistemose mokesčio kreditas tiesiogiai sumažina apskaičiuotą mokestį. 80 mokestis minus tinkamas 20 kreditas palieka 60 pagal vietines taisykles."
+    ],
+    "VAT": [
+      "Pridėtinės vertės mokestis (PVM)",
+      "PVM yra vartojimo mokestis, paprastai renkamas gamybos ir platinimo etapais, atskaitant tinkamą pirkimo PVM. Taikant hipotetinį 20 % tarifą, 100 kaina be mokesčio tampa 120."
+    ],
+    "Capital gain": [
+      "Kapitalo prieaugis",
+      "Tai realizuotas ar įvertintas turto vertės padidėjimas, palyginti su įsigijimo savikaina. Pardavus už 130 po pirkimo už 100 gaunamas 30 prieaugis iki koregavimų; mokesčių taisyklės skiriasi."
+    ],
+    "Withholding tax": [
+      "Išskaičiuojamasis mokestis",
+      "Išskaičiavimas reiškia, kad mokėtojas sulaiko mokesčio sumą ir perveda ją pagal reikalavimus. 100 bendrasis mokėjimas su 10 išskaičiuota suma duoda 90 gautų pinigų; galutinė prievolė gali skirtis."
+    ],
+    "Tax residency": [
+      "Mokestinė rezidencija",
+      "Ji nustato asmens ar subjekto mokestinį statusą pagal taikomus įstatymus ir sutartis. Vien pilietybė tai lemia ne visada; svarbi gali būti faktinė buvimo vieta ir kiti ryšiai."
+    ],
+    "Insurance premium": [
+      "Draudimo įmoka",
+      "Įmoka yra kaina už draudimo apsaugą. Mokant po 20 per mėnesį, per metus kainuoja 240, jei tarifas nekinta; apsauga priklauso nuo poliso sąlygų."
+    ],
+    "Insurance deductible": [
+      "Draudimo išskaita (franšizė)",
+      "Išskaita yra suma, kurią apdraustasis padengia prieš taikomą kompensaciją. Jei apdraustas nuostolis 500, o išskaita 100, paprastas polisas gali išmokėti 400."
+    ],
+    "Coverage limit": [
+      "Draudimo apsaugos limitas",
+      "Limitas apriboja išmoką už nustatytus nuostolius pagal poliso sąlygas. 1 500 apdraustas nuostolis su 1 000 limitu gali palikti mažiausiai 500 neapmokėta."
+    ],
+    "Insurance exclusion": [
+      "Draudimo išimtis",
+      "Išimtis nurodo aplinkybes ar nuostolius, kurių polisas nedengia. Potvynio išimtis gali palikti potvynio žalą nekompensuotą, net jei kita vandens žala dengiama."
+    ],
+    "Insurance claim": [
+      "Draudimo išmokos prašymas",
+      "Tai prašymas gauti draudimo poliso išmoką po draudžiamojo įvykio. Prašymo pateikimas pradeda vertinimą; jis negarantuoja patvirtinimo."
+    ],
+    "Underwriting": [
+      "Rizikos vertinimas (underwriting)",
+      "Vertinama rizika ir nustatoma, ar ir kokiomis sąlygomis siūlyti draudimą ar finansavimą. Peržiūra gali lemti kitokią įmoką, limitą ar atsisakymą."
+    ],
+    "Reinsurance": [
+      "Perdraudimas",
+      "Perdraudimas pagal sutartį perkelia dalį draudiko rizikos kitam draudikui. Jis gali padėti paskirstyti didelius nuostolius, bet prideda perdraudiko riziką."
+    ],
+    "Debit card": [
+      "Debeto kortelė",
+      "Debeto kortelė paprastai naudoja susietos sąskaitos lėšas, o ne sukuria kredito kortelės skolą. Mokėjimas gali būti autorizuotas iki galutinio nurašymo iš sąskaitos."
+    ],
+    "Credit card": [
+      "Kredito kortelė",
+      "Kredito kortelė leidžia skolintis mokėjimams iki sutarto limito. 50 pirkinys gali padidinti negrąžintą skolą 50; palūkanos priklauso nuo grąžinimo ir sutarties sąlygų."
+    ],
+    "Payment authorization": [
+      "Mokėjimo autorizavimas",
+      "Autorizavimas patikrina, ar mokėjimas gali būti priimtas, ir gali laikinai rezervuoti sumą. Tai nebūtinai galutinis pinigų pervedimas prekybininkui."
+    ],
+    "Clearing": [
+      "Kliringas (tarpuskaita)",
+      "Kliringas apskaičiuoja ir suderina įsipareigojimus prieš atsiskaitymą. Jei du dalyviai vienas kitam skolingi 100 ir 70, tinkamas įskaitymas gali palikti 30 mokėjimo įsipareigojimą."
+    ],
+    "Chargeback": [
+      "Kortelės mokėjimo grąžinimas ginčo tvarka (chargeback)",
+      "Chargeback atšaukia kortelės mokėjimą per ginčo procesą pagal tinklo taisykles. Jis skiriasi nuo savanoriško prekybininko grąžinimo ir negarantuotas kiekvienam ginčui."
+    ],
+    "Refund": [
+      "Pinigų grąžinimas",
+      "Grąžinimas sugrąžina visą ankstesnį mokėjimą arba jo dalį. Grąžinus 20 nuo 50 pirkinio, grynasis mokėjimas yra 30, neatsižvelgiant į kitus mokesčius."
+    ],
+    "IBAN": [
+      "Tarptautinis banko sąskaitos numeris (IBAN)",
+      "IBAN yra standartizuotas sąskaitos identifikatorius dalyvaujančiose bankų sistemose. Jis identifikuoja sąskaitą, o ne jos slaptažodį; patikrink gavėjo duomenis prieš pervesdamas."
+    ],
+    "SWIFT": [
+      "SWIFT tinklas",
+      "SWIFT suteikia standartizuotą saugią pranešimų sistemą tarp finansų įstaigų. Pranešimai perduoda mokėjimo nurodymus; faktinis pervedimas užbaigiamas atitinkamose sąskaitose ar sistemose."
+    ],
+    "SEPA": [
+      "Bendra mokėjimų eurais erdvė (SEPA)",
+      "SEPA suderina tam tikrus mokėjimus eurais tarp dalyvaujančių šalių ir įstaigų. Ne kiekvienas tarptautinis pervedimas yra SEPA pervedimas; tinkamumas priklauso nuo schemos."
+    ],
+    "Remittance": [
+      "Pinigų perlaida",
+      "Perlaida dažniausiai reiškia pinigus, siunčiamus kitam asmeniui, dažnai į užsienį. Siunčiant 100 su 3 mokesčiu siuntėjui gali kainuoti 103, priklausomai nuo mokesčių taikymo."
+    ],
+    "Payment gateway": [
+      "Mokėjimo sąsaja (gateway)",
+      "Sąsaja nukreipia mokėjimo informaciją tarp prekybininko ir mokėjimo paslaugų. Ji padeda pateikti sandorio užklausas, bet nebūtinai yra lėšas laikanti įstaiga."
+    ],
+    "Acquiring": [
+      "Kortelių mokėjimų priėmimas (acquiring)",
+      "Tai prekybininkui teikiama kortelės mokėjimų priėmimo ir susijusio apdorojimo paslauga. Parduotuvė po atsiskaitymo gali gauti pardavimo įplaukas atėmus sutartinius mokesčius."
+    ],
+    "Escrow": [
+      "Sąlyginis deponavimas (escrow)",
+      "Escrow laiko pinigus ar turtą iki sutartų išleidimo sąlygų įvykdymo. Pavyzdžiui, tarpininkas gali atlaisvinti mokėjimą po dokumentais patvirtinto pristatymo; sąlygos ir rizika skiriasi."
+    ],
+    "Payment reconciliation": [
+      "Mokėjimų sutikrinimas",
+      "Sutikrinant mokėjimų įrašai lyginami su išrašais ir sąskaitomis faktūromis. Jei įrašuose 100, o bankas įskaito 97, skirtumas gali būti mokestis ar tirtina klaida."
+    ],
+    "Fixed expenses": [
+      "Pastoviosios išlaidos",
+      "Pastoviosios išlaidos išlieka palyginti stabilios pasirinktu laikotarpiu ar veiklos apimties diapazone. 400 mėnesinė nuoma gali būti pastovi net kintant maisto išlaidoms."
+    ],
+    "Variable expenses": [
+      "Kintamosios išlaidos",
+      "Kintamosios išlaidos keičiasi su veikla ar vartojimu. Mokant po 2 už kelionę, transportas kainuoja 20 už dešimt kelionių ir 40 už dvidešimt."
+    ],
+    "Disposable income": [
+      "Disponuojamosios pajamos",
+      "Tai po taikomų tiesioginių mokesčių ir panašių atskaitymų likusios pajamos pagal naudojamą apibrėžimą. 1 000 pajamų minus 150 palieka 850 išlaidoms ar taupymui."
+    ],
+    "Savings rate": [
+      "Taupymo norma",
+      "Taupymo norma sieja santaupas su apibrėžtu pajamų rodikliu. Sutaupius 100 iš 500 disponuojamųjų pajamų, norma yra 20 %."
+    ],
+    "Sinking fund": [
+      "Numatytų išlaidų fondas",
+      "Toks fondas atideda pinigus žinomoms būsimoms išlaidoms. Planuojamą 240 sąskaitą po dvylikos mėnesių galima finansuoti taupant po 20 per mėnesį."
+    ],
+    "Cash reserve": [
+      "Grynųjų pinigų rezervas",
+      "Rezervą sudaro lengvai prieinamos lėšos, laikomos neaiškiems poreikiams. Įmonė, pasilikusi 300 atlyginimų mokėjimo trikdžiams, laiko rezervą, o ne būtinai investuoja."
+    ],
+    "Debt consolidation": [
+      "Skolų konsolidavimas",
+      "Konsolidavimas sujungia kelias skolas į vieną finansavimo susitarimą. Mažiau mokėjimų gali supaprastinti administravimą, bet nauja bendra kaina gali būti didesnė."
+    ],
+    "Loan term": [
+      "Paskolos terminas",
+      "Paskolos terminas yra sutarta grąžinimo trukmė. Ilgesnis terminas gali sumažinti kiekvieną įmoką, tačiau padidinti bendras palūkanas kitoms sąlygoms esant panašioms."
+    ],
+    "Installment": [
+      "Įmoka",
+      "Įmoka yra suplanuotas dalinis mokėjimas įsipareigojimui padengti. Šešios įmokos po 50 padengia 300, jei nėra papildomų mokesčių."
+    ],
+    "Arrears": [
+      "Pradelstos skolos",
+      "Tai mokėtinos, bet iki reikalaujamos datos neapmokėtos sumos. Praleistas 40 mokėjimas gali sukurti 40 pradelstą skolą ir taikomus mokesčius."
+    ],
+    "Debt service": [
+      "Skolos aptarnavimas",
+      "Skolos aptarnavimas yra per laikotarpį mokėtina pagrindinė suma ir palūkanos. Per mėnesį sumokėjus 80 pagrindinės sumos ir 20 palūkanų, skolos aptarnavimas sudaro 100 iki kitų mokesčių."
+    ],
+    "Unemployment rate": [
+      "Nedarbo lygis",
+      "Nedarbo lygis yra bedarbių dalis darbo jėgoje pagal statistinį apibrėžimą. Esant 5 bedarbiams ir 95 dirbantiesiems jis yra 5 %, o ne 5 % visų gyventojų."
+    ],
+    "Productivity": [
+      "Produktyvumas",
+      "Produktyvumas sieja pagamintą produkciją su sąnaudomis, pavyzdžiui, darbo valandomis. 60 vienetų per dešimt valandų duoda šešis vienetus per valandą, nepriklausomai nuo pardavimo kainos."
+    ],
+    "Business cycle": [
+      "Ekonomikos ciklas",
+      "Ekonomikos ciklas apibūdina besikeičiančius ekonominės veiklos plėtros ir susitraukimo laikotarpius. Jo fazės neturi fiksuoto kalendoriaus ar prognozuojamos trukmės."
+    ],
+    "Money supply": [
+      "Pinigų pasiūla",
+      "Pinigų pasiūla matuoja pinigams artimus likučius apibrėžtais agregatais. Gali būti įtraukti grynieji pinigai ir tinkami bankų indėliai; skirtingi agregatai apima skirtingas priemones."
+    ],
+    "Quantitative tightening (QT)": [
+      "Kiekybinis griežtinimas (QT)",
+      "QT mažina centrinio banko laikomą turtą, pavyzdžiui, leidžiant vertybiniams popieriams sueiti terminą be visiško reinvestavimo. Jo poveikis likvidumui ir palūkanoms priklauso nuo sąlygų."
+    ],
+    "Yield curve": [
+      "Pajamingumo kreivė",
+      "Pajamingumo kreivė lygina panašių skolos priemonių pajamingumą skirtingais terminais. Vienų metų 3 % ir dešimties metų 4 % pajamingumas iliustruoja kylantį nuolydį šiuose taškuose."
+    ],
+    "Primary market": [
+      "Pirminė rinka",
+      "Pirminė rinka parduoda naujai išleistus vertybinius popierius investuotojams. Naujas akcijas leidžianti įmonė gali gauti įplaukas; vėlesnis perpardavimas yra atskiras sandoris."
+    ],
+    "Secondary market": [
+      "Antrinė rinka",
+      "Antrinėje rinkoje prekiaujama anksčiau išleistais vertybiniais popieriais tarp jų turėtojų. Perkant esamą akciją iš kito investuotojo paprastai tiesiogiai nefinansuojamas emitentas."
+    ],
+    "Issuer": [
+      "Emitentas",
+      "Emitentas kuria vertybinius popierius ar priemones pagal taikomas taisykles. Įmonė, išleidžianti obligacijas, prisiima sutartinius įsipareigojimus obligacijų savininkams."
+    ],
+    "Broker": [
+      "Brokeris",
+      "Brokeris tarpininkauja klientų sandoriuose pagal savo paslaugos sąlygas. Jis gali imti komisinius ar kitą atlygį; vykdymo ir saugojimo tvarka skiriasi."
+    ],
+    "Benchmark index": [
+      "Lyginamasis indeksas (benchmark)",
+      "Lyginamasis indeksas seka nustatytą krepšelį ar rinkos segmentą. 6 % grąžos portfelis, kai jo tinkamas lyginamasis indeksas duoda 8 %, atsiliko dviem procentiniais punktais."
+    ],
+    "Treasury bill": [
+      "Iždo vekselis",
+      "Iždo vekselis yra trumpalaikė valstybės skolos priemonė, dažnai parduodama žemiau nominaliosios vertės. Pirkimas už 98 ir 100 gavimas termino pabaigoje duoda 2 iki sąnaudų."
+    ],
+    "Convertible bond": [
+      "Konvertuojamoji obligacija",
+      "Tokia obligacija gali būti keičiama į nustatytas akcijas pagal jos sąlygas. Vertė priklauso nuo skolos grąžinimo perspektyvų ir konvertavimo teisių."
+    ],
+    "Forward contract": [
+      "Išankstinis sandoris (forward)",
+      "Forward šiandien sutaria sandorį ar atsiskaitymą būsimą dieną. Skirtingai nuo standartizuotų biržoje prekiaujamų futures, forward dažnai derinami individualiai ir sukelia sandorio šalies riziką."
+    ],
+    "Swap contract": [
+      "Apsikeitimo sandoris (swap)",
+      "Swap keičia sutartus pinigų srautus ar ekspozicijas tarp šalių. Palūkanų apsikeitimo sandoriu pagal sutartį galima keisti fiksuotųjų palūkanų mokėjimus į kintamųjų."
+    ],
+    "Option premium": [
+      "Opciono premija",
+      "Premija yra už opcioną sumokėta kaina. Sumokėjus po 3 už pirkimo opcioną, kurio vidinė vertė termino pabaigoje 5, grynasis rezultatas yra 2 vienetui iki mokesčių."
+    ],
+    "Gross profit": [
+      "Bendrasis pelnas",
+      "Bendrasis pelnas yra pajamos minus atitinkama pardavimų savikaina. 250 pajamų ir 150 pardavimų savikaina duoda 100 bendrojo pelno iki kitų sąnaudų."
+    ],
+    "Operating profit": [
+      "Veiklos pelnas",
+      "Veiklos pelnas matuoja veiklos rezultatą pagal taikomą apskaitos pateikimą. 100 bendrasis pelnas minus 60 veiklos sąnaudų duoda 40 supaprastintame pavyzdyje."
+    ],
+    "Retained earnings": [
+      "Nepaskirstytasis pelnas",
+      "Jis kaupia pripažintą pelną atėmus paskirstymus ir susijusius koregavimus. 50 pelno su 20 dividendų padidina nepaskirstytąjį pelną 30 prieš kitus pokyčius."
+    ],
+    "Inventory": [
+      "Atsargos",
+      "Atsargos apima parduoti ar gamybai laikomas prekes ir medžiagas. Nupirkus dešimt prekių po 5 sukuriama 50 atsargų savikaina iki kitų tinkamų sąnaudų ar vertės nurašymo."
+    ],
+    "Accrual accounting": [
+      "Kaupimo principo apskaita",
+      "Ji pripažįsta ekonominius įvykius, kai tenkinami pripažinimo kriterijai, o ne tik judant pinigams. Suteikta paslauga gali sukurti pajamas, kol klientas dar nesumokėjo."
+    ],
+    "Cash accounting": [
+      "Pinigų principo apskaita",
+      "Pinigų principo apskaita paprastai registruoja įplaukas ir išmokas pinigams faktiškai pereinant pagal jos taisykles. Klientui sumokėjus kitą mėnesį, įplauka gali būti registruota tą mėnesį."
+    ],
+    "Contribution margin": [
+      "Padengimo marža",
+      "Padengimo marža yra pardavimo pajamos minus kintamosios sąnaudos. Pardavimas už 20 su 12 kintamųjų sąnaudų palieka 8 pastoviosioms sąnaudoms ir pelnui padengti."
+    ],
+    "Markup": [
+      "Antkainis",
+      "Antkainis matuoja padidėjimą virš savikainos, paprastai kaip jos procentą. 80 savikaina ir 100 pardavimo kaina duoda 25 % antkainį, bet 20 % bendrąją maržą."
+    ],
+    "Burn rate": [
+      "Pinigų sunaudojimo tempas (burn rate)",
+      "Grynasis sunaudojimo tempas rodo, kaip greitai mažėja grynųjų pinigų rezervai. Jei startuolis per mėnesį išleidžia 50 ir gauna 20, supaprastintas grynasis sunaudojimas yra 30 per mėnesį."
+    ],
+    "Cash runway": [
+      "Pinigų išsilaikymo laikotarpis (cash runway)",
+      "Runway įvertina, kiek užteks prieinamų pinigų esant numatomam sunaudojimo tempui. 300 grynųjų ir 30 mėnesinis grynasis sunaudojimas reiškia dešimt mėnesių, jei sąlygos nekinta."
+    ],
+    "Tick size": [
+      "Mažiausias kainos žingsnis (tick size)",
+      "Tick size yra mažiausias leidžiamas kainos pokytis prekybos vietoje. Esant 0,05 žingsniui, 10,00 ir 10,05 kotiruotės gali galioti, o 10,03 – ne."
+    ],
+    "Lot size": [
+      "Sandorio loto dydis",
+      "Loto dydis nustato prekybos kiekį ar leistiną kiekio žingsnį. 10 vienetų lotas gali reikšti, kad pavedimai pateikiami 10 kartotiniais pagal rinkos taisykles."
+    ],
+    "Notional value": [
+      "Nominalioji pozicijos vertė",
+      "Nominalioji vertė matuoja pagrindinę pozicijos ekspoziciją. Sutartis dėl 20 vienetų po 50 turi 1 000 nominaliąją vertę, kuri nebūtinai lygi sumokėtai maržai."
+    ],
+    "Good-till-cancelled (GTC)": [
+      "Galioja iki atšaukimo (GTC)",
+      "GTC išlaiko pavedimą aktyvų iki įvykdymo, atšaukimo ar prekybos vietos nustatytos pabaigos. Etiketė negarantuoja neriboto galiojimo visose platformose."
+    ],
+    "Immediate-or-cancel (IOC)": [
+      "Įvykdyti nedelsiant arba atšaukti (IOC)",
+      "IOC vykdomas nedelsiant leistina apimtimi, o neįvykdytas likutis atšaukiamas. Jei iš 50 galima įvykdyti tik 30, likę 20 pagal įprastas IOC taisykles atšaukiami."
+    ],
+    "Fill-or-kill (FOK)": [
+      "Įvykdyti visą arba atšaukti (FOK)",
+      "FOK reikalauja nedelsiamo visiško įvykdymo arba atšaukimo. Pavedimas dėl 50, kai prieinama tik 30, pagal įprastas FOK taisykles nebus iš dalies įvykdytas."
+    ],
+    "Mark price": [
+      "Atskaitos kaina (mark price)",
+      "Kai kurios išvestinių priemonių platformos naudoja apskaičiuotą atskaitos kainą nerealizuotiems rezultatams arba likvidavimui. Ji gali skirtis nuo paskutinės sandorio kainos pagal platformos metodiką."
+    ],
+    "Margin call": [
+      "Papildomos maržos reikalavimas (margin call)",
+      "Reikalaujama papildomo užstato ar mažesnės ekspozicijos, kai pažeidžiamas reikalavimas. Kai kurios platformos likviduoja automatiškai, nesuteikdamos laiko sureaguoti."
+    ],
+    "Doji": [
+      "Doji žvakė",
+      "Doji žvakės atidarymo ir uždarymo kainos lygios arba labai artimos. Ji nusako neapsisprendimą ar pusiausvyrą intervale, o ne garantuotą lūžį."
+    ],
+    "Hammer candlestick": [
+      "Plaktuko žvakė (hammer)",
+      "Plaktuko forma turi mažą kūną arti viršaus ir ilgą apatinį šešėlį, dažnai aptariamą po kritimo. Ji apibūdina kainos atmetimą laikotarpiu, bet neįrodo atsigavimo."
+    ],
+    "Engulfing pattern": [
+      "Apgaubimo modelis (engulfing)",
+      "Paprastai reiškia, kad antrasis tikrasis kūnas priešinga kryptimi apgaubia ankstesnį kūną. Modelio interpretavimas priklauso nuo konteksto ir nėra prognozės tikrumas."
+    ],
+    "Momentum": [
+      "Impulsas (momentum)",
+      "Impulsas apibūdina pastarojo meto kainų judėjimo greitį ar stiprumą. Kilimas nuo 100 iki 110 per penkis laikotarpius pagal šį matą turi paprastą kainų impulsą 10."
+    ],
+    "Stochastic oscillator": [
+      "Stochastinis osciliatorius",
+      "Jis lygina uždarymo kainą su naujausiu maksimumo ir minimumo diapazonu. 90 uždarymo kaina 50–100 diapazone pagal įprastą formulę duoda neapdorotą %K 80."
+    ],
+    "False breakout": [
+      "Klaidingas pramušimas",
+      "Jis įvyksta, kai kaina išeina už lygio, bet vėliau grįžta į ankstesnį diapazoną. Pakilimas virš 100 ir grįžimas iki 98 gali tai iliustruoti retrospektyviai."
+    ],
+    "Market risk": [
+      "Rinkos rizika",
+      "Rinkos rizika – ekspozicija rinkos kainų, palūkanų normų ar valiutų kursų pokyčiams. 100 vertės turtas, nukritęs iki 80, rodo galimą 20 rinkos nuostolį."
+    ],
+    "Credit risk": [
+      "Kredito rizika",
+      "Tai galimybė, kad skolininkas arba emitentas nevykdys sutartų mokėjimų. Obligacija gali prarasti vertę, jei blogėja emitento grąžinimo gebėjimas."
+    ],
+    "Liquidity risk": [
+      "Likvidumo rizika",
+      "Ji apima sunkumą parduoti turtą priimtinomis kainomis arba laiku įvykdyti mokėjimus. Tariama 100 vertė nepadeda, jei prireikus pinigų nėra pirkėjo."
+    ],
+    "Operational risk": [
+      "Operacinė rizika",
+      "Operacinė rizika kyla dėl procesų, žmonių, sistemų gedimų ar išorinių įvykių. Mokėjimo sistemos sutrikimas gali sukelti nuostolių net jei turto kainos stabilios."
+    ],
+    "Concentration risk": [
+      "Koncentracijos rizika",
+      "Tai per didelė ekspozicija vienam turtui, emitentui ar bendram rizikos šaltiniui. Penkių vienos pramonės aktyvų laikymas vis tiek gali palikti didelę bendrą ekspoziciją."
+    ],
+    "Scenario analysis": [
+      "Scenarijų analizė",
+      "Scenarijų analizė nagrinėja rezultatus esant skirtingoms prielaidoms. 5 %, 15 % ir 30 % pardavimų kritimo palyginimas padeda ištirti jautrumą neprognozuojant tikimybių."
+    ],
+    "Stress testing": [
+      "Testavimas nepalankiausiomis sąlygomis",
+      "Jis nagrinėja atsparumą esant sunkioms, bet tikėtinoms prielaidoms. Didelio kainos kritimo ir vėluojančių mokėjimų testas gali atskleisti silpnąsias vietas; jis neapima visų ateities įvykių."
+    ],
+    "Total token supply": [
+      "Bendra žetonų pasiūla",
+      "Bendra pasiūla paprastai skaičiuoja išleistus žetonus atėmus pripažintus sudegintus. Jei išleista 1 000 ir sudeginta 100, pagal šį apibrėžimą bendra pasiūla yra 900; dalis gali likti užrakinta."
+    ],
+    "Initial coin offering (ICO)": [
+      "Pradinis monetų siūlymas (ICO)",
+      "ICO paskirsto žetonus projekto ištekliams pritraukti. Žetonų teisės, informacijos atskleidimas, reguliacinis vertinimas ir projekto nesėkmės tikimybė labai skiriasi."
+    ],
+    "Utility token": [
+      "Naudojimo žetonas (utility token)",
+      "Toks žetonas paprastai sukuriamas prieigai prie paslaugos ar funkcijos suteikti. Vien etiketė nenustato teisinės klasifikacijos, išpirkimo teisių ar kainos stabilumo."
+    ],
+    "Tokenized asset": [
+      "Žetonizuotas turtas",
+      "Žetonizavimas atspindi turtą ar susijusį reikalavimą skaitmeniniais žetonais. Žetonas, susietas su nuosavybe, automatiškai nesuteikia teisinės nuosavybės; svarbūs dokumentai ir įgyvendinamos teisės."
+    ],
+    "Real-world assets (RWA)": [
+      "Realiojo pasaulio turtas (RWA)",
+      "Kriptoturto srityje RWA nurodo už blokų grandinės ribų esantį turtą ar reikalavimus, atstovaujamus ar naudojamus blokų grandinės sistemose. Su obligacija susietas žetonas priklauso nuo teisinių ir saugojimo susitarimų už grandinės ribų."
+    ],
+    "Digital signature": [
+      "Skaitmeninis parašas",
+      "Kriptografinis parašas leidžia kitiems viešuoju raktu patikrinti autorizaciją ir pranešimo vientisumą. Pakeitus pasirašytą sandorį, parašas paprastai tampa negaliojantis; jis neslepia pranešimo."
+    ],
+    "Merkle tree": [
+      "Merkle medis",
+      "Merkle medis jungia maišos reikšmes į šaknį, kriptografiškai susietą su duomenų rinkiniu. Įtraukimo įrodymas leidžia patikrinti vieną įrašą naudojant nedidelį maišų rinkinį, o ne atsisiunčiant visus įrašus."
+    ],
+    "Chain reorganization": [
+      "Grandinės reorganizacija",
+      "Reorganizacija pakeičia neseniai priimtą grandinės istoriją kita galiojančia pagal konsensuso taisykles. Anksčiau įtraukti sandoriai gali vėl laukti arba būti įtraukti kitur."
+    ],
+    "Account abstraction": [
+      "Sąskaitos abstrakcija",
+      "Ji leidžia programuojamą sandorių autorizaciją vietoje išimtinio priklausymo nuo vieno rakto. Išmanioji sąskaita pagal kodą gali reikalauti kelių patvirtinimų ar palaikyti atkūrimą."
+    ],
+    "Maximal extractable value (MEV)": [
+      "Didžiausia išgaunama vertė (MEV)",
+      "MEV nurodo vertę, gaunamą pasirenkant sandorių įtraukimą ir išdėstymą blokuose. Tokios paskatos gali paveikti naudotojų vykdymo sąnaudas ir tinklo dizainą."
+    ],
+    "EVM": [
+      "Ethereum virtualioji mašina (EVM)",
+      "EVM yra Ethereum išmaniųjų sutarčių baitkodo vykdymo aplinka. Mazgai apdoroja operacijas pagal bendras taisykles, kad galėtų susitarti dėl būsenos pokyčių."
+    ],
+    "Liquidity mining": [
+      "Likvidumo kasyba",
+      "Ji atlygina už tinkamą likvidumo teikimą paskatomis, dažnai žetonais. Atlygiai gali prarasti vertę ir nepadengti pagrindinės pozicijos nuostolių."
+    ],
+    "Health factor": [
+      "Pozicijos būklės koeficientas (health factor)",
+      "Kai kurie skolinimo protokolai jį apskaičiuoja iš koreguoto užstato ir skolos. Reikšmė arti protokolo likvidavimo ribos rodo pažeidžiamumą; formulės skiriasi."
+    ],
+    "Price impact": [
+      "Poveikis kainai (price impact)",
+      "Tai prieinamos kotiruotės pokytis dėl paties sandorio dydžio. Didesni mainai mažo gylio telkinyje gali duoti prastesnę vidutinę kainą net be išorinių sandorių."
+    ],
+    "Protocol treasury": [
+      "Protokolo iždas",
+      "Protokolo iždas laiko išteklius patvirtintoms reikmėms, pavyzdžiui, plėtrai ar paskatoms. Jo turtas nebūtinai gali būti paskirstytas žetonų savininkams."
+    ],
+    "Social engineering": [
+      "Socialinė inžinerija",
+      "Socialinė inžinerija manipuliuoja žmonėmis siekdama, kad jie atskleistų informaciją ar patvirtintų veiksmus. Tariamai skubus pagalbos prašymas gali būti sukurtas apeiti įprastą tikrinimą."
+    ],
+    "Address poisoning": [
+      "Adresų užnuodijimas (address poisoning)",
+      "Šia apgaule siekiama, kad sandorių istorijoje atsirastų klaidinantis adresas. Viso paskirties adreso palyginimas su nepriklausomai patikrintu adresu padeda išvengti klaidingų pervedimų."
+    ],
+    "Recovery scam": [
+      "Turto atkūrimo apgaulė",
+      "Atkūrimo apgaulės žada atgauti prarastą turtą mainais į mokesčius ar konfidencialią informaciją. Garantuoto atkūrimo pažadas nėra gebėjimo įrodymas; neatskleisk piniginės paslapčių."
+    ],
+    "Loss aversion": [
+      "Nuostolių vengimas",
+      "Tai polinkis nuostolius jausti stipriau už lygiaverčius laimėjimus. Prarasti 10 gali būti skaudžiau, nei malonu laimėti 10, ir tai veikia sprendimus."
+    ],
+    "Confirmation bias": [
+      "Patvirtinimo šališkumas",
+      "Šis šališkumas teikia pirmenybę informacijai, palaikančiai esamus įsitikinimus. Žmogus gali pastebėti teigiamas turimo aktyvo prognozes ir ignoruoti patikimus priešingus įrodymus."
+    ],
+    "Sunk cost fallacy": [
+      "Negrąžinamų sąnaudų klaida",
+      "Ši klaida negrąžinamas praeities išlaidas laiko priežastimi tęsti. Jau išleisti pinigai negrąžinami vien išleidžiant daugiau; būsimos sąnaudos ir nauda vertinamos atskirai."
+    ]
+  }
+}
