@@ -1,0 +1,1510 @@
+{
+  "version": 1,
+  "locale": "sq",
+  "entries": {
+    "Budget": [
+      "Buxheti",
+      "Buxheti planifikon të ardhurat dhe shpenzimet gjatë një periudhe. Me të ardhura 1.000 dhe shpenzime 800, mbeten 200 për t'u shpërndarë."
+    ],
+    "Savings": [
+      "Kursimet",
+      "Kursimet janë burime të lëna mënjanë për nevoja të ardhshme. Kursimi i 50 çdo muaj për 12 muaj grumbullon 600 para interesit."
+    ],
+    "Inflation": [
+      "Inflacioni",
+      "Inflacioni është rritje e qëndrueshme e nivelit të përgjithshëm të çmimeve, që ul fuqinë blerëse. Nëse një shportë kushton 100 dhe më pas 110, çmimi i saj është rritur me 10%."
+    ],
+    "Liquidity": [
+      "Likuiditeti",
+      "Likuiditeti është aftësia për të tregtuar shpejt pa ndryshuar shumë çmimin. Një treg me shumë blerës pranë çmimit aktual është më likuid se një treg me vetëm një ofertë blerjeje të largët."
+    ],
+    "Interest": [
+      "Interesi",
+      "Interesi është kostoja e huamarrjes ose pagesa për dhënien e kapitalit hua. Me interes të thjeshtë vjetor 5%, 1.000 sjellin ose kushtojnë 50 gjatë një viti para tarifave."
+    ],
+    "Diversification": [
+      "Diversifikimi",
+      "Diversifikimi shpërndan ekspozimin ndër burime të ndryshme rreziku. Mbajtja e tre aktiveve që reagojnë ndryshe ndaj ngjarjeve mund të ulë përqendrimin, por nuk eliminon humbjet."
+    ],
+    "Risk": [
+      "Rreziku",
+      "Rreziku është pasiguria për rezultatet, përfshirë humbjen, qasjen e vonuar ose dështimin. Një aktiv që mund të bjerë me 20% ka rrezik humbjeje edhe nëse mund të rritet."
+    ],
+    "Cash flow": [
+      "Fluksi monetar",
+      "Fluksi monetar mat paratë e arkëtuara dhe të paguara realisht. Një biznes që merr 300 dhe paguan 400 këtë javë ka fluks monetar neto −100, edhe nëse ka regjistruar fitim."
+    ],
+    "Asset": [
+      "Aktivi",
+      "Një aktiv është burim i kontrolluar ose zotëruar që mund të sjellë përfitim ekonomik. Paratë e gatshme, pajisjet ose një kërkesë financiare mund të jenë aktive; vlera e tyre mund të ndryshojë."
+    ],
+    "Liability": [
+      "Detyrimi",
+      "Një detyrim është një përgjegjësi ekzistuese për të transferuar burime. Një bilanc kredie prej 500 është detyrim edhe nëse shlyerja duhet bërë vitin tjetër."
+    ],
+    "Order": [
+      "Urdhri",
+      "Një urdhër i jep tregut udhëzime për blerje ose shitje sipas kushteve të caktuara. Oferta e 100 njësive për 50 njësi të një aktivi tjetër krijon urdhër, jo domosdoshmërisht transaksion të kryer."
+    ],
+    "Limit order": [
+      "Urdhri me çmim limit",
+      "Limiti i blerjes cakton çmimin maksimal, ndërsa limiti i shitjes çmimin minimal. Një limit blerjeje 10 lejon 10 ose më pak, por mund të mbetet i paekzekutuar. Përputhja automatike e SunPoint Center përdor çmim dhe sasi të sakta."
+    ],
+    "Order book": [
+      "Libri i urdhrave",
+      "Libri tregon ofertat e mbetura për blerje e shitje në çmime dhe sasi të ndryshme. Një ofertë për blerje të 10 njësive me çmim 5 nuk provon që tashmë është kryer tregti me çmimin 5."
+    ],
+    "Trading pair": [
+      "Çifti i tregtimit",
+      "Çifti shpreh çmimin e një aktivi në një tjetër. Në A/B me çmim 2, një A kushton dy B. SP dhe MV janë shembuj të aktiveve virtuale të projektit."
+    ],
+    "Trading volume": [
+      "Vëllimi i tregtimit",
+      "Vëllimi mat transaksionet e ekzekutuara gjatë një periudhe, në njësi ose në vlerë të kuotuar. Tregtitë e 10 dhe 15 njësive japin vëllim 25 njësi; urdhrat e hapur nuk llogariten."
+    ],
+    "Candlestick": [
+      "Qiri japonez (candlestick)",
+      "Qiriu përmbledh çmimet e hapjes, maksimumit, minimumit dhe mbylljes gjatë një intervali. Me O=10, H=14, L=9, C=12, trupi shtrihet nga 10 në 12 dhe hijet arrijnë 9 dhe 14."
+    ],
+    "Spread": [
+      "Diferenca blerje-shitje (spread)",
+      "Spread është diferenca midis çmimit më të mirë të shitjes dhe ofertës më të mirë të blerjes. Nëse blerësit ofrojnë 98 dhe shitësit kërkojnë 100, spread është 2; është kosto e tërthortë e tregtimit, jo tarifë."
+    ],
+    "Reserved assets": [
+      "Aktivet e rezervuara",
+      "Aktivet e rezervuara për urdhër të hapur nuk mund të shpenzohen sërish. Nëse nga një bilanc 100 janë rezervuar 30, vetëm 70 mbeten të disponueshme deri në ekzekutim ose çlirim."
+    ],
+    "Volatility": [
+      "Volatiliteti",
+      "Volatiliteti përshkruan madhësinë e ndryshimeve të çmimeve, jo drejtimin e tyre. Një çmim që lëviz nga 100 në 120 e më pas në 90 është më i ndryshueshëm se një që qëndron pranë 100."
+    ],
+    "Commission": [
+      "Komisioni",
+      "Komisioni është tarifë e përcaktuar për një shërbim ose tregti. Me një tarifë 2% mbi 100, tarifa është 2; tarifat faktike varen nga rregullat përkatëse."
+    ],
+    "Income": [
+      "Të ardhurat",
+      "Të ardhurat janë vlera e fituar gjatë një periudhe. Paga 800 dhe 100 nga puna e pavarur japin të ardhura 900 para zbritjeve."
+    ],
+    "Expense": [
+      "Shpenzimi",
+      "Shpenzimi është kostoja për të plotësuar një nevojë ose për të operuar biznesin. Qiraja 300 dhe ushqimi 200 japin gjithsej 500 shpenzime."
+    ],
+    "Profit": [
+      "Fitimi",
+      "Fitimi është të ardhurat minus shpenzimet e zbatueshme gjatë një periudhe. Të ardhurat 500 minus kostoja 350 japin fitim 150 para tatimeve ende të pallogaritura."
+    ],
+    "Loss": [
+      "Humbja",
+      "Humbja lind kur kostot tejkalojnë të ardhurat ose një aktiv shitet nën koston e tij. Blerja me 100 dhe shitja me 80 japin humbje 20 para tarifave."
+    ],
+    "Net worth": [
+      "Pasuria neto",
+      "Pasuria neto është aktivet minus detyrimet. Aktivet 5.000 dhe borxhet 2.000 lënë pasuri neto 3.000."
+    ],
+    "Principal": [
+      "Kryegjëja e huasë (principali)",
+      "Kryegjëja është shuma fillestare ose e pashlyer pa interesin. Për një hua 1.000 me interes 50, kryegjëja fillestare është 1.000."
+    ],
+    "Compound interest": [
+      "Interesi i përbërë",
+      "Kapitalizimi zbaton kthimin si mbi kryegjënë, ashtu edhe mbi kthimin e akumuluar. Me normë vjetore konstante 10%, 100 bëhen 110 e pastaj 121 pas dy vjetësh, pa tarifa."
+    ],
+    "Purchasing power": [
+      "Fuqia blerëse",
+      "Fuqia blerëse tregon çfarë mund të blihet me një shumë. Nëse buka shtrenjtohet nga 2 në 2,5, të njëjtat 10 blejnë katër bukë në vend të pesë."
+    ],
+    "Deflation": [
+      "Deflacioni",
+      "Deflacioni është rënie e qëndrueshme e nivelit të përgjithshëm të çmimeve. Rënia e përgjithshme prej 2% ndryshon nga ulja e çmimit të një produkti; barra e borxhit mund të rritet në terma realë."
+    ],
+    "Emergency fund": [
+      "Fondi i emergjencës",
+      "Është kursim i arritshëm për kosto të papritura ose humbje të ardhurash. Një riparim i papritur me kosto 300 ilustron rëndësinë e likuiditetit."
+    ],
+    "Debt": [
+      "Borxhi",
+      "Borxhi është vlerë e marrë hua që i detyrohet një pale tjetër sipas kushteve të dakorduara. Një hua 1.000 e shlyer me pesë pagesa nga 220 kushton 100 mbi kryegjënë."
+    ],
+    "Collateral": [
+      "Kolaterali (garancia)",
+      "Kolaterali siguron një detyrim dhe mund të merret ose shitet sipas marrëveshjes në rast mosshlyerjeje. Një hua e siguruar me aktiv me vlerë 200 mund ta vërë atë aktiv në rrezik."
+    ],
+    "Exchange rate": [
+      "Kursi i këmbimit",
+      "Kursi shpreh çmimin e një monedhe në një tjetër. Me kurs 2 B për A, 10 A këmbehen me 20 B para diferencës së çmimit dhe tarifave."
+    ],
+    "Real return": [
+      "Kthimi real",
+      "Kthimi real korrigjon kthimin nominal për inflacionin. Fitimi nominal 10% me inflacion 5% është rreth 4,76% real: 1,10/1,05−1."
+    ],
+    "ROI": [
+      "Kthimi mbi investimin (ROI)",
+      "ROI krahason fitimin neto me koston fillestare. Kostoja 100 dhe të ardhurat neto 120 japin ROI 20%; ky tregues nuk merr vetvetiu parasysh kohën."
+    ],
+    "Portfolio": [
+      "Portofoli",
+      "Portofoli është një grup aktivesh që mbahen. Nëse zotërimet 60 dhe 40 japin gjithsej 100, peshat fillestare janë 60% dhe 40%."
+    ],
+    "Drawdown": [
+      "Rënia nga kulmi (drawdown)",
+      "Drawdown mat rënien nga një kulm i mëparshëm. Një portofol që bie nga 1.000 në 750 ka rënie 25%; rikthimi në 1.000 kërkon rritje 33,3%."
+    ],
+    "Position size": [
+      "Madhësia e pozicionit",
+      "Madhësia e pozicionit është shuma e ekspozuar në një tregti. Me blerjen e 100 njësive me çmim 2, ekspozimi nominal është 200; ndryshon nga humbja e mundshme."
+    ],
+    "Risk/reward ratio": [
+      "Raporti rrezik/shpërblim",
+      "Raporti krahason humbjen e planifikuar me një fitim të mundshëm. Rrezikimi i 10 për fitim të mundshëm 20 jep 1:2; nuk tregon probabilitetin e suksesit."
+    ],
+    "Bid": [
+      "Oferta e blerjes (bid)",
+      "Bid është çmimi i ofruar nga një blerës. Oferta 9 dhe 10 e bëjnë 10 ofertën më të mirë të blerjes, me kusht që urdhrat të jenë aktivë."
+    ],
+    "Ask": [
+      "Çmimi i kërkuar i shitjes (ask)",
+      "Ask është çmimi që kërkon shitësi. Ofertat aktive me 11 dhe 12 e bëjnë 11 çmimin më të mirë të shitjes."
+    ],
+    "Market order": [
+      "Urdhri i tregut",
+      "Urdhri i tregut kërkon ekzekutim të menjëhershëm ndaj urdhrave të disponueshëm, jo çmim të garantuar. Urdhri i madh mund të ekzekutohet me disa çmime."
+    ],
+    "Stop order": [
+      "Urdhri stop",
+      "Urdhri stop aktivizohet kur arrihet një çmim aktivizimi sipas rregullave të platformës. Një stop-market me aktivizim në 90 mund të ekzekutohet nën 90 gjatë rënies së shpejtë."
+    ],
+    "Stop-limit order": [
+      "Urdhri stop-limit",
+      "Çmimi i aktivizimit çliron një urdhër limit, jo urdhër tregu. Një stop shitjeje në 90 me limit 88 mund të mbetet i paekzekutuar nëse çmimi bie papritur në 85."
+    ],
+    "Fill": [
+      "Ekzekutimi i urdhrit (fill)",
+      "Ekzekutimi është pjesa e kryer e një urdhri. Nëse tregtohen 30 nga 100 njësi, urdhri ka ekzekutim të pjesshëm 30 dhe mbeten 70, kur mbështetet ekzekutimi i pjesshëm."
+    ],
+    "Maker": [
+      "Ofruesi i likuiditetit (maker)",
+      "Një maker shton një urdhër në pritje në librin e urdhrave. Një limit blerjeje nën çmimin më të mirë të shitjes shpesh shton likuiditet në vend të ekzekutimit të menjëhershëm."
+    ],
+    "Taker": [
+      "Marrësi i likuiditetit (taker)",
+      "Një taker tregton ndaj një urdhri ekzistues, duke konsumuar likuiditetin në dispozicion. Një blerje tregu që përputhet me një urdhër shitjeje ekzistues është shembull tipik."
+    ],
+    "Slippage": [
+      "Rrëshqitja e çmimit (slippage)",
+      "Rrëshqitja është diferenca midis çmimit të pritshëm dhe faktik të ekzekutimit. Të presësh 10 por të paguash 10,2 do të thotë rrëshqitje e pafavorshme 0,2 për njësi."
+    ],
+    "Market depth": [
+      "Thellësia e tregut",
+      "Thellësia është sasia e ofruar në nivele të ndryshme çmimi. Nëse vetëm 5 njësi janë në dispozicion me 10 dhe 20 me 11, blerja e 10 njësive mund të arrijë nivelin e dytë."
+    ],
+    "Spot market": [
+      "Tregu i menjëhershëm (spot)",
+      "Tregu spot tregton aktive për dorëzim sipas rregullave të zakonshme të shlyerjes së platformës. Blerja e një monedhe spot ndryshon nga blerja e një kontrate që ndjek çmimin e saj."
+    ],
+    "Futures": [
+      "Kontrata e së ardhmes (futures)",
+      "Kontrata futures përcakton ekspozimin ndaj një aktivi për shlyerje në të ardhmen sipas kushteve të standardizuara. Mund të fitojë ose humbë vlerë pa zotëruar aktivin bazë."
+    ],
+    "Perpetual contract": [
+      "Kontratë e përhershme (perpetual)",
+      "Një derivativ i përhershëm përgjithësisht nuk ka afat fiks skadimi. Pagesat e financimit dhe rregullat e marzhit ndikojnë në koston e tij; pozicionet mund të likuidohen."
+    ],
+    "Leverage": [
+      "Leva financiare",
+      "Leva zmadhon ekspozimin në raport me kapitalin. Me marzh 100 dhe levë 5×, ekspozimi është 500; një lëvizje e pafavorshme 10% korrespondon me 50 para kostove të tjera."
+    ],
+    "Margin": [
+      "Marzhi",
+      "Marzhi është kolaterali i kërkuar për të mbështetur ekspozimin me levë. Kërkesat fillestare dhe të mirëmbajtjes ndryshojnë; rënia nën marzhin e mirëmbajtjes mund të shkaktojë likuidim."
+    ],
+    "Liquidation": [
+      "Likuidimi i detyruar",
+      "Likuidimi është reduktim ose mbyllje e detyruar sipas rregullave të kolateralit. Një pozicion me levë mund të mbyllet para se zotëruesi të zgjedhë të dalë; tarifat dhe boshllëqet e çmimit mund t'i rëndojnë humbjet."
+    ],
+    "Long position": [
+      "Pozicioni i gjatë (long)",
+      "Pozicioni long zakonisht përfiton kur çmimi i aktivit rritet dhe humbet kur bie. Blerja me 10 dhe shitja me 12 japin 2 për njësi para kostove."
+    ],
+    "Short position": [
+      "Pozicioni i shkurtër (short)",
+      "Pozicioni short zakonisht përfiton kur çmimi bie dhe humbet kur rritet. Shitja e aktiveve të marra hua me 10 dhe riblerja me 8 sjell 2 para kostove; humbjet mund të jenë të konsiderueshme."
+    ],
+    "Funding rate": [
+      "Norma e financimit",
+      "Financimi është pagesë periodike midis palëve në shumë tregje kontratash të përhershme. Shenja dhe llogaritja përcaktojnë se kush paguan; norma mund të ndryshojë vazhdimisht."
+    ],
+    "OHLC": [
+      "OHLC (hapje, maksimum, minimum, mbyllje)",
+      "OHLC përfaqëson çmimin e hapjes, më të lartin, më të ultin dhe të mbylljes. Vlerat 10, 13, 8 dhe 11 përmbledhin një periudhë, por nuk zbulojnë rendin e çmimeve brenda saj."
+    ],
+    "Timeframe": [
+      "Intervali kohor (timeframe)",
+      "Është intervali që përfaqëson një shtyllë grafiku. Katër shtylla 15-minutëshe mbulojnë një orë, por një qiri i vetëm njëorësh fsheh ndryshimet e brendshme."
+    ],
+    "Trend": [
+      "Tendenca",
+      "Tendenca është drejtim i qëndrueshëm i çmimeve gjatë një periudhe të vëzhguar. Kulme dhe funde gjithnjë më të larta mund të përshkruajnë një trend rritës, por nuk garantojnë vazhdim."
+    ],
+    "Support": [
+      "Mbështetja",
+      "Mbështetja është zona ku blerjet më parë ngadalësuan rënien. Disa rikthime pranë 90 mund të identifikojnë mbështetjen, por niveli mund të thyhet."
+    ],
+    "Resistance": [
+      "Rezistenca",
+      "Rezistenca është zona ku shitjet më parë ngadalësuan rritjet. Refuzime pranë 110 mund të tregojnë rezistencë pa parashikuar çmimet e ardhshme."
+    ],
+    "Moving average (MA)": [
+      "Mesatarja lëvizëse (MA)",
+      "Një mesatare e thjeshtë lëvizëse zbut një numër fiks vëzhgimesh të fundit. Çmimet 10, 12 dhe 14 kanë mesatare 12 për tre periudha; treguesi mbetet pas çmimit."
+    ],
+    "EMA": [
+      "Mesatarja lëvizëse eksponenciale (EMA)",
+      "EMA u jep më shumë peshë çmimeve të fundit se atyre të vjetra. Reagon më shpejt se një mesatare e thjeshtë me gjatësi të njëjtë, por gjithsesi mund të japë sinjale mashtruese."
+    ],
+    "RSI": [
+      "Indeksi i forcës relative (RSI)",
+      "RSI është oshilator momentumi që krahason fitimet dhe humbjet e fundit në shkallën 0–100. Leximi mbi 70 mund të tregojë fitime të forta të fundit, jo sinjal automatik shitjeje."
+    ],
+    "MACD": [
+      "Konvergjenca dhe divergjenca e mesatareve lëvizëse (MACD)",
+      "MACD zakonisht zbret një EMA më të ngadaltë nga një EMA më e shpejtë dhe e krahason me një linjë sinjali. Përshkruan momentumin e trendit; kryqëzimet nuk janë parashikime të garantuara."
+    ],
+    "Bull market": [
+      "Tregu rritës (bull market)",
+      "Një treg rritës karakterizohet nga rritje e gjerë gjatë një periudhe të qëndrueshme. Një ditë e vetme pozitive nuk mjafton për ta përcaktuar."
+    ],
+    "Bear market": [
+      "Tregu në rënie (bear market)",
+      "Tregu në rënie është rënie e gjerë dhe e qëndrueshme. Mund të ketë rikthime të përkohshme pa e përfunduar rënien më të gjatë."
+    ],
+    "Consolidation": [
+      "Konsolidimi",
+      "Konsolidimi përshkruan një periudhë lëvizjeje relativisht të ngushtë të çmimeve pas ose midis trendeve. Çmimet që luhaten midis 95 dhe 105 mund të ilustrojnë një interval."
+    ],
+    "ATH / ATL": [
+      "Maksimumi dhe minimumi historik (ATH/ATL)",
+      "ATH dhe ATL janë çmimet më të larta dhe më të ulëta të regjistruara në një historik të caktuar. Varen nga platforma dhe mbulimi i të dhënave dhe mund të tejkalohen."
+    ],
+    "Blockchain": [
+      "Zinxhiri i blloqeve (blockchain)",
+      "Blockchain ruan regjistrime të renditura në blloqe të lidhura, të verifikuara sipas rregullave të rrjetit. Ndryshimi i një regjistrimi të vjetër përgjithësisht kërkon kapërcimin e supozimeve të sigurisë së rrjetit; nuk është magjikisht i pandryshueshëm."
+    ],
+    "Cryptocurrency": [
+      "Kriptomonedha",
+      "Kriptomonedha është aktiv digjital, transferimet e të cilit përdorin autorizim kriptografik dhe regjistrin e një rrjeti. Vlera e tregut mund të luhatet dhe nuk është e njëjtë me një depozitë bankare."
+    ],
+    "Bitcoin (BTC)": [
+      "Bitcoin (BTC)",
+      "Bitcoin është rrjet mes pjesëmarrësve të barabartë me aktivin vendas BTC, që përdor provën e punës. Transaksionet regjistrohen në blockchain; pronësia dhe çmimi janë çështje të ndara."
+    ],
+    "Ethereum (ETH)": [
+      "Ethereum (ETH)",
+      "Ethereum është blockchain i programueshëm që përdor ETH për tarifat e rrjetit dhe sigurinë me provë të pjesëmarrjes. Aplikacionet mund të ekzekutojnë kontrata inteligjente, jo vetëm të transferojnë bilance."
+    ],
+    "Coin": [
+      "Monedha vendase (coin)",
+      "Një coin zakonisht është aktivi vendas i një blockchain, si BTC në Bitcoin ose ETH në Ethereum. Monedhat vendase mund të paguajnë tarifat e rrjetit."
+    ],
+    "Token": [
+      "Token (njësi digjitale)",
+      "Tokeni i blockchain zakonisht përfaqëson të drejta ose bilance të administruara nga një kontratë ose protokoll në një rrjet ekzistues. Nuk ka nevojë për blockchain më vete apo ndonjë vlerë tregu."
+    ],
+    "Altcoin": [
+      "Altcoin",
+      "Altcoin është term joformal për kriptomonedhat përveç Bitcoin, me përdorim të ndryshëm. Etiketa vetë nuk tregon cilësi apo rrezik."
+    ],
+    "Stablecoin": [
+      "Monedha e qëndrueshme (stablecoin)",
+      "Një stablecoin synon të ndjekë vlerë reference, shpesh monedhë fiat. Rezervat, kolaterali ose algoritmet mund të mbështesin barazinë, por tokeni ende mund ta humbasë atë."
+    ],
+    "Depeg": [
+      "Humbja e lidhjes së çmimit (depeg)",
+      "Depeg ndodh kur një aktiv devijon nga çmimi i synuar. Një token i lidhur me dollarin që tregtohet me 0,85 dollarë ilustron një devijim 15% nën synim."
+    ],
+    "Tokenomics": [
+      "Ekonomia e tokenit (tokenomics)",
+      "Tokenomics përshkruan ofertën, ndarjen, kalendarët e çlirimit dhe stimujt ekonomikë të sistemit të tokenit. Një çlirim i madh i ardhshëm mund të rritë ofertën në qarkullim pa garantuar rënien e çmimit."
+    ],
+    "Market capitalization": [
+      "Kapitalizimi i tregut",
+      "Kapitalizimi zakonisht është oferta në qarkullim shumëzuar me çmimin aktual. Një milion njësi me 2 japin 2 milionë; nuk janë paratë e investuara ose të disponueshme për tërheqje."
+    ],
+    "Circulating supply": [
+      "Oferta në qarkullim",
+      "Vlerëson njësitë e disponueshme për publikun sipas metodës së ofruesit të të dhënave. Nëse ekzistojnë 1.000 tokenë por 400 përjashtohen si të bllokuar, oferta në qarkullim mund të jetë 600."
+    ],
+    "Maximum supply": [
+      "Oferta maksimale",
+      "Oferta maksimale është kufiri i sipërm i emetimit sipas rregullave të protokollit, nëse ekziston. Kufiri 1.000 nuk do të thotë se të gjithë 1.000 janë emetuar tashmë."
+    ],
+    "FDV": [
+      "Vlerësimi plotësisht i holluar (FDV)",
+      "FDV vlerëson kapitalizimin duke përdorur matje më të gjerë të ofertës, shpesh maksimumin, shumëzuar me çmimin aktual. Kufiri 1.000 me çmim 2 jep 2.000, sipas përkufizimit të ofruesit të të dhënave."
+    ],
+    "Minting": [
+      "Emetimi i tokenëve (minting)",
+      "Minting krijon njësi të reja sipas rregullave të tokenit ose protokollit. Emetimi i 100 tokenëve të rinj rrit ofertën totale me 100, përveç rasteve kur ndryshime të tjera e kompensojnë."
+    ],
+    "Token burn": [
+      "Djegia e tokenëve",
+      "Djegia heq tokenët nga oferta që mund të shpenzohet sipas rregullave të protokollit. Djegia e 100 nga 1.000 lë 900 të shpenzueshëm nëse nuk ndryshon asgjë tjetër; çmimi nuk duhet domosdoshmërisht të rritet."
+    ],
+    "Vesting": [
+      "Çlirimi gradual (vesting)",
+      "Vesting i bën tokenët e ndarë të disponueshëm sipas kushteve ose kalendarit. Një ndarje e 120 tokenëve, e çliruar në 12 muaj me pjesë të barabarta, jep 10 në muaj."
+    ],
+    "Halving": [
+      "Përgjysmimi (halving)",
+      "Halving përgjysmon shpërblimin e përcaktuar të emetimit të protokollit. Shpërblimi që bie nga 6 në 3 ul atë pjesë të emetimit, jo bilancet ekzistuese."
+    ],
+    "Hash": [
+      "Hash (gjurma digjitale)",
+      "Hash është përmbledhje me gjatësi fikse e llogaritur nga të dhënat me funksion hash. Një ndryshim i vogël i hyrjes zakonisht e ndryshon shumë përmbledhjen; hashing nuk është enkriptim."
+    ],
+    "Block": [
+      "Blloku",
+      "Blloku grupon regjistrime dhe metatëdhëna sipas rregullave të blockchain. Zakonisht i referohet një blloku të mëparshëm; rrjetet ndryshojnë në mënyrën si pranohen blloqet."
+    ],
+    "Node": [
+      "Nyja (node)",
+      "Nyja është program ose makinë që merr pjesë në rrjet. Disa nyje verifikojnë regjistrimet në mënyrë të pavarur; të tjera u shërbejnë klientëve të lehtë ose transmetojnë të dhëna."
+    ],
+    "Consensus": [
+      "Konsensusi",
+      "Konsensusi përfshin rregulla dhe mekanizma që u lejojnë pjesëmarrësve të bien dakord për gjendjen e vlefshme të regjistrit. Protokollet e ndryshme zgjidhin historikët konkurrues në mënyra të ndryshme."
+    ],
+    "Proof of Work (PoW)": [
+      "Prova e punës (PoW)",
+      "PoW përdor punë llogaritëse për ta bërë të kushtueshëm propozimin e historikëve konkurrues të blloqeve. Minatorët e Bitcoin kërkojnë hash-e të vlefshme, ndërsa nyjat verifikojnë rezultatet."
+    ],
+    "Proof of Stake (PoS)": [
+      "Prova e pjesëmarrjes (PoS)",
+      "PoS përdor pjesëmarrje të angazhuar dhe stimuj protokolli për të përzgjedhur ose disiplinuar validuesit. Rregullat ndryshojnë dhe sjellja e pandershme mund të sjellë ndëshkime."
+    ],
+    "Mining": [
+      "Minimi (mining)",
+      "Minimi në PoW përfshin konkurrimin për prodhimin e blloqeve të vlefshme me llogaritje. Shpërblimet dhe kostot e pajisjeve e të energjisë përcaktojnë rezultatin ekonomik; fitimi nuk është i sigurt."
+    ],
+    "Validator": [
+      "Validuesi",
+      "Validuesi merr pjesë në kontrollin ose propozimin e blloqeve sipas rregullave të konsensusit. Në shumë sisteme PoS duhet të angazhojë aktive dhe të përmbushë kërkesat e disponueshmërisë."
+    ],
+    "Transaction ID (TxID)": [
+      "Identifikuesi i transaksionit (TxID)",
+      "Një TxID identifikon transaksionin e rrjetit dhe ndihmon në gjetjen e statusit të tij në një eksplorues. Vetëm identifikuesi nuk provon se ekzekutimi pati sukses."
+    ],
+    "Confirmation": [
+      "Konfirmimi",
+      "Konfirmimi tregon përfshirjen ose blloqe të tjera sipas rregullave të rrjetit. Më shumë konfirmime shpesh ulin rrezikun e kthimit mbrapsht, por politikat e pranimit ndryshojnë."
+    ],
+    "Finality": [
+      "Përfundimtarësia (finality)",
+      "Përshkruan sa me siguri rrjeti e konsideron një transaksion të shlyer. Disa protokolle ofrojnë përfundimtarësi probabilistike, të tjerat finalizim të shprehur sipas supozimeve."
+    ],
+    "Mempool": [
+      "Grupi i transaksioneve në pritje (mempool)",
+      "Mempool është koleksioni i transaksioneve në pritje për përfshirje që mban një nyjë. Nyjat mund të mbajnë grupe të ndryshme dhe përfshirja nuk është e garantuar."
+    ],
+    "Gas": [
+      "Gas (njësia e burimeve llogaritëse)",
+      "Gas mat përdorimin e burimeve llogaritëse në rrjete si Ethereum. Gas-i i përdorur shumëzuar me çmimin efektiv të tij përcakton një pjesë të tarifës; operacionet komplekse shpesh kërkojnë më shumë gas."
+    ],
+    "Smart contract": [
+      "Kontrata inteligjente",
+      "Kontrata inteligjente është kod që ekzekutohet në rrjet dhe ndryshon gjendjen sipas rregullave të caktuara. Një kontratë depozitimi në garanci mund të çlirojë fonde kur plotësohen kushtet e programuara, por gabimet ose hyrjet e pasakta mbeten të mundshme."
+    ],
+    "Layer 1": [
+      "Shtresa 1 (L1)",
+      "L1 është blockchain bazë ku konsensusi i vet shlyen transaksionet. Bitcoin dhe Ethereum janë shembuj; siguria dhe kapaciteti i tyre ndryshojnë."
+    ],
+    "Layer 2": [
+      "Shtresa 2 (L2)",
+      "Sistemet L2 përpunojnë aktivitetin jashtë shtresës bazë të ekzekutimit dhe përdorin L1 për aspekte të shlyerjes ose sigurisë. Modelet kanë supozime të ndryshme për tërheqjen dhe besimin."
+    ],
+    "Fork": [
+      "Degëzimi (fork)",
+      "Fork është ndarje në historikun e blockchain ose rregullat e protokollit. Një hard fork mund të krijojë rregulla të papajtueshme; jo gjithmonë krijon një monedhë të veçantë e të qëndrueshme."
+    ],
+    "Bridge": [
+      "Ura (bridge)",
+      "Një urë transferon mesazhe ose përfaqësime të aktiveve mes rrjeteve. Mund të bllokojë aktive në një rrjet dhe të emetojë përfaqësime në një tjetër; dështimet mund të shkaktojnë humbje."
+    ],
+    "Oracle": [
+      "Orakulli",
+      "Orakulli i jep një aplikacioni blockchain të dhëna, për shembull një çmim të jashtëm. Nëse kontrata e huadhënies merr çmim të gabuar, edhe vendimet mund të jenë të gabuara."
+    ],
+    "DeFi": [
+      "Financat e decentralizuara (DeFi)",
+      "DeFi u referohet aplikacioneve financiare të ndërtuara mbi protokolle blockchain, shpesh të arritshme direkt nga kuletat. Mbeten rreziqet e kodit, qeverisjes, likuiditetit dhe orakujve."
+    ],
+    "CEX": [
+      "Bursa e centralizuar (CEX)",
+      "CEX është bursë e operuar nga një organizatë qendrore, që shpesh mban aktivet e klientëve. Bilancet e llogarive mund të jenë regjistrime të brendshme, jo zotërime direkte në blockchain."
+    ],
+    "DEX": [
+      "Bursa e decentralizuar (DEX)",
+      "DEX ekzekuton shkëmbime përmes protokolleve blockchain, zakonisht duke përdorur kuletat e përdoruesve. Disa përdorin fonde likuiditeti, të tjera libra urdhrash; rreziku i kontratave inteligjente mbetet."
+    ],
+    "AMM": [
+      "Krijuesi automatik i tregut (AMM)",
+      "AMM përdor një rregull për të kuotuar shkëmbimet nga aktivet e bashkuara. Një model i zakonshëm përdor x×y=k; blerja e një aktivi ndryshon raportin dhe për rrjedhojë çmimin e kuotuar."
+    ],
+    "Liquidity pool": [
+      "Fondi i likuiditetit",
+      "Fondi mban aktive të disponueshme për shkëmbime ose operacione të tjera protokolli. Madhësia dhe përbërja e tij ndikojnë te kuotat, tarifat dhe ekspozimi i ofruesve."
+    ],
+    "Liquidity provider (LP)": [
+      "Ofruesi i likuiditetit (LP)",
+      "LP angazhon aktive në treg ose fond sipas rregullave të tij. Mund të grumbullojë tarifa, por ndryshimet e çmimeve dhe dështimet e kontratave mund të sjellin humbje."
+    ],
+    "Impermanent loss": [
+      "Humbja e përkohshme (impermanent loss)",
+      "Krahason pozicionin e një ofruesi AMM me mbajtjen e thjeshtë të aktiveve të depozituara pas ndryshimit të çmimeve relative. Tarifat mund ta kompensojnë, por tërheqja mund ta materializojë humbjen."
+    ],
+    "Staking": [
+      "Angazhimi i aktiveve (staking)",
+      "Staking në protokoll angazhon aktive për të mbështetur konsensusin e rrjetit, me mundësi shpërblimesh. Bllokimet, penalitetet dhe humbjet e çmimit mund të tejkalojnë shpërblimet; produktet e bursave mund të funksionojnë ndryshe."
+    ],
+    "Yield farming": [
+      "Kultivimi i kthimit (yield farming)",
+      "Yield farming përdor pozicione DeFi për të kërkuar tarifa, interes ose tokenë stimulues. Kthimet e kuotuara mund të ndryshojnë shpejt dhe nuk janë fitime të garantuara."
+    ],
+    "APR": [
+      "Norma vjetore e përqindjes (APR)",
+      "APR e shpreh normën në bazë vjetore pa supozuar riinvestim në shembullin e thjeshtë. Me interes të thjeshtë vjetor 12%, 100 japin 12 gjatë një viti para tarifave; informacioni për huatë mund të përfshijë tarifa."
+    ],
+    "APY": [
+      "Kthimi vjetor në përqindje (APY)",
+      "APY shpreh rritjen vjetore me kapitalizim sipas supozimeve të përcaktuara. Një normë fikse 1% mujore e riinvestuar jep rreth 12,68% në vit; rezultatet reale mund të ndryshojnë."
+    ],
+    "TVL": [
+      "Vlera totale e bllokuar (TVL)",
+      "TVL vlerëson vlerën aktuale të aktiveve të depozituara në një protokoll. TVL mund të rritet vetëm sepse rriten çmimet e tokenëve; metodat e numërimit ndryshojnë."
+    ],
+    "DAO": [
+      "Organizata autonome e decentralizuar (DAO)",
+      "DAO koordinon vendimet përmes mekanizmave të dakorduar të qeverisjes, shpesh kontrata dhe votime. Fuqia e votimit mund të jetë e përqendruar; decentralizimi ndryshon sipas modelit."
+    ],
+    "NFT": [
+      "Token i pazëvendësueshëm (NFT)",
+      "NFT është token i dallueshëm përmes një identifikuesi dhe jo njësi të këmbyeshme. Zotërimi i një NFT-je të lidhur me artin nuk jep automatikisht të drejtën e autorit."
+    ],
+    "Wallet": [
+      "Kuleta digjitale (wallet)",
+      "Kuleta administron kredenciale ose ndërfaqe për autorizimin e transaksioneve. Aktivet regjistrohen në regjistër, nuk ruhen fizikisht në aplikacionin e kuletës."
+    ],
+    "Public address": [
+      "Adresa publike",
+      "Një adresë identifikon destinacion ose llogari në një rrjet. Një adresë e pajtueshme me një blockchain mund të mos jetë e sigurt në një tjetër; konfirmo rrjetin dhe marrësin."
+    ],
+    "Private key": [
+      "Çelësi privat",
+      "Çelësi privat autorizon nënshkrimet që kontrollojnë aktive ose llogari. Kushdo që e merr mund të fitojë kontroll; nuk duhet ndarë me stafin e mbështetjes ose futur në faqe të panjohura."
+    ],
+    "Seed phrase": [
+      "Fraza e rikuperimit (seed phrase)",
+      "Fraza e rikuperimit mund të rigjenerojë çelësat e kuletës sipas rregullave të derivimit. Kushdo që e zotëron mund të rikthejë kuletën; mos e zbulo në mesazhe, fotografi ekrani ose video-mësime."
+    ],
+    "Custodial wallet": [
+      "Kuleta me kujdestari",
+      "Kujdestari kontrollon çelësat ose qasjen te aktivet në emër të përdoruesit. Rikuperimi i llogarisë mund të jetë më i lehtë, por qasja varet nga aftësia paguese dhe politikat e ofruesit."
+    ],
+    "Self-custody": [
+      "Vetëkujdestaria (self-custody)",
+      "Vetëkujdestaria do të thotë që përdoruesi kontrollon kredencialet e nënshkrimit. Humbja e informacionit të rikuperimit ose nënshkrimi i një transaksioni keqdashës mund ta heqë përgjithmonë qasjen te aktivet."
+    ],
+    "Hot wallet": [
+      "Kuleta e nxehtë (hot wallet)",
+      "Kuleta e nxehtë përdor kredenciale nënshkrimi në mjedis të lidhur me internetin. Mund të jetë praktike, por është e ekspozuar ndaj programeve keqdashëse dhe phishing."
+    ],
+    "Cold wallet": [
+      "Kuleta e ftohtë (cold wallet)",
+      "Ruajtja e ftohtë mban kredencialet e nënshkrimit pa lidhje me internetin. Ul disa rreziqe online, por humbja fizike, kopjet rezervë të gabuara dhe miratimet keqdashëse mbeten të mundshme."
+    ],
+    "2FA": [
+      "Vërtetimi me dy faktorë (2FA)",
+      "2FA kërkon dy faktorë të dallueshëm vërtetimi, si fjalëkalimi dhe çelësi fizik. Ndihmon në mbrojtjen e llogarive, por nuk anulon transaksionin e nënshkruar me çelës të vjedhur."
+    ],
+    "Phishing": [
+      "Mashtrimi për vjedhjen e të dhënave (phishing)",
+      "Phishing imiton shërbime të besueshme për të vjedhur kredenciale ose miratime. Një mesazh i rremë mbështetjeje që kërkon frazën e rikuperimit është shenjë paralajmëruese, pavarësisht markës."
+    ],
+    "Rug pull": [
+      "Mashtrimi me braktisje projekti (rug pull)",
+      "Rug pull është dalje mashtruese nga projekti, ku operatorët zbrazin ose braktisin vlerën e premtuar. Një faqe e bukur ose auditim nuk e eliminon këtë rrezik."
+    ],
+    "Pump and dump": [
+      "Manipulimi i ngritjes dhe shitjes (pump and dump)",
+      "Një skemë e tillë promovon artificialisht një aktiv para se personat e brendshëm të shesin duke shfrytëzuar kërkesën. Blerësit e mëvonshëm mund të pësojnë humbje kur kërkesa bie; manipulimi i koordinuar mund të jetë i paligjshëm."
+    ],
+    "FOMO": [
+      "Frika e humbjes së rastit (FOMO)",
+      "FOMO është presioni për të vepruar sepse duket që të tjerët po fitojnë. Një rritje e shpejtë çmimi mund të sjellë urgjencë pa dhënë prova për vlerën e ardhshme."
+    ],
+    "FUD": [
+      "Frikë, pasiguri dhe dyshim (FUD)",
+      "FUD përshkruan frikën, pasigurinë dhe dyshimin në diskutimet e tregut. Lajmet negative mund të jenë të vërteta ose mashtruese; etiketa nuk përcakton cilat janë."
+    ],
+    "Token approval": [
+      "Autorizimi i tokenëve",
+      "Një miratim mund të autorizojë një kontratë të shpenzojë tokenë deri në një limit. Një miratim i pakufizuar mund t'i ekspozojë bilancet e ardhshme ndaj keqpërdorimit nga pala e autorizuar."
+    ],
+    "Smart-contract audit": [
+      "Auditimi i kontratës inteligjente",
+      "Auditimi kontrollon kodin për defekte dhe probleme sigurie në një fushë të përcaktuar. Edhe auditimi i përfunduar nuk garanton sigurinë e kontratës ose ruajtjen e vlerës së tokenit."
+    ],
+    "SunPoints (SP)": [
+      "SunPoints (SP)",
+      "SunPoints janë shpërblime virtuale të brendshme arsimore, jo mjet ligjor pagese apo kriptomonedhë blockchain. Një bilanc praktik nuk është bilanc bankar ose premtim konvertimi në para reale."
+    ],
+    "ELcoin": [
+      "ELcoin",
+      "ELcoin është njësia virtuale e brendshme e konvertimit të projektit. Ilustron konvertimin mes aktiveve arsimore sipas rregullave të projektit, jo një kriptomonedhë të tregtuar publikisht."
+    ],
+    "VIP minutes (MV)": [
+      "Minutat VIP (MV)",
+      "MV përfaqëson njësi virtuale të kohës VIP në projekt. Për shembull, 60 minuta janë një orë kohë, jo 60 njësi monetare."
+    ],
+    "Virtual market": [
+      "Tregu virtual",
+      "Një treg i brendshëm ilustron shkëmbimet, urdhrat dhe formimin e çmimeve me aktive virtuale. Mësimet e përgjithshme për produkte financiare reale nuk do të thonë se ato produkte janë në dispozicion këtu."
+    ],
+    "Bank deposit": [
+      "Depozita bankare",
+      "Depozita janë para të vendosura në bankë sipas kushteve të dakorduara. Një depozitë me afat mund të kufizojë tërheqjen e parakohshme; interesi dhe mbrojtja varen nga kontrata dhe juridiksioni."
+    ],
+    "Current account": [
+      "Llogaria rrjedhëse",
+      "Llogaria rrjedhëse përdoret për pagesa dhe arkëtime të përditshme. Paga mund të hyjë aty dhe qiraja të paguhet prej saj; bilanci nuk duhet domosdoshmërisht të fitojë interes."
+    ],
+    "Credit limit": [
+      "Limiti i kredisë",
+      "Limiti i kredisë është huamarrja maksimale e autorizuar sipas marrëveshjes. Me limit 500 dhe hua të pashlyer 200, limiti i mbetur zakonisht është 300, me kushtet e rezervimeve dhe tarifave."
+    ],
+    "Grace period": [
+      "Periudha e faljes së interesit",
+      "Një periudhë faljeje mund të lejojë shlyerje pa interes nëse kushtet plotësohen. Mospagimi i një pagese të kërkuar mund të shkaktojë interes; tërheqjet në para të gatshme mund të përjashtohen."
+    ],
+    "Overdraft": [
+      "Mbitërheqja (overdraft)",
+      "Mbitërheqja lejon një llogari të shpenzojë përtej bilancit të vet brenda limiteve të dakorduara. Shpenzimi i 120 me 100 në dispozicion përdor 20 mbitërheqje para tarifave."
+    ],
+    "Mortgage": [
+      "Kredia hipotekore",
+      "Një kredi hipotekore sigurohet me pasuri të paluajtshme. Huamarrësi mund ta humbasë pronën përmes ekzekutimit të detyrueshëm nëse nuk plotëson detyrimet e shlyerjes; procedurat varen nga ligji lokal."
+    ],
+    "Amortization schedule": [
+      "Plani i amortizimit",
+      "Plani i shlyerjes tregon si pagesat ulin kryegjënë dhe mbulojnë interesin. Një pagesë 100 që përmban interes 30 ul kryegjënë me 70, pa tarifat."
+    ],
+    "Refinancing": [
+      "Rifinancimi",
+      "Rifinancimi zëvendëson një borxh ekzistues me financim të ri. Një normë më e ulët mund të zvogëlojë interesin, por afati më i gjatë ose tarifat e lidhjes mund të rrisin koston totale."
+    ],
+    "Fixed interest rate": [
+      "Norma fikse e interesit",
+      "Norma fikse mbetet e pandryshuar për periudhën e përcaktuar në kontratë. Huaja me 6% fiks për tre vjet nuk ndjek automatikisht ndryshimet e normave të tregut në atë periudhë."
+    ],
+    "Variable interest rate": [
+      "Norma e ndryshueshme e interesit",
+      "Norma e ndryshueshme përshtatet sipas një treguesi reference ose rregulli kontraktual. Referenca 3% plus marzhi 2% japin 5%; rritja e referencës mund të rrisë pagesat."
+    ],
+    "Credit history": [
+      "Historiku i kredisë",
+      "Historiku i kredisë regjistron informacion për huamarrjen dhe shlyerjet e mëparshme. Pagesat në kohë dhe vonesat mund të ndikojnë në vlerësimin e huadhënësit, sipas rregullave të tij."
+    ],
+    "Default": [
+      "Mospërmbushja e detyrimeve (default)",
+      "Default do të thotë mosrespektim i detyrimit të borxhit sipas kushteve. Mospagimi i një pagese të detyrueshme obligacioni mund të jetë default; pasojat ligjore ndryshojnë."
+    ],
+    "Deposit insurance": [
+      "Sigurimi i depozitave",
+      "Skemat e mbrojtjes së depozitave mund të rimbursojnë depozitat e pranueshme deri në kufirin ligjor nëse një bankë e mbuluar falimenton. Zakonisht nuk mbrojnë aksione ose humbje të tregut të kriptomonedhave."
+    ],
+    "KYC": [
+      "Njih klientin tënd (KYC)",
+      "Procedurat KYC verifikojnë identitetin dhe ndonjëherë qëllimin e llogarisë. Një ofrues i rregulluar mund të kërkojë identifikim; mos dërgo dokumente te kontakte të paverifikuara."
+    ],
+    "AML": [
+      "Lufta kundër pastrimit të parave (AML)",
+      "AML përfshin kontrolle për zbulimin dhe parandalimin e pastrimit të fondeve të kundërligjshme. Banka mund të shqyrtojë transferta të pazakonta ose të kërkojë prova për origjinën sipas rregullave në fuqi."
+    ],
+    "GDP": [
+      "Prodhimi i brendshëm bruto (PBB)",
+      "PBB mat vlerën e mallrave dhe shërbimeve përfundimtare të prodhuara brenda një ekonomie gjatë një periudhe. Mat prodhimin, jo çdo aspekt të standardit të jetesës."
+    ],
+    "Nominal GDP": [
+      "PBB nominal",
+      "PBB nominal përdor çmimet aktuale. Nëse prodhimi mbetet i njëjtë por çmimet rriten 10%, PBB nominal mund të rritet 10% pa prodhim fizik shtesë."
+    ],
+    "Real GDP": [
+      "PBB real",
+      "PBB real përshtat matjet e prodhimit sipas ndryshimeve të çmimeve. Nëse prodhimi rritet 3% pas heqjes së efektit të çmimeve, rritja reale e PBB-së është rreth 3%."
+    ],
+    "Consumer price index (CPI)": [
+      "Indeksi i çmimeve të konsumit (IÇK/CPI)",
+      "IÇK ndjek ndryshimet në çmimin e një shporte përfaqësuese të konsumit. Rritja nga 100 në 105 do të thotë rritje 5% e atij indeksi, jo domosdoshmërisht e kostove të çdo familjeje."
+    ],
+    "Producer price index (PPI)": [
+      "Indeksi i çmimeve të prodhimit (IÇP/PPI)",
+      "IÇP mat ndryshimet në çmimet e marra nga prodhuesit sipas një metodologjie statistikore. Çmimet në rritje të fabrikave mund të ndikojnë më vonë në çmimet e konsumit, por transmetimi nuk është automatik."
+    ],
+    "Recession": [
+      "Recesioni",
+      "Recesioni është rënie e konsiderueshme dhe e gjerë e aktivitetit ekonomik gjatë një periudhe. Dy tremujorë rënie të PBB-së reale janë një përmbledhje e zakonshme, jo përkufizim zyrtar universal."
+    ],
+    "Stagflation": [
+      "Stagflacioni",
+      "Stagflacioni kombinon aktivitet të dobët ekonomik me inflacion të lartë. Çmimet mund të rriten edhe kur prodhimi ngec dhe kushtet e punësimit përkeqësohen."
+    ],
+    "Disinflation": [
+      "Dezinflacioni",
+      "Dezinflacioni do të thotë se norma e inflacionit bie, ndërsa çmimet mund të vazhdojnë të rriten. Rënia nga 8% në 3% inflacion është rritje më e ngadaltë e çmimeve, jo rënie çmimesh."
+    ],
+    "Central bank": [
+      "Banka qendrore",
+      "Banka qendrore administron funksione monetare si normat e politikës dhe infrastrukturën e shlyerjes. Mandati mund të përfshijë stabilitetin e çmimeve; nuk është bankë e zakonshme për individë."
+    ],
+    "Policy rate": [
+      "Norma e politikës monetare",
+      "Është instrument i normave të interesit të bankës qendrore. Rritja mund të shtrëngojë kushtet e financimit, por normat e huadhënies për individë nuk duhet të ndryshojnë me të njëjtën masë."
+    ],
+    "Monetary policy": [
+      "Politika monetare",
+      "Politika monetare përdor mjetet e bankës qendrore për të ndikuar te financimi dhe ekonomia. Ndryshimet e normave mund të ndikojnë te huamarrja, kërkesa dhe inflacioni me vonesë."
+    ],
+    "Fiscal policy": [
+      "Politika fiskale",
+      "Politika fiskale lidhet me shpenzimet qeveritare dhe tatimet. Rritja e investimeve publike mund të ndikojë te kërkesa; financimi dhe efektet afatgjata kanë gjithashtu rëndësi."
+    ],
+    "Budget deficit": [
+      "Deficiti buxhetor",
+      "Deficiti publik lind kur shpenzimet tejkalojnë të ardhurat në një periudhë. Shpenzime 120 dhe të ardhura 100 japin deficit 20, të ndryshëm nga borxhi total."
+    ],
+    "Public debt": [
+      "Borxhi publik",
+      "Borxhi publik është huamarrja e pashlyer e entiteteve qeveritare sipas përkufizimit të caktuar. Është stok detyrimesh, ndërsa deficiti buxhetor është fluks në kohë."
+    ],
+    "Quantitative easing (QE)": [
+      "Lehtësimi sasior (QE)",
+      "QE zakonisht përfshin blerje aktivesh nga banka qendrore për të lehtësuar kushtet financiare. Blerjet mund të ulin rendimentet afatgjata, por ndikimi ekonomik ndryshon."
+    ],
+    "Currency depreciation": [
+      "Zhvlerësimi i monedhës",
+      "Është rënie e vlerës së këmbimit të një monedhe ndaj një tjetre. Nëse një A blen 0,8 B në vend të 1 B, A është zhvlerësuar me 20% ndaj B."
+    ],
+    "Trade balance": [
+      "Bilanci tregtar",
+      "Bilanci tregtar është eksportet minus importet sipas një matjeje të caktuar. Eksporte 80 dhe importe 100 japin deficit 20."
+    ],
+    "Stock": [
+      "Aksioni",
+      "Aksioni përfaqëson një pjesë pronësie në një kompani. Mbajtësi mund të marrë dividendë ose të drejta vote sipas kushteve të aksionit, por çmimi dhe pagesat janë të pasigurta."
+    ],
+    "Bond": [
+      "Obligacioni",
+      "Obligacioni është titull borxhi me kushte të përcaktuara pagese. Një obligacion me vlerë nominale 1.000 që paguan 5% në vit premton 50 çdo vit sipas kushteve, me rrezikun e mospagimit nga emetuesi."
+    ],
+    "Coupon": [
+      "Kuponi",
+      "Kuponi është pagesë interesi e përcaktuar në kushtet e obligacionit. Një kupon fiks vjetor 4% mbi vlerë nominale 1.000 është 40 në vit, pavarësisht çmimit aktual të tregut."
+    ],
+    "Maturity": [
+      "Maturimi",
+      "Maturimi është data e planifikuar e përfundimit të një instrumenti borxhi. Një obligacion pesëvjeçar përgjithësisht ka kryegjë të pagueshme atë ditë, përveçse kur kushtet ose mospagimi ndryshojnë rezultatin."
+    ],
+    "Face value": [
+      "Vlera nominale",
+      "Vlera nominale është kryegjëja e deklaruar e titullit të borxhit. Një obligacion me nominal 100 mund të tregtohet me 95 ose 105, ndërsa kryegjëja kontraktuale mbetet 100."
+    ],
+    "Yield to maturity (YTM)": [
+      "Rendimenti deri në maturim (YTM)",
+      "YTM është norma e skontimit që barazon çmimin e obligacionit me flukset monetare të mbetura të premtuara. Është vlerësim sipas supozimeve, jo kthim i realizuar i garantuar."
+    ],
+    "Modified duration": [
+      "Kohëzgjatja e modifikuar",
+      "Vlerëson ndjeshmërinë e çmimit të obligacionit ndaj rendimentit. Kohëzgjatja 4 nënkupton rënie të përafërt prej 4% të çmimit për një rritje rendimenti prej një pikë përqindjeje, me faktorët e tjerë të pandryshuar."
+    ],
+    "Dividend": [
+      "Dividendi",
+      "Dividendi shpërndan vlerë te aksionarët kur deklarohet sipas rregullave të kompanisë. Dividend 2 për aksion mbi 10 aksione jep 20 para tatimeve; pagesat e ardhshme mund të ndryshojnë."
+    ],
+    "Dividend yield": [
+      "Rendimenti i dividendit",
+      "Krahason dividendët vjetorë për aksion me çmimin aktual të aksionit. Dividendë 3 mbi çmim 60 nënkuptojnë 5%; rendimenti i lartë mund të reflektojë çmime në rënie."
+    ],
+    "ETF": [
+      "Fondi i tregtueshëm në bursë (ETF)",
+      "ETF bashkon aktive dhe ka kuota të tregtueshme në bursë. Fondi mund të ndjekë një indeks ose të përdorë strategji aktive; tarifat, çmimet e tregut dhe rreziqet bazë ndryshojnë."
+    ],
+    "Mutual fund": [
+      "Fondi i përbashkët i investimeve",
+      "Bashkon paratë e investitorëve në portofol të administruar sipas rregullave të fondit. Investitorët zotërojnë njësi të fondit, jo pronësi direkte të çdo titulli përbërës."
+    ],
+    "Index fund": [
+      "Fondi i indeksit",
+      "Fondi i indeksit synon të riprodhojë performancën e një indeksi reference para kostove. Gabimet e ndjekjes dhe tarifat bëjnë që rezultati i tij mund të ndryshojë nga indeksi."
+    ],
+    "Expense ratio": [
+      "Raporti i shpenzimeve",
+      "Raporti lidh shpenzimet operative vjetore të fondit me aktivet. Raporti 0,5% korrespondon me rreth 5 në vit për 1.000 aktive mesatare, pa kostot e tjera."
+    ],
+    "NAV": [
+      "Vlera neto e aktiveve (NAV)",
+      "NAV e fondit për njësi është aktivet minus detyrimet, pjesëtuar me njësitë në qarkullim. Aktive neto 1.000 të pjesëtuara me 100 njësi japin NAV 10."
+    ],
+    "IPO": [
+      "Oferta publike fillestare (IPO)",
+      "IPO është oferta e parë publike e aksioneve të një kompanie. Çmimi i ofertës nuk garanton çmimin e tregut pas fillimit të tregtimit."
+    ],
+    "Stock split": [
+      "Ndarja e aksioneve (split)",
+      "Split ndryshon numrin e aksioneve dhe përshtat proporcionalisht çmimin e referencës. Në ndarje 2 për 1, 10 aksione me 100 bëhen 20 me rreth 50 para lëvizjeve të tregut."
+    ],
+    "Share buyback": [
+      "Riblerja e aksioneve",
+      "Riblerja ndodh kur një kompani blen përsëri aksionet e veta. Aksionet në qarkullim mund të ulen, por ndikimi te vlera e aksionarëve varet nga çmimi dhe financimi."
+    ],
+    "Commodity": [
+      "Mallra bazë (commodity)",
+      "Commodity është mall fizik gjerësisht i standardizuar, si gruri apo bakri. Çmimet varen nga oferta, kërkesa, inventarët dhe kushtet e dorëzimit."
+    ],
+    "REIT": [
+      "Shoqëria e investimit në pasuri të paluajtshme (REIT)",
+      "REIT investon në pasuri të paluajtshme ose financim të lidhur sipas rregullave të juridiksionit. Aksionet mund të luhaten edhe nëse zotëron prona fizike."
+    ],
+    "Option": [
+      "Opsioni",
+      "Opsioni i jep blerësit të drejtë kontraktuale, jo detyrim, për të kryer transaksion sipas kushteve të përcaktuara. Blerësi paguan prim; shitësit mund të pësojnë humbje të mëdha."
+    ],
+    "Call option": [
+      "Opsioni i blerjes (call)",
+      "Call jep të drejtën e blerjes së aktivit bazë me një çmim ushtrimi të përcaktuar sipas kontratës. Çmimi i ushtrimit 100 dhe çmimi bazë 120 në skadim japin vlerë të brendshme 20 para primit."
+    ],
+    "Put option": [
+      "Opsioni i shitjes (put)",
+      "Put jep të drejtën për të shitur aktivin bazë me çmim ushtrimi të caktuar. Çmimi i ushtrimit 100 dhe çmimi bazë 80 në skadim japin vlerë të brendshme 20 para primit."
+    ],
+    "Strike price": [
+      "Çmimi i ushtrimit (strike)",
+      "Strike është çmimi kontraktual për të ushtruar opsionin ose llogaritur shlyerjen. Ndryshon nga primi i paguar për vetë opsionin."
+    ],
+    "Balance sheet": [
+      "Bilanci kontabël",
+      "Bilanci tregon aktivet, detyrimet dhe kapitalin neto në një moment. Aktive 100 dhe detyrime 60 nënkuptojnë kapital neto 40."
+    ],
+    "Income statement": [
+      "Pasqyra e të ardhurave dhe shpenzimeve",
+      "Pasqyra përmbledh të ardhurat dhe shpenzimet e njohura gjatë një periudhe. Të ardhurat 300 minus shpenzimet e njohura 250 japin fitim 50."
+    ],
+    "Revenue": [
+      "Të ardhurat nga shitjet",
+      "Janë të ardhurat nga veprimtaritë e zakonshme para shpenzimeve përkatëse. Shitja e dhjetë mallrave me nga 20 jep të ardhura 200, jo fitim 200."
+    ],
+    "Cost of goods sold (COGS)": [
+      "Kostoja e mallrave të shitura (COGS)",
+      "COGS është kostoja e njohur e mallrave të shitura realisht. Nëse produkti me kosto 12 shitet me 20, COGS i tij është 12 para shpenzimeve të tjera të biznesit."
+    ],
+    "Gross margin": [
+      "Marzhi bruto",
+      "Marzhi bruto është fitimi bruto si pjesë e të ardhurave. Të ardhura 100 me COGS 60 japin marzh bruto 40%; kostot e tjera ende duhen mbuluar."
+    ],
+    "Net margin": [
+      "Marzhi neto",
+      "Marzhi neto lidh fitimin neto me të ardhurat. Nëse fitimi neto është 15 mbi të ardhura 100, marzhi është 15%, pas shpenzimeve të përfshira në rezultatin neto."
+    ],
+    "EBITDA": [
+      "Fitimi para interesave, tatimeve dhe amortizimit (EBITDA)",
+      "EBITDA mat fitimet para interesave, tatimeve, zhvlerësimit dhe amortizimit sipas një llogaritjeje të përcaktuar. Nuk është fluks monetar i lirë dhe mund të mos përfshijë shpenzime të mëdha kapitale."
+    ],
+    "CAPEX": [
+      "Shpenzimet kapitale (CAPEX)",
+      "CAPEX janë shpenzime për të përvetësuar ose përmirësuar aktive afatgjata. Blerja e pajisjeve për 1.000 përdor para tani, ndërsa shpenzimi kontabël mund të shpërndahet ndër vite."
+    ],
+    "OPEX": [
+      "Shpenzimet operative (OPEX)",
+      "OPEX mbulon kostot operative të përsëritura, si qiraja ose pagat. Qiraja mujore 200 përgjithësisht është kosto operative, ndryshe nga blerja e pajisjeve."
+    ],
+    "Depreciation expense": [
+      "Shpenzimi i amortizimit",
+      "Amortizimi shpërndan koston e amortizueshme të aktivit gjatë jetës së dobishme të tij. Pajisja me kosto 1.000, vlerë të mbetur zero dhe jetë pesëvjeçare ka shpenzim linear 200 në vit."
+    ],
+    "Working capital": [
+      "Kapitali qarkullues",
+      "Kapitali qarkullues neto është aktivet afatshkurtra minus detyrimet afatshkurtra. Aktive 500 dhe detyrime 300 japin 200; nuk është i njëjtë me paratë e gatshme."
+    ],
+    "Break-even point": [
+      "Pika e barazimit të kostove (break-even)",
+      "Është niveli i shitjeve që mbulon kostot me të ardhurat. Kostoja fikse 100 dhe kontributi 5 për njësi kërkojnë 20 njësi për të arritur barazimin në një model të thjeshtë."
+    ],
+    "Accounts receivable": [
+      "Llogaritë e arkëtueshme",
+      "Këto janë shuma që klientët ose palë të tjera i detyrohen një biznesi. Një shitje e faturuar për 100 por e papaguar krijon kërkesë për arkëtim, jo para të arkëtuara."
+    ],
+    "Accounts payable": [
+      "Llogaritë e pagueshme",
+      "Këto janë shuma që biznesi u detyrohet furnitorëve ose palëve të tjera. Një faturë furnitori e papaguar prej 80 mbetet detyrim derisa të shlyhet."
+    ],
+    "Free cash flow": [
+      "Fluksi monetar i lirë",
+      "Një matës i zakonshëm i fluksit të lirë zbret shpenzimet kapitale nga fluksi operativ. Fluksi operativ 200 minus CAPEX 70 jep 130 sipas këtij përkufizimi."
+    ],
+    "Correlation": [
+      "Korrelacioni",
+      "Korrelacioni mat bashkëlëvizjen lineare në shkallën −1 deri +1. Vlera afër +1 tregon lëvizje të ngjashme në kampion, jo lidhje shkakësore ose siguri për sjelljen e ardhshme."
+    ],
+    "Sharpe ratio": [
+      "Raporti Sharpe",
+      "Raporti Sharpe krahason kthimin mesatar të tepërt me devijimin e tij standard gjatë periudhave të krahasueshme. Kthimi i tepërt 6% dhe volatiliteti 12% japin 0,5 duke përdorur shifra vjetore të përputhshme."
+    ],
+    "Beta": [
+      "Koeficienti beta",
+      "Beta vlerëson ndjeshmërinë e kthimeve të aktivit ndaj kthimeve të referencës. Beta 1,2 sugjeron bashkëlëvizje mesatare më të fortë në një model të përshtatur, jo reagim të garantuar të çmimit."
+    ],
+    "Rebalancing": [
+      "Ribalancimi",
+      "Ribalancimi përshtat peshat e aktiveve drejt shpërndarjes së zgjedhur. Nëse portofoli 50/50 bëhet 60/40, tregtitë ose kontributet e reja mund t'i rikthejnë peshat, me kosto e tatime të mundshme."
+    ],
+    "Hedging": [
+      "Mbrojtja nga rreziku (hedging)",
+      "Përdor një pozicion ose marrëveshje tjetër për të ulur një rrezik të caktuar. Biznesi me detyrime në valutë mund të fiksojë kursin e ardhshëm; mbrojtja ka edhe kosto e kufizime."
+    ],
+    "Counterparty risk": [
+      "Rreziku i kundërpalës",
+      "Është mundësia që pala tjetër të mos i përmbushë detyrimet. Edhe një kontratë fitimprurëse mund të shkaktojë humbje nëse pala që detyrohet të paguajë nuk mund ta bëjë."
+    ],
+    "Opportunity cost": [
+      "Kostoja oportune",
+      "Është vlera e alternativës më të mirë nga e cila hiqet dorë. Shpenzimi i një ore të lirë për një detyrë do të thotë të heqësh dorë nga përfitimi i përdorimit më të mirë alternativ të asaj ore."
+    ],
+    "Dollar-cost averaging (DCA)": [
+      "Investimi periodik me shumë fikse (DCA)",
+      "DCA do të thotë blerje në intervale me shuma monetare të barabarta. Shpenzimi i 100 në secilin prej çmimeve 10 dhe 20 blen gjithsej 15 njësi me kosto mesatare 13,33; nuk eliminon humbjet."
+    ],
+    "Arbitrage": [
+      "Arbitrazhi",
+      "Arbitrazhi kërkon fitime nga çmimet e papërputhshme për ekspozime të barasvlershme. Diferenca 2 mund të zhduket pas tarifave, vonesave të transfertës dhe rrezikut të ekzekutimit."
+    ],
+    "Settlement": [
+      "Shlyerja e transaksionit",
+      "Shlyerja është përfundimi i shkëmbimit të aktiveve dhe pagesës pas tregtisë. Një tregti e ekzekutuar mund t'i paraprijë dorëzimit përfundimtar sipas rregullave të tregut."
+    ],
+    "Time in force": [
+      "Kohëzgjatja e vlefshmërisë së urdhrit",
+      "Përcakton kur skadon ose anulohet urdhri. Urdhri ditor zakonisht skadon në fund të seancës së platformës nëse nuk ekzekutohet."
+    ],
+    "Open interest": [
+      "Interesi i hapur (open interest)",
+      "Open interest numëron kontratat e papërfunduara të derivateve, jo të gjitha tregtitë gjatë një dite. Hapja e një kontrate të re të përputhur e rrit me një; mbyllja e një kontrate e ul me një."
+    ],
+    "VWAP": [
+      "Çmimi mesatar i ponderuar sipas vëllimit (VWAP)",
+      "VWAP ponderon çmimet e ekzekutuara sipas vëllimit në një periudhë. Dhjetë njësi me 5 dhe njëzet me 8 japin (50+160)/30 = 7, jo mesataren e thjeshtë 6,5."
+    ],
+    "Bollinger Bands": [
+      "Brezat Bollinger",
+      "Vendosin kufij të sipërm dhe të poshtëm rreth mesatares lëvizëse duke përdorur devijimin standard. Breza më të gjerë tregojnë shpërndarje më të madhe të kohëve të fundit; prekja e brezit nuk garanton kthim drejtimi."
+    ],
+    "Average true range (ATR)": [
+      "Gama mesatare e vërtetë (ATR)",
+      "ATR zbut gamat reale që përfshijnë boshllëqet nga mbyllja e mëparshme. ATR më i lartë tregon gama më të mëdha të fundit të çmimeve, jo drejtimin e lëvizjes së ardhshme."
+    ],
+    "Price gap": [
+      "Boshllëku i çmimit (gap)",
+      "Është kërcim midis gamave të tregtimit të njëpasnjëshme pa tregti me çmime të ndërmjetme në të dhënat e vëzhguara. Një maksimum i mëparshëm 100 dhe minimum pasues 105 ilustrojnë boshllëk rritës."
+    ],
+    "Breakout": [
+      "Thyerja e nivelit (breakout)",
+      "Përshkruan lëvizjen e çmimit përtej një game ose niveli të vëzhguar më parë. Kalimi mbi rezistencën në 100 mund të quhet thyerje, por çmimi mund të kthehet poshtë saj."
+    ],
+    "Airdrop": [
+      "Shpërndarja e tokenëve (airdrop)",
+      "Airdrop shpërndan tokenë te adresat ose përdoruesit e pranueshëm sipas rregullave të projektit. Marrja mund të ketë kushte; lidhjet e pakërkuara për marrje mund të jenë mashtrime."
+    ],
+    "Token unlock": [
+      "Zhbllokimi i tokenëve",
+      "Zhbllokimi çliron për përdorim ose transferim tokenë më parë të kufizuar. Zhbllokimi i 100 njësive nuk nënkupton domosdoshmërisht emetimin e të rejave ose se të gjitha do të shiten."
+    ],
+    "Wrapped token": [
+      "Token përfaqësues (wrapped token)",
+      "Përfaqëson një aktiv tjetër sipas marrëveshjes së urës, kujdestarit ose protokollit. Vlera varet nga mekanizmi dhe mundësia e shlyerjes ose ruajtjes së mbulimit."
+    ],
+    "Governance token": [
+      "Token i qeverisjes",
+      "Mund të japë të drejta votimi ose propozimi në një protokoll. Nuk ka nevojë të përfaqësojë kapital, të drejta të ardhurash ose kontroll domethënës nëse votat janë të përqendruara."
+    ],
+    "CBDC": [
+      "Monedha digjitale e bankës qendrore (CBDC)",
+      "CBDC është para digjitale e emetuar si detyrim i bankës qendrore. Nuk kërkon blockchain publik dhe ndryshon nga monedhat e qëndrueshme të emetuara privatisht."
+    ],
+    "Nonce": [
+      "Nonce",
+      "Në Ethereum nonce i llogarisë numëron transaksionet dalëse me radhë dhe ndihmon në parandalimin e përsëritjes. Në minim nonce ka rol tjetër, si vlerë që ndryshohet gjatë kërkimit të një hash-i të vlefshëm."
+    ],
+    "UTXO": [
+      "Dalja e pashpenzuar e transaksionit (UTXO)",
+      "UTXO është dalje e pashpenzuar e një transaksioni, e përdorur si hyrje në një transaksion pasues. Shpenzimi i një daljeje 10 mund të krijojë një dalje për marrësin dhe kusur, minus tarifën."
+    ],
+    "Rollup": [
+      "Grumbullimi i transaksioneve (rollup)",
+      "Rollup ekzekuton ose grumbullon transaksione jashtë L1 dhe publikon të dhëna ose angazhime sipas modelit të vet. Rregullat e verifikimit dhe tërheqjes varen nga lloji i rollup-it."
+    ],
+    "Zero-knowledge proof": [
+      "Prova me njohuri zero",
+      "Prova me njohuri zero mund të vërtetojë pohim pa zbuluar dëshminë private përtej asaj që nënkupton pohimi. Për shembull, prova mund të vërtetojë njohjen e një sekreti pa e zbuluar."
+    ],
+    "Slashing": [
+      "Penalizimi i pjesëmarrjes (slashing)",
+      "Slashing ndëshkon disa shkelje të validuesve duke ulur pjesëmarrjen e tyre sipas rregullave të protokollit. Jo çdo ndërprerje shkakton penalizim; dënimet e sakta ndryshojnë sipas rrjetit."
+    ],
+    "Block explorer": [
+      "Eksploruesi i blloqeve",
+      "Tregon informacion publik të indeksuar të regjistrit. Identifikuesi i transaksionit mund të përdoret për të kontrolluar statusin, por eksploruesi nuk është vetë autoriteti i konsensusit."
+    ],
+    "Overcollateralization": [
+      "Mbikolateralizimi",
+      "Do të thotë se vlera e kolateralit tejkalon borxhin. Kolateral 150 që siguron borxh 100 jep raport kolaterali 150%; çmimet në rënie ende mund të shkaktojnë likuidim."
+    ],
+    "Loan-to-value (LTV)": [
+      "Raporti hua ndaj vlerës (LTV)",
+      "LTV pjesëton borxhin e pashlyer me vlerën e kolateralit. Borxh 60 me kolateral 100 jep 60%; nëse kolaterali bie në 80, LTV rritet në 75%."
+    ],
+    "Flash loan": [
+      "Huaja e çastit (flash loan)",
+      "Është hua protokolli që duhet shlyer brenda të njëjtit transaksion atomik, përndryshe transaksioni kthehet mbrapsht sipas rregullave. Nuk është hua konvencionale afatgjatë."
+    ],
+    "Liquid staking": [
+      "Staking likuid",
+      "Zakonisht ofron token të transferueshëm që përfaqëson një kërkesë të lidhur me aktivet e angazhuara. Paraqet rreziqe shtesë kontrate, shlyerjeje dhe çmimi."
+    ],
+    "Multisig": [
+      "Nënshkrimi i shumëfishtë (multisig)",
+      "Një marrëveshje me shumë nënshkrime kërkon një numër miratimesh për të autorizuar transaksionet. Politika 2 nga 3 kërkon dy nga tre nënshkrues të autorizuar; humbja e tepërt e çelësave mund të bllokojë qasjen."
+    ],
+    "Proof of reserves": [
+      "Prova e rezervave",
+      "Mund të vërtetojë disa aktive në një moment të caktuar. Pa informacion të besueshëm për detyrimet dhe kontrollin, nuk përcakton vetvetiu aftësinë paguese."
+    ],
+    "Ponzi scheme": [
+      "Skema Ponzi",
+      "Një skemë Ponzi paguan kthime të pretenduara nga paratë e pjesëmarrësve të rinj në vend të fitimeve reale e të qëndrueshme. Shembet kur hyrjet nuk mbulojnë pagesat e premtuara."
+    ],
+    "Wash trading": [
+      "Tregtimi fiktiv (wash trading)",
+      "Krijon aktivitet tregtimi mashtrues pa ndryshim real të pronësisë përfituese. Prandaj vëllimi i madh i raportuar mund të mbivlerësojë kërkesën reale; sjellja mund të shkelë rregullat e tregut."
+    ],
+    "Earnings per share (EPS)": [
+      "Fitimi për aksion (EPS)",
+      "EPS lidh fitimet që u takojnë aksionarëve të zakonshëm me numrin mesatar të ponderuar të aksioneve. Fitimet 200 mbi 100 aksione japin EPS bazë 2."
+    ],
+    "Price-to-earnings (P/E)": [
+      "Raporti çmim/fitim (P/E)",
+      "P/E pjesëton çmimin e aksionit me fitimin për aksion. Çmim 60 dhe EPS vjetor 3 nënkuptojnë 20; nuk është periudhë e garantuar rikuperimi."
+    ],
+    "Price-to-book (P/B)": [
+      "Raporti çmim/vlerë kontabël (P/B)",
+      "P/B krahason vlerën e tregut të kapitalit me kapitalin kontabël. Vlera tregtare 200 dhe kapitali kontabël 100 nënkuptojnë 2; vlerat kontabël mund të ndryshojnë nga vlerat ekonomike."
+    ],
+    "Price-to-sales (P/S)": [
+      "Raporti çmim/shitje (P/S)",
+      "P/S pjesëton kapitalizimin e tregut me të ardhurat vjetore. Vlera 300 dhe të ardhurat 150 japin 2; vetëm shitjet nuk tregojnë fitimprurjen."
+    ],
+    "Enterprise value (EV)": [
+      "Vlera e ndërmarrjes (EV)",
+      "Një EV e thjeshtuar mbledh kapitalin me vlerë tregu dhe borxhin e zbret paratë e gatshme. Me kapital 500, borxh 100 dhe para 50, EV është 550; përkufizimet më të plota përfshijnë kërkesa të tjera."
+    ],
+    "EV/EBITDA": [
+      "Shumëfishi EV/EBITDA",
+      "Krahason vlerën e ndërmarrjes me EBITDA. EV 600 dhe EBITDA 100 nënkuptojnë 6; ndryshimet në shpenzime kapitale dhe borxh ende kanë rëndësi."
+    ],
+    "Return on equity (ROE)": [
+      "Kthimi mbi kapitalin neto (ROE)",
+      "ROE krahason fitimin neto me kapitalin neto mesatar. Fitimi 20 mbi kapitalin mesatar 100 jep 20%; huamarrja mund të ndikojë në këtë raport."
+    ],
+    "Return on assets (ROA)": [
+      "Kthimi mbi aktivet (ROA)",
+      "Një llogaritje e zakonshme ROA pjesëton fitimin neto me aktivet mesatare. Fitimi 10 mbi aktivet 200 jep 5%; konventat e llogaritjes mund të ndryshojnë."
+    ],
+    "Current ratio": [
+      "Raporti i likuiditetit korrent (current ratio)",
+      "Aktivet afatshkurtra të pjesëtuara me detyrimet afatshkurtra matin mbulimin afatshkurtër të bilancit. Aktive 150 dhe detyrime 100 japin 1,5, jo provë se faturat mund të paguhen në kohë."
+    ],
+    "Quick ratio": [
+      "Raporti i shpejtë i likuiditetit (quick ratio)",
+      "Krahason aktivet afatshkurtra të realizueshme lehtësisht me detyrimet afatshkurtra, zakonisht duke përjashtuar inventarin. Aktive likuide 80 kundrejt detyrimeve 100 japin 0,8."
+    ],
+    "Debt-to-equity": [
+      "Raporti borxh/kapital neto",
+      "Pjesëton borxhin e përcaktuar me kapitalin neto. Borxh 75 dhe kapital 50 japin 1,5; përkufizimet e borxhit ndryshojnë dhe kapitali negativ e ndërlikon interpretimin."
+    ],
+    "Interest coverage": [
+      "Mbulimi i interesave",
+      "Një matës i zakonshëm pjesëton fitimin operativ para interesave dhe tatimit me shpenzimet e interesit. EBIT 80 dhe interesat 20 japin mbulim katërfish."
+    ],
+    "Discounted cash flow (DCF)": [
+      "Flukset monetare të skontuara (DCF)",
+      "DCF vlerëson vlerën e sotme nga flukset monetare të ardhshme dhe normat e skontimit. Marrja e 110 pas një viti me normë skontimi 10% ka vlerë të sotme 100; parashikimet janë të pasigurta."
+    ],
+    "Net present value (NPV)": [
+      "Vlera aktuale neto (NPV)",
+      "NPV zbret vlerën aktuale të daljeve nga vlera aktuale e hyrjeve. Investimi me kosto 100 dhe arkëtime të skontuara 120 ka NPV 20 sipas supozimeve të veta."
+    ],
+    "Internal rate of return (IRR)": [
+      "Norma e brendshme e kthimit (IRR)",
+      "IRR është norma e skontimit kur NPV është zero. Pagesa 100 tani dhe marrja e 115 pas një viti japin IRR 15%; flukset komplekse mund të kenë disa zgjidhje."
+    ],
+    "Payback period": [
+      "Periudha e rikuperimit të investimit",
+      "Rikuperimi i thjeshtë vlerëson kur arkëtimet monetare neto kumulative mbulojnë koston fillestare. Shpenzimi 120 dhe marrja e 30 çdo vit japin katër vjet, pa marrë parasysh skontimin dhe flukset e mëvonshme."
+    ],
+    "Book value": [
+      "Vlera kontabël",
+      "Është vlera e regjistruar sipas rregullave kontabël. Pajisja e blerë për 500 me amortizim të akumuluar 200 ka vlerë kontabël 300 para përshtatjeve të tjera."
+    ],
+    "Goodwill": [
+      "Emri i mirë (goodwill)",
+      "Goodwill mund të lindë në blerjet e bizneseve kur shpërblimi tejkalon aktivet neto të identifikueshme sipas rregullave kontabël. Mund të zhvlerësohet më vonë; nuk është para e gatshme."
+    ],
+    "Tax base": [
+      "Baza tatimore",
+      "Baza tatimore është shuma ose vlera ku zbatohet llogaritja tatimore. Nëse baza është 500 dhe norma e sheshtë 10%, tatimi është 50 para rregullimeve."
+    ],
+    "Marginal tax rate": [
+      "Norma tatimore margjinale",
+      "Norma margjinale zbatohet në një pjesë shtesë të të ardhurave të tatueshme. Norma margjinale 20% nuk do të thotë domosdoshmërisht se të gjitha të ardhurat tatohen me 20%."
+    ],
+    "Effective tax rate": [
+      "Norma efektive tatimore",
+      "Lidh tatimin total me bazën e zgjedhur të të ardhurave. Tatimi 150 mbi të ardhura 1.000 korrespondon me 15%, edhe nëse norma margjinale më e lartë është më e madhe."
+    ],
+    "Progressive tax": [
+      "Tatimi progresiv",
+      "Përdor norma më të larta për pjesë më të larta të bazës. Në një sistem hipotetik, 100 e para me 10% dhe 100 e tjera me 20% japin tatim total 30."
+    ],
+    "Tax deduction": [
+      "Zbritja tatimore",
+      "Zbritja zakonisht ul bazën e tatueshme kur lejohet. Baza 500 minus zbritja e pranueshme 100 bëhet 400; pranueshmëria faktike varet nga juridiksioni."
+    ],
+    "Tax credit": [
+      "Kredia tatimore",
+      "Në disa sisteme kredia tatimore ul drejtpërdrejt tatimin e llogaritur. Tatimi 80 minus kredia e pranueshme 20 lë 60, sipas rregullave lokale."
+    ],
+    "VAT": [
+      "Tatimi mbi vlerën e shtuar (TVSH)",
+      "TVSH është tatim konsumi, zakonisht i mbledhur në fazat e prodhimit dhe shpërndarjes me zbritje të lejuara të tatimit të hyrjes. Me normë hipotetike 20%, çmimi neto 100 bëhet 120."
+    ],
+    "Capital gain": [
+      "Fitimi kapital",
+      "Fitimi kapital është rritje e realizuar ose e matur e një aktivi në raport me bazën e kostos. Shitja me 130 pas blerjes me 100 jep fitim 30 para rregullimeve; rregullat tatimore ndryshojnë."
+    ],
+    "Withholding tax": [
+      "Tatimi në burim",
+      "Mbajtja në burim do të thotë që paguesi mban një shumë për tatim dhe e transferon siç kërkohet. Pagesa bruto 100 me 10 të mbajtura jep 90 të marra; detyrimi përfundimtar mund të ndryshojë."
+    ],
+    "Tax residency": [
+      "Rezidenca tatimore",
+      "Përcakton statusin tatimor të personit ose entitetit sipas ligjeve dhe traktateve në fuqi. Vetëm shtetësia nuk e përcakton gjithmonë; prania fizike dhe lidhjet e tjera mund të kenë rëndësi."
+    ],
+    "Insurance premium": [
+      "Primi i sigurimit",
+      "Primi është çmimi i paguar për mbulimin e sigurimit. Pagesa 20 në muaj kushton 240 gjatë një viti nëse norma mbetet fikse; mbulimi varet nga kushtet e policës."
+    ],
+    "Insurance deductible": [
+      "Pjesa e zbritshme e sigurimit (franshizë)",
+      "Është shuma që i siguruari mbulon para rimbursimit të zbatueshëm. Me humbje të mbuluar 500 dhe pjesë të zbritshme 100, një policë e thjeshtë mund të paguajë 400."
+    ],
+    "Coverage limit": [
+      "Limiti i mbulimit",
+      "Kufizon pagesën për humbjet e përcaktuara sipas kushteve të policës. Humbja e mbuluar 1.500 me limit 1.000 mund të lërë të papaguar të paktën 500."
+    ],
+    "Insurance exclusion": [
+      "Përjashtimi nga sigurimi",
+      "Përjashtimi përcakton rrethana ose humbje që polica nuk mbulon. Për shembull, përjashtimi i përmbytjes mund të lërë dëmet nga përmbytja të papaguara edhe nëse mbulohen dëme të tjera nga uji."
+    ],
+    "Insurance claim": [
+      "Kërkesa e dëmshpërblimit",
+      "Kërkesë për përfitim sipas policës së sigurimit pas ngjarjes së mbuluar. Paraqitja nis vlerësimin; nuk garanton miratim."
+    ],
+    "Underwriting": [
+      "Vlerësimi i rrezikut (underwriting)",
+      "Vlerëson rrezikun dhe vendos nëse dhe me çfarë kushtesh ofrohet mbulim ose financim. Shqyrtimi mund të çojë në prim tjetër, limit ose refuzim."
+    ],
+    "Reinsurance": [
+      "Risigurimi",
+      "Risigurimi transferon një pjesë të rrezikut të siguruesit te një sigurues tjetër sipas kontratës. Mund të ndihmojë shpërndarjen e humbjeve të mëdha, por shton ekspozimin ndaj risiguruesit."
+    ],
+    "Debit card": [
+      "Karta e debitit",
+      "Karta e debitit zakonisht përdor fondet e llogarisë së lidhur në vend të krijimit të huasë së kartës së kreditit. Pagesa mund të autorizohet para debitimit përfundimtar të llogarisë."
+    ],
+    "Credit card": [
+      "Karta e kreditit",
+      "Lejon huamarrjen brenda një limiti të dakorduar për pagesa. Blerja prej 50 mund të rrisë borxhin e pashlyer me 50; interesi varet nga shlyerja dhe kushtet e kontratës."
+    ],
+    "Payment authorization": [
+      "Autorizimi i pagesës",
+      "Kontrollon nëse pagesa mund të pranohet dhe mund të vendosë rezervim të përkohshëm. Nuk është domosdoshmërisht transferimi përfundimtar i parave te tregtari."
+    ],
+    "Clearing": [
+      "Kompensimi ndërbankar (clearing)",
+      "Llogarit dhe rakordon detyrimet para shlyerjes. Nëse dy pjesëmarrës i detyrohen njëri-tjetrit 100 dhe 70, kompensimi neto i lejuar mund të lërë detyrim pagese 30."
+    ],
+    "Chargeback": [
+      "Kthimi i pagesës përmes kundërshtimit (chargeback)",
+      "Chargeback anulon një pagesë me kartë përmes procesit të kundërshtimit sipas rregullave të rrjetit. Ndryshon nga rimbursimi vullnetar i tregtarit dhe nuk garantohet për çdo mosmarrëveshje."
+    ],
+    "Refund": [
+      "Rimbursimi",
+      "Rimbursimi kthen të gjithë ose një pjesë të pagesës së mëparshme. Rimbursimi 20 nga blerja 50 lë pagesë neto 30, pa llogaritur tarifat e tjera."
+    ],
+    "IBAN": [
+      "Numri ndërkombëtar i llogarisë bankare (IBAN)",
+      "IBAN është identifikues i standardizuar i llogarisë i përdorur në sistemet bankare pjesëmarrëse. Identifikon llogarinë, jo fjalëkalimin; verifiko të dhënat e marrësit para transfertave."
+    ],
+    "SWIFT": [
+      "Rrjeti SWIFT",
+      "SWIFT siguron mesazhe të standardizuara e të sigurta ndërmjet institucioneve financiare. Mesazhet përcjellin udhëzime pagese; transferimi i vërtetë shlyhet përmes llogarive ose sistemeve përkatëse."
+    ],
+    "SEPA": [
+      "Zona e vetme e pagesave në euro (SEPA)",
+      "SEPA harmonizon disa pagesa në euro midis vendeve dhe institucioneve pjesëmarrëse. Jo çdo transfertë ndërkombëtare është SEPA; pranueshmëria varet nga skema."
+    ],
+    "Remittance": [
+      "Remitanca",
+      "Zakonisht janë para të dërguara te një person tjetër, shpesh jashtë vendit. Dërgimi i 100 me tarifë 3 mund t'i kushtojë dërguesit 103, sipas mënyrës së faturimit të tarifave."
+    ],
+    "Payment gateway": [
+      "Porta e pagesave",
+      "Porta drejton informacionin e pagesës midis tregtarit dhe shërbimeve të pagesës. Ndihmon në paraqitjen e kërkesave për transaksion, por nuk është domosdoshmërisht institucioni që mban fondet."
+    ],
+    "Acquiring": [
+      "Pranimi i pagesave me kartë (acquiring)",
+      "Është shërbimi nga ana e tregtarit për pranimin dhe përpunimin e pagesave me kartë. Një dyqan mund të marrë të ardhurat e shitjeve minus tarifat kontraktuale pas shlyerjes."
+    ],
+    "Escrow": [
+      "Depozitimi në garanci (escrow)",
+      "Escrow mban para ose aktive derisa të plotësohen kushtet e dakorduara të çlirimit. Për shembull ndërmjetësi mund të çlirojë pagesën pas dorëzimit të dokumentuar; kushtet dhe rreziqet ndryshojnë."
+    ],
+    "Payment reconciliation": [
+      "Rakordimi i pagesave",
+      "Rakordimi krahason regjistrimet e pagesave me ekstraktet dhe faturat. Nëse regjistrimet tregojnë 100, por banka krediton 97, diferenca mund të jetë tarifë ose gabim për t'u hetuar."
+    ],
+    "Fixed expenses": [
+      "Shpenzimet fikse",
+      "Mbeten relativisht të qëndrueshme gjatë periudhës ose nivelit të zgjedhur të aktivitetit. Qiraja mujore 400 mund të jetë fikse edhe kur ndryshojnë shpenzimet e ushqimit."
+    ],
+    "Variable expenses": [
+      "Shpenzimet e ndryshueshme",
+      "Ndryshojnë me aktivitetin ose konsumin. Pagesa 2 për udhëtim e bën koston e transportit 20 për dhjetë udhëtime dhe 40 për njëzet."
+    ],
+    "Disposable income": [
+      "Të ardhurat e disponueshme",
+      "Janë të ardhurat që mbeten pas tatimeve të drejtpërdrejta dhe zbritjeve të ngjashme sipas përkufizimit të përdorur. Të ardhura 1.000 minus 150 lënë 850 për shpenzime ose kursim."
+    ],
+    "Savings rate": [
+      "Norma e kursimit",
+      "Lidh kursimet me një matës të përcaktuar të të ardhurave. Kursimi 100 nga të ardhura të disponueshme 500 jep normë 20%."
+    ],
+    "Sinking fund": [
+      "Fondi për shpenzime të planifikuara",
+      "Lë mënjanë para për një shpenzim të njohur të ardhshëm. Fatura e planifikuar 240 pas dymbëdhjetë muajsh mund të financohet duke kursyer 20 çdo muaj."
+    ],
+    "Cash reserve": [
+      "Rezerva monetare",
+      "Përbëhet nga fonde lehtësisht të disponueshme për nevoja të pasigurta. Një biznes që mban 300 për ndërprerje në pagesat e pagave ka rezervë dhe jo domosdoshmërisht investim."
+    ],
+    "Debt consolidation": [
+      "Konsolidimi i borxhit",
+      "Kombinon disa borxhe në një marrëveshje financimi. Më pak pagesa mund ta thjeshtojnë administrimin, por kostoja e re totale mund të jetë më e lartë."
+    ],
+    "Loan term": [
+      "Afati i kredisë",
+      "Është kohëzgjatja e dakorduar për shlyerje. Afati më i gjatë mund të ulë secilin këst, por të rritë interesin total në kushte përndryshe të ngjashme."
+    ],
+    "Installment": [
+      "Kësti",
+      "Kësti është pagesë e pjesshme e planifikuar kundrejt një detyrimi. Gjashtë këste nga 50 mbulojnë 300 nëse nuk ka tarifa shtesë."
+    ],
+    "Arrears": [
+      "Detyrimet e prapambetura",
+      "Janë shuma të detyrueshme por të papaguara pas datës së kërkuar. Një pagesë e munguar 40 mund të krijojë detyrime të prapambetura 40 plus tarifat përkatëse."
+    ],
+    "Debt service": [
+      "Shërbimi i borxhit",
+      "Është kryegjëja dhe interesi i pagueshëm gjatë një periudhe. Pagesa mujore e 80 kryegjësë dhe 20 interesit jep shërbim borxhi 100 para tarifave të tjera."
+    ],
+    "Unemployment rate": [
+      "Norma e papunësisë",
+      "Është pjesa e të papunëve në forcën e punës sipas një përkufizimi statistikor. Me 5 të papunë dhe 95 të punësuar, norma është 5%, jo 5% e popullsisë së përgjithshme."
+    ],
+    "Productivity": [
+      "Produktiviteti",
+      "Lidh prodhimin me inputet, si orët e punës. Prodhimi i 60 njësive në dhjetë orë jep gjashtë njësi në orë, pavarësisht çmimit të shitjes."
+    ],
+    "Business cycle": [
+      "Cikli ekonomik",
+      "Përshkruan periudhat alternative të zgjerimit dhe tkurrjes së aktivitetit ekonomik. Fazat nuk ndjekin kalendar fiks apo kohëzgjatje të parashikueshme."
+    ],
+    "Money supply": [
+      "Oferta monetare",
+      "Mat bilancet e ngjashme me paranë me agregate të përcaktuara. Mund të përfshihen paratë e gatshme dhe depozitat bankare të pranueshme; agregate të ndryshme mbulojnë instrumente të ndryshme."
+    ],
+    "Quantitative tightening (QT)": [
+      "Shtrëngimi sasior (QT)",
+      "QT zvogëlon aktivet e mbajtura nga banka qendrore, për shembull duke lënë titujt të maturohen pa riinvestim të plotë. Efektet në likuiditet dhe norma varen nga kushtet."
+    ],
+    "Yield curve": [
+      "Kurba e rendimenteve",
+      "Krahason rendimentet e borxheve të krahasueshme me maturime të ndryshme. Rendimenti njëvjeçar 3% dhe dhjetëvjeçar 4% ilustrojnë pjerrësi në rritje në ato pika."
+    ],
+    "Primary market": [
+      "Tregu primar",
+      "Tregu primar shet tituj të sapoemetuar te investitorët. Kompania që emeton aksione të reja mund të marrë të ardhurat; rishitja e mëvonshme është transaksion i veçantë."
+    ],
+    "Secondary market": [
+      "Tregu sekondar",
+      "Tregu sekondar tregton tituj të emetuar më parë ndërmjet mbajtësve. Blerja e një aksioni ekzistues nga një investitor tjetër zakonisht nuk financon drejtpërdrejt emetuesin."
+    ],
+    "Issuer": [
+      "Emetuesi",
+      "Emetuesi krijon tituj ose instrumente sipas rregullave në fuqi. Kompania që emeton obligacione merr përsipër detyrime kontraktuale ndaj obligacionmbajtësve."
+    ],
+    "Broker": [
+      "Ndërmjetësi financiar (broker)",
+      "Brokeri ndërmjetëson transaksione për klientët sipas kushteve të shërbimit. Mund të kërkojë komisione ose të marrë kompensime të tjera; rregullimet e ekzekutimit dhe kujdestarisë ndryshojnë."
+    ],
+    "Benchmark index": [
+      "Indeksi i referencës",
+      "Ndjek një shportë ose segment të përcaktuar të tregut. Një portofol që jep 6% kur referenca e përshtatshme jep 8%, ka mbetur prapa me dy pikë përqindjeje."
+    ],
+    "Treasury bill": [
+      "Bono thesari",
+      "Bonoja e thesarit është instrument borxhi shtetëror afatshkurtër, shpesh i shitur nën vlerën nominale. Blerja për 98 dhe marrja e 100 në maturim sjell 2 para kostove."
+    ],
+    "Convertible bond": [
+      "Obligacioni i konvertueshëm",
+      "Mund të shkëmbehet me aksione të caktuara sipas kushteve të veta. Vlera varet nga perspektivat e shlyerjes së borxhit dhe të drejtat e konvertimit."
+    ],
+    "Forward contract": [
+      "Kontrata me afat (forward)",
+      "Forward dakordon sot transaksion ose shlyerje në një datë të ardhshme. Ndryshe nga futures të standardizuara në bursë, kontratat forward shpesh negociohen individualisht dhe ekspozojnë palët ndaj rrezikut të kundërpalës."
+    ],
+    "Swap contract": [
+      "Kontrata e shkëmbimit (swap)",
+      "Swap shkëmben flukse monetare ose ekspozime të dakorduara mes palëve. Swap-i i normës së interesit mund të shkëmbejë pagesa me normë fikse me pagesa me normë të ndryshueshme sipas kontratës."
+    ],
+    "Option premium": [
+      "Primi i opsionit",
+      "Primi është çmimi i paguar për një opsion. Pagesa 3 për njësi për call me vlerë të brendshme 5 në skadim jep rezultat neto 2 për njësi para tarifave."
+    ],
+    "Gross profit": [
+      "Fitimi bruto",
+      "Fitimi bruto është të ardhurat minus kostoja përkatëse e shitjeve. Të ardhurat 250 dhe kostoja e shitjeve 150 japin fitim bruto 100 para shpenzimeve të tjera."
+    ],
+    "Operating profit": [
+      "Fitimi operativ",
+      "Mat rezultatet e operacioneve sipas paraqitjes së zbatueshme kontabël. Fitimi bruto 100 minus shpenzimet operative 60 jep 40 në një shembull të thjeshtuar."
+    ],
+    "Retained earnings": [
+      "Fitimet e pashpërndara",
+      "Akumulojnë fitimet e njohura minus shpërndarjet dhe rregullimet përkatëse. Fitimi 50 me dividendë 20 rrit fitimet e pashpërndara me 30 para ndryshimeve të tjera."
+    ],
+    "Inventory": [
+      "Inventari",
+      "Përfshin mallra ose materiale të mbajtura për shitje apo prodhim. Blerja e dhjetë artikujve me nga 5 krijon kosto inventari 50 para kostove të tjera të pranueshme ose zhvlerësimeve."
+    ],
+    "Accrual accounting": [
+      "Kontabiliteti sipas të drejtave të konstatuara",
+      "Njeh ngjarjet ekonomike kur plotësohen kriteret e njohjes, jo vetëm kur lëvizin paratë. Një shërbim i ofruar mund të gjenerojë të ardhura para se të paguajë klienti."
+    ],
+    "Cash accounting": [
+      "Kontabiliteti me bazë monetare",
+      "Zakonisht regjistron arkëtimet dhe pagesat kur paratë kalojnë nga njëra palë te tjetra sipas rregullave. Klienti që paguan muajin tjetër mund ta zhvendosë arkëtimin e regjistruar në atë muaj."
+    ],
+    "Contribution margin": [
+      "Marzhi i kontributit",
+      "Është të ardhurat nga shitjet minus kostot e ndryshueshme. Shitja me 20 me kosto të ndryshueshme 12 lë 8 për të mbuluar kostot fikse dhe fitimin."
+    ],
+    "Markup": [
+      "Shtesa mbi koston (markup)",
+      "Mat rritjen mbi koston, zakonisht në përqindje të kostos. Kostoja 80 dhe çmimi i shitjes 100 japin shtesë 25%, por marzh bruto 20%."
+    ],
+    "Burn rate": [
+      "Ritmi i konsumimit të parasë (burn rate)",
+      "Ritmi neto përshkruan sa shpejt pakësohen rezervat monetare. Nëse një startup shpenzon 50 dhe merr 20 çdo muaj, konsumimi neto i thjeshtuar është 30 në muaj."
+    ],
+    "Cash runway": [
+      "Kohëzgjatja e rezervës monetare (cash runway)",
+      "Vlerëson sa zgjatin paratë në dispozicion me një ritëm të supozuar konsumimi. Para 300 dhe konsum neto mujor 30 nënkuptojnë dhjetë muaj nëse kushtet mbeten të njëjta."
+    ],
+    "Tick size": [
+      "Hapi minimal i çmimit (tick size)",
+      "Është rritja minimale e lejuar e çmimit në një platformë. Me hap 0,05, kuotat 10,00 dhe 10,05 mund të jenë të vlefshme, ndërsa 10,03 jo."
+    ],
+    "Lot size": [
+      "Madhësia e lotit",
+      "Përcakton sasinë e tregtimit ose hapin e lejuar të sasisë. Një lot 10 njësi mund të nënkuptojë urdhra në shumëfisha të 10 sipas rregullave të tregut."
+    ],
+    "Notional value": [
+      "Vlera nocionale",
+      "Mat ekspozimin bazë të një pozicioni. Kontrata për 20 njësi me çmim 50 ka vlerë nocionale 1.000, jo domosdoshmërisht të njëjtë me marzhin e paguar."
+    ],
+    "Good-till-cancelled (GTC)": [
+      "I vlefshëm deri në anulim (GTC)",
+      "GTC e mban një urdhër aktiv deri në ekzekutim, anulim ose skadim të përcaktuar nga platforma. Etiketa nuk garanton vlefshmëri të pakufizuar në çdo platformë."
+    ],
+    "Immediate-or-cancel (IOC)": [
+      "Ekzekutim i menjëhershëm ose anulim (IOC)",
+      "IOC ekzekutohet menjëherë në masën e lejuar dhe anulon pjesën e paekzekutuar. Nëse nga 50 mund të ekzekutohen vetëm 30, 20 të mbetura anulohen sipas rregullave tipike IOC."
+    ],
+    "Fill-or-kill (FOK)": [
+      "Ekzekutim i plotë ose anulim (FOK)",
+      "FOK kërkon ekzekutim të plotë të menjëhershëm ose anulim. Urdhri për 50 kur vetëm 30 janë në dispozicion nuk ekzekutohet pjesërisht sipas rregullave tipike FOK."
+    ],
+    "Mark price": [
+      "Çmimi i referencës (mark price)",
+      "Disa platforma derivatesh përdorin çmim reference të llogaritur për rezultatet e parealizuara ose likuidim. Mund të ndryshojë nga çmimi i fundit i tregtimit sipas metodologjisë së platformës."
+    ],
+    "Margin call": [
+      "Kërkesa për marzh shtesë (margin call)",
+      "Një margin call kërkon kolateral shtesë ose ulje të ekspozimit pas shkeljes së kërkesës. Disa platforma likuidojnë automatikisht pa dhënë kohë për përgjigje."
+    ],
+    "Doji": [
+      "Doji",
+      "Një doji ka çmime hapjeje dhe mbylljeje të barabarta ose shumë të afërta. Përshkruan pavendosmëri ose ekuilibër në interval, jo pikë kthese të garantuar."
+    ],
+    "Hammer candlestick": [
+      "Qiriu çekiç (hammer)",
+      "Forma çekiç ka trup të vogël pranë majës dhe hije të gjatë poshtë, shpesh diskutohet pas një rënieje. Përshkruan refuzim çmimi brenda periudhës, jo provë rikuperimi."
+    ],
+    "Engulfing pattern": [
+      "Modeli përfshirës (engulfing)",
+      "Zakonisht do të thotë se trupi i dytë real mbulon trupin paraardhës në drejtim të kundërt. Interpretimi varet nga konteksti dhe nuk është siguri parashikuese."
+    ],
+    "Momentum": [
+      "Momentumi",
+      "Përshkruan shpejtësinë ose forcën e lëvizjes së fundit të çmimit. Rritja nga 100 në 110 gjatë pesë periudhave ka momentum të thjeshtë çmimi 10 sipas asaj matjeje."
+    ],
+    "Stochastic oscillator": [
+      "Oshilatori stokastik",
+      "Krahason çmimin e mbylljes me gamën e fundit maksimum-minimum. Mbyllja në 90 brenda gamës 50–100 jep %K të papërpunuar 80 sipas formulës së zakonshme."
+    ],
+    "False breakout": [
+      "Thyerja e rreme",
+      "Ndodh kur çmimi kalon një nivel, por më pas kthehet në gamën e mëparshme. Kalimi mbi 100 dhe rikthimi në 98 mund ta ilustrojë në retrospektivë."
+    ],
+    "Market risk": [
+      "Rreziku i tregut",
+      "Është ekspozimi ndaj ndryshimeve të çmimeve të tregut, normave ose kurseve të këmbimit. Aktivi me vlerë 100 që bie në 80 demonstron humbje të mundshme tregu 20."
+    ],
+    "Credit risk": [
+      "Rreziku i kredisë",
+      "Është mundësia që një huamarrës ose emetues të mos paguajë detyrimet e dakorduara. Obligacioni mund të humbasë vlerë nëse aftësia e emetuesit për shlyerje përkeqësohet."
+    ],
+    "Liquidity risk": [
+      "Rreziku i likuiditetit",
+      "Përfshin vështirësinë në shitjen e aktivit me çmim të arsyeshëm ose në përmbushjen e pagesave në afat. Vlera e dukshme 100 nuk ndihmon nëse nuk ka blerës kur duhen para."
+    ],
+    "Operational risk": [
+      "Rreziku operacional",
+      "Lind nga dështimi i proceseve, njerëzve, sistemeve ose ngjarje të jashtme. Ndërprerja e sistemit të pagesave mund të shkaktojë humbje edhe kur çmimet e aktiveve janë të qëndrueshme."
+    ],
+    "Concentration risk": [
+      "Rreziku i përqendrimit",
+      "Është ekspozim i tepërt ndaj një aktivi, emetuesi ose burimi të përbashkët rreziku. Mbajtja e pesë aktiveve nga një industri mund të lërë ende ekspozim të konsiderueshëm të përbashkët."
+    ],
+    "Scenario analysis": [
+      "Analiza e skenarëve",
+      "Shqyrton rezultatet në kushte të ndryshme të supozuara. Krahasimi i rënieve të shitjeve 5%, 15% dhe 30% ndihmon të eksplorohen ndjeshmëritë pa parashikuar probabilitete."
+    ],
+    "Stress testing": [
+      "Testimi i qëndrueshmërisë (stress test)",
+      "Shqyrton rezistencën në supozime të rënda, por të besueshme. Testimi i rënies së madhe të çmimit dhe vonesave të pagesave mund të zbulojë dobësi; nuk mbulon çdo ngjarje të ardhshme."
+    ],
+    "Total token supply": [
+      "Oferta totale e tokenëve",
+      "Zakonisht numëron tokenët e emetuar minus djegiet e njohura. Nëse u emetuan 1.000 dhe u dogjën 100, oferta totale është 900 sipas këtij përkufizimi; disa mund të mbeten të bllokuar."
+    ],
+    "Initial coin offering (ICO)": [
+      "Oferta fillestare e monedhave (ICO)",
+      "ICO shpërndan tokenë për të mbledhur burime për një projekt. Të drejtat e tokenëve, informacioni, trajtimi rregullator dhe mundësia e dështimit të projektit ndryshojnë shumë."
+    ],
+    "Utility token": [
+      "Token i shërbimit (utility token)",
+      "Zakonisht projektohet për të dhënë qasje në një shërbim ose funksion. Vetë etiketa nuk përcakton klasifikimin ligjor, të drejtat e shlyerjes ose stabilitetin e çmimit."
+    ],
+    "Tokenized asset": [
+      "Aktivi i tokenizuar",
+      "Tokenizimi përfaqëson një aktiv ose kërkesë të lidhur me tokenë digjitalë. Një token i lidhur me një pronë nuk jep automatikisht pronësi ligjore; dokumentacioni dhe të drejtat e ekzekutueshme kanë rëndësi."
+    ],
+    "Real-world assets (RWA)": [
+      "Aktivet e botës reale (RWA)",
+      "Në kripto, RWA u referohet aktiveve ose kërkesave jashtë blockchain që përfaqësohen ose përdoren në sisteme blockchain. Një token i lidhur me obligacion varet nga rregullimet ligjore dhe të kujdestarisë jashtë zinxhirit."
+    ],
+    "Digital signature": [
+      "Nënshkrimi digjital",
+      "Nënshkrimi kriptografik u lejon të tjerëve të verifikojnë autorizimin dhe integritetin e mesazhit me një çelës publik. Ndryshimi i një transaksioni të nënshkruar përgjithësisht e bën nënshkrimin të pavlefshëm; nuk e fsheh mesazhin."
+    ],
+    "Merkle tree": [
+      "Pema Merkle",
+      "Pema Merkle kombinon hash-et në një rrënjë që angazhohet ndaj një grupi të dhënash. Prova e përfshirjes mund të verifikojë një regjistrim me një grup të vogël hash-esh në vend të shkarkimit të të gjitha regjistrimeve."
+    ],
+    "Chain reorganization": [
+      "Riorganizimi i zinxhirit",
+      "Riorganizimi zëvendëson një historik të pranuar së fundmi me një tjetër të vlefshëm sipas rregullave të konsensusit. Transaksionet e përfshira më parë mund të rikthehen në pritje ose të përfshihen diku tjetër."
+    ],
+    "Account abstraction": [
+      "Abstraksioni i llogarisë",
+      "Lejon autorizim të programueshëm të transaksioneve në vend të varësisë vetëm nga një çelës. Një llogari inteligjente mund të kërkojë disa miratime ose të mbështesë rikuperimin sipas kodit."
+    ],
+    "Maximal extractable value (MEV)": [
+      "Vlera maksimale e nxjerrshme (MEV)",
+      "MEV i referohet vlerës që mund të nxirret përmes zgjedhjes së përfshirjes dhe renditjes së transaksioneve në blloqe. Stimuj të tillë mund të ndikojnë në kostot e ekzekutimit të përdoruesve dhe projektimin e rrjetit."
+    ],
+    "EVM": [
+      "Makina virtuale Ethereum (EVM)",
+      "EVM është mjedisi i ekzekutimit për bytecode-in e kontratave inteligjente Ethereum. Nyjat përpunojnë operacionet sipas rregullave të përbashkëta për të rënë dakord mbi ndryshimet e gjendjes."
+    ],
+    "Liquidity mining": [
+      "Minimi i likuiditetit",
+      "Shpërblen ofrimin e pranueshëm të likuiditetit me stimuj, shpesh tokenë. Shpërblimet mund të humbasin vlerë dhe mund të mos mbulojnë humbjet e pozicionit bazë."
+    ],
+    "Health factor": [
+      "Faktori i shëndetit të pozicionit",
+      "Disa protokolle huadhënieje llogarisin faktor shëndeti nga kolaterali i përshtatur dhe borxhi. Vlera afër pragut të likuidimit të protokollit tregon dobësi; formulat ndryshojnë."
+    ],
+    "Price impact": [
+      "Ndikimi në çmim (price impact)",
+      "Është ndryshimi i kuotës së disponueshme i shkaktuar nga madhësia e vetë tregtisë. Një shkëmbim më i madh kundër fondit me thellësi të vogël mund të japë çmim mesatar më të keq edhe pa tregti të jashtme."
+    ],
+    "Protocol treasury": [
+      "Thesari i protokollit",
+      "Mban burime për përdorime të miratuara si zhvillimi ose stimujt. Aktivet e tij nuk janë domosdoshmërisht të shpërndashme te pronarët e tokenëve."
+    ],
+    "Social engineering": [
+      "Inxhinieria sociale",
+      "Manipulon njerëzit për të zbuluar informacion ose miratuar veprime. Një kërkesë e supozuar urgjente nga mbështetja mund të jetë projektuar për të anashkaluar verifikimin normal."
+    ],
+    "Address poisoning": [
+      "Helmimi i adresës (address poisoning)",
+      "Përpiqet të bëjë që një adresë mashtruese të shfaqet në historikun e transaksioneve. Krahasimi i gjithë destinacionit me një adresë të verifikuar në mënyrë të pavarur ndihmon të shmangen transfertat e gabuara."
+    ],
+    "Recovery scam": [
+      "Mashtrimi i rikuperimit",
+      "Mashtrimet e rikuperimit premtojnë të rikthejnë aktivet e humbura kundrejt tarifave ose informacionit të ndjeshëm. Pretendimi për rikuperim të garantuar nuk është provë aftësie; mos zbulo sekretet e kuletës."
+    ],
+    "Loss aversion": [
+      "Shmangia e humbjeve",
+      "Përshkruan prirjen për t'i ndier humbjet më fort se fitimet e barasvlershme. Humbja e 10 mund të ndihet më e dhimbshme se kënaqësia e fitimit të 10, duke ndikuar në vendime."
+    ],
+    "Confirmation bias": [
+      "Paragjykimi i konfirmimit",
+      "Favorizon informacionin që mbështet bindjet ekzistuese. Një person mund të vërejë parashikimet pozitive për aktivin e zotëruar dhe të shpërfillë prova të besueshme të kundërta."
+    ],
+    "Sunk cost fallacy": [
+      "Gabimi i kostove të pakthyeshme",
+      "Ky gabim i trajton shpenzimet e pakthyeshme të së kaluarës si arsye për të vazhduar. Paratë tashmë të shpenzuara nuk rikthehen thjesht duke shpenzuar më shumë; kostot dhe përfitimet e ardhshme vlerësohen veçmas."
+    ]
+  }
+}
