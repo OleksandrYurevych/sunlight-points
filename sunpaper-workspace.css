@@ -1,0 +1,56 @@
+/* Adjustable EVEDEX-inspired paper workspace; scoped to the visible demo terminal. */
+#sun-paper-terminal .paper-workspace-controls{margin:0;border:1px solid #424258;border-radius:9px;background:#191b28;padding:8px 11px}
+#sun-paper-terminal .paper-workspace-controls>summary{cursor:pointer;min-height:34px;color:#dec8ff;font-size:13px;font-weight:750;display:list-item;padding:7px 0}
+#sun-paper-terminal .paper-workspace-controls[open]>summary{border-bottom:1px solid #40364f;margin-bottom:9px}
+#sun-paper-terminal .paper-workspace-help{font-size:12px;color:#c7c3d9;margin:0 0 10px}
+#sun-paper-terminal .paper-workspace-presets{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 9px}
+#sun-paper-terminal .paper-workspace-presets button{flex:auto;min-height:44px;background:#292238;border-color:#725794;color:#e7d7fa}
+#sun-paper-terminal .paper-workspace-sizes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+#sun-paper-terminal .paper-workspace-size{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:3px 8px;background:#121620;border:1px solid #454055;border-radius:8px;padding:9px 12px;color:#e4d6fa}
+#sun-paper-terminal .paper-workspace-size input{grid-column:1/-1;width:100%;min-height:30px;direction:ltr;accent-color:#ba9bf5}
+#sun-paper-terminal .paper-workspace-size output{color:#cbb0ff;font-variant-numeric:tabular-nums}
+#sun-paper-terminal .paper-workspace-note,#sun-paper-terminal .paper-workspace-status{display:block;margin-top:8px;font-size:11px;line-height:1.4;color:#b9b4ca}
+#sun-paper-terminal .paper-workspace-status:empty{display:none}
+#sun-paper-terminal .paper-workspace-status{color:#bfdecf}
+#sun-paper-terminal .paper-workspace-grip{display:flex;gap:5px;align-items:center;background:#202331;border-bottom:1px solid #383e51;color:#d1c4eb;padding:5px 7px;min-height:42px}
+#sun-paper-terminal .paper-chart>.paper-workspace-grip{border-radius:8px 8px 0 0}
+#sun-paper-terminal .paper-market>.paper-workspace-grip{border:1px solid #3b4050;border-radius:8px}
+#sun-paper-terminal .paper-order>.paper-workspace-grip{border-radius:6px;margin:-5px -5px 9px}
+#sun-paper-terminal .paper-workspace-panel-name{font-size:11px;font-weight:700;flex:1;overflow-wrap:anywhere}
+#sun-paper-terminal .paper-workspace-drag{display:flex;align-items:center;justify-content:center;cursor:grab;min-width:24px;min-height:30px;color:#bca7e1;font-size:18px;letter-spacing:-3px;user-select:none}
+#sun-paper-terminal .paper-workspace-drag:active{cursor:grabbing}
+#sun-paper-terminal .paper-workspace-grip button{padding:0;min-height:32px;width:32px;flex:0 0 32px;border-radius:6px;color:#d8c9f4;background:#242639;font-size:15px;border-color:#494665}
+#sun-paper-terminal .paper-workspace-grip button:disabled{opacity:.4}
+#sun-paper-terminal .paper-workspace-dragging .paper-workspace-target{outline:2px dashed #bda5fa;outline-offset:2px}
+#sun-paper-terminal .paper-workspace-controls :is(button,input,summary):focus-visible,#sun-paper-terminal .paper-workspace-grip button:focus-visible{outline:2px solid #e1cdff;outline-offset:2px}
+@media(min-width:1101px){
+ html.sp-paper-workspace main{max-width:none!important;width:min(100%,2100px)!important;padding-inline:clamp(12px,1.5vw,28px)!important}
+ html.sp-paper-workspace #marketSection{padding-inline:clamp(10px,1.3vw,22px)!important}
+ #sun-paper-terminal .paper-grid{grid-template-columns:var(--pw-columns,minmax(0,60fr) minmax(0,17fr) minmax(0,23fr));grid-template-areas:var(--pw-areas,"chart market order");gap:8px;align-items:start}
+ #sun-paper-terminal .paper-market,#sun-paper-terminal .paper-order{position:sticky;top:74px;max-height:calc(100vh - 92px);max-height:calc(100dvh - 92px);overflow-y:auto;overscroll-behavior-y:auto;scrollbar-width:thin;scrollbar-color:#665878 #1b1d28;min-width:0}
+ #sun-paper-terminal .paper-market>.paper-workspace-grip,#sun-paper-terminal .paper-order>.paper-workspace-grip{position:sticky;top:0;z-index:2}
+ #sun-paper-terminal .paper-order .paper-preview div{flex-wrap:wrap}
+ #sun-paper-terminal .paper-chart{min-height:300px}
+ #sun-paper-terminal .paper-chart-tools{background:#151a25}
+ #sunmarket-demo.sm-paper-active #sun-paper-terminal #sm-demo-chart{min-width:0;max-width:100%;width:100%;height:auto;min-height:230px}
+}
+@media(min-width:741px) and (max-width:1100px){
+ #sun-paper-terminal .paper-grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-areas:var(--pw-tablet-areas,"chart chart" "market order");gap:9px}
+ #sun-paper-terminal .paper-market,#sun-paper-terminal .paper-order{position:static;max-height:none;overflow:visible}
+ #sun-paper-terminal .paper-workspace-grip button{min-height:40px;width:40px;flex-basis:40px}
+}
+@media(max-width:740px){
+ #sun-paper-terminal .paper-grid{grid-template-columns:minmax(0,1fr);grid-template-areas:var(--pw-mobile-areas,"chart" "market" "order");gap:9px}
+ #sun-paper-terminal .paper-market,#sun-paper-terminal .paper-order{position:static;max-height:none;overflow:visible}
+ #sun-paper-terminal .paper-workspace-controls{padding:8px}
+ #sun-paper-terminal .paper-workspace-controls>summary{min-height:44px;padding:12px 2px}
+ #sun-paper-terminal .paper-workspace-sizes{grid-template-columns:minmax(0,1fr)}
+ #sun-paper-terminal .paper-workspace-grip{padding:5px 8px}
+ #sun-paper-terminal .paper-workspace-grip button{width:44px;flex-basis:44px;min-height:44px}
+ #sun-paper-terminal .paper-workspace-drag{display:none}
+ #sun-paper-terminal .paper-jump{position:static}
+}
+@media(min-width:1101px) and (max-height:680px){
+ #sun-paper-terminal .paper-market,#sun-paper-terminal .paper-order{position:static;max-height:none;overflow:visible}
+ #sun-paper-terminal .paper-market>.paper-workspace-grip,#sun-paper-terminal .paper-order>.paper-workspace-grip{position:static}
+}
