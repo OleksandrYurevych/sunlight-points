@@ -21,6 +21,13 @@
     '/sun-pixel': 'h1.game-brand',
     '/sunlight-points': 'h1 [data-sl-weather-title]>span:first-child, .subbrand'
   };
+  // Some legacy covers have the title painted into the artwork instead of rendered
+  // as live HTML. Give the visible title region its own particle corona without
+  // shifting or distorting the underlying cover art or its interactive hotspots.
+  const artAnchors = {
+    '/sunlight-elegance-etiquette': {selector:'#cover img.banner',x:.24,y:.18,w:.52,h:.21},
+    '/sunlight-lifehack': {selector:'#exact-art',x:.31,y:.125,w:.38,h:.185}
+  };
   const selector = selectors[path];
   if (!selector) return;
   const fine = matchMedia('(hover: hover) and (pointer: fine)');
@@ -99,10 +106,20 @@
       const d=Math.hypot(dx,dy);
       if(d<best&&d<=90){best=d;winner={source,rect,dist:d};}
     }
+    if(!winner&&artAnchors[path]){
+      const a=artAnchors[path],source=document.querySelector(a.selector);
+      const image=source?.getBoundingClientRect();
+      if(image&&image.width>100&&image.height>100){
+        const rect={left:image.left+image.width*a.x,top:image.top+image.height*a.y,width:image.width*a.w,height:image.height*a.h};
+        rect.right=rect.left+rect.width;rect.bottom=rect.top+rect.height;
+        const dist=Math.hypot(Math.max(rect.left-x,0,x-rect.right),Math.max(rect.top-y,0,y-rect.bottom));
+        if(dist<=90)winner={source,rect,dist,artwork:true};
+      }
+    }
     return winner;
   }
   function moveTitle(hit,x,y) {
-    if(!hit){resetTitle();return;}
+    if(!hit||hit.artwork){resetTitle();return;}
     if(active?.source!==hit.source){resetTitle();active=hit;hit.source.classList.add('sl-solar-title');}
     const rect=active.rect;
     const power=Math.max(0,1-hit.dist/90);
