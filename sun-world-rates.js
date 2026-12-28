@@ -65,7 +65,7 @@
   const cross=(rates,from,to)=>validRate(rates?.[from])&&validRate(rates?.[to])?rates[to]/rates[from]:null;
   const validData=d=>d?.result==='success'&&d.base_code==='USD'&&validRate(d.rates?.USD)&&BASE.every(c=>validRate(d.rates[c]))&&Number.isFinite(d.time_last_update_unix)&&Number.isFinite(d.time_next_update_unix);
   function flag(region){
-    if(!region)return node('span','🌐','swfx-flag');
+    if(!region)return node('span','🌐','swfx-flag');if(String(region).toUpperCase()==='RU')return node('span','RU','swfx-flag');
     const wrap=node('span',undefined,'swfx-flag'),img=node('img');img.alt='';img.loading='lazy';img.src='https://flagcdn.com/w40/'+region.toLowerCase()+'.png';img.onerror=()=>{wrap.textContent=/^[A-Z]{2}$/.test(region)?[...region].map(c=>String.fromCodePoint(127397+c.charCodeAt(0))).join(''):'🌐';};wrap.append(img);return wrap;
   }
   function installStyles(){

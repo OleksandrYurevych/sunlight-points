@@ -139,7 +139,7 @@ else if(root==='charity-for-animals')selectors='select#language';
 else if(root==='sunlight-holidays')selectors='select#lang';
 else if(root==='sunlight-writers')selectors='select#audio-locale';
 else if(root==='sunlight-driving')selectors='select#sd-course-language';
-if(!selectors)return;const e=document.createElement('script');e.src=new URL('language-full-picker.js?v=058a30b',s.src).href;e.defer=true;e.dataset.selectors=selectors;if(hide)e.dataset.hide=hide;document.head.append(e);
+if(!selectors)return;const e=document.createElement('script');e.src=new URL('language-full-picker.js?v=20261228-neutral-ru',s.src).href;e.defer=true;e.dataset.selectors=selectors;if(hide)e.dataset.hide=hide;document.head.append(e);
 })();
 
 /* Refresh controls: audited route adapters and guarded active sessions. */
