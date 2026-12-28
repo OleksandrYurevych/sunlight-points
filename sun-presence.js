@@ -9,6 +9,15 @@
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
   const root = document.documentElement;
 
+  // Shared title motion is a separate, original enhancement on landing pages only.
+  if (/^\/(?:light-of-the-sun|sunlight-driving|sunlight-writers|sunlight-culinary|extreme-sport|charity-for-animals|sunlight-languages|sunlight-elegance-etiquette|sunlight-lifehack|sunlight-holidays|sunlight|sun-pixel|sunlight-points)(?:\/index\.html|\/)?$/.test(location.pathname) ||
+      /^(?:\/light-of-the-sun\/education\.html|\/sunlight-driving\/tuning\.html)$/.test(location.pathname)) {
+    const titleRipple=document.createElement('script');
+    titleRipple.src='https://oleksandryurevych.github.io/sunlight-points/title-hover-ripple.js?v=1';
+    titleRipple.async=true;
+    (document.head||document.documentElement).append(titleRipple);
+  }
+
   // A compact directional ray, backed by a tiny sun; hotspot is the ray tip.
   const cursor = (accent, bright) => {
     const svg = '<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28">' +
