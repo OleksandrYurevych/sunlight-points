@@ -143,7 +143,7 @@ if(!selectors)return;const e=document.createElement('script');e.src=new URL('lan
 })();
 
 /* Refresh controls: audited route adapters and guarded active sessions. */
-(()=>{'use strict';const s=document.currentScript;if(!s||document.querySelector('script[src*="project-refresh-state.js"]'))return;const e=document.createElement('script');e.src=new URL('project-refresh-state.js?v=compact-20261228',s.src).href;e.defer=true;document.head.append(e)})();
+(()=>{'use strict';const s=document.currentScript;if(!s||document.querySelector('script[src*="project-refresh-state.js"]'))return;const e=document.createElement('script');e.src=new URL('project-refresh-state.js?v=compact-20261228b',s.src).href;e.defer=true;document.head.append(e)})();
 
 /* Shared bottom knowledge stream: independently updated content manifest. */
 (()=>{'use strict';const base=document.currentScript;if(!base||window.SLKnowledgeStreamLoader||document.querySelector('script[src*="knowledge-stream-loader.js"]'))return;const e=document.createElement('script');e.src=new URL('knowledge-stream-loader.js?v=d5e3511',base.src).href;e.defer=true;document.head.append(e)})();
