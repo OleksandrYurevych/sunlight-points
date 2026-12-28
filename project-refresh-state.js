@@ -116,21 +116,69 @@
     }};
     if(s.language)restoreLanguage(s.language,finish);else finish();
   }
+  /* Keep the same refresh safety/state logic; only the placement and presentation change. */
+  const langControls={
+    'light-of-the-sun':location.pathname.endsWith('/education.html')?['.language-control']:['#home-language','.language-control','#lang','#language','#language-toggle','.language-picker'],
+    'sunlight-driving':['.language-wrap','#language-toggle','#language','#lang'],
+    'sunlight-languages':['#interface-language','#ui-language','#uiLang','#ui-lang','#interfaceLang','.interface-language-picker','#source'],
+    'sunlight-elegance-etiquette':['#etiquette-language','#lang'],
+    'charity-for-animals':['#language'],
+    'extreme-sport':['#home-language','#lang'],
+    'sunlight-culinary':['.language-picker','#lang'],
+    'sunlight-lifehack':['#lifehack-language'],
+    'sunlight-holidays':['#lang'],
+    'sunlight-writers':['.writers-language','#audio-locale'],
+    'sun-pixel':['#lang'],
+    'sunlight-certificates':['#lang'],
+    'sunlight-points':['#lang','#sp-language','#language']
+  };
+  function languageAnchor(){
+    const candidates=[...(langControls[app]||[]),'.edu-flag-picker','.language-control','.language-picker','.language-wrap','.writers-language','details#home-language','select#lang','select#language','select#home-language','select#locale','button#language-toggle','button#lang'];
+    for(const selector of candidates)for(const e of d.querySelectorAll(selector))if(visible(e)&&!e.closest('dialog,[role="dialog"],.audio-form')&&e.id!==id)return e;
+    return null;
+  }
+  function styles(){
+    if(d.getElementById('sl-compact-refresh-style'))return;
+    const st=d.createElement('style');st.id='sl-compact-refresh-style';st.textContent=
+      '.sl-refresh-lang-group{display:inline-flex!important;align-items:center!important;justify-content:center;flex-flow:row nowrap!important;gap:6px!important;min-width:0!important;max-width:100%!important;box-sizing:border-box!important;vertical-align:middle}.sl-refresh-lang-group>:not(.sl-project-refresh){min-width:0;max-width:100%;flex-shrink:1}.sl-refresh-lang-group>select{max-width:calc(100% - 42px)!important}.sl-refresh-lang-group>.language-picker,.sl-refresh-lang-group>.edu-flag-picker{min-width:0;flex:1 1 auto}.sl-refresh-lang-group.sl-writers-lang-group{position:sticky;top:6px;z-index:120;width:max-content;margin:0 0 10px auto}.sl-writers-lang-group>.writers-language{margin:0!important;position:relative!important;top:auto!important;min-width:0}[dir=rtl] .sl-writers-lang-group{margin:0 auto 10px 0}.sl-project-refresh:focus-visible,.sl-refresh-native:focus-visible{outline:2px solid #ffe2a3!important;outline-offset:2px}.sl-refresh-native{flex:0 0 auto!important}';
+    d.head.append(st);
+  }
+  function position(b){
+    const a=languageAnchor();if(!a||a===b||!a.parentElement)return false;
+    if(a.closest('.home-project-heading')&&a.id==='home-language'){if(a.nextElementSibling!==b)a.after(b);return true;}
+    if(a.matches('.language-control,.language-wrap')){
+      a.classList.add('sl-refresh-lang-group');
+      if(b.parentElement!==a)a.append(b);
+      return true;
+    }
+    if(a.parentElement.classList.contains('sl-refresh-lang-group')){
+      if(b.parentElement!==a.parentElement)a.parentElement.append(b);
+      return true;
+    }
+    const pair=d.createElement(a.matches('select,button')?'span':'div');pair.className='sl-refresh-lang-group';
+    if(a.matches('.writers-language'))pair.classList.add('sl-writers-lang-group');
+    a.before(pair);pair.append(a,b);return true;
+  }
   function mount(){
-    if(!d.body||d.getElementById(id))return;
-    // Finance has its own refresh controls and URL based sections. Do not duplicate or override them.
-    if(d.querySelector('#sp-page-refresh,#sf-page-refresh')||(app==='sunlight-points'&&/^\/sunlight-points\/(?:index\.html)?$/.test(location.pathname)))return;
+    if(!d.body)return;
+    styles();
+    // Finance already has a project-specific refresh handler. Preserve it and move only the existing icon.
+    const native=d.querySelector('#sp-page-refresh,#sf-page-refresh');
+    if(native){native.classList.add('sl-refresh-native');position(native);return;}
+    if(app==='sunlight-points'&&/^\/sunlight-points\/(?:index\.html)?$/.test(location.pathname))return;
+    let b=d.getElementById(id);
+    if(b){position(b);return;}
     const parent=d.querySelector(selectors[app]||'header')||d.querySelector('.lp-toolbar,main > nav,main > header,header')||d.querySelector('main');
     if(!parent)return;
-    let b=d.createElement('button');b.id=id;b.type='button';b.className='sl-project-refresh';b.style.cssText='display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;gap:5px;max-width:100%;min-width:42px;min-height:42px;padding:6px 10px;border:1px solid #c5a24e;border-radius:8px;color:inherit;background:transparent;font:600 13px/1.2 system-ui;cursor:pointer;white-space:nowrap;vertical-align:middle';
-    const icon=d.createElement('span');icon.textContent='↻';icon.setAttribute('aria-hidden','true');icon.style.fontSize='21px';b.append(icon);
-    const label=d.createElement('span');b.append(label);
-    const sync=()=>{let t=labels[lang()]||labels.en;label.textContent=t;b.title=t;b.setAttribute('aria-label',t)};
+    b=d.createElement('button');b.id=id;b.type='button';b.className='sl-project-refresh';
+    b.style.cssText='display:inline-grid!important;place-items:center!important;flex:0 0 36px!important;width:36px!important;min-width:36px!important;max-width:36px!important;height:36px!important;min-height:36px!important;min-block-size:36px!important;padding:0!important;gap:0!important;box-sizing:border-box;border:1px solid #c5a24e;border-radius:9px;color:inherit;background:transparent;font:700 23px/1 system-ui;cursor:pointer;white-space:nowrap;vertical-align:middle;touch-action:manipulation';
+    const icon=d.createElement('span');icon.textContent='↻';icon.setAttribute('aria-hidden','true');icon.style.cssText='display:block;font:700 23px/1 system-ui!important;pointer-events:none;';b.append(icon);
+    const sync=()=>{const t=labels[lang()]||labels.en;b.title=t;b.setAttribute('aria-label',t)};
     sync();new MutationObserver(sync).observe(d.documentElement,{attributes:true,attributeFilter:['lang']});
     d.addEventListener('change',()=>setTimeout(sync,0));b.addEventListener('click',refresh);
-    parent.append(b);
+    if(!position(b))parent.append(b);
   }
-  w.SLProjectRefresh={refresh,mount,version:3};
-  const boot=()=>{mount();restore();setTimeout(mount,500);};
+  w.SLProjectRefresh={refresh,mount,version:4};
+  const boot=()=>{mount();restore();[150,500,1500,3200].forEach(ms=>setTimeout(mount,ms));d.addEventListener('click',()=>setTimeout(mount,100),true);d.addEventListener('change',()=>setTimeout(mount,100),true);};
   if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',boot,{once:true});else boot();
 })();
