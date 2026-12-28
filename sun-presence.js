@@ -13,7 +13,7 @@
   if (/^\/(?:light-of-the-sun|sunlight-driving|sunlight-writers|sunlight-culinary|extreme-sport|charity-for-animals|sunlight-languages|sunlight-elegance-etiquette|sunlight-lifehack|sunlight-holidays|sunlight|sun-pixel|sunlight-points)(?:\/index\.html|\/)?$/.test(location.pathname) ||
       /^(?:\/light-of-the-sun\/education\.html|\/sunlight-driving\/tuning\.html)$/.test(location.pathname)) {
     const titleRipple=document.createElement('script');
-    titleRipple.src='https://oleksandryurevych.github.io/sunlight-points/title-hover-ripple.js?v=2';
+    titleRipple.src='https://oleksandryurevych.github.io/sunlight-points/title-hover-ripple.js?v=3';
     titleRipple.async=true;
     (document.head||document.documentElement).append(titleRipple);
   }
