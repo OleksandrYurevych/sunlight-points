@@ -1854,6 +1854,7 @@
     if(item.stockTimer){clearTimeout(item.stockTimer);item.stockTimer=0;}
     if(item.stockListener){w.removeEventListener('message',item.stockListener);item.stockListener=null;}
     if(item.stockFrame){item.stockFrame.remove();item.stockFrame=null;}
+    if(item.stockWrap)item.stockWrap.style.removeProperty('width');
     item.stockReady=false;item.stockShown=false;
     if(reset)item.stockFailed=false;
   }
@@ -1881,7 +1882,7 @@
       item.stockWrap.append(frame);
     }
     if(item.stockFrame){item.stockFrame.setAttribute('title',t[34]+' · TradingView');
-      if(item.stockReady&&!item.stockShown&&!active){item.stockFrame.style.width=item.stockWidth+'px';item.stockFrame.classList.add('stock-ready');item.stockShown=true;}
+      if(item.stockReady&&!item.stockShown&&!active){item.stockFrame.style.width=item.stockWidth+'px';item.stockWrap.style.width=Math.ceil(item.stockWidth*.59)+'px';item.stockFrame.classList.add('stock-ready');item.stockShown=true;}
     }
     item.stockLink.textContent=item.stockShown?'TradingView ↗':stockSymbols+' · TradingView ↗';
   }
@@ -1973,6 +1974,7 @@
     queue.filter(item=>[15,16,17,18,24,25,31,34].includes(item.kind)).forEach(updateItem);
     if(blocked())return;
     fill();
+    viewport.scrollLeft=0;
     const distance=itemWidth(queue[0]);
     const speed=Math.max(20,Math.min(50,(viewport.clientWidth||375)*0.043));
     const seconds=Math.max(.1,distance/speed);
@@ -2003,25 +2005,25 @@
   }
   function mount(){
     if(host?.isConnected||!d.body)return;
-    host=d.createElement('aside');host.id=id;host.style.cssText='display:block;box-sizing:border-box;width:100%;max-width:none;min-width:0;margin:9px 0 0;position:relative;align-self:flex-start;justify-self:start;flex:0 0 auto;clear:both;';host.setAttribute('role','region');host.tabIndex=0;
+    host=d.createElement('aside');host.id=id;host.style.cssText='display:block;box-sizing:border-box;width:100%;max-width:none;min-width:0;height:34px;min-height:34px;max-height:34px;margin:9px 0 0;position:relative;align-self:flex-start;justify-self:start;flex:0 0 auto;clear:both;';host.setAttribute('role','region');host.tabIndex=0;
     root=host.attachShadow({mode:'open'});
     const style=d.createElement('style');style.textContent=`
-      :host{display:block;min-width:0;max-width:100%;direction:ltr;color:#ffdf96;font:650 clamp(12px,1.35vw,14px)/1.35 system-ui,sans-serif;letter-spacing:.035em;outline:none}
+      :host{display:block;box-sizing:border-box;min-width:0;max-width:100%;height:34px;min-height:34px;max-height:34px;direction:ltr;color:#ffdf96;font:650 clamp(12px,1.35vw,14px)/1.35 system-ui,sans-serif;letter-spacing:.035em;outline:none}
       :host(:focus-visible){outline:2px solid #d6b15b;outline-offset:2px}
       *{box-sizing:border-box}
-      .bar{max-width:100%;min-width:0;padding:5px 0;border-block:1px solid #b4812d88;border-radius:2px;background:linear-gradient(100deg,#15151d,#232018 28%,#1c1629 65%,#16171e);box-shadow:inset 0 1px 0 #ecc96b18,inset 0 -1px 0 #a47af21a;overflow:hidden}
-      .viewport{min-width:0;max-width:100%;overflow:hidden;position:relative}
-      .track{display:flex;align-items:center;gap:0;width:max-content;min-width:100%;white-space:nowrap;transform:translateX(0)}
+      .bar{box-sizing:border-box;max-width:100%;min-width:0;height:34px;display:flex;align-items:center;padding:0;border-block:1px solid #b4812d88;border-radius:2px;background:linear-gradient(100deg,#15151d,#232018 28%,#1c1629 65%,#16171e);box-shadow:inset 0 1px 0 #ecc96b18,inset 0 -1px 0 #a47af21a;overflow:hidden}
+      .viewport{width:100%;min-width:0;max-width:100%;height:32px;display:flex;align-items:center;overflow:hidden;position:relative}
+      .track{display:flex;flex:none;align-items:center;gap:0;height:32px;width:max-content;min-width:100%;white-space:nowrap;transform:translateX(0)}
       .phrase{display:inline-flex;align-items:center;flex:0 0 auto;max-width:none;min-width:0;padding:1px 0 1px 12px;color:#ffe2a0;text-shadow:0 0 7px #e1a74430;white-space:nowrap}
       .phrase::after{content:'✦';font-size:15px;color:#ffd36b;text-shadow:0 0 7px #ffcf6380,0 0 12px #ac7fe744;display:inline-block;flex:0 0 auto;margin:0 13px 0 22px;direction:ltr}
-      .sl-stock{gap:10px}.stock-label{color:#ffe2a0}.stock-source{color:#ffd36b;text-decoration:underline;text-underline-offset:2px}.stock-wrap{display:inline-flex;align-items:center;flex:0 0 auto;max-width:none}.stock-frame{position:absolute;visibility:hidden;pointer-events:none;display:block;border:0;width:520px;height:54px;background:#181720}.stock-frame.stock-ready{position:static;visibility:visible;pointer-events:auto;flex:0 0 auto}.sl-notice{cursor:pointer;text-decoration:underline;text-underline-offset:3px}.sl-notice:focus-visible{outline:2px solid #ffdb80;outline-offset:1px}
+      .sl-stock{gap:10px}.stock-label{color:#ffe2a0}.stock-source{color:#ffd36b;text-decoration:underline;text-underline-offset:2px}.stock-wrap{display:inline-flex;align-items:center;flex:0 0 auto;width:0;height:32px;max-width:none;position:relative}.stock-frame{position:absolute;top:50%;left:0;visibility:hidden;pointer-events:none;display:block;border:0;width:520px;height:54px;background:#181720;transform:translateY(-50%) scale(.59);transform-origin:left center}.stock-frame.stock-ready{visibility:visible;pointer-events:auto}.sl-notice{cursor:pointer;text-decoration:underline;text-underline-offset:3px}.sl-notice:focus-visible{outline:2px solid #ffdb80;outline-offset:1px}
       :host(.sl-moving) .track{animation:slNewsFlow var(--duration,12s) linear forwards;will-change:transform}
       @keyframes slNewsFlow{from{transform:translateX(0)}to{transform:translateX(calc(-1 * var(--distance,350px)))}}
-      :host(.sl-static) .track{width:100%;min-width:0;flex-wrap:wrap;justify-content:flex-start;white-space:normal}
-      :host(.sl-static) .phrase{display:inline-block;flex:0 1 auto;max-width:100%;white-space:normal;overflow-wrap:anywhere;padding:2px 10px}
-      :host(.sl-static) .phrase::after{margin-inline:8px}:host(.sl-static) .stock-wrap{display:block;max-width:100%;overflow-x:auto}:host(.sl-static) .stock-frame{max-width:none}
-      @media(max-width:600px){.bar{padding:4px 0}.phrase{padding-left:8px}.phrase::after{margin:0 10px 0 13px}}
-      @media(prefers-reduced-motion:reduce){.track{animation:none!important;transform:none!important;width:100%;min-width:0;flex-wrap:wrap;white-space:normal}.phrase{display:inline-block;flex:0 1 auto;max-width:100%;white-space:normal;overflow-wrap:anywhere;padding:2px 10px}}
+      /* Pause and reduced motion remain a one-line strip; all queued phrases and links are reachable by horizontal scrolling. */
+      :host(.sl-static) .viewport{overflow-x:auto;overflow-y:hidden;scrollbar-width:none;overscroll-behavior-x:contain;touch-action:pan-x}
+      :host(.sl-static) .viewport::-webkit-scrollbar{display:none}
+      @media(max-width:600px){.phrase{padding-left:8px}.phrase::after{margin:0 10px 0 13px}}
+      @media(prefers-reduced-motion:reduce){.track{animation:none!important;transform:none!important}.viewport{overflow-x:auto;overflow-y:hidden;scrollbar-width:none;overscroll-behavior-x:contain;touch-action:pan-x}.viewport::-webkit-scrollbar{display:none}}
     `;root.append(style);
     const bar=d.createElement('div');bar.className='bar';
     viewport=d.createElement('div');viewport.className='viewport';
@@ -2037,7 +2039,7 @@
     // No pointer- or focus-driven pauses. The stream keeps moving while a
     // mouse hovers or a touch scrolls. Keyboard Space/Enter on the ticker
     // is the deliberate pause/resume action; reduced motion stays static.
-    host.addEventListener('keydown',e=>{if(e.target===host&&(e.key===' '||e.key==='Enter')){e.preventDefault();manual=!manual;run();}});
+    host.addEventListener('keydown',e=>{if(e.target!==host)return;if(e.key===' '||e.key==='Enter'){e.preventDefault();manual=!manual;run();}else if(showStatic()&&(e.key==='ArrowLeft'||e.key==='ArrowRight')){e.preventDefault();viewport.scrollLeft+=(e.key==='ArrowRight'?1:-1)*Math.max(80,viewport.clientWidth*.6);}});
     // Observe only visible header badge controls. Don't restart on routine
     // badge DOM updates unless an existing displayed unread item must be removed.
     for(const badge of [d.getElementById('header-project-unread'),d.getElementById('header-project-notices'),d.getElementById('sl-holiday-notice-button'),d.getElementById('lp-shared-notice')])if(badge&&typeof MutationObserver!=='undefined')new MutationObserver(()=>{
@@ -2071,6 +2073,6 @@
     w.addEventListener('storage',e=>{if(e.key==='sl-global-interface-language-v1')syncLanguage();});
     w.addEventListener('pagehide',()=>{stop();releaseStocks();});w.addEventListener('pageshow',()=>{fitWidth();checkVisible();if(inView&&!active)run();});
   }
-  w.SLKnowledgeTicker={version:8,locales:official.length,mount};
+  w.SLKnowledgeTicker={version:9,locales:official.length,mount};
   if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',mount,{once:true});else mount();
 })();
