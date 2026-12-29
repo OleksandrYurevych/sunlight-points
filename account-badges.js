@@ -7,7 +7,7 @@ function loadProfileWelcome(client,manual=false){
  if(window.SLProfileWelcome)return Promise.resolve().then(activate);
  if(!profileWelcomePromise)profileWelcomePromise=new Promise((resolve,reject)=>{
   let script=document.querySelector('script[data-sl-profile-welcome]');
-  if(!script){script=document.createElement('script');script.dataset.slProfileWelcome='true';script.src=centerLink('profile-welcome.js?v=20261229-1');document.head.append(script)}
+  if(!script){script=document.createElement('script');script.dataset.slProfileWelcome='true';script.src=centerLink('profile-welcome.js?v=20261229-2');document.head.append(script)}
   script.addEventListener('load',resolve,{once:true});script.addEventListener('error',()=>{script.remove();reject(Error('Profile setup unavailable'))},{once:true})
  }).catch(e=>{profileWelcomePromise=null;throw e});
  return profileWelcomePromise.then(activate)
