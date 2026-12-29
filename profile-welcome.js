@@ -133,8 +133,9 @@ async function render(c,u,manual=false,preloaded=null,sessionKey=null){
    if(saveFields&&newsletterTouched&&account.available){await patchOwn(c,id,'lp_account_preferences',{newsletter_enabled:optin.checked},!!account.data);newsletterTouched=false;account.data={newsletter_enabled:optin.checked}}
    if(saveFields&&birthdayTouched&&birthday.available){await patchOwn(c,id,'sl_alert_preferences',{birthday_day:dayValue?Number(dayValue):null,birthday_month:monthValue?Number(monthValue):null},!!birthday.data);birthdayTouched=false;birthday.data={birthday_day:dayValue||null,birthday_month:monthValue||null}}
    if(saveFields&&photoDirty){if(chat.data){const q=await c.rpc('lp_chat_photo_save',{p_photo:photoValue});if(q.error)throw q.error;clearPhoto(id);photoDirty=false;}else{stagePhoto(id,photoValue);photoDirty=false;go=true;}}
+   if(saveFields&&!manual&&u.user_metadata?.[EXPLICIT]!==true)languageTouched=true;
    if(languageTouched){if(!await persistDone(c,id,langChosen,true))throw Error('language');}
-   if(current!==session)return;closeRaw(session);if(languageTouched||u.user_metadata?.[EXPLICIT]===true){localSet(LOCAL+'applied:'+id,langChosen);applyLanguage(langChosen);}if(go)profileRoute()
+   if(current!==session)return;closeRaw(session);if(languageTouched){localSet(LOCAL+'applied:'+id,langChosen);applyLanguage(langChosen);}if(go)profileRoute()
   }catch{if(current===session){status.textContent=tr(langChosen,13);lock(false)}}
  }
  close.onclick=later.onclick=()=>void finish(false,false);save.onclick=()=>void finish(true,false);open.onclick=()=>void finish(true,true);
