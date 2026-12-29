@@ -97,6 +97,93 @@
   window.addEventListener('pageshow', syncCursor);
   syncCursor();
 
+
+  // Lightweight golden stardust: desktop mouse/pen only; decorative, never interactive.
+  (() => {
+    const colors = ['#fff5bf','#ffe48b','#ffc84b','#eaa32d'];
+    const particles = [];
+    const maxParticles = 145;
+    let canvas = null, ctx = null, frame = 0, last = null, lastEmit = -Infinity, width = 0, height = 0;
+    const allowed = () => finePointer.matches && !reducedMotion.matches && document.visibilityState === 'visible';
+    function resize() {
+      if (!canvas || !ctx) return;
+      width = window.innerWidth; height = window.innerHeight;
+      const dpr = Math.min(2, Math.max(1, window.devicePixelRatio || 1));
+      canvas.width = Math.round(width*dpr); canvas.height = Math.round(height*dpr);
+      canvas.style.width = width+'px'; canvas.style.height = height+'px';
+      ctx.setTransform(dpr,0,0,dpr,0,0);
+    }
+    function create() {
+      if (canvas) return !!ctx;
+      canvas = document.createElement('canvas');
+      canvas.id = 'sl-solar-gold-dust'; canvas.setAttribute('aria-hidden','true');
+      canvas.style.cssText = 'position:fixed;inset:0;display:block;pointer-events:none!important;z-index:2147481000;contain:strict;user-select:none;touch-action:none;';
+      ctx = canvas.getContext('2d', {alpha:true});
+      if (!ctx) { canvas = null; return false; }
+      document.body.append(canvas); resize(); return true;
+    }
+    function clear() {
+      if (frame) cancelAnimationFrame(frame); frame=0; particles.length=0; last=null; lastEmit=-Infinity;
+      if (ctx) ctx.clearRect(0,0,width,height);
+    }
+    function spawn(x,y,dx,dy,now) {
+      const n = 3 + Math.floor(Math.random()*3);
+      for (let i=0;i<n;i++) {
+        const angle=Math.random()*Math.PI*2, radius=2+Math.random()*7;
+        const star=Math.random()<.25;
+        particles.push({x:x+Math.cos(angle)*radius,y:y+Math.sin(angle)*radius,
+          vx:-dx*.52+(Math.random()-.5)*21,vy:-dy*.52+(Math.random()-.5)*18+5,
+          born:now,life:390+Math.random()*380,r:star?1.7+Math.random()*1.5:.65+Math.random()*1.3,
+          star,color:colors[Math.floor(Math.random()*colors.length)],tw:Math.random()*7,angle});
+      }
+      if(particles.length>maxParticles)particles.splice(0,particles.length-maxParticles);
+    }
+    function paint(now) {
+      frame=0;if(!allowed()){clear();return}
+      ctx.clearRect(0,0,width,height);
+      for(let i=particles.length-1;i>=0;i--){
+        const p=particles[i],age=now-p.born,t=age/p.life;
+        if(t>=1){particles.splice(i,1);continue}
+        const sec=age/1000,x=p.x+p.vx*sec,y=p.y+p.vy*sec+9*sec*sec;
+        const twinkle=.76+.24*Math.sin(p.tw+age/48);
+        const a=Math.pow(1-t,1.5)*twinkle,r=p.r*(.85+.15*(1-t));
+        ctx.globalAlpha=a*.18;ctx.fillStyle=p.color;ctx.beginPath();ctx.arc(x,y,r*2.15,0,Math.PI*2);ctx.fill();
+        ctx.globalAlpha=a;ctx.fillStyle=p.color;ctx.beginPath();
+        if(p.star){
+          const q=r*1.85;
+          ctx.moveTo(x,y-q);ctx.lineTo(x+r*.31,y-r*.31);ctx.lineTo(x+q,y);
+          ctx.lineTo(x+r*.31,y+r*.31);ctx.lineTo(x,y+q);ctx.lineTo(x-r*.31,y+r*.31);
+          ctx.lineTo(x-q,y);ctx.lineTo(x-r*.31,y-r*.31);ctx.closePath();
+        }else ctx.arc(x,y,r,0,Math.PI*2);
+        ctx.fill();
+        if(p.star){ctx.globalAlpha=a*.92;ctx.fillStyle='#fffce7';ctx.beginPath();ctx.arc(x,y,Math.max(.5,r*.39),0,Math.PI*2);ctx.fill()}
+      }
+      ctx.globalAlpha=1;
+      if(particles.length)frame=requestAnimationFrame(paint);
+    }
+    function move(e) {
+      if(!allowed()||e.pointerType==='touch'||e.buttons||!e.isTrusted)return;
+      const target=e.target;
+      if(target instanceof Element&&target.closest('input,textarea,[contenteditable="true"],canvas,[data-sl-native-cursor],.leaflet-container,[class*="mapboxgl-"],[class*="maplibregl-"]')){last=null;return}
+      const now=performance.now(),x=e.clientX,y=e.clientY;
+      if(last===null){last={x,y};return}
+      const dx=x-last.x,dy=y-last.y,d=Math.hypot(dx,dy);
+      if(d<3||now-lastEmit<16)return;
+      if(!create())return;
+      // Interpolate at most three samples so fast movement leaves a continuous fine dust trail.
+      const steps=Math.min(3,Math.max(1,Math.floor(d/13)));
+      for(let i=1;i<=steps;i++)spawn(last.x+dx*i/steps,last.y+dy*i/steps,Math.max(-95,Math.min(95,dx*2)),Math.max(-95,Math.min(95,dy*2)),now);
+      last={x,y};lastEmit=now;if(!frame)frame=requestAnimationFrame(paint)
+    }
+    window.addEventListener('pointermove',move,{passive:true});
+    window.addEventListener('resize',resize,{passive:true});
+    window.addEventListener('blur',clear);window.addEventListener('pagehide',clear);
+    document.addEventListener('visibilitychange',()=>{if(!allowed())clear()});
+    document.addEventListener('pointerleave',()=>{last=null});
+    listenMedia(finePointer,()=>{if(!allowed())clear()});
+    listenMedia(reducedMotion,()=>{if(!allowed())clear()});
+  })();
+
   // All participating pages use Wake Lock on a visible desktop page.
   // No hidden audio/video, simulated input, or artificial OS activity.
   if (!keepAwake || !navigator.wakeLock?.request || !window.isSecureContext) return;
