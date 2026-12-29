@@ -134,7 +134,7 @@ async function render(c,u,manual=false,preloaded=null,sessionKey=null){
    if(saveFields&&birthdayTouched&&birthday.available){await patchOwn(c,id,'sl_alert_preferences',{birthday_day:dayValue?Number(dayValue):null,birthday_month:monthValue?Number(monthValue):null},!!birthday.data);birthdayTouched=false;birthday.data={birthday_day:dayValue||null,birthday_month:monthValue||null}}
    if(saveFields&&photoDirty){if(chat.data){const q=await c.rpc('lp_chat_photo_save',{p_photo:photoValue});if(q.error)throw q.error;clearPhoto(id);photoDirty=false;}else{stagePhoto(id,photoValue);photoDirty=false;go=true;}}
    if(languageTouched){if(!await persistDone(c,id,langChosen,true))throw Error('language');}
-   if(current!==session)return;closeRaw(session);if(languageTouched||u.user_metadata?.[EXPLICIT]===true)applyLanguage(langChosen);if(go)profileRoute()
+   if(current!==session)return;closeRaw(session);if(languageTouched||u.user_metadata?.[EXPLICIT]===true){localSet(LOCAL+'applied:'+id,langChosen);applyLanguage(langChosen);}if(go)profileRoute()
   }catch{if(current===session){status.textContent=tr(langChosen,13);lock(false)}}
  }
  close.onclick=later.onclick=()=>void finish(false,false);save.onclick=()=>void finish(true,false);open.onclick=()=>void finish(true,true);
@@ -148,7 +148,7 @@ async function check(c,initial){
   try{const r=await c.auth.getUser();if(r.error)return;if(r.data?.user?.id!==id)return;u=r.data.user}catch{return}
   if(!real(u)||!await same(c,id))return;
   const sessionKey=await getSessionKey(c,id);
-  if(u.user_metadata?.[EXPLICIT]===true){const chosen=preferred(u);if(valid(localGet(GLOBAL))!==chosen)applyLanguage(chosen);}
+  if(u.user_metadata?.[EXPLICIT]===true){const chosen=preferred(u);if(localGet(LOCAL+'applied:'+id)!==chosen){localSet(LOCAL+'applied:'+id,chosen);if(valid(localGet(GLOBAL))!==chosen)applyLanguage(chosen);}}
   if(sessionKey&&localGet(LOCAL+id)==='seen:'+sessionKey)return;
   const state=await profileState(c,id);
   if(state.complete)return;
