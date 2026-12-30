@@ -663,7 +663,7 @@ function trackCryptoVisit(p,lesson){if(!cryptoBridge||!cryptoUid||!cryptoLoaded|
 <style id="sp-refresh-control">html body header .account-controls #sp-page-refresh:not([hidden]){display:inline-flex!important;align-items:center!important;justify-content:center!important;min-width:var(--sp-control-height,36px)!important;width:var(--sp-control-height,36px)!important;min-height:var(--sp-control-height,36px)!important;height:var(--sp-control-height,36px)!important;padding:0!important;border-radius:var(--sp-control-radius,7px)!important;flex-shrink:0!important}#sp-page-refresh svg{display:block;pointer-events:none}@media(max-width:760px){html body header .account-controls #sp-page-refresh:not([hidden]){min-width:36px!important;width:36px!important;min-height:36px!important;height:36px!important}}</style><script id="sp-refresh-control-script">(()=>{const controls=['sp-page-refresh','sf-page-refresh'].map(id=>document.getElementById(id)).filter(Boolean);if(!controls.length)return;function label(){const value=window.SunPointUiI18n?.translate('Refresh','Refresh',document.documentElement.lang)||'Refresh';for(const b of controls){b.title=value;b.setAttribute('aria-label',value);}}label();new MutationObserver(label).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});for(const b of controls)b.addEventListener('click',()=>location.reload());})();</script>
 <script src="./sunpaper-engine-v2.js?v=29c8ffb"></script>
 <script src="./sunpaper-cloud.js?v=8dc2263"></script>
-<script src="./sunpaper-markets.js?v=0fc9470"></script>
+<script src="./sunpaper-markets.js?v=20261230-active-demo"></script>
 <script src="./sunpaper-journal-locales.js?v=9559791"></script>
 <script src="./sunpaper-journal.js?v=5d86051"></script>
 <script src="./sunpaper-daily-locales.js?v=09ad866"></script>
@@ -1344,7 +1344,7 @@ function trackCryptoVisit(p,lesson){if(!cryptoBridge||!cryptoUid||!cryptoLoaded|
 
  new MutationObserver(()=>render()).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
  document.addEventListener('visibilitychange',()=>{coach?.baseline();lastLivePatternCache='';});
- setInterval(()=>{if(demoMode&&!document.hidden&&!root.hidden)refresh()},4000);
+ setInterval(()=>{if(demoMode&&!document.hidden&&!root.hidden)refresh()},3000);
  renderAcademy();renderQuiz();indicatorTools();navigationTools();drawingTools();labels();const initialMarket=new URLSearchParams(location.search),savedMarket=initialMarket.get('market-mode');let requestedMarket=initialMarket.get('trade')==='demo'&&paper?'trade':['world','crypto','trade','demo','real'].includes(savedMarket)?savedMarket:fx?'world':'demo';let signedIn=document.documentElement.classList.contains('lp-signed-in');setMode(requestedMarket);new MutationObserver(()=>{const signed=document.documentElement.classList.contains('lp-signed-in');if(signed!==signedIn){signedIn=signed;setMode(signed?requestedMarket:'world');}}).observe(document.documentElement,{attributes:true,attributeFilter:['class']});role().catch(()=>{});
 })();
 </script>
