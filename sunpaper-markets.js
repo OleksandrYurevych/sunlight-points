@@ -33,7 +33,7 @@ function mount(client,{onQuotes,onCandles,onStatus}={}){
  }
  function select(symbol){if(symbol===selected)return;selected=symbol||null;++seq;bars=[];lastFetch=0;if(selected&&active)load();}
  function setActive(v){active=!!v;if(active){quotes();load();}}
- setInterval(()=>{if(active&&!document.hidden){quotes();load();}},10000);
+ setInterval(()=>{if(active&&!document.hidden){quotes();load();}},6000);
  return {setActive,select,markets:()=>markets,get:s=>markets[s]||null,fresh,selected:()=>selected,bars:()=>bars.slice(),candles:minutes=>aggregate(bars,minutes)};
 }
 window.SunPaperMarkets=Object.freeze({mount,normalizeMarket,normalizeBar,aggregate});
