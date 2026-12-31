@@ -678,4 +678,18 @@ main{padding:max(4px,env(safe-area-inset-top,0px)) max(4px,env(safe-area-inset-r
  html body #chat>.bar:first-child{gap:2px!important}
  html body #chat>.bar:first-child :is(#chat-notifications,#chat-holidays,#chat-weather,#chat-wisdom,#chat-sun-pixel,#chat-drawing-toggle,#edit):not([hidden]){width:40px!important;height:40px!important;min-width:40px!important;max-width:40px!important;min-height:40px!important;max-height:40px!important;min-block-size:40px!important;flex:0 0 40px!important}
 }
-</style></body></html>
+</style><style id="sl-chat-desktop-footer-tight-v1">/* Desktop chat wraps its actual content; no reserved blank region below the composer. */
+@media screen and (min-width:761px) and (min-height:501px),screen and (min-width:1025px){
+#chat:not(.sl-drawing-open){height:auto!important;min-height:0!important;max-height:none!important;justify-content:flex-start!important;align-content:flex-start!important;padding-block-end:4px!important}
+#chat:not(.sl-drawing-open)>#messages{height:auto!important;flex:0 0 auto!important;min-height:clamp(240px,48dvh,640px)!important;max-height:clamp(280px,64dvh,760px)!important}
+#chat:not(.sl-drawing-open)>#sl-chat-mobile-footer:not([hidden]){flex:0 0 auto!important;min-height:0!important;margin-block-end:0!important}
+#chat>:is(#private-holidays,#private-wisdom,#voice-timer,#chat-drawing-board,#stickers,#sl-chat-mobile-footer)[hidden],
+#chat>#media-status:empty{display:none!important;margin:0!important;padding:0!important;min-height:0!important}
+}
+/* The Managers channel carries a silver cue; other channels retain their existing colors. */
+#chat #composer[data-channel="managers"]{--channel-glow:#c8ccd4;--channel-bg:#31343a;border-color:#a8aeb77d!important}
+#chat #composer[data-channel="managers"] textarea{background:#34363c!important;border:1px solid #b9bfc9!important;color:#f1f2f4!important;box-shadow:0 0 7px #c5cad34d!important}
+#chat #composer[data-channel="managers"] textarea::placeholder{color:#c8ccd4!important;opacity:1!important}
+#chat #composer[data-channel="managers"] #channel-cycle{background:linear-gradient(145deg,#565a62,#30333a)!important;border:1px solid #b9bfc9!important;color:#e6e9ed!important;box-shadow:inset 0 1px 0 #f1f3f43b,0 0 7px #c5cad33b!important}
+#messages .chat-bubble[data-channel="managers"]:not(.event):not(.wedding){background:linear-gradient(145deg,#3d4045,#303237)!important;border-color:#b8bcc591!important;color:#f1f2f4!important}
+#messages .msg[data-channel="managers"] .channel-label{color:#d2d5dc!important;text-shadow:none!important}</style></body></html>
