@@ -24,7 +24,7 @@ function attach(client,opts={}){
 #chat-drawing-board label{display:flex;align-items:center;gap:5px;flex-wrap:wrap;font-size:12px;margin:0;min-width:0}
 #chat-drawing-board input[type=color]{width:42px;min-height:40px;padding:3px;border:1px solid #ad8847}
 #chat-drawing-board input[type=range]{min-width:65px;width:min(125px,32vw);padding:0;accent-color:#e3b96d}
-#chat-drawing-board canvas{box-sizing:border-box;display:block;width:100%;height:auto;aspect-ratio:3/2;border:1px solid #e9c47d;border-radius:10px;background:#fffaf1;touch-action:none;cursor:crosshair;outline-offset:3px;user-select:none}
+#chat-drawing-board canvas{box-sizing:border-box;display:block;width:100%;max-width:112.5vh;max-width:112.5dvh;height:auto;aspect-ratio:3/2;margin-inline:auto;border:1px solid #e9c47d;border-radius:10px;background:#fffaf1;touch-action:none;cursor:crosshair;outline-offset:3px;user-select:none}
 #chat-drawing-board .draw-status{font-size:12px;color:#ffe49b;margin:0;display:flex;gap:6px;align-items:center;flex-wrap:wrap;overflow-wrap:anywhere}
 #chat-drawing-board .draw-status[data-state=live]{color:#a9f0ad}#chat-drawing-board .draw-retry[hidden]{display:none!important}
 #chat-drawing-board :focus-visible,#chat-drawing-toggle:focus-visible{outline:2px solid #ffda84;outline-offset:2px}
