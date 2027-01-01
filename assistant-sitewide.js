@@ -41,7 +41,7 @@
     const next=payload(true),initialAccount=activeAccount,ticket=++saveTicket;
     ++editVersion;prefsDirty=false;saving=true;
     writeLocal(next,initialAccount);
-    ui.save.disabled=true;ui.saveStatus.textContent=text.saving||extra.en.saving;
+    ui.save.disabled=ui.saveBottom.disabled=true;ui.saveStatus.textContent=ui.saveBottomStatus.textContent=text.saving||extra.en.saving;
     saveChain=saveChain.catch(()=>{}).then(async()=>{
       let resultKey='saved';
       try{
@@ -59,7 +59,7 @@
         }
       }catch(_){resultKey=writeLocal(next,initialAccount)?'syncFailed':'saveFailed';}
       finally{
-        if(ticket===saveTicket){saving=false;ui.save.disabled=false;ui.saveStatus.textContent=(text[resultKey]||extra.en[resultKey]||strings.en.saveFailed)+(resultKey==='saved'?' '+(text.accountLogin||extra.en.accountLogin):'');}
+        if(ticket===saveTicket){saving=false;ui.save.disabled=ui.saveBottom.disabled=false;ui.saveStatus.textContent=ui.saveBottomStatus.textContent=(text[resultKey]||extra.en[resultKey]||strings.en.saveFailed)+(resultKey==='saved'?' '+(text.accountLogin||extra.en.accountLogin):'');}
       }
     });
     return saveChain;
@@ -216,7 +216,7 @@
     text=strings[lang];if(!ui)return;
     panel.setAttribute('lang',lang);ui.title.textContent=text.title;ui.close.textContent=text.close;ui.close.setAttribute('aria-label',text.close);
     ui.disclosure.textContent=text.privacy;ui.langLabel.textContent=text.lang;ui.inputLabel.textContent=text.query;ui.input.placeholder=text.hint;ui.ask.textContent=text.ask;
-    ui.allowText.textContent=text.enable;ui.handsText.textContent=text.hands;ui.closedText.textContent=text.closed;ui.closedOpen.textContent=text.title;ui.closedStop.textContent=text.stop;ui.speakText.textContent=text.speak;ui.start.textContent=text.start;ui.stop.textContent=text.stop;ui.voiceLabel.textContent=text.voice;ui.sample.textContent=text.sample;ui.rateLabel.textContent=text.rate;ui.save.textContent=text.save;ui.saveHint.textContent=text.saveHint;ui.saveStatus.textContent='';
+    ui.allowText.textContent=text.enable;ui.handsText.textContent=text.hands;ui.closedText.textContent=text.closed;ui.closedOpen.textContent=text.title;ui.closedStop.textContent=text.stop;ui.speakText.textContent=text.speak;ui.start.textContent=text.start;ui.stop.textContent=text.stop;ui.voiceLabel.textContent=text.voice;ui.sample.textContent=text.sample;ui.rateLabel.textContent=text.rate;ui.save.textContent=ui.saveBottom.textContent=text.save;ui.saveHint.textContent=text.saveHint;ui.saveStatus.textContent=ui.saveBottomStatus.textContent='';
     ui.result.setAttribute('aria-label',text.answer);refreshVoices();status(Recognition?'ready':'unsupported');update();
   }
   function mount(){
@@ -245,11 +245,12 @@
     const speakLabel=el('label',{class:'check'},panel),read=el('input',{type:'checkbox'},speakLabel),speakText=el('span',{},speakLabel);
     const voiceLabel=el('label',{for:'sl-a-voice'},panel),voice=el('select',{id:'sl-a-voice'},panel),rateLabel=el('label',{for:'sl-a-rate'},panel),rate=el('input',{id:'sl-a-rate',type:'range',min:'.75',max:'1.25',step:'.05',value:speed},panel),sample=el('button',{type:'button'},panel);
     const result=el('div',{id:'answer','aria-live':'polite','aria-atomic':'true',role:'region',tabindex:'0'},panel);
+    const saveBottom=el('button',{type:'button',id:'sl-a-save-bottom',class:'save-settings'},panel),saveBottomStatus=el('p',{role:'status','aria-live':'polite',class:'save-status'},panel);saveBottom.setAttribute('aria-describedby','sl-a-save-hint');
     const closedBar=el('div',{class:'closed-mic',hidden:'',role:'region'},root),closedDot=el('span',{class:'dot','aria-hidden':'true'},closedBar),closedStatus=el('span',{class:'closed-status',role:'status','aria-live':'polite'},closedBar),closedOpen=el('button',{type:'button'},closedBar),closedStop=el('button',{type:'button'},closedBar);
-    ui={title,close,disclosure,langLabel,langSelect,form,inputLabel,input,ask:askBtn,allow,allowText,hands,handsText,closed,closedText,closedBar,closedDot,closedStatus,closedOpen,closedStop,start,stop,indicator,micStatus,speak:read,speakText,voiceLabel,voice,rateLabel,rate,sample,result,save:saveBtn,saveHint,saveStatus};
+    ui={title,close,disclosure,langLabel,langSelect,form,inputLabel,input,ask:askBtn,allow,allowText,hands,handsText,closed,closedText,closedBar,closedDot,closedStatus,closedOpen,closedStop,start,stop,indicator,micStatus,speak:read,speakText,voiceLabel,voice,rateLabel,rate,sample,result,save:saveBtn,saveHint,saveStatus,saveBottom,saveBottomStatus};
     close.onclick=closePanel;closedOpen.onclick=open;closedStop.onclick=()=>stopAll();
-    const markDirty=()=>{++editVersion;prefsDirty=true;saveStatus.textContent='';};
-    saveBtn.onclick=()=>saveSettings();
+    const markDirty=()=>{++editVersion;prefsDirty=true;saveStatus.textContent=saveBottomStatus.textContent='';};
+    saveBtn.onclick=saveBottom.onclick=()=>saveSettings();
     form.onsubmit=e=>{e.preventDefault();++editVersion;stopMic();stopSpeech();ask(input.value);};
     allow.onchange=()=>{markDirty();if(!allow.checked)stopMic();update();};
     hands.onchange=()=>{markDirty();if(!hands.checked){closed.checked=false;voiceSession=false;}update();};
