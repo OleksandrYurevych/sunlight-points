@@ -4,7 +4,7 @@
   if (window.SLSiteAssistant) return;
   const CORE = 'https://oleksandryurevych.github.io/light-of-the-sun/project-assistant-core.js?v=20270101-v4-catalogue197-localized';
   const BEE='https://oleksandryurevych.github.io/sunlight-points/assistant-bee.svg?v=1';
-  const LOCALES='https://oleksandryurevych.github.io/sunlight-points/assistant-sitewide-locales.js?v=20270101-v1';
+  const LOCALES='https://oleksandryurevych.github.io/sunlight-points/assistant-sitewide-locales.js?v=20270101-autosave-listening';
   const ACCOUNT_KEY='sl_site_assistant_preferences_v2';
   const LANG = {uk:'uk-UA', en:'en-US', ru:'ru-RU'};
   const strings = {
@@ -14,28 +14,58 @@
   };
   const extra={en:{accountSaved:'Settings saved to your account and this device.',syncFailed:'Saved on this device; account sync unavailable. Try again.',saving:'Saving settings…',accountLogin:'Sign in to your Light of the Sun account to sync settings across devices.',opening:'Opening section…'},uk:{accountSaved:'Налаштування збережено в акаунті та на пристрої.',syncFailed:'Збережено на пристрої; синхронізація акаунта недоступна. Спробуйте ще раз.',saving:'Зберігаю налаштування…',accountLogin:'Увійдіть в акаунт Світла Сонця для синхронізації налаштувань між пристроями.',opening:'Відкриваю рубрику…'},ru:{accountSaved:'Настройки сохранены в аккаунте и на устройстве.',syncFailed:'Сохранено на устройстве; синхронизация аккаунта недоступна. Попробуйте снова.',saving:'Сохраняю настройки…',accountLogin:'Войдите в аккаунт Света Солнца для синхронизации настроек между устройствами.',opening:'Открываю раздел…'}};
   for(const [k,v] of Object.entries(extra))Object.assign(strings[k],v);
+  for(const [k,v] of Object.entries({"en":{"privacy":"Voice is optional. Your browser may send speech to its speech-recognition provider. Light of the Sun does not save microphone recordings or your questions. Listening continues after the panel closes only with separate consent. It always stops when the page is hidden or closed.","saveHint":"Saving preferences never turns on your microphone. Press Start listening yourself on each device. Changes are also saved when the panel closes.","closed":"Continue listening after closing the panel (this page only)"},"uk":{"privacy":"Голосове керування необов’язкове. Браузер може передавати мовлення своєму сервісу розпізнавання. Light of the Sun не зберігає записи мікрофона чи запитання. Після закриття панелі слухання продовжується лише за окремою згодою. Завжди припиняється, коли сторінка прихована або закрита.","saveHint":"Збереження налаштувань не вмикає мікрофон. Натисніть «Увімкнути мікрофон» самостійно на кожному пристрої. Зміни також зберігаються при закритті панелі.","closed":"Продовжувати слухати після закриття панелі (лише на цій сторінці)"},"ru":{"privacy":"Голосовое управление необязательно. Браузер может передавать речь своему сервису распознавания. Light of the Sun не хранит записи микрофона или вопросы. После закрытия панели прослушивание продолжается только с отдельного согласия. Оно всегда прекращается при скрытии или закрытии страницы.","saveHint":"Сохранение настроек не включает микрофон. Нажмите «Включить микрофон» самостоятельно на каждом устройстве. Изменения также сохраняются при закрытии панели.","closed":"Продолжать слушать после закрытия панели (только на этой странице)"}}))Object.assign(strings[k],v);
   const languageNames={uk:'Українська',en:'English',ru:'Русский'};let localePromise=null;
   function loadLocales(){if(localePromise)return localePromise;localePromise=new Promise(resolve=>{const finish=()=>{const p=window.SLSiteAssistantLocales;if(p&&p.strings&&p.localeCodes&&p.names){Object.assign(strings,p.strings);Object.assign(LANG,p.localeCodes);Object.assign(languageNames,p.names);}resolve();};if(window.SLSiteAssistantLocales){finish();return}const script=document.createElement('script');script.src=LOCALES;script.async=true;script.onload=finish;script.onerror=finish;document.head.append(script)});return localePromise;}
   const pref='sl-site-assistant-preferences-v1';
   function prefKey(id){return typeof id==='string'&&/^[0-9a-f-]{36}$/i.test(id)?pref+':'+id:pref}
-  function sanitize(value){const a=value&&typeof value==='object'&&!Array.isArray(value)?value:{};const out={};if(strings[normalize(a.lang)])out.lang=normalize(a.lang);if(typeof a.voice==='string')out.voice=a.voice.slice(0,256);if(Number.isFinite(Number(a.rate)))out.rate=Math.max(.75,Math.min(1.25,Number(a.rate)));for(const k of ['allow','hands','speak'])if(typeof a[k]==='boolean')out[k]=a[k];return out;}
+  function sanitize(value){const a=value&&typeof value==='object'&&!Array.isArray(value)?value:{};const out={};if(strings[normalize(a.lang)])out.lang=normalize(a.lang);if(typeof a.voice==='string')out.voice=a.voice.slice(0,256);if(Number.isFinite(Number(a.rate)))out.rate=Math.max(.75,Math.min(1.25,Number(a.rate)));for(const k of ['allow','hands','closed','speak'])if(typeof a[k]==='boolean')out[k]=a[k];if(out.closed&&!out.hands)out.closed=false;return out;}
   function readPrefs(id=null){try{return JSON.parse(localStorage.getItem(prefKey(id))||'{}')||{}}catch(_){return {}}}
   let saved=readPrefs();
   const normalize=v=>String(v||'').toLowerCase().split('-')[0].replace(/^ua$/,'uk');
   const initial=()=>[saved.lang,window.SLGlobalLanguage?.get?.(),document.documentElement.lang,navigator.language,'en'].map(normalize).find(l=>strings[l])||'en';
   let lang=initial(), text=strings[lang], voiceURI=typeof saved.voice==='string'?saved.voice:'', speed=Math.max(.75,Math.min(1.25,Number(saved.rate)||1));
-  let activeAccount=null, accountClient=null, accountGeneration=0, editVersion=0, saving=false;
+  let activeAccount=null, accountClient=null, accountGeneration=0, editVersion=0, saving=false, prefsDirty=false, saveTicket=0, saveChain=Promise.resolve();
   const SUPA_URL='https://dodueoapkduhgwtuanrq.supabase.co', SUPA_KEY='sb_publishable_lzA5o1eHgEETOHnxuTFAsw_zymDAsip';
-  function payload(explicit=false){const next={lang,voice:voiceURI,rate:speed};for(const k of ['allow','hands','speak'])if(typeof saved[k]==='boolean')next[k]=saved[k];if(explicit&&ui){next.allow=!!ui.allow.checked;next.hands=!!ui.hands.checked;next.speak=!!ui.speak.checked;}return sanitize(next);}
+  function payload(explicit=false){const next={lang,voice:voiceURI,rate:speed};for(const k of ['allow','hands','closed','speak'])if(typeof saved[k]==='boolean')next[k]=saved[k];if(explicit&&ui){next.allow=!!ui.allow.checked;next.hands=!!ui.hands.checked;next.closed=!!ui.closed.checked&&next.hands;next.speak=!!ui.speak.checked;}return sanitize(next);}
   function writeLocal(value,id=activeAccount){saved=sanitize(value);try{localStorage.setItem(prefKey(id),JSON.stringify(saved));return true}catch(_){return false}}
   function store(explicit=false){return writeLocal(payload(explicit))}
   let sdkPromise=null;
   async function clientForSettings(){if(window.slCourseAccountClient?.auth?.getUser)return window.slCourseAccountClient;if(accountClient)return accountClient;if(!window.supabase?.createClient){if(!sdkPromise)sdkPromise=new Promise(resolve=>{const script=document.createElement('script');script.async=true;script.src='https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2';script.onload=()=>resolve();script.onerror=()=>resolve();document.head.append(script);});await sdkPromise;}if(window.slCourseAccountClient?.auth?.getUser)return window.slCourseAccountClient;if(!accountClient&&window.supabase?.createClient)accountClient=window.supabase.createClient(SUPA_URL,SUPA_KEY,{auth:{persistSession:true,autoRefreshToken:false,detectSessionInUrl:false,flowType:'pkce'}});return accountClient;}
   async function verifiedAccount(){const client=await clientForSettings();if(!client)return {client:null,user:null};const session=await client.auth.getSession();if(session?.error)throw session.error;if(!session?.data?.session?.user||session.data.session.user.is_anonymous)return {client,user:null};const result=await client.auth.getUser();if(result.error)throw result.error;const user=result.data?.user;if(!user||user.is_anonymous||user.id!==session.data.session.user.id)throw new Error('Account changed');return {client,user};}
-  function applyPrefs(value){const next=sanitize(value);if(next.lang)lang=next.lang;voiceURI=typeof next.voice==='string'?next.voice:'';speed=next.rate||1;saved=next;ui.langSelect.value=lang;ui.rate.value=String(speed);ui.allow.checked=!!Recognition&&next.allow===true;ui.hands.checked=!!Recognition&&next.hands===true;ui.speak.checked=!!synthesis&&next.speak===true;text=strings[lang];labels();}
-  async function restoreAccount(){const generation=++accountGeneration,version=editVersion;try{const {user}=await verifiedAccount();if(!isOpen||generation!==accountGeneration||version!==editVersion||busy||recognition||voiceSession)return;if(!user){activeAccount=null;return;}activeAccount=user.id;const data=user.user_metadata?.[ACCOUNT_KEY];if(data&&typeof data==='object'){const next=sanitize(data);applyPrefs(next);writeLocal(next,user.id);}else{const next=sanitize(readPrefs(user.id));if(Object.keys(next).length)applyPrefs(next);}}catch(_){/* locally saved preferences still work; no automatic microphone action */}}
-  async function saveSettings(){if(saving)return;saving=true;++editVersion;const next=payload(true);const initialAccount=activeAccount;ui.save.disabled=true;ui.saveStatus.textContent=text.saving||extra.en.saving;let resultKey='saved';try{const {client,user}=await verifiedAccount();if(user&&client){if(initialAccount&&initialAccount!==user.id)throw new Error('Account changed');const second=await client.auth.getSession();if(second?.data?.session?.user?.id!==user.id)throw new Error('Account changed');const result=await client.auth.updateUser({data:{[ACCOUNT_KEY]:next}});if(result.error||result.data?.user?.id!==user.id)throw result.error||new Error('Account verification failed');activeAccount=user.id;writeLocal(next,user.id);resultKey='accountSaved';}else{if(initialAccount)throw new Error('Account signed out');activeAccount=null;resultKey=writeLocal(next,null)?'saved':'saveFailed';}}catch(_){resultKey=writeLocal(next,initialAccount)?'syncFailed':'saveFailed';}finally{saving=false;ui.save.disabled=false;ui.saveStatus.textContent=(text[resultKey]||extra.en[resultKey]||strings.en.saveFailed)+(resultKey==='saved'?' '+(text.accountLogin||extra.en.accountLogin):'');}}
-  let root, panel, ui, previousFocus, corePromise, serial=0, request=0, voiceSession=false, recognition=null, speechBusy=false, busy=false, isOpen=false;
+  function applyPrefs(value){const next=sanitize(value);if(next.lang)lang=next.lang;voiceURI=typeof next.voice==='string'?next.voice:'';speed=next.rate||1;saved=next;ui.langSelect.value=lang;ui.rate.value=String(speed);ui.allow.checked=!!Recognition&&next.allow===true;ui.hands.checked=!!Recognition&&next.hands===true;ui.closed.checked=!!Recognition&&next.hands===true&&next.closed===true;ui.speak.checked=!!synthesis&&next.speak===true;text=strings[lang];labels();}
+  async function restoreAccount(){const generation=++accountGeneration,version=editVersion;try{await saveChain;if(!isOpen||generation!==accountGeneration||version!==editVersion)return;const {user}=await verifiedAccount();if(!isOpen||generation!==accountGeneration||version!==editVersion||busy||recognition||voiceSession)return;if(!user){activeAccount=null;return;}activeAccount=user.id;const data=user.user_metadata?.[ACCOUNT_KEY];if(data&&typeof data==='object'){const next=sanitize(data);applyPrefs(next);writeLocal(next,user.id);}else{const next=sanitize(readPrefs(user.id));if(Object.keys(next).length)applyPrefs(next);}}catch(_){/* locally saved preferences still work; no automatic microphone action */}}
+  // Capture the visible controls before closePanel clears them. Queue saves so a
+  // quick edit + close during an earlier network request cannot lose the latest preferences.
+  function saveSettings(){
+    const next=payload(true),initialAccount=activeAccount,ticket=++saveTicket;
+    ++editVersion;prefsDirty=false;saving=true;
+    writeLocal(next,initialAccount);
+    ui.save.disabled=true;ui.saveStatus.textContent=text.saving||extra.en.saving;
+    saveChain=saveChain.catch(()=>{}).then(async()=>{
+      let resultKey='saved';
+      try{
+        const {client,user}=await verifiedAccount();
+        if(user&&client){
+          if(initialAccount&&initialAccount!==user.id)throw new Error('Account changed');
+          const second=await client.auth.getSession();
+          if(second?.data?.session?.user?.id!==user.id)throw new Error('Account changed');
+          const result=await client.auth.updateUser({data:{[ACCOUNT_KEY]:next}});
+          if(result.error||result.data?.user?.id!==user.id)throw result.error||new Error('Account verification failed');
+          activeAccount=user.id;writeLocal(next,user.id);resultKey='accountSaved';
+        }else{
+          if(initialAccount)throw new Error('Account signed out');
+          activeAccount=null;resultKey=writeLocal(next,null)?'saved':'saveFailed';
+        }
+      }catch(_){resultKey=writeLocal(next,initialAccount)?'syncFailed':'saveFailed';}
+      finally{
+        if(ticket===saveTicket){saving=false;ui.save.disabled=false;ui.saveStatus.textContent=(text[resultKey]||extra.en[resultKey]||strings.en.saveFailed)+(resultKey==='saved'?' '+(text.accountLogin||extra.en.accountLogin):'');}
+      }
+    });
+    return saveChain;
+  }
+  let root, panel, ui, previousFocus, corePromise, serial=0, request=0, voiceSession=false, recognition=null, speechBusy=false, busy=false, isOpen=false, listeningClosed=false;
+  function canUsePanel(){return isOpen||listeningClosed;}
   const Recognition=window.SpeechRecognition||window.webkitSpeechRecognition;
   const synthesis=window.speechSynthesis;
   function el(tag,opts={},parent){
@@ -59,6 +89,10 @@
     ui.start.setAttribute('aria-pressed',String(!!recognition));
     // Visible red indicator whenever start is pending or browser speech is active.
     ui.indicator.classList.toggle('active',!!recognition);
+    ui.closedBar.hidden=isOpen||!listeningClosed;
+    ui.closedDot.classList.toggle('active',!!recognition);
+    ui.closedStatus.textContent=ui.micStatus.textContent;
+    ui.closed.disabled=!Recognition||!ui.allow.checked;
     if(!Recognition)ui.start.title=text.unsupported;
   }
   function stopSpeech(){
@@ -66,7 +100,7 @@
     if(synthesis)try{synthesis.cancel();}catch(_){}
   }
   function stopMic(reason='stopped'){
-    voiceSession=false;serial++;
+    voiceSession=false;listeningClosed=false;serial++;
     const r=recognition;recognition=null;
     if(r){r.onend=null;r.onresult=null;r.onerror=null;r.onstart=null;try{r.abort();}catch(_){}}
     status(reason); update();
@@ -123,7 +157,7 @@
     return String(answer?.text||answer?.title||'')+(count?' '+text.speakLinks:'');
   }
   function resume(){
-    if(!voiceSession||!isOpen||document.visibilityState==='hidden'||!ui.hands.checked||!ui.allow.checked||busy||speechBusy||recognition)return;
+    if(!voiceSession||!canUsePanel()||document.visibilityState==='hidden'||!ui.hands.checked||!ui.allow.checked||busy||speechBusy||recognition)return;
     beginRecognition(false);
   }
   function explicitNavigation(answer){if(answer?.kind!=='route'||answer.navigate!==true)return false;stopMic();stopSpeech();if(answer.navigationAction==='account-settings'||answer.action==='accountSettings'){const target=[...document.querySelectorAll('button[data-lp-status]')].find(b=>!b.disabled&&b.getClientRects().length>0);if(target){closePanel();target.click();return true}ui.result.append(el('p',{text:text.accountLogin||extra.en.accountLogin}));return true}const url=safeLink(answer.links?.[0]?.url);if(!url)return false;const parsed=new URL(url);if(parsed.origin!=='https://oleksandryurevych.github.io')return false;status(text.opening||extra.en.opening);location.assign(parsed.href);return true;}
@@ -140,23 +174,23 @@
     const n=++request;let spoken='';
     try{
       const core=await loadCore();const answer=await core.answer(query,lang);
-      if(n!==request||!isOpen)return;
+      if(n!==request||!canUsePanel())return;
       spoken=render(answer);if(explicitNavigation(answer)){spoken='';return;}
-    }catch(_){if(n===request&&isOpen)ui.result.textContent=text.error;}
+    }catch(_){if(n===request&&canUsePanel())ui.result.textContent=text.error;}
     finally{
-      if(n===request&&isOpen){
+      if(n===request){
         busy=false;ui.form.removeAttribute('aria-busy');status('stopped');update();
-        if(spoken&&ui.speak.checked&&synthesis){
-          speak(spoken,()=>{if(n===request&&isOpen)resume();});
+        if(canUsePanel()&&spoken&&ui.speak.checked&&synthesis){
+          speak(spoken,()=>{if(n===request&&canUsePanel())resume();});
         }else resume();
       }
     }
   }
   function beginRecognition(gesture){
-    if(!isOpen||!Recognition||!ui.allow.checked||document.visibilityState==='hidden'||busy||speechBusy||recognition)return;
+    if(!canUsePanel()||!Recognition||!ui.allow.checked||document.visibilityState==='hidden'||busy||speechBusy||recognition)return;
     if(!gesture&&!voiceSession)return;
     const id=++serial; let r;
-    try{r=new Recognition();}catch(_){voiceSession=false;status('voiceError');update();return;}
+    try{r=new Recognition();}catch(_){voiceSession=false;listeningClosed=false;status('voiceError');update();return;}
     recognition=r;r.lang=LANG[lang];r.continuous=false;r.interimResults=false;r.maxAlternatives=1;
     let received=false;
     r.onstart=()=>{if(id!==serial)return;status('listening');update();};
@@ -172,17 +206,17 @@
       if(id!==serial)return;
       recognition=null;
       // No retry loop on silence or provider failure: require another deliberate Start gesture.
-      if(!received){voiceSession=false;status('stopped');}
+      if(!received){voiceSession=false;listeningClosed=false;status('stopped');}
       update();
     };
     status('starting');update();
-    try{r.start();}catch(_){recognition=null;voiceSession=false;status('voiceError');update();}
+    try{r.start();}catch(_){recognition=null;voiceSession=false;listeningClosed=false;status('voiceError');update();}
   }
   function labels(){
     text=strings[lang];if(!ui)return;
     panel.setAttribute('lang',lang);ui.title.textContent=text.title;ui.close.textContent=text.close;ui.close.setAttribute('aria-label',text.close);
     ui.disclosure.textContent=text.privacy;ui.langLabel.textContent=text.lang;ui.inputLabel.textContent=text.query;ui.input.placeholder=text.hint;ui.ask.textContent=text.ask;
-    ui.allowText.textContent=text.enable;ui.handsText.textContent=text.hands;ui.speakText.textContent=text.speak;ui.start.textContent=text.start;ui.stop.textContent=text.stop;ui.voiceLabel.textContent=text.voice;ui.sample.textContent=text.sample;ui.rateLabel.textContent=text.rate;ui.save.textContent=text.save;ui.saveHint.textContent=text.saveHint;ui.saveStatus.textContent='';
+    ui.allowText.textContent=text.enable;ui.handsText.textContent=text.hands;ui.closedText.textContent=text.closed;ui.closedOpen.textContent=text.title;ui.closedStop.textContent=text.stop;ui.speakText.textContent=text.speak;ui.start.textContent=text.start;ui.stop.textContent=text.stop;ui.voiceLabel.textContent=text.voice;ui.sample.textContent=text.sample;ui.rateLabel.textContent=text.rate;ui.save.textContent=text.save;ui.saveHint.textContent=text.saveHint;ui.saveStatus.textContent='';
     ui.result.setAttribute('aria-label',text.answer);refreshVoices();status(Recognition?'ready':'unsupported');update();
   }
   function mount(){
@@ -190,7 +224,7 @@
     host.style.cssText='position:fixed;right:max(10px,env(safe-area-inset-right));bottom:max(10px,env(safe-area-inset-bottom));z-index:2147483647;width:min(420px,calc(100vw - 20px));max-height:calc(100dvh - 20px);';
     root=host.attachShadow({mode:'open'});
     const style=el('style',{},root);
-    style.textContent=':host{display:block;color:#f9f6ef;font:16px/1.5 system-ui,sans-serif}*{box-sizing:border-box}section{background:#14212d;border:2px solid #e5c36f;border-radius:14px;box-shadow:0 8px 32px #000b;padding:14px;max-height:calc(100vh - 20px);max-height:calc(100dvh - 20px);overflow:auto}section[hidden]{display:none!important}h2,h3,h4{margin:4px 0 8px;line-height:1.25}h2{font-size:22px}p{margin:6px 0 9px;overflow-wrap:anywhere}.small{font-size:14px;color:#efeee7}.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center} .row>*{flex:1}.assistant-identity{display:flex;gap:6px;align-items:center;min-width:0}.assistant-avatar{width:48px;height:48px;object-fit:contain;flex:none}.assistant-identity h2{font-size:clamp(16px,4vw,22px);margin:0;line-height:1.15;overflow-wrap:anywhere}button,a,textarea,select,input{font:inherit}button,select,textarea{border:1px solid #bcc7d2;color:#fff;background:#24384a;border-radius:8px;min-height:44px;padding:8px;max-width:100%}button{cursor:pointer}.save-settings{width:100%;margin:8px 0 0;background:#f3d68a;color:#192531;border-color:#f3d68a;font-weight:750}.save-settings:hover{background:#ffe6a1}.save-status{font-size:14px;color:#ffe6a1}.save-status:empty{display:none}button:disabled{opacity:.5;cursor:default}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #ffd36a;outline-offset:3px}textarea,select{width:100%;display:block}textarea{min-height:74px;resize:vertical}label{display:block;margin:8px 0;cursor:pointer}label.check{display:flex;min-height:44px;gap:10px;align-items:center}input[type=checkbox]{width:22px;height:22px;flex:none;accent-color:#ffe08a}input[type=range]{width:100%;min-height:40px;accent-color:#ffe08a}a{color:#ffe08a;text-decoration:underline;display:inline-block;overflow-wrap:anywhere}a:visited{color:#e5d8ff}.mic-status{border:1px solid #7890a4;padding:8px;border-radius:8px;display:flex;gap:8px;align-items:center}.dot{display:inline-block;width:13px;height:13px;border:2px solid #d0d8e1;border-radius:50%;flex:none}.dot.active{background:#ff5454;border-color:#fff}#answer{margin-top:10px;border-top:1px solid #8ba2b9;padding:8px 0}ul{padding-left:22px;margin:6px 0}li{margin-bottom:8px}details{margin-top:8px}summary{cursor:pointer;min-height:44px;padding:8px 0}';
+    style.textContent=':host{display:block;color:#f9f6ef;font:16px/1.5 system-ui,sans-serif}*{box-sizing:border-box}section{background:#14212d;border:2px solid #e5c36f;border-radius:14px;box-shadow:0 8px 32px #000b;padding:14px;max-height:calc(100vh - 20px);max-height:calc(100dvh - 20px);overflow:auto}section[hidden]{display:none!important}h2,h3,h4{margin:4px 0 8px;line-height:1.25}h2{font-size:22px}p{margin:6px 0 9px;overflow-wrap:anywhere}.small{font-size:14px;color:#efeee7}.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center} .row>*{flex:1}.assistant-identity{display:flex;gap:6px;align-items:center;min-width:0}.assistant-avatar{width:48px;height:48px;object-fit:contain;flex:none}.assistant-identity h2{font-size:clamp(16px,4vw,22px);margin:0;line-height:1.15;overflow-wrap:anywhere}button,a,textarea,select,input{font:inherit}button,select,textarea{border:1px solid #bcc7d2;color:#fff;background:#24384a;border-radius:8px;min-height:44px;padding:8px;max-width:100%}button{cursor:pointer}.save-settings{width:100%;margin:8px 0 0;background:#f3d68a;color:#192531;border-color:#f3d68a;font-weight:750}.save-settings:hover{background:#ffe6a1}.save-status{font-size:14px;color:#ffe6a1}.save-status:empty{display:none}button:disabled{opacity:.5;cursor:default}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #ffd36a;outline-offset:3px}textarea,select{width:100%;display:block}textarea{min-height:74px;resize:vertical}label{display:block;margin:8px 0;cursor:pointer}label.check{display:flex;min-height:44px;gap:10px;align-items:center}input[type=checkbox]{width:22px;height:22px;flex:none;accent-color:#ffe08a}input[type=range]{width:100%;min-height:40px;accent-color:#ffe08a}a{color:#ffe08a;text-decoration:underline;display:inline-block;overflow-wrap:anywhere}a:visited{color:#e5d8ff}.mic-status{border:1px solid #7890a4;padding:8px;border-radius:8px;display:flex;gap:8px;align-items:center}.dot{display:inline-block;width:13px;height:13px;border:2px solid #d0d8e1;border-radius:50%;flex:none}.dot.active{background:#ff5454;border-color:#fff}#answer{margin-top:10px;border-top:1px solid #8ba2b9;padding:8px 0}ul{padding-left:22px;margin:6px 0}li{margin-bottom:8px}details{margin-top:8px}summary{cursor:pointer;min-height:44px;padding:8px 0}.closed-mic{margin:0 0 62px auto;max-width:100%;width:max-content;padding:7px;display:flex;align-items:center;gap:6px;flex-wrap:wrap;background:#14212d;color:#fff;border:2px solid #e5c36f;border-radius:14px;box-shadow:0 6px 15px #0008}.closed-mic[hidden]{display:none!important}.closed-mic button{min-height:44px;font-size:13px}.closed-mic .closed-status{font-size:13px;flex:1;min-width:76px;max-width:180px;overflow-wrap:anywhere}';
     panel=el('section',{role:'region','aria-labelledby':'sl-a-title',hidden:'',lang},root);
     const header=el('div',{class:'row'},panel);
     const identity=el('div',{class:'assistant-identity'},header);el('img',{src:BEE,alt:'','aria-hidden':'true',class:'assistant-avatar'},identity);const title=el('h2',{id:'sl-a-title'},identity),close=el('button',{type:'button'},header);
@@ -205,18 +239,21 @@
     const form=el('form',{},panel),inputLabel=el('label',{for:'sl-a-query'},form),input=el('textarea',{id:'sl-a-query',maxlength:'400',autocomplete:'off'},form),askBtn=el('button',{type:'submit'},form);
     const allowLabel=el('label',{class:'check'},panel),allow=el('input',{type:'checkbox'},allowLabel),allowText=el('span',{},allowLabel);
     const handsLabel=el('label',{class:'check'},panel),hands=el('input',{type:'checkbox'},handsLabel),handsText=el('span',{},handsLabel);
+    const closedLabel=el('label',{class:'check'},panel),closed=el('input',{type:'checkbox',id:'sl-a-listen-after-close'},closedLabel),closedText=el('span',{},closedLabel);
     const buttons=el('div',{class:'row'},panel),start=el('button',{type:'button'},buttons),stop=el('button',{type:'button'},buttons);
     const statusBox=el('div',{class:'mic-status'},panel),indicator=el('span',{class:'dot','aria-hidden':'true'},statusBox),micStatus=el('span',{role:'status','aria-live':'polite','aria-atomic':'true'},statusBox);
     const speakLabel=el('label',{class:'check'},panel),read=el('input',{type:'checkbox'},speakLabel),speakText=el('span',{},speakLabel);
     const voiceLabel=el('label',{for:'sl-a-voice'},panel),voice=el('select',{id:'sl-a-voice'},panel),rateLabel=el('label',{for:'sl-a-rate'},panel),rate=el('input',{id:'sl-a-rate',type:'range',min:'.75',max:'1.25',step:'.05',value:speed},panel),sample=el('button',{type:'button'},panel);
     const result=el('div',{id:'answer','aria-live':'polite','aria-atomic':'true',role:'region',tabindex:'0'},panel);
-    ui={title,close,disclosure,langLabel,langSelect,form,inputLabel,input,ask:askBtn,allow,allowText,hands,handsText,start,stop,indicator,micStatus,speak:read,speakText,voiceLabel,voice,rateLabel,rate,sample,result,save:saveBtn,saveHint,saveStatus};
-    close.onclick=closePanel;
-    const markDirty=()=>{++editVersion;saveStatus.textContent='';};
-    saveBtn.onclick=saveSettings;
+    const closedBar=el('div',{class:'closed-mic',hidden:'',role:'region'},root),closedDot=el('span',{class:'dot','aria-hidden':'true'},closedBar),closedStatus=el('span',{class:'closed-status',role:'status','aria-live':'polite'},closedBar),closedOpen=el('button',{type:'button'},closedBar),closedStop=el('button',{type:'button'},closedBar);
+    ui={title,close,disclosure,langLabel,langSelect,form,inputLabel,input,ask:askBtn,allow,allowText,hands,handsText,closed,closedText,closedBar,closedDot,closedStatus,closedOpen,closedStop,start,stop,indicator,micStatus,speak:read,speakText,voiceLabel,voice,rateLabel,rate,sample,result,save:saveBtn,saveHint,saveStatus};
+    close.onclick=closePanel;closedOpen.onclick=open;closedStop.onclick=()=>stopAll();
+    const markDirty=()=>{++editVersion;prefsDirty=true;saveStatus.textContent='';};
+    saveBtn.onclick=()=>saveSettings();
     form.onsubmit=e=>{e.preventDefault();++editVersion;stopMic();stopSpeech();ask(input.value);};
     allow.onchange=()=>{markDirty();if(!allow.checked)stopMic();update();};
-    hands.onchange=()=>{markDirty();if(!hands.checked)voiceSession=false;update();};
+    hands.onchange=()=>{markDirty();if(!hands.checked){closed.checked=false;voiceSession=false;}update();};
+    closed.onchange=()=>{markDirty();if(closed.checked)hands.checked=true;update();};
     start.onclick=()=>{if(!allow.checked)return;markDirty();if(typeof saved.speak!=='boolean')read.checked=!!synthesis;voiceSession=true;beginRecognition(true);};
     stop.onclick=()=>{stopMic();stopSpeech();update();};
     langSelect.onchange=()=>{markDirty();stopAll();lang=langSelect.value;text=strings[lang];voiceURI='';input.value='';result.replaceChildren();store();labels();};
@@ -225,20 +262,24 @@
     sample.onclick=()=>{stopMic();speak(text.sampleText);};
     read.onchange=()=>{markDirty();if(!read.checked)stopSpeech();update();};
     if(!synthesis){read.disabled=true;voice.disabled=true;sample.disabled=true;rate.disabled=true;el('p',{class:'small',text:text.speechUnavailable},panel);}
-    if(!Recognition){allow.disabled=true;hands.disabled=true;}
+    if(!Recognition){allow.disabled=true;hands.disabled=true;closed.disabled=true;}
     if(synthesis?.addEventListener)synthesis.addEventListener('voiceschanged',refreshVoices);
     panel.addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();closePanel();}});
     labels();
-    document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden'){stopAll('hidden');if(ui)ui.allow.checked=false;}update();});
-    window.addEventListener('pagehide',()=>stopAll('hidden'));
+    document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden'){stopAll('hidden');}update();});
+    window.addEventListener('pagehide',()=>{if(isOpen&&prefsDirty)void saveSettings();stopAll('hidden');});
   }
   function closePanel(){
-    if(!ui||!isOpen)return;++accountGeneration;stopAll();isOpen=false;ui.allow.checked=false;ui.hands.checked=false;ui.input.value='';ui.result.replaceChildren();panel.hidden=true;update();try{previousFocus?.focus();}catch(_){}
+    if(!ui||!isOpen)return;++accountGeneration;if(prefsDirty)void saveSettings();
+    const keep=!!Recognition&&ui.allow.checked&&ui.hands.checked&&ui.closed.checked&&voiceSession&&document.visibilityState!=='hidden';
+    isOpen=false;listeningClosed=keep;panel.hidden=true;
+    if(!keep){stopAll();ui.allow.checked=false;ui.hands.checked=false;ui.closed.checked=false;ui.input.value='';ui.result.replaceChildren();}
+    update();try{if(keep)ui.closedStop.focus();else previousFocus?.focus();}catch(_){}
   }
   async function open(){
-    if(isOpen){ui.input.focus();return;}await loadLocales();if(isOpen){ui.input.focus();return;}if(!ui)mount();
+    if(isOpen){ui.input.focus();return;}if(listeningClosed&&ui){isOpen=true;listeningClosed=false;panel.hidden=false;update();ui.input.focus();return;}await loadLocales();if(isOpen){ui.input.focus();return;}if(!ui)mount();
     previousFocus=document.activeElement?.shadowRoot?.activeElement||document.activeElement;
-    activeAccount=null;const fresh=sanitize(readPrefs());if(!fresh.lang)fresh.lang=initial();isOpen=true;panel.hidden=false;applyPrefs(fresh);ui.input.focus();void restoreAccount();
+    activeAccount=null;prefsDirty=false;const fresh=sanitize(readPrefs());if(!fresh.lang)fresh.lang=initial();isOpen=true;panel.hidden=false;applyPrefs(fresh);ui.input.focus();void restoreAccount();
   }
   window.SLSiteAssistant={open,close:closePanel};
 })();
