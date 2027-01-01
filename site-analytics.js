@@ -489,7 +489,7 @@
     if(window.SLSiteAssistant?.open){window.SLSiteAssistant.open();return;}
     assistantStatus(assistantLabels()[4]);
     if(!assistantPromise)assistantPromise=new Promise((resolve,reject)=>{
-      const s=document.createElement('script');s.async=true;s.src='https://oleksandryurevych.github.io/sunlight-points/assistant-sitewide.js?v=20270101-settings2';
+      const s=document.createElement('script');s.async=true;s.src='https://oleksandryurevych.github.io/sunlight-points/assistant-sitewide.js?v=20270101-settings3';
       s.onload=()=>typeof window.SLSiteAssistant?.open==='function'?resolve():reject(new Error('Assistant unavailable'));
       s.onerror=()=>{s.remove();reject(new Error('Assistant load failed'));};
       document.head.append(s);
@@ -500,8 +500,8 @@
     if(!assistantAvailable||settingsPage||assistantLauncher||!document.body)return;
     const h=document.createElement('div');h.id='sl-site-assistant-launcher';h.style.cssText='position:fixed;right:max(12px,env(safe-area-inset-right));bottom:max(74px,calc(env(safe-area-inset-bottom) + 62px));z-index:2147483645;max-width:calc(100vw - 24px);';
     const r=h.attachShadow({mode:'open'}),style=document.createElement('style');
-    style.textContent=':host{font:16px/1.25 system-ui,sans-serif;color:#fff}button{font:inherit;font-weight:600;border-radius:999px;min-height:44px;max-width:100%;padding:9px 12px;cursor:pointer;background:#14212d;color:#fff;border:2px solid #e5c36f;box-shadow:0 4px 15px #0007}button:focus-visible{outline:3px solid #ffd36a;outline-offset:3px}span[role=status]{display:block;background:#14212d;color:#fff;border-radius:6px;max-width:220px;font-size:13px;overflow-wrap:anywhere}span:empty{display:none}';
-    assistantLauncher=document.createElement('button');assistantLauncher.type='button';assistantLauncher.textContent=assistantLabels()[0];
+    style.textContent=':host{font:16px/1.25 system-ui,sans-serif;color:#fff}button{font:inherit;display:grid;place-items:center;border-radius:50%;width:49px;height:49px;min-width:44px;min-height:44px;padding:2px;cursor:pointer;background:#14212de6;color:#fff;border:1.5px solid #e5c36f;box-shadow:0 3px 14px #0008}button img{display:block;width:43px;height:43px;object-fit:contain;filter:drop-shadow(0 1px 2px #0008);transition:transform .18s}button:hover img{transform:translateY(-2px) rotate(-6deg)}@media(prefers-reduced-motion:reduce){button img{transition:none}button:hover img{transform:none}}button:focus-visible{outline:3px solid #ffd36a;outline-offset:3px}span[role=status]{display:block;background:#14212d;color:#fff;border-radius:6px;max-width:220px;font-size:13px;overflow-wrap:anywhere}span:empty{display:none}';
+    assistantLauncher=document.createElement('button');assistantLauncher.type='button';assistantLauncher.setAttribute('aria-label',assistantLabels()[0]);assistantLauncher.title=assistantLabels()[0];const avatar=document.createElement('img');avatar.src='https://oleksandryurevych.github.io/sunlight-points/assistant-bee.svg?v=1';avatar.alt='';avatar.setAttribute('aria-hidden','true');assistantLauncher.append(avatar);
     assistantLauncher.onclick=openAssistant;
     assistantError=document.createElement('span');assistantError.setAttribute('role','status');
     r.append(style,assistantLauncher,assistantError);document.body.append(h);
@@ -523,7 +523,7 @@
     let assistantAction=null,assistantNotice=null;
     if(assistantAvailable){const block=document.createElement('div');block.className='assistant-choice';block.style.cssText='border-top:1px solid #a9b1bc80;margin-top:10px;padding-top:8px';assistantAction=document.createElement('button');assistantAction.type='button';assistantAction.onclick=openAssistant;assistantNotice=document.createElement('p');assistantNotice.style.cssText='font-size:12px;line-height:1.4;margin:6px 0';assistantConsentStatus=document.createElement('span');assistantConsentStatus.setAttribute('role','status');assistantConsentStatus.style.cssText='display:block;font-size:12px';block.append(assistantAction,assistantNotice,assistantConsentStatus);panel.append(block);}
     root.append(panel,settings);
-    let footerLink=null;function labels(){const t=language();[title,p,yes,no,link,settings].forEach((e,i)=>e.textContent=t[i]);essential.textContent='✓ '+t[6];optional.textContent='◉ '+t[7];if(footerLink)footerLink.textContent=t[5];panel.setAttribute('aria-label',t[0]);if(assistantAction){const v=assistantLabels();assistantAction.textContent=v[1];assistantNotice.textContent=v[2];if(assistantLauncher)assistantLauncher.textContent=v[0];}}
+    let footerLink=null;function labels(){const t=language();[title,p,yes,no,link,settings].forEach((e,i)=>e.textContent=t[i]);essential.textContent='✓ '+t[6];optional.textContent='◉ '+t[7];if(footerLink)footerLink.textContent=t[5];panel.setAttribute('aria-label',t[0]);if(assistantAction){const v=assistantLabels();assistantAction.textContent=v[1];assistantNotice.textContent=v[2];if(assistantLauncher){assistantLauncher.setAttribute('aria-label',v[0]);assistantLauncher.title=v[0];}}}
     function show(open){labels();panel.hidden=!settingsPage&&!open;settings.hidden=true;host.hidden=panel.hidden&&settings.hidden;if(host.hidden)host.style.setProperty('display','none','important');else host.style.removeProperty('display');settings.setAttribute('aria-expanded',String(!panel.hidden));yes.setAttribute('aria-pressed',String(choice==='yes'));no.setAttribute('aria-pressed',String(choice==='no'));}
     yes.onclick=()=>{save('yes');start();show(false);};
     no.onclick=()=>{decline();show(false);};settings.onclick=()=>show(true);
