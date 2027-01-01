@@ -484,17 +484,27 @@
   }
   let assistantPromise=null,assistantLauncher=null,assistantError=null,assistantConsentStatus=null;
   function assistantStatus(value){for(const e of [assistantError,assistantConsentStatus])if(e)e.textContent=value;}
-  function openAssistant(){
+  function pendingAssistantHandoff(){
+    if(window.SLSiteAssistantHandoffLoading)return false;
+    try{
+      const key='sl-site-assistant-nav-handoff-v1',x=JSON.parse(sessionStorage.getItem(key)||'null'),now=Date.now();
+      if(!x)return false;
+      if(x.version!==1||x.origin!==location.origin||x.path!==location.pathname||x.search!==location.search||!Number.isFinite(x.expires)||x.expires<now||x.expires>now+20000||document.visibilityState!=='visible'||x.prefs?.allow!==true||x.prefs?.hands!==true||x.prefs?.closed!==true){sessionStorage.removeItem(key);return false;}
+      window.SLSiteAssistantHandoffLoading=true;return true;
+    }catch(_){return false;}
+  }
+  function openAssistant(resume=false){
     if(!assistantAvailable)return;
-    if(window.SLSiteAssistant?.open){window.SLSiteAssistant.open();return;}
+    const deliver=()=>resume===true?window.SLSiteAssistant.resumeHandoff?.():window.SLSiteAssistant.open();
+    if(window.SLSiteAssistant?.open){deliver();return;}
     assistantStatus(assistantLabels()[4]);
     if(!assistantPromise)assistantPromise=new Promise((resolve,reject)=>{
-      const s=document.createElement('script');s.async=true;s.src='https://oleksandryurevych.github.io/sunlight-points/assistant-sitewide.js?v=20270101-autosave1-cataloguev5-bottomsave-nav2-voice1-mic1';
+      const s=document.createElement('script');s.async=true;s.src='https://oleksandryurevych.github.io/sunlight-points/assistant-sitewide.js?v=20270101-autosave1-cataloguev5-bottomsave-nav2-voice1-mic1-handoff1';
       s.onload=()=>typeof window.SLSiteAssistant?.open==='function'?resolve():reject(new Error('Assistant unavailable'));
       s.onerror=()=>{s.remove();reject(new Error('Assistant load failed'));};
       document.head.append(s);
     }).catch(e=>{assistantPromise=null;throw e;});
-    assistantPromise.then(()=>{assistantStatus('');window.SLSiteAssistant.open();}).catch(()=>assistantStatus(assistantLabels()[3]));
+    assistantPromise.then(()=>{assistantStatus('');deliver();}).catch(()=>{assistantStatus(assistantLabels()[3]);if(resume===true)try{sessionStorage.removeItem('sl-site-assistant-nav-handoff-v1')}catch(_){}});
   }
   function mountAssistantShortcut(){
     if(!assistantAvailable||settingsPage||assistantLauncher||!document.body)return;
@@ -527,7 +537,7 @@
     function show(open){labels();panel.hidden=!settingsPage&&!open;settings.hidden=true;host.hidden=panel.hidden&&settings.hidden;if(host.hidden)host.style.setProperty('display','none','important');else host.style.removeProperty('display');settings.setAttribute('aria-expanded',String(!panel.hidden));yes.setAttribute('aria-pressed',String(choice==='yes'));no.setAttribute('aria-pressed',String(choice==='no'));}
     yes.onclick=()=>{save('yes');start();show(false);};
     no.onclick=()=>{decline();show(false);};settings.onclick=()=>show(true);
-    (settingsPage&&document.getElementById('sunlight-analytics-settings')||document.body).appendChild(host);mountAssistantShortcut();show(choice!=='yes'&&choice!=='no');
+    (settingsPage&&document.getElementById('sunlight-analytics-settings')||document.body).appendChild(host);mountAssistantShortcut();show(choice!=='yes'&&choice!=='no');if(assistantAvailable&&!settingsPage&&pendingAssistantHandoff())openAssistant(true);
     if(!settingsPage&&homePage){const footer=document.querySelector('footer');if(footer){footerLink=footer.querySelector('a[href*="analytics-privacy.html"]');if(!footerLink){footerLink=document.createElement('a');footerLink.href=notice;footerLink.style.cssText='font-size:.8em;margin-inline:8px;';footer.appendChild(footerLink);}footerLink.addEventListener('click',e=>{if(!e.metaKey&&!e.ctrlKey&&!e.shiftKey&&!e.altKey){e.preventDefault();show(true);}});show(choice!=='yes'&&choice!=='no');}}
     window.addEventListener('storage',e=>{if(e.key!==key)return;choice=e.newValue||'';if(choice==='yes'){start();}else stop();show(choice!=='yes'&&choice!=='no');});
     if(typeof MutationObserver!=='undefined')new MutationObserver(labels).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});

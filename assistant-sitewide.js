@@ -65,6 +65,60 @@
     return saveChain;
   }
   let root, panel, ui, previousFocus, corePromise, serial=0, request=0, voiceSession=false, recognition=null, speechBusy=false, busy=false, isOpen=false, listeningClosed=false;
+  // A short, one-use permission-preserving handoff for a route that the user
+  // actually requested by voice in this same visible tab. No audio or query is stored.
+  const HANDOFF_KEY='sl-site-assistant-nav-handoff-v1', HANDOFF_TTL=20000;
+  let handoffLeaving=false,handoffEpoch=0,handoffResumePromise=null,handoffSavedKey='';
+  function clearHandoff(){
+    handoffLeaving=false;handoffEpoch++;
+    try{sessionStorage.removeItem(HANDOFF_KEY);}catch(_){}
+  }
+  function consentSaved(key){
+    if(typeof key!=='string'||(key!==pref&&!new RegExp('^'+pref+':[0-9a-f-]{36}$','i').test(key)))return false;
+    try{const savedValue=JSON.parse(localStorage.getItem(key)||'null');return savedValue?.allow===true&&savedValue?.hands===true&&savedValue?.closed===true;}catch(_){return false;}
+  }
+  function handoffTargetAllowed(url){
+    return url.origin===location.origin&&location.origin==='https://oleksandryurevych.github.io'&&!/\/light-of-the-sun\/smart-home(?:\.html)?\/?$|\/sunlight-points\/chat(?:\.html)?\/?$/i.test(url.pathname)&&!url.hash;
+  }
+  function prepareHandoff(url,core,fromVoice){
+    if(!fromVoice||!voiceSession||!Recognition||!canUsePanel()||document.visibilityState!=='visible'||!ui.allow.checked||!ui.hands.checked||!ui.closed.checked||!handoffTargetAllowed(url))return null;
+    let known=false;try{known=core.menu(lang).some(r=>r.navigationAction!=='account-settings'&&new URL(r.url).href===url.href);}catch(_){}
+    if(!known)return null;
+    const key=[prefKey(activeAccount),handoffSavedKey].find(consentSaved);if(!key)return null;
+    const now=Date.now();
+    return {version:1,origin:location.origin,path:url.pathname,search:url.search,source:location.pathname,expires:now+HANDOFF_TTL,consentKey:key,prefs:payload(true)};
+  }
+  function takeHandoff(){
+    let x;try{x=JSON.parse(sessionStorage.getItem(HANDOFF_KEY)||'null');sessionStorage.removeItem(HANDOFF_KEY);}catch(_){return null;}
+    const now=Date.now();if(!x||x.version!==1||x.origin!==location.origin||x.path!==location.pathname||x.search!==location.search||!Number.isFinite(x.expires)||x.expires<now||x.expires>now+HANDOFF_TTL||document.visibilityState!=='visible'||!consentSaved(x.consentKey)||!x.prefs||x.prefs.allow!==true||x.prefs.hands!==true||x.prefs.closed!==true||!handoffTargetAllowed(new URL(location.href)))return null;
+    return x;
+  }
+  function isSameTabNavigation(x){
+    try{const r=new URL(document.referrer);return performance.getEntriesByType('navigation')[0]?.type==='navigate'&&r.origin===location.origin&&r.pathname===x.source;}catch(_){return false;}
+  }
+  function manualResumeStatus(){status(Recognition?(text.stopped||'')+' · '+text.start:'unsupported');update();}
+  function resumeHandoff(){
+    if(handoffResumePromise)return handoffResumePromise;
+    const x=takeHandoff();if(!x)return Promise.resolve(false);
+    const ticket=++handoffEpoch;
+    handoffResumePromise=(async()=>{
+      await loadLocales();
+      if(ticket!==handoffEpoch||document.visibilityState!=='visible'||Date.now()>x.expires||!consentSaved(x.consentKey))return false;
+      if(!ui)mount();
+      if(!isOpen){previousFocus=document.activeElement?.shadowRoot?.activeElement||document.activeElement;isOpen=true;listeningClosed=false;panel.hidden=false;prefsDirty=false;++accountGeneration;applyPrefs(x.prefs);}
+      handoffSavedKey=x.consentKey;
+      manualResumeStatus();try{ui.input.focus();}catch(_){}
+      if(!Recognition||!isSameTabNavigation(x)||!navigator.permissions?.query)return true;
+      let permission;try{permission=await navigator.permissions.query({name:'microphone'});}catch(_){return true;}
+      if(permission?.state!=='granted'||ticket!==handoffEpoch||Date.now()>x.expires||!isOpen||document.visibilityState!=='visible'||!consentSaved(x.consentKey)||!ui.allow.checked||!ui.hands.checked||!ui.closed.checked||busy||speechBusy||voiceSession||recognition)return true;
+      // The visible panel and stop button are mounted before this single attempt.
+      // Browsers that reject the continuation leave Start available; no retry loop.
+      voiceSession=true;beginRecognition(false);update();
+      if(!voiceSession&&!recognition)manualResumeStatus();
+      return true;
+    })().catch(()=>false).finally(()=>{handoffResumePromise=null;});
+    return handoffResumePromise;
+  }
   function canUsePanel(){return isOpen||listeningClosed;}
   const Recognition=window.SpeechRecognition||window.webkitSpeechRecognition;
   const synthesis=window.speechSynthesis;
@@ -102,14 +156,15 @@
     speechBusy=false;
     if(synthesis)try{synthesis.cancel();}catch(_){}
   }
-  function stopMic(reason='stopped'){
+  function stopMic(reason='stopped',preserveHandoff=false){
+    if(!preserveHandoff)clearHandoff();
     voiceSession=false;listeningClosed=false;serial++;
     const r=recognition;recognition=null;
     if(r){r.onend=null;r.onresult=null;r.onerror=null;r.onstart=null;try{r.abort();}catch(_){}}
     status(reason); update();
   }
-  function stopAll(reason='stopped'){
-    ++request;busy=false;stopMic(reason);stopSpeech();
+  function stopAll(reason='stopped',preserveHandoff=false){
+    ++request;busy=false;stopMic(reason,preserveHandoff);stopSpeech();
     if(ui)ui.form.removeAttribute('aria-busy');update();
   }
   function voices(){
@@ -178,7 +233,16 @@
     if(!voiceSession||!canUsePanel()||document.visibilityState==='hidden'||!ui.hands.checked||!ui.allow.checked||busy||speechBusy||recognition)return;
     beginRecognition(false);
   }
-  function explicitNavigation(answer){if(answer?.kind!=='route'||answer.navigate!==true)return false;stopMic();stopSpeech();if(answer.navigationAction==='account-settings'||answer.action==='accountSettings'){const target=[...document.querySelectorAll('button[data-lp-status]')].find(b=>!b.disabled&&b.getClientRects().length>0);if(target){closePanel();target.click();return true}ui.result.append(el('p',{text:text.accountLogin||extra.en.accountLogin}));return true}const url=safeLink(answer.links?.[0]?.url);if(!url)return false;const parsed=new URL(url);if(parsed.origin!=='https://oleksandryurevych.github.io')return false;status(text.opening||extra.en.opening);location.assign(parsed.href);return true;}
+  function explicitNavigation(answer,core,fromVoice){
+    if(answer?.kind!=='route'||answer.navigate!==true)return false;
+    if(answer.navigationAction==='account-settings'||answer.action==='accountSettings'){stopMic();stopSpeech();const target=[...document.querySelectorAll('button[data-lp-status]')].find(b=>!b.disabled&&b.getClientRects().length>0);if(target){closePanel();target.click();return true}ui.result.append(el('p',{text:text.accountLogin||extra.en.accountLogin}));return true}
+    const url=safeLink(answer.links?.[0]?.url);if(!url)return false;const parsed=new URL(url);if(parsed.origin!=='https://oleksandryurevych.github.io')return false;
+    const handoff=prepareHandoff(parsed,core,fromVoice);
+    stopMic();stopSpeech();status(text.opening||extra.en.opening);
+    if(handoff)try{sessionStorage.setItem(HANDOFF_KEY,JSON.stringify(handoff));handoffLeaving=true;}catch(_){}
+    try{location.assign(parsed.href);}catch(e){clearHandoff();throw e;}
+    return true;
+  }
   async function ask(query,fromVoice=false){
     if(busy)return;
     query=String(query||'').trim().slice(0,400);
@@ -193,7 +257,7 @@
     try{
       const core=await loadCore();const answer=await core.answer(query,lang);
       if(n!==request||!canUsePanel())return;
-      spoken=render(answer);if(explicitNavigation(answer)){spoken='';return;}
+      spoken=render(answer);if(explicitNavigation(answer,core,fromVoice)){spoken='';return;}
     }catch(_){if(n===request&&canUsePanel())ui.result.textContent=text.error;}
     finally{
       if(n===request){
@@ -289,8 +353,8 @@
     if(synthesis?.addEventListener)synthesis.addEventListener('voiceschanged',refreshVoices);
     panel.addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();closePanel();}});
     labels();
-    document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden'){stopAll('hidden');}update();});
-    window.addEventListener('pagehide',()=>{if(isOpen&&prefsDirty)void saveSettings();stopAll('hidden');});
+    document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden'){stopAll('hidden',handoffLeaving);}update();});
+    window.addEventListener('pagehide',()=>{if(isOpen&&prefsDirty)void saveSettings();stopAll('hidden',handoffLeaving);});
   }
   function closePanel(){
     if(!ui||!isOpen)return;++accountGeneration;if(prefsDirty)void saveSettings();
@@ -304,5 +368,5 @@
     previousFocus=document.activeElement?.shadowRoot?.activeElement||document.activeElement;
     activeAccount=null;prefsDirty=false;const fresh=sanitize(readPrefs());if(!fresh.lang)fresh.lang=initial();isOpen=true;panel.hidden=false;applyPrefs(fresh);ui.input.focus();void restoreAccount();
   }
-  window.SLSiteAssistant={open,close:closePanel};
+  window.SLSiteAssistant={open,close:closePanel,resumeHandoff};
 })();

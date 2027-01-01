@@ -251,6 +251,15 @@ if(!selectors)return;const e=document.createElement('script');e.src=new URL('lan
  if(location.origin!=='https://oleksandryurevych.github.io'||/\/light-of-the-sun\/smart-home(?:\.html)?\/?$|\/sunlight-points\/chat(?:\.html)?\/?$/i.test(location.pathname)||/(?:access_token|refresh_token|id_token|code=|email=)/i.test(location.hash))return;
  const words={en:['Sun Assistant','Opening assistant…','Could not load assistant. Try again.'],uk:['Sun Асистент','Відкриваю асистента…','Не вдалося відкрити асистента. Спробуйте знову.'],ru:['Sun Ассистент','Открываю ассистента…','Не удалось открыть ассистента. Попробуйте снова.']};
  function t(){const l=String(window.SLGlobalLanguage?.get?.()||document.documentElement.lang||navigator.language||'en').toLowerCase().split('-')[0];return words[l==='ua'?'uk':l]||words.en;}
+ function pendingAssistantHandoff(){
+    if(window.SLSiteAssistantHandoffLoading)return false;
+    try{
+      const key='sl-site-assistant-nav-handoff-v1',x=JSON.parse(sessionStorage.getItem(key)||'null'),now=Date.now();
+      if(!x)return false;
+      if(x.version!==1||x.origin!==location.origin||x.path!==location.pathname||x.search!==location.search||!Number.isFinite(x.expires)||x.expires<now||x.expires>now+20000||document.visibilityState!=='visible'||x.prefs?.allow!==true||x.prefs?.hands!==true||x.prefs?.closed!==true){sessionStorage.removeItem(key);return false;}
+      window.SLSiteAssistantHandoffLoading=true;return true;
+    }catch(_){return false;}
+  }
  function mount(){
   if(!document.body||document.getElementById('sl-site-assistant-launcher')||document.querySelector('script[src*="site-analytics.js"]'))return;
   const host=document.createElement('div');host.id='sl-site-assistant-launcher';host.style.cssText='position:fixed;right:max(12px,env(safe-area-inset-right));bottom:max(74px,calc(env(safe-area-inset-bottom) + 62px));z-index:2147483645;max-width:calc(100vw - 24px);';
@@ -258,17 +267,20 @@ if(!selectors)return;const e=document.createElement('script');e.src=new URL('lan
   style.textContent=':host{font:16px/1.25 system-ui,sans-serif;color:#fff}button{font:inherit;display:grid;place-items:center;border-radius:50%;width:49px;height:49px;min-width:44px;min-height:44px;padding:2px;cursor:pointer;background:#14212de6;color:#fff;border:1.5px solid #e5c36f;box-shadow:0 3px 14px #0008}button img{display:block;width:43px;height:43px;object-fit:contain;filter:drop-shadow(0 1px 2px #0008);transition:transform .18s}button:hover img{transform:translateY(-2px) rotate(-6deg)}@media(prefers-reduced-motion:reduce){button img{transition:none}button:hover img{transform:none}}button:focus-visible{outline:3px solid #ffd36a;outline-offset:3px}span[role=status]{display:block;background:#14212d;color:#fff;border-radius:6px;max-width:220px;font-size:13px;overflow-wrap:anywhere}span:empty{display:none}';
   btn.type='button';btn.setAttribute('aria-label',t()[0]);btn.title=t()[0];const avatar=document.createElement('img');avatar.src='https://oleksandryurevych.github.io/sunlight-points/assistant-bee.svg?v=1';avatar.alt='';avatar.setAttribute('aria-hidden','true');btn.append(avatar);status.setAttribute('role','status');
   let pending=null;
-  btn.onclick=()=>{
-   if(window.SLSiteAssistant?.open){window.SLSiteAssistant.open();return;}
+  const launch=(resume=false)=>{
+   const deliver=()=>resume===true?window.SLSiteAssistant.resumeHandoff?.():window.SLSiteAssistant.open();
+   if(window.SLSiteAssistant?.open){deliver();return;}
    status.textContent=t()[1];
    if(!pending)pending=new Promise((resolve,reject)=>{
-    const script=document.createElement('script');script.async=true;script.src='https://oleksandryurevych.github.io/sunlight-points/assistant-sitewide.js?v=20270101-autosave1-cataloguev5-bottomsave-nav2-voice1-mic1';
+    const script=document.createElement('script');script.async=true;script.src='https://oleksandryurevych.github.io/sunlight-points/assistant-sitewide.js?v=20270101-autosave1-cataloguev5-bottomsave-nav2-voice1-mic1-handoff1';
     script.onload=()=>typeof window.SLSiteAssistant?.open==='function'?resolve():reject(new Error('Assistant unavailable'));
     script.onerror=()=>{script.remove();reject(new Error('Assistant load failed'));};document.head.append(script);
    }).catch(e=>{pending=null;throw e;});
-   pending.then(()=>{status.textContent='';window.SLSiteAssistant.open();}).catch(()=>{status.textContent=t()[2];});
+   pending.then(()=>{status.textContent='';deliver();}).catch(()=>{status.textContent=t()[2];if(resume===true)try{sessionStorage.removeItem('sl-site-assistant-nav-handoff-v1')}catch(_){}});
   };
+  btn.onclick=()=>launch(false);
   shadow.append(style,btn,status);document.body.append(host);
+  if(pendingAssistantHandoff())launch(true);
   if(typeof MutationObserver!=='undefined')new MutationObserver(()=>{btn.setAttribute('aria-label',t()[0]);btn.title=t()[0];}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
  }
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount,{once:true});else mount();
