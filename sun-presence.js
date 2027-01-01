@@ -262,7 +262,7 @@ if(!selectors)return;const e=document.createElement('script');e.src=new URL('lan
    if(window.SLSiteAssistant?.open){window.SLSiteAssistant.open();return;}
    status.textContent=t()[1];
    if(!pending)pending=new Promise((resolve,reject)=>{
-    const script=document.createElement('script');script.async=true;script.src='https://oleksandryurevych.github.io/sunlight-points/assistant-sitewide.js?v=20270101-autosave1-cataloguev5-bottomsave-nav2';
+    const script=document.createElement('script');script.async=true;script.src='https://oleksandryurevych.github.io/sunlight-points/assistant-sitewide.js?v=20270101-autosave1-cataloguev5-bottomsave-nav2-voice1-mic1';
     script.onload=()=>typeof window.SLSiteAssistant?.open==='function'?resolve():reject(new Error('Assistant unavailable'));
     script.onerror=()=>{script.remove();reject(new Error('Assistant load failed'));};document.head.append(script);
    }).catch(e=>{pending=null;throw e;});

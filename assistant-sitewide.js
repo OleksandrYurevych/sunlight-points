@@ -82,6 +82,9 @@
     if(!ui)return;
     ui.start.disabled=!isOpen||!Recognition||!ui.allow.checked||voiceSession||busy||speechBusy||document.visibilityState==='hidden';
     ui.stop.disabled=!voiceSession&&!recognition;
+    const micActive=!!(voiceSession||recognition), micBlocked=!isOpen||!Recognition||!ui.allow.checked||document.visibilityState==='hidden';
+    ui.micToggle.checked=micActive;
+    ui.micToggle.disabled=micBlocked||(!micActive&&(busy||speechBusy));
     ui.allow.disabled=!Recognition||!!recognition;
     ui.ask.disabled=busy;
     ui.sample.disabled=!synthesis||busy;
@@ -114,10 +117,25 @@
     let arr=[];try{arr=synthesis.getVoices().filter(v=>normalize(v.lang)===lang);}catch(_){}
     return arr.sort((a,b)=>Number(!!b.localService)-Number(!!a.localService)||Number(/natural|neural|enhanced/i.test(b.name))-Number(/natural|neural|enhanced/i.test(a.name))||Number(!!b.default)-Number(!!a.default));
   }
+  function preferredAutomaticVoice(arr){
+    const native=arr.filter(v=>normalize(v.lang)===lang);
+    if(lang==='ru')return native.find(v=>/^google\s+(?:русский|russian)$/iu.test(String(v.name||'').trim()))||null;
+    if(lang==='uk')return native.find(v=>/natural|neural|enhanced|природн|нейрон|покращен/iu.test(String(v.name||'')))||native.find(v=>/^google\s+(?:українська(?: мова)?|ukrainian|украинский)$/iu.test(String(v.name||'').trim()))||null;
+    return null;
+  }
+  function selectedVoice(arr,explicitVoiceURI){
+    if(explicitVoiceURI){
+      const explicit=arr.find(v=>v.voiceURI===explicitVoiceURI);
+      if(explicit)return explicit;
+      return arr[0]||null;
+    }
+    return preferredAutomaticVoice(arr)||arr[0]||null;
+  }
   function refreshVoices(){
     if(!ui)return;
-    ui.voice.replaceChildren(el('option',{value:'',text:text.automatic}));
-    for(const v of voices()){
+    const available=voices(), automatic=(!voiceURI||available.some(v=>v.voiceURI===voiceURI))?preferredAutomaticVoice(available):null;
+    ui.voice.replaceChildren(el('option',{value:'',text:text.automatic+(automatic?' · '+automatic.name:'')}));
+    for(const v of available){
       const item=el('option',{value:v.voiceURI,text:v.name+' · '+v.lang});ui.voice.append(item);
     }
     ui.voice.value=Array.from(ui.voice.options).some(v=>v.value===voiceURI)?voiceURI:'';
@@ -127,7 +145,7 @@
     stopSpeech();
     const u=new SpeechSynthesisUtterance(String(value||'').slice(0,1800));
     u.lang=LANG[lang];u.rate=speed;
-    const arr=voices(),choice=arr.find(v=>v.voiceURI===ui.voice.value)||arr[0];if(choice)u.voice=choice;
+    const arr=voices(),choice=selectedVoice(arr,voiceURI);if(choice)u.voice=choice;
     speechBusy=true;update();
     let done=false;const finish=()=>{if(done)return;done=true;speechBusy=false;update();callback();};
     u.onend=finish;u.onerror=finish;
@@ -216,7 +234,7 @@
     text=strings[lang];if(!ui)return;
     panel.setAttribute('lang',lang);ui.title.textContent=text.title;ui.close.textContent=text.close;ui.close.setAttribute('aria-label',text.close);
     ui.disclosure.textContent=text.privacy;ui.langLabel.textContent=text.lang;ui.inputLabel.textContent=text.query;ui.input.placeholder=text.hint;ui.ask.textContent=text.ask;
-    ui.allowText.textContent=text.enable;ui.handsText.textContent=text.hands;ui.closedText.textContent=text.closed;ui.closedOpen.textContent=text.title;ui.closedStop.textContent=text.stop;ui.speakText.textContent=text.speak;ui.start.textContent=text.start;ui.stop.textContent=text.stop;ui.voiceLabel.textContent=text.voice;ui.sample.textContent=text.sample;ui.rateLabel.textContent=text.rate;ui.save.textContent=ui.saveBottom.textContent=text.save;ui.saveHint.textContent=text.saveHint;ui.saveStatus.textContent=ui.saveBottomStatus.textContent='';
+    ui.allowText.textContent=text.enable;ui.handsText.textContent=text.hands;ui.closedText.textContent=text.closed;ui.closedOpen.textContent=text.title;ui.closedStop.textContent=text.stop;ui.speakText.textContent=text.speak;ui.start.textContent=text.start;ui.micToggleText.textContent=text.start;ui.stop.textContent=text.stop;ui.voiceLabel.textContent=text.voice;ui.sample.textContent=text.sample;ui.rateLabel.textContent=text.rate;ui.save.textContent=ui.saveBottom.textContent=text.save;ui.saveHint.textContent=text.saveHint;ui.saveStatus.textContent=ui.saveBottomStatus.textContent='';
     ui.result.setAttribute('aria-label',text.answer);refreshVoices();status(Recognition?'ready':'unsupported');update();
   }
   function mount(){
@@ -241,13 +259,14 @@
     const handsLabel=el('label',{class:'check'},panel),hands=el('input',{type:'checkbox'},handsLabel),handsText=el('span',{},handsLabel);
     const closedLabel=el('label',{class:'check'},panel),closed=el('input',{type:'checkbox',id:'sl-a-listen-after-close'},closedLabel),closedText=el('span',{},closedLabel);
     const buttons=el('div',{class:'row'},panel),start=el('button',{type:'button'},buttons),stop=el('button',{type:'button'},buttons);
+    const micToggleLabel=el('label',{class:'check',for:'sl-a-mic-toggle'},panel),micToggle=el('input',{type:'checkbox',id:'sl-a-mic-toggle'},micToggleLabel),micToggleText=el('span',{},micToggleLabel);
     const statusBox=el('div',{class:'mic-status'},panel),indicator=el('span',{class:'dot','aria-hidden':'true'},statusBox),micStatus=el('span',{role:'status','aria-live':'polite','aria-atomic':'true'},statusBox);
     const speakLabel=el('label',{class:'check'},panel),read=el('input',{type:'checkbox'},speakLabel),speakText=el('span',{},speakLabel);
     const voiceLabel=el('label',{for:'sl-a-voice'},panel),voice=el('select',{id:'sl-a-voice'},panel),rateLabel=el('label',{for:'sl-a-rate'},panel),rate=el('input',{id:'sl-a-rate',type:'range',min:'.75',max:'1.25',step:'.05',value:speed},panel),sample=el('button',{type:'button'},panel);
     const result=el('div',{id:'answer','aria-live':'polite','aria-atomic':'true',role:'region',tabindex:'0'},panel);
     const saveBottom=el('button',{type:'button',id:'sl-a-save-bottom',class:'save-settings'},panel),saveBottomStatus=el('p',{role:'status','aria-live':'polite',class:'save-status'},panel);saveBottom.setAttribute('aria-describedby','sl-a-save-hint');
     const closedBar=el('div',{class:'closed-mic',hidden:'',role:'region'},root),closedDot=el('span',{class:'dot','aria-hidden':'true'},closedBar),closedStatus=el('span',{class:'closed-status',role:'status','aria-live':'polite'},closedBar),closedOpen=el('button',{type:'button'},closedBar),closedStop=el('button',{type:'button'},closedBar);
-    ui={title,close,disclosure,langLabel,langSelect,form,inputLabel,input,ask:askBtn,allow,allowText,hands,handsText,closed,closedText,closedBar,closedDot,closedStatus,closedOpen,closedStop,start,stop,indicator,micStatus,speak:read,speakText,voiceLabel,voice,rateLabel,rate,sample,result,save:saveBtn,saveHint,saveStatus,saveBottom,saveBottomStatus};
+    ui={title,close,disclosure,langLabel,langSelect,form,inputLabel,input,ask:askBtn,allow,allowText,hands,handsText,closed,closedText,closedBar,closedDot,closedStatus,closedOpen,closedStop,start,stop,micToggle,micToggleText,indicator,micStatus,speak:read,speakText,voiceLabel,voice,rateLabel,rate,sample,result,save:saveBtn,saveHint,saveStatus,saveBottom,saveBottomStatus};
     close.onclick=closePanel;closedOpen.onclick=open;closedStop.onclick=()=>stopAll();
     const markDirty=()=>{++editVersion;prefsDirty=true;saveStatus.textContent=saveBottomStatus.textContent='';};
     saveBtn.onclick=saveBottom.onclick=()=>saveSettings();
@@ -255,8 +274,11 @@
     allow.onchange=()=>{markDirty();if(!allow.checked)stopMic();update();};
     hands.onchange=()=>{markDirty();if(!hands.checked){closed.checked=false;voiceSession=false;}update();};
     closed.onchange=()=>{markDirty();if(closed.checked)hands.checked=true;update();};
-    start.onclick=()=>{if(!allow.checked)return;markDirty();if(typeof saved.speak!=='boolean')read.checked=!!synthesis;voiceSession=true;beginRecognition(true);};
-    stop.onclick=()=>{stopMic();stopSpeech();update();};
+    const startListening=()=>{if(!isOpen||!Recognition||!allow.checked||document.visibilityState==='hidden'||voiceSession||recognition||busy||speechBusy){update();return;}markDirty();if(typeof saved.speak!=='boolean')read.checked=!!synthesis;voiceSession=true;beginRecognition(true);update();};
+    const stopListening=()=>stopAll();
+    start.onclick=startListening;
+    stop.onclick=stopListening;
+    micToggle.onchange=()=>{if(micToggle.checked)startListening();else stopListening();};
     langSelect.onchange=()=>{markDirty();stopAll();lang=langSelect.value;text=strings[lang];voiceURI='';input.value='';result.replaceChildren();store();labels();};
     voice.onchange=()=>{markDirty();voiceURI=voice.value;store();};
     rate.oninput=()=>{markDirty();speed=Number(rate.value);store();};
