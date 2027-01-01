@@ -468,23 +468,66 @@
     try{for(const raw of document.cookie.split(';')){const n=raw.split('=')[0].trim();if(/^_ga(?:_|$)/.test(n)){for(const domain of ['', '; domain='+location.hostname, '; domain=.'+location.hostname])document.cookie=n+'=; Max-Age=0; path=/'+domain+'; SameSite=Lax; Secure';}}}catch(_){}
   }
   function decline(){save('no');stop();}
+
+  // Assistant settings are independent of cookie/analytics consent. No extra request until explicit click.
+  const assistantAvailable = location.origin === 'https://oleksandryurevych.github.io' &&
+    !/\/light-of-the-sun\/smart-home(?:\.html)?\/?$|\/sunlight-points\/chat(?:\.html)?\/?$/i.test(location.pathname) &&
+    !/(?:access_token|refresh_token|id_token|code=|email=)/i.test(location.hash);
+  const assistantWords={
+    en:['Sun Assistant','Open assistant separately','Optional voice or text help. Microphone is off until you explicitly enable it; cookie choices never enable it.','Could not load assistant. Try again.','Opening assistant…'],
+    uk:['Sun Асистент','Окремо відкрити асистента','Необов’язкова голосова або текстова допомога. Мікрофон вимкнено, поки ви явно його не увімкнете; вибір cookie його не вмикає.','Не вдалося відкрити асистента. Спробуйте знову.','Відкриваю асистента…'],
+    ru:['Sun Ассистент','Отдельно открыть ассистента','Необязательная голосовая или текстовая помощь. Микрофон выключен, пока вы явно не включите его; выбор cookie его не включает.','Не удалось открыть ассистента. Попробуйте снова.','Открываю ассистента…']
+  };
+  function assistantLabels(){
+    const raw=String(window.SLGlobalLanguage?.get?.()||document.documentElement.lang||navigator.language||'en').toLowerCase().split('-')[0];
+    return assistantWords[raw==='ua'?'uk':raw]||assistantWords.en;
+  }
+  let assistantPromise=null,assistantLauncher=null,assistantError=null,assistantConsentStatus=null;
+  function assistantStatus(value){for(const e of [assistantError,assistantConsentStatus])if(e)e.textContent=value;}
+  function openAssistant(){
+    if(!assistantAvailable)return;
+    if(window.SLSiteAssistant?.open){window.SLSiteAssistant.open();return;}
+    assistantStatus(assistantLabels()[4]);
+    if(!assistantPromise)assistantPromise=new Promise((resolve,reject)=>{
+      const s=document.createElement('script');s.async=true;s.src='https://oleksandryurevych.github.io/sunlight-points/assistant-sitewide.js?v=20270101-v1';
+      s.onload=()=>typeof window.SLSiteAssistant?.open==='function'?resolve():reject(new Error('Assistant unavailable'));
+      s.onerror=()=>{s.remove();reject(new Error('Assistant load failed'));};
+      document.head.append(s);
+    }).catch(e=>{assistantPromise=null;throw e;});
+    assistantPromise.then(()=>{assistantStatus('');window.SLSiteAssistant.open();}).catch(()=>assistantStatus(assistantLabels()[3]));
+  }
+  function mountAssistantShortcut(){
+    if(!assistantAvailable||settingsPage||assistantLauncher||!document.body)return;
+    const h=document.createElement('div');h.id='sl-site-assistant-launcher';h.style.cssText='position:fixed;right:max(12px,env(safe-area-inset-right));bottom:max(74px,calc(env(safe-area-inset-bottom) + 62px));z-index:2147483645;max-width:calc(100vw - 24px);';
+    const r=h.attachShadow({mode:'open'}),style=document.createElement('style');
+    style.textContent=':host{font:16px/1.25 system-ui,sans-serif;color:#fff}button{font:inherit;font-weight:600;border-radius:999px;min-height:44px;max-width:100%;padding:9px 12px;cursor:pointer;background:#14212d;color:#fff;border:2px solid #e5c36f;box-shadow:0 4px 15px #0007}button:focus-visible{outline:3px solid #ffd36a;outline-offset:3px}span[role=status]{display:block;background:#14212d;color:#fff;border-radius:6px;max-width:220px;font-size:13px;overflow-wrap:anywhere}span:empty{display:none}';
+    assistantLauncher=document.createElement('button');assistantLauncher.type='button';assistantLauncher.textContent=assistantLabels()[0];
+    assistantLauncher.onclick=openAssistant;
+    assistantError=document.createElement('span');assistantError.setAttribute('role','status');
+    r.append(style,assistantLauncher,assistantError);document.body.append(h);
+  }
+
   function mount() {
     if(!document.body||document.getElementById('sunlight-analytics-consent'))return;
     const host=document.createElement('div');host.id='sunlight-analytics-consent';host.style.cssText='position:fixed;left:12px;bottom:max(12px,env(safe-area-inset-bottom));z-index:2147483646;max-width:calc(100vw - 24px);';
     if(settingsPage) host.style.cssText='position:static;margin:20px 0;max-width:100%;';
     const root=host.attachShadow({mode:'open'});
-    const style=document.createElement('style');style.textContent=':host{font:14px/1.45 system-ui,sans-serif;color:#f8efd9}*{box-sizing:border-box}section{width:min(360px,calc(100vw - 24px));background:#14202c;border:1px solid #d9b86b;border-radius:12px;padding:14px;box-shadow:0 4px 22px #0007}strong{font-size:15px}p{margin:7px 0 10px}.cookie-categories{list-style:none;margin:7px 0 9px;padding:0;display:grid;gap:5px}.cookie-categories li{display:block;padding:6px 8px;border:1px solid #a9b1bc55;background:#1c2b39;border-radius:7px;font-size:12px;line-height:1.35;overflow-wrap:anywhere}.cookie-categories li:first-child{border-inline-start:3px solid #9bd3ac}.cookie-categories li:last-child{border-inline-start:3px solid #d9b86b}button,a{font:inherit;color:inherit}#settings{max-width:min(240px,calc(100vw - 24px));white-space:normal;line-height:1.2}button{cursor:pointer;background:#243344;border:1px solid #a9b1bc;border-radius:7px;padding:7px 10px;min-height:40px}button[aria-pressed="true"]{outline:2px solid #d9b86b;outline-offset:1px}button:focus-visible,a:focus-visible{outline:2px solid #ffd36a;outline-offset:2px}.actions{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}.actions button{flex:1 1 135px;min-height:44px;text-align:center}a{color:#f8d180}#settings{background:#14202c;font-size:12px;opacity:.92} [hidden]{display:none!important}@media(max-width:520px){:host{font:13px/1.28 system-ui,sans-serif}section{padding:9px 10px;border-radius:10px}strong{font-size:14px}p{margin:4px 0 6px}.actions{gap:6px;margin:4px 0 3px}.actions button{flex:1 1 115px;min-height:40px;padding:5px 7px;text-align:center}a{font-size:12px}}';
+    const style=document.createElement('style');style.textContent=':host{font:14px/1.45 system-ui,sans-serif;color:#f8efd9}*{box-sizing:border-box}section{max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px);overflow:auto;width:min(360px,calc(100vw - 24px));background:#14202c;border:1px solid #d9b86b;border-radius:12px;padding:14px;box-shadow:0 4px 22px #0007}strong{font-size:15px}p{margin:7px 0 10px}.cookie-categories{list-style:none;margin:7px 0 9px;padding:0;display:grid;gap:5px}.cookie-categories li{display:block;padding:6px 8px;border:1px solid #a9b1bc55;background:#1c2b39;border-radius:7px;font-size:12px;line-height:1.35;overflow-wrap:anywhere}.cookie-categories li:first-child{border-inline-start:3px solid #9bd3ac}.cookie-categories li:last-child{border-inline-start:3px solid #d9b86b}button,a{font:inherit;color:inherit}#settings{max-width:min(240px,calc(100vw - 24px));white-space:normal;line-height:1.2}button{cursor:pointer;background:#243344;border:1px solid #a9b1bc;border-radius:7px;padding:7px 10px;min-height:40px}button[aria-pressed="true"]{outline:2px solid #d9b86b;outline-offset:1px}button:focus-visible,a:focus-visible{outline:2px solid #ffd36a;outline-offset:2px}.actions{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}.actions button{flex:1 1 135px;min-height:44px;text-align:center}a{color:#f8d180}#settings{background:#14202c;font-size:12px;opacity:.92} [hidden]{display:none!important}@media(max-width:520px){:host{font:13px/1.28 system-ui,sans-serif}section{padding:9px 10px;border-radius:10px}strong{font-size:14px}p{margin:4px 0 6px}.actions{gap:6px;margin:4px 0 3px}.actions button{flex:1 1 115px;min-height:40px;padding:5px 7px;text-align:center}a{font-size:12px}}';
     root.appendChild(style);
     const panel=document.createElement('section');panel.setAttribute('role','region');
     const settings=document.createElement('button');settings.type='button';settings.id='settings';settings.setAttribute('aria-expanded','false');
     const title=document.createElement('strong'), p=document.createElement('p'), actions=document.createElement('div'), yes=document.createElement('button'), no=document.createElement('button'), link=document.createElement('a');
     actions.className='actions';yes.type=no.type='button';link.href=notice;link.target='_blank';link.rel='noopener noreferrer';
-    const categoryList=document.createElement('ul'), essential=document.createElement('li'), optional=document.createElement('li');categoryList.className='cookie-categories';categoryList.append(essential,optional);actions.append(yes,no);panel.append(title,p,categoryList,actions,link);root.append(panel,settings);
-    let footerLink=null;function labels(){const t=language();[title,p,yes,no,link,settings].forEach((e,i)=>e.textContent=t[i]);essential.textContent='✓ '+t[6];optional.textContent='◉ '+t[7];if(footerLink)footerLink.textContent=t[5];panel.setAttribute('aria-label',t[0]);}
+    const categoryList=document.createElement('ul'), essential=document.createElement('li'), optional=document.createElement('li');categoryList.className='cookie-categories';categoryList.append(essential,optional);actions.append(yes,no);panel.append(title,p,categoryList,actions,link);
+    // Separate controls are not part of Accept all / Essential only.
+    let assistantAction=null,assistantNotice=null;
+    if(assistantAvailable){const block=document.createElement('div');block.className='assistant-choice';block.style.cssText='border-top:1px solid #a9b1bc80;margin-top:10px;padding-top:8px';assistantAction=document.createElement('button');assistantAction.type='button';assistantAction.onclick=openAssistant;assistantNotice=document.createElement('p');assistantNotice.style.cssText='font-size:12px;line-height:1.4;margin:6px 0';assistantConsentStatus=document.createElement('span');assistantConsentStatus.setAttribute('role','status');assistantConsentStatus.style.cssText='display:block;font-size:12px';block.append(assistantAction,assistantNotice,assistantConsentStatus);panel.append(block);}
+    root.append(panel,settings);
+    let footerLink=null;function labels(){const t=language();[title,p,yes,no,link,settings].forEach((e,i)=>e.textContent=t[i]);essential.textContent='✓ '+t[6];optional.textContent='◉ '+t[7];if(footerLink)footerLink.textContent=t[5];panel.setAttribute('aria-label',t[0]);if(assistantAction){const v=assistantLabels();assistantAction.textContent=v[1];assistantNotice.textContent=v[2];if(assistantLauncher)assistantLauncher.textContent=v[0];}}
     function show(open){labels();panel.hidden=!settingsPage&&!open;settings.hidden=true;host.hidden=panel.hidden&&settings.hidden;if(host.hidden)host.style.setProperty('display','none','important');else host.style.removeProperty('display');settings.setAttribute('aria-expanded',String(!panel.hidden));yes.setAttribute('aria-pressed',String(choice==='yes'));no.setAttribute('aria-pressed',String(choice==='no'));}
     yes.onclick=()=>{save('yes');start();show(false);};
     no.onclick=()=>{decline();show(false);};settings.onclick=()=>show(true);
-    (settingsPage&&document.getElementById('sunlight-analytics-settings')||document.body).appendChild(host);show(choice!=='yes'&&choice!=='no');
+    (settingsPage&&document.getElementById('sunlight-analytics-settings')||document.body).appendChild(host);mountAssistantShortcut();show(choice!=='yes'&&choice!=='no');
     if(!settingsPage&&homePage){const footer=document.querySelector('footer');if(footer){footerLink=footer.querySelector('a[href*="analytics-privacy.html"]');if(!footerLink){footerLink=document.createElement('a');footerLink.href=notice;footerLink.style.cssText='font-size:.8em;margin-inline:8px;';footer.appendChild(footerLink);}footerLink.addEventListener('click',e=>{if(!e.metaKey&&!e.ctrlKey&&!e.shiftKey&&!e.altKey){e.preventDefault();show(true);}});show(choice!=='yes'&&choice!=='no');}}
     window.addEventListener('storage',e=>{if(e.key!==key)return;choice=e.newValue||'';if(choice==='yes'){start();}else stop();show(choice!=='yes'&&choice!=='no');});
     if(typeof MutationObserver!=='undefined')new MutationObserver(labels).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
