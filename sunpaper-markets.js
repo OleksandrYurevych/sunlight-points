@@ -19,21 +19,21 @@ function aggregate(bars,minutes){
  return [...buckets.values()].sort((a,b)=>a.time-b.time);
 }
 function mount(client,{onQuotes,onCandles,onStatus}={}){
- let active=false,busy=false,barBusy=false,selected=null,seq=0,markets={},bars=[],lastFetch=0;
+ let active=false,busy=false,barBusy=false,selected=null,seq=0,markets={},bars=[],lastFetch=0,timer=null,quoteRetryAt=0,barRetryAt=0,quoteFailures=0,barFailures=0;
+ const retryDelay=n=>Math.min(60000,4000*2**Math.min(n,4));
  function fresh(m){return !!m&&Date.now()-m.time<120000&&m.time<=Date.now()+60000}
  async function quotes(){
- if(!active||busy||!client)return;busy=true;
- try{const r=await client.from('sunpaper_demo_markets').select(MARKET_FIELDS).order('symbol',{ascending:true});if(r.error)throw Error(r.error.message);const result={};for(const row of r.data||[]){const m=normalizeMarket(row);if(m)result[m.symbol]=m;}markets=result;onQuotes?.(markets);onStatus?.('ready');}
- catch{onStatus?.('offline');}finally{busy=false;}
+ if(!active||document.hidden||busy||!client||Date.now()<quoteRetryAt)return;busy=true;
+ try{const r=await client.from('sunpaper_demo_markets').select(MARKET_FIELDS).order('symbol',{ascending:true});if(r.error)throw Error(r.error.message);const result={};for(const row of r.data||[]){const m=normalizeMarket(row);if(m)result[m.symbol]=m;}markets=result;quoteRetryAt=0;quoteFailures=0;if(active&&!document.hidden){onQuotes?.(markets);onStatus?.('ready');}}
+ catch{quoteRetryAt=Date.now()+retryDelay(++quoteFailures);if(active&&!document.hidden)onStatus?.('offline');}finally{busy=false;}
  }
  async function load(){
- const symbol=selected,e=seq;if(!active||barBusy||!symbol||!client)return;barBusy=true;
- try{let q=client.from('sunpaper_demo_candles').select(BAR_FIELDS).eq('symbol',symbol);const full=!bars.length||Date.now()-lastFetch>300000;if(full)q=q.order('bucket',{ascending:false}).limit(500);else q=q.gte('bucket',new Date(bars.at(-1).time).toISOString()).order('bucket',{ascending:true}).limit(50);const r=await q;if(e!==seq)return;if(r.error)throw Error(r.error.message);const mapped=(r.data||[]).map(normalizeBar).filter(Boolean),merged=new Map((full?[]:bars).map(b=>[b.time,b]));for(const b of mapped)merged.set(b.time,b);bars=[...merged.values()].sort((a,b)=>a.time-b.time).slice(-500);lastFetch=Date.now();onCandles?.(symbol,bars.length);}
- catch{if(e===seq)onStatus?.('offline');}finally{barBusy=false;if(e!==seq&&active&&selected)load();}
+ const symbol=selected,e=seq;if(!active||document.hidden||barBusy||!symbol||!client||Date.now()<barRetryAt)return;barBusy=true;
+ try{let q=client.from('sunpaper_demo_candles').select(BAR_FIELDS).eq('symbol',symbol);const full=!bars.length||Date.now()-lastFetch>300000;if(full)q=q.order('bucket',{ascending:false}).limit(500);else q=q.gte('bucket',new Date(bars.at(-1).time).toISOString()).order('bucket',{ascending:true}).limit(50);const r=await q;if(e!==seq)return;if(r.error)throw Error(r.error.message);const mapped=(r.data||[]).map(normalizeBar).filter(Boolean),merged=new Map((full?[]:bars).map(b=>[b.time,b]));for(const b of mapped)merged.set(b.time,b);bars=[...merged.values()].sort((a,b)=>a.time-b.time).slice(-500);lastFetch=Date.now();barRetryAt=0;barFailures=0;if(active&&!document.hidden)onCandles?.(symbol,bars.length);}
+ catch{if(e===seq){barRetryAt=Date.now()+retryDelay(++barFailures);if(active&&!document.hidden)onStatus?.('offline');}}finally{barBusy=false;if(e!==seq&&active&&selected)load();}
  }
- function select(symbol){if(symbol===selected)return;selected=symbol||null;++seq;bars=[];lastFetch=0;if(selected&&active)load();}
- function setActive(v){active=!!v;if(active){quotes();load();}}
- setInterval(()=>{if(active&&!document.hidden){quotes();load();}},4000);
+ function select(symbol){if(symbol===selected)return;selected=symbol||null;++seq;bars=[];lastFetch=0;barRetryAt=0;barFailures=0;if(selected&&active)load();}
+ function setActive(v){const next=!!v;if(next===active)return;active=next;if(timer!==null){clearInterval(timer);timer=null;}if(active){quoteRetryAt=barRetryAt=0;quoteFailures=barFailures=0;quotes();load();timer=setInterval(()=>{if(active&&!document.hidden){quotes();load();}},4000);}}
  return {setActive,select,markets:()=>markets,get:s=>markets[s]||null,fresh,selected:()=>selected,bars:()=>bars.slice(),candles:minutes=>aggregate(bars,minutes)};
 }
 window.SunPaperMarkets=Object.freeze({mount,normalizeMarket,normalizeBar,aggregate});
