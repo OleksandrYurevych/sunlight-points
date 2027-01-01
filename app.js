@@ -48,7 +48,7 @@ async function loadLiveMarket(){if(liveBusy||!window.sunflowPinRpc||!realMarketV
 function render(){renderMarket();loadLiveMarket();}
 function resumeLiveMarket(){if(realMarketVisible()){liveRetryAt=0;liveFailures=0;loadLiveMarket();}}
 setInterval(loadLiveMarket,5000);window.addEventListener('mv-wallet-refresh',resumeLiveMarket);window.addEventListener('sunflow-auth-change',resumeLiveMarket);document.addEventListener('visibilitychange',resumeLiveMarket);new MutationObserver(resumeLiveMarket).observe($('marketSection'),{attributes:true,attributeFilter:['hidden','class']});
-try{const saved=localStorage.getItem('sunpoints.center.language');lang=Object.prototype.hasOwnProperty.call(centerLanguageLabels,saved)?saved:'en';}catch{}tr();
+try{const saved=localStorage.getItem('sunpoints.center.language'),supported=Object.keys(centerLanguageLabels);lang=window.SLGlobalLanguage?.pickRoute?.(supported,saved)||(Object.prototype.hasOwnProperty.call(centerLanguageLabels,saved)?saved:'en');}catch{}tr();
 if('serviceWorker'in navigator)navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).catch(console.warn);
 
 
