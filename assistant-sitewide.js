@@ -2,9 +2,9 @@
 (() => {
   'use strict';
   if (window.SLSiteAssistant) return;
-  const CORE = 'https://oleksandryurevych.github.io/light-of-the-sun/project-assistant-core.js?v=20270101-v5-catalogue197-complete-nav2';
+  const CORE = 'https://oleksandryurevych.github.io/light-of-the-sun/project-assistant-core.js?v=20270101-v5-catalogue197-complete-nav3-localeunion';
   const BEE='https://oleksandryurevych.github.io/sunlight-points/assistant-bee.svg?v=1';
-  const LOCALES='https://oleksandryurevych.github.io/sunlight-points/assistant-sitewide-locales.js?v=20270101-autosave-listening-minimize1';
+  const LOCALES='https://oleksandryurevych.github.io/sunlight-points/assistant-sitewide-locales.js?v=20270101-autosave-listening-minimize1-localeunion';
   const ACCOUNT_KEY='sl_site_assistant_preferences_v2';
   const LANG = {uk:'uk-UA', en:'en-US', ru:'ru-RU'};
   const strings = {
@@ -22,7 +22,7 @@
   function sanitize(value){const a=value&&typeof value==='object'&&!Array.isArray(value)?value:{};const out={};if(strings[normalize(a.lang)])out.lang=normalize(a.lang);if(typeof a.voice==='string')out.voice=a.voice.slice(0,256);if(Number.isFinite(Number(a.rate)))out.rate=Math.max(.75,Math.min(1.25,Number(a.rate)));for(const k of ['allow','hands','closed','speak'])if(typeof a[k]==='boolean')out[k]=a[k];if(out.closed&&!out.hands)out.closed=false;return out;}
   function readPrefs(id=null){try{return JSON.parse(localStorage.getItem(prefKey(id))||'{}')||{}}catch(_){return {}}}
   let saved=readPrefs();
-  const normalize=v=>String(v||'').toLowerCase().split('-')[0].replace(/^ua$/,'uk');
+  const normalize=v=>{const x=String(v||'').toLowerCase().split('-')[0];return ({ua:'uk',fil:'tl',nb:'no',iw:'he'})[x]||x;};
   const initial=()=>[saved.lang,window.SLGlobalLanguage?.get?.(),document.documentElement.lang,navigator.language,'en'].map(normalize).find(l=>strings[l])||'en';
   let lang=initial(), text=strings[lang], voiceURI=typeof saved.voice==='string'?saved.voice:'', speed=Math.max(.75,Math.min(1.25,Number(saved.rate)||1));
   let activeAccount=null, accountClient=null, accountGeneration=0, editVersion=0, saving=false, prefsDirty=false, saveTicket=0, saveChain=Promise.resolve();
@@ -70,7 +70,7 @@
   const HANDOFF_KEY='sl-site-assistant-nav-handoff-v1', HANDOFF_TTL=20000;
   let handoffLeaving=false,handoffEpoch=0,handoffResumePromise=null,handoffSavedKey='',handoffManualPrefs=null;
   function clearHandoff(){
-    handoffLeaving=false;handoffEpoch++;
+    handoffLeaving=false;handoffEpoch++;handoffManualPrefs=null;
     try{sessionStorage.removeItem(HANDOFF_KEY);}catch(_){}
   }
   function consentSaved(key){
@@ -107,20 +107,24 @@
       if(!ui)mount();
       // Keep the assistant minimized on navigation. Never focus or expand its panel automatically.
       if(!isOpen){listeningClosed=false;panel.hidden=true;prefsDirty=false;++accountGeneration;applyPrefs(x.prefs);}
-      handoffSavedKey=x.consentKey;handoffManualPrefs=x.prefs;
+      handoffSavedKey=x.consentKey;handoffManualPrefs=isOpen?null:x.prefs;
       manualResumeStatus();
       if(!Recognition||!isSameTabNavigation(x)||!navigator.permissions?.query)return true;
       let permission;try{permission=await navigator.permissions.query({name:'microphone'});}catch(_){return true;}
       if(permission?.state!=='granted'||ticket!==handoffEpoch||Date.now()>x.expires||document.visibilityState!=='visible'||!consentSaved(x.consentKey)||!ui.allow.checked||!ui.hands.checked||!ui.closed.checked||busy||speechBusy||voiceSession||recognition)return true;
       // Show the compact stop strip before starting. The full panel opens only on a user click.
       // Browsers rejecting continuation leave the bee launcher available for a manual Start.
-      listeningClosed=!isOpen;voiceSession=true;beginRecognition(false);update();
-      if(!voiceSession&&!recognition)manualResumeStatus();
+      // The globe has its own voice search. Auto-resume only when its new coordination hook is ready and idle.
+      if(/^\/sunlight\/?$/i.test(location.pathname)&&(!window.SLGlobeSpeechState||window.SLGlobeSpeechState.isActive()))return true;
+      listeningClosed=!isOpen;voiceSession=true;claimSpeech();beginRecognition(false);update();
+      if(!voiceSession&&!recognition)manualResumeStatus();else handoffManualPrefs=null;
       return true;
     })().catch(()=>false).finally(()=>{handoffResumePromise=null;});
     return handoffResumePromise;
   }
   function canUsePanel(){return isOpen||listeningClosed;}
+  function claimSpeech(){try{window.dispatchEvent(new CustomEvent('sl-project-speech-claim',{detail:{owner:'site-assistant'}}));}catch(_){}}
+  function yieldSpeech(e){if(e?.detail?.owner==='globe'&&(voiceSession||recognition||busy||speechBusy))stopAll();}
   let recognitionRetry=null, shortEnds=0;
   function clearRecognitionRetry(){if(recognitionRetry!==null){clearTimeout(recognitionRetry);recognitionRetry=null;}}
   function canContinueRecognition(){return voiceSession&&canUsePanel()&&document.visibilityState==='visible'&&ui.allow.checked&&ui.hands.checked&&(isOpen||ui.closed.checked);}
@@ -289,7 +293,7 @@
     try{
       const core=await loadCore();const answer=await core.answer(query,lang);
       if(n!==request||!canUsePanel())return;
-      spoken=render(answer);if(explicitNavigation(answer,core,fromVoice)){spoken='';return;}
+      spoken=render(answer);if(answer?.locale&&core.lang?.(lang)!==core.lang?.(answer.locale))spoken='';if(explicitNavigation(answer,core,fromVoice)){spoken='';return;}
     }catch(_){if(n===request&&canUsePanel())ui.result.textContent=text.error;}
     finally{
       if(n===request){
@@ -334,7 +338,7 @@
   }
   function labels(){
     text=strings[lang];if(!ui)return;
-    panel.setAttribute('lang',lang);ui.title.textContent=text.title;ui.close.textContent=text.close;ui.close.setAttribute('aria-label',text.close);
+    panel.setAttribute('lang',lang);panel.setAttribute('dir',['ar','fa','he','ur'].includes(lang)?'rtl':'ltr');ui.title.textContent=text.title;ui.close.textContent=text.close;ui.close.setAttribute('aria-label',text.close);
     ui.disclosure.textContent=text.privacy;ui.langLabel.textContent=text.lang;ui.inputLabel.textContent=text.query;ui.input.placeholder=text.hint;ui.ask.textContent=text.ask;
     ui.allowText.textContent=text.enable;ui.handsText.textContent=text.hands;ui.closedText.textContent=text.closed;ui.closedOpen.textContent=text.title;ui.closedStop.textContent=text.stop;ui.speakText.textContent=text.speak;ui.start.textContent=text.start;ui.micToggleText.textContent=text.start;ui.stop.textContent=text.stop;ui.voiceLabel.textContent=text.voice;ui.sample.textContent=text.sample;ui.rateLabel.textContent=text.rate;ui.save.textContent=ui.saveBottom.textContent=text.save;ui.saveHint.textContent=text.saveHint;ui.saveStatus.textContent=ui.saveBottomStatus.textContent='';
     ui.result.setAttribute('aria-label',text.answer);refreshVoices();status(Recognition?'ready':'unsupported');update();
@@ -376,7 +380,7 @@
     allow.onchange=()=>{markDirty();if(!allow.checked)stopMic();update();};
     hands.onchange=()=>{markDirty();if(!hands.checked){closed.checked=false;stopAll();}update();};
     closed.onchange=()=>{markDirty();if(closed.checked)hands.checked=true;update();};
-    const startListening=()=>{if(!isOpen||!Recognition||!allow.checked||document.visibilityState==='hidden'||voiceSession||recognition||busy||speechBusy){update();return;}markDirty();if(typeof saved.speak!=='boolean')read.checked=!!synthesis;shortEnds=0;voiceSession=true;beginRecognition(true);update();};
+    const startListening=()=>{if(!isOpen||!Recognition||!allow.checked||document.visibilityState==='hidden'||voiceSession||recognition||busy||speechBusy){update();return;}markDirty();if(typeof saved.speak!=='boolean')read.checked=!!synthesis;shortEnds=0;voiceSession=true;claimSpeech();beginRecognition(true);update();};
     const stopListening=()=>stopAll();
     start.onclick=startListening;
     stop.onclick=stopListening;
@@ -384,13 +388,14 @@
     langSelect.onchange=()=>{markDirty();stopAll();lang=langSelect.value;text=strings[lang];voiceURI='';input.value='';result.replaceChildren();store();labels();};
     voice.onchange=()=>{markDirty();voiceURI=voice.value;store();};
     rate.oninput=()=>{markDirty();speed=Number(rate.value);store();};
-    sample.onclick=()=>{stopMic();speak(text.sampleText);};
+    sample.onclick=()=>{stopMic();claimSpeech();speak(text.sampleText);};
     read.onchange=()=>{markDirty();if(!read.checked)stopSpeech();update();};
     if(!synthesis){read.disabled=true;voice.disabled=true;sample.disabled=true;rate.disabled=true;el('p',{class:'small',text:text.speechUnavailable},panel);}
     if(!Recognition){allow.disabled=true;hands.disabled=true;closed.disabled=true;}
     if(synthesis?.addEventListener)synthesis.addEventListener('voiceschanged',refreshVoices);
     panel.addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();closePanel();}});
     labels();
+    window.addEventListener('sl-project-speech-claim',yieldSpeech);
     document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden'){stopAll('hidden',handoffLeaving);}update();});
     window.addEventListener('pagehide',()=>{if(isOpen&&prefsDirty)void saveSettings();stopAll('hidden',handoffLeaving);});
   }
@@ -402,7 +407,7 @@
     update();try{if(keep)ui.closedStop.focus();else previousFocus?.focus();}catch(_){}
   }
   async function open(){
-    if(isOpen){ui.input.focus();return;}if(listeningClosed&&ui){isOpen=true;listeningClosed=false;panel.hidden=false;update();ui.input.focus();return;}await loadLocales();if(isOpen){ui.input.focus();return;}if(!ui)mount();
+    if(isOpen){handoffManualPrefs=null;ui.input.focus();return;}if(listeningClosed&&ui){handoffManualPrefs=null;isOpen=true;listeningClosed=false;panel.hidden=false;update();ui.input.focus();return;}await loadLocales();if(isOpen){ui.input.focus();return;}if(!ui)mount();
     previousFocus=document.activeElement?.shadowRoot?.activeElement||document.activeElement;
     activeAccount=null;prefsDirty=false;const fresh=sanitize(handoffManualPrefs&&consentSaved(handoffSavedKey)?handoffManualPrefs:readPrefs());handoffManualPrefs=null;if(!fresh.lang)fresh.lang=initial();isOpen=true;panel.hidden=false;applyPrefs(fresh);ui.input.focus();void restoreAccount();
   }
