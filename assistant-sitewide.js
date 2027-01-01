@@ -120,6 +120,17 @@
     return handoffResumePromise;
   }
   function canUsePanel(){return isOpen||listeningClosed;}
+  let recognitionRetry=null, shortEnds=0;
+  function clearRecognitionRetry(){if(recognitionRetry!==null){clearTimeout(recognitionRetry);recognitionRetry=null;}}
+  function canContinueRecognition(){return voiceSession&&canUsePanel()&&document.visibilityState==='visible'&&ui.allow.checked&&ui.hands.checked&&(isOpen||ui.closed.checked);}
+  function continueAfterSilence(startedAt){
+    if(!canContinueRecognition()){stopMic();return;}
+    // Normal idle expiry is not a permission failure. Halt on repeated rapid provider exits.
+    shortEnds=Date.now()-startedAt<3000?shortEnds+1:0;
+    if(shortEnds>2){stopMic('voiceError');return;}
+    clearRecognitionRetry();status('starting');update();
+    recognitionRetry=setTimeout(()=>{recognitionRetry=null;if(canContinueRecognition())resume();else stopMic();},700+shortEnds*500);
+  }
   const Recognition=window.SpeechRecognition||window.webkitSpeechRecognition;
   const synthesis=window.speechSynthesis;
   function el(tag,opts={},parent){
@@ -178,7 +189,7 @@
   }
   function stopMic(reason='stopped',preserveHandoff=false){
     if(!preserveHandoff)clearHandoff();
-    voiceSession=false;listeningClosed=false;serial++;
+    clearRecognitionRetry();shortEnds=0;voiceSession=false;listeningClosed=false;serial++;
     const r=recognition;recognition=null;
     if(r){r.onend=null;r.onresult=null;r.onerror=null;r.onstart=null;try{r.abort();}catch(_){}}
     status(reason); update();
@@ -250,7 +261,7 @@
     return String(answer?.text||answer?.title||'')+(count?' '+text.speakLinks:'');
   }
   function resume(){
-    if(!voiceSession||!canUsePanel()||document.visibilityState==='hidden'||!ui.hands.checked||!ui.allow.checked||busy||speechBusy||recognition)return;
+    if(!canContinueRecognition()||busy||speechBusy||recognition||recognitionRetry!==null)return;
     beginRecognition(false);
   }
   function explicitNavigation(answer,core,fromVoice){
@@ -293,22 +304,28 @@
     if(!gesture&&!voiceSession)return;
     const id=++serial; let r;
     try{r=new Recognition();}catch(_){voiceSession=false;listeningClosed=false;status('voiceError');update();return;}
-    recognition=r;r.lang=LANG[lang];r.continuous=false;r.interimResults=false;r.maxAlternatives=1;
-    let received=false;
-    r.onstart=()=>{if(id!==serial)return;status('listening');update();};
+    recognition=r;r.lang=LANG[lang];r.continuous=!!ui.hands.checked;r.interimResults=false;r.maxAlternatives=1;
+    let received=false,startedAt=null;
+    r.onstart=()=>{if(id!==serial)return;startedAt=Date.now();status('listening');update();};
     r.onresult=e=>{
       if(id!==serial||received)return;
       const result=e.results?.[e.resultIndex||0];const q=String(result?.[0]?.transcript||'').trim().slice(0,400);
       if(!q)return;
-      received=true;ui.input.value=q;emitBeeAura(greetingPulse(q));if(!ui.hands.checked)voiceSession=false;
+      received=true;shortEnds=0;ui.input.value=q;emitBeeAura(greetingPulse(q));if(!ui.hands.checked)voiceSession=false;
       ask(q,true);
     };
-    r.onerror=()=>{if(id!==serial)return;stopMic('voiceError');};
+    r.onerror=e=>{
+      if(id!==serial)return;
+      // Only restart after ordinary silence in a successfully started, still-consented session.
+      // Permission errors, aborted capture, network faults and startup failures always stop.
+      if(e?.error==='no-speech'&&startedAt!==null&&canContinueRecognition())return;
+      stopMic('voiceError');
+    };
     r.onend=()=>{
       if(id!==serial)return;
       recognition=null;
-      // No retry loop on silence or provider failure: require another deliberate Start gesture.
-      if(!received){voiceSession=false;listeningClosed=false;status('stopped');}
+      if(!received&&startedAt!==null&&canContinueRecognition()){continueAfterSilence(startedAt);return;}
+      if(!received){stopMic();return;}
       update();
     };
     status('starting');update();
@@ -356,9 +373,9 @@
     saveBtn.onclick=saveBottom.onclick=()=>saveSettings();
     form.onsubmit=e=>{e.preventDefault();++editVersion;stopMic();stopSpeech();ask(input.value);};
     allow.onchange=()=>{markDirty();if(!allow.checked)stopMic();update();};
-    hands.onchange=()=>{markDirty();if(!hands.checked){closed.checked=false;voiceSession=false;}update();};
+    hands.onchange=()=>{markDirty();if(!hands.checked){closed.checked=false;stopAll();}update();};
     closed.onchange=()=>{markDirty();if(closed.checked)hands.checked=true;update();};
-    const startListening=()=>{if(!isOpen||!Recognition||!allow.checked||document.visibilityState==='hidden'||voiceSession||recognition||busy||speechBusy){update();return;}markDirty();if(typeof saved.speak!=='boolean')read.checked=!!synthesis;voiceSession=true;beginRecognition(true);update();};
+    const startListening=()=>{if(!isOpen||!Recognition||!allow.checked||document.visibilityState==='hidden'||voiceSession||recognition||busy||speechBusy){update();return;}markDirty();if(typeof saved.speak!=='boolean')read.checked=!!synthesis;shortEnds=0;voiceSession=true;beginRecognition(true);update();};
     const stopListening=()=>stopAll();
     start.onclick=startListening;
     stop.onclick=stopListening;
