@@ -2,7 +2,7 @@
 (() => {
   'use strict';
   if (window.SLSiteAssistant) return;
-  const CORE = 'https://oleksandryurevych.github.io/light-of-the-sun/project-assistant-core.js?v=20270101-v5-catalogue197-complete';
+  const CORE = 'https://oleksandryurevych.github.io/light-of-the-sun/project-assistant-core.js?v=20270101-v5-catalogue197-complete-nav2';
   const BEE='https://oleksandryurevych.github.io/sunlight-points/assistant-bee.svg?v=1';
   const LOCALES='https://oleksandryurevych.github.io/sunlight-points/assistant-sitewide-locales.js?v=20270101-autosave-listening';
   const ACCOUNT_KEY='sl_site_assistant_preferences_v2';
