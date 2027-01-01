@@ -513,7 +513,7 @@
     if(window.SLSiteAssistant?.open){deliver();return;}
     assistantStatus(assistantLabels()[4]);
     if(!assistantPromise)assistantPromise=new Promise((resolve,reject)=>{
-      const s=document.createElement('script');s.async=true;s.src='https://oleksandryurevych.github.io/sunlight-points/assistant-sitewide.js?v=20270101-autosave1-cataloguev5-bottomsave-nav2-voice1-mic1-handoff1-aura1-closed2';
+      const s=document.createElement('script');s.async=true;s.src='https://oleksandryurevych.github.io/sunlight-points/assistant-sitewide.js?v=20270101-autosave1-cataloguev5-bottomsave-nav2-voice1-mic1-handoff1-aura1-closed2-minimize1';
       s.onload=()=>typeof window.SLSiteAssistant?.open==='function'?resolve():reject(new Error('Assistant unavailable'));
       s.onerror=()=>{s.remove();reject(new Error('Assistant load failed'));};
       document.head.append(s);
