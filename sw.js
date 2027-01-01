@@ -5,7 +5,7 @@ const BASE=new URL('./',self.location.href);
 const SHELL=new URL('index.html',BASE).href;
 const MAX_ENTRIES=120, MAX_FILE_BYTES=1048576;
 const HOUR=3600000;
-const BOOT=['./index.html','./sunpoint-ui-i18n.js?v=25e8ba3','./global-language.js?v=1','./sl-mobile-ui-v1.css','./app.js?v=20270102-bounded-market','./manifest.json?v=6'];
+const BOOT=['./index.html','./sunpoint-ui-i18n.js?v=25e8ba3','./global-language.js?v=2-landing-route-optin','./sl-mobile-ui-v1.css','./app.js?v=20270102-bounded-market-route-language','./manifest.json?v=6'];
 const withinProject=u=>u.origin===BASE.origin&&u.pathname.startsWith(BASE.pathname);
 const safeQuery=u=>!u.search||([...u.searchParams.keys()].length===1&&u.searchParams.has('v')&&/^[a-zA-Z0-9._-]{1,100}$/.test(u.searchParams.get('v')));
 function staticAsset(u){
