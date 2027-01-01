@@ -1,0 +1,17 @@
+/* Separate visual-only Sun Lottery display; no account participation UI. */
+#sun-lottery-public-anchor{max-width:1100px;margin:12px auto}
+#sun-lottery-public-anchor:empty{display:none}
+#sun-lottery-public{box-sizing:border-box;width:100%;min-width:0;margin:12px auto;padding:clamp(11px,3vw,20px);background:linear-gradient(135deg,#201a10,#121923);color:#fff4dc;border:1px solid #bc9748;border-radius:16px;box-shadow:0 10px 30px #0003}
+#sun-lottery-public h2{font-size:clamp(20px,4vw,28px);margin:0 0 10px;text-align:center;color:#f9d475}
+#sun-lottery-public article{padding:12px;margin:8px 0;border-radius:12px;border:1px solid #8d743e;background:#1b1a18;text-align:center;overflow-wrap:anywhere}
+#sun-lottery-public .sl-lotto-official{background:#17232e;border-color:#728590}
+#sun-lottery-public h3{font-size:clamp(16px,3vw,22px);margin:3px 0 8px;color:#ffdb8f}
+#sun-lottery-public p{font-size:14px;margin:6px 0;line-height:1.45}
+#sun-lottery-public .sl-lotto-balls{display:flex;flex-wrap:wrap;justify-content:center;gap:clamp(5px,1.5vw,11px);margin:12px 0;direction:ltr}
+#sun-lottery-public .sl-lotto-balls span{display:grid;place-items:center;width:clamp(38px,9.5vw,52px);height:clamp(38px,9.5vw,52px);border-radius:50%;border:1px solid #f0cf8b;background:radial-gradient(circle at 35% 28%,#fff5bb,#e5b95c 58%,#9d6b21);color:#241708;font-size:clamp(16px,4vw,24px);font-weight:850;box-shadow:0 3px 8px #0008}
+#sun-lottery-public .sl-lotto-clock{display:block;color:#ffdb85;font:800 clamp(24px,6vw,38px)/1.4 system-ui;font-variant-numeric:tabular-nums;direction:ltr}
+#sun-lottery-public .sl-lotto-date{display:block;color:#ead9a9;font-size:13px;margin:2px 0 9px}
+#sun-lottery-public button{padding:9px 13px;min-height:44px;margin:4px 3px;color:#fff3d1;background:#30271a;border:1px solid #c6a563;border-radius:10px;font:600 13px/1.35 system-ui;max-width:100%;white-space:normal;overflow-wrap:anywhere}
+#sun-lottery-public button:disabled{opacity:.55;cursor:not-allowed}#sun-lottery-public button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+#sun-lottery-public [hidden]{display:none!important}
+@media(min-width:760px){#sun-lottery-public{display:grid;grid-template-columns:1fr 1fr;gap:12px}#sun-lottery-public h2{grid-column:1/-1;margin:0}#sun-lottery-public article{margin:0}}
